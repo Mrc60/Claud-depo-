@@ -7,7 +7,7 @@
 - Bölüm: episodes/131_derbi.json, 17 sahne, kontrol.py bolum 0 hata. Builder: arastirma/131_k.py + 131_olustur.py.
 - Eksik sahneler: Taksim Stadı içi (tekrar olmayan foto yok), 1940 9-2 maçının fotoğrafı yok (o sahnede 1925 Mehmet Leblebi portresi, altyazıda adıyla). Son sahne 11 sn (kapanış).
 - Zayıf/dikkat: "kayıtlara geçen ilk karşılaşma" (Kocatürk + Cumhuriyet 24.08.1924 aktarımı, ikisi GPT okudu); "rekor hâlâ ona ait" (AA/Milliyet + GS resmî). Çıkarılanlar: 1925 skoru (6-2/6-1), GS ilk golü (Leblebi/Sadi), gol dakikaları, hakem adı, tribün olayı, GS-FB boş kale.
-- Video: video-uret run 60d05eb 16:35'ten beri çalışıyordu, 16:57'de bitmemişti. SIRADAKİ: videolar dalından 131_derbi.mp4 indir, kontrol.py video + sn panoları gözle, TEK1'e gönder. Derbi 30.11; video derbiden önce çıkmalı.
+- Video: 17:00'de çıktı, Hesap 1 kontrol etti (kontrol video 0 hata, ses -16,5 dB) ve TEK1'e gönderdi. Kusur: 41-46. sn Refik Osman Top portresinde başın üstü kesik; 47-51. sn kadro fotoğrafında başlar üst kenara yakın. TEK1 kararı bekleniyor (düzeltme: 131_k.py 'ref' ve 'b24b' için y bölgesi/kırpım). SIRADAKİ: videolar dalından 131_derbi.mp4 indir, kontrol.py video + sn panoları gözle, TEK1'e gönder. Derbi 30.11; video derbiden önce çıkmalı.
 - Set: arastirma/set131.txt verildi (kontrol 0 hata). Kapak: 3 görsel (131_gs_fb_1924, 131_bjk_1924a, 131_kisla_berggren) + ChatGPT talimatı verildi; başlık BEŞİKTAŞ GALATASARAY / İLK DERBİ; renk saha çimi yeşili #8DB255 / kömür grisi #3A3A3A; ton soğuk yeşil-gri.
 
 ## #130 Vecihi Hürkuş
