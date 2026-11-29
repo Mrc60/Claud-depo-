@@ -1,0 +1,896 @@
+{
+ "series": "Sıradan Değil",
+ "voice": "ana",
+ "takip_cagrisi": false,
+ "episode": 133,
+ "slug": "yuzellilikler",
+ "title": "Yüzellilikler: Lozan affının dışında kalan 150 kişi (1924-1938)",
+ "youtube_title": "",
+ "youtube_description": "",
+ "sources": [
+  "Lozan Genel Af Protokolü",
+  "TBMM Gizli Celse Zabıtları 16.04.1924",
+  "3527 sayılı Af Kanunu",
+  "Gülmez-Aslan 2024",
+  "Sınmaz-Sönmez 2004",
+  "Güneş",
+  "Halıcı 2022",
+  "Dikici",
+  "Boyar-Fleet 2023",
+  "Atay vd. 2019",
+  "Tonga 2023"
+ ],
+ "acilis": "150 kişi\n14 yıl giremedi",
+ "dis_ses": {
+  "file": "assets/ses/133_yuzellilikler.mp3",
+  "kesimler": [
+   [
+    [
+     0,
+     5.0
+    ]
+   ],
+   [
+    [
+     5.0,
+     10.6
+    ]
+   ],
+   [
+    [
+     10.6,
+     15.2
+    ]
+   ],
+   [
+    [
+     15.2,
+     20.0
+    ]
+   ],
+   [
+    [
+     20.0,
+     28.2
+    ]
+   ],
+   [
+    [
+     28.2,
+     36.7
+    ]
+   ],
+   [
+    [
+     36.7,
+     43.7
+    ]
+   ],
+   [
+    [
+     43.7,
+     51.0
+    ]
+   ],
+   [
+    [
+     51.0,
+     57.2
+    ]
+   ],
+   [
+    [
+     57.2,
+     61.7
+    ]
+   ],
+   [
+    [
+     61.7,
+     66.2
+    ]
+   ],
+   [
+    [
+     66.2,
+     71.0
+    ]
+   ],
+   [
+    [
+     71.0,
+     75.5
+    ]
+   ],
+   [
+    [
+     75.5,
+     80.6
+    ]
+   ],
+   [
+    [
+     80.6,
+     85.2
+    ]
+   ],
+   [
+    [
+     85.2,
+     91.0
+    ]
+   ],
+   [
+    [
+     91.0,
+     98.0
+    ]
+   ],
+   [
+    [
+     98.0,
+     103.0
+    ]
+   ],
+   [
+    [
+     103.0,
+     108.6
+    ]
+   ],
+   [
+    [
+     108.6,
+     116.27
+    ]
+   ]
+  ]
+ },
+ "surum": 1,
+ "segments": [
+  {
+   "say": "Yüz elli kişi, tam on dört yıl boyunca ülkelerine giremediler.",
+   "caption": "Yüz elli kişi, tam on dört yıl boyunca ülkelerine giremediler.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Limanda kayıklar ve rıhtım",
+   "bolumler": [
+    {
+     "start": 0,
+     "end": 2.36,
+     "n": 4
+    },
+    {
+     "start": 2.36,
+     "end": 5.0,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/133_istanbul_rihtim.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.286,
+     0.14,
+     0.614,
+     0.95
+    ],
+    "baslik": "İstanbul rıhtımı ve liman, 1920'ler (Agence Rol, BnF Gallica)",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Kimi sürgünde yoksulluk çekti, kimi Türkiyeyi bir daha göremeden hayatını kaybetti.",
+   "caption": "Kimi sürgünde yoksulluk çekti, kimi Türkiye'yi bir daha göremeden hayatını kaybetti.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Atinada kalabalık bir cadde ve yürüyen insanlar",
+   "bolumler": [
+    {
+     "start": 5.0,
+     "end": 7.16,
+     "n": 4
+    },
+    {
+     "start": 7.16,
+     "end": 8.34,
+     "n": 4
+    },
+    {
+     "start": 8.34,
+     "end": 10.6,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/133_atina1935.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.2,
+     0,
+     0.64,
+     1
+    ],
+    "baslik": "Atina, Stadiou Caddesi, 1930'lar",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Peki, kimdi bu insanlar ve neden affedilmediler?",
+   "caption": "Peki, kimdi bu insanlar ve neden affedilmediler?",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Taş duvarlı dar sokak ve arkada minare",
+   "bolumler": [
+    {
+     "start": 10.6,
+     "end": 12.4,
+     "n": 4
+    },
+    {
+     "start": 12.4,
+     "end": 15.2,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/133_halep_sokak.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.164,
+     0.04,
+     0.836,
+     0.9
+    ],
+    "baslik": "Halep, eski şehirde bir sokak, 1930'lar (BnF Gallica)",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Kurtuluş Savaşı sırasında işgalcilerin veya İstanbul hükûmetinin yanında yer",
+   "caption": "Kurtuluş Savaşı sırasında işgalcilerin veya İstanbul hükûmetinin yanında yer",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Tüfekli İngiliz askerleri yürüyor, arkada cami",
+   "bolumler": [
+    {
+     "start": 15.2,
+     "end": 17.8,
+     "n": 4
+    },
+    {
+     "start": 17.8,
+     "end": 20.0,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/133_ingiliz_asker.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.213,
+     0.03,
+     0.587,
+     0.95
+    ],
+    "baslik": "İşgal altındaki İstanbulda İngiliz askerleri (Agence Rol, BnF Gallica)",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "alan birçok kişi Lozanla birlikte affedildi. Ancak antlaşmaya eklenen bir belge Türkiyeye özel bir hak tanıyordu.",
+   "caption": "alan birçok kişi Lozan'la birlikte affedildi. Ancak antlaşmaya eklenen bir belge Türkiye'ye özel bir hak tanıyordu.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Ağaç altında oturan ve ayakta duran takım elbiseli delegeler",
+   "bolumler": [
+    {
+     "start": 20.0,
+     "end": 21.98,
+     "n": 4
+    },
+    {
+     "start": 21.98,
+     "end": 24.66,
+     "n": 4
+    },
+    {
+     "start": 24.66,
+     "end": 26.82,
+     "n": 4
+    },
+    {
+     "start": 26.82,
+     "end": 28.2,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/133_lozan_delegeler.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.289,
+     0,
+     0.711,
+     1
+    ],
+    "baslik": "Lozan Konferansı delegeleri, 1923 (Frank-Henri Jullien)",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Millî Mücadeleye karşı çıkanlardan en fazla 150 kişiyi bu aftan hariç tutmak ve ülkeye girişlerini yasaklamak.",
+   "caption": "Millî Mücadele'ye karşı çıkanlardan en fazla 150 kişiyi bu aftan hariç tutmak ve ülkeye girişlerini yasaklamak.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Empire Ottoman yazılı pasaport kapağı ve iç sayfası",
+   "bolumler": [
+    {
+     "start": 28.2,
+     "end": 30.78,
+     "n": 4
+    },
+    {
+     "start": 30.78,
+     "end": 32.56,
+     "n": 4
+    },
+    {
+     "start": 32.56,
+     "end": 34.14,
+     "n": 4
+    },
+    {
+     "start": 34.14,
+     "end": 36.7,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/133_pasaport1912.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0.078,
+     0,
+     0.482,
+     1
+    ],
+    "baslik": "Osmanlı pasaportu, 1912",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Peki, bu isimler nasıl belirlendi? Nisan 1924te Meclis gizli oturumda toplandı.",
+   "caption": "Peki, bu isimler nasıl belirlendi? Nisan 1924'te Meclis gizli oturumda toplandı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Bayraklı tek katlı meclis binası ve önünde yürüyen iki kişi",
+   "bolumler": [
+    {
+     "start": 36.7,
+     "end": 38.38,
+     "n": 4
+    },
+    {
+     "start": 38.38,
+     "end": 42.08,
+     "n": 4
+    },
+    {
+     "start": 42.08,
+     "end": 43.7,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/053_tgna.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.315,
+     0,
+     0.725,
+     1
+    ],
+    "baslik": "Birinci TBMM binası, Ankara, 1920'ler (LOC)",
+    "kaynak": "LOC",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 30.11 ('bulamazsan evdekilerden kullan')"
+    }
+   }
+  },
+  {
+   "say": "Önlerinde yaklaşık 600 kişilik bir aday listesi vardı. İsimler tek tek değerlendirildi, şuna değmiş,",
+   "caption": "Önlerinde yaklaşık 600 kişilik bir aday listesi vardı. İsimler tek tek değerlendirildi, şuna değmiş,",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Meclis binasının terasında toplanmış mebuslar, renkli",
+   "bolumler": [
+    {
+     "start": 43.7,
+     "end": 46.06,
+     "n": 4
+    },
+    {
+     "start": 46.06,
+     "end": 47.92,
+     "n": 4
+    },
+    {
+     "start": 47.92,
+     "end": 50.28,
+     "n": 4
+    },
+    {
+     "start": 50.28,
+     "end": 51.0,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/133_kahn_teras.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.258,
+     0.04,
+     0.642,
+     0.96
+    ],
+    "baslik": "Birinci TBMM, terasta mebuslar, Ankara, 1922 (Frédéric Gadmer, Albert Kahn Müzesi, CC BY-SA 4.0)",
+    "kaynak": "Commons",
+    "lisans": "CC BY-SA 4.0",
+    "onay": {
+     "renkli": "TEK1 30.11 (Kahn renkli Meclis fotoğrafı: '1 kullan')"
+    }
+   }
+  },
+  {
+   "say": "buna değmemiş tartışmaları yapıldı ve liste giderek daraltıldı. Sonunda 150 kişi seçildi.",
+   "caption": "buna değmemiş tartışmaları yapıldı ve liste giderek daraltıldı. Sonunda 150 kişi seçildi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Meclisin boş oturum salonu, sıralar ve kürsü, renkli",
+   "bolumler": [
+    {
+     "start": 51.0,
+     "end": 53.16,
+     "n": 4
+    },
+    {
+     "start": 53.16,
+     "end": 55.6,
+     "n": 4
+    },
+    {
+     "start": 55.6,
+     "end": 57.2,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/075_tbmm_salon_1922.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.291,
+     0,
+     0.709,
+     1
+    ],
+    "baslik": "Birinci TBMM oturum salonu, Ankara, 1922 (Frédéric Gadmer, Albert Kahn Müzesi, CC BY-SA 4.0)",
+    "kaynak": "Commons",
+    "lisans": "CC BY-SA 4.0",
+    "onay": {
+     "tekrar": "TEK1 30.11 ('bulamazsan evdekilerden kullan')",
+     "renkli": "TEK1 30.11 (Kahn renkli: '1 kullan')"
+    }
+   }
+  },
+  {
+   "say": "Bu listede Ankaraya karşı ayaklanan Çerkez Ethem, son Şeyhülislamlardan",
+   "caption": "Bu listede Ankara'ya karşı ayaklanan Çerkez Ethem, son Şeyhülislam'lardan",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Tüfekli Çerkez savaşçıları ve önde subaylar, grup fotoğrafı",
+   "bolumler": [
+    {
+     "start": 57.2,
+     "end": 59.6,
+     "n": 4
+    },
+    {
+     "start": 59.6,
+     "end": 61.7,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/133_ethem_mk1920.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.323,
+     0,
+     0.677,
+     1
+    ],
+    "baslik": "Çerkez Ethem, adamları ve Mustafa Kemal, Haziran 1920",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı",
+    "onay": {
+     "ataturk": "TEK1 30.11 ('Mustafa Kemalle olan fotoğrafını kullan')"
+    }
+   }
+  },
+  {
+   "say": "Mustafa Sabri ve ünlü yazar Refik Halit Karay vardı.",
+   "caption": "Mustafa Sabri ve ünlü yazar Refik Halit Karay vardı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Beyaz sarıklı, ak sakallı Mustafa Sabri Efendi portresi",
+   "bolumler": [
+    {
+     "start": 61.7,
+     "end": 64.48,
+     "n": 4
+    },
+    {
+     "start": 64.48,
+     "end": 66.2,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/133_sabri.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.084,
+     0,
+     0.916,
+     1
+    ],
+    "baslik": "Şeyhülislam Mustafa Sabri Efendi",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Ayrıca Vahdettinin adamları, Sevr Antlaşmasını imzalayanlar,",
+   "caption": "Ayrıca Vahdettin'in adamları, Sevr Antlaşması'nı imzalayanlar,",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "İmzadan sonra merdivenden inen heyet",
+   "bolumler": [
+    {
+     "start": 66.2,
+     "end": 71.0,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/133_sevr_merdiven.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.262,
+     0.05,
+     0.638,
+     0.95
+    ],
+    "baslik": "Sevr Antlaşması imza günü, Sèvres, 10 Ağustos 1920 (Agence Rol, BnF Gallica)",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "polisler ve gazeteciler de listede yer aldı. Türkiyede bulunanlar",
+   "caption": "polisler ve gazeteciler de listede yer aldı. Türkiye'de bulunanlar",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Aydede dergisinin kapak sayfası, Osmanlıca yazı ve çizim",
+   "bolumler": [
+    {
+     "start": 71.0,
+     "end": 72.9,
+     "n": 4
+    },
+    {
+     "start": 72.9,
+     "end": 75.5,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/133_aydede1922.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0.151,
+     0.03,
+     0.849,
+     0.97
+    ],
+    "baslik": "Refik Halitin çıkardığı Aydede dergisi, 1922",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "sınır dışı edildi. Yurtdışında olanlarınsa ülkeye dönmesine izin verilmedi.",
+   "caption": "sınır dışı edildi. Yurtdışında olanlarınsa ülkeye dönmesine izin verilmedi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kale kapısı önünde yürüyen insanlar",
+   "bolumler": [
+    {
+     "start": 75.5,
+     "end": 77.64,
+     "n": 4
+    },
+    {
+     "start": 77.64,
+     "end": 80.6,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/133_halep_kale.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.189,
+     0.06,
+     0.811,
+     0.88
+    ],
+    "baslik": "Halep Kalesi önü, 1930'lar (BnF Gallica)",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "1927de vatandaşlıkları da ellerinden alındı. Tam 14",
+   "caption": "1927'de vatandaşlıkları da ellerinden alındı. Tam 14",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Padişah tuğralı eski pasaport belgesi",
+   "bolumler": [
+    {
+     "start": 80.6,
+     "end": 83.8,
+     "n": 4
+    },
+    {
+     "start": 83.8,
+     "end": 85.2,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/067_pasaport.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0,
+     0.0,
+     1,
+     1.0
+    ],
+    "baslik": "Osmanlı pasaportu, 1914",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 30.11 ('bulamazsan evdekilerden kullan')"
+    }
+   }
+  },
+  {
+   "say": "yıl sonra 1938de af çıktı. Ancak dönüş serbest olsa da",
+   "caption": "yıl sonra 1938'de af çıktı. Ancak dönüş serbest olsa da",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Yukarıdan Ankara, bulvar ve bahçe",
+   "bolumler": [
+    {
+     "start": 85.2,
+     "end": 88.2,
+     "n": 4
+    },
+    {
+     "start": 88.2,
+     "end": 90.42,
+     "n": 4
+    },
+    {
+     "start": 90.42,
+     "end": 91.0,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/133_ankara1938.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.297,
+     0,
+     0.703,
+     1
+    ],
+    "baslik": "Ankara, Cumhuriyet Bulvarı, 1938 (DGPI)",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "bazı şartlar vardı. Emekli maaşı verilmeyecek ve 8 yıl boyunca devlet görevinde çalışamayacaklardı.",
+   "caption": "bazı şartlar vardı. Emekli maaşı verilmeyecek ve 8 yıl boyunca devlet görevinde çalışamayacaklardı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Bayraklı taş meclis binası ve önündeki yol",
+   "bolumler": [
+    {
+     "start": 91.0,
+     "end": 93.12,
+     "n": 4
+    },
+    {
+     "start": 93.12,
+     "end": 94.98,
+     "n": 4
+    },
+    {
+     "start": 94.98,
+     "end": 98.0,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/133_meclis2_1926.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.289,
+     0.05,
+     0.711,
+     1
+    ],
+    "baslik": "İkinci TBMM binası, Ankara, 1926 (Spaarnestad)",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 30.11 ('bulamazsan evdekilerden kullan')"
+    }
+   }
+  },
+  {
+   "say": "Refik Halit Karay aynı yıl Türkiyeye döndü. Ama bazıları bir daha",
+   "caption": "Refik Halit Karay aynı yıl Türkiye'ye döndü. Ama bazıları bir daha",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Koltukta oturan bıyıklı Refik Halit",
+   "bolumler": [
+    {
+     "start": 98.0,
+     "end": 99.78,
+     "n": 4
+    },
+    {
+     "start": 99.78,
+     "end": 101.64,
+     "n": 4
+    },
+    {
+     "start": 101.64,
+     "end": 103.0,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/133_refik1919.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.223,
+     0,
+     0.617,
+     1
+    ],
+    "baslik": "Refik Halit (Karay), Servet-i Fünun, 1919",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "hiç dönemedi. Sizce bu 150 kişi gerçekten bu cezayı hak etmiş miydi?",
+   "caption": "hiç dönemedi. Sizce bu 150 kişi gerçekten bu cezayı hak etmiş miydi?",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Tramvay ve ağaçlı cadde",
+   "bolumler": [
+    {
+     "start": 103.0,
+     "end": 105.36,
+     "n": 4
+    },
+    {
+     "start": 105.36,
+     "end": 107.22,
+     "n": 4
+    },
+    {
+     "start": 107.22,
+     "end": 108.6,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/133_beyrut1925.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.393,
+     0,
+     0.707,
+     0.9
+    ],
+    "baslik": "Beyrut, Basta Caddesi, 1925",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "caption": "Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Yüksek taş duvarlar arasında dar sokak",
+   "bolumler": [
+    {
+     "start": 108.6,
+     "end": 111.86,
+     "n": 4
+    },
+    {
+     "start": 111.86,
+     "end": 114.2,
+     "n": 4
+    },
+    {
+     "start": 114.2,
+     "end": 116.27,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/133_halep_sokak2.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.193,
+     0.04,
+     0.807,
+     0.92
+    ],
+    "baslik": "Halep, eski şehirde bir sokak, 1930'lar (BnF Gallica)",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  }
+ ]
+}
