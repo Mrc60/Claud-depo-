@@ -1,0 +1,790 @@
+{
+ "series": "Sıradan Değil",
+ "voice": "ana",
+ "takip_cagrisi": false,
+ "episode": 132,
+ "slug": "icki",
+ "title": "Birinci Meclisin içki yasağı (1920-1924)",
+ "youtube_title": "",
+ "youtube_description": "",
+ "sources": [
+  "TBMM 22 ve 790 sayılı kanunlar",
+  "Karahanoğulları 2007",
+  "Üçüncü 2012",
+  "Çelebi 2023",
+  "Onat 2020",
+  "Türkiye Klinikleri",
+  "CTAD 2019"
+ ],
+ "acilis": "İlk Meclis içkiyi\ntek oyla yasakladı",
+ "dis_ses": {
+  "file": "assets/ses/132_icki.mp3",
+  "kesimler": [
+   [
+    [
+     0,
+     5.6
+    ]
+   ],
+   [
+    [
+     5.6,
+     10.2
+    ]
+   ],
+   [
+    [
+     10.2,
+     14.75
+    ]
+   ],
+   [
+    [
+     14.75,
+     20.3
+    ]
+   ],
+   [
+    [
+     20.3,
+     25.9
+    ]
+   ],
+   [
+    [
+     25.9,
+     31.4
+    ]
+   ],
+   [
+    [
+     31.4,
+     37.5
+    ]
+   ],
+   [
+    [
+     37.5,
+     43.9
+    ]
+   ],
+   [
+    [
+     43.9,
+     52.1
+    ]
+   ],
+   [
+    [
+     52.1,
+     57.9
+    ]
+   ],
+   [
+    [
+     57.9,
+     64.0
+    ]
+   ],
+   [
+    [
+     64.0,
+     71.0
+    ]
+   ],
+   [
+    [
+     71.0,
+     78.0
+    ]
+   ],
+   [
+    [
+     78.0,
+     83.0
+    ]
+   ],
+   [
+    [
+     83.0,
+     88.6
+    ]
+   ],
+   [
+    [
+     88.6,
+     94.5
+    ]
+   ],
+   [
+    [
+     94.5,
+     101.96
+    ]
+   ]
+  ]
+ },
+ "surum": 1,
+ "segments": [
+  {
+   "say": "Ankaradaki ilk Meclis, Kurtuluş Savaşının tam ortasında içkiyi tamamen yasakladı.",
+   "caption": "Ankara'daki ilk Meclis, Kurtuluş Savaşı'nın tam ortasında içkiyi tamamen yasakladı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Tek katlı meclis binası, önünde toprak yol ve iki kişi",
+   "bolumler": [
+    {
+     "start": 0,
+     "end": 2.4,
+     "n": 4
+    },
+    {
+     "start": 2.4,
+     "end": 4.58,
+     "n": 4
+    },
+    {
+     "start": 4.58,
+     "end": 5.6,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/132_meclis_angora.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.436,
+     0.07,
+     0.804,
+     0.97
+    ],
+    "baslik": "Birinci TBMM binası, Ankara (Bain News Service, LOC)",
+    "kaynak": "LOC",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 29.11 (1-2 eski görsel kullanılabilir dedi)"
+    }
+   }
+  },
+  {
+   "say": "Üstelik bu kanun tek bir oyla kabul edildi. Peki nasıl?",
+   "caption": "Üstelik bu kanun tek bir oyla kabul edildi. Peki nasıl?",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Polislerin önünde fıçıdaki içki kanalizasyona dökülüyor",
+   "bolumler": [
+    {
+     "start": 5.6,
+     "end": 7.62,
+     "n": 4
+    },
+    {
+     "start": 7.62,
+     "end": 9.36,
+     "n": 4
+    },
+    {
+     "start": 9.36,
+     "end": 10.2,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/132_imha_ny.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.149,
+     0.05,
+     0.551,
+     0.95
+    ],
+    "baslik": "İçki yasağında el konan içki dökülüyor, New York, ABD",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Kanunu Trabzon Milletvekili Ali Şükrü Bey teklif etti.",
+   "caption": "Kanunu Trabzon Milletvekili Ali Şükrü Bey teklif etti.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kalpaklı, bıyıklı Ali Şükrü Bey portresi",
+   "bolumler": [
+    {
+     "start": 10.2,
+     "end": 13.18,
+     "n": 4
+    },
+    {
+     "start": 13.18,
+     "end": 14.75,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/132_ali_sukru.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.153,
+     0,
+     0.847,
+     1
+    ],
+    "baslik": "Trabzon Milletvekili Ali Şükrü Bey",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Maliye Vekili Ferit Bey ise karşı çıktı. Çünkü içkiden alınan vergi kaybolacaktı.",
+   "caption": "Maliye Vekili Ferit Bey ise karşı çıktı. Çünkü içkiden alınan vergi kaybolacaktı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Takım elbiseli Ferit Bey portresi",
+   "bolumler": [
+    {
+     "start": 14.75,
+     "end": 16.36,
+     "n": 4
+    },
+    {
+     "start": 16.36,
+     "end": 18.3,
+     "n": 4
+    },
+    {
+     "start": 18.3,
+     "end": 20.3,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/132_ferit_bey.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.156,
+     0.02,
+     0.844,
+     0.9
+    ],
+    "baslik": "Ahmet Ferit (Tek) Bey (Agence Meurisse, Gallica)",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Üstelik bütün ülkede bu yasağı uygulayacak sadece 2200 polis vardı.",
+   "caption": "Üstelik bütün ülkede bu yasağı uygulayacak sadece 2200 polis vardı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Üniformalı, fesli polis ve yanında şapkalı bir adam",
+   "bolumler": [
+    {
+     "start": 20.3,
+     "end": 21.78,
+     "n": 4
+    },
+    {
+     "start": 21.78,
+     "end": 24.52,
+     "n": 4
+    },
+    {
+     "start": 24.52,
+     "end": 25.9,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/132_polis.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.382,
+     0.13,
+     0.59,
+     0.42
+    ],
+    "baslik": "İstanbulda bir polis, 1923 (Frank G. Carpenter, LOC)",
+    "kaynak": "LOC",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "14 Eylül 1920de oylama yapıldı. 71 kabul, 71 ret.",
+   "caption": "14 Eylül 1920'de oylama yapıldı. 71 kabul, 71 ret.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Sandık başında toplanmış fesli ve üniformalı kişiler",
+   "bolumler": [
+    {
+     "start": 25.9,
+     "end": 28.36,
+     "n": 4
+    },
+    {
+     "start": 28.36,
+     "end": 31.4,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/132_secim1924.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.375,
+     0.23,
+     0.625,
+     0.77
+    ],
+    "baslik": "Seçim günü, Kuruçeşme, İstanbul, 1924",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Oturumu yöneten Vehbi Efendi kanunun lehine oy verdi ve kanun kabul edildi.",
+   "caption": "Oturumu yöneten Vehbi Efendi kanunun lehine oy verdi ve kanun kabul edildi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Mecliste kürsü önünde oturan kalabalık milletvekilleri",
+   "bolumler": [
+    {
+     "start": 31.4,
+     "end": 33.82,
+     "n": 4
+    },
+    {
+     "start": 33.82,
+     "end": 35.46,
+     "n": 4
+    },
+    {
+     "start": 35.46,
+     "end": 37.5,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/123_meclis_1921.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.338,
+     0,
+     0.762,
+     1
+    ],
+    "baslik": "Birinci Mecliste oturum, 1921",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 29.11 (1-2 eski görsel kullanılabilir dedi)"
+    }
+   }
+  },
+  {
+   "say": "Artık içki yapmak, satmak ve içmek yasaktı. Sarhoş görülen kişiye para cezası,",
+   "caption": "Artık içki yapmak, satmak ve içmek yasaktı. Sarhoş görülen kişiye para cezası,",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Elinde içki şişesi tutan figür, karikatür",
+   "bolumler": [
+    {
+     "start": 37.5,
+     "end": 39.68,
+     "n": 4
+    },
+    {
+     "start": 39.68,
+     "end": 42.14,
+     "n": 4
+    },
+    {
+     "start": 42.14,
+     "end": 43.9,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/132_karikatur.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0.001,
+     0,
+     0.999,
+     0.45
+    ],
+    "baslik": "Men-i Müskirat Kanunu karikatürü, Resimli Gazete, 13 Ekim 1923",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "hapis ya da 80 değnek cezası verilebiliyordu. Değnek cezası sadece kâğıtta kalmadı, gerçekten uygulandı.",
+   "caption": "hapis ya da 80 değnek cezası verilebiliyordu. Değnek cezası sadece kâğıtta kalmadı, gerçekten uygulandı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Adamlar balyozla içki şişelerini kırıyor",
+   "bolumler": [
+    {
+     "start": 43.9,
+     "end": 45.52,
+     "n": 4
+    },
+    {
+     "start": 45.52,
+     "end": 48.1,
+     "n": 4
+    },
+    {
+     "start": 48.1,
+     "end": 50.82,
+     "n": 4
+    },
+    {
+     "start": 50.82,
+     "end": 52.1,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/132_imha_abd.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.268,
+     0.05,
+     0.632,
+     0.95
+    ],
+    "baslik": "El konan içkinin imhası, Washington, ABD, 1923 (LOC)",
+    "kaynak": "LOC",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Peki yasak işe yaradı mı? Evlerde gizlice rakı yapıldı, imbikler toplandı.",
+   "caption": "Peki yasak işe yaradı mı? Evlerde gizlice rakı yapıldı, imbikler toplandı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kahvehane önünde oturan fesli ve sarıklı adamlar",
+   "bolumler": [
+    {
+     "start": 52.1,
+     "end": 53.86,
+     "n": 4
+    },
+    {
+     "start": 53.86,
+     "end": 56.1,
+     "n": 4
+    },
+    {
+     "start": 56.1,
+     "end": 57.9,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/132_cafe_turc.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.242,
+     0.03,
+     0.558,
+     0.9
+    ],
+    "baslik": "İstanbulda bir kahvehane (eski kartpostal)",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı",
+    "onay": {
+     "renkli": "TEK1 29.11 'Verdim' (renkli görsel izni; hafif renkli kartpostal teslimde ayrıca soruldu)"
+    }
+   }
+  },
+  {
+   "say": "İstanbulda yasak ancak 1923te, şehir işgalden kurtulunca başladı.",
+   "caption": "İstanbul'da yasak ancak 1923'te, şehir işgalden kurtulunca başladı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Tüfekli askerlerin kalabalık yürüyüşü",
+   "bolumler": [
+    {
+     "start": 57.9,
+     "end": 61.64,
+     "n": 4
+    },
+    {
+     "start": 61.64,
+     "end": 64.0,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/132_ordu_kadikoy.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.265,
+     0,
+     0.635,
+     0.92
+    ],
+    "baslik": "Milli Ordu Kadıköyde, 6 Ekim 1923",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "İstanbuldaki ilk ceza, konyak taşırken yakalanan bir meyhaneci çırağına verildi. 200 lira.",
+   "caption": "İstanbul'daki ilk ceza, konyak taşırken yakalanan bir meyhaneci çırağına verildi. 200 lira.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Arnavut kaldırımlı, cumbalı evlerin olduğu sokakta yürüyen insanlar",
+   "bolumler": [
+    {
+     "start": 64.0,
+     "end": 66.2,
+     "n": 4
+    },
+    {
+     "start": 66.2,
+     "end": 68.1,
+     "n": 4
+    },
+    {
+     "start": 68.1,
+     "end": 70.86,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/132_galata.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.166,
+     0.02,
+     0.834,
+     0.97
+    ],
+    "baslik": "Galatada bir sokak, 1920'ler",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "1924te Meclis yasağı kaldırdı. İçki ruhsatla ve yüksek vergiyle serbest bırakıldı.",
+   "caption": "1924'te Meclis yasağı kaldırdı. İçki ruhsatla ve yüksek vergiyle serbest bırakıldı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Bayraklı meclis binası ve önündeki meydan, renkli",
+   "bolumler": [
+    {
+     "start": 71.0,
+     "end": 74.1,
+     "n": 4
+    },
+    {
+     "start": 74.1,
+     "end": 75.86,
+     "n": 4
+    },
+    {
+     "start": 75.86,
+     "end": 77.94,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/132_kahn_meclis1.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.312,
+     0.05,
+     0.688,
+     0.95
+    ],
+    "baslik": "Birinci TBMM binası, Ankara, 1922 (Frédéric Gadmer, Albert Kahn Müzesi, CC BY-SA 4.0)",
+    "kaynak": "Commons",
+    "lisans": "CC BY-SA 4.0",
+    "onay": {
+     "renkli": "TEK1 29.11 (Albert Kahn renkli fotoğraflara izin verdi)"
+    }
+   }
+  },
+  {
+   "say": "1926da ise içkinin üretimi ve satışı devletin tekeline geçti.",
+   "caption": "1926'da ise içkinin üretimi ve satışı devletin tekeline geçti.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Taş surlar ve kale yamacı, renkli",
+   "bolumler": [
+    {
+     "start": 78.0,
+     "end": 80.64,
+     "n": 4
+    },
+    {
+     "start": 80.64,
+     "end": 82.2,
+     "n": 4
+    },
+    {
+     "start": 82.2,
+     "end": 83.0,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/132_kahn_kale.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.114,
+     0.05,
+     0.486,
+     0.94
+    ],
+    "baslik": "Ankara Kalesi, 1922 (Frédéric Gadmer, Albert Kahn Müzesi, CC BY-SA 4.0)",
+    "kaynak": "Commons",
+    "lisans": "CC BY-SA 4.0",
+    "onay": {
+     "renkli": "TEK1 29.11 (Albert Kahn renkli fotoğraflara izin verdi)"
+    }
+   }
+  },
+  {
+   "say": "Yani yasaklanan içki birkaç yıl içinde devletin gelir kaynağına dönüştü.",
+   "caption": "Yani yasaklanan içki birkaç yıl içinde devletin gelir kaynağına dönüştü.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Meclis bahçe kapısı ve bekçi kulübeleri, renkli",
+   "bolumler": [
+    {
+     "start": 83.0,
+     "end": 85.52,
+     "n": 4
+    },
+    {
+     "start": 85.52,
+     "end": 87.1,
+     "n": 4
+    },
+    {
+     "start": 87.1,
+     "end": 88.6,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/132_kahn_giris.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.262,
+     0.05,
+     0.638,
+     0.95
+    ],
+    "baslik": "Birinci TBMM girişi, Ankara, 1922 (Frédéric Gadmer, Albert Kahn Müzesi, CC BY-SA 4.0)",
+    "kaynak": "Commons",
+    "lisans": "CC BY-SA 4.0",
+    "onay": {
+     "renkli": "TEK1 29.11 (Albert Kahn renkli fotoğraflara izin verdi)"
+    }
+   }
+  },
+  {
+   "say": "Sizce Meclisin yasağı kaldırıp içkiyi devlet tekeline alması doğru bir karar mıydı?",
+   "caption": "Sizce Meclis'in yasağı kaldırıp içkiyi devlet tekeline alması doğru bir karar mıydı?",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Taş duvarlı meclis binası ve önündeki yol, renkli",
+   "bolumler": [
+    {
+     "start": 88.6,
+     "end": 90.88,
+     "n": 4
+    },
+    {
+     "start": 90.88,
+     "end": 92.26,
+     "n": 4
+    },
+    {
+     "start": 92.26,
+     "end": 94.5,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/132_kahn_bina.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.212,
+     0.05,
+     0.588,
+     0.95
+    ],
+    "baslik": "Birinci TBMM binası, yan cephe, Ankara, 1922 (Frédéric Gadmer, Albert Kahn Müzesi, CC BY-SA 4.0)",
+    "kaynak": "Commons",
+    "lisans": "CC BY-SA 4.0",
+    "onay": {
+     "renkli": "TEK1 29.11 (Albert Kahn renkli fotoğraflara izin verdi)"
+    }
+   }
+  },
+  {
+   "say": "Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "caption": "Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Meclis binası ve bahçe parmaklığı, renkli",
+   "bolumler": [
+    {
+     "start": 94.5,
+     "end": 97.6,
+     "n": 4
+    },
+    {
+     "start": 97.6,
+     "end": 100.02,
+     "n": 4
+    },
+    {
+     "start": 100.02,
+     "end": 101.96,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/132_kahn_meclis2.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.312,
+     0.05,
+     0.688,
+     0.95
+    ],
+    "baslik": "Birinci TBMM binası, Ankara, 1922 (Frédéric Gadmer, Albert Kahn Müzesi, CC BY-SA 4.0)",
+    "kaynak": "Commons",
+    "lisans": "CC BY-SA 4.0",
+    "onay": {
+     "renkli": "TEK1 29.11 (Albert Kahn renkli fotoğraflara izin verdi)"
+    }
+   }
+  }
+ ]
+}
