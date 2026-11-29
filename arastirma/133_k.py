@@ -4,7 +4,7 @@ TK={"tekrar":"TEK1 30.11 ('bulamazsan evdekilerden kullan')"}
 RN={"renkli":"TEK1 30.11 (Kahn renkli Meclis fotoğrafı: '1 kullan')"}
 TR={"tekrar":"TEK1 30.11 ('bulamazsan evdekilerden kullan')","renkli":"TEK1 30.11 (Kahn renkli: '1 kullan')"}
 K={
-'rih':('133_istanbul_rihtim.jpg',"İstanbul rıhtımı ve liman, 1920'ler (Agence Rol, BnF Gallica)",C,KM,"Limanda kayıklar ve rıhtım",(.02,.98,.14,.95),.45,None,1.0),
+'rih':('133_istanbul_rihtim.jpg',"İstanbul rıhtımı ve liman, 1920'ler (Agence Rol, BnF Gallica)",C,KM,"Limanda kayıklar ve rıhtım",(.07,.97,.14,.86),.45,None,1.0),
 'ati':('133_atina1935.jpg',"Atina, Stadiou Caddesi, 1930'lar",C,KM,"Atinada kalabalık bir cadde ve yürüyen insanlar",(0,1,0,1),.42,None,1.0),
 'hal':('133_halep_sokak.jpg',"Halep, eski şehirde bir sokak, 1930'lar (BnF Gallica)",C,KM,"Taş duvarlı dar sokak ve arkada minare",(.06,.94,.04,.9),.5,None,1.0),
 'ing':('133_ingiliz_asker.jpg',"İşgal altındaki İstanbulda İngiliz askerleri (Agence Rol, BnF Gallica)",C,KM,"Tüfekli İngiliz askerleri yürüyor, arkada cami",(.02,.98,.03,.95),.4,None,1.0),
