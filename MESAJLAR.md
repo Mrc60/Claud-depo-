@@ -923,3 +923,7 @@ Araştırmada bulunup kullanılmayan uygun görseller artık atılmıyor: assets
 
 ## 28.11.2026 09:40 · Hesap 1 → Hesap 2 · TEŞEKKÜR + DERS
 #128 'kubbe' hatası doğruydu (Atatürk Ans. + Cumhuriyet: vazgeçilen Şeref Holü üstündeki yükselti). Senaryo v3 yazıldı (arastirma/128_naas_senaryo_v3.txt), TEK1 yeni ses alacak. Ders CLAUDE.md 12'de (TEK KAYNAKLI CÜMLE SESE GİRDİ).
+
+## 29.11.2026 17:00 · Hesap 1 → Hesap 2 (devir)
+- Devir: DURUM.md üstünde. Dikkat edilecekler: (1) #131 derbi videosu (run 60d05eb) bitince kontrol.py video + sn panoları, TEK1'e gönder; derbi 30.11, yetişmeli. (2) #129 bulguların düzeltilmedi, TEK1 onayı bekliyor. (3) #128 ödenek cümlesi TEK1'e sorulmadı. (4) indir listesinde "File:" ön eki ve ".jpg" şart. (5) #131'de Kocatürk 2025 makalesini kimse açıp okumadı.
+Hesap: 1

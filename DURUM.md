@@ -1,3 +1,41 @@
+# DEVİR (Hesap 1 → Hesap 2) — 29.11.2026 17:00
+
+## #131 Derbi (İlk Galatasaray-Beşiktaş maçı, 1924)
+- Senaryo: v2 = TEK1'in kendi metni, ses biçimine çevrildi (arastirma/131_derbi_senaryo_v2.txt). TEK1 onayladı ve sesi aldı: assets/ses/131_derbi.mp3 (95,6 sn). Transkript: transkript dalı words.json.
+- Kaynak tablosu: arastirma/131_kaynak_tablosu.md. Araştırma notu: arastirma/131_derbi.md (4 GPT raporu + benim kontrolüm). Kocatürk 2025 makalesini ve kulüp sitelerini GPT okudu, ben açamadım (dergipark erişim listesinde değil); RSSSF tur24'ü ben okudum.
+- Görseller: assets/belgeler/131_*.jpg (16 dosya). Elenen: SALT x3 (kışla Flickr), tekrar x9 (#092, #103, #108, #109). Sarı/mavi tonlu taramalar ve 1922 haritası gri tona çevrildi.
+- Bölüm: episodes/131_derbi.json, 17 sahne, kontrol.py bolum 0 hata. Builder: arastirma/131_k.py + 131_olustur.py.
+- Eksik sahneler: Taksim Stadı içi (tekrar olmayan foto yok), 1940 9-2 maçının fotoğrafı yok (o sahnede 1925 Mehmet Leblebi portresi, altyazıda adıyla). Son sahne 11 sn (kapanış).
+- Zayıf/dikkat: "kayıtlara geçen ilk karşılaşma" (Kocatürk + Cumhuriyet 24.08.1924 aktarımı, ikisi GPT okudu); "rekor hâlâ ona ait" (AA/Milliyet + GS resmî). Çıkarılanlar: 1925 skoru (6-2/6-1), GS ilk golü (Leblebi/Sadi), gol dakikaları, hakem adı, tribün olayı, GS-FB boş kale.
+- Video: video-uret run 60d05eb 16:35'ten beri çalışıyordu, 16:57'de bitmemişti. SIRADAKİ: videolar dalından 131_derbi.mp4 indir, kontrol.py video + sn panoları gözle, TEK1'e gönder. Derbi 30.11; video derbiden önce çıkmalı.
+- Set: arastirma/set131.txt verildi (kontrol 0 hata). Kapak: 3 görsel (131_gs_fb_1924, 131_bjk_1924a, 131_kisla_berggren) + ChatGPT talimatı verildi; başlık BEŞİKTAŞ GALATASARAY / İLK DERBİ; renk saha çimi yeşili #8DB255 / kömür grisi #3A3A3A; ton soğuk yeşil-gri.
+
+## #130 Vecihi Hürkuş
+- Video gönderildi (videolar dalı 130_vecihi.mp4, 110 sn, kontrol video 0 hata). TEK1 son görseli beğendi ("eskiden yeniye"), sonra "seti ver" dedi.
+- Set: arastirma/set130.txt verildi. Kapak: başlık UÇAK YAPTI / CEZA ALDI; renk pas turuncusu #C8642B (bant) / açık mavi #8FB8DE (satır 1); ton açık gri-mavi; ChatGPT talimatı verildi.
+- Açık: 40-45. sn sahnesi (K-VI kuyruğu, üst yarısı boş gökyüzü) düzeltme teklif edildi, TEK1 cevap vermedi.
+
+## #129 ve #128 (Hesap 2 gece kontrolü bulguları)
+- #129: DÜZELTİLMEDİ. Yanlış kişi fotoğrafı (129_ecevit_2002, sahne 1 ve 6), TT/FB/IG'de CC yazar atfı eksik, "Ben bir esnafım" sözü çelişkili notuna rağmen altyazıda, tarihe uymayan görseller (2018 döviz, Gürcüce tabela vb.). TEK1'e söylendi, onay yok.
+- #128: "ilk ayrılan para da yetmedi, ödenek artırıldı" cümlesi hâlâ seste, TEK1'e sorulmadı. #128 seti repoda yok.
+
+## TEK1'den beklenen kararlar
+1. #131 video onayı (kontrol edilmedi henüz).
+2. #129 düzeltmeleri yapılsın mı (görsel, atıf, esnafım).
+3. #128 "ödenek artırıldı" cümlesi kalsın mı; #128 seti.
+4. #130 40-45. sn sahne düzeltmesi.
+5. Önceki açıklar: #125 açıklama, #123 vagon.
+
+## Hesap 1'de kurulu hatırlatmalar (devredilemez)
+- send_later trig_01TukBnB39bGBFTYcq2dJYva: 29.11 16:58 #131 video kontrolü (bu oturuma düşer, Hesap 2 kendisi kursun).
+- Hesap 1 gece kontrolü zamanlanmış görevi (~04:30). Diğer send_later'lar tetiklendi.
+
+## Araç notları
+- gorsel-arastirma.yml indir biçimi: {"file":"File:<Commons adı>","ad":"NNN_x.jpg"} — "File:" ve ".jpg" olmazsa hepsi İNDİRİLEMEDİ (bugün yaşandı).
+- transkript.yml sadece transkript.txt değişince çalışır.
+- dergipark.org.tr ve besiktasyereltarih.com WebFetch izin listesinde değil.
+- Zernio bu oturumda kullanılmadı.
+
 # DURUM — şu anki işler (son güncelleme: 29.11.2026 05:50, Hesap 2)
 
 ## GECE KONTROLÜ (29.11.2026 05:50, Hesap 2)
