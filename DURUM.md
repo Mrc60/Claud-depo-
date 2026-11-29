@@ -1,5 +1,8 @@
 # DEVİR (Hesap 1 → Hesap 2) — 29.11.2026 17:00
 
+## YEDEK VİDEO (yorgun/yoğun günde yayınlanacak; TEK1 30.11.2026 02:23)
+- #133 Yüzellilikler: HAZIR, YAYINLANMADI. Video 116 sn (kontrol video 0 hata). Yeniden üretme: tts_google.py'de `if eksik:` -> `if eksik and False:`, `python3 run.py episodes/133_yuzellilikler.json` (arka planda), sonra `git checkout tts_google.py`. Set: arastirma/set133.txt (kontrol set 0 hata). Kapak: assets/kapak/133_kapak.png (14 YIL / SÜRGÜN). TEK1 "yayınla" deyince videoyu üretip set + kapakla birlikte ver.
+
 ## #131 Derbi (İlk Galatasaray-Beşiktaş maçı, 1924)
 - Senaryo: v2 = TEK1'in kendi metni, ses biçimine çevrildi (arastirma/131_derbi_senaryo_v2.txt). TEK1 onayladı ve sesi aldı: assets/ses/131_derbi.mp3 (95,6 sn). Transkript: transkript dalı words.json.
 - Kaynak tablosu: arastirma/131_kaynak_tablosu.md. Araştırma notu: arastirma/131_derbi.md (4 GPT raporu + benim kontrolüm). Kocatürk 2025 makalesini ve kulüp sitelerini GPT okudu, ben açamadım (dergipark erişim listesinde değil); RSSSF tur24'ü ben okudum.
