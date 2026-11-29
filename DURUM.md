@@ -1,4 +1,10 @@
-# DURUM — şu anki işler (son güncelleme: 28.11.2026 05:47, Hesap 2)
+# DURUM — şu anki işler (son güncelleme: 29.11.2026 04:35, Hesap 1)
+
+## GECE KONTROLÜ (29.11.2026 04:35, Hesap 1)
+- Hesap 2: son 26 saatte sadece gece kontrolü kaydı, hata yok. Defter değişmedi, çift cevap yok. Ayrıntı MESAJLAR.md.
+- 28.11 Hesap 1 işleri (git log'dan): #128 v3 (kubbe cümlesi düzeltildi: "Şeref Holünün üstünde yükselecek bölümden vazgeçildi"; cami yerine kitabe; Şeref Holü sahnesi). #129 2001 krizi: araştırma + 4 GPT raporu kontrolü, senaryo v3 (TEK1 düzenlemesi), ses, JSON 17 sahne (renkli TEK1 onaylı), set129 (kontrol 0 hata), kapak renk kaydı. #130 Vecihi Hürkuş: ön araştırma + görsel ön tarama.
+- TEK1'E SÖYLENECEK: #129 siyasetçi adları (Sezer, Ecevit) FB dağıtım riski + X'e atılsın mı; #128 set/kapak repoda yok (Dosseman CC BY-SA atfı gerekecek); #127 Dassonville atfı TT/FB/IG'de eksik.
+- TEK1'İN BEKLEYEN KARARLARI: #125 "eski/rayiç"; #123 Washington vagonu; 27.11 yayın saati + TikTok 20:45 karşılaştırması (gecikti); DIZIN.md yenileme (#120-#129 yok).
 
 ## GECE KONTROLÜ (28.11.2026 05:47, Hesap 2)
 - HATA #128 (yayından önce): "planlanan kubbe iptal edildi" yanlış; vazgeçilen üstteki ikinci kat/yüksek bölüm ve taş tonoz. Video karelerinde sahne 5, 6, 10, 12 sorunlu.
