@@ -1,0 +1,732 @@
+{
+ "series": "Sıradan Değil",
+ "voice": "ana",
+ "takip_cagrisi": false,
+ "episode": 131,
+ "slug": "derbi",
+ "title": "İlk Galatasaray-Beşiktaş maçı (1924)",
+ "youtube_title": "",
+ "youtube_description": "",
+ "sources": [
+  "RSSSF",
+  "Kocatürk 2025",
+  "Afyoncu 2024"
+ ],
+ "acilis": "İlk derbi\nbir finaldi",
+ "dis_ses": {
+  "file": "assets/ses/131_derbi.mp3",
+  "kesimler": [
+   [
+    [
+     0,
+     5.18
+    ]
+   ],
+   [
+    [
+     5.18,
+     10.64
+    ]
+   ],
+   [
+    [
+     10.64,
+     15.82
+    ]
+   ],
+   [
+    [
+     15.82,
+     20.38
+    ]
+   ],
+   [
+    [
+     20.38,
+     26.04
+    ]
+   ],
+   [
+    [
+     26.04,
+     30.84
+    ]
+   ],
+   [
+    [
+     30.84,
+     36.36
+    ]
+   ],
+   [
+    [
+     36.36,
+     41.06
+    ]
+   ],
+   [
+    [
+     41.06,
+     46.8
+    ]
+   ],
+   [
+    [
+     46.8,
+     52.06
+    ]
+   ],
+   [
+    [
+     52.06,
+     58.1
+    ]
+   ],
+   [
+    [
+     58.1,
+     62.7
+    ]
+   ],
+   [
+    [
+     62.7,
+     67.24
+    ]
+   ],
+   [
+    [
+     67.24,
+     73.72
+    ]
+   ],
+   [
+    [
+     73.72,
+     78.46
+    ]
+   ],
+   [
+    [
+     78.46,
+     84.14
+    ]
+   ],
+   [
+    [
+     84.14,
+     95.56
+    ]
+   ]
+  ]
+ },
+ "surum": 1,
+ "segments": [
+  {
+   "say": "Galatasarayla Beşiktaşın ilk karşılaşması sıradan bir maç değildi.",
+   "caption": "Galatasaray'la Beşiktaş'ın ilk karşılaşması sıradan bir maç değildi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Siyah-beyaz çizgili formalı Beşiktaş futbolcuları",
+   "bolumler": [
+    {
+     "start": 0,
+     "end": 2.98,
+     "n": 4
+    },
+    {
+     "start": 2.98,
+     "end": 5.18,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/131_bjk_1924a.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.333,
+     0,
+     0.667,
+     1
+    ],
+    "baslik": "Beşiktaş, 1923-24 şampiyon kadrosu",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Bir şampiyonluk finaliydi. Üstelik bir kışlanın avlusunda oynandı.",
+   "caption": "Bir şampiyonluk finaliydi. Üstelik bir kışlanın avlusunda oynandı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kışla binası önünde toplu fotoğraf veren futbolcular",
+   "bolumler": [
+    {
+     "start": 5.18,
+     "end": 7.8,
+     "n": 4
+    },
+    {
+     "start": 7.8,
+     "end": 10.64,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/131_gs_fb_1924.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.284,
+     0,
+     0.616,
+     1
+    ],
+    "baslik": "Galatasaray ve Fenerbahçe futbolcuları, 1924-25",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "1924 yazında İstanbul şampiyonunu belirlemek için 18 takımlı",
+   "caption": "1924 yazında İstanbul şampiyonunu belirlemek için 18 takımlı",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Eski haritada Taksim Kışlası ve çevresi",
+   "bolumler": [
+    {
+     "start": 10.64,
+     "end": 13.66,
+     "n": 4
+    },
+    {
+     "start": 13.66,
+     "end": 15.82,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/131_taksim_harita1922.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0.047,
+     0,
+     0.653,
+     1
+    ],
+    "baslik": "Taksim haritası, 1922 (Taxim Kichlasi = Taksim Kışlası)",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "bir turnuva düzenlendi. Kazanan, Ankarada düzenlenecek ilk",
+   "caption": "bir turnuva düzenlendi. Kazanan, Ankara'da düzenlenecek ilk",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Futbolcular ve seyirciler toplu hâlde",
+   "bolumler": [
+    {
+     "start": 15.82,
+     "end": 18.68,
+     "n": 4
+    },
+    {
+     "start": 18.68,
+     "end": 20.38,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/131_bjk_1920s5.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.355,
+     0,
+     0.645,
+     1
+    ],
+    "baslik": "Beşiktaş futbolcuları, 1920'ler",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Türkiye şampiyonasına katılacaktı. Finale ise Galatasarayla Beşiktaş kaldı.",
+   "caption": "Türkiye şampiyonasına katılacaktı. Finale ise Galatasaray'la Beşiktaş kaldı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Galatasaray futbolcuları toplu fotoğraf",
+   "bolumler": [
+    {
+     "start": 20.38,
+     "end": 23.26,
+     "n": 4
+    },
+    {
+     "start": 23.26,
+     "end": 26.04,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/131_gs_1925.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.34,
+     0,
+     0.66,
+     1
+    ],
+    "baslik": "Galatasaray, 1925-26 (Cevat Çobanlı)",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Ve bu, iki takımın kayıtlara geçen ilk karşılaşmasıydı.",
+   "caption": "Ve bu, iki takımın kayıtlara geçen ilk karşılaşmasıydı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Çizgili formalı futbolcular, öndeki top",
+   "bolumler": [
+    {
+     "start": 26.04,
+     "end": 27.82,
+     "n": 4
+    },
+    {
+     "start": 27.82,
+     "end": 30.84,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/131_bjk_1924c.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.33,
+     0,
+     0.67,
+     1
+    ],
+    "baslik": "Beşiktaş kadrosu, 1924",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Maç Taksim Stadında oynandı. Ancak burası sıradan bir stat değildi.",
+   "caption": "Maç Taksim Stadı'nda oynandı. Ancak burası sıradan bir stat değildi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kubbeli, büyük kışla binasının cephesi",
+   "bolumler": [
+    {
+     "start": 30.84,
+     "end": 33.2,
+     "n": 4
+    },
+    {
+     "start": 33.2,
+     "end": 35.08,
+     "n": 4
+    },
+    {
+     "start": 35.08,
+     "end": 36.36,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/131_kisla_berggren.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.275,
+     0,
+     0.725,
+     1
+    ],
+    "baslik": "Taksim Topçu Kışlası (G. Berggren)",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Taksim Topçu Kışlasının avlusu futbol sahasına dönüştürülmüştü.",
+   "caption": "Taksim Topçu Kışlası'nın avlusu futbol sahasına dönüştürülmüştü.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kışla binasının giriş kapısı",
+   "bolumler": [
+    {
+     "start": 36.36,
+     "end": 38.62,
+     "n": 4
+    },
+    {
+     "start": 38.62,
+     "end": 41.06,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/131_kisla2.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.268,
+     0,
+     0.732,
+     1
+    ],
+    "baslik": "Taksim Topçu Kışlası (Abdullah Frères)",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "İlk gol Beşiktaştan geldi. Refik Osman Top, penaltıyı gole çevirdi.",
+   "caption": "İlk gol Beşiktaş'tan geldi. Refik Osman Top, penaltıyı gole çevirdi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Siyah-beyaz çizgili formalı futbolcu portresi",
+   "bolumler": [
+    {
+     "start": 41.06,
+     "end": 43.46,
+     "n": 4
+    },
+    {
+     "start": 43.46,
+     "end": 45.3,
+     "n": 4
+    },
+    {
+     "start": 45.3,
+     "end": 46.78,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/131_refik_osman.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.124,
+     0,
+     0.876,
+     1
+    ],
+    "baslik": "Refik Osman Top",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "İkinci yarının hemen başında Edip farkı ikiye çıkardı. Beşiktaş,",
+   "caption": "İkinci yarının hemen başında Edip farkı ikiye çıkardı. Beşiktaş,",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Sıraya dizilmiş çizgili formalı futbolcular",
+   "bolumler": [
+    {
+     "start": 46.8,
+     "end": 48.62,
+     "n": 4
+    },
+    {
+     "start": 48.62,
+     "end": 52.06,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/131_bjk_1924b.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.346,
+     0,
+     0.654,
+     1
+    ],
+    "baslik": "Beşiktaş kadrosu, 1924",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "finali 2-0 kazandı ve İstanbul Ligindeki ilk şampiyonluğunu bu maçla aldı.",
+   "caption": "finali 2-0 kazandı ve İstanbul Ligi'ndeki ilk şampiyonluğunu bu maçla aldı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kupa ve flamalarla poz veren takım",
+   "bolumler": [
+    {
+     "start": 52.06,
+     "end": 53.7,
+     "n": 4
+    },
+    {
+     "start": 53.7,
+     "end": 55.68,
+     "n": 4
+    },
+    {
+     "start": 55.68,
+     "end": 58.1,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/131_bjk_kupa.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.136,
+     0,
+     0.864,
+     1
+    ],
+    "baslik": "Beşiktaş, 1920'ler",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Peki, rekabet hep böyle mi sürdü? Hayır.",
+   "caption": "Peki, rekabet hep böyle mi sürdü? Hayır.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kışla önündeki sahada sıra hâlinde futbolcular",
+   "bolumler": [
+    {
+     "start": 58.1,
+     "end": 59.96,
+     "n": 4
+    },
+    {
+     "start": 59.96,
+     "end": 62.24,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/131_bjk_1920s.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.319,
+     0,
+     0.881,
+     1
+    ],
+    "baslik": "Beşiktaş, Taksim Stadı, 1920'ler",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "1940ta Galatasaray, Beşiktaşı 9-2 ile mağlup etti.",
+   "caption": "1940'ta Galatasaray, Beşiktaş'ı 9-2 ile mağlup etti.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Çizgili formalı genç futbolcu portresi",
+   "bolumler": [
+    {
+     "start": 62.7,
+     "end": 65.4,
+     "n": 4
+    },
+    {
+     "start": 65.4,
+     "end": 67.24,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/131_leblebi_mehmed.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.08,
+     0,
+     0.92,
+     1
+    ],
+    "baslik": "Galatasaraylı Mehmet Leblebi (Gol Spor, 1925)",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Gündüz Kılıç, o maçta tek başına 5 gol attı. Ve bu rekor hâlâ ona ait.",
+   "caption": "Gündüz Kılıç, o maçta tek başına 5 gol attı. Ve bu rekor hâlâ ona ait.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Gündüz Kılıç portresi",
+   "bolumler": [
+    {
+     "start": 67.24,
+     "end": 68.86,
+     "n": 4
+    },
+    {
+     "start": 68.86,
+     "end": 70.08,
+     "n": 4
+    },
+    {
+     "start": 70.08,
+     "end": 71.84,
+     "n": 4
+    },
+    {
+     "start": 71.84,
+     "end": 73.72,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/131_gunduz.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.262,
+     0.0,
+     0.738,
+     0.92
+    ],
+    "baslik": "Gündüz Kılıç (Yeni Sabah, 1950)",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "İlk derbinin oynandığı kışla ise aynı yıl yıkıldı. Bugün o",
+   "caption": "İlk derbinin oynandığı kışla ise aynı yıl yıkıldı. Bugün o",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kubbeli kışla binası ve önündeki demir parmaklık",
+   "bolumler": [
+    {
+     "start": 73.72,
+     "end": 75.56,
+     "n": 4
+    },
+    {
+     "start": 75.56,
+     "end": 77.16,
+     "n": 4
+    },
+    {
+     "start": 77.16,
+     "end": 78.46,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/131_kisla.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.27,
+     0,
+     0.73,
+     1
+    ],
+    "baslik": "Taksim Topçu Kışlası",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "noktada ne stat kaldı, ne de kışla. Peki sizce Galatasaray-Beşiktaş",
+   "caption": "noktada ne stat kaldı, ne de kışla. Peki sizce Galatasaray-Beşiktaş",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Meydanda tramvaylar ve anıt",
+   "bolumler": [
+    {
+     "start": 78.46,
+     "end": 80.34,
+     "n": 4
+    },
+    {
+     "start": 80.34,
+     "end": 82.0,
+     "n": 4
+    },
+    {
+     "start": 82.0,
+     "end": 84.14,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/131_taksim_meydan.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.272,
+     0,
+     0.628,
+     1
+    ],
+    "baslik": "Taksim Meydanı ve Cumhuriyet Anıtı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "tarihinin en unutulmaz derbisi hangisiydi? Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "caption": "tarihinin en unutulmaz derbisi hangisiydi? Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Galatasaray ve rakip takım toplu fotoğraf",
+   "bolumler": [
+    {
+     "start": 84.14,
+     "end": 86.5,
+     "n": 4
+    },
+    {
+     "start": 86.5,
+     "end": 90.3,
+     "n": 4
+    },
+    {
+     "start": 90.3,
+     "end": 93.2,
+     "n": 4
+    },
+    {
+     "start": 93.2,
+     "end": 95.56,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/131_gs_slavya1925.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.274,
+     0,
+     0.526,
+     1
+    ],
+    "baslik": "Galatasaray, 1925 (Gol Spor)",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  }
+ ]
+}
