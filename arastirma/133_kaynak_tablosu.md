@@ -20,3 +20,16 @@ K4 Gülmez-Aslan 2024, Vakanüvis 9/1 (y150_dp3654464) | K5 Dikici, Atatürk Ara
 16 Hasan Tahsin geldi, 2 hafta sonra Hollanda | K5 | "31 Temmuz 1938 tarihinde Türkiye'ye dönmüş ancak 13 Ağustos'ta vize alarak Hollanda'ya geri dönmüştür" — TEK KAYNAK (EGM arşivi)
 Anlatım: açılış soruları, geçiş soruları, kapanış.
 Çıkarılanlar: kategori sayısı (K1: 8, K4: 10, çelişki), müftüler (tek kaynak), 1927 vatandaşlıktan çıkarma (tek kaynak), 1924'te ülkede ~60 kişi (tek kaynak), 80 hayatta/40 döndü (tek kaynak), af kanunu numarası 481/487 (çelişki).
+
+## v3 eklemeleri (30.11 gece, GPT raporlarıyla karşılaştırma sonrası; hepsini Claude okudu)
+K7 TBMM Gizli Celse Zabıtları, 16 Nisan 1340/1924, 39. İnikat 2. Celse, s. 434 vd. (y150_gcz16nisan) | K8 3527 sayılı Af Kanunu metni, TBMM Kanunlar (y150_k3527) | K9 Atay-Nalcıoğlu-Gezgin 2019, Etkileşim 3 (y150_etkilesim) | K10 Tonga 2023, Mavi Atlas 11 (y150_refikhalit) | K11 Lozan Genel Af Protokolü, Dışişleri Bakanlığı resmî metni (mfa.gov.tr)
+- Protokol 150 kişi, ülkede olanı çıkarma, dışarıdakini sokmama | K11, K1 | "reserves to itself the right to prohibit sojourn in and access to Turkey to 150 persons"
+- Ferit Bey: liste 600 | K7, K4 | "takriben 600 kişiye baliğ olmuştur" (K7)
+- "şuna değmiş buna değmemiş", 300 | K7, K4 | "şuna değmiş buna değmemiş diyerek bir defter çıkarıyor. Bu da üç yüze baliğ oluyor" (K7)
+- 1927 vatandaşlıktan çıkarma | K4, K9 | "28.5.1927 günü bu kişiler Türk vatandaşlığından da çıkarılmışlardır" (K9); 1064 sayılı kanun (K4, K8 m.6)
+- Refik Halit listede, yazıları yüzünden | K9, K10 | "Aydede mecmuasındaki milli mücadele karşıtı yazılarından ötürü 'Yüzellilikler Listesi'ne dâhil edildiğinden" (K9); "kaleme aldığı yazılar, Refik Halid'in adının Yüzellilikler listesine eklenmesine" (K10)
+- Refik Halit 1938'de döndü | K10, K9 | "1938'de yurda dönünceye kadar Beyrut ve Halep'te" (K10); "1922-1938 sürgün yıllarında" (K9)
+- Af şartları: emekli maaşı yok, 8 yıl kamu hizmeti yok | K8, K4 | "tekaüd maaşı tahsis edilmez ... sekiz sene müddetle ... amme hizmetlerinden sayılan işlerde kullanılmazlar" (K8)
+- Bazıları affı göremeden öldü | K3, K6 (Namık Hilmi 20 Ocak 1937), K4
+TEK BELGE (sese konmadı, TEK1 kararı): K7'de Mustafa Feyzi Efendi "Yüz elli olacağına elli olsun, mutlaka yüz elliye çıkarmak mecburiyetinde miyiz?"; Ferit Bey "Hain, Hain, ne prensibi?" (birincil tutanak, kopyası ayrı kaynak sayılmaz). Yakup Kadri hatıratı (K10 aktarımı): Atatürk Deli piyesini okuyup "Yazık oldu şuna!" dedi.
+ÇELİŞKİ (çıkarıldı): dönüş sayısı (Atatürk Ansiklopedisi GPT aktarımı 51 döndü / K4 40 döndü); liste RG tarihi (GPT 7 Haziran 1924 / K4 7 Ocak 1925).
