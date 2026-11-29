@@ -81,3 +81,9 @@ Hiçbir fikrin bilgisi doğrulanmadı; görsel taraması yapılmadı. Sıra TEK1
 | 61 | Sarıkamış Harekâtı | 21-22 Aralık | 19 Aralık (Hesap 1'de kurulu, CLAUDE.md 11) | AÇIK |
 | 62 | 1939 Erzincan depremi (27 Aralık 1939) | 26-27 Aralık | 24 Aralık (Hesap 1'de kurulu) | AÇIK |
 | 63 | 17 Ağustos 1999 Marmara depremi | 17 Ağustos 2027 | yok, kurulmadı | AÇIK; 1999 fotoğrafları ajans/gazete telifli, serbest lisanslı görsel aranmalı |
+
+## YEDEK FİKİRLER (30.11.2026, Hesap 2)
+| # | Fikir | Durum |
+|---|---|---|
+| 68 | Kayseri Tayyare Fabrikası (1926, Junkers ortaklığı) — "Türk havacılığının kayıp hikâyeleri" serisi (#99 Demirağ, #130 Hürkuş devamı) | YEDEK (TEK1 30.11: "yedekte tut"); #99'da adı geçiyor, konu işlenmedi; görsel bakılmadı |
+| 69 | 1994 krizi (5 Nisan kararları) — "büyük krizler" serisi, #129'un devamı | İLERİDE: FB incelemesi sonrası (14.01.2027); 2001 videosuna gelen yorumda öneri olarak istendi |
