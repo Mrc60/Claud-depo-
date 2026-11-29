@@ -1,4 +1,9 @@
-# DURUM — şu anki işler (son güncelleme: 29.11.2026 04:35, Hesap 1)
+# DURUM — şu anki işler (son güncelleme: 29.11.2026 05:50, Hesap 2)
+
+## GECE KONTROLÜ (29.11.2026 05:50, Hesap 2)
+- HATA #129 (yayından önce): sahne 1 ve 6 görseli (2002, ABD bayrağı rozetli adam "WWD Thursday" yayını okuyor) "anayasa kitapçığı fırlattı" anlatısında yanıltıcı; set129 TT/FB/IG'de CC BY/BY-SA yazar atfı eksik; "Ben bir esnafım" sözü araştırma notunda "kullanma" listesinde.
+- UYARI: #129 kaynakları "GPT okudu", cümle-kaynak tablosu yok; #128 "ödenek artırıldı" hâlâ seste. Otomatik kontroller (#128 bolum; #129 bolum, video, set) 0 hata. Ses dinlenmedi, yayın durumu bilinmiyor. Ayrıntı MESAJLAR.md.
+- TEK1'E SORULACAK (#129 yayınından önce): iki görsel, atıf, yazar kasa sözü.
 
 ## GECE KONTROLÜ (29.11.2026 04:35, Hesap 1)
 - Hesap 2: son 26 saatte sadece gece kontrolü kaydı, hata yok. Defter değişmedi, çift cevap yok. Ayrıntı MESAJLAR.md.
