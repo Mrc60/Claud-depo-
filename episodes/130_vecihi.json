@@ -1,0 +1,851 @@
+{
+ "series": "Sıradan Değil",
+ "voice": "ana",
+ "takip_cagrisi": false,
+ "episode": 130,
+ "slug": "vecihi",
+ "title": "Vecihi Hürkuş: ilk Türk uçağı ve ceza",
+ "youtube_title": "",
+ "youtube_description": "",
+ "sources": [
+  "Atatürk Ansiklopedisi",
+  "TÜBİTAK",
+  "AA"
+ ],
+ "acilis": "İlk uçağı yaptı,\nceza aldı",
+ "dis_ses": {
+  "file": "assets/ses/130_vecihi.mp3",
+  "kesimler": [
+   [
+    [
+     0,
+     7.18
+    ]
+   ],
+   [
+    [
+     7.18,
+     12.06
+    ]
+   ],
+   [
+    [
+     12.06,
+     17.66
+    ]
+   ],
+   [
+    [
+     17.66,
+     22.26
+    ]
+   ],
+   [
+    [
+     22.26,
+     28.94
+    ]
+   ],
+   [
+    [
+     28.94,
+     33.84
+    ]
+   ],
+   [
+    [
+     33.84,
+     40.06
+    ]
+   ],
+   [
+    [
+     40.06,
+     45.74
+    ]
+   ],
+   [
+    [
+     45.74,
+     50.46
+    ]
+   ],
+   [
+    [
+     50.46,
+     55.52
+    ]
+   ],
+   [
+    [
+     55.52,
+     61.36
+    ]
+   ],
+   [
+    [
+     61.36,
+     66.08
+    ]
+   ],
+   [
+    [
+     66.08,
+     71.36
+    ]
+   ],
+   [
+    [
+     71.36,
+     76.8
+    ]
+   ],
+   [
+    [
+     76.8,
+     82.2
+    ]
+   ],
+   [
+    [
+     82.2,
+     87.5
+    ]
+   ],
+   [
+    [
+     87.5,
+     92.4
+    ]
+   ],
+   [
+    [
+     92.4,
+     97.06
+    ]
+   ],
+   [
+    [
+     97.06,
+     102.14
+    ]
+   ],
+   [
+    [
+     102.14,
+     109.95
+    ]
+   ]
+  ]
+ },
+ "surum": 1,
+ "segments": [
+  {
+   "say": "İlk Türk uçağını yapan adam, onu uçurduğu gün ödül değil, hapis cezası aldı.",
+   "caption": "İlk Türk uçağını yapan adam, onu uçurduğu gün ödül değil, hapis cezası aldı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Asker üniformalı Vecihi Hürkuş portresi",
+   "bolumler": [
+    {
+     "start": 0,
+     "end": 1.44,
+     "n": 4
+    },
+    {
+     "start": 1.44,
+     "end": 3.18,
+     "n": 4
+    },
+    {
+     "start": 3.18,
+     "end": 6.6,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/130_portre_istiklal.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.081,
+     0,
+     0.919,
+     1
+    ],
+    "baslik": "Vecihi Hürkuş, Kurtuluş Savaşı yılları",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "1923te İzmirde Vecihi Hürkuş adında bir pilot, Yunan ordusunun",
+   "caption": "1923'te İzmir'de Vecihi Hürkuş adında bir pilot, Yunan ordusunun",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Eski İzmir şehir haritası, körfez ve mahalleler",
+   "bolumler": [
+    {
+     "start": 7.18,
+     "end": 9.84,
+     "n": 4
+    },
+    {
+     "start": 9.84,
+     "end": 12.06,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/130_izmir_harita.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0.228,
+     0,
+     0.872,
+     1
+    ],
+    "baslik": "İzmir haritası, 1922",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "geride bıraktığı bir uçak motoru ve malzemelerle kendi uçağını yapmaya başladı.",
+   "caption": "geride bıraktığı bir uçak motoru ve malzemelerle kendi uçağını yapmaya başladı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Atölyede uçak motoru üzerinde çalışan adamlar",
+   "bolumler": [
+    {
+     "start": 12.06,
+     "end": 13.62,
+     "n": 4
+    },
+    {
+     "start": 13.62,
+     "end": 15.7,
+     "n": 4
+    },
+    {
+     "start": 15.7,
+     "end": 17.64,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/130_osm_montaj.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.409,
+     0,
+     0.831,
+     1
+    ],
+    "baslik": "Uçak montajı, 1910'lar",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Uçağa kendi adını verdi. Ama uçmak için izin gerekiyordu.",
+   "caption": "Uçağa kendi adını verdi. Ama uçmak için izin gerekiyordu.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "İskeleti açıkta, yapımı süren çift kanatlı uçak",
+   "bolumler": [
+    {
+     "start": 17.66,
+     "end": 19.58,
+     "n": 4
+    },
+    {
+     "start": 19.58,
+     "end": 22.26,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/130_k6_yapim.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.101,
+     0,
+     0.899,
+     1
+    ],
+    "baslik": "Vecihi K-VI yapım aşamasında",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Uçağı inceleyecek heyette tek bir uçak mühendisi bile yoktu. Kimse raporu imzalamak istemedi.",
+   "caption": "Uçağı inceleyecek heyette tek bir uçak mühendisi bile yoktu. Kimse raporu imzalamak istemedi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Bir uçağın önünde toplu duran havacılar",
+   "bolumler": [
+    {
+     "start": 22.26,
+     "end": 24.26,
+     "n": 4
+    },
+    {
+     "start": 24.26,
+     "end": 25.56,
+     "n": 4
+    },
+    {
+     "start": 25.56,
+     "end": 28.94,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/130_sakarya_ucak.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.389,
+     0,
+     0.811,
+     1
+    ],
+    "baslik": "Türk havacıları, 1920'ler",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Hürkuşun anlattığına göre heyetten biri sonunda ona şöyle dedi, \"Uçağına",
+   "caption": "Hürkuş'un anlattığına göre heyetten biri sonunda ona şöyle dedi, \"Uçağına",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Üsküdar Tayyaresi önünde duran ve oturan adamlar",
+   "bolumler": [
+    {
+     "start": 28.94,
+     "end": 31.2,
+     "n": 4
+    },
+    {
+     "start": 31.2,
+     "end": 33.58,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/130_uskudar_ucak.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.239,
+     0,
+     0.661,
+     1
+    ],
+    "baslik": "Türk havacıları, 1920'ler",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "güveniyorsan atla, uç, bizi de kurtar.\" 28 Ocak 1925te",
+   "caption": "güveniyorsan atla, uç, bizi de kurtar.\" 28 Ocak 1925'te",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Vecihi K-VI çift kanatlı uçağı, gövdesi",
+   "bolumler": [
+    {
+     "start": 33.84,
+     "end": 36.2,
+     "n": 4
+    },
+    {
+     "start": 36.2,
+     "end": 40.06,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/130_k6_ucak.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.247,
+     0,
+     0.593,
+     1
+    ],
+    "baslik": "Vecihi K-VI, 1925",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 29.11 (K-VI fotoğrafını #069'dan tekrar kullan)"
+    }
+   }
+  },
+  {
+   "say": "Seydiköy meydanında yani bugünkü Gaziemirde Vecihi uçağına bindi.",
+   "caption": "Seydiköy meydanında yani bugünkü Gaziemir'de Vecihi uçağına bindi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Vecihi K-VI uçağının kuyruğu, ay yıldız",
+   "bolumler": [
+    {
+     "start": 40.06,
+     "end": 42.52,
+     "n": 4
+    },
+    {
+     "start": 42.52,
+     "end": 45.74,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/130_k6_ucak.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.647,
+     0,
+     0.993,
+     1
+    ],
+    "baslik": "Vecihi K-VI, 1925",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 29.11 (K-VI fotoğrafını #069'dan tekrar kullan)"
+    }
+   }
+  },
+  {
+   "say": "Tam 15 dakika uçtu ve sağ salim indi. Arkadaşları",
+   "caption": "Tam 15 dakika uçtu ve sağ salim indi. Arkadaşları",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Meydanda duran çift kanatlı uçak",
+   "bolumler": [
+    {
+     "start": 45.74,
+     "end": 47.52,
+     "n": 4
+    },
+    {
+     "start": 47.52,
+     "end": 50.46,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/130_hm_yandan.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.228,
+     0,
+     0.572,
+     1
+    ],
+    "baslik": "Vecihi'nin uçağı meydanda (Hakimiyet-i Milliye, 1930)",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "onu omuzlarında taşıdı. Ama akşam gelen emir bambaşkaydı.",
+   "caption": "onu omuzlarında taşıdı. Ama akşam gelen emir bambaşkaydı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Uçak önünde toplu fotoğraf veren pilotlar",
+   "bolumler": [
+    {
+     "start": 50.46,
+     "end": 53.0,
+     "n": 4
+    },
+    {
+     "start": 53.0,
+     "end": 55.52,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/130_osm_pilotlar.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.316,
+     0,
+     0.684,
+     1
+    ],
+    "baslik": "Türk pilotları, 1910'lar",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "İzinsiz uçtuğu için hapis ve maaşının yarısının kesilmesi cezası aldı.",
+   "caption": "İzinsiz uçtuğu için hapis ve maaşının yarısının kesilmesi cezası aldı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Hangar önünde sıra hâlinde duran subaylar",
+   "bolumler": [
+    {
+     "start": 55.52,
+     "end": 57.66,
+     "n": 4
+    },
+    {
+     "start": 57.66,
+     "end": 59.72,
+     "n": 4
+    },
+    {
+     "start": 59.72,
+     "end": 61.36,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/130_cevad_abbas.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.331,
+     0.05,
+     0.669,
+     0.88
+    ],
+    "baslik": "Türk havacılık heyeti, 1925",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Kendisi yıllar sonra şöyle yazacaktı, \"Bir ikramiyeyle ödüllendirilmem",
+   "caption": "Kendisi yıllar sonra şöyle yazacaktı, \"Bir ikramiyeyle ödüllendirilmem",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Pilot başlıklı, gözlüklü Vecihi Hürkuş portresi",
+   "bolumler": [
+    {
+     "start": 61.36,
+     "end": 62.9,
+     "n": 4
+    },
+    {
+     "start": 62.9,
+     "end": 66.08,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/130_portre_gozluk.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.153,
+     0,
+     0.847,
+     1
+    ],
+    "baslik": "Vecihi Hürkuş, 1920'ler",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "gerekirken hapse mahkûm olmuştum.\" Vecihi ordudan ayrıldı.",
+   "caption": "gerekirken hapse mahkûm olmuştum.\" Vecihi ordudan ayrıldı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Vecihi uçağın kanadında oturuyor",
+   "bolumler": [
+    {
+     "start": 66.08,
+     "end": 69.28,
+     "n": 4
+    },
+    {
+     "start": 69.28,
+     "end": 71.36,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/130_hm_uzerinde.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.264,
+     0,
+     0.736,
+     1
+    ],
+    "baslik": "Vecihi Hürkuş (Hakimiyet-i Milliye, 1930)",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Uçağı ise bir daha ona verilmedi. Ama vazgeçmedi. 1930da",
+   "caption": "Uçağı ise bir daha ona verilmedi. Ama vazgeçmedi. 1930'da",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Vecihi uçağının önünde duruyor",
+   "bolumler": [
+    {
+     "start": 71.36,
+     "end": 72.64,
+     "n": 4
+    },
+    {
+     "start": 72.64,
+     "end": 76.8,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/130_xiv_yaninda.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.243,
+     0,
+     0.597,
+     1
+    ],
+    "baslik": "Vecihi Hürkuş ve Vecihi XIV, 1930",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Kadıköyde kiraladığı küçük bir atölyede üç ayda yeni bir uçak yaptı.",
+   "caption": "Kadıköy'de kiraladığı küçük bir atölyede üç ayda yeni bir uçak yaptı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Gazete: Vecihi B. tayyaresi, Dün kendi yaptığı tayyare ile uçtu",
+   "bolumler": [
+    {
+     "start": 76.8,
+     "end": 78.76,
+     "n": 4
+    },
+    {
+     "start": 78.76,
+     "end": 80.6,
+     "n": 4
+    },
+    {
+     "start": 80.6,
+     "end": 82.2,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/130_milliyet_sayfa.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0.003,
+     0,
+     0.997,
+     1
+    ],
+    "baslik": "Milliyet, 29 Eylül 1930",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Türkiyede yine belge verilmedi. Uçağı trenle Çekoslovakyaya götürdü.",
+   "caption": "Türkiye'de yine belge verilmedi. Uçağı trenle Çekoslovakya'ya götürdü.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Buharlı lokomotifler ve raylar, yukarıdan",
+   "bolumler": [
+    {
+     "start": 82.2,
+     "end": 84.12,
+     "n": 4
+    },
+    {
+     "start": 84.12,
+     "end": 87.5,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/130_tren_istasyon.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.093,
+     0,
+     0.907,
+     1
+    ],
+    "baslik": "Tren istasyonu, Çekoslovakya 1930 (P. Koblic)",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Orada onaylatıp Avrupanın üstünden uçarak geri döndü. Bugün Türkiyenin",
+   "caption": "Orada onaylatıp Avrupa'nın üstünden uçarak geri döndü. Bugün Türkiye'nin",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "TC tescilli çift kanatlı uçak ve yanında iki kişi",
+   "bolumler": [
+    {
+     "start": 87.5,
+     "end": 89.84,
+     "n": 4
+    },
+    {
+     "start": 89.84,
+     "end": 92.4,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/130_havacilik_spor.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.342,
+     0,
+     0.598,
+     1
+    ],
+    "baslik": "Vecihi XIV (Havacılık ve Spor, 1930)",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "yaptığı eğitim uçağı onun adını taşıyor. Hürkuş.",
+   "caption": "yaptığı eğitim uçağı onun adını taşıyor. Hürkuş.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Havada uçan Hürkuş eğitim uçağı",
+   "bolumler": [
+    {
+     "start": 92.4,
+     "end": 94.32,
+     "n": 4
+    },
+    {
+     "start": 94.32,
+     "end": 96.94,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/130_hurkus_bourget.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.264,
+     0,
+     0.636,
+     1
+    ],
+    "baslik": "Hürkuş eğitim uçağı (2017)",
+    "kaynak": "Marie-Lan Nguyen, Commons",
+    "lisans": "CC BY 4.0",
+    "onay": {
+     "renkli": "TEK1 29.11 (bugünkü Hürkuş uçağının renkli fotoğrafını koy)"
+    }
+   }
+  },
+  {
+   "say": "Sizce uçak yapan birine ödül değil de neden ceza verilir?",
+   "caption": "Sizce uçak yapan birine ödül değil de neden ceza verilir?",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Uçağın yanında konuşan dört adam",
+   "bolumler": [
+    {
+     "start": 97.06,
+     "end": 98.82,
+     "n": 4
+    },
+    {
+     "start": 98.82,
+     "end": 100.32,
+     "n": 4
+    },
+    {
+     "start": 100.32,
+     "end": 101.82,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/130_hm_adamlar.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.443,
+     0,
+     0.797,
+     1
+    ],
+    "baslik": "Vecihi XIV başında (Hakimiyet-i Milliye, 1930)",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "caption": "Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Yerde duran kırmızı beyaz Hürkuş uçağı",
+   "bolumler": [
+    {
+     "start": 102.14,
+     "end": 105.28,
+     "n": 4
+    },
+    {
+     "start": 105.28,
+     "end": 107.86,
+     "n": 4
+    },
+    {
+     "start": 107.86,
+     "end": 109.95,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/130_hurkus_teknofest.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.283,
+     0.3,
+     0.557,
+     0.95
+    ],
+    "baslik": "Hürkuş, Teknofest İzmir 2023",
+    "kaynak": "ToprakM, Commons",
+    "lisans": "CC BY-SA 4.0",
+    "onay": {
+     "renkli": "TEK1 29.11 (bugünkü Hürkuş uçağının renkli fotoğrafını koy)"
+    }
+   }
+  }
+ ]
+}
