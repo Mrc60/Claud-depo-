@@ -102,3 +102,7 @@ Hiçbir fikrin bilgisi doğrulanmadı; görsel taraması yapılmadı. Sıra TEK1
 | 82 | Plajda kadın-erkek ayrı günler/bölümler (İstanbul plajları) | ÖNERİLDİ 30.11, seçilmedi |
 | 83 | Kahve bulunmaz oldu: 1940'larda karaborsa, nohut kahvesi | KAYITLI (TEK1 30.11: "1 3 kaydet"); doğrulama ve görsel taraması yapılmadı |
 | 84 | Fotoğraf çekme yasağı (köprü, liman, kışla; casusluk) | ÖNERİLDİ 30.11, seçilmedi |
+| 85 | Padişah ailesine 50 yıl sürgün (1924-1974), prensesler | ÖNERİLDİ 30.11, seçilmedi |
+| 86 | Kıbrıs'ın İngiltere'ye "kiralanması" (1878 Kıbrıs Sözleşmesi), kira Osmanlı kasasına girmedi | SÜRÜYOR: TEK1 30.11 seçti (#135) |
+| 87 | Batum'un bırakılması (1921) | ÖNERİLDİ 30.11, seçilmedi |
+| 88 | Nazım Hikmet vatandaşlıktan çıkarıldı (1951), 2009'da geri verildi | KAYITLI (TEK1 30.11: "4ü kaydet"); FB riski yüksek (komünizm/siyaset) |
