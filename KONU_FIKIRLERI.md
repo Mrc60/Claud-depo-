@@ -106,3 +106,7 @@ Hiçbir fikrin bilgisi doğrulanmadı; görsel taraması yapılmadı. Sıra TEK1
 | 86 | Kıbrıs'ın İngiltere'ye "kiralanması" (1878), kira Osmanlı borcuna gitti, Kıbrıslılar 1927'ye kadar ödedi, Churchill itirafı | YEDEK: TEK1 30.11 "hoşuma gitmedi, değiştirelim"; araştırma ve senaryo taslak 2 hazır (arastirma/135_kibris1878.md), video numarası boşa çıktı |
 | 87 | Batum'un bırakılması (1921) | ÖNERİLDİ 30.11, seçilmedi |
 | 88 | Nazım Hikmet vatandaşlıktan çıkarıldı (1951), 2009'da geri verildi | KAYITLI (TEK1 30.11: "4ü kaydet"); FB riski yüksek (komünizm/siyaset) |
+| 89 | Ertuğrul Fırkateyni (1890) ve 1985 Tahran'da Japonların Türk uçağıyla kurtarılması | ÖNERİLDİ 01.12, seçilmedi |
+| 90 | Koca Yusuf: Amerika'yı yenen pehlivan, 1898 gemi kazası (altın efsanesi doğrulanmalı) | ÖNERİLDİ 01.12, seçilmedi |
+| 91 | Kara Fatma: Milli Mücadele kadın milis komutanı, yoksulluk, madalya bağışı | ÖNERİLDİ 01.12, seçilmedi |
+| 92 | Seyit Onbaşı'nın bilinmeyen sonu (oduncu, yoksulluk, mermiyi tekrar kaldıramaması) | KAYITLI (TEK1 01.12: "4 kaydet"); doğrulama ve görsel taraması yapılmadı |
