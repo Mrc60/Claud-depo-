@@ -1,0 +1,774 @@
+{
+ "series": "Sıradan Değil",
+ "voice": "ana",
+ "takip_cagrisi": false,
+ "episode": 134,
+ "slug": "turkce_konus",
+ "title": "Vatandaş Türkçe konuş! Kampanyası ve 1937 Silivri cezası (1928-1937)",
+ "youtube_title": "",
+ "youtube_description": "",
+ "sources": [
+  "Gülbak-Kaba 2024",
+  "Özdemir 2021",
+  "Çoban 2022",
+  "Halıcı",
+  "Altuncuoğlu 2021",
+  "Son Posta 11.03.1937"
+ ],
+ "acilis": "Başka dil konuştu\n5 lira ceza",
+ "dis_ses": {
+  "file": "assets/ses/134_turkce_konus.mp3",
+  "kesimler": [
+   [
+    [
+     0,
+     4.85
+    ]
+   ],
+   [
+    [
+     4.85,
+     11.2
+    ]
+   ],
+   [
+    [
+     11.2,
+     16.2
+    ]
+   ],
+   [
+    [
+     16.2,
+     21.15
+    ]
+   ],
+   [
+    [
+     21.15,
+     25.7
+    ]
+   ],
+   [
+    [
+     25.7,
+     31.1
+    ]
+   ],
+   [
+    [
+     31.1,
+     35.9
+    ]
+   ],
+   [
+    [
+     35.9,
+     40.9
+    ]
+   ],
+   [
+    [
+     40.9,
+     46.0
+    ]
+   ],
+   [
+    [
+     46.0,
+     50.6
+    ]
+   ],
+   [
+    [
+     50.6,
+     55.4
+    ]
+   ],
+   [
+    [
+     55.4,
+     60.1
+    ]
+   ],
+   [
+    [
+     60.1,
+     64.8
+    ]
+   ],
+   [
+    [
+     64.8,
+     69.8
+    ]
+   ],
+   [
+    [
+     69.8,
+     76.3
+    ]
+   ],
+   [
+    [
+     76.3,
+     87.3
+    ]
+   ],
+   [
+    [
+     87.3,
+     93.5
+    ]
+   ],
+   [
+    [
+     93.5,
+     99.95
+    ]
+   ]
+  ]
+ },
+ "surum": 1,
+ "segments": [
+  {
+   "say": "Sokakta kendi dilinizle konuştunuz diye ceza yediğinizi düşünün.",
+   "caption": "Sokakta kendi dilinizle konuştunuz diye ceza yediğinizi düşünün.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Tramvay raylı cadde, dükkân tabelaları ve yürüyen insanlar",
+   "bolumler": [
+    {
+     "start": 0,
+     "end": 2.22,
+     "n": 4
+    },
+    {
+     "start": 2.22,
+     "end": 4.7,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/134_pera_dukkan.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.293,
+     0,
+     0.707,
+     1
+    ],
+    "baslik": "Beyoğlu, Cadde-i Kebir'de dükkânlar, 1930'lar",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "1937de, Silivride üç kişinin başına tam olarak bu geldi. Peki bu nasıl oldu?",
+   "caption": "1937'de, Silivri'de üç kişinin başına tam olarak bu geldi. Peki bu nasıl oldu?",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "İskelede insanlar, kayıklar, arkada Süleymaniye",
+   "bolumler": [
+    {
+     "start": 4.85,
+     "end": 7.06,
+     "n": 4
+    },
+    {
+     "start": 7.06,
+     "end": 8.32,
+     "n": 4
+    },
+    {
+     "start": 8.32,
+     "end": 11.2,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/134_halic_1937.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.348,
+     0,
+     0.752,
+     1
+    ],
+    "baslik": "Haliç üzerinden İstanbul, 1937 (Willy Pragher, LABW, CC BY 4.0)",
+    "kaynak": "Commons",
+    "lisans": "CC BY 4.0"
+   }
+  },
+  {
+   "say": "Hikâye, Ocak 1928de başladı. Darülfünunun,",
+   "caption": "Hikâye, Ocak 1928'de başladı. Darülfünun'un,",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Büyük taş kapı, meydan ve sağda yüksek kule",
+   "bolumler": [
+    {
+     "start": 11.2,
+     "end": 14.9,
+     "n": 4
+    },
+    {
+     "start": 14.9,
+     "end": 16.16,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/134_darulfunun_kapi.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.289,
+     0.06,
+     0.611,
+     1
+    ],
+    "baslik": "Beyazıt'ta Darülfünun kapısı ve Beyazıt Kulesi, eski kartpostal",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "yani bugünkü İstanbul Üniversitesinin hukuk öğrencileri bir kampanya başlattı.",
+   "caption": "yani bugünkü İstanbul Üniversitesi'nin hukuk öğrencileri bir kampanya başlattı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kubbeli cami ve önünde uzun taş bina",
+   "bolumler": [
+    {
+     "start": 16.2,
+     "end": 18.3,
+     "n": 4
+    },
+    {
+     "start": 18.3,
+     "end": 21.15,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/134_darulfunun_bina.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.25,
+     0.05,
+     0.75,
+     0.95
+    ],
+    "baslik": "Süleymaniye ve önündeki Darülfünun binası, 1910'lar (W. H. Goodyear)",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Vatandaş, Türkçe konuş! Kamusal yerlere afişler asıldı.",
+   "caption": "Vatandaş, Türkçe konuş! Kamusal yerlere afişler asıldı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Sıralarda oturan hukuk öğrencileri, ortada Atatürk",
+   "bolumler": [
+    {
+     "start": 21.15,
+     "end": 24.04,
+     "n": 4
+    },
+    {
+     "start": 24.04,
+     "end": 25.7,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/134_hukuk_ders.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.222,
+     0,
+     0.618,
+     1
+    ],
+    "baslik": "İstanbul Üniversitesi Hukuk Fakültesinde ders, 15 Aralık 1930 (Milliyet arşivi)",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Türkçeden başka dil konuşanlar uyarıldı. Kampanyayı devlet değil öğrenciler başlattı.",
+   "caption": "Türkçeden başka dil konuşanlar uyarıldı. Kampanyayı devlet değil öğrenciler başlattı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Ahşap evler, eski bir sebil ve arkada cami",
+   "bolumler": [
+    {
+     "start": 25.7,
+     "end": 27.52,
+     "n": 4
+    },
+    {
+     "start": 27.52,
+     "end": 29.86,
+     "n": 4
+    },
+    {
+     "start": 29.86,
+     "end": 31.1,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/134_sokak_suleymaniye.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.194,
+     0,
+     0.606,
+     0.9
+    ],
+    "baslik": "İstanbulda bir sokak, arkada Süleymaniye (Bundesarchiv, Bild 137-018648, CC BY-SA 3.0 de)",
+    "kaynak": "Commons",
+    "lisans": "CC BY-SA 3.0 de"
+   }
+  },
+  {
+   "say": "Ama gazeteler onu resmî bir iş gibi destekledi. 1933te",
+   "caption": "Ama gazeteler onu resmî bir iş gibi destekledi. 1933'te",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Gazete sayfası, büyük manşet ve fotoğraflar",
+   "bolumler": [
+    {
+     "start": 31.1,
+     "end": 33.26,
+     "n": 4
+    },
+    {
+     "start": 33.26,
+     "end": 35.9,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/134_cumhuriyet.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0.259,
+     0,
+     0.741,
+     1
+    ],
+    "baslik": "Cumhuriyet gazetesi, 20 Mayıs 1937",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "bir olay ortalığı karıştırdı. Yataklı vagon şirketinde çalışan Naci",
+   "caption": "bir olay ortalığı karıştırdı. Yataklı vagon şirketinde çalışan Naci",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Üstünde Compagnie Internationale des Wagons-Lits yazan mektup zarfı ve pul",
+   "bolumler": [
+    {
+     "start": 35.9,
+     "end": 38.74,
+     "n": 4
+    },
+    {
+     "start": 38.74,
+     "end": 40.9,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/134_ciwl_zarf.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0.088,
+     0.02,
+     0.512,
+     0.98
+    ],
+    "baslik": "Yataklı Vagonlar Şirketinin İstanbul Pera Palas zarfı, 1912",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Bey, telefonda Türkçe konuştu diye İtalyan müdüründen 25 kuruş ceza aldı.",
+   "caption": "Bey, telefonda Türkçe konuştu diye İtalyan müdüründen 25 kuruş ceza aldı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Santral başında kablo takan telefoncu kadın",
+   "bolumler": [
+    {
+     "start": 40.9,
+     "end": 42.9,
+     "n": 4
+    },
+    {
+     "start": 42.9,
+     "end": 45.02,
+     "n": 4
+    },
+    {
+     "start": 45.02,
+     "end": 46.0,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/134_telefon2.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.144,
+     0,
+     0.856,
+     1
+    ],
+    "baslik": "1930'larda bir telefon santrali (Bell Telephone Magazine, 1937, ABD)",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "İtiraz edince de 15 gün işten uzaklaştırıldı. Haber duyulunca",
+   "caption": "İtiraz edince de 15 gün işten uzaklaştırıldı. Haber duyulunca",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Vagon önünde iş kıyafetli dört çalışan",
+   "bolumler": [
+    {
+     "start": 46.0,
+     "end": 48.12,
+     "n": 4
+    },
+    {
+     "start": 48.12,
+     "end": 50.6,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/134_vagon_personel.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.301,
+     0,
+     0.699,
+     1
+    ],
+    "baslik": "Orient Express çalışanları, 1938",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "üniversite öğrencileri şirketin önünde gösteri yaptı. Ama kampanyanın",
+   "caption": "üniversite öğrencileri şirketin önünde gösteri yaptı. Ama kampanyanın",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Tramvay yolunda yürüyen kalabalık",
+   "bolumler": [
+    {
+     "start": 50.6,
+     "end": 53.24,
+     "n": 4
+    },
+    {
+     "start": 53.24,
+     "end": 55.4,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/134_gosteri.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.332,
+     0,
+     0.668,
+     1
+    ],
+    "baslik": "Türkiyede bir gösteri, 1922 (Bundesarchiv, Bild 137-012604, Klinghardt, CC BY-SA 3.0 de)",
+    "kaynak": "Commons",
+    "lisans": "CC BY-SA 3.0 de"
+   }
+  },
+  {
+   "say": "asıl hedefi kendi aralarında başka dil konuşan vatandaşlardı. Gazete",
+   "caption": "asıl hedefi kendi aralarında başka dil konuşan vatandaşlardı. Gazete",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kıvrımlı taş merdiven ve çıkan insanlar",
+   "bolumler": [
+    {
+     "start": 55.4,
+     "end": 57.52,
+     "n": 4
+    },
+    {
+     "start": 57.52,
+     "end": 60.1,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/134_kamondo.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.15,
+     0.03,
+     0.85,
+     1
+    ],
+    "baslik": "Galatada Kamondo Merdivenleri, 1937 (Willy Pragher, LABW, CC BY 4.0)",
+    "kaynak": "Commons",
+    "lisans": "CC BY 4.0"
+   }
+  },
+  {
+   "say": "haberlerinde en çok Yahudi vatandaşlar hedef alındı. 1937de",
+   "caption": "haberlerinde en çok Yahudi vatandaşlar hedef alındı. 1937'de",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kalpaklı, sakallı hahambaşı portresi",
+   "bolumler": [
+    {
+     "start": 60.1,
+     "end": 61.94,
+     "n": 4
+    },
+    {
+     "start": 61.94,
+     "end": 64.8,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/134_hahambasi.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.066,
+     0,
+     0.934,
+     1
+    ],
+    "baslik": "Hahambaşı Hayim Nahum Efendi, eski kartpostal",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "bazı belediyeler işi cezaya döktü. Silivri Belediyesi, Türkçeden",
+   "caption": "bazı belediyeler işi cezaya döktü. Silivri Belediyesi, Türkçeden",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Büyük çok katlı bina ve önünde araba",
+   "bolumler": [
+    {
+     "start": 64.8,
+     "end": 67.32,
+     "n": 4
+    },
+    {
+     "start": 67.32,
+     "end": 69.8,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/134_sehremaneti.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.3,
+     0,
+     0.7,
+     1
+    ],
+    "baslik": "İstanbul Şehremaneti (belediye) binası, Servet-i Fünun, 1918",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "başka dil konuşanlara 5 lira ceza koydu. Karardan hemen sonra 3 kişi cezalandırıldı.",
+   "caption": "başka dil konuşanlara 5 lira ceza koydu. Karardan hemen sonra 3 kişi cezalandırıldı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Tepede kale, köprü ve kıyı, gravür",
+   "bolumler": [
+    {
+     "start": 69.8,
+     "end": 71.68,
+     "n": 4
+    },
+    {
+     "start": 71.68,
+     "end": 73.58,
+     "n": 4
+    },
+    {
+     "start": 73.58,
+     "end": 76.3,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/134_silivri_gravur.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.163,
+     0.04,
+     0.537,
+     0.9
+    ],
+    "baslik": "Silivri kalesi ve kasabası, gravür, 1832 (Francis Hervé)",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Aynı yıl bir milletvekili, Türkçe konuşmayanların cezalandırılması için Meclise kanun teklifi verdi. Ancak teklif reddedildi ve böyle bir kanun hiç çıkmadı.",
+   "caption": "Aynı yıl bir milletvekili, Türkçe konuşmayanların cezalandırılması için Meclis'e kanun teklifi verdi. Ancak teklif reddedildi ve böyle bir kanun hiç çıkmadı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Havuzlu bahçe ve arkada meclis binası",
+   "bolumler": [
+    {
+     "start": 76.3,
+     "end": 78.34,
+     "n": 4
+    },
+    {
+     "start": 78.34,
+     "end": 80.9,
+     "n": 4
+    },
+    {
+     "start": 80.9,
+     "end": 82.64,
+     "n": 4
+    },
+    {
+     "start": 82.64,
+     "end": 85.08,
+     "n": 4
+    },
+    {
+     "start": 85.08,
+     "end": 87.3,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/134_meclis_bahce.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.225,
+     0,
+     0.775,
+     1
+    ],
+    "baslik": "Ankarada ikinci TBMM binası ve bahçesi (Basın Yayın Genel Müdürlüğü)",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Sizce ortak dili yaygınlaştırmak için ceza vermek doğru bir yol muydu? Düşüncelerinizi yorumlarda",
+   "caption": "Sizce ortak dili yaygınlaştırmak için ceza vermek doğru bir yol muydu? Düşüncelerinizi yorumlarda",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kemerli kapıdan çıkan ve yürüyen insanlar",
+   "bolumler": [
+    {
+     "start": 87.3,
+     "end": 89.68,
+     "n": 4
+    },
+    {
+     "start": 89.68,
+     "end": 91.26,
+     "n": 4
+    },
+    {
+     "start": 91.26,
+     "end": 93.5,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/134_misir_carsisi_1937.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.072,
+     0,
+     0.928,
+     1
+    ],
+    "baslik": "Mısır Çarşısı çıkışı, 1937 (Willy Pragher, LABW, CC BY 4.0)",
+    "kaynak": "Commons",
+    "lisans": "CC BY 4.0"
+   }
+  },
+  {
+   "say": "paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "caption": "paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Asılı eski giysiler ve eşyalar arasında insanlar",
+   "bolumler": [
+    {
+     "start": 93.5,
+     "end": 97.12,
+     "n": 4
+    },
+    {
+     "start": 97.12,
+     "end": 98.8,
+     "n": 4
+    },
+    {
+     "start": 98.8,
+     "end": 99.95,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/134_eskici_1937.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.318,
+     0,
+     0.682,
+     1
+    ],
+    "baslik": "İstanbulda bir eskici dükkânı, 1937 (Willy Pragher, LABW, CC BY 4.0)",
+    "kaynak": "Commons",
+    "lisans": "CC BY 4.0"
+   }
+  }
+ ]
+}
