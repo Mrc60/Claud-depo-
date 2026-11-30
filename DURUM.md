@@ -1,3 +1,9 @@
+# GECE KONTROLÜ (30.11.2026 04:40, Hesap 1)
+- HATA: Hesap 2'nin ccr-hesap2-konu dalındaki 39 kayıt main'e gitmedi (#132 İçki yasağı, #133 Yüzellilikler yedek video + set + kapak, KONU_FIKIRLERI 68-72, "Vatandaş Türkçe konuş" araştırması başladı). Bu dosya o işleri göstermiyor; dalın DURUM'una bak. TEK1 onayıyla main'e gönderilmeli.
+- HATA: #132 için araştırma notu, cümle-kaynak tablosu ve set repoda yok (102 sn).
+- UYARI: #133 116 sn; X bloğu var (siyasi tartışma riski, TEK1'e sor). #131 derbi BUGÜN (30.11): video onayı/yayını repoda görünmüyor.
+- Otomatik kontroller: bolum #132, #133 ve set133 0 hata; defter değişmedi. Ayrıntı MESAJLAR.md.
+
 # DEVİR (Hesap 1 → Hesap 2) — 29.11.2026 17:00
 
 ## #131 Derbi (İlk Galatasaray-Beşiktaş maçı, 1924)
