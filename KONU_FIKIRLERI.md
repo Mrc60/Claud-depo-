@@ -90,3 +90,7 @@ Hiçbir fikrin bilgisi doğrulanmadı; görsel taraması yapılmadı. Sıra TEK1
 | 70 | İstiklal Mahkemeleri (1920-1927) | PARA KAZANINCA (TEK1 30.11): Atatürk dönemi/şapka davaları, FB riski |
 | 71 | Kıyafet yasakları (Güner 2023 listesi): terzi asılması 1776/1791, zeybek kıyafeti, gecelik yasağı, 1910 şapka yasağı, sarık 1829, sırma kaftan | BAZILARI PARA KAZANINCA (TEK1 30.11) |
 | 72 | "Vatandaş Türkçe konuş!" kampanyası (1928) | SÜRÜYOR: TEK1 30.11 seçti, araştırma başladı |
+| 73 | Savaş yıllarında karartma (1939-1945): ışık sızdırana ceza, boyanan camlar | KAYITLI (TEK1 30.11: "2'yi kaydet"); doğrulama ve görsel taraması yapılmadı |
+| 74 | Cuma tatili Pazar oldu (1935) | ÖNERİLDİ 30.11, seçilmedi |
+| 75 | Osmanlı'da matbaa yasağı efsanesi (Müteferrika) | ÖNERİLDİ 30.11, seçilmedi |
+| 76 | Köy Enstitülerinin kapatılması (1940-1954) | ÖNERİLDİ 30.11, seçilmedi; parti siyaseti/FB riski |
