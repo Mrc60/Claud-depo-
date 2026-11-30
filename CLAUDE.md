@@ -56,6 +56,7 @@ Kalite ve doğrulama kurallarından ödün verme; sadece boşuna harcamayı kes.
 ## 3. KONU SEÇİMİ
 - ARAŞTIRMA ÖZETİ EN ÜSTTE (TEK1 kararı, 15.11.2026): Her konu araştırmasının sonucu arastirma/NNN_slug.md dosyasına yazılır ve hem bu dosyanın hem TEK1'e verilen raporun EN ÜSTÜNDE kısa özet olur: bulunan aday görsel sayısı, kullanılabilir görsel sayısı (lisans + `kontrol.py gorsel` tekrar taramasından geçen), elenen sayısı ve sebebi (SALT/NC, tekrar, renkli, alakasız), senaryo süresine göre gereken görsel sayısı (her görsel ~5 sn) ve eksik kalan sahneler; ayrıca doğrulanan iddia sayısı ve kaynak sayısı.
 - KANAL DİZİNİ: DIZIN.md (python3 dizin.py ile güncelle). Konu ve görsel tekrarını önce buradan kontrol et; yeni bölüm eklenince dizini yenile. Not: aynı fotoğraf farklı dosya adıyla indirildiyse dizin yakalamaz, Commons dosya adını/LCCN numarasını da grep'le.
+- ÖNCELİK TARTIŞMA (TEK1, 01.12.2026, kesin: "Bizim önceliğimiz tartışma yaratacak içerikler olmalı, sana sürekli hatırlatmaktan yoruldum"): Her fikir listesinin İLK ölçütü tartışma yaratması (yorumlarda iki taraf çıkar mı?). Gurur/kahraman/gündelik konu ancak tartışma da içeriyorsa önerilir. Hata: 30.11-01.12 arası Hesap 2 üç listede bu kuralı unuttu (29.11 kararı vardı).
 - Konu önermeden önce episodes/ klasörüne bak, tekrar olmasın.
 - Konuyu TEK1 onaylamadan seçme. Seçenekleri karşılaştırıp gerekçeli öneri ver.
 - 15 yaştan en yaşlıya, kadın ve erkek herkese hitap etsin. Çocukça olmasın.

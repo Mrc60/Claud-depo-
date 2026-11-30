@@ -110,3 +110,7 @@ Hiçbir fikrin bilgisi doğrulanmadı; görsel taraması yapılmadı. Sıra TEK1
 | 90 | Koca Yusuf: Amerika'yı yenen pehlivan, 1898 gemi kazası (altın efsanesi doğrulanmalı) | ÖNERİLDİ 01.12, seçilmedi |
 | 91 | Kara Fatma: Milli Mücadele kadın milis komutanı, yoksulluk, madalya bağışı | ÖNERİLDİ 01.12, seçilmedi |
 | 92 | Seyit Onbaşı'nın bilinmeyen sonu (oduncu, yoksulluk, mermiyi tekrar kaldıramaması) | KAYITLI (TEK1 01.12: "4 kaydet"); doğrulama ve görsel taraması yapılmadı |
+| 93 | 1915'te mezun veremeyen okullar (Çanakkale) — efsane mi gerçek mi | ÖNERİLDİ 01.12, seçilmedi |
+| 94 | Nene Hatun | ÖNERİLDİ 01.12, seçilmedi |
+| 95 | Hicaz Demiryolu halk bağışıyla | ÖNERİLDİ 01.12, seçilmedi |
+| 96 | İlk Türk kadın doktor Safiye Ali | ÖNERİLDİ 01.12, seçilmedi |
