@@ -78,6 +78,7 @@
 - Hesap 1: 75 kayıt etiketli; kontrol.py #123-#126 bolum/set 0 hata; defter değişmedi. HATA: #125 "eski fiyattan" (kaynakta "rayiç fiyattan"); #123 vagon sahnesinde Washington 1930 fotoğrafı. UYARI: #126 düğün fotoğrafı Fevzi Çakmak'ın kızının düğünü; tek kaynaklı ayrıntılar; cümle-kaynak tablosu yok. Video/ses kontrol edilemedi. Ayrıntı MESAJLAR.md.
 - KARAR (TEK1 27.11 18:48): #126 düğün fotoğrafı (Fevzi Çakmak'ın kızının düğünü) olduğu gibi kalıyor: "Sorun olmaz". #125 fiyat ifadesi ve #123 görsel kararı bekliyor.
 - KARAR (TEK1 27.11 23:58): #127 sabit yorumu soru değil: "Lütfen düşüncelerinizi hakaret içermeden yazınız." (videodaki kapanış sorusu tartışma çıkarır diye). Ses değişmedi.
+- #134 kapak: başlık TÜRKÇE KONUŞ / CEZA YEME; kapak renk: ceza makbuzu mühür kırmızısı #B03A2E / eski mürekkep kahvesi #4B3621; ton: soğuk kâğıt grisi (01.12 Hesap 2)
 - #133 kapak: başlık 14 YIL / SÜRGÜN; kapak renk: Osmanlı pasaportu turuncusu #C9752E / sürgün denizi çelik mavisi #4A6B82; ton: soğuk çelik mavisi-gri (30.11 Hesap 2)
 - #131 kapak: başlık BEŞİKTAŞ GALATASARAY / İLK DERBİ; kapak renk: saha çimi yeşili #8DB255 / kömür grisi #3A3A3A; ton: soğuk yeşil-gri (29.11 Hesap 1)
 - #130 kapak: başlık UÇAK YAPTI / CEZA ALDI; kapak renk: uçak motoru pas turuncusu #C8642B / gökyüzü açık mavisi #8FB8DE; ton: açık gri-mavi gökyüzü (29.11 Hesap 1)
