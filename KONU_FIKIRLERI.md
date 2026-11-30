@@ -87,3 +87,6 @@ Hiçbir fikrin bilgisi doğrulanmadı; görsel taraması yapılmadı. Sıra TEK1
 |---|---|---|
 | 68 | Kayseri Tayyare Fabrikası (1926, Junkers ortaklığı) — "Türk havacılığının kayıp hikâyeleri" serisi (#99 Demirağ, #130 Hürkuş devamı) | YEDEK (TEK1 30.11: "yedekte tut"); #99'da adı geçiyor, konu işlenmedi; görsel bakılmadı |
 | 69 | 1994 krizi (5 Nisan kararları) — "büyük krizler" serisi, #129'un devamı | İLERİDE: FB incelemesi sonrası (14.01.2027); 2001 videosuna gelen yorumda öneri olarak istendi |
+| 70 | İstiklal Mahkemeleri (1920-1927) | PARA KAZANINCA (TEK1 30.11): Atatürk dönemi/şapka davaları, FB riski |
+| 71 | Kıyafet yasakları (Güner 2023 listesi): terzi asılması 1776/1791, zeybek kıyafeti, gecelik yasağı, 1910 şapka yasağı, sarık 1829, sırma kaftan | BAZILARI PARA KAZANINCA (TEK1 30.11) |
+| 72 | "Vatandaş Türkçe konuş!" kampanyası (1928) | SÜRÜYOR: TEK1 30.11 seçti, araştırma başladı |
