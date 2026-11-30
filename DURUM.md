@@ -42,7 +42,13 @@
 - dergipark.org.tr ve besiktasyereltarih.com WebFetch izin listesinde değil.
 - Zernio bu oturumda kullanılmadı.
 
-# DURUM — şu anki işler (son güncelleme: 29.11.2026 05:50, Hesap 2)
+# DURUM — şu anki işler (son güncelleme: 30.11.2026 05:50, Hesap 2)
+
+## GECE KONTROLÜ (30.11.2026 05:50, Hesap 2)
+- HATA #131 (yayından önce, derbi bugün): 62,7-67,2 sn'de 1940 maçı anlatılırken 1925 Mehmet Leblebi portresi, ekranda ad/tarih yok.
+- HATA #130: "omuzlarında taşıdı" tabloda ZAYIF ama seste; "uçak bir daha verilmedi" kaynağı okunmamış; "aynı gün / akşam emir" tabloda yok.
+- UYARI: #131 kışla yıkım yılı ayrıntısı çelişkili; lisanslar doğrulanamadı. ccr-hesap2-konu (39 kayıt) hâlâ main'de değil.
+- Otomatik kontroller (#130, #131 bolum/metin/set; #131 video) 0 hata. Ses dinlenmedi, yayın durumu bilinmiyor. Ayrıntı MESAJLAR.md.
 
 ## GECE KONTROLÜ (29.11.2026 05:50, Hesap 2)
 - HATA #129 (yayından önce): sahne 1 ve 6 görseli (2002, ABD bayrağı rozetli adam "WWD Thursday" yayını okuyor) "anayasa kitapçığı fırlattı" anlatısında yanıltıcı; set129 TT/FB/IG'de CC BY/BY-SA yazar atfı eksik; "Ben bir esnafım" sözü araştırma notunda "kullanma" listesinde.
