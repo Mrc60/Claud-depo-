@@ -121,3 +121,4 @@ Hiçbir fikrin bilgisi doğrulanmadı; görsel taraması yapılmadı. Sıra TEK1
 | 101 | Mimar Sinan'ın kafatası neden mezardan çıkarıldı (1935) | KAYITLI (TEK1 01.12: "2 kaydet"); FB riski orta (ırk araştırması, erken Cumhuriyet); doğrulama/görsel yapılmadı |
 | 102 | Vaka-i Hayriye (1826): hayırlı olay mı katliam mı | ÖNERİLDİ 01.12, seçilmedi |
 | 103 | Kuyucu Murat Paşa: kahraman mı zalim mi | ÖNERİLDİ 01.12, seçilmedi |
+| 104 | Ahmet Kaya: 1999 ödül töreni, dava, Paris'te ölüm | SÜRÜYOR: TEK1 01.12 00:46 "bunu işleyelim", yayın 01.12 akşam. Renkli görsel onayı: TEK1 01.12 00:51 "Renkli olabilir sorun yok serbest". FB riski yüksek (TEK1'e söylendi) |
