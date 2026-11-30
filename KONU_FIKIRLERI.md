@@ -97,7 +97,7 @@ Hiçbir fikrin bilgisi doğrulanmadı; görsel taraması yapılmadı. Sıra TEK1
 | 77 | Çok çocuğa madalya, doğum kontrolüne yasak (1930'lar nüfus politikası) | KAYITLI (TEK1 30.11: "1 kaydet"); doğrulama ve görsel taraması yapılmadı |
 | 78 | Mürur tezkeresi: şehirden şehre gitmek için izin kâğıdı (Osmanlı iç pasaportu) | ÖNERİLDİ 30.11, seçilmedi |
 | 79 | Ölüyü evin bahçesine/şehir içine gömme yasağı | ÖNERİLDİ 30.11, seçilmedi |
-| 80 | Tramvay ve vapurda kadın-erkek ayrı bölme (harem perdesi) | ÖNERİLDİ 30.11, seçilmedi |
+| 80 | Tramvay ve vapurda kadın-erkek ayrı bölme (harem perdesi) | TEKRAR: #087 Kadınlara Konan Perdeler ile aynı konu, önerirken kontrol etmedim (Hesap 2 hatası) |
 | 81 | Odun kesen köylüye hapis (1937 Orman Kanunu, yakacak, tezek, af tartışması) | KAYITLI (TEK1 30.11: "1 3 kaydet"); doğrulama ve görsel taraması yapılmadı |
 | 82 | Plajda kadın-erkek ayrı günler/bölümler (İstanbul plajları) | ÖNERİLDİ 30.11, seçilmedi |
 | 83 | Kahve bulunmaz oldu: 1940'larda karaborsa, nohut kahvesi | KAYITLI (TEK1 30.11: "1 3 kaydet"); doğrulama ve görsel taraması yapılmadı |
