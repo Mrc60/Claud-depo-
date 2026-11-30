@@ -1,1 +1,92 @@
-{"bolum":"kaya2","min_w":600,"sorgular":["Istanbul 1999","Istanbul 1990s","Istanbul 1998 street","Taksim 1999","Beyoğlu 1990s","Bosphorus 1999","Paris 2000","Paris 1999 street","Seine Paris 2000","Père Lachaise cemetery","Cimetière du Père-Lachaise allée","Malatya","Malatya old","microphone stage","concert hall audience","award ceremony","bağlama","saz instrument","Kurdish music","newspaper stack 1999","courthouse Istanbul","Charles de Gaulle airport 1999"]}
+{
+ "bolum": "135",
+ "min_w": 500,
+ "sorgular": [],
+ "incele": [],
+ "indir": [
+  {
+   "file": "Le pierre tombale de Ahmet Kaya dans le Cimetière du Père-Lachaise 3.JPG",
+   "ad": "135_mezar3"
+  },
+  {
+   "file": "Le pierre tombale de Ahmet Kaya dans le Cimetière du Père-Lachaise 4.JPG",
+   "ad": "135_mezar4"
+  },
+  {
+   "file": "Ahmet Kaya.jpg",
+   "ad": "135_portre"
+  },
+  {
+   "file": "Grafiti in Okmeydanı, Istanbul.jpg",
+   "ad": "135_grafiti"
+  },
+  {
+   "file": "Ahmet Kaya tombe.jpg",
+   "ad": "135_mezar_tas"
+  },
+  {
+   "file": "Tunel Istanbul 5157.jpg",
+   "ad": "135_tunel"
+  },
+  {
+   "file": "Taksim 4395.jpg",
+   "ad": "135_taksim1"
+  },
+  {
+   "file": "Taksim 5691 cr.jpg",
+   "ad": "135_taksim2"
+  },
+  {
+   "file": "Taksim 6019a.jpg",
+   "ad": "135_taksim3"
+  },
+  {
+   "file": "Paris Sunset on Seine (9811867213).jpg",
+   "ad": "135_seine"
+  },
+  {
+   "file": "Cimetière du Père-Lachaise - 02.jpg",
+   "ad": "135_perelachaise"
+  },
+  {
+   "file": "Cemetery Père-Lachaise in autumn 01.jpg",
+   "ad": "135_perelachaise_sonbahar"
+  },
+  {
+   "file": "Gooseneck microphone on podium with stage bokeh lights 01.jpg",
+   "ad": "135_mikrofon1"
+  },
+  {
+   "file": "Gooseneck microphone on podium with stage bokeh lights 02.jpg",
+   "ad": "135_mikrofon2"
+  },
+  {
+   "file": "Peace Concert Hall Filled Seats.jpg",
+   "ad": "135_salon_dolu"
+  },
+  {
+   "file": "Metropolitan Opera House, a concert by pianist Josef Hofmann - NARA 541890 - Edit.jpg",
+   "ad": "135_konser_salon"
+  },
+  {
+   "file": "Peace Concert Hall Audience.jpg",
+   "ad": "135_salon_seyirci"
+  },
+  {
+   "file": "Bağlama 20210921 (3).jpg",
+   "ad": "135_baglama3"
+  },
+  {
+   "file": "Bağlama 20210921 (4).jpg",
+   "ad": "135_baglama4"
+  },
+  {
+   "file": "Bağlama 20210921 (7).jpg",
+   "ad": "135_baglama7"
+  },
+  {
+   "file": "SAZ Instrument 5270.jpg",
+   "ad": "135_saz"
+  }
+ ]
+}
