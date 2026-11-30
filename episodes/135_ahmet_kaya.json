@@ -1,0 +1,886 @@
+{
+ "series": "Sıradan Değil",
+ "voice": "ana",
+ "takip_cagrisi": false,
+ "episode": 135,
+ "slug": "ahmet_kaya",
+ "title": "Ahmet Kaya ve 10 Şubat 1999 ödül gecesi",
+ "youtube_title": "",
+ "youtube_description": "",
+ "sources": [
+  "Başcı 2015 (Arel Üniv. tezi)",
+  "Hürriyet 11.03.2000",
+  "Hürriyet 17.11.2000",
+  "Hürriyet Daily News 29.10.2013",
+  "NTV 22.07.2020"
+ ],
+ "acilis": "Ödül gecesinde\nçatal bıçaklar",
+ "dis_ses": {
+  "file": "assets/ses/135_ahmet_kaya.mp3",
+  "kesimler": [
+   [
+    [
+     0,
+     8.1
+    ]
+   ],
+   [
+    [
+     8.1,
+     16.1
+    ]
+   ],
+   [
+    [
+     16.1,
+     22.3
+    ]
+   ],
+   [
+    [
+     22.3,
+     27.5
+    ]
+   ],
+   [
+    [
+     27.5,
+     32.5
+    ]
+   ],
+   [
+    [
+     32.5,
+     39.5
+    ]
+   ],
+   [
+    [
+     39.5,
+     45.5
+    ]
+   ],
+   [
+    [
+     45.5,
+     50.2
+    ]
+   ],
+   [
+    [
+     50.2,
+     60.9
+    ]
+   ],
+   [
+    [
+     60.9,
+     66.1
+    ]
+   ],
+   [
+    [
+     66.1,
+     71.6
+    ]
+   ],
+   [
+    [
+     71.6,
+     80.1
+    ]
+   ],
+   [
+    [
+     80.1,
+     85.6
+    ]
+   ],
+   [
+    [
+     85.6,
+     91.6
+    ]
+   ],
+   [
+    [
+     91.6,
+     97.8
+    ]
+   ],
+   [
+    [
+     97.8,
+     103.0
+    ]
+   ],
+   [
+    [
+     103.0,
+     110.0
+    ]
+   ],
+   [
+    [
+     110.0,
+     117.95
+    ]
+   ]
+  ]
+ },
+ "surum": 1,
+ "segments": [
+  {
+   "say": "Ahmet Kaya o gece bir ödül törenindeydi. Ancak birkaç dakika sonra salonda alkışların yerini yuhalamalar,",
+   "caption": "Ahmet Kaya o gece bir ödül törenindeydi. Ancak birkaç dakika sonra salonda alkışların yerini yuhalamalar,",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Sahnede ışıklar önünde kürsü mikrofonu",
+   "bolumler": [
+    {
+     "start": 0,
+     "end": 1.62,
+     "n": 4
+    },
+    {
+     "start": 1.62,
+     "end": 3.78,
+     "n": 4
+    },
+    {
+     "start": 3.78,
+     "end": 5.76,
+     "n": 4
+    },
+    {
+     "start": 5.76,
+     "end": 8.1,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/135_mikrofon1.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.003,
+     0,
+     0.378,
+     1
+    ],
+    "baslik": "Sahnede kürsü mikrofonu (A S M Jobaer, CC BY-SA 4.0)",
+    "kaynak": "Commons",
+    "lisans": "CC BY-SA 4.0",
+    "onay": {
+     "renkli": "TEK1 01.12 ('Renkli olabilir sorun yok serbest')"
+    }
+   }
+  },
+  {
+   "say": "masaların üzerindeki sessizliği ise fırlatılan çatal bıçaklar aldı. Peki o gece neler yaşandı?",
+   "caption": "masaların üzerindeki sessizliği ise fırlatılan çatal bıçaklar aldı. Peki o gece neler yaşandı?",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Koltukları dolu büyük salon ve localar",
+   "bolumler": [
+    {
+     "start": 8.1,
+     "end": 10.34,
+     "n": 4
+    },
+    {
+     "start": 10.34,
+     "end": 12.82,
+     "n": 4
+    },
+    {
+     "start": 12.82,
+     "end": 16.1,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/135_salon_dolu.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.317,
+     0,
+     0.683,
+     1
+    ],
+    "baslik": "Dolu bir konser salonu (Peace Center, CC BY-SA 3.0)",
+    "kaynak": "Commons",
+    "lisans": "CC BY-SA 3.0",
+    "onay": {
+     "renkli": "TEK1 01.12 ('Renkli olabilir sorun yok serbest')"
+    }
+   }
+  },
+  {
+   "say": "10 Şubat 1999, İstanbul. Magazin Gazetecileri Derneğinin ödül töreninde",
+   "caption": "10 Şubat 1999, İstanbul. Magazin Gazetecileri Derneği'nin ödül töreninde",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Taksim Meydanında yürüyen insanlar",
+   "bolumler": [
+    {
+     "start": 16.1,
+     "end": 19.52,
+     "n": 4
+    },
+    {
+     "start": 19.52,
+     "end": 22.3,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/135_taksim1.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.284,
+     0,
+     0.656,
+     1
+    ],
+    "baslik": "İstanbul, Taksim Meydanı (Nevit Dilmen, CC BY-SA 3.0)",
+    "kaynak": "Commons",
+    "lisans": "CC BY-SA 3.0",
+    "onay": {
+     "renkli": "TEK1 01.12 ('Renkli olabilir sorun yok serbest')"
+    }
+   }
+  },
+  {
+   "say": "Ahmet Kaya yılın en iyi sanatçısı ödülünü aldı. Ardından yeni albümünde",
+   "caption": "Ahmet Kaya yılın en iyi sanatçısı ödülünü aldı. Ardından yeni albümünde",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Ahmet Kayanın yüzü, yakın çekim",
+   "bolumler": [
+    {
+     "start": 22.3,
+     "end": 23.98,
+     "n": 4
+    },
+    {
+     "start": 23.98,
+     "end": 25.72,
+     "n": 4
+    },
+    {
+     "start": 25.72,
+     "end": 27.5,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/135_portre.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.289,
+     0,
+     0.711,
+     1
+    ],
+    "baslik": "Ahmet Kaya (ahmetkaya.com, CC BY-SA 3.0)",
+    "kaynak": "Commons",
+    "lisans": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "say": "Kürtçe bir şarkı söyleyeceğini ve bu şarkıya klip çekeceğini açıkladı.",
+   "caption": "Kürtçe bir şarkı söyleyeceğini ve bu şarkıya klip çekeceğini açıkladı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Bankta duran bağlama",
+   "bolumler": [
+    {
+     "start": 27.5,
+     "end": 29.36,
+     "n": 4
+    },
+    {
+     "start": 29.36,
+     "end": 30.86,
+     "n": 4
+    },
+    {
+     "start": 30.86,
+     "end": 32.48,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/135_baglama3.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.125,
+     0,
+     0.875,
+     1
+    ],
+    "baslik": "Bağlama (Sakhalinio, CC BY-SA 4.0)",
+    "kaynak": "Commons",
+    "lisans": "CC BY-SA 4.0",
+    "onay": {
+     "renkli": "TEK1 01.12 ('Renkli olabilir sorun yok serbest')"
+    }
+   }
+  },
+  {
+   "say": "Bu sözler üzerine salonda yuhalamalar başladı. Ahmet Kaya ve eşinin masasına çatal bıçaklar fırlatıldı.",
+   "caption": "Bu sözler üzerine salonda yuhalamalar başladı. Ahmet Kaya ve eşinin masasına çatal bıçaklar fırlatıldı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Ayakta duran kalabalık seyirci, sahne ışıkları",
+   "bolumler": [
+    {
+     "start": 32.5,
+     "end": 33.98,
+     "n": 4
+    },
+    {
+     "start": 33.98,
+     "end": 36.2,
+     "n": 4
+    },
+    {
+     "start": 36.2,
+     "end": 37.88,
+     "n": 4
+    },
+    {
+     "start": 37.88,
+     "end": 39.5,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/135_salon_seyirci.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.232,
+     0,
+     0.607,
+     1
+    ],
+    "baslik": "Konser salonunda ayakta seyirciler (Peace Center, CC BY-SA 4.0)",
+    "kaynak": "Commons",
+    "lisans": "CC BY-SA 4.0",
+    "onay": {
+     "renkli": "TEK1 01.12 ('Renkli olabilir sorun yok serbest')"
+    }
+   }
+  },
+  {
+   "say": "Ardından Serdar Ortaç bu açıklamaya tepki olarak sahneye çıkıp Onuncu Yıl Marşını söyledi.",
+   "caption": "Ardından Serdar Ortaç bu açıklamaya tepki olarak sahneye çıkıp Onuncu Yıl Marşı'nı söyledi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Sahne ve dolu salon, siyah-beyaz",
+   "bolumler": [
+    {
+     "start": 39.5,
+     "end": 41.2,
+     "n": 4
+    },
+    {
+     "start": 41.2,
+     "end": 43.06,
+     "n": 4
+    },
+    {
+     "start": 43.06,
+     "end": 45.5,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/135_konser_salon.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0.329,
+     0,
+     0.671,
+     1
+    ],
+    "baslik": "Büyük bir salonda konser (NARA 541890, kamu malı)",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Yaşanan baskı karşısında Ahmet Kaya salonu terk etmek zorunda kaldı.",
+   "caption": "Yaşanan baskı karşısında Ahmet Kaya salonu terk etmek zorunda kaldı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Eski tramvay ve yürüyen insanlar",
+   "bolumler": [
+    {
+     "start": 45.5,
+     "end": 47.34,
+     "n": 4
+    },
+    {
+     "start": 47.34,
+     "end": 48.84,
+     "n": 4
+    },
+    {
+     "start": 48.84,
+     "end": 50.2,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/135_tunel.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.264,
+     0,
+     0.636,
+     1
+    ],
+    "baslik": "İstanbul, Tünel meydanı (Nevit Dilmen, CC BY-SA 3.0)",
+    "kaynak": "Commons",
+    "lisans": "CC BY-SA 3.0",
+    "onay": {
+     "renkli": "TEK1 01.12 ('Renkli olabilir sorun yok serbest')"
+    }
+   }
+  },
+  {
+   "say": "Ancak olaylar o geceyle sınırlı kalmadı. Birkaç gün sonra bir gazete Ahmet Kayanın 1993te Berlinde verdiği konserin fotoğraflarını yayımladı.",
+   "caption": "Ancak olaylar o geceyle sınırlı kalmadı. Birkaç gün sonra bir gazete Ahmet Kaya'nın 1993'te Berlin'de verdiği konserin fotoğraflarını yayımladı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Tramvay yolu ve yürüyen insanlar",
+   "bolumler": [
+    {
+     "start": 50.2,
+     "end": 52.0,
+     "n": 4
+    },
+    {
+     "start": 52.0,
+     "end": 54.02,
+     "n": 4
+    },
+    {
+     "start": 54.02,
+     "end": 55.82,
+     "n": 4
+    },
+    {
+     "start": 55.82,
+     "end": 58.66,
+     "n": 4
+    },
+    {
+     "start": 58.66,
+     "end": 60.9,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/135_taksim2.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.15,
+     0,
+     0.51,
+     1
+    ],
+    "baslik": "İstanbul, Taksim (Nevit Dilmen, CC BY-SA 3.0)",
+    "kaynak": "Commons",
+    "lisans": "CC BY-SA 3.0",
+    "onay": {
+     "renkli": "TEK1 01.12 ('Renkli olabilir sorun yok serbest')"
+    }
+   }
+  },
+  {
+   "say": "Bu fotoğraflar yüzünden hakkında dava açıldı ve kısa bir süre tutuklandı.",
+   "caption": "Bu fotoğraflar yüzünden hakkında dava açıldı ve kısa bir süre tutuklandı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Bayrak direği, Atatürk Kültür Merkezi ve yürüyen insanlar",
+   "bolumler": [
+    {
+     "start": 60.9,
+     "end": 62.74,
+     "n": 4
+    },
+    {
+     "start": 62.74,
+     "end": 64.46,
+     "n": 4
+    },
+    {
+     "start": 64.46,
+     "end": 66.1,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/135_taksim3.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.434,
+     0,
+     0.806,
+     1
+    ],
+    "baslik": "İstanbul, Taksim (Nevit Dilmen, CC BY-SA 3.0)",
+    "kaynak": "Commons",
+    "lisans": "CC BY-SA 3.0",
+    "onay": {
+     "renkli": "TEK1 01.12 ('Renkli olabilir sorun yok serbest')"
+    }
+   }
+  },
+  {
+   "say": "Haziran 1999da Türkiyeden ayrılıp Parise gitti. Mart 2000de ise",
+   "caption": "Haziran 1999'da Türkiye'den ayrılıp Paris'e gitti. Mart 2000'de ise",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Gün batımında Seine nehri ve köprü",
+   "bolumler": [
+    {
+     "start": 66.1,
+     "end": 69.12,
+     "n": 4
+    },
+    {
+     "start": 69.12,
+     "end": 71.6,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/135_seine.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.293,
+     0,
+     0.707,
+     1
+    ],
+    "baslik": "Paris, Seine nehri (Gary Todd, CC0)",
+    "kaynak": "Commons",
+    "lisans": "CC0",
+    "onay": {
+     "renkli": "TEK1 01.12 ('Renkli olabilir sorun yok serbest')"
+    }
+   }
+  },
+  {
+   "say": "Berlin konserindeki sözleri nedeniyle gıyabında, yani kendisi yokken 3 yıl 9 ay hapis cezasına çarptırıldı.",
+   "caption": "Berlin konserindeki sözleri nedeniyle gıyabında, yani kendisi yokken 3 yıl 9 ay hapis cezasına çarptırıldı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Masada yatan bağlamanın gövdesi",
+   "bolumler": [
+    {
+     "start": 71.6,
+     "end": 74.06,
+     "n": 4
+    },
+    {
+     "start": 74.06,
+     "end": 76.68,
+     "n": 4
+    },
+    {
+     "start": 76.68,
+     "end": 77.92,
+     "n": 4
+    },
+    {
+     "start": 77.92,
+     "end": 80.1,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/135_baglama7.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.569,
+     0,
+     0.991,
+     1
+    ],
+    "baslik": "Bağlama (Sakhalinio, CC BY-SA 4.0)",
+    "kaynak": "Commons",
+    "lisans": "CC BY-SA 4.0",
+    "onay": {
+     "renkli": "TEK1 01.12 ('Renkli olabilir sorun yok serbest')"
+    }
+   }
+  },
+  {
+   "say": "Türkiyeye bir daha dönemedi. 16 Kasım 2000de henüz 43 yaşındayken",
+   "caption": "Türkiye'ye bir daha dönemedi. 16 Kasım 2000'de henüz 43 yaşındayken",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Eski mezar taşları ve ağaçlar",
+   "bolumler": [
+    {
+     "start": 80.1,
+     "end": 81.74,
+     "n": 4
+    },
+    {
+     "start": 81.74,
+     "end": 84.24,
+     "n": 4
+    },
+    {
+     "start": 84.24,
+     "end": 85.6,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/135_perelachaise.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0.289,
+     0,
+     0.711,
+     1
+    ],
+    "baslik": "Paris, Père-Lachaise Mezarlığı (Carlos Delgado, CC BY-SA 3.0)",
+    "kaynak": "Commons",
+    "lisans": "CC BY-SA 3.0",
+    "onay": {
+     "renkli": "TEK1 01.12 ('Renkli olabilir sorun yok serbest')"
+    }
+   }
+  },
+  {
+   "say": "Pariste kalp krizi sonucu hayatını kaybetti ve orada toprağa verildi.",
+   "caption": "Paris'te kalp krizi sonucu hayatını kaybetti ve orada toprağa verildi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Sonbahar ağaçları ve mezar şapelleri",
+   "bolumler": [
+    {
+     "start": 85.6,
+     "end": 87.44,
+     "n": 4
+    },
+    {
+     "start": 87.44,
+     "end": 89.72,
+     "n": 4
+    },
+    {
+     "start": 89.72,
+     "end": 91.6,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/135_perelachaise_sonbahar.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.346,
+     0,
+     0.754,
+     1
+    ],
+    "baslik": "Père-Lachaise Mezarlığı, sonbahar (P.-Y. Beaudouin, CC BY-SA 3.0)",
+    "kaynak": "Commons",
+    "lisans": "CC BY-SA 3.0",
+    "onay": {
+     "renkli": "TEK1 01.12 ('Renkli olabilir sorun yok serbest')"
+    }
+   }
+  },
+  {
+   "say": "Yıllar sonra 2013te Cumhurbaşkanlığı Kültür ve Sanat Büyük Ödülüne layık görüldü.",
+   "caption": "Yıllar sonra 2013'te Cumhurbaşkanlığı Kültür ve Sanat Büyük Ödülü'ne layık görüldü.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Mermer mezar taşı, yanında çiçekler",
+   "bolumler": [
+    {
+     "start": 91.6,
+     "end": 94.7,
+     "n": 4
+    },
+    {
+     "start": 94.7,
+     "end": 96.02,
+     "n": 4
+    },
+    {
+     "start": 96.02,
+     "end": 97.8,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/135_mezar3.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0.339,
+     0,
+     0.761,
+     1
+    ],
+    "baslik": "Ahmet Kayanın Père-Lachaisedeki mezar taşı (Takabeg, CC BY-SA 3.0)",
+    "kaynak": "Commons",
+    "lisans": "CC BY-SA 3.0",
+    "onay": {
+     "renkli": "TEK1 01.12 ('Renkli olabilir sorun yok serbest')"
+    }
+   }
+  },
+  {
+   "say": "Serdar Ortaç da \"O sahnede olmaktan pişmanım\" diyerek özür diledi.",
+   "caption": "Serdar Ortaç da \"O sahnede olmaktan pişmanım\" diyerek özür diledi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Çiçeklerle dolu beyaz mezar",
+   "bolumler": [
+    {
+     "start": 97.8,
+     "end": 99.18,
+     "n": 4
+    },
+    {
+     "start": 99.18,
+     "end": 101.66,
+     "n": 4
+    },
+    {
+     "start": 101.66,
+     "end": 103.0,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/135_mezar_tas.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.126,
+     0,
+     0.874,
+     1
+    ],
+    "baslik": "Ahmet Kayanın mezarı ve çiçekler (CC0)",
+    "kaynak": "Commons",
+    "lisans": "CC0",
+    "onay": {
+     "renkli": "TEK1 01.12 ('Renkli olabilir sorun yok serbest')"
+    }
+   }
+  },
+  {
+   "say": "Peki sizce yıllar sonra gelen özür ve ödül Ahmet Kaya ve ailesinin yaşadıklarını telafi edebilir mi?",
+   "caption": "Peki sizce yıllar sonra gelen özür ve ödül Ahmet Kaya ve ailesinin yaşadıklarını telafi edebilir mi?",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Mermer taşa kazınmış dizeler",
+   "bolumler": [
+    {
+     "start": 103.0,
+     "end": 105.08,
+     "n": 4
+    },
+    {
+     "start": 105.08,
+     "end": 106.62,
+     "n": 4
+    },
+    {
+     "start": 106.62,
+     "end": 108.12,
+     "n": 4
+    },
+    {
+     "start": 108.12,
+     "end": 110.0,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/135_mezar4.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0.025,
+     0,
+     0.775,
+     1
+    ],
+    "baslik": "Ahmet Kayanın mezar taşındaki dizeler (Takabeg, CC BY-SA 3.0)",
+    "kaynak": "Commons",
+    "lisans": "CC BY-SA 3.0",
+    "onay": {
+     "renkli": "TEK1 01.12 ('Renkli olabilir sorun yok serbest')"
+    }
+   }
+  },
+  {
+   "say": "Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "caption": "Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Çardakta duran bağlama",
+   "bolumler": [
+    {
+     "start": 110.0,
+     "end": 113.44,
+     "n": 4
+    },
+    {
+     "start": 113.44,
+     "end": 115.88,
+     "n": 4
+    },
+    {
+     "start": 115.88,
+     "end": 117.95,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/135_baglama4.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.125,
+     0,
+     0.875,
+     1
+    ],
+    "baslik": "Bağlama (Sakhalinio, CC BY-SA 4.0)",
+    "kaynak": "Commons",
+    "lisans": "CC BY-SA 4.0",
+    "onay": {
+     "renkli": "TEK1 01.12 ('Renkli olabilir sorun yok serbest')"
+    }
+   }
+  }
+ ]
+}
