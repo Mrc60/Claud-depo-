@@ -1,92 +1,26 @@
 {
- "bolum": "135",
+ "bolum": "136",
  "min_w": 500,
- "sorgular": [],
+ "sorgular": [
+  "Maraş 1920",
+  "Marash 1920",
+  "Marach 1920",
+  "Marash 1919",
+  "Kahramanmaraş old photo",
+  "Sütçü İmam",
+  "incategory:\"Franco-Turkish War\"",
+  "French troops Cilicia 1920",
+  "Armée du Levant Cilicie",
+  "Near East Relief Marash",
+  "Marash American hospital",
+  "Kahramanmaraş Ulu Camii eski",
+  "Kahramanmaraş kalesi eski",
+  "Maraş müdafaası",
+  "Cilicia 1920 French occupation",
+  "Adana 1920 French army",
+  "Kuva-yi Milliye 1920",
+  "Turkish War of Independence militia"
+ ],
  "incele": [],
- "indir": [
-  {
-   "file": "File:Le pierre tombale de Ahmet Kaya dans le Cimetière du Père-Lachaise 3.JPG",
-   "ad": "135_mezar3.jpg"
-  },
-  {
-   "file": "File:Le pierre tombale de Ahmet Kaya dans le Cimetière du Père-Lachaise 4.JPG",
-   "ad": "135_mezar4.jpg"
-  },
-  {
-   "file": "File:Ahmet Kaya.jpg",
-   "ad": "135_portre.jpg"
-  },
-  {
-   "file": "File:Grafiti in Okmeydanı, Istanbul.jpg",
-   "ad": "135_grafiti.jpg"
-  },
-  {
-   "file": "File:Ahmet Kaya tombe.jpg",
-   "ad": "135_mezar_tas.jpg"
-  },
-  {
-   "file": "File:Tunel Istanbul 5157.jpg",
-   "ad": "135_tunel.jpg"
-  },
-  {
-   "file": "File:Taksim 4395.jpg",
-   "ad": "135_taksim1.jpg"
-  },
-  {
-   "file": "File:Taksim 5691 cr.jpg",
-   "ad": "135_taksim2.jpg"
-  },
-  {
-   "file": "File:Taksim 6019a.jpg",
-   "ad": "135_taksim3.jpg"
-  },
-  {
-   "file": "File:Paris Sunset on Seine (9811867213).jpg",
-   "ad": "135_seine.jpg"
-  },
-  {
-   "file": "File:Cimetière du Père-Lachaise - 02.jpg",
-   "ad": "135_perelachaise.jpg"
-  },
-  {
-   "file": "File:Cemetery Père-Lachaise in autumn 01.jpg",
-   "ad": "135_perelachaise_sonbahar.jpg"
-  },
-  {
-   "file": "File:Gooseneck microphone on podium with stage bokeh lights 01.jpg",
-   "ad": "135_mikrofon1.jpg"
-  },
-  {
-   "file": "File:Gooseneck microphone on podium with stage bokeh lights 02.jpg",
-   "ad": "135_mikrofon2.jpg"
-  },
-  {
-   "file": "File:Peace Concert Hall Filled Seats.jpg",
-   "ad": "135_salon_dolu.jpg"
-  },
-  {
-   "file": "File:Metropolitan Opera House, a concert by pianist Josef Hofmann - NARA 541890 - Edit.jpg",
-   "ad": "135_konser_salon.jpg"
-  },
-  {
-   "file": "File:Peace Concert Hall Audience.jpg",
-   "ad": "135_salon_seyirci.jpg"
-  },
-  {
-   "file": "File:Bağlama 20210921 (3).jpg",
-   "ad": "135_baglama3.jpg"
-  },
-  {
-   "file": "File:Bağlama 20210921 (4).jpg",
-   "ad": "135_baglama4.jpg"
-  },
-  {
-   "file": "File:Bağlama 20210921 (7).jpg",
-   "ad": "135_baglama7.jpg"
-  },
-  {
-   "file": "File:SAZ Instrument 5270.jpg",
-   "ad": "135_saz.jpg"
-  }
- ]
+ "indir": []
 }
