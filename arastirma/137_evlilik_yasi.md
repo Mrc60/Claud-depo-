@@ -29,3 +29,9 @@ Okumadım (raporlardan): Akıntürk 1972 AÜHFD; Semiz (Velidedeoğlu alıntıs�
 
 ## FB riski
 Konu hukuk tarihi; "çocuk evliliği" ifadesi kapak/açıklamada YOK. Uludağ'ın "60 yaşında erkek 15 yaşındaki kız" sözü sese girmez (dağıtım riski).
+
+## Görsel durumu (02.12.2026 00:00, 2 tur Commons + Europeana)
+- 144 aday tarandı. İndirilen 11'in 8'i eski bölümlerde kullanılmış (kontrol.py gorsel HATA): Ankara 1938 (#133), Ankara bina LOC (#60), Atatürk nüfus cüzdanı (#21), Ballıkpınar sinema (#24), Fevzi Çakmak kızı düğünü (#126/#26/#36), Cumhuriyet Bulvarı (#53), eski Meclis 1935 (#9), Ulus (#94).
+- Temiz kalan 3: Rukiye Erkin düğünü 1930 (Atatürk var), Halit Mengi kızı düğünü 1937 (Atatürk var), Şükrü Saraçoğlu portresi.
+- 2. tur yeni adaylar zayıf: köylü yaşlı kadın (Bahar, Flickr, lisans bakılacak), Vetulani çiftçilerle (Türkiye 1930'lar?), Edirne Belediye meclisi 1930, kız lisesi (Atatürk). Köy düğünü, nikâh memuru, mahkeme salonu: YOK.
+- Europeana: Türkiye'ye ait uygun fotoğraf yok.
