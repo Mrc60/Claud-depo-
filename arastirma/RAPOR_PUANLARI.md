@@ -20,3 +20,12 @@ Her araştırma turunda gelen raporlar sıralanır ve 10 üzerinden puanlanır.
 | 4 | ChatGPT Derin Araştırma (GPT-6) | 6.5 | Top kazasıyla ölümü buldu, 1657 sayılı kanun. Eksi: 1 görsel; rapora lisanssız site görselleri gömdü; bağlantılarda utm izi. |
 | 5 | Perplexity | 5.5 | Bilgiler düzgün ama yüzeysel, 0 görsel, çoğu "doğrulanamadı". |
 Benim kontrolüm: top kazasıyla ölüm (Eyicil 2020 s.~75 + Atatürk Ansiklopedisi, ikisini de okudum), bayrak olayı 28 Kasım 1919 (Eyicil + Özbey), hutbe sahibi tartışmalı (Eyicil) doğrulandı.
+
+## #137 Evlenme yaşı (01.12.2026)
+| Araç | Puan | Not |
+|---|---|---|
+| Genspark | 8.5 | RG doğru, Akıntürk/Semiz alıntıları, af kanunları doğru; S.260 gerekçe rakamlarını bulamadı |
+| ChatGPT | 8 | Tutanakta 60 bin + Uludağ itirazını buldu; 1945/1950 tescil kanunları (doğrulanmadı) |
+| Vibe (GLM) | 7.5 | S.260 gerekçe rakamlarını buldu (en iyi birincil); RG tarihi, 3716 ve 1926 istisna yaşı yanlış |
+| Perplexity | 6.5 | Temel bilgiler doğru; gerekçeyi 2001 metninden aktardı; 0 görsel |
+| Manus | - | Rapor gelmedi |

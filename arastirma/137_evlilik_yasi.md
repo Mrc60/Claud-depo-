@@ -1,0 +1,31 @@
+# Claude raporu — #137 Evlenme yaşı 1926-1938 (araştırma notu, 01.12.2026)
+
+ÖZET (23:55): Görsel: rapor adayları 5 (Fevzi Çakmak kızı düğünü 1931, Rukiye Erkin düğünü 1930, Halit Mengi kızı düğünü 1937 [Atatürk], Bundesarchiv 1929 düğün [Atatürk], LOC Türk gelini 1914 [Underwood: #56 tekrar riski]). Kendi Commons taraması çalışıyor. Gereken ~14-16 görsel. Doğrulanan iddia: 9, kaynak: 8 (6'sını ben okudum, birincil).
+
+## Ben okudum (birincil)
+1. 743 sayılı Kanun, TBMM Kanunlar C.4 (kanuntbmmc00400743.pdf), m.88 asıl metin.
+2. 3453 sayılı Kanun, TBMM Kanunlar C.18 (kanuntbmmc01803453.pdf): kabul 15.6.1938, RG 28.6.1938 sayı 3945.
+3. TBMM S. Sayısı 260 (tbmm05026076ss0260.pdf): hükümet gerekçesi + Adliye Encümeni mazbatası (10.6.1938).
+4. TBMM Zabıt Ceridesi D.5 C.26 İ.76, 15.6.1938 (tbmm05026076.pdf): Meclis görüşmesi.
+5. 2330 sayılı Af Kanunu, TBMM Kanunlar C.12: kabul 26.10.1933, RG 28.10.1933 sayı 2540, m.16.
+6. 4721 sayılı TMK (mevzuat.gov.tr), m.124.
+7. TDV İA "Hukūk-ı Âile Kararnâmesi" (1917).
+Okumadım (raporlardan): Akıntürk 1972 AÜHFD; Semiz (Velidedeoğlu alıntısı); 4727 (1945) ve 5524 (1950) tescil kanunları (NVI PDF indirilemedi); 1826 (1974), 2526 (1981).
+
+## Doğrulanan (birincil metinden)
+- 1926 m.88: "Erkek on sekiz ve kadın on yedi yaşını ikmal etmedikçe evlenemez." Hâkim izniyle iki cins için 15. (743 metni; 3453 gerekçesi dolaylı)
+- 1938, 3453: erkek 17, kadın 15; hâkim izniyle erkek 15, kadın 14. Kabul 15.6.1938, RG 28.6.1938/3945. (3453 metni; tutanak)
+- Gerekçe: 88. madde İsviçre m.96'dan alındı, İsviçre'den düşük tutuldu ama "on bir senelik tatbikat" uymadığını gösterdi. Yaş tashihi davaları 1935: 33.953, 1936: 40.899, 1937: 61.806. Evlenme izni talepleri 1935: 900, 1936: 1.264, 1937: 2.085. İstanbul ve Ankara'da yaş tashihi davalarının %80'den fazlası evlenme ehliyeti için. (S.260)
+- Meclis: Saraçoğlu "her sene 60 bin" yaş tashihi davası, bunun vatandaşları "mücrim" (suçlu) kıldığını söyledi. Ahmed İhsan Tokgöz (Ordu): köyde muhtarlık yaptı, her evlenmede iki şahit "17 değil 18'dir" dedi. Encümen: kanunla "yalan şahitliğin önüne geçilmiş olacak". (Tutanak 15.6.1938)
+- Karşı çıkan: Dr. Osman Şevki Uludağ (Konya, hekim): Sıhhiye encümenine gönderilsin dedi; "15 yaşındaki kız doğurur mu"; "16 yaşına kadar sinemaya girmeyen çocuklar 15 yaşında nasıl evlenebilirler". Kanun yine de aynı gün kabul edildi. (Tutanak)
+- 2330 (1933) m.16: 4.10.1926 öncesi nikâhla evlenmeler ve resmî nikâhsız birleşmelerden doğan çocuklar tescil edildi. (Kanun metni)
+- 2001 4721 m.124: erkek ve kadın 17, hâkim izniyle 16; yürürlük 1.1.2002. (Mevzuat)
+- 1917: tam ehliyet erkek 18, kız 17. (TDV; ikinci kaynak okunmadı, sese koyulursa okunacak)
+
+## Raporlardaki hatalar
+- Vibe: RG "16 Haziran" yanlış (28.6.1938). 1981 kanunu "3716" yanlış (2526). 1926 istisna yaşı "kızlarda 14-15" yanlış (1926'da iki cins için 15; 14 1938'de geldi).
+- Genspark: "köylerde nüfusa geç yazılma gerekçede yok" eksik; gerekçenin ana konusu yaş tashihi davaları.
+- Perplexity: "Akdeniz memleketi ... 15/14" alıntısı 1938 değil 2001 gerekçesinden aktarma; birincil değil.
+
+## FB riski
+Konu hukuk tarihi; "çocuk evliliği" ifadesi kapak/açıklamada YOK. Uludağ'ın "60 yaşında erkek 15 yaşındaki kız" sözü sese girmez (dağıtım riski).
