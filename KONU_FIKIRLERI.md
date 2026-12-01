@@ -128,7 +128,7 @@ Hiçbir fikrin bilgisi doğrulanmadı; görsel taraması yapılmadı. Sıra TEK1
 | 108 | 1934 radyoda alaturka (Türk sanat müziği) yasağı | ELDE: TEK1 01.12 22:41; görsel orta |
 | 109 | Marshall Planı traktörleri ve köyden kente göç | ÖNERİLDİ 01.12, seçilmedi |
 | 110 | Başkent neden Ankara oldu (1923) | ÖNERİLDİ 01.12, seçilmedi |
-| 111 | Kızların evlilik yaşı: Medeni Kanun'da yaş 1938'de düşürüldü | ELDE: TEK1 01.12 23:03 'kaydet'; FB orta risk (çocuk evliliği), tarih doğrulanmadı |
+| 111 | Kızların evlilik yaşı: Medeni Kanun'da yaş 1938'de düşürüldü | SÜRÜYOR: TEK1 01.12 23:13 'bunu yapalım'; FB orta risk (çocuk evliliği) |
 | 112 | Haşhaş yasağı 1971-1974: ABD baskısı, yasak ve kaldırılış | ELDE: TEK1 01.12 23:03 'kaydet'; görsel zayıf, FB orta risk |
 | 113 | Gecekondu: bir gecede çatısı kapanan ev yıkılamazdı | ÖNERİLDİ 01.12, seçilmedi |
 | 114 | 1934 kadın milletvekilleri: tek listeden 18 kadın | ÖNERİLDİ 01.12, seçilmedi |
@@ -138,3 +138,27 @@ Hiçbir fikrin bilgisi doğrulanmadı; görsel taraması yapılmadı. Sıra TEK1
 | 118 | İlk Türk güzellik yarışması (1929) ve 1932 dünya güzeli | ÖNERİLDİ 01.12 (Hesap 2 önerisi); 'ailesi reddetti' doğrulanmadı |
 | 119 | Karma eğitim (1927): kız ve erkek aynı sınıfta | ÖNERİLDİ 01.12 |
 | 120 | 1934 olaylı derbi, kulüpler yıllarca karşılaşmadı | ÖNERİLDİ 01.12; doğrulanmadı |
+| 121 | Sarıkamış Harekâtı | bkz. 61; 22 Aralık için öncelik (Hesap 2 önerisi) (GPT listesi 01.12) |
+| 122 | Türkiye adı nereden geliyor | ÖNERİLDİ (GPT, TEK1 ❤️); risk düşük (GPT listesi 01.12) |
+| 123 | Devşirme: zulüm mü fırsat mı | ÖNERİLDİ (GPT); tartışma yüksek, risk düşük-orta (GPT listesi 01.12) |
+| 124 | Harem dizilerdeki gibi miydi | ÖNERİLDİ (GPT) (GPT listesi 01.12) |
+| 125 | Fatih zehirlenerek mi öldü (1481) | ÖNERİLDİ (GPT); Fatih portresi #89'da kullanıldı (GPT listesi 01.12) |
+| 126 | Hilafet gerçekten Mısır'dan mı getirildi (1517) | ÖNERİLDİ (GPT); din, orta risk (GPT listesi 01.12) |
+| 127 | 16 Mart 1920 İstanbul'un işgali, Meclis basıldı, Malta sürgünleri | ÖNERİLDİ (GPT, TEK1 👍) (GPT listesi 01.12) |
+| 128 | İzmir yangını 1922: sorumluluk tartışması | 14 OCAK SONRASI; etnik kavga riski (GPT listesi 01.12) |
+| 129 | 1944 Irkçılık-Turancılık davası | 14 OCAK SONRASI (TEK1 👍) (GPT listesi 01.12) |
+| 130 | Menemen olayı 1930 | 14 OCAK SONRASI (GPT listesi 01.12) |
+| 131 | Serbest Cumhuriyet Fırkası 1930 | 14 OCAK SONRASI (GPT listesi 01.12) |
+| 132 | İstiklâl Mahkemelerinde temyiz hakkı | 14 OCAK SONRASI (GPT listesi 01.12) |
+| 133 | 1926 İzmir suikastı davası ve tasfiye | 14 OCAK SONRASI (GPT listesi 01.12) |
+| 134 | Muhalif gazeteler kapatıldı / sansür | 14 OCAK SONRASI (GPT listesi 01.12) |
+| 135 | Mezarı açılan Osmanlı şehzadeleri | 14 OCAK SONRASI (GPT listesi 01.12) |
+| 136 | Osmanlı'da ölüm kararı nasıl verilirdi | 14 OCAK SONRASI (GPT listesi 01.12) |
+| 137 | Dersim 1937-38 | YÜKSEK RİSK; karar TEK1'in (GPT listesi 01.12) |
+| 138 | Şeyh Said isyanı sonrası yargılamalar | YÜKSEK RİSK (GPT listesi 01.12) |
+| 139 | Seyit Rıza'nın yaşı ve idamı | YÜKSEK RİSK (GPT listesi 01.12) |
+| 140 | Erdal Eren | YÜKSEK RİSK (GPT listesi 01.12) |
+| 141 | 12 Eylül 1980 | YÜKSEK RİSK (GPT listesi 01.12) |
+| 142 | Talat Aydemir 1962-63 | YÜKSEK RİSK (GPT listesi 01.12) |
+| 143 | 1934 Trakya olayları | YÜKSEK RİSK (GPT listesi 01.12) |
+| 144 | Kadın çalışması tepkisi / İstanbul'da kaldırılan meslek / binlerce insan mahkemelik eden kanun | NETLEŞMELİ (hangi meslek, hangi kanun) (GPT listesi 01.12) |
