@@ -10,3 +10,13 @@ Her araştırma turunda gelen raporlar sıralanır ve 10 üzerinden puanlanır.
 | 3 | 1. rapor (6f0d2261) | 7.5 | Beraat / Berlin cezası ayrımını ve 10. Yıl Marşı düzeltmesini yakaladı; ama 2026 haber siteleri ve Medyafaresi gibi ikincil kaynaklara çok dayandı |
 | 4 | 2. rapor (7f814423) | 6.5 | Başcı tezi, TİHV raporları, MGD 2012 ödülü iyi; ama telifli/ticari görseller önerdi (X hesabı, satış siteleri), bazı kaynaklar belirsiz |
 | 5 | 3. rapor (16c73e4e) | 6 | Dürüst ("tezi okumadım"), ama çoğu köşe yazısı ve biyografi sitesi; derinlik az |
+
+## Sütçü İmam / Maraş Savunması (01.12.2026, 5 rapor)
+| Sıra | Araç | Puan | Gerekçe |
+|---|---|---|---|
+| 1 | Genspark Süper Ajan | 9 | 11 görsel (lisans sayfası verili), en iyi çelişki tablosu (1871/1878, asker sayısı, Çukur/Uzunoluk), Eyicil'i gerçekten okumuş (top kazası, bayrak 28 Kasım, hutbe sahibinin adı doğrulanamadı), TBMM 1925 zabıt kaydı. Eksi: metinde bozuk karakter, bazı görsel tarihleri karışık. |
+| 2 | Vibe (Mistral, GLM 5.3 Flash) | 7.5 | 16 görsel ama 7'si günümüz renkli; Kerr'in alternatif anlatısı ve kayıp aralığı iyi. Eksi: "Rıdvan Hoca akademik kesin" dedi (Eyicil tartışmalı diyor), 14446'yı karar no sandı. |
+| 3 | Manus | 7 | Çok dikkatli: Hasan Tahsin "ilk kurşun" için Vural makaleleri, hutbe sahibi tartışmalı, 30/31 Ekim farkı. Eksi: 0 görsel (panoramayı fazla temkinle eledi). |
+| 4 | ChatGPT Derin Araştırma (GPT-6) | 6.5 | Top kazasıyla ölümü buldu, 1657 sayılı kanun. Eksi: 1 görsel; rapora lisanssız site görselleri gömdü; bağlantılarda utm izi. |
+| 5 | Perplexity | 5.5 | Bilgiler düzgün ama yüzeysel, 0 görsel, çoğu "doğrulanamadı". |
+Benim kontrolüm: top kazasıyla ölüm (Eyicil 2020 s.~75 + Atatürk Ansiklopedisi, ikisini de okudum), bayrak olayı 28 Kasım 1919 (Eyicil + Özbey), hutbe sahibi tartışmalı (Eyicil) doğrulandı.
