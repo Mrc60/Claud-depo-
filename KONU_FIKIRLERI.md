@@ -128,3 +128,7 @@ Hiçbir fikrin bilgisi doğrulanmadı; görsel taraması yapılmadı. Sıra TEK1
 | 108 | 1934 radyoda alaturka (Türk sanat müziği) yasağı | ELDE: TEK1 01.12 22:41; görsel orta |
 | 109 | Marshall Planı traktörleri ve köyden kente göç | ÖNERİLDİ 01.12, seçilmedi |
 | 110 | Başkent neden Ankara oldu (1923) | ÖNERİLDİ 01.12, seçilmedi |
+| 111 | Kızların evlilik yaşı: Medeni Kanun'da yaş 1938'de düşürüldü | ELDE: TEK1 01.12 23:03 'kaydet'; FB orta risk (çocuk evliliği), tarih doğrulanmadı |
+| 112 | Haşhaş yasağı 1971-1974: ABD baskısı, yasak ve kaldırılış | ELDE: TEK1 01.12 23:03 'kaydet'; görsel zayıf, FB orta risk |
+| 113 | Gecekondu: bir gecede çatısı kapanan ev yıkılamazdı | ÖNERİLDİ 01.12, seçilmedi |
+| 114 | 1934 kadın milletvekilleri: tek listeden 18 kadın | ÖNERİLDİ 01.12, seçilmedi |
