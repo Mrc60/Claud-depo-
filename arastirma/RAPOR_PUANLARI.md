@@ -28,4 +28,4 @@ Benim kontrolüm: top kazasıyla ölüm (Eyicil 2020 s.~75 + Atatürk Ansikloped
 | ChatGPT | 8 | Tutanakta 60 bin + Uludağ itirazını buldu; 1945/1950 tescil kanunları (doğrulanmadı) |
 | Vibe (GLM) | 7.5 | S.260 gerekçe rakamlarını buldu (en iyi birincil); RG tarihi, 3716 ve 1926 istisna yaşı yanlış |
 | Perplexity | 6.5 | Temel bilgiler doğru; gerekçeyi 2001 metninden aktardı; 0 görsel |
-| Manus | - | Rapor gelmedi |
+| Manus | 8.5 | En dikkatli ayrım (Akıntürk 1972 gerekçesi 1938 değil), tescil kanunları listesi; "64 bin" tutanakta bulunamadı; 7 görsel, 4ünde Atatürk |

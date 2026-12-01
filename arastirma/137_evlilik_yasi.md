@@ -35,3 +35,5 @@ Konu hukuk tarihi; "çocuk evliliği" ifadesi kapak/açıklamada YOK. Uludağ'ı
 - Temiz kalan 3: Rukiye Erkin düğünü 1930 (Atatürk var), Halit Mengi kızı düğünü 1937 (Atatürk var), Şükrü Saraçoğlu portresi.
 - 2. tur yeni adaylar zayıf: köylü yaşlı kadın (Bahar, Flickr, lisans bakılacak), Vetulani çiftçilerle (Türkiye 1930'lar?), Edirne Belediye meclisi 1930, kız lisesi (Atatürk). Köy düğünü, nikâh memuru, mahkeme salonu: YOK.
 - Europeana: Türkiye'ye ait uygun fotoğraf yok.
+- Manus (02.12 00:05): 7 görsel; 4'ünde Atatürk (Rukiye Erkin düğünü, Tokat 1930, 23 Nisan 1929, CHP 4. Kurultay), "Turkish holiday" #21'de kullanılmış. Yeni ve Atatürksüz: Ankara sokağı 1935 (Matson), ilk kadın milletvekilleri 1935. Toplam temiz, Atatürksüz, konuya yakın: 3 (Saraçoğlu, Ankara sokağı, kadın vekiller). Karar: TEK1.
+- Manus "aynı oturumda 64 bin" dedi: tutanak metninde sadece "60 bin" bulundu, 64 bin yok.
