@@ -1,0 +1,864 @@
+{
+ "series": "Sıradan Değil",
+ "voice": "ana",
+ "takip_cagrisi": false,
+ "episode": 137,
+ "slug": "evlilik_yasi",
+ "title": "Evlenmek için yaş büyütmek: 1938 evlenme yaşı",
+ "youtube_title": "",
+ "youtube_description": "",
+ "sources": [
+  "743 sayılı Türk Kanunu Medenisi m.88 (1926)",
+  "3453 sayılı Kanun (RG 28.6.1938)",
+  "TBMM S. Sayısı 260 (1938)",
+  "TBMM Zabıt Ceridesi D.5 C.26 (15.6.1938)",
+  "Akıntürk 1972 (AÜHFD)",
+  "Vardar Hamamcıoğlu 2021 (İnÜHFD)",
+  "4721 sayılı TMK m.124"
+ ],
+ "acilis": "Evlenmek için\nyaşını büyüttü",
+ "dis_ses": {
+  "file": "assets/ses/137_evlilik_yasi.mp3",
+  "kesimler": [
+   [
+    [
+     0,
+     6.3
+    ]
+   ],
+   [
+    [
+     6.3,
+     13.4
+    ]
+   ],
+   [
+    [
+     13.4,
+     18.6
+    ]
+   ],
+   [
+    [
+     18.6,
+     24.4
+    ]
+   ],
+   [
+    [
+     24.4,
+     29.0
+    ]
+   ],
+   [
+    [
+     29.0,
+     33.8
+    ]
+   ],
+   [
+    [
+     33.8,
+     38.3
+    ]
+   ],
+   [
+    [
+     38.3,
+     44.0
+    ]
+   ],
+   [
+    [
+     44.0,
+     48.8
+    ]
+   ],
+   [
+    [
+     48.8,
+     53.9
+    ]
+   ],
+   [
+    [
+     53.9,
+     59.5
+    ]
+   ],
+   [
+    [
+     59.5,
+     64.6
+    ]
+   ],
+   [
+    [
+     64.6,
+     71.4
+    ]
+   ],
+   [
+    [
+     71.4,
+     76.4
+    ]
+   ],
+   [
+    [
+     76.4,
+     81.6
+    ]
+   ],
+   [
+    [
+     81.6,
+     87.5
+    ]
+   ],
+   [
+    [
+     87.5,
+     94.7
+    ]
+   ],
+   [
+    [
+     94.7,
+     100.5
+    ]
+   ],
+   [
+    [
+     100.5,
+     105.56
+    ]
+   ]
+  ]
+ },
+ "surum": 1,
+ "segments": [
+  {
+   "say": "Evlenmek için yaş büyütmek. Bir zamanlar bu ülkede bu iş o kadar yaygındı ki,",
+   "caption": "Evlenmek için yaş büyütmek. Bir zamanlar bu ülkede bu iş o kadar yaygındı ki,",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Sokakta duran küçük kızlar ve arkada kadınlar",
+   "bolumler": [
+    {
+     "start": 0,
+     "end": 2.74,
+     "n": 4
+    },
+    {
+     "start": 2.74,
+     "end": 4.12,
+     "n": 4
+    },
+    {
+     "start": 4.12,
+     "end": 5.1,
+     "n": 4
+    },
+    {
+     "start": 5.1,
+     "end": 6.3,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/079_kadincocuk1935.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0.0,
+     1,
+     1.0
+    ],
+    "baslik": "Köyde kadınlar ve çocuklar (1930'lar)",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 02.12 00:23 (seçtiklerim listesi)"
+    }
+   }
+  },
+  {
+   "say": "mahkemeler her yıl on binlerce yaş davasına bakıyordu. Peki insanlar neden yaşını büyütüyordu?",
+   "caption": "mahkemeler her yıl on binlerce yaş davasına bakıyordu. Peki insanlar neden yaşını büyütüyordu?",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Başörtülü köylü kadınlar, çocuk ve genç",
+   "bolumler": [
+    {
+     "start": 6.3,
+     "end": 7.72,
+     "n": 4
+    },
+    {
+     "start": 7.72,
+     "end": 10.26,
+     "n": 4
+    },
+    {
+     "start": 10.26,
+     "end": 13.4,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/126_koy_kadinlar.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.169,
+     0,
+     0.731,
+     1
+    ],
+    "baslik": "Köylü kadınlar ve çocuklar",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 02.12 00:23 (seçtiklerim listesi)"
+    }
+   }
+  },
+  {
+   "say": "Çünkü 1926da çıkan Medeni Kanun, evlenme yaşını erkekler için",
+   "caption": "Çünkü 1926'da çıkan Medeni Kanun, evlenme yaşını erkekler için",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Taş Meclis binası ve önündeki cadde",
+   "bolumler": [
+    {
+     "start": 13.4,
+     "end": 16.06,
+     "n": 4
+    },
+    {
+     "start": 16.06,
+     "end": 18.6,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/133_meclis2_1926.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.278,
+     0,
+     0.722,
+     1
+    ],
+    "baslik": "TBMM binası, Ankara (1920'ler)",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 02.12 00:23 (seçtiklerim listesi)"
+    }
+   }
+  },
+  {
+   "say": "18, kızlar için 17 yapmıştı. Ancak köylerde gençler bu yaştan önce",
+   "caption": "18, kızlar için 17 yapmıştı. Ancak köylerde gençler bu yaştan önce",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kanun sayfası: Seksen sekizinci madde, erkek on sekiz kadın on yedi",
+   "bolumler": [
+    {
+     "start": 18.6,
+     "end": 20.76,
+     "n": 4
+    },
+    {
+     "start": 20.76,
+     "end": 23.58,
+     "n": 4
+    },
+    {
+     "start": 23.58,
+     "end": 24.4,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/137_kanun1926_m88.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0.168,
+     0,
+     0.982,
+     1
+    ],
+    "baslik": "743 sayılı Türk Kanunu Medenisi, 88. madde (1926)",
+    "kaynak": "TBMM Kanunlar Dergisi C.4",
+    "lisans": "Kamu malı (kanun metni, TBMM)"
+   }
+  },
+  {
+   "say": "evleniyordu. Kanunla gerçek hayat arasında derin bir uçurum açılmıştı.",
+   "caption": "evleniyordu. Kanunla gerçek hayat arasında derin bir uçurum açılmıştı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Taş köy evi ve önünde kadın",
+   "bolumler": [
+    {
+     "start": 24.4,
+     "end": 26.7,
+     "n": 4
+    },
+    {
+     "start": 26.7,
+     "end": 29.0,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/079_koy1935.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0.0,
+     1,
+     1.0
+    ],
+    "baslik": "Anadolu'da bir köy (1930'lar)",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 02.12 00:23 (seçtiklerim listesi)"
+    }
+   }
+  },
+  {
+   "say": "Aileler de çareyi mahkemede buldu. Üstelik nikâhta iki şahit",
+   "caption": "Aileler de çareyi mahkemede buldu. Üstelik nikâhta iki şahit",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Yıkıntılar önünde ayakta küçük kız",
+   "bolumler": [
+    {
+     "start": 29.0,
+     "end": 31.38,
+     "n": 4
+    },
+    {
+     "start": 31.38,
+     "end": 33.8,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/102_bilecik_kiz.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.147,
+     0.07,
+     0.853,
+     1
+    ],
+    "baslik": "Küçük kız, Bilecik",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 02.12 00:23 (seçtiklerim listesi)"
+    }
+   }
+  },
+  {
+   "say": "çıkıp \"17 değil, 18 yaşında\" diye tanıklık ediyordu.",
+   "caption": "çıkıp \"17 değil, 18 yaşında\" diye tanıklık ediyordu.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Duvaklı gelin ve yanında süslü kadın",
+   "bolumler": [
+    {
+     "start": 33.8,
+     "end": 35.74,
+     "n": 4
+    },
+    {
+     "start": 35.74,
+     "end": 38.3,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/056_gelin_hazirlik.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.188,
+     0,
+     0.572,
+     1
+    ],
+    "baslik": "Gelin hazırlığı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 02.12 00:23 (seçtiklerim listesi)"
+    }
+   }
+  },
+  {
+   "say": "Bu davalar her yıl arttı ve 1937de 61 bini aştı.",
+   "caption": "Bu davalar her yıl arttı ve 1937'de 61 bini aştı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Gerekçe sayfası: yaş tashihi davaları 33 953",
+   "bolumler": [
+    {
+     "start": 38.3,
+     "end": 39.5,
+     "n": 4
+    },
+    {
+     "start": 39.5,
+     "end": 42.62,
+     "n": 4
+    },
+    {
+     "start": 42.62,
+     "end": 44.0,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/137_gerekce_1938.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0.103,
+     0,
+     0.897,
+     1
+    ],
+    "baslik": "Hükümet gerekçesi, S. Sayısı 260 (1938)",
+    "kaynak": "TBMM Zabıt Ceridesi D.5 C.26",
+    "lisans": "Kamu malı (TBMM belgesi)"
+   }
+  },
+  {
+   "say": "Devlet artık bir karar vermek zorundaydı. Haziran 1938de",
+   "caption": "Devlet artık bir karar vermek zorundaydı. Haziran 1938'de",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Meclis salonunda sıralarda oturan milletvekilleri ve kürsü",
+   "bolumler": [
+    {
+     "start": 44.0,
+     "end": 45.5,
+     "n": 4
+    },
+    {
+     "start": 45.5,
+     "end": 48.8,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/053_meclis1928.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.28,
+     0,
+     0.62,
+     1
+    ],
+    "baslik": "TBMM Genel Kurulu (1928)",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 02.12 00:23 (seçtiklerim listesi)"
+    }
+   }
+  },
+  {
+   "say": "Adliye Vekili Şükrü Saraçoğlu Meclise şaşırtıcı bir çözümle geldi.",
+   "caption": "Adliye Vekili Şükrü Saraçoğlu Meclis'e şaşırtıcı bir çözümle geldi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Gözlüklü takım elbiseli Şükrü Saraçoğlu portresi",
+   "bolumler": [
+    {
+     "start": 48.8,
+     "end": 50.92,
+     "n": 4
+    },
+    {
+     "start": 50.92,
+     "end": 53.9,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/137_saracoglu.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.108,
+     0,
+     0.892,
+     1
+    ],
+    "baslik": "Şükrü Saraçoğlu, Adliye Vekili",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Yaşı yükseltmek değil, düşürmek. Kızlar için evlenme yaşı 17den 15e",
+   "caption": "Yaşı yükseltmek değil, düşürmek. Kızlar için evlenme yaşı 17'den 15'e",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kanun sayfası: Erkek on yedi, kadın on beş yaşını ikmal etmedikçe",
+   "bolumler": [
+    {
+     "start": 53.9,
+     "end": 56.16,
+     "n": 4
+    },
+    {
+     "start": 56.16,
+     "end": 58.24,
+     "n": 4
+    },
+    {
+     "start": 58.24,
+     "end": 59.5,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/137_kanun3453_1938.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0.098,
+     0,
+     0.902,
+     1
+    ],
+    "baslik": "3453 sayılı Kanun (15 Haziran 1938)",
+    "kaynak": "TBMM Kanunlar Dergisi C.18",
+    "lisans": "Kamu malı (kanun metni, TBMM)"
+   }
+  },
+  {
+   "say": "iniyordu. Hâkim izni olursa 14 yaşında bile evlenebileceklerdi.",
+   "caption": "iniyordu. Hâkim izni olursa 14 yaşında bile evlenebileceklerdi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Ortada duvaklı gelin, iki yanında kadınlar",
+   "bolumler": [
+    {
+     "start": 59.5,
+     "end": 61.82,
+     "n": 4
+    },
+    {
+     "start": 61.82,
+     "end": 64.6,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/090_gelin2.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.3,
+     0.12,
+     0.746,
+     0.76
+    ],
+    "baslik": "Gelin ve yakınları (19. yüzyıl albümü)",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 02.12 00:23 (seçtiklerim listesi)"
+    }
+   }
+  },
+  {
+   "say": "Ama Mecliste itiraz edenler de vardı. Hekim milletvekili Osman Şevki Uludağ şöyle sordu.",
+   "caption": "Ama Meclis'te itiraz edenler de vardı. Hekim milletvekili Osman Şevki Uludağ şöyle sordu.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Tutanak sayfası: Dr. Osman Şevki Uludağ konuşması",
+   "bolumler": [
+    {
+     "start": 64.6,
+     "end": 66.44,
+     "n": 4
+    },
+    {
+     "start": 66.44,
+     "end": 68.46,
+     "n": 4
+    },
+    {
+     "start": 68.46,
+     "end": 71.36,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/137_tutanak_1938.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0,
+     0.286,
+     0.53,
+     0.964
+    ],
+    "baslik": "TBMM tutanağı, 15 Haziran 1938",
+    "kaynak": "TBMM Zabıt Ceridesi D.5 C.26",
+    "lisans": "Kamu malı (TBMM tutanağı)"
+   }
+  },
+  {
+   "say": "16 yaşına kadar sinemaya giremeyen çocuklar 15 yaşında nasıl evlenebilir?",
+   "caption": "16 yaşına kadar sinemaya giremeyen çocuklar 15 yaşında nasıl evlenebilir?",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kaya önünde testi taşıyan genç kız",
+   "bolumler": [
+    {
+     "start": 71.4,
+     "end": 72.72,
+     "n": 4
+    },
+    {
+     "start": 72.72,
+     "end": 74.9,
+     "n": 4
+    },
+    {
+     "start": 74.9,
+     "end": 76.4,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/079_kiz1935.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0.001,
+     1,
+     0.999
+    ],
+    "baslik": "Genç köylü kız (1930'lar)",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 02.12 00:23 (seçtiklerim listesi)"
+    }
+   }
+  },
+  {
+   "say": "Yine de evlenme yaşını düşüren bu kanun aynı gün Mecliste kabul edildi.",
+   "caption": "Yine de evlenme yaşını düşüren bu kanun aynı gün Meclis'te kabul edildi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Boş Meclis salonu, sıralar ve kürsü",
+   "bolumler": [
+    {
+     "start": 76.4,
+     "end": 77.82,
+     "n": 4
+    },
+    {
+     "start": 77.82,
+     "end": 79.48,
+     "n": 4
+    },
+    {
+     "start": 79.48,
+     "end": 81.6,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/137_tbmm_salon_1922_sb.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.341,
+     0,
+     0.759,
+     1
+    ],
+    "baslik": "TBMM toplantı salonu (1920'ler)",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 02.12 00:23 (seçtiklerim listesi)",
+     "renkli": "TEK1 02.12 00:26 ('e22 istersen siyah beyaz yap')"
+    }
+   }
+  },
+  {
+   "say": "Kızlar için 15, hâkim izniyle 14. Erkekler için ise 17 yaş sınırı",
+   "caption": "Kızlar için 15, hâkim izniyle 14. Erkekler için ise 17 yaş sınırı",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Salonda gelin, damat ve davetliler",
+   "bolumler": [
+    {
+     "start": 81.6,
+     "end": 83.46,
+     "n": 4
+    },
+    {
+     "start": 83.46,
+     "end": 86.1,
+     "n": 4
+    },
+    {
+     "start": 86.1,
+     "end": 87.5,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/137_mengi_dugun.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.316,
+     0,
+     0.684,
+     1
+    ],
+    "baslik": "Bir düğün (1937)",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "2002de yeni Medeni Kanun yürürlüğe girene kadar yani tam 63 yıl boyunca değişmedi.",
+   "caption": "2002'de yeni Medeni Kanun yürürlüğe girene kadar yani tam 63 yıl boyunca değişmedi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "At üstünde örtülü gelin",
+   "bolumler": [
+    {
+     "start": 87.5,
+     "end": 89.44,
+     "n": 4
+    },
+    {
+     "start": 89.44,
+     "end": 91.52,
+     "n": 4
+    },
+    {
+     "start": 91.52,
+     "end": 94.6,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/063_gelin_at.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0.0,
+     1,
+     1.0
+    ],
+    "baslik": "Atlı gelin",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 02.12 00:23 (seçtiklerim listesi)"
+    }
+   }
+  },
+  {
+   "say": "Peki sizce evlenme yaşı kaç olmalı? Düşüncelerinizi yorumlarda paylaşın.",
+   "caption": "Peki sizce evlenme yaşı kaç olmalı? Düşüncelerinizi yorumlarda paylaşın.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kazanda yemek pişiren kadınlar",
+   "bolumler": [
+    {
+     "start": 94.7,
+     "end": 96.86,
+     "n": 4
+    },
+    {
+     "start": 96.86,
+     "end": 100.5,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/056_dugun_yemegi.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.057,
+     0,
+     0.943,
+     1
+    ],
+    "baslik": "Köyde düğün yemeği",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 02.12 00:23 (seçtiklerim listesi)"
+    }
+   }
+  },
+  {
+   "say": "Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "caption": "Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Yan yana halay çeken kadınlar, arkada dağlar",
+   "bolumler": [
+    {
+     "start": 100.5,
+     "end": 103.36,
+     "n": 4
+    },
+    {
+     "start": 103.36,
+     "end": 105.56,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/056_kadin_halay.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.301,
+     0,
+     0.699,
+     1
+    ],
+    "baslik": "Köyde kadınların halayı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 02.12 00:23 (seçtiklerim listesi)"
+    }
+   }
+  }
+ ]
+}
