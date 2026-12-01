@@ -132,3 +132,6 @@ Hiçbir fikrin bilgisi doğrulanmadı; görsel taraması yapılmadı. Sıra TEK1
 | 112 | Haşhaş yasağı 1971-1974: ABD baskısı, yasak ve kaldırılış | ELDE: TEK1 01.12 23:03 'kaydet'; görsel zayıf, FB orta risk |
 | 113 | Gecekondu: bir gecede çatısı kapanan ev yıkılamazdı | ÖNERİLDİ 01.12, seçilmedi |
 | 114 | 1934 kadın milletvekilleri: tek listeden 18 kadın | ÖNERİLDİ 01.12, seçilmedi |
+| 115 | Kurban derileri Türk Hava Kurumu'na (1930-50'ler) | ÖNERİLDİ 01.12; FB orta risk (din-devlet), 14 Ocak sonrası |
+| 116 | Savaşa girmedik ama askerler yıllarca terhis olmadı (1939-45 seferberlik) | ÖNERİLDİ 01.12 (Hesap 2 önerisi) |
+| 117 | 1945 Çiftçiyi Topraklandırma Kanunu ve 4. madde | ÖNERİLDİ 01.12; FB orta risk |
