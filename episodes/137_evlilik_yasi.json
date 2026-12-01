@@ -125,12 +125,6 @@
    [
     [
      94.7,
-     100.5
-    ]
-   ],
-   [
-    [
-     100.5,
      105.56
     ]
    ]
@@ -557,7 +551,7 @@
    "caption": "iniyordu. Hâkim izni olursa 14 yaşında bile evlenebileceklerdi.",
    "key": [],
    "scene": "photo",
-   "gorunen": "Ortada duvaklı gelin, iki yanında kadınlar",
+   "gorunen": "Ortada duvaklı gelin, yanında kadınlar",
    "bolumler": [
     {
      "start": 59.5,
@@ -571,16 +565,16 @@
     }
    ],
    "image": {
-    "local": "assets/belgeler/090_gelin2.jpg",
+    "local": "assets/belgeler/090_gelin.jpg",
     "fit": "doldur",
     "hiz": 1.0,
     "kirp": [
-     0.3,
-     0.12,
-     0.746,
-     0.76
+     0.181,
+     0.05,
+     0.49,
+     0.95
     ],
-    "baslik": "Gelin ve yakınları (19. yüzyıl albümü)",
+    "baslik": "Gelin ve yakınları (stereo fotoğraf, 1900'ler)",
     "kaynak": "Commons",
     "lisans": "Kamu malı",
     "onay": {
@@ -664,7 +658,8 @@
     "lisans": "Kamu malı",
     "onay": {
      "tekrar": "TEK1 02.12 00:23 (seçtiklerim listesi)"
-    }
+    },
+    "odak_y": 0.05
    }
   },
   {
@@ -789,11 +784,11 @@
    }
   },
   {
-   "say": "Peki sizce evlenme yaşı kaç olmalı? Düşüncelerinizi yorumlarda paylaşın.",
-   "caption": "Peki sizce evlenme yaşı kaç olmalı? Düşüncelerinizi yorumlarda paylaşın.",
+   "say": "Peki sizce evlenme yaşı kaç olmalı? Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "caption": "Peki sizce evlenme yaşı kaç olmalı? Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
    "key": [],
    "scene": "photo",
-   "gorunen": "Kazanda yemek pişiren kadınlar",
+   "gorunen": "Yan yana halay çeken kadınlar, arkada dağlar",
    "bolumler": [
     {
      "start": 94.7,
@@ -802,44 +797,23 @@
     },
     {
      "start": 96.86,
-     "end": 100.5,
-     "n": 5
-    }
-   ],
-   "image": {
-    "local": "assets/belgeler/056_dugun_yemegi.jpg",
-    "fit": "doldur",
-    "hiz": 1.0,
-    "kirp": [
-     0.057,
-     0,
-     0.943,
-     1
-    ],
-    "baslik": "Köyde düğün yemeği",
-    "kaynak": "Commons",
-    "lisans": "Kamu malı",
-    "onay": {
-     "tekrar": "TEK1 02.12 00:23 (seçtiklerim listesi)"
-    }
-   }
-  },
-  {
-   "say": "Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
-   "caption": "Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
-   "key": [],
-   "scene": "photo",
-   "gorunen": "Yan yana halay çeken kadınlar, arkada dağlar",
-   "bolumler": [
-    {
-     "start": 100.5,
-     "end": 103.36,
+     "end": 99.48,
      "n": 4
     },
     {
-     "start": 103.36,
+     "start": 99.48,
+     "end": 102.78,
+     "n": 4
+    },
+    {
+     "start": 102.78,
+     "end": 104.42,
+     "n": 4
+    },
+    {
+     "start": 104.42,
      "end": 105.56,
-     "n": 5
+     "n": 2
     }
    ],
    "image": {
@@ -856,7 +830,8 @@
     "kaynak": "Commons",
     "lisans": "Kamu malı",
     "onay": {
-     "tekrar": "TEK1 02.12 00:23 (seçtiklerim listesi)"
+     "tekrar": "TEK1 02.12 00:23 (seçtiklerim listesi)",
+     "sure": "TEK1 02.12 01:23 ('kapanıştaki görselle devam et, 10-12 sn kalsın sorun olmaz')"
     }
    }
   }

@@ -13,14 +13,14 @@ K={
 'm28':k('053_meclis1928.jpg',"TBMM Genel Kurulu (1928)","Kamu malı","Meclis salonunda sıralarda oturan milletvekilleri ve kürsü",.45,on=T),
 'sar':k('137_saracoglu.jpg',"Şükrü Saraçoğlu, Adliye Vekili","Kamu malı","Gözlüklü takım elbiseli Şükrü Saraçoğlu portresi",.5),
 'k38':k('137_kanun3453_1938.jpg',"3453 sayılı Kanun (15 Haziran 1938)","Kamu malı (kanun metni, TBMM)","Kanun sayfası: Erkek on yedi, kadın on beş yaşını ikmal etmedikçe",.5,hz=.5,kay="TBMM Kanunlar Dergisi C.18"),
-'g2':k('090_gelin2.jpg',"Gelin ve yakınları (19. yüzyıl albümü)","Kamu malı","Ortada duvaklı gelin, iki yanında kadınlar",.5,on=T,box=(.3,.86,.12,.76)),
+'g2':k('090_gelin.jpg',"Gelin ve yakınları (stereo fotoğraf, 1900'ler)","Kamu malı","Ortada duvaklı gelin, yanında kadınlar",.48,on=T,box=(.02,.49,.05,.95)),
 'tut':k('137_tutanak_1938.jpg',"TBMM tutanağı, 15 Haziran 1938","Kamu malı (TBMM tutanağı)","Tutanak sayfası: Dr. Osman Şevki Uludağ konuşması",.25,hz=.5,box=(0,.53,.25,1),kay="TBMM Zabıt Ceridesi D.5 C.26"),
 'kiz':k('079_kiz1935.jpg',"Genç köylü kız (1930'lar)","Kamu malı","Kaya önünde testi taşıyan genç kız",.5,on=T),
 'sal':k('137_tbmm_salon_1922_sb.jpg',"TBMM toplantı salonu (1920'ler)","Kamu malı","Boş Meclis salonu, sıralar ve kürsü",.55,on={**T,"renkli":"TEK1 02.12 00:26 ('e22 istersen siyah beyaz yap')"},box=(.06,1,0,1)),
 'men':k('137_mengi_dugun.jpg',"Bir düğün (1937)","Kamu malı","Salonda gelin, damat ve davetliler",.5),
 'ga':k('063_gelin_at.jpg',"Atlı gelin","Kamu malı","At üstünde örtülü gelin",.5,on=T),
 'dy':k('056_dugun_yemegi.jpg',"Köyde düğün yemeği","Kamu malı","Kazanda yemek pişiren kadınlar",.5,on=T),
-'hal':k('056_kadin_halay.jpg',"Köyde kadınların halayı","Kamu malı","Yan yana halay çeken kadınlar, arkada dağlar",.5,on=T),
+'hal':k('056_kadin_halay.jpg',"Köyde kadınların halayı","Kamu malı","Yan yana halay çeken kadınlar, arkada dağlar",.5,on={**T,"sure":"TEK1 02.12 01:23 ('kapanıştaki görselle devam et, 10-12 sn kalsın sorun olmaz')"}),
 }
 from PIL import Image
 def kirp(f):

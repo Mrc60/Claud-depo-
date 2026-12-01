@@ -541,7 +541,8 @@ def photo_scene(layer, seg_idx, lt, dur):
     span_x, span_y = im.width - cw, im.height - ch
     d = -1 if seg_idx % 2 else 1                 # sahneler sırayla sola/sağa kayar
     x = span_x * (0.5 + d * lerp(-frac / 2, frac / 2, u))
-    y = span_y * 0.45
+    # image.odak_y: dikey odak (0 = üst, 1 = alt); baş/yüz üstteyse küçük ver ki kamera yakınlaşırken baş kesilmesin
+    y = span_y * float(((SEGS[seg_idx].get("image") or {}) if seg_idx < len(SEGS) else {}).get("odak_y", 0.45))
     # alt piksel hassas kırpma: tam sayıya yuvarlama her karede 1 px oynayıp titreme yapıyordu
     crop = im.resize((W, H), Image.LANCZOS, box=(x, y, x + cw, y + ch))
     layer.paste(crop.convert("RGBA"), (0, 0))
