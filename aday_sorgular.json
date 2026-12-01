@@ -1,84 +1,28 @@
 {
- "bolum": "136",
- "min_w": 400,
- "sorgular": [],
+ "bolum": "137",
+ "min_w": 500,
+ "sorgular": [
+  "wedding Turkey 1930",
+  "Turkish wedding 1920s photograph",
+  "village wedding Anatolia",
+  "Turkish bride 1930s",
+  "Grand National Assembly of Turkey 1930s",
+  "TBMM 1938",
+  "Şükrü Saraçoğlu",
+  "Osman Şevki Uludağ",
+  "Turkish village 1930s",
+  "Anatolian village women 1930s",
+  "Turkish peasant family 1930s",
+  "Ankara 1938",
+  "Türk Kanunu Medenisi",
+  "Turkish civil code 1926",
+  "court Turkey 1930s",
+  "Adliye Sarayı Ankara",
+  "nüfus cüzdanı",
+  "Turkish identity card 1930s",
+  "Turkish schoolgirls 1930s",
+  "Turkey in photographs wedding"
+ ],
  "incele": [],
- "indir": [
-  {
-   "file": "File:Une vue panoramique de Marash (années 1900, carte postale).png",
-   "ad": "136_maras_panorama.png"
-  },
-  {
-   "file": "File:DAVIS(1879)_p145_MARASH,_GIAUR_DAGH_MOUNTAINS_IN_THE_DISTANCE.jpg",
-   "ad": "136_maras_1879_gravur.jpg"
-  },
-  {
-   "file": "File:Leavening the Levant (1916) (14772782502).jpg",
-   "ad": "136_maras_kolej_1916.jpg"
-  },
-  {
-   "file": "File:The Turk and the land of Haig; or, Turkey and Armenia- descriptive, historical, and picturesque (1898) (14792513403).jpg",
-   "ad": "136_maras_bina_1898.jpg"
-  },
-  {
-   "file": "File:Kuvva-i Milliye millitias, 1919.png",
-   "ad": "136_kuvayi_milliye_1919.png"
-  },
-  {
-   "file": "File:Kuvayi Milliye Kürt milisler 1919-1920.jpg",
-   "ad": "136_milisler_1920.jpg"
-  },
-  {
-   "file": "File:Antep'te Fransız subay ve Türk esirler.jpg",
-   "ad": "136_antep_fransiz_subay.jpg"
-  },
-  {
-   "file": "File:Entrée dans Aïntab du général de Lamothe commandant la 2e division (février 1920).jpg",
-   "ad": "136_antep_lamothe_giris.jpg"
-  },
-  {
-   "file": "File:Les autorités turques d'Aïntab se présentent au général de Lamothe, commandant la 2e division (février 1921).jpg",
-   "ad": "136_antep_heyet.jpg"
-  },
-  {
-   "file": "File:French Invasion Army in Kilis.jpg",
-   "ad": "136_kilis_fransiz.jpg"
-  },
-  {
-   "file": "File:Les troupes françaises en Cilicie - A19937S.jpg",
-   "ad": "136_kilikya_fransiz.jpg"
-  },
-  {
-   "file": "File:Armenian legion.png",
-   "ad": "136_ermeni_lejyonu.png"
-  },
-  {
-   "file": "File:Armenian volunteers in french army.png",
-   "ad": "136_ermeni_gonullu.png"
-  },
-  {
-   "file": "File:Mustapha Kemal Pasha & members of his Nationalist Committee, Sivas, 1919.jpg",
-   "ad": "136_sivas_heyet.jpg"
-  },
-  {
-   "file": "File:Imamsutcu1.jpg",
-   "ad": "136_sutcu_turbe.jpg"
-  },
-  {
-   "file": "File:Barnehjem - fo30141712190038.jpg",
-   "ad": "136_barnehjem.jpg"
-  },
-  {
-   "file": "File:Sykehus - fo30141712190039.jpg",
-   "ad": "136_sykehus.jpg"
-  },
-  {
-   "file": "File:OTKahramanMarasUluCami.jpg",
-   "ad": "136_ulucami_1990.jpg"
-  },
-  {
-   "file": "File:Maras Zitadelle.JPG",
-   "ad": "136_kale_2008.jpg"
-  }
- ]
+ "indir": []
 }
