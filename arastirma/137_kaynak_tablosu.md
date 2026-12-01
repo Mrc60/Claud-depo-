@@ -5,7 +5,7 @@ Kısaltmalar: K743 = 743 s. Kanun metni (TBMM Kanunlar C.4 s.132, ben okudum); K
 |---|---|---|
 | Her yıl on binlerce kişi evlenebilmek için yaşını büyüttürüyordu | SS260; TUT; VAR | SS260: "yaş tashihi davalarının yüzde sekseninden fazlasının evlenmeye ehliyeti temin maksadile açılmış"; TUT (Saraçoğlu): "evlenme yüzünden zarurî olan yaş tashihlerinin ... her sene 60 bin"; VAR: "yaş düzeltme davalarının artması nedeniyle" |
 | 1926 Medeni Kanun: erkek 18, kız 17 | K743; AKI; VAR | K743 m.88: "Erkek on sekiz ve kadın on yedi yaşını ikmal etmedikçe evlenemez." |
-| Köylerde gençler daha erken evleniyordu | TUT; SS260 | TUT (Atalay): köylünün erken evlendiği; SS260: yaşın "iklim ve muhitimizin icablarına tamamile uygun düşmediği". ANLATIM payı: "çok daha erken" yorum |
+| Köylerde gençler daha erken evleniyordu | TUT; SS260 | TUT (Atalay): köylünün erken evlendiği; SS260: yaşın "iklim ve muhitimizin icablarına tamamile uygun düşmediği". "bu yaştan önce" kaynakla uyumlu |
 | Aileler mahkemeye gidip yaşı düzelttirdi | SS260; VAR | yukarıdaki ifadeler |
 | 1935: 33.953, 1937: 61.806 | SS260 (TEK, birincil hükümet belgesi) | "935 senesinde 33 953 ... 937 senesinde 61 806 adedine yükselmiştir" — rakamlar tek belgeden; ikinci kaynak sadece "arttı" (VAR) |
 | Milletvekili: iki şahit "17 değil 18" | TUT (TEK, birincil tutanak) | Tokgöz (Ordu): "Her evlenişte iki şahid gitti ve bunlar dinlendi. 17 değil 18 dir dediler." |
