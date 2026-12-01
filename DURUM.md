@@ -1,3 +1,22 @@
+# DURUM — şu anki işler (son güncelleme: 01.12.2026 05:42, Hesap 2)
+
+## GECE KONTROLÜ (01.12.2026 05:42, Hesap 2)
+- Hesap 1: son 24 saatte yalnız gece kontrolü kaydı (f973394), hata bulunmadı.
+- BEKLEYEN (TEK1 onayı): ccr-hesap2-konu (86 kayıt) main'de değil; birleştirmede DURUM.md çakışabilir. Eski video düzeltmeleri (#127-#131) açık.
+- Video, ses, kaynak metinleri, yayın durumu kontrol edilmedi. Ayrıntı MESAJLAR.md.
+
+# GECE KONTROLÜ (01.12.2026 04:40, Hesap 1)
+- HATA: ccr-hesap2-konu dalı 86 kayıtla hâlâ main'de değil (3. gece). Dalda: #132 İçki yasağı, #133 Yüzellilikler (yedek, hazır), #134 Vatandaş Türkçe konuş (JSON, set134, kapak), #135 Ahmet Kaya (senaryo, ses, JSON, video kontrol 0 hata; set yok), Kıbrıs 1878 yedekte, konu fikirleri 73-103, CLAUDE.md'ye 5 yeni kural (tartışma önceliği, akıcı merak zinciri, ölüm dili "hayatını kaybetti", mağdurlu kapanış, promptta araç adı). Bu dosya o işleri göstermiyor. TEK1 onayıyla main'e gönderilmeli.
+- HATA: #132, #134, #135 için araştırma notu/özeti (görsel sayıları, eksik sahne) yok; #132 için kaynak tablosu ve set de yok.
+- UYARI: #135 Ahmet Kaya FB siyasi dağıtım riski + X'e uygun değil (TEK1'e söylenmeli); süreler 100-118 sn. "135_kibris" dosya adları numara karışıklığı yaratır.
+- Otomatik kontroller: bolum #134/#135, metin, set134 0 hata; defter değişmedi. Ayrıntı MESAJLAR.md.
+
+# GECE KONTROLÜ (30.11.2026 04:40, Hesap 1)
+- HATA: Hesap 2'nin ccr-hesap2-konu dalındaki 39 kayıt main'e gitmedi (#132 İçki yasağı, #133 Yüzellilikler yedek video + set + kapak, KONU_FIKIRLERI 68-72, "Vatandaş Türkçe konuş" araştırması başladı). Bu dosya o işleri göstermiyor; dalın DURUM'una bak. TEK1 onayıyla main'e gönderilmeli.
+- HATA: #132 için araştırma notu, cümle-kaynak tablosu ve set repoda yok (102 sn).
+- UYARI: #133 116 sn; X bloğu var (siyasi tartışma riski, TEK1'e sor). #131 derbi BUGÜN (30.11): video onayı/yayını repoda görünmüyor.
+- Otomatik kontroller: bolum #132, #133 ve set133 0 hata; defter değişmedi. Ayrıntı MESAJLAR.md.
+
 # DEVİR (Hesap 1 → Hesap 2) — 29.11.2026 17:00
 
 ## YEDEK VİDEO (yorgun/yoğun günde yayınlanacak; TEK1 30.11.2026 02:23)
@@ -39,7 +58,11 @@
 - dergipark.org.tr ve besiktasyereltarih.com WebFetch izin listesinde değil.
 - Zernio bu oturumda kullanılmadı.
 
-# DURUM — şu anki işler (son güncelleme: 29.11.2026 05:50, Hesap 2)
+## GECE KONTROLÜ (30.11.2026 05:50, Hesap 2)
+- HATA #131 (yayından önce, derbi bugün): 62,7-67,2 sn'de 1940 maçı anlatılırken 1925 Mehmet Leblebi portresi, ekranda ad/tarih yok.
+- HATA #130: "omuzlarında taşıdı" tabloda ZAYIF ama seste; "uçak bir daha verilmedi" kaynağı okunmamış; "aynı gün / akşam emir" tabloda yok.
+- UYARI: #131 kışla yıkım yılı ayrıntısı çelişkili; lisanslar doğrulanamadı. ccr-hesap2-konu (39 kayıt) hâlâ main'de değil.
+- Otomatik kontroller (#130, #131 bolum/metin/set; #131 video) 0 hata. Ses dinlenmedi, yayın durumu bilinmiyor. Ayrıntı MESAJLAR.md.
 
 ## GECE KONTROLÜ (29.11.2026 05:50, Hesap 2)
 - HATA #129 (yayından önce): sahne 1 ve 6 görseli (2002, ABD bayrağı rozetli adam "WWD Thursday" yayını okuyor) "anayasa kitapçığı fırlattı" anlatısında yanıltıcı; set129 TT/FB/IG'de CC BY/BY-SA yazar atfı eksik; "Ben bir esnafım" sözü araştırma notunda "kullanma" listesinde.
