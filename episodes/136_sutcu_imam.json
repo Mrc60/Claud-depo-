@@ -1,0 +1,652 @@
+{
+ "series": "Sıradan Değil",
+ "voice": "ana",
+ "takip_cagrisi": false,
+ "episode": 136,
+ "slug": "sutcu_imam",
+ "title": "Sütçü İmam: ilk kurşun ve kutlama topu",
+ "youtube_title": "",
+ "youtube_description": "",
+ "sources": [
+  "Eyicil 2020 (KSÜSBD 17)",
+  "Özbey 2020 (KSÜSBD 17)",
+  "Kuzgun 2020 (KSÜSBD 17)",
+  "Şavkılı 2017 (Atatürk Yolu 61)",
+  "Atatürk Ansiklopedisi, Sütçü İmam",
+  "TDV İslâm Ansiklopedisi, Kahramanmaraş"
+ ],
+ "acilis": "İlk kurşunu sıktı\nSonu topla geldi",
+ "dis_ses": {
+  "file": "assets/ses/136_sutcu_imam.mp3",
+  "kesimler": [
+   [
+    [
+     0,
+     5.7
+    ]
+   ],
+   [
+    [
+     5.7,
+     11.3
+    ]
+   ],
+   [
+    [
+     11.3,
+     16.8
+    ]
+   ],
+   [
+    [
+     16.8,
+     21.4
+    ]
+   ],
+   [
+    [
+     21.4,
+     26.0
+    ]
+   ],
+   [
+    [
+     26.0,
+     30.9
+    ]
+   ],
+   [
+    [
+     30.9,
+     35.9
+    ]
+   ],
+   [
+    [
+     35.9,
+     41.8
+    ]
+   ],
+   [
+    [
+     41.8,
+     47.1
+    ]
+   ],
+   [
+    [
+     47.1,
+     53.0
+    ]
+   ],
+   [
+    [
+     53.0,
+     60.2
+    ]
+   ],
+   [
+    [
+     60.2,
+     70.3
+    ]
+   ],
+   [
+    [
+     70.3,
+     82.0
+    ]
+   ],
+   [
+    [
+     82.0,
+     89.98
+    ]
+   ]
+  ]
+ },
+ "surum": 1,
+ "segments": [
+  {
+   "say": "Fransız işgaline karşı Maraşta ilk kurşunu sıkan adam sıradan bir sütçüydü.",
+   "caption": "Fransız işgaline karşı Maraş'ta ilk kurşunu sıkan adam sıradan bir sütçüydü.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kartpostalda yukarıdan Maraş şehri ve dağlar",
+   "bolumler": [
+    {
+     "start": 0,
+     "end": 2.3,
+     "n": 4
+    },
+    {
+     "start": 2.3,
+     "end": 3.72,
+     "n": 4
+    },
+    {
+     "start": 3.72,
+     "end": 5.7,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/136_maras_panorama.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.323,
+     0,
+     0.677,
+     1
+    ],
+    "baslik": "Maraş, genel görünüm (kartpostal, 1900'ler)",
+    "kaynak": "Commons",
+    "lisans": "CC BY-SA"
+   }
+  },
+  {
+   "say": "Ama onun hayatı bir düşman kurşunuyla değil, bir kutlama topuyla sona erdi.",
+   "caption": "Ama onun hayatı bir düşman kurşunuyla değil, bir kutlama topuyla sona erdi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Gravürde Maraş evleri ve arkada karlı dağlar",
+   "bolumler": [
+    {
+     "start": 5.7,
+     "end": 7.12,
+     "n": 4
+    },
+    {
+     "start": 7.12,
+     "end": 9.2,
+     "n": 4
+    },
+    {
+     "start": 9.2,
+     "end": 11.3,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/136_maras_1879_gravur.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.302,
+     0.05,
+     0.598,
+     0.86
+    ],
+    "baslik": "Maraş ve Ahır Dağı (gravür, Davis 1879)",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Peki nasıl? Ekim 1919un sonunda Fransızlar, Maraşı İngilizlerden",
+   "caption": "Peki nasıl? Ekim 1919'un sonunda Fransızlar, Maraş'ı İngilizlerden",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Sokakta atlı Fransız askerleri ve kalabalık",
+   "bolumler": [
+    {
+     "start": 11.3,
+     "end": 14.44,
+     "n": 4
+    },
+    {
+     "start": 14.44,
+     "end": 16.8,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/136_antep_lamothe_giris.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.344,
+     0,
+     0.756,
+     0.91
+    ],
+    "baslik": "Fransız generalin Antep'e girişi (1920)",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "devraldı. Birliklerinin içinde Ermeni askerler de vardı.",
+   "caption": "devraldı. Birliklerinin içinde Ermeni askerler de vardı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Oturan ve ayakta duran Fransız subay, askerler ve esirler",
+   "bolumler": [
+    {
+     "start": 16.8,
+     "end": 20.0,
+     "n": 4
+    },
+    {
+     "start": 20.0,
+     "end": 21.4,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/136_antep_fransiz_subay.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.284,
+     0,
+     0.616,
+     0.84
+    ],
+    "baslik": "Antep'te Fransız subay, lejyon askerleri ve Türk esirler (1921)",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "31 Ekimde Uzunoluk Hamamından çıkan kadınlara askerler saldırdı.",
+   "caption": "31 Ekim'de Uzunoluk Hamamı'ndan çıkan kadınlara askerler saldırdı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Siyah çarşaflı kadınlar ayakta",
+   "bolumler": [
+    {
+     "start": 21.4,
+     "end": 23.64,
+     "n": 4
+    },
+    {
+     "start": 23.64,
+     "end": 26.0,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/087_kadinlar1920.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0.0,
+     1,
+     1.0
+    ],
+    "baslik": "1920'lerde Türk kadınları (İstanbul)",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 01.12 11:35 ('3 ve 5 i kullanma', 4 serbest)"
+    }
+   }
+  },
+  {
+   "say": "Olayı gören, süt satarak geçinen ve camide müezzinlik yapan İmam,",
+   "caption": "Olayı gören, süt satarak geçinen ve camide müezzinlik yapan İmam,",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "İki katlı taş bina ve önünde boş alan",
+   "bolumler": [
+    {
+     "start": 26.0,
+     "end": 27.82,
+     "n": 4
+    },
+    {
+     "start": 27.82,
+     "end": 29.84,
+     "n": 4
+    },
+    {
+     "start": 29.84,
+     "end": 30.9,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/136_maras_kolej_1916.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.22,
+     0,
+     0.58,
+     1
+    ],
+    "baslik": "Maraş'ta bir yapı (1916 tarihli kitaptan)",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "tabancasını çekip askerlere ateş etti. Ardından olay yerinden kaçtı.",
+   "caption": "tabancasını çekip askerlere ateş etti. Ardından olay yerinden kaçtı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Caddede sıra hâlinde Fransız askerleri",
+   "bolumler": [
+    {
+     "start": 30.9,
+     "end": 32.8,
+     "n": 4
+    },
+    {
+     "start": 32.8,
+     "end": 35.9,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/136_kilis_fransiz.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.376,
+     0,
+     0.724,
+     1
+    ],
+    "baslik": "Kilis'te Fransız birlikleri (1919-1920)",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Halk ona \"Sütçü İmam\" diyordu. Bu kurşun Maraşta direnişin kıvılcımı oldu.",
+   "caption": "Halk ona \"Sütçü İmam\" diyordu. Bu kurşun Maraş'ta direnişin kıvılcımı oldu.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Bahçede oturan ve ayakta duran fesli heyet üyeleri",
+   "bolumler": [
+    {
+     "start": 35.9,
+     "end": 37.4,
+     "n": 4
+    },
+    {
+     "start": 37.4,
+     "end": 39.86,
+     "n": 4
+    },
+    {
+     "start": 39.86,
+     "end": 41.8,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/136_sivas_heyet.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.282,
+     0,
+     0.718,
+     1
+    ],
+    "baslik": "Mustafa Kemal ve Heyet-i Temsiliye, Sivas 1919 (LOC)",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Bir ay sonra Fransızlar kaledeki Türk bayrağını indirince, Cuma namazından çıkan halk",
+   "caption": "Bir ay sonra Fransızlar kaledeki Türk bayrağını indirince, Cuma namazından çıkan halk",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Bina önünde toplanmış kalabalık ve askerler",
+   "bolumler": [
+    {
+     "start": 41.8,
+     "end": 43.28,
+     "n": 4
+    },
+    {
+     "start": 43.28,
+     "end": 45.66,
+     "n": 4
+    },
+    {
+     "start": 45.66,
+     "end": 47.1,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/136_antep_heyet.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.296,
+     0,
+     0.704,
+     0.91
+    ],
+    "baslik": "Antep ileri gelenleri Fransız generalin karşısında",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "kaleye yürüdü ve bayrağı yeniden astı. Ocak 1920de çatışmalar başladı.",
+   "caption": "kaleye yürüdü ve bayrağı yeniden astı. Ocak 1920'de çatışmalar başladı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Tüfekli atlı milisler",
+   "bolumler": [
+    {
+     "start": 47.1,
+     "end": 49.08,
+     "n": 4
+    },
+    {
+     "start": 49.08,
+     "end": 51.82,
+     "n": 4
+    },
+    {
+     "start": 51.82,
+     "end": 53.0,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/136_milisler_1920.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.292,
+     0,
+     0.708,
+     1
+    ],
+    "baslik": "Kuva-yi Milliye atlı milisleri (1919-1920)",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Yirmi iki gün süren mücadelenin sonunda Fransızlar, 11 Şubat gecesi şehri boşaltıp çekildi.",
+   "caption": "Yirmi iki gün süren mücadelenin sonunda Fransızlar, 11 Şubat gecesi şehri boşaltıp çekildi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Atlı ve yaya silahlı milisler",
+   "bolumler": [
+    {
+     "start": 53.0,
+     "end": 55.28,
+     "n": 4
+    },
+    {
+     "start": 55.28,
+     "end": 57.54,
+     "n": 4
+    },
+    {
+     "start": 57.54,
+     "end": 60.2,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/136_kuvayi_milliye_1919.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.357,
+     0,
+     0.643,
+     1
+    ],
+    "baslik": "Kuva-yi Milliye süvarileri (1919)",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Savaştan sonra kale topunu atma görevi ona verildi. Kasım 1922de yeni halife için 101 pare top atılırken top ters tepti.",
+   "caption": "Savaştan sonra kale topunu atma görevi ona verildi. Kasım 1922'de yeni halife için 101 pare top atılırken top ters tepti.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Atlı Abdülmecid, askerler ve arkada Ayasofya",
+   "bolumler": [
+    {
+     "start": 60.2,
+     "end": 61.84,
+     "n": 4
+    },
+    {
+     "start": 61.84,
+     "end": 63.86,
+     "n": 4
+    },
+    {
+     "start": 63.86,
+     "end": 66.32,
+     "n": 4
+    },
+    {
+     "start": 66.32,
+     "end": 67.76,
+     "n": 4
+    },
+    {
+     "start": 67.76,
+     "end": 70.3,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/136_abdulmecid_biat.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.272,
+     0,
+     0.628,
+     1
+    ],
+    "baslik": "Halife Abdülmecid'in biat alayı, İstanbul 1922",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Ağır yaralanan Sütçü İmam, 25 Kasım 1922de hayatını kaybetti. Peki sizin şehrinizin de Millî Mücadelede böyle unutulmaz bir kahramanı var mı?",
+   "caption": "Ağır yaralanan Sütçü İmam, 25 Kasım 1922'de hayatını kaybetti. Peki sizin şehrinizin de Millî Mücadele'de böyle unutulmaz bir kahramanı var mı?",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kubbeli küçük türbe ve önünde yol",
+   "bolumler": [
+    {
+     "start": 70.3,
+     "end": 72.42,
+     "n": 4
+    },
+    {
+     "start": 72.42,
+     "end": 75.16,
+     "n": 4
+    },
+    {
+     "start": 75.16,
+     "end": 78.26,
+     "n": 4
+    },
+    {
+     "start": 78.26,
+     "end": 80.18,
+     "n": 4
+    },
+    {
+     "start": 80.18,
+     "end": 82.0,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/136_sutcu_turbe.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.307,
+     0,
+     0.693,
+     1
+    ],
+    "baslik": "Sütçü İmam'ın türbesi, Kahramanmaraş (günümüz)",
+    "kaynak": "Commons",
+    "lisans": "CC BY-SA 3.0 (Dilbirligi)",
+    "onay": {
+     "renkli": "TEK1 01.12 12:03 ('Evet': türbe/Ulu Cami günümüz renkli)"
+    }
+   }
+  },
+  {
+   "say": "Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "caption": "Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Taş minare ve cami kubbeleri",
+   "bolumler": [
+    {
+     "start": 82.0,
+     "end": 85.52,
+     "n": 4
+    },
+    {
+     "start": 85.52,
+     "end": 88.0,
+     "n": 4
+    },
+    {
+     "start": 88.0,
+     "end": 89.98,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/136_ulucami_1990.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.078,
+     0,
+     0.922,
+     1
+    ],
+    "baslik": "Maraş Ulu Camii (günümüz)",
+    "kaynak": "Commons",
+    "lisans": "CC BY-SA 4.0 (Ziegler175)",
+    "onay": {
+     "renkli": "TEK1 01.12 12:03 ('Evet': türbe/Ulu Cami günümüz renkli)"
+    }
+   }
+  }
+ ]
+}
