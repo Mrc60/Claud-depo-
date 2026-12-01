@@ -2,7 +2,8 @@ B='assets/belgeler/'
 C="Commons"; ON={"renkli":"TEK1 01.12 ('Renkli olabilir sorun yok serbest')"}
 def k(p,bs,lis,gor,cx,hz=1.0,on=ON,box=(0,1,0,1)): return ('135_'+p+'.jpg',bs,C,lis,gor,box,cx,on,hz)
 K={
-'mik':k('mikrofon1',"Sahnede kürsü mikrofonu (A S M Jobaer, CC BY-SA 4.0)","CC BY-SA 4.0","Sahnede ışıklar önünde kürsü mikrofonu",.19),
+'mik':k('mikrofon1',"Sahnede kürsü mikrofonu (A S M Jobaer, CC BY-SA 4.0)","CC BY-SA 4.0","Sahnede ışıklar önünde kürsü mikrofonu",.48),
+'cat':k('catal_bicak',"Bir ziyafet masasında çatal ve bıçaklar (Traumrune, CC BY-SA 3.0)","CC BY-SA 3.0","Beyaz örtülü masada tabak, çatallar ve bıçaklar",.42),
 'dol':k('salon_dolu',"Dolu bir konser salonu (Peace Center, CC BY-SA 3.0)","CC BY-SA 3.0","Koltukları dolu büyük salon ve localar",.5),
 'tak1':k('taksim1',"İstanbul, Taksim Meydanı (Nevit Dilmen, CC BY-SA 3.0)","CC BY-SA 3.0","Taksim Meydanında yürüyen insanlar",.47),
 'por':k('portre',"Ahmet Kaya (ahmetkaya.com, CC BY-SA 3.0)","CC BY-SA 3.0","Ahmet Kayanın yüzü, yakın çekim",.5,on=None),

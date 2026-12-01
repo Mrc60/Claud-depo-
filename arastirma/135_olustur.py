@@ -8,7 +8,7 @@ MAP={}
 EK=[MAP.get(x,x) for x in EK]
 CAPFIX=[("Gıyabında","gıyabında"),("10. yıl marşını","Onuncu Yıl Marşı'nı"),("o sahnede olmaktan pişmanım","\"O sahnede olmaktan pişmanım\"")]
 D=117.95
-S=[(0,'mik'),(8.1,'dol'),(16.1,'tak1'),(22.3,'por'),(27.5,'bag3'),(32.5,'sey'),(39.5,'kon'),(45.5,'tun'),(50.2,'tak2'),(60.9,'tak3'),(66.1,'sei'),(71.6,'bag7'),(80.1,'per'),(85.6,'pso'),(91.6,'mz3'),(97.8,'mzt'),(103.0,'mz4'),(110.0,'bag4')]
+S=[(0,'dol'),(8.1,'sey'),(16.1,'tak1'),(22.3,'por'),(27.5,'bag3'),(32.5,'cat'),(39.5,'kon'),(45.5,'tun'),(50.2,'tak2'),(60.9,'tak3'),(66.1,'sei'),(71.6,'bag7'),(80.1,'per'),(85.6,'pso'),(91.6,'mz3'),(97.8,'mzt'),(103.0,'mz4'),(110.0,'bag4')]
 segs=[];kes=[]
 for j,(bas,f) in enumerate(S):
     bit=S[j+1][0] if j+1<len(S) else D

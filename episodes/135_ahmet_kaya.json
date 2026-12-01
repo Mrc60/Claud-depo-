@@ -135,7 +135,7 @@
    "caption": "Ahmet Kaya o gece bir ödül törenindeydi. Ancak birkaç dakika sonra salonda alkışların yerini yuhalamalar,",
    "key": [],
    "scene": "photo",
-   "gorunen": "Sahnede ışıklar önünde kürsü mikrofonu",
+   "gorunen": "Koltukları dolu büyük salon ve localar",
    "bolumler": [
     {
      "start": 0,
@@ -159,18 +159,18 @@
     }
    ],
    "image": {
-    "local": "assets/belgeler/135_mikrofon1.jpg",
+    "local": "assets/belgeler/135_salon_dolu.jpg",
     "fit": "doldur",
     "hiz": 1.0,
     "kirp": [
-     0.003,
+     0.317,
      0,
-     0.378,
+     0.683,
      1
     ],
-    "baslik": "Sahnede kürsü mikrofonu (A S M Jobaer, CC BY-SA 4.0)",
+    "baslik": "Dolu bir konser salonu (Peace Center, CC BY-SA 3.0)",
     "kaynak": "Commons",
-    "lisans": "CC BY-SA 4.0",
+    "lisans": "CC BY-SA 3.0",
     "onay": {
      "renkli": "TEK1 01.12 ('Renkli olabilir sorun yok serbest')"
     }
@@ -181,7 +181,7 @@
    "caption": "masaların üzerindeki sessizliği ise fırlatılan çatal bıçaklar aldı. Peki o gece neler yaşandı?",
    "key": [],
    "scene": "photo",
-   "gorunen": "Koltukları dolu büyük salon ve localar",
+   "gorunen": "Ayakta duran kalabalık seyirci, sahne ışıkları",
    "bolumler": [
     {
      "start": 8.1,
@@ -200,18 +200,18 @@
     }
    ],
    "image": {
-    "local": "assets/belgeler/135_salon_dolu.jpg",
+    "local": "assets/belgeler/135_salon_seyirci.jpg",
     "fit": "doldur",
     "hiz": 1.0,
     "kirp": [
-     0.317,
+     0.232,
      0,
-     0.683,
+     0.607,
      1
     ],
-    "baslik": "Dolu bir konser salonu (Peace Center, CC BY-SA 3.0)",
+    "baslik": "Konser salonunda ayakta seyirciler (Peace Center, CC BY-SA 4.0)",
     "kaynak": "Commons",
-    "lisans": "CC BY-SA 3.0",
+    "lisans": "CC BY-SA 4.0",
     "onay": {
      "renkli": "TEK1 01.12 ('Renkli olabilir sorun yok serbest')"
     }
@@ -337,7 +337,7 @@
    "caption": "Bu sözler üzerine salonda yuhalamalar başladı. Ahmet Kaya ve eşinin masasına çatal bıçaklar fırlatıldı.",
    "key": [],
    "scene": "photo",
-   "gorunen": "Ayakta duran kalabalık seyirci, sahne ışıkları",
+   "gorunen": "Beyaz örtülü masada tabak, çatallar ve bıçaklar",
    "bolumler": [
     {
      "start": 32.5,
@@ -361,18 +361,18 @@
     }
    ],
    "image": {
-    "local": "assets/belgeler/135_salon_seyirci.jpg",
+    "local": "assets/belgeler/135_catal_bicak.jpg",
     "fit": "doldur",
     "hiz": 1.0,
     "kirp": [
-     0.232,
+     0.209,
      0,
-     0.607,
+     0.631,
      1
     ],
-    "baslik": "Konser salonunda ayakta seyirciler (Peace Center, CC BY-SA 4.0)",
+    "baslik": "Bir ziyafet masasında çatal ve bıçaklar (Traumrune, CC BY-SA 3.0)",
     "kaynak": "Commons",
-    "lisans": "CC BY-SA 4.0",
+    "lisans": "CC BY-SA 3.0",
     "onay": {
      "renkli": "TEK1 01.12 ('Renkli olabilir sorun yok serbest')"
     }
