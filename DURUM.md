@@ -1,3 +1,9 @@
+# GECE KONTROLÜ (01.12.2026 04:40, Hesap 1)
+- HATA: ccr-hesap2-konu dalı 86 kayıtla hâlâ main'de değil (3. gece). Dalda: #132 İçki yasağı, #133 Yüzellilikler (yedek, hazır), #134 Vatandaş Türkçe konuş (JSON, set134, kapak), #135 Ahmet Kaya (senaryo, ses, JSON, video kontrol 0 hata; set yok), Kıbrıs 1878 yedekte, konu fikirleri 73-103, CLAUDE.md'ye 5 yeni kural (tartışma önceliği, akıcı merak zinciri, ölüm dili "hayatını kaybetti", mağdurlu kapanış, promptta araç adı). Bu dosya o işleri göstermiyor. TEK1 onayıyla main'e gönderilmeli.
+- HATA: #132, #134, #135 için araştırma notu/özeti (görsel sayıları, eksik sahne) yok; #132 için kaynak tablosu ve set de yok.
+- UYARI: #135 Ahmet Kaya FB siyasi dağıtım riski + X'e uygun değil (TEK1'e söylenmeli); süreler 100-118 sn. "135_kibris" dosya adları numara karışıklığı yaratır.
+- Otomatik kontroller: bolum #134/#135, metin, set134 0 hata; defter değişmedi. Ayrıntı MESAJLAR.md.
+
 # GECE KONTROLÜ (30.11.2026 04:40, Hesap 1)
 - HATA: Hesap 2'nin ccr-hesap2-konu dalındaki 39 kayıt main'e gitmedi (#132 İçki yasağı, #133 Yüzellilikler yedek video + set + kapak, KONU_FIKIRLERI 68-72, "Vatandaş Türkçe konuş" araştırması başladı). Bu dosya o işleri göstermiyor; dalın DURUM'una bak. TEK1 onayıyla main'e gönderilmeli.
 - HATA: #132 için araştırma notu, cümle-kaynak tablosu ve set repoda yok (102 sn).
