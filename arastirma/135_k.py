@@ -16,12 +16,20 @@ K={
 'sei':k('seine',"Paris, Seine nehri (Gary Todd, CC0)","CC0","Gün batımında Seine nehri ve köprü",.5),
 'bag7':k('baglama7',"Bağlama (Sakhalinio, CC BY-SA 4.0)","CC BY-SA 4.0","Masada yatan bağlamanın gövdesi",.78),
 'per':k('perelachaise',"Paris, Père-Lachaise Mezarlığı (Carlos Delgado, CC BY-SA 3.0)","CC BY-SA 3.0","Eski mezar taşları ve ağaçlar",.5,hz=.5),
-'pso':k('perelachaise_sonbahar',"Père-Lachaise Mezarlığı, sonbahar (P.-Y. Beaudouin, CC BY-SA 3.0)","CC BY-SA 3.0","Sonbahar ağaçları ve mezar şapelleri",.55),
+'pso':k('perelachaise_sonbahar',"Père-Lachaise Mezarlığı, Paris: Ahmet Kayanın toprağa verildiği yer (P.-Y. Beaudouin, CC BY-SA 3.0)","CC BY-SA 3.0","Sonbahar ağaçları ve mezar şapelleri",.55),
 'mz3':k('mezar3',"Ahmet Kayanın Père-Lachaisedeki mezar taşı (Takabeg, CC BY-SA 3.0)","CC BY-SA 3.0","Mermer mezar taşı, yanında çiçekler",.55,hz=.5),
 'mzt':k('mezar_tas',"Ahmet Kayanın mezarı ve çiçekler (CC0)","CC0","Çiçeklerle dolu beyaz mezar",.5),
 'mz4':k('mezar4',"Ahmet Kayanın mezar taşındaki dizeler (Takabeg, CC BY-SA 3.0)","CC BY-SA 3.0","Mermer taşa kazınmış dizeler",.4,hz=.5),
 'bag4':k('baglama4',"Bağlama (Sakhalinio, CC BY-SA 4.0)","CC BY-SA 4.0","Çardakta duran bağlama",.5),
 }
+def kk(p,gor): return ('135_'+p+'.jpg',"Yazılı kart (Sıradan Değil)",C,"Kendi üretimimiz",gor,(0,1,0,1),.5,None,.5)
+for _k,_g in {'k_gece':"Kartta: O gece alkışların yerini yuhalamalar aldı",'k_tarih':"Kartta: 10 Şubat 1999, İstanbul",
+ 'k_catal':"Kartta: Masasına çatal bıçaklar fırlatıldı",'k_mars':"Kartta: Onuncu Yıl Marşı",'k_terk':"Kartta: Salonu terk etmek zorunda kaldı",
+ 'k_bitmedi':"Kartta: Olaylar o geceyle bitmedi",'k_gazete':"Kartta: Berlin, 1993, konser fotoğrafları",'k_dava':"Kartta: Dava açıldı",
+ 'k_paris':"Kartta: Haziran 1999, Paris",'k_ceza':"Kartta: Mart 2000, 3 yıl 9 ay",'k_odul':"Kartta: 2013 Cumhurbaşkanlığı ödülü",
+ 'k_ozur':"Kartta: O sahnede olmaktan pişmanım, Serdar Ortaç"}.items(): K[_k]=kk(_k,_g)
+K['graf']=('135_grafiti.jpg',"İstanbul Okmeydanında Ahmet Kaya duvar yazısı (JPTimbaud93, CC BY-SA 4.0)",C,"CC BY-SA 4.0","Duvarda yeşil boyayla Ahmet Kaya yazısı",(.17,.48,.08,.78),.32,{"renkli":"TEK1 01.12 ('Renkli olabilir sorun yok serbest')"},1.0)
+
 from PIL import Image
 def kirp(f):
     p,_,_,_,_,(x0,x1,y0,y1),cx,_,_=K[f]
