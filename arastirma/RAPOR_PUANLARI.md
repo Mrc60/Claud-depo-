@@ -29,3 +29,11 @@ Benim kontrolüm: top kazasıyla ölüm (Eyicil 2020 s.~75 + Atatürk Ansikloped
 | Vibe (GLM) | 7.5 | S.260 gerekçe rakamlarını buldu (en iyi birincil); RG tarihi, 3716 ve 1926 istisna yaşı yanlış |
 | Perplexity | 6.5 | Temel bilgiler doğru; gerekçeyi 2001 metninden aktardı; 0 görsel |
 | Manus | 8.5 | En dikkatli ayrım (Akıntürk 1972 gerekçesi 1938 değil), tescil kanunları listesi; "64 bin" tutanakta bulunamadı; 7 görsel, 4ünde Atatürk |
+
+## #138 Haşhaş yasağı (02.12.2026)
+| Araç | Puan | Not |
+|---|---|---|
+| Vibe (GLM) | 9 | GAO tablosu ve FRUS alıntıları (en güçlü birincil); hatalar: karar tarihi 26 Haziran, Nixon açıklaması 30 Temmuz; görsellerin çoğu modern/renkli |
+| Perplexity | 8.5 | 7/2654 (29.6.1971), 7/8522, RG 14932 doğru; FRUS alıntıları doğru; 89.283/64.000 aile çelişkisini işaretledi; 1 görsel |
+| ChatGPT | 7.5 | FRUS ve TBMM kaynakları, Nixon-Erim NARA görselleri; "%5-6" payı doğrulanmadı |
+| Genspark | 7 | Gülen 2019 iyi kullanılmış; karar no bulamadı; 0 görsel |
