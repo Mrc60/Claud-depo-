@@ -122,3 +122,4 @@ Hiçbir fikrin bilgisi doğrulanmadı; görsel taraması yapılmadı. Sıra TEK1
 | 102 | Vaka-i Hayriye (1826): hayırlı olay mı katliam mı | ÖNERİLDİ 01.12, seçilmedi |
 | 103 | Kuyucu Murat Paşa: kahraman mı zalim mi | ÖNERİLDİ 01.12, seçilmedi |
 | 104 | Ahmet Kaya: 1999 ödül töreni, dava, Paris'te ölüm | BEKLİYOR: TEK1 01.12 10:05 "Bu Ahmet Kaya kalsın" (gerçek görsel 5, gereken ~23; izin ya da yeni görsel gelirse yapılır; ses, metin, kaynak hazır: #135). İlk karar TEK1 01.12 00:46 "bunu işleyelim". Renkli görsel onayı: TEK1 01.12 00:51 "Renkli olabilir sorun yok serbest". FB riski yüksek (TEK1'e söylendi) |
+| 105 | Kemahlı İbrahim Hakkı: mezardan çıkarılıp asıldı mı? (efsane ve belge; TDV, Teyit, Babür) | BEKLİYOR: FB para kazanma incelemesi (14.01.2027) bitince; görsel taranmadı |

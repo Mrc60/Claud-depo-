@@ -1,4 +1,5 @@
 # DURUM — şu anki işler (son güncelleme: 01.12.2026 05:42, Hesap 2)
+- FB PARA KAZANMA (01.12.2026 20:00, TEK1 ekran görüntüsü): 'İçeriklerden para kazanma' için 1.000.000/1.000.000 görüntüleme tamamlandı; Meta profili inceliyor, 14 Ocak 2027'ye kadar dönecek. İnceleme bitene kadar riskli konu (din-devlet, İstiklal Mahkemesi, idam/ceset, telifli görsel) yayınlanmaz; Kemahlı İbrahim Hakkı konusu 14 Ocak sonrasına (Hesap 2 önerisi, TEK1 kararı bekleniyor).
 
 ## GECE KONTROLÜ (01.12.2026 05:42, Hesap 2)
 - Hesap 1: son 24 saatte yalnız gece kontrolü kaydı (f973394), hata bulunmadı.
