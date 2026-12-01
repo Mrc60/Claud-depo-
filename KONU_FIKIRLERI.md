@@ -133,5 +133,8 @@ Hiçbir fikrin bilgisi doğrulanmadı; görsel taraması yapılmadı. Sıra TEK1
 | 113 | Gecekondu: bir gecede çatısı kapanan ev yıkılamazdı | ÖNERİLDİ 01.12, seçilmedi |
 | 114 | 1934 kadın milletvekilleri: tek listeden 18 kadın | ÖNERİLDİ 01.12, seçilmedi |
 | 115 | Kurban derileri Türk Hava Kurumu'na (1930-50'ler) | ÖNERİLDİ 01.12; FB orta risk (din-devlet), 14 Ocak sonrası |
-| 116 | Savaşa girmedik ama askerler yıllarca terhis olmadı (1939-45 seferberlik) | ÖNERİLDİ 01.12 (Hesap 2 önerisi) |
+| 116 | Savaşa girmedik ama askerler yıllarca terhis olmadı (1939-45 seferberlik) | ELDE: TEK1 01.12 23:08 '2 kaydet' |
 | 117 | 1945 Çiftçiyi Topraklandırma Kanunu ve 4. madde | ÖNERİLDİ 01.12; FB orta risk |
+| 118 | İlk Türk güzellik yarışması (1929) ve 1932 dünya güzeli | ÖNERİLDİ 01.12 (Hesap 2 önerisi); 'ailesi reddetti' doğrulanmadı |
+| 119 | Karma eğitim (1927): kız ve erkek aynı sınıfta | ÖNERİLDİ 01.12 |
+| 120 | 1934 olaylı derbi, kulüpler yıllarca karşılaşmadı | ÖNERİLDİ 01.12; doğrulanmadı |
