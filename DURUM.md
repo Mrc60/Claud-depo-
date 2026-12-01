@@ -1,3 +1,10 @@
+# DURUM — şu anki işler (son güncelleme: 01.12.2026 05:42, Hesap 2)
+
+## GECE KONTROLÜ (01.12.2026 05:42, Hesap 2)
+- Hesap 1: son 24 saatte yalnız gece kontrolü kaydı (f973394), hata bulunmadı.
+- BEKLEYEN (TEK1 onayı): ccr-hesap2-konu (86 kayıt) main'de değil; birleştirmede DURUM.md çakışabilir. Eski video düzeltmeleri (#127-#131) açık.
+- Video, ses, kaynak metinleri, yayın durumu kontrol edilmedi. Ayrıntı MESAJLAR.md.
+
 # GECE KONTROLÜ (01.12.2026 04:40, Hesap 1)
 - HATA: ccr-hesap2-konu dalı 86 kayıtla hâlâ main'de değil (3. gece). Dalda: #132 İçki yasağı, #133 Yüzellilikler (yedek, hazır), #134 Vatandaş Türkçe konuş (JSON, set134, kapak), #135 Ahmet Kaya (senaryo, ses, JSON, video kontrol 0 hata; set yok), Kıbrıs 1878 yedekte, konu fikirleri 73-103, CLAUDE.md'ye 5 yeni kural (tartışma önceliği, akıcı merak zinciri, ölüm dili "hayatını kaybetti", mağdurlu kapanış, promptta araç adı). Bu dosya o işleri göstermiyor. TEK1 onayıyla main'e gönderilmeli.
 - HATA: #132, #134, #135 için araştırma notu/özeti (görsel sayıları, eksik sahne) yok; #132 için kaynak tablosu ve set de yok.
@@ -47,8 +54,6 @@
 - transkript.yml sadece transkript.txt değişince çalışır.
 - dergipark.org.tr ve besiktasyereltarih.com WebFetch izin listesinde değil.
 - Zernio bu oturumda kullanılmadı.
-
-# DURUM — şu anki işler (son güncelleme: 30.11.2026 05:50, Hesap 2)
 
 ## GECE KONTROLÜ (30.11.2026 05:50, Hesap 2)
 - HATA #131 (yayından önce, derbi bugün): 62,7-67,2 sn'de 1940 maçı anlatılırken 1925 Mehmet Leblebi portresi, ekranda ad/tarih yok.
