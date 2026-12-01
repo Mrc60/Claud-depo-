@@ -37,3 +37,9 @@ Konu hukuk tarihi; "çocuk evliliği" ifadesi kapak/açıklamada YOK. Uludağ'ı
 - Europeana: Türkiye'ye ait uygun fotoğraf yok.
 - Manus (02.12 00:05): 7 görsel; 4'ünde Atatürk (Rukiye Erkin düğünü, Tokat 1930, 23 Nisan 1929, CHP 4. Kurultay), "Turkish holiday" #21'de kullanılmış. Yeni ve Atatürksüz: Ankara sokağı 1935 (Matson), ilk kadın milletvekilleri 1935. Toplam temiz, Atatürksüz, konuya yakın: 3 (Saraçoğlu, Ankara sokağı, kadın vekiller). Karar: TEK1.
 - Manus "aynı oturumda 64 bin" dedi: tutanak metninde sadece "60 bin" bulundu, 64 bin yok.
+
+## GÖRSEL SEÇİMİ (TEK1 onayı 02.12.2026 00:23-00:26)
+TEK1 seçti (tekrar onaylı, image.onay.tekrar = "TEK1 02.12 (seçtiklerim)"): 137_mengi_dugun (Y2), 079_kadincocuk1935, 056_dugun_yemegi, 056_gelin_hazirlik, 056_kadin_halay, 063_gelin_at, 090_gelin (stereo, tek kare kırp), 090_gelin2 (1873), 079_koy1935, 079_kiz1935, 102_bilecik_kiz, 126_koy_kadinlar, 053_meclis1928, 075_tbmm_salon_1922 -> 137_tbmm_salon_1922_sb (TEK1: "istersen siyah beyaz yap"), 116_meclis1928, 133_meclis2_1926.
+Atatürk: Y1 137_rukiye_erkin_dugun (gerekirse; E1 değil).
+Eklenen (TEK1 00:26 "sen ekleyebilirsin"): 137_saracoglu, 137_kanun1926_m88 (TBMM Kanunlar C.4 s.132), 137_kanun3453_1938, 137_gerekce_1938 (S.Sayısı 260), 137_tutanak_1938 (Zabıt C.26 s.170), tbmm2330_1933_m16.
+Seçimi senaryo süresine göre Claude yapar ("olması gerektiği gibi kullan").
