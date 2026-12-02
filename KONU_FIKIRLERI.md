@@ -170,7 +170,7 @@ Bilgiler henüz doğrulanmadı. Sıra TEK1'in kararı. Görsel: Commons taramas�
 | Zonguldak'ta zorla madencilik (maden mükellefiyeti, 1940-1947) | köylüler sırayla zorla madene; "savaş şartı mı, angarya mı" | Commons'ta eski foto neredeyse yok; DGPI/Europeana bakılacak |
 | Kâzım Karabekir'in "İstiklal Harbimiz" kitabının toplatılması | toplatılıp imha edildi, yıllar sonra yayımlandı; Atatürk adı geçer, yorum ve FB inceleme riski | ~4 eski (2 portre, kız öğrencilerle, kitap kapağı) |
 | Nâzım Hikmet'in vatandaşlıktan çıkarılması (1951) ve iadesi (2009) | siyasi çerçeve, orta risk; foto telifine bakılacak | ~4-5 eski (Berlin 1956, Bundesarchiv, çizim, pul); 2 CC0 şüpheli |
-| Kocanın izni olmadan çalışamayan kadınlar (Medeni Kanun, 1926-1990) | AYM 1990 iptal; kadın izleyici, FB riski düşük (Hesap 2 önerisi) | taranmadı |
+| Kocanın izni olmadan çalışamayan kadınlar (Medeni Kanun, 1926-1990) | YAPILDI: 036_koca_izni (Hesap 2 tekrar önerdi, hata) | - |
 | Besleme kızlar | evlatlık adıyla ücretsiz hizmetçi; mağdur çocuk, dil dikkatli | taranmadı |
-| "Eti senin, kemiği benim" | öğretmene/ustaya dövme hakkı; çok güçlü tartışma (Hesap 2 önerisi) | taranmadı |
+| "Eti senin, kemiği benim" | YAPILDI: 084_okul_ceza açılışı bu söz (Hesap 2 tekrar önerdi, hata); ancak usta-çırak tarafı işlenmedi | - |
 | Solaklara zorla sağ el (okullar) | gündelik, aşağılama; akademik kaynak var mı bakılacak | taranmadı |
