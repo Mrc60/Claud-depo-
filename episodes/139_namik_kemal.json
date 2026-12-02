@@ -1,0 +1,755 @@
+{
+ "series": "Sıradan Değil",
+ "voice": "ana",
+ "takip_cagrisi": false,
+ "episode": 139,
+ "slug": "namik_kemal",
+ "title": "Namık Kemal'in sürgünü",
+ "youtube_title": "",
+ "youtube_description": "",
+ "sources": [
+  "Akün, Nâmık Kemal, TDV İslâm Ansiklopedisi 32 (2006)",
+  "Aydoğan, Namık Kemal'in Magosa Sürgünlüğü, ÇÜ SBE Dergisi 12 (2003)",
+  "Ülgen, Namık Kemal, Atatürk Ansiklopedisi (2021)"
+ ],
+ "acilis": "Oyuna ceza yok\nyazara sürgün",
+ "dis_ses": {
+  "file": "assets/ses/139_namik_kemal.mp3",
+  "kesimler": [
+   [
+    [
+     0,
+     5.7
+    ]
+   ],
+   [
+    [
+     5.7,
+     11.0
+    ]
+   ],
+   [
+    [
+     11.0,
+     16.6
+    ]
+   ],
+   [
+    [
+     16.6,
+     21.6
+    ]
+   ],
+   [
+    [
+     21.6,
+     26.4
+    ]
+   ],
+   [
+    [
+     26.4,
+     31.0
+    ]
+   ],
+   [
+    [
+     31.0,
+     37.8
+    ]
+   ],
+   [
+    [
+     37.8,
+     43.6
+    ]
+   ],
+   [
+    [
+     43.6,
+     48.7
+    ]
+   ],
+   [
+    [
+     48.7,
+     55.7
+    ]
+   ],
+   [
+    [
+     55.7,
+     62.8
+    ]
+   ],
+   [
+    [
+     62.8,
+     68.9
+    ]
+   ],
+   [
+    [
+     68.9,
+     73.6
+    ]
+   ],
+   [
+    [
+     73.6,
+     78.3
+    ]
+   ],
+   [
+    [
+     78.3,
+     84.2
+    ]
+   ],
+   [
+    [
+     84.2,
+     90.9
+    ]
+   ],
+   [
+    [
+     90.9,
+     98.1
+    ]
+   ]
+  ]
+ },
+ "surum": 1,
+ "segments": [
+  {
+   "say": "Vatan şairi diye bildiğimiz Namık Kemal, kendi vatanında yıllarca sürgün yaşadı.",
+   "caption": "Vatan şairi diye bildiğimiz Namık Kemal, kendi vatanında yıllarca sürgün yaşadı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Namık Kemal portresi (eski baskı)",
+   "bolumler": [
+    {
+     "start": 0,
+     "end": 1.74,
+     "n": 4
+    },
+    {
+     "start": 1.74,
+     "end": 3.68,
+     "n": 4
+    },
+    {
+     "start": 3.68,
+     "end": 5.7,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/139_nk2.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.095,
+     0,
+     0.905,
+     0.86
+    ],
+    "odak_y": 0.15,
+    "baslik": "Namık Kemal · kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Üstelik onu sürgüne götüren oyunu sahneleyen tiyatroya hiçbir ceza verilmedi.",
+   "caption": "Üstelik onu sürgüne götüren oyunu sahneleyen tiyatroya hiçbir ceza verilmedi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Güllü Agop portresi (oval çerçeveli eski fotoğraf)",
+   "bolumler": [
+    {
+     "start": 5.7,
+     "end": 7.22,
+     "n": 4
+    },
+    {
+     "start": 7.22,
+     "end": 9.5,
+     "n": 4
+    },
+    {
+     "start": 9.5,
+     "end": 11.0,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/139_gullu_agop.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.113,
+     0,
+     0.887,
+     1
+    ],
+    "odak_y": 0.15,
+    "baslik": "Güllü Agop, Gedikpaşa'daki Osmanlı Tiyatrosu kumpanyasının sahibi · kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Peki vatan şairi neden sürüldü? 1 Nisan 1873 gecesi",
+   "caption": "Peki vatan şairi neden sürüldü? 1 Nisan 1873 gecesi",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Oval çerçevede Namık Kemal portresi (kitap baskısı)",
+   "bolumler": [
+    {
+     "start": 11.0,
+     "end": 12.86,
+     "n": 4
+    },
+    {
+     "start": 12.86,
+     "end": 16.6,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/139_tiyatro37.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.132,
+     0.03,
+     0.868,
+     0.97
+    ],
+    "odak_y": 0.2,
+    "baslik": "Namık Kemal · Ahmet Refik, Yakın Çağlarda Türk Tiyatrosu Tarihi (1934), kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "İstanbulda Gedikpaşa Tiyatrosunda Vatan yahut Silistre sahnelendi.",
+   "caption": "İstanbul'da Gedikpaşa Tiyatrosu'nda Vatan yahut Silistre sahnelendi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Osmanlı Tiyatrosu yazılı çadır biçimli amblem (çizim)",
+   "bolumler": [
+    {
+     "start": 16.6,
+     "end": 19.84,
+     "n": 4
+    },
+    {
+     "start": 19.84,
+     "end": 21.6,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/139_tiyatro26.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.221,
+     0,
+     0.679,
+     1
+    ],
+    "baslik": "Osmanlı Tiyatrosu (Gedikpaşa) amblemi · Ahmet Refik, Yakın Çağlarda Türk Tiyatrosu Tarihi (1934), kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Salon coştu, seyirciler \"Yaşasın vatan!\" diye bağırdı.",
+   "caption": "Salon coştu, seyirciler \"Yaşasın vatan!\" diye bağırdı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Ayakta, elinde kâğıt tutan Namık Kemal",
+   "bolumler": [
+    {
+     "start": 21.6,
+     "end": 24.78,
+     "n": 4
+    },
+    {
+     "start": 24.78,
+     "end": 26.4,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/139_nk1.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.082,
+     0.02,
+     0.918,
+     0.98
+    ],
+    "odak_y": 0.2,
+    "baslik": "Namık Kemal · kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Ancak birkaç gün içinde Namık Kemal ve arkadaşları tutuklandı.",
+   "caption": "Ancak birkaç gün içinde Namık Kemal ve arkadaşları tutuklandı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Fesli iki adam yan yana, biri sakallı (eski fotoğraf)",
+   "bolumler": [
+    {
+     "start": 26.4,
+     "end": 28.08,
+     "n": 4
+    },
+    {
+     "start": 28.08,
+     "end": 31.0,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/139_nk72.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.13,
+     0.02,
+     0.87,
+     0.98
+    ],
+    "odak_y": 0.15,
+    "baslik": "Namık Kemal ve bir arkadaşı · kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Sultan Abdülazizin fermanıyla kalebent olarak, yani bir kalede hapis tutulmak üzere sürüldüler.",
+   "caption": "Sultan Abdülaziz'in fermanıyla kalebent olarak, yani bir kalede hapis tutulmak üzere sürüldüler.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Fesli, sakallı Sultan Abdülaziz, yandan portre",
+   "bolumler": [
+    {
+     "start": 31.0,
+     "end": 33.48,
+     "n": 4
+    },
+    {
+     "start": 33.48,
+     "end": 35.44,
+     "n": 4
+    },
+    {
+     "start": 35.44,
+     "end": 37.8,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/139_abdulaziz1863.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.121,
+     0,
+     0.879,
+     1
+    ],
+    "odak_y": 0.15,
+    "baslik": "Sultan Abdülaziz (1863) · Abdullah Frères, kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Namık Kemalin yolu Magosaya düştü. İlk gecesini bir zindan odasında geçirdi.",
+   "caption": "Namık Kemal'in yolu Magosa'ya düştü. İlk gecesini bir zindan odasında geçirdi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Magosa'ya bakış: ağaçlar, evler, uzakta katedral",
+   "bolumler": [
+    {
+     "start": 37.8,
+     "end": 39.62,
+     "n": 4
+    },
+    {
+     "start": 39.62,
+     "end": 41.76,
+     "n": 4
+    },
+    {
+     "start": 41.76,
+     "end": 43.6,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/139_magosa_t5.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.346,
+     0.09,
+     0.654,
+     0.91
+    ],
+    "baslik": "Magosa, Kıbrıs (1878) · John Thomson, Wellcome Collection, CC BY 4.0",
+    "kaynak": "Commons",
+    "lisans": "CC BY 4.0"
+   }
+  },
+  {
+   "say": "Mektubunda orayı, mezara benzeyen küçük bir taş hücre diye anlattı.",
+   "caption": "Mektubunda orayı, mezara benzeyen küçük bir taş hücre diye anlattı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Taş duvar ve yıkıntılar, yanında oturan bir adam",
+   "bolumler": [
+    {
+     "start": 43.6,
+     "end": 46.0,
+     "n": 4
+    },
+    {
+     "start": 46.0,
+     "end": 47.36,
+     "n": 4
+    },
+    {
+     "start": 47.36,
+     "end": 48.7,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/139_magosa_t3.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.172,
+     0.09,
+     0.484,
+     0.91
+    ],
+    "baslik": "Magosa'da taş yıkıntılar (1878) · John Thomson, Wellcome Collection, CC BY 4.0",
+    "kaynak": "Commons",
+    "lisans": "CC BY 4.0"
+   }
+  },
+  {
+   "say": "Asıl mesele ise oyun değil, veliaht Murad Efendi ile, yani tahtın varisi ile kurdukları yakın temastı.",
+   "caption": "Asıl mesele ise oyun değil, veliaht Murad Efendi ile, yani tahtın varisi ile kurdukları yakın temastı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Fesli, nişanlı genç Murad Efendi",
+   "bolumler": [
+    {
+     "start": 48.7,
+     "end": 50.02,
+     "n": 4
+    },
+    {
+     "start": 50.02,
+     "end": 51.94,
+     "n": 4
+    },
+    {
+     "start": 51.94,
+     "end": 53.98,
+     "n": 4
+    },
+    {
+     "start": 53.98,
+     "end": 55.7,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/139_murad5.png",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.089,
+     0,
+     0.911,
+     1
+    ],
+    "odak_y": 0.15,
+    "baslik": "Veliaht Murad Efendi, sonra V. Murad · Abdullah Frères, kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Abdülaziz tahttan indirilip Murad padişah olunca affedildi. Ama özgürlüğü uzun sürmedi.",
+   "caption": "Abdülaziz tahttan indirilip Murad padişah olunca affedildi. Ama özgürlüğü uzun sürmedi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Ortada oturan Abdülaziz, iki yanında ayakta iki kişi",
+   "bolumler": [
+    {
+     "start": 55.7,
+     "end": 58.3,
+     "n": 4
+    },
+    {
+     "start": 58.3,
+     "end": 60.74,
+     "n": 4
+    },
+    {
+     "start": 60.74,
+     "end": 62.8,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/139_abdulaziz_son.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.14,
+     0.04,
+     0.86,
+     0.96
+    ],
+    "baslik": "Sultan Abdülaziz'in son fotoğrafı (1876) · Vassilaki Kargopoulo, kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Bir yıl sonra yeniden tutuklandı, beş ay hapis yattı ve Midilli Adasına gönderildi.",
+   "caption": "Bir yıl sonra yeniden tutuklandı, beş ay hapis yattı ve Midilli Adası'na gönderildi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Midilli limanı, kıyıda evler ve kayıklar",
+   "bolumler": [
+    {
+     "start": 62.8,
+     "end": 64.0,
+     "n": 4
+    },
+    {
+     "start": 64.0,
+     "end": 65.8,
+     "n": 4
+    },
+    {
+     "start": 65.8,
+     "end": 68.9,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/139_midilli1890.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.406,
+     0.03,
+     0.69,
+     0.9
+    ],
+    "baslik": "Midilli (1890'lar) · Robert Koldewey, CC BY-SA 4.0",
+    "kaynak": "Commons",
+    "lisans": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "say": "Ardından Rodosa, sonra Sakıza yönetici olarak atandı.",
+   "caption": "Ardından Rodos'a, sonra Sakız'a yönetici olarak atandı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Rodos'ta taş surlar ve kule",
+   "bolumler": [
+    {
+     "start": 68.9,
+     "end": 71.16,
+     "n": 4
+    },
+    {
+     "start": 71.16,
+     "end": 73.44,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/139_rodos.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.33,
+     0.03,
+     0.67,
+     0.97
+    ],
+    "baslik": "Rodos surları (1890-1928) · N. Catsimpoolas / DPLA, kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "1888de Sakızda zatürre yüzünden hayatını kaybetti ve",
+   "caption": "1888'de Sakız'da zatürre yüzünden hayatını kaybetti ve",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Sakız'da taş köşk ve merdiven (gravür)",
+   "bolumler": [
+    {
+     "start": 73.6,
+     "end": 75.92,
+     "n": 4
+    },
+    {
+     "start": 75.92,
+     "end": 78.3,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/139_sakiz.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.316,
+     0.02,
+     0.684,
+     0.86
+    ],
+    "baslik": "Sakız adası, Kambos (1881 öncesi, gravür) · kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Gelibolu Bolayıra defnedildi. Peki sizce bir oyunun ardından gelen bu sürgün",
+   "caption": "Gelibolu Bolayır'a defnedildi. Peki sizce bir oyunun ardından gelen bu sürgün",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Bolayır açıklarında gemiler ve kıyı (gravür)",
+   "bolumler": [
+    {
+     "start": 78.3,
+     "end": 81.1,
+     "n": 4
+    },
+    {
+     "start": 81.1,
+     "end": 83.12,
+     "n": 4
+    },
+    {
+     "start": 83.12,
+     "end": 84.2,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/139_bolayir1878.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.46,
+     0.02,
+     0.636,
+     0.47
+    ],
+    "baslik": "Bolayır kıyısı (1878, gravür) · Illustrated London News, kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "gerçekten Namık Kemalin yazdıkları yüzünden miydi yoksa saraydaki taht hesapları yüzünden mi?",
+   "caption": "gerçekten Namık Kemal'in yazdıkları yüzünden miydi yoksa saraydaki taht hesapları yüzünden mi?",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Namık Kemal portresi, kartvizit fotoğraf",
+   "bolumler": [
+    {
+     "start": 84.2,
+     "end": 86.46,
+     "n": 4
+    },
+    {
+     "start": 86.46,
+     "end": 88.94,
+     "n": 4
+    },
+    {
+     "start": 88.94,
+     "end": 90.9,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/139_nk2b.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.106,
+     0.04,
+     0.894,
+     0.9
+    ],
+    "odak_y": 0.15,
+    "baslik": "Namık Kemal · Abdullah Frères, kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "caption": "Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Toprak yol, taş duvarlar, uzakta Magosa",
+   "bolumler": [
+    {
+     "start": 90.9,
+     "end": 93.7,
+     "n": 4
+    },
+    {
+     "start": 93.7,
+     "end": 96.16,
+     "n": 4
+    },
+    {
+     "start": 96.16,
+     "end": 98.1,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/139_magosa_t2.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.299,
+     0.09,
+     0.615,
+     0.91
+    ],
+    "baslik": "Magosa'ya giden yol (1878) · John Thomson, Wellcome Collection, CC BY 4.0",
+    "kaynak": "Commons",
+    "lisans": "CC BY 4.0"
+   }
+  }
+ ]
+}

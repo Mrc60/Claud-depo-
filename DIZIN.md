@@ -116,6 +116,26 @@ Yeni konu/görsel seçmeden önce buraya bak: konu tekrarı ve görsel tekrarı.
 | 115 | Kimlikteki din hanesi | Kimliğinizdeki din hanesi / nereye gitti? | 9 |
 | 116 | Osmanlı borcunu kim ödedi | Osmanlı'nın borcunu / kim ödedi? | 14 |
 | 118 | Son padişah kaçtı mı? | Son padişah / kaçtı mı? | 14 |
+| 120 | Hileli esnafın cezası: teşhir | Hileli esnafa / ne yapılırdı? | 12 |
+| 121 | Türbeler 25 yıl neden kilitli kaldı? | Türbeler neden / 25 yıl kilitli kaldı? | 12 |
+| 122 | Osmanlı'da hırsızın eli kesilir miydi? | Hırsızın eli / gerçekten kesilir miydi? | 11 |
+| 123 | Başkent neden İstanbul değil de Ankara? | Başkent neden / İstanbul değil? | 11 |
+| 124 | Osmanlı'da kadına laf atmanın cezası | Kadına laf atmanın / Osmanlıdaki cezası | 11 |
+| 125 | Osmanlı'da fahiş fiyatın cezası | Malı saklayıp pahalı satana / Osmanlı ne yapardı? | 13 |
+| 126 | Osmanlı'da kuma şartı | Kocası evlenirse / yeni gelin boş sayılacaktı | 12 |
+| 127 | 1932'de camide Türkçe Kur'an ve hutbe | İmam görevden alındı / 6 yıl sonra Türkçe tekbir | 15 |
+| 128 | Atatürk'ün naaşı 15 yıl Etnografya Müzesi'nde | Naaşı 15 yıl / bir müzede bekledi | 10 |
+| 129 | 2001 krizi: bir kitapçık ve dolar | Kitapçık uçtu, / dolar %40 fırladı | 14 |
+| 130 | Vecihi Hürkuş: ilk Türk uçağı ve ceza | İlk uçağı yaptı, / ceza aldı | 19 |
+| 131 | İlk Galatasaray-Beşiktaş maçı (1924) | İlk derbi / bir finaldi | 17 |
+| 132 | Birinci Meclisin içki yasağı (1920-1924) | İlk Meclis içkiyi / tek oyla yasakladı | 17 |
+| 133 | Yüzellilikler: Lozan affının dışında kalan 150 kişi (1924-1938) | 150 kişi / 14 yıl giremedi | 20 |
+| 134 | Vatandaş Türkçe konuş! Kampanyası ve 1937 Silivri cezası (1928-1937) | Başka dil konuştu / 5 lira ceza | 18 |
+| 135 | Ahmet Kaya ve 10 Şubat 1999 ödül gecesi | Ödül gecesinde / çatal bıçaklar | 18 |
+| 136 | Sütçü İmam: ilk kurşun ve kutlama topu | İlk kurşunu sıktı / Sonu topla geldi | 14 |
+| 137 | Evlenmek için yaş büyütmek: 1938 evlenme yaşı | Evlenmek için / yaşını büyüttü | 18 |
+| 138 | Haşhaş yasağı 1971-1974 | Bağımlı yoktu / yasak geldi | 17 |
+| 139 | Namık Kemal'in sürgünü | Oyuna ceza yok / yazara sürgün | 17 |
 
 ## Birden fazla bölümde kullanılan görseller
 
@@ -129,8 +149,31 @@ Yeni konu/görsel seçmeden önce buraya bak: konu tekrarı ve görsel tekrarı.
 - 046_musul.jpg: 046, 047
 - 053_anafartalar.jpg: 053, 094
 - 053_meclis1920.jpg: 053, 055
-- 053_meclis1928.jpg: 053, 055, 094
+- 053_meclis1928.jpg: 053, 055, 094, 137
+- 053_tgna.jpg: 053, 133
+- 056_gelin_hazirlik.jpg: 056, 137
+- 056_kadin_halay.jpg: 056, 137
+- 063_gelin_at.jpg: 063, 137
+- 066_dukkan2.jpg: 066, 122
+- 067_pasaport.jpg: 067, 133
+- 075_tbmm_salon_1922.jpg: 075, 133
+- 079_kadincocuk1935.jpg: 079, 137
+- 079_kiz1935.jpg: 079, 137
+- 079_koy1935.jpg: 079, 137
+- 087_kadinlar1920.jpg: 087, 136
+- 087_pera_sokak1913.jpg: 087, 124
+- 087_uc_kadin1914.jpg: 087, 124
+- 090_gelin.jpg: 090, 137
 - 096_menderes2.jpg: 096, 105
+- 102_amasya_koylu.jpg: 102, 122
+- 102_bilecik_kiz.jpg: 102, 137
+- 110_galata_hamal.jpg: 110, 122
+- 113_karakol.jpg: 113, 122
+- 120_carsi_1880.jpg: 120, 122
+- 120_esnaf_dukkani_sebah.jpg: 120, 122
+- 123_meclis_1921.jpg: 123, 132
+- 126_koy_kadinlar.jpg: 126, 137
+- 133_meclis2_1926.jpg: 133, 137
 - File:An early Republican family, 1920s. (15001811137).jpg: 026, 028
 - File:Atatürk'ün 993 814 seri numaralı nüfus cüzdanı.jpg: 021, 024
 - File:CH-NB - Türkei, Anatolien- Menschen - Annemarie Schwarzenbach - SLA-Schwarzenbach-A-5-02-189.jpg: 037, 039
@@ -267,3 +310,23 @@ Yeni konu/görsel seçmeden önce buraya bak: konu tekrarı ve görsel tekrarı.
 - **115 Kimlikteki din hanesi**: 115_cuzdan_pembe.jpg, 115_mebus_kart1.jpg, 115_mebus_kart2.jpg, 115_ankara1950.jpg, 115_anayasa_mah.jpg, 115_cuzdan_mavi.jpg, 115_yargitay.jpg, 115_aihm.jpg, 115_kimlik2024.jpg
 - **116 Osmanlı borcunu kim ödedi**: 116_abdulaziz2.jpg, 116_kirim1.jpg, 116_tahvil_bagdat.jpg, 116_abdulaziz_gravur.jpg, 116_abdulaziz.jpg, 116_tahvil_anadolu.jpg, 116_tahvil_selanik.jpg, 116_tahvil1933.jpg, 116_meclis1928.jpg, 116_ziraat_ankara1.jpg, 116_istanbul1950.jpg, 116_kirim2.jpg, 116_kirim4.jpg, 116_kirim5.jpg
 - **118 Son padişah kaçtı mı?**: 118_portre_sebah.jpg, 118_yakin_portre.jpg, 118_tbmm_dua.jpg, 118_dua.jpg, 118_harington.jpg, 118_portre_bnf.jpg, 118_yildiz_cami_cikis.jpg, 118_tophane_panorama.jpg, 118_malta_varis.jpg, 118_abdulmecid.jpg, 118_gemiden_inis.jpg, 118_tekkiye_eski.jpg, 118_fayton.jpg, 118_malaya_iwm.jpg
+- **120 Hileli esnafın cezası: teşhir**: 120_firinci_ceza_gravur.jpg, 120_esnaf_dukkani_sebah.jpg, 120_sokak_kalabalik_gravur.jpg, 120_carsi_1880.jpg, 120_divan_dohsson.jpg, 120_su_saticisi.jpg, 120_pabuccu_carsi.jpg, 120_kapalicarsi_gravur1.jpg, 120_pazar_bauer.jpg, 120_kapalicarsi_gravur3.jpg, 120_kapalicarsi_gravur4.jpg, 120_kapalicarsi_gravur2.jpg
+- **121 Türbeler 25 yıl neden kilitli kaldı?**: 121_kanuni_hurrem_turbe_gravur_1853.jpg, 121_valide_turbe_lccn.jpg, 121_ayasofya_turbe_ic.jpg, 121_turbe_sandukalar_1903.jpg, 121_mahmud_turbe_ic_1870.jpg, 121_selim2_turbe_giris_1913.jpg, 121_selim_turbe_ic.jpg, 121_kanuni_hurrem_turbe_clement.jpg, 121_kanuni_turbe_gravur_1817.jpg, 121_mahmud_turbe_dis.jpg, 121_murad2_turbe_bursa.jpg, 121_mahmud_turbe_ic_clement.jpg
+- **122 Osmanlı'da hırsızın eli kesilir miydi?**: 120_carsi_1880.jpg, 122_kadiasker_gravur.jpg, 102_amasya_koylu.jpg, 122_hamal_berggren_1875.jpg, 110_galata_hamal.jpg, 120_esnaf_dukkani_sebah.jpg, 122_kazasker_gravur_metropolitan.jpg, 113_karakol.jpg, 122_zincirli_kurekciler_gemide.jpg, 122_tersane_pardoe_gravur.jpg, 066_dukkan2.jpg
+- **123 Başkent neden İstanbul değil de Ankara?**: 123_kahn_ankara_genel1.jpg, 123_lindsay_1929.jpg, 123_isgal_galata.jpg, 123_kahn_komisyon_binasi.jpg, 123_bnf_angora_yol.jpg, 123_meclis_1921.jpg, 123_abd_elciligi_istanbul.jpg, 123_lindsay_varis_1930.jpg, 123_ankara_insaat_sfa.jpg, 123_kahn_sovyet_elcilik1.jpg, 123_kahn_belediye.jpg
+- **124 Osmanlı'da kadına laf atmanın cezası**: 087_uc_kadin1914.jpg, 124_peceli_kadin_1913c.jpg, 087_pera_sokak1913.jpg, 124_falaka_baku_sb.jpg, 124_bartlett_cesme_gravur.jpg, 124_peceli_kadin_1913a.jpg, 124_pazar_yeri_1913.jpg, 124_hapishane_kapisi.jpg, 124_kisla_hapis.jpg, 124_peceli_kadin_1913b.jpg, 124_robertson_kadin.jpg
+- **125 Osmanlı'da fahiş fiyatın cezası**: 125_sokak_satici_a.jpg, 125_sokak_satici_b.jpg, 125_kazasker_rijks.jpg, 125_rycaut_vezir.jpg, 125_limonataci_loc.jpg, 125_panorama_berggren.jpg, 125_seddulbahir_kartpostal.jpg, 125_kayiklar_halic_deamicis.jpg, 125_galata_kitap.jpg, 125_lorck_atli.jpg, 125_murad4_young.jpg, 125_magosa_1878.jpg, 125_galata_koprusu.jpg
+- **126 Osmanlı'da kuma şartı**: 126_noter_nikah_rorbye.jpg, 126_dugun_gelin.jpg, 126_carsafli.jpg, 126_nikah_turkistan.jpg, 126_iki_kadin_litografi.jpg, 126_ankara_kadinlar_1873.jpg, 126_uskudar_sokak.jpg, 126_uskudar_mezarlik.jpg, 126_harem_araba.jpg, 126_konsolosluk_bosanma_davasi.jpg, 126_cami_aileler.jpg, 126_koy_kadinlar.jpg
+- **127 1932'de camide Türkçe Kur'an ve hutbe**: 127_dua_cemaat.jpg, 127_ayasofya_1935_dassonville.jpg, 127_cami_kapisi.jpg, 127_sultanahmet.jpg, 127_ayasofya_sebah_b.jpg, 127_kalabalik.jpg, 127_ayasofya_sebah_nef.jpg, 127_ayasofya_1915.jpg, 127_radyo_dinleyenler.jpg, 127_suleymaniye.jpg, 127_ayasofya_minber.jpg, 127_bursa_ulucami_minber.jpg, 127_ayasofya_ic.jpg, 127_bayezid.jpg, 127_suleymaniye_kulliye.jpg
+- **128 Atatürk'ün naaşı 15 yıl Etnografya Müzesi'nde**: 128_proje_ilk.jpg, 128_etnografya_a.jpg, 128_cenaze_kortej.jpg, 128_album_763.jpg, 128_kitabe_2005.jpg, 128_proje_genel.jpg, 128_insaat_1951.jpg, 128_proje_seref.jpg, 128_1953_heyet.jpg, 128_cenaze_kalabalik.jpg
+- **129 2001 krizi: bir kitapçık ve dolar**: 129_ecevit_2002.jpg, 129_doviz_ist2018.jpg, 129_sezer_putin.jpg, 129_sezer_portre.jpg, 129_ozkan.jpg, 129_ecevit_davos2000.jpg, 129_doviz_sarp2011.jpg, 129_borsa_bina.jpg, 129_1milyon.jpg, 129_eminonu_kalabalik.jpg, 129_5000_on.jpg, 129_20milyon.jpg, 129_dervis_2001.jpg, 129_5000_arka.jpg
+- **130 Vecihi Hürkuş: ilk Türk uçağı ve ceza**: 130_portre_istiklal.jpg, 130_izmir_harita.jpg, 130_osm_montaj.jpg, 130_k6_yapim.jpg, 130_sakarya_ucak.jpg, 130_uskudar_ucak.jpg, 130_k6_ucak.jpg, 130_hm_yandan.jpg, 130_osm_pilotlar.jpg, 130_cevad_abbas.jpg, 130_portre_gozluk.jpg, 130_hm_uzerinde.jpg, 130_xiv_yaninda.jpg, 130_milliyet_sayfa.jpg, 130_tren_istasyon.jpg, 130_havacilik_spor.jpg, 130_hurkus_bourget.jpg, 130_hm_adamlar.jpg, 130_hurkus_teknofest.jpg
+- **131 İlk Galatasaray-Beşiktaş maçı (1924)**: 131_bjk_1924a.jpg, 131_gs_fb_1924.jpg, 131_taksim_harita1922.jpg, 131_bjk_1920s5.jpg, 131_gs_1925.jpg, 131_bjk_1924c.jpg, 131_kisla_berggren.jpg, 131_kisla2.jpg, 131_refik_osman.jpg, 131_bjk_1924b.jpg, 131_bjk_kupa.jpg, 131_bjk_1920s.jpg, 131_leblebi_mehmed.jpg, 131_gunduz.jpg, 131_kisla.jpg, 131_taksim_meydan.jpg, 131_gs_slavya1925.jpg
+- **132 Birinci Meclisin içki yasağı (1920-1924)**: 132_meclis_angora.jpg, 132_imha_ny.jpg, 132_ali_sukru.jpg, 132_ferit_bey.jpg, 132_polis.jpg, 132_secim1924.jpg, 123_meclis_1921.jpg, 132_karikatur.jpg, 132_imha_abd.jpg, 132_cafe_turc.jpg, 132_ordu_kadikoy.jpg, 132_galata.jpg, 132_kahn_meclis1.jpg, 132_kahn_kale.jpg, 132_kahn_giris.jpg, 132_kahn_bina.jpg, 132_kahn_meclis2.jpg
+- **133 Yüzellilikler: Lozan affının dışında kalan 150 kişi (1924-1938)**: 133_istanbul_rihtim.jpg, 133_atina1935.jpg, 133_halep_sokak.jpg, 133_ingiliz_asker.jpg, 133_lozan_delegeler.jpg, 133_pasaport1912.jpg, 053_tgna.jpg, 133_kahn_teras.jpg, 075_tbmm_salon_1922.jpg, 133_ethem_mk1920.jpg, 133_sabri.jpg, 133_sevr_merdiven.jpg, 133_aydede1922.jpg, 133_halep_kale.jpg, 067_pasaport.jpg, 133_ankara1938.jpg, 133_meclis2_1926.jpg, 133_refik1919.jpg, 133_beyrut1925.jpg, 133_halep_sokak2.jpg
+- **134 Vatandaş Türkçe konuş! Kampanyası ve 1937 Silivri cezası (1928-1937)**: 134_pera_dukkan.jpg, 134_halic_1937.jpg, 134_darulfunun_kapi.jpg, 134_darulfunun_bina.jpg, 134_hukuk_ders.jpg, 134_sokak_suleymaniye.jpg, 134_cumhuriyet.jpg, 134_ciwl_zarf.jpg, 134_telefon2.jpg, 134_vagon_personel.jpg, 134_gosteri.jpg, 134_kamondo.jpg, 134_hahambasi.jpg, 134_sehremaneti.jpg, 134_silivri_gravur.jpg, 134_meclis_bahce.jpg, 134_misir_carsisi_1937.jpg, 134_eskici_1937.jpg
+- **135 Ahmet Kaya ve 10 Şubat 1999 ödül gecesi**: 135_portre.jpg, 135_k_gece.jpg, 135_k_tarih.jpg, 135_grafiti.jpg, 135_k_catal.jpg, 135_k_mars.jpg, 135_k_terk.jpg, 135_k_bitmedi.jpg, 135_k_gazete.jpg, 135_k_dava.jpg, 135_k_paris.jpg, 135_k_ceza.jpg, 135_mezar4.jpg, 135_mezar3.jpg, 135_k_odul.jpg, 135_k_ozur.jpg, 135_mezar_tas.jpg, 135_perelachaise_sonbahar.jpg
+- **136 Sütçü İmam: ilk kurşun ve kutlama topu**: 136_maras_panorama.jpg, 136_maras_1879_gravur.jpg, 136_antep_lamothe_giris.jpg, 136_antep_fransiz_subay.jpg, 087_kadinlar1920.jpg, 136_maras_kolej_1916.jpg, 136_kilis_fransiz.jpg, 136_sivas_heyet.jpg, 136_antep_heyet.jpg, 136_milisler_1920.jpg, 136_kuvayi_milliye_1919.jpg, 136_abdulmecid_biat.jpg, 136_sutcu_turbe.jpg, 136_ulucami_1990.jpg
+- **137 Evlenmek için yaş büyütmek: 1938 evlenme yaşı**: 079_kadincocuk1935.jpg, 126_koy_kadinlar.jpg, 133_meclis2_1926.jpg, 137_kanun1926_m88.jpg, 079_koy1935.jpg, 102_bilecik_kiz.jpg, 056_gelin_hazirlik.jpg, 137_gerekce_1938.jpg, 053_meclis1928.jpg, 137_saracoglu.jpg, 137_kanun3453_1938.jpg, 090_gelin.jpg, 137_tutanak_1938.jpg, 079_kiz1935.jpg, 137_tbmm_salon_1922_sb.jpg, 137_mengi_dugun.jpg, 063_gelin_at.jpg, 056_kadin_halay.jpg
+- **138 Haşhaş yasağı 1971-1974**: 138_tarla1.jpg, 138_tarla_pano10.jpg, 138_nixon_erim_toren.jpg, 138_hasat_hindistan.jpg, 138_hasat_almanya.jpg, 138_nixon_oval.jpg, 138_kapsul_cizim1911.png, 138_erim1950.jpg, 138_erim_washington1972.jpg, 138_hasat_mancurya.jpg, 138_ecevit_chp1974.jpg, 138_rg_1974.jpg, 138_fc_ele_gecirme.png, 138_tarla5.jpg, 138_tarla_pano13.jpg, 138_tarla3.jpg, 138_tarla4.jpg
+- **139 Namık Kemal'in sürgünü**: 139_nk2.jpg, 139_gullu_agop.jpg, 139_tiyatro37.jpg, 139_tiyatro26.jpg, 139_nk1.jpg, 139_nk72.jpg, 139_abdulaziz1863.jpg, 139_magosa_t5.jpg, 139_magosa_t3.jpg, 139_murad5.png, 139_abdulaziz_son.jpg, 139_midilli1890.jpg, 139_rodos.jpg, 139_sakiz.jpg, 139_bolayir1878.jpg, 139_nk2b.jpg, 139_magosa_t2.jpg

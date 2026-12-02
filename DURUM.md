@@ -1,4 +1,5 @@
 # DURUM — şu anki işler (son güncelleme: 02.12.2026 05:45, Hesap 2)
+- #139 Namık Kemal: video bitti (98 sn, kontrol bolum+video 0 hata), TEK1 onayı bekleniyor; hikâye şiiri Hürriyet Kasidesi, video 20.00 (Hesap 2).
 - 02.12 TEK1 kararı: her pazar "Haftanın sıkı takipçileri" + konu isteği hikâyesi (CLAUDE.md 8c). İlki 06.12 pazar; hazırlık 05.12 cumartesi akşamı (Hesap 2).
 - FB PARA KAZANMA (01.12.2026 20:00, TEK1 ekran görüntüsü): 'İçeriklerden para kazanma' için 1.000.000/1.000.000 görüntüleme tamamlandı; Meta profili inceliyor, 14 Ocak 2027'ye kadar dönecek. İnceleme bitene kadar riskli konu (din-devlet, İstiklal Mahkemesi, idam/ceset, telifli görsel) yayınlanmaz; Kemahlı İbrahim Hakkı konusu 14 Ocak sonrasına (Hesap 2 önerisi, TEK1 kararı bekleniyor).
 

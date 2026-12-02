@@ -75,3 +75,10 @@ assets/yedek, kontrol.py karşılaştırma havuzunda DEĞİL (kullanılmamış g
 | ataturk_diplomat_davet_ankara_sfa022000098.jpg | Atatürk frakla Ankara'da diplomatik davette (1920'ler) | Atatürk, diplomasi, elçiler, davet | Mustafa Kemal Atatürk (Ataturk) in rokkostuum op diplomatensoirée in Angora (Ankara), Turkije, SFA022000098.jpg | Kamu malı, Nationaal Archief | #123 başkent |
 | kahn_1923_ankara_sovyet_elciligi_A37079.jpg | Ankara'da Sovyet elçiliği ve önünde mezarlık, 1923 (siyah-beyaza çevrildi; #123'te A37080 kullanıldı, aynı bina) | Ankara 1923, elçilik | Turquie, Angora, Ambassade des Soviets - A37079.jpg | CC BY-SA 4.0, Musée Albert-Kahn | #123 başkent |
 | peceli_iki_kadin_1913_zeyneb.jpg | Oval çerçevede peçeli iki Türk kadını, 1913 | kadın, peçe, 1910'lar | A Turkish Woman's European Impressions - p206b.jpg | Kamu malı | #124 laf atma |
+| 139_abdulhamid1868.jpg | II. Abdülhamid ayakta, 1868 | Abdülhamid, padişah, 1860'lar | Sultan Abdul Hamid II of the Ottoman Empire.jpg | Kamu malı (Abdullah Frères) | #139 Namık Kemal |
+| 139_magosa1900.jpg | Magosa, Desdemona Kulesi, 1900 | Magosa, Kıbrıs, sur | Desdemona's Tower, Famagusta (1900) - TIMEA.jpg | CC BY-SA 2.5 | #139 Namık Kemal |
+| 139_magosa_kapi.jpg | Magosa kapısı, 1878 (gravür, ILN) | Magosa, Kıbrıs, 1878 | Famagusta Gate 1878.jpg | Kamu malı | #139 Namık Kemal |
+| 139_magosa_saray.jpg | Magosa'da yıkık sarayın önünde askerler, 1878 (gravür, renkli kâğıt) | Magosa, Kıbrıs, İngiliz askerleri | Ruins of the Governor's Palace at Famagusta. (1878) - TIMEA.jpg | CC BY-SA 2.5 | #139 Namık Kemal |
+| 139_magosa_t4.jpg | Magosa limanı, 1878 (J. Thomson; siyah kenar kırpılmalı) | Magosa, liman, Kıbrıs | Famagosta harbour, Cyprus Wellcome L0056635.jpg | CC BY 4.0 | #139 Namık Kemal |
+| 139_nk6.jpg | Namık Kemal ve bir arkadaşı, 1867 (Reutlinger, kahverengi ton) | Namık Kemal, Yeni Osmanlılar | Namık Kemal-6.jpg | Kamu malı | #139 Namık Kemal |
+| 139_othello1918.jpg | Magosa kalesi planı, 1918 (çizim) | Magosa, kale, plan | Othello Castle Famagusta 1918.jpg | Kamu malı | #139 Namık Kemal |
