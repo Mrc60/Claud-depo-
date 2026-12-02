@@ -48,3 +48,12 @@ Benim kontrolüm: top kazasıyla ölüm (Eyicil 2020 s.~75 + Atatürk Ansikloped
 | TraeCode (DeepSeek) | 7.5 | 5 kaynak sayfa numaralı, Atatürk Ans. Murad teması (doğrulandı), 31 görsel; hatalar: 'SALT yok' dedi ama 4.1 a SALT, Atatürk Ans. 18 Haziran dedi (doğrusu 19), K2/K3 etiketleri karışık |
 | Lovable | 7 | 5/6 Nisan İbret çelişkisini yakaladı, Thomson 1878 Magosa PD teyidi; rapor kısa |
 | Gemini | 3 | Bağlantı/kaynak yok, 0 görsel, hatalar (Hakkı Efendi, Trablusgarp) |
+
+## #141 Kayseri Uçak Fabrikası (02.12.2026, Hesap 2)
+| Araç | Puan | Not |
+|---|---|---|
+| Manus | 9 | Sözleşme maddeleri (garanti, kredi, lisans oranları) Deniz'le birebir; çelişkileri ayırdı; Alamy/SDASM lisansını ayrı tuttu; Vecihi bağlantısına kaynak |
+| Genspark | 8 | Çok ayrıntılı, BCA künyeleri; ama Alamy kaynaklı A20 fotoğrafını kamu malı diye önerdi |
+| ChatGPT | 8 | Alamy kaynaklı A20 fotoğrafını yakaladı; çelişkiler iyi; görsel sayısını abartmadı |
+| Vibe | 7 | Çelişkileri işaretledi ama Havayolu101/Vikipedi gibi zayıf kaynağa çok dayandı; "27 Ekim 1928 iflas" zayıf |
+| Perplexity | 6.5 | Doğru çekirdek, ama görsel bağlantıları boş, defensehere gibi popüler kaynaklar |

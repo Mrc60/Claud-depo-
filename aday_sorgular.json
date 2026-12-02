@@ -1,80 +1,62 @@
 {
  "bolum": "141",
  "min_w": 300,
- "sorgular": [],
+ "sorgular": [
+  "Hugo Junkers",
+  "Junkers Dessau factory 1925",
+  "Junkers Werke Dessau",
+  "Junkers G 24 Turkey",
+  "Curtiss Hawk Turkey",
+  "Gotha Go 145",
+  "PZL P.24 Turkey",
+  "Türkkuşu 1935",
+  "Havacılık ve Spor 1930"
+ ],
  "incele": [],
  "indir": [
   {
-   "file": "File:TOMTAS.jpg",
-   "ad": "141_tomtas_a.jpg"
+   "file": "File:Hugo Junkers, 1929 - Foto Hugo Erfurth.jpg",
+   "ad": "141_hugo_junkers1929.jpg"
   },
   {
-   "file": "File:Kayseri Aircraft Factory 2126.jpg",
-   "ad": "141_kayseri_fab.jpg"
+   "file": "File:Bundesarchiv Bild 146-2005-0007, Hugo Junkers.jpg",
+   "ad": "141_hugo_junkers_ba.jpg"
   },
   {
-   "file": "File:Tomtas.jpg",
-   "ad": "141_tomtas_b.jpg"
+   "file": "File:Junkers A 20 2-view Le Document aéronautique June,1927.png",
+   "ad": "141_a20_cizim1927.png"
   },
   {
-   "file": "File:Turkish Junkers A20 Aircraft (1925).jpg",
-   "ad": "141_junkers_a20.jpg"
+   "file": "File:1935 05 25 Cumhuriyet Tayyare Cemiyeti.jpg",
+   "ad": "141_cumhuriyet1935.jpg"
   },
   {
-   "file": "File:TOMTAŞ (Tomtasch) - Turkish Junkers F13 (1925).jpg",
-   "ad": "141_junkers_f13.jpg"
+   "file": "File:Eskisehir airfield 1925.jpg",
+   "ad": "141_eskisehir1925.jpg"
+  },
+  {
+   "file": "File:Nieuport Delage in Turkish service.jpg",
+   "ad": "141_nieuport_tr.jpg"
+  },
+  {
+   "file": "File:Atatürk Türkkuşu'nun açılışında US-4 planörü hakkında bilgi alıyor.jpg",
+   "ad": "141_turkkusu_us4.jpg"
+  },
+  {
+   "file": "File:Ismet Inonu on aircraft.jpg",
+   "ad": "141_inonu_ucak.jpg"
   },
   {
    "file": "File:Turkish A20.jpg",
-   "ad": "141_a20b.jpg"
+   "ad": "141_a20_sdasm.jpg"
   },
   {
-   "file": "File:Flying Festival.jpg",
-   "ad": "141_senlik.jpg"
+   "file": "File:Hugo Junkers.jpg",
+   "ad": "141_hugo_junkers_b.jpg"
   },
   {
-   "file": "File:Turkish delegation for research to Europe.jpg",
-   "ad": "141_heyet.jpg"
-  },
-  {
-   "file": "File:Giresun aircraft.jpg",
-   "ad": "141_giresun.jpg"
-  },
-  {
-   "file": "File:Istanbul Beyoglu aircraft.jpg",
-   "ad": "141_beyoglu.jpg"
-  },
-  {
-   "file": "File:Istanul Eminonu aircraft.jpg",
-   "ad": "141_eminonu.jpg"
-  },
-  {
-   "file": "File:Yesil Bursa aircraft.jpg",
-   "ad": "141_yesilbursa.jpg"
-  },
-  {
-   "file": "File:Izmir Maintenance Workshops.jpg",
-   "ad": "141_izmir_atolye.jpg"
-  },
-  {
-   "file": "File:1925 Air Routes in Western Anatolia.jpg",
-   "ad": "141_hava_yollari1925.jpg"
-  },
-  {
-   "file": "File:Kayseri Branch (14738709770).jpg",
-   "ad": "141_kayseri_sube.jpg"
-  },
-  {
-   "file": "File:Atatürk'ün Kayseri Erkek Lisesi'ni ziyareti, 19 Kasım 1930.png",
-   "ad": "141_kayseri_lise1930.png"
-  },
-  {
-   "file": "File:Bundesarchiv Bild 102-12108, Flugpost-Austausch in der Luft.jpg",
-   "ad": "141_a20_bundesarchiv.jpg"
-  },
-  {
-   "file": "File:Junkers F 13 (SA-kuva 92838).jpg",
-   "ad": "141_f13_sa.jpg"
+   "file": "File:1930 03 30 Havacilik ve Spor Leyla Asim Turgut.jpg",
+   "ad": "141_leyla_asim.jpg"
   }
  ]
 }
