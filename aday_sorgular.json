@@ -1,80 +1,28 @@
 {
- "bolum": "138",
- "min_w": 400,
- "sorgular": [],
+ "bolum": "139",
+ "min_w": 500,
+ "sorgular": [
+  "Namık Kemal",
+  "Namik Kemal",
+  "Vatan yahut Silistre",
+  "Namık Kemal Zindanı",
+  "Famagusta 19th century",
+  "Magosa",
+  "Famagusta citadel Othello",
+  "Gedikpaşa Tiyatrosu",
+  "Ottoman theatre 1870s",
+  "Sultan Abdülaziz",
+  "Abdülhamid II",
+  "Midilli 19th century",
+  "Mytilene 1880s",
+  "Chios 1880s",
+  "Sakız adası",
+  "Bolayır",
+  "Namık Kemal tomb",
+  "Young Ottomans",
+  "İbret gazetesi",
+  "Ottoman newspaper 1870s"
+ ],
  "incele": [],
- "indir": [
-  {
-   "file": "File:Nihat Erim in Washington D.C.jpg",
-   "ad": "138_erim_washington1972.jpg"
-  },
-  {
-   "file": "File:President Nixon and Prime Minister Nihat Erim of the Republic of Turkey reviewing the troops at the welcoming ceremony... - NARA - 194431.jpg",
-   "ad": "138_nixon_erim_toren.jpg"
-  },
-  {
-   "file": "File:1950 03 17 Aksam Nihat Erim Ailesi.jpg",
-   "ad": "138_erim1950_aile.jpg"
-  },
-  {
-   "file": "File:1950 03 27 Nihat Erim.jpg",
-   "ad": "138_erim1950.jpg"
-  },
-  {
-   "file": "File:CHP Parti Yemeği - Marmara Oteli, Ankara 1974.jpg",
-   "ad": "138_ecevit_chp1974.jpg"
-  },
-  {
-   "file": "File:French Connection Seizure of Drugs.png",
-   "ad": "138_fc_ele_gecirme.png"
-  },
-  {
-   "file": "File:Nixon Contact Sheet WHPO-6647.jpg",
-   "ad": "138_nixon_temas.jpg"
-  },
-  {
-   "file": "File:President Richard Nixon and Sammy Davis, Jr. in the Oval Office - DPLA - dd96f32d815da8abce30f370089eb9dc.jpg",
-   "ad": "138_nixon_oval.jpg"
-  },
-  {
-   "file": "File:EB1911 - Opium - Fig. 2.png",
-   "ad": "138_kapsul_cizim1911.png"
-  },
-  {
-   "file": "File:Bundesarchiv Bild 183-N0304-312, Mohnernte in der Magdeburger Börde.jpg",
-   "ad": "138_hasat_almanya.jpg"
-  },
-  {
-   "file": "File:Manchukuo-poppy harvest.jpg",
-   "ad": "138_hasat_mancurya.jpg"
-  },
-  {
-   "file": "File:Kurt boeck indien nepal 184.jpg",
-   "ad": "138_hasat_hindistan.jpg"
-  },
-  {
-   "file": "File:Poppy field, Turkey 01.jpg",
-   "ad": "138_tarla1.jpg"
-  },
-  {
-   "file": "File:Poppy field, Turkey 03.jpg",
-   "ad": "138_tarla3.jpg"
-  },
-  {
-   "file": "File:Poppy field, Turkey 04.jpg",
-   "ad": "138_tarla4.jpg"
-  },
-  {
-   "file": "File:Poppy field, Turkey 05.jpg",
-   "ad": "138_tarla5.jpg"
-  },
-  {
-   "file": "File:Haşhaş10 - panoramio.jpg",
-   "ad": "138_tarla_pano10.jpg"
-  },
-  {
-   "file": "File:Haşhaş13 - panoramio.jpg",
-   "ad": "138_tarla_pano13.jpg"
-  }
- ]
+ "indir": []
 }
