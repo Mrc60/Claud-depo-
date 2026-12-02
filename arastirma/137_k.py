@@ -8,7 +8,7 @@ K={
 'k26':k('137_kanun1926_m88.jpg',"743 sayılı Türk Kanunu Medenisi, 88. madde (1926)","Kamu malı (kanun metni, TBMM)","Kanun sayfası: Seksen sekizinci madde, erkek on sekiz kadın on yedi",.575,hz=.5,kay="TBMM Kanunlar Dergisi C.4"),
 'koy':k('079_koy1935.jpg',"Anadolu'da bir köy (1930'lar)","Kamu malı","Taş köy evi ve önünde kadın",.5,on=T),
 'bk':k('102_bilecik_kiz.jpg',"Küçük kız, Bilecik","Kamu malı","Yıkıntılar önünde ayakta küçük kız",.5,on=T,box=(0,1,.07,1)),
-'gh':k('056_gelin_hazirlik.jpg',"Gelin hazırlığı","Kamu malı","Duvaklı gelin ve yanında süslü kadın",.38,on=T),
+'gh':k('056_gelin_hazirlik.jpg',"Anadoluda köy düğünü, gelin (günümüz) · Gezer947, CC BY-SA 4.0","CC BY-SA 4.0","Duvaklı gelin ve yanında süslü kadın",.38,on={**T,"kalsin":"TEK1 02.12 01:37 ('Kalsın gerek yok': günümüz/Orta Asya görseli bilerek bırakıldı)"}),
 'ger':k('137_gerekce_1938.jpg',"Hükümet gerekçesi, S. Sayısı 260 (1938)","Kamu malı (TBMM belgesi)","Gerekçe sayfası: yaş tashihi davaları 33 953",.5,hz=.5,kay="TBMM Zabıt Ceridesi D.5 C.26"),
 'm28':k('053_meclis1928.jpg',"TBMM Genel Kurulu (1928)","Kamu malı","Meclis salonunda sıralarda oturan milletvekilleri ve kürsü",.45,on=T),
 'sar':k('137_saracoglu.jpg',"Şükrü Saraçoğlu, Adliye Vekili","Kamu malı","Gözlüklü takım elbiseli Şükrü Saraçoğlu portresi",.5),
@@ -18,9 +18,9 @@ K={
 'kiz':k('079_kiz1935.jpg',"Genç köylü kız (1930'lar)","Kamu malı","Kaya önünde testi taşıyan genç kız",.5,on=T),
 'sal':k('137_tbmm_salon_1922_sb.jpg',"TBMM toplantı salonu (1920'ler)","Kamu malı","Boş Meclis salonu, sıralar ve kürsü",.55,on={**T,"renkli":"TEK1 02.12 00:26 ('e22 istersen siyah beyaz yap')"},box=(.06,1,0,1)),
 'men':k('137_mengi_dugun.jpg',"Bir düğün (1937)","Kamu malı","Salonda gelin, damat ve davetliler",.5),
-'ga':k('063_gelin_at.jpg',"Atlı gelin","Kamu malı","At üstünde örtülü gelin",.5,on=T),
+'ga':k('063_gelin_at.jpg',"Gelinin baba evinden götürülmesi, Orta Asya, 1865-1872 · Türkistan Albümü, LOC","Kamu malı","At üstünde örtülü gelin",.5,on={**T,"kalsin":"TEK1 02.12 01:37 ('Kalsın gerek yok': günümüz/Orta Asya görseli bilerek bırakıldı)"}),
 'dy':k('056_dugun_yemegi.jpg',"Köyde düğün yemeği","Kamu malı","Kazanda yemek pişiren kadınlar",.5,on=T),
-'hal':k('056_kadin_halay.jpg',"Köyde kadınların halayı","Kamu malı","Yan yana halay çeken kadınlar, arkada dağlar",.5,on={**T,"sure":"TEK1 02.12 01:23 ('kapanıştaki görselle devam et, 10-12 sn kalsın sorun olmaz')"}),
+'hal':k('056_kadin_halay.jpg',"Anadoluda köy düğünü (günümüz) · Gezer947, CC BY-SA 4.0","CC BY-SA 4.0","Yan yana halay çeken kadınlar, arkada dağlar",.5,on={**T,"kalsin":"TEK1 02.12 01:37 ('Kalsın gerek yok': günümüz/Orta Asya görseli bilerek bırakıldı)","sure":"TEK1 02.12 01:23 ('kapanıştaki görselle devam et, 10-12 sn kalsın sorun olmaz')"}),
 }
 from PIL import Image
 def kirp(f):
