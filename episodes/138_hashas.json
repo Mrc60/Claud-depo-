@@ -1,0 +1,807 @@
+{
+ "series": "Sıradan Değil",
+ "voice": "ana",
+ "takip_cagrisi": false,
+ "episode": 138,
+ "slug": "hashas",
+ "title": "Haşhaş yasağı 1971-1974",
+ "youtube_title": "",
+ "youtube_description": "",
+ "sources": [
+  "Nixon, Statement/Remarks 30.6.1971",
+  "FRUS 1969-76 v.XXX d199; v.E-3 d162",
+  "GAO B-173123 (1974)",
+  "Resmî Gazete 1.7.1974/14932",
+  "Gülen 2019 (CTAD)",
+  "Başlamışlı 2021 (Asia Minor Studies)",
+  "BAKA Haşhaş Raporu; Tarla Bitkileri MAE Dergisi 2008"
+ ],
+ "acilis": "Bağımlı yoktu\nyasak geldi",
+ "dis_ses": {
+  "file": "assets/ses/138_hashas.mp3",
+  "kesimler": [
+   [
+    [
+     0,
+     7.0
+    ]
+   ],
+   [
+    [
+     7.0,
+     12.1
+    ]
+   ],
+   [
+    [
+     12.1,
+     17.3
+    ]
+   ],
+   [
+    [
+     17.3,
+     22.4
+    ]
+   ],
+   [
+    [
+     22.4,
+     28.4
+    ]
+   ],
+   [
+    [
+     28.4,
+     33.3
+    ]
+   ],
+   [
+    [
+     33.3,
+     39.3
+    ]
+   ],
+   [
+    [
+     39.3,
+     43.9
+    ]
+   ],
+   [
+    [
+     43.9,
+     54.7
+    ]
+   ],
+   [
+    [
+     54.7,
+     66.1
+    ]
+   ],
+   [
+    [
+     66.1,
+     73.0
+    ]
+   ],
+   [
+    [
+     73.0,
+     78.2
+    ]
+   ],
+   [
+    [
+     78.2,
+     86.7
+    ]
+   ],
+   [
+    [
+     86.7,
+     94.2
+    ]
+   ],
+   [
+    [
+     94.2,
+     104.1
+    ]
+   ],
+   [
+    [
+     104.1,
+     117.55
+    ]
+   ]
+  ]
+ },
+ "surum": 1,
+ "segments": [
+  {
+   "say": "Kendi ülkesinde neredeyse hiç eroin bağımlısı yoktu. Ama Türkiye haşhaş ekimini tamamen yasakladı",
+   "caption": "Kendi ülkesinde neredeyse hiç eroin bağımlısı yoktu. Ama Türkiye haşhaş ekimini tamamen yasakladı",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Geniş yeşil haşhaş tarlası, arkada dağ",
+   "bolumler": [
+    {
+     "start": 0,
+     "end": 2.14,
+     "n": 4
+    },
+    {
+     "start": 2.14,
+     "end": 4.12,
+     "n": 4
+    },
+    {
+     "start": 4.12,
+     "end": 7.0,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/138_tarla1.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.312,
+     0,
+     0.688,
+     1
+    ],
+    "baslik": "Haşhaş tarlası, Türkiye (günümüz) · Bernard Gagnon, CC BY-SA 3.0",
+    "kaynak": "Commons",
+    "lisans": "CC BY-SA 3.0",
+    "onay": {
+     "temsili": "TEK1 02.12 10:04 ('2 3': yabancı hasat ve günümüz tarla görselleri)",
+     "renkli": "TEK1 02.12 10:04 ('2 3': renkli günümüz tarla, siyah-beyaza çevrildi)"
+    }
+   }
+  },
+  {
+   "say": "ve on binlerce köylü geçim kaynağını kaybetti. Üstelik bu yasağı isteyen",
+   "caption": "ve on binlerce köylü geçim kaynağını kaybetti. Üstelik bu yasağı isteyen",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Yakından haşhaş kapsülleri",
+   "bolumler": [
+    {
+     "start": 7.0,
+     "end": 8.72,
+     "n": 4
+    },
+    {
+     "start": 8.72,
+     "end": 11.08,
+     "n": 4
+    },
+    {
+     "start": 11.08,
+     "end": 12.1,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/138_tarla_pano10.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.301,
+     0,
+     0.699,
+     1
+    ],
+    "baslik": "Haşhaş tarlası, Afyon yöresi (günümüz) · hursitakinci, CC BY-SA 3.0",
+    "kaynak": "Commons",
+    "lisans": "CC BY-SA 3.0",
+    "onay": {
+     "temsili": "TEK1 02.12 10:04 ('2 3': yabancı hasat ve günümüz tarla görselleri)",
+     "renkli": "TEK1 02.12 10:04 ('2 3': renkli günümüz tarla, siyah-beyaza çevrildi)"
+    }
+   }
+  },
+  {
+   "say": "Türkiye değil, Amerikaydı. Peki Amerika bunu nasıl başardı?",
+   "caption": "Türkiye değil, Amerika'ydı. Peki Amerika bunu nasıl başardı?",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Askerî tören, Nixon ve Erim yürüyor",
+   "bolumler": [
+    {
+     "start": 12.1,
+     "end": 14.86,
+     "n": 4
+    },
+    {
+     "start": 14.86,
+     "end": 17.16,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/138_nixon_erim_toren.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.311,
+     0,
+     0.689,
+     1
+    ],
+    "baslik": "Nixon ve Erim, Beyaz Saray karşılama töreni (1972; renkliden siyah-beyaza çevrildi) · NARA, kamu malı",
+    "kaynak": "NARA",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Anadoluda yüzlerce yıldır on binlerce aile haşhaş ekiyordu. Tohumundan yağ",
+   "caption": "Anadolu'da yüzlerce yıldır on binlerce aile haşhaş ekiyordu. Tohumundan yağ",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Haşhaş tarlasında çalışan köylüler",
+   "bolumler": [
+    {
+     "start": 17.3,
+     "end": 19.28,
+     "n": 4
+    },
+    {
+     "start": 19.28,
+     "end": 21.66,
+     "n": 4
+    },
+    {
+     "start": 21.66,
+     "end": 22.4,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/138_hasat_hindistan.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.197,
+     0,
+     0.803,
+     1
+    ],
+    "baslik": "Haşhaş hasadı, Hindistan (1890'lar) · Kurt Boeck, kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı",
+    "onay": {
+     "temsili": "TEK1 02.12 10:04 ('2 3': yabancı hasat ve günümüz tarla görselleri)"
+    }
+   }
+  },
+  {
+   "say": "çıkarıyor, küçük tarlalarından geçimini sağlıyordu. Ancak 1960ların sonunda",
+   "caption": "çıkarıyor, küçük tarlalarından geçimini sağlıyordu. Ancak 1960'ların sonunda",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Tarlada haşhaş toplayan çiftçiler",
+   "bolumler": [
+    {
+     "start": 22.4,
+     "end": 25.0,
+     "n": 4
+    },
+    {
+     "start": 25.0,
+     "end": 28.4,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/138_hasat_almanya.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.3,
+     0,
+     0.7,
+     1
+    ],
+    "baslik": "Haşhaş hasadı, Almanya (1950'ler) · Bundesarchiv, CC BY-SA 3.0 de",
+    "kaynak": "Commons",
+    "lisans": "CC BY-SA 3.0 de",
+    "onay": {
+     "temsili": "TEK1 02.12 10:04 ('2 3': yabancı hasat ve günümüz tarla görselleri)"
+    }
+   }
+  },
+  {
+   "say": "Amerikada eroin bağımlılığı hızla artıyordu. Washington, Amerikaya giren",
+   "caption": "Amerika'da eroin bağımlılığı hızla artıyordu. Washington, Amerika'ya giren",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Oval Ofis'te masasında oturan Nixon",
+   "bolumler": [
+    {
+     "start": 28.4,
+     "end": 30.56,
+     "n": 4
+    },
+    {
+     "start": 30.56,
+     "end": 33.3,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/138_nixon_oval.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.129,
+     0,
+     0.571,
+     1
+    ],
+    "baslik": "Başkan Richard Nixon, Oval Ofis (1970'ler) · Beyaz Saray / NARA, kamu malı",
+    "kaynak": "NARA",
+    "lisans": "Kamu malı",
+    "odak_y": 0.1
+   }
+  },
+  {
+   "say": "eroinin büyük kısmının Türk afyonundan yapıldığını söylüyordu. Ve baskı başladı.",
+   "caption": "eroinin büyük kısmının Türk afyonundan yapıldığını söylüyordu. Ve baskı başladı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Çizilmiş haşhaş kapsülü ve kesiti (çizim)",
+   "bolumler": [
+    {
+     "start": 33.3,
+     "end": 35.1,
+     "n": 4
+    },
+    {
+     "start": 35.1,
+     "end": 37.76,
+     "n": 4
+    },
+    {
+     "start": 37.76,
+     "end": 39.3,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/138_kapsul_cizim1911.png",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.05,
+     0,
+     0.43,
+     1
+    ],
+    "baslik": "Haşhaş kapsülü çizimi, Encyclopaedia Britannica 1911 (çizim), kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Haziran 1971de askerî muhtıranın ardından kurulan Nihat Erim",
+   "caption": "Haziran 1971'de askerî muhtıranın ardından kurulan Nihat Erim",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Takım elbiseli Nihat Erim",
+   "bolumler": [
+    {
+     "start": 39.3,
+     "end": 42.3,
+     "n": 4
+    },
+    {
+     "start": 42.3,
+     "end": 43.9,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/138_erim1950.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.251,
+     0,
+     0.749,
+     1
+    ],
+    "baslik": "Nihat Erim (1950) · Akşam gazetesi, kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı",
+    "odak_y": 0.1
+   }
+  },
+  {
+   "say": "hükümeti haşhaş ekimini yasakladı. Başkan Nixon kararı Beyaz Saraydan duyurdu. Türkiyenin bu adımını cesur buldu ve onu sadık bir müttefik diye övdü.",
+   "caption": "hükümeti haşhaş ekimini yasakladı. Başkan Nixon kararı Beyaz Saray'dan duyurdu. Türkiye'nin bu adımını cesur buldu ve onu sadık bir müttefik diye övdü.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kürsüde Nihat Erim ve yanında Nixon",
+   "bolumler": [
+    {
+     "start": 43.9,
+     "end": 46.74,
+     "n": 4
+    },
+    {
+     "start": 46.74,
+     "end": 48.48,
+     "n": 4
+    },
+    {
+     "start": 48.48,
+     "end": 50.58,
+     "n": 4
+    },
+    {
+     "start": 50.58,
+     "end": 52.24,
+     "n": 4
+    },
+    {
+     "start": 52.24,
+     "end": 53.82,
+     "n": 4
+    },
+    {
+     "start": 53.82,
+     "end": 54.7,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/138_erim_washington1972.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.299,
+     0,
+     0.701,
+     1
+    ],
+    "baslik": "Başbakan Nihat Erim Washington'da (1972; renkliden siyah-beyaza çevrildi) · Robert L. Knudsen, CC BY-SA 4.0",
+    "kaynak": "Commons",
+    "lisans": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "say": "Karşılığında Amerika köylülere tazminat ve yardım için 35 milyon dolar söz verdi. Ancak bu paranın yarıdan fazlası Türkiyeye hiç gönderilmedi. Üç yıl sonra",
+   "caption": "Karşılığında Amerika köylülere tazminat ve yardım için 35 milyon dolar söz verdi. Ancak bu paranın yarıdan fazlası Türkiye'ye hiç gönderilmedi. Üç yıl sonra",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Tarlada haşhaş toplayan kadın",
+   "bolumler": [
+    {
+     "start": 54.7,
+     "end": 57.54,
+     "n": 4
+    },
+    {
+     "start": 57.54,
+     "end": 58.96,
+     "n": 4
+    },
+    {
+     "start": 58.96,
+     "end": 60.98,
+     "n": 4
+    },
+    {
+     "start": 60.98,
+     "end": 62.42,
+     "n": 4
+    },
+    {
+     "start": 62.42,
+     "end": 65.42,
+     "n": 4
+    },
+    {
+     "start": 65.42,
+     "end": 66.1,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/138_hasat_mancurya.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.016,
+     0,
+     0.424,
+     1
+    ],
+    "baslik": "Haşhaş hasadı (1930'lar, Mançurya) · kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı",
+    "onay": {
+     "temsili": "TEK1 02.12 10:04 ('2 3': yabancı hasat ve günümüz tarla görselleri)"
+    }
+   }
+  },
+  {
+   "say": "Bülent Ecevit hükümeti geldi. 1 Temmuz 1974te Amerikaya önceden haber vermeden yasağı",
+   "caption": "Bülent Ecevit hükümeti geldi. 1 Temmuz 1974'te Amerika'ya önceden haber vermeden yasağı",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Gazete sayfası: Kararnameler, 7/8522, B. ECEVİT imzası",
+   "bolumler": [
+    {
+     "start": 66.1,
+     "end": 68.24,
+     "n": 4
+    },
+    {
+     "start": 68.24,
+     "end": 71.1,
+     "n": 4
+    },
+    {
+     "start": 71.1,
+     "end": 73.0,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/138_rg_1974.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0,
+     0.161,
+     0.52,
+     0.839
+    ],
+    "baslik": "Resmî Gazete, 1 Temmuz 1974, Karar 7/8522 (Başbakan B. Ecevit)",
+    "kaynak": "Resmî Gazete 14932",
+    "lisans": "Kamu malı (Resmî Gazete)"
+   }
+  },
+  {
+   "say": "kaldırdı ve haşhaş ekimine yeniden izin verdi. Amerikanın tepkisi sert oldu.",
+   "caption": "kaldırdı ve haşhaş ekimine yeniden izin verdi. Amerika'nın tepkisi sert oldu.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Beyaz çiçekli haşhaş tarlası",
+   "bolumler": [
+    {
+     "start": 73.0,
+     "end": 74.84,
+     "n": 4
+    },
+    {
+     "start": 74.84,
+     "end": 76.98,
+     "n": 4
+    },
+    {
+     "start": 76.98,
+     "end": 78.2,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/138_tarla4.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.297,
+     0,
+     0.703,
+     1
+    ],
+    "baslik": "Haşhaş tarlası, Türkiye (günümüz) · Bernard Gagnon, CC BY-SA 3.0",
+    "kaynak": "Commons",
+    "lisans": "CC BY-SA 3.0",
+    "onay": {
+     "temsili": "TEK1 02.12 10:04 ('2 3': yabancı hasat ve günümüz tarla görselleri)",
+     "renkli": "TEK1 02.12 10:04 ('2 3': renkli günümüz tarla, siyah-beyaza çevrildi)"
+    }
+   }
+  },
+  {
+   "say": "ABD Senatosu, Türkiye kaçakçılığı önlemezse bütün askerî ve ekonomik yardımın kesilmesini öngören bir karar aldı.",
+   "caption": "ABD Senatosu, Türkiye kaçakçılığı önlemezse bütün askerî ve ekonomik yardımın kesilmesini öngören bir karar aldı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Masada ele geçirilen paketlerin çevresinde ajanlar",
+   "bolumler": [
+    {
+     "start": 78.2,
+     "end": 81.24,
+     "n": 4
+    },
+    {
+     "start": 81.24,
+     "end": 83.26,
+     "n": 4
+    },
+    {
+     "start": 83.26,
+     "end": 85.24,
+     "n": 4
+    },
+    {
+     "start": 85.24,
+     "end": 86.7,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/138_fc_ele_gecirme.png",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.243,
+     0,
+     0.757,
+     1
+    ],
+    "baslik": "French Connection: ele geçirilen uyuşturucu (1970'ler) · BNDD, kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Peki Türkiye ne yaptı? Geri adım atmadı. Aynı yılın Aralık ayında kapsülü çizip afyon toplamayı yasakladı.",
+   "caption": "Peki Türkiye ne yaptı? Geri adım atmadı. Aynı yılın Aralık ayında kapsülü çizip afyon toplamayı yasakladı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Yakından çizilmemiş haşhaş kapsülleri",
+   "bolumler": [
+    {
+     "start": 86.7,
+     "end": 88.78,
+     "n": 4
+    },
+    {
+     "start": 88.78,
+     "end": 90.48,
+     "n": 4
+    },
+    {
+     "start": 90.48,
+     "end": 92.26,
+     "n": 4
+    },
+    {
+     "start": 92.26,
+     "end": 94.2,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/138_tarla5.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.304,
+     0,
+     0.696,
+     1
+    ],
+    "baslik": "Haşhaş kapsülleri, Türkiye (günümüz) · Bernard Gagnon, CC BY-SA 3.0",
+    "kaynak": "Commons",
+    "lisans": "CC BY-SA 3.0",
+    "onay": {
+     "temsili": "TEK1 02.12 10:04 ('2 3': yabancı hasat ve günümüz tarla görselleri)",
+     "renkli": "TEK1 02.12 10:04 ('2 3': renkli günümüz tarla, siyah-beyaza çevrildi)"
+    }
+   }
+  },
+  {
+   "say": "Haşhaş artık çizilmeden toplanacak ve fabrikada işlenecekti. Böylece köylü tarlasına döndü, afyonun kaçağa kayma riski de azaldı.",
+   "caption": "Haşhaş artık çizilmeden toplanacak ve fabrikada işlenecekti. Böylece köylü tarlasına döndü, afyonun kaçağa kayma riski de azaldı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Tarlada haşhaş kapsülleri",
+   "bolumler": [
+    {
+     "start": 94.2,
+     "end": 96.86,
+     "n": 4
+    },
+    {
+     "start": 96.86,
+     "end": 99.54,
+     "n": 4
+    },
+    {
+     "start": 99.54,
+     "end": 101.8,
+     "n": 4
+    },
+    {
+     "start": 101.8,
+     "end": 104.1,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/138_tarla_pano13.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.36,
+     0,
+     0.64,
+     1
+    ],
+    "baslik": "Haşhaş tarlası, Afyon yöresi (günümüz) · hursitakinci, CC BY-SA 3.0",
+    "kaynak": "Commons",
+    "lisans": "CC BY-SA 3.0",
+    "onay": {
+     "temsili": "TEK1 02.12 10:04 ('2 3': yabancı hasat ve günümüz tarla görselleri)",
+     "renkli": "TEK1 02.12 10:04 ('2 3': renkli günümüz tarla, siyah-beyaza çevrildi)"
+    }
+   }
+  },
+  {
+   "say": "Peki sizce bu yasak Türkiyenin kendi kararı mıydı? Yoksa Amerikanın baskısı mı? Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "caption": "Peki sizce bu yasak Türkiye'nin kendi kararı mıydı? Yoksa Amerika'nın baskısı mı? Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Haşhaş kapsülleri ve beyaz çiçek",
+   "bolumler": [
+    {
+     "start": 104.1,
+     "end": 105.86,
+     "n": 4
+    },
+    {
+     "start": 105.86,
+     "end": 107.78,
+     "n": 4
+    },
+    {
+     "start": 107.78,
+     "end": 110.28,
+     "n": 4
+    },
+    {
+     "start": 110.28,
+     "end": 113.12,
+     "n": 4
+    },
+    {
+     "start": 113.12,
+     "end": 115.54,
+     "n": 4
+    },
+    {
+     "start": 115.54,
+     "end": 117.55,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/138_tarla3.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.308,
+     0,
+     0.692,
+     1
+    ],
+    "baslik": "Haşhaş tarlası, Türkiye (günümüz) · Bernard Gagnon, CC BY-SA 3.0",
+    "kaynak": "Commons",
+    "lisans": "CC BY-SA 3.0",
+    "onay": {
+     "temsili": "TEK1 02.12 10:04 ('2 3': yabancı hasat ve günümüz tarla görselleri)",
+     "renkli": "TEK1 02.12 10:04 ('2 3': renkli günümüz tarla, siyah-beyaza çevrildi)"
+    }
+   }
+  }
+ ]
+}
