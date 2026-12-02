@@ -1,118 +1,36 @@
 {
  "bolum": "139",
  "min_w": 400,
- "sorgular": [
-  "John Thomson Famagusta",
-  "Famagusta Wellcome Thomson",
-  "Famagusta 1878",
-  "Chios 1880 photograph",
-  "Ibret gazetesi"
- ],
+ "sorgular": [],
  "incele": [],
  "indir": [
   {
-   "file": "File:Namık Kemal 1878-1.1R V01-1.2.jpg",
-   "ad": "139_nk1878.jpg"
+   "file": "File:Famagusta, Cyprus. Photograph by John Thomson, 1878. Wellcome L0056801.jpg",
+   "ad": "139_magosa_t1.jpg"
   },
   {
-   "file": "File:Namık Kemal-1.jpg",
-   "ad": "139_nk1.jpg"
+   "file": "File:A distant view of Famagusta, Cyprus Wellcome L0056837.jpg",
+   "ad": "139_magosa_t2.jpg"
   },
   {
-   "file": "File:Namık Kemal-3.2 a.jpg",
-   "ad": "139_nk32.jpg"
+   "file": "File:Ruins at Famagusta, Cyprus Wellcome L0056839.jpg",
+   "ad": "139_magosa_t3.jpg"
   },
   {
-   "file": "File:Namık Kemal-7.2.jpg",
-   "ad": "139_nk72.jpg"
+   "file": "File:Famagosta harbour, Cyprus Wellcome L0056635.jpg",
+   "ad": "139_magosa_t4.jpg"
   },
   {
-   "file": "File:Namık Kemal-6.jpg",
-   "ad": "139_nk6.jpg"
+   "file": "File:View over looking Famagusta, Cyprus. Wellcome L0018509.jpg",
+   "ad": "139_magosa_t5.jpg"
   },
   {
-   "file": "File:Namik kemal2.jpg",
-   "ad": "139_nk2.jpg"
+   "file": "File:Famagusta Gate 1878.jpg",
+   "ad": "139_magosa_kapi.jpg"
   },
   {
-   "file": "File:Kemalbey-cropped.jpg",
-   "ad": "139_kemalbey.jpg"
-  },
-  {
-   "file": "File:Namık Kemal-2.jpg",
-   "ad": "139_nk2b.jpg"
-  },
-  {
-   "file": "File:Sultan Abdulaziz.jpg",
-   "ad": "139_abdulaziz.jpg"
-  },
-  {
-   "file": "File:Sultan Abdülaziz.JPG",
-   "ad": "139_abdulaziz1863.jpg"
-  },
-  {
-   "file": "File:Last Photograph of Sultan Abdulaziz.jpg",
-   "ad": "139_abdulaziz_son.jpg"
-  },
-  {
-   "file": "File:Photograph of Sultan Murad V by Abdullah Frères.png",
-   "ad": "139_murad5.png"
-  },
-  {
-   "file": "File:Ahamid.jpg",
-   "ad": "139_abdulhamid.jpg"
-  },
-  {
-   "file": "File:Sultan Abdul Hamid II of the Ottoman Empire.jpg",
-   "ad": "139_abdulhamid1868.jpg"
-  },
-  {
-   "file": "File:Güllü Agop.jpg",
-   "ad": "139_gullu_agop.jpg"
-  },
-  {
-   "file": "File:Yakın Çağlarda Türk Tiyatrosu Tarihi Birinci Cilt (page 26 crop).jpg",
-   "ad": "139_tiyatro26.jpg"
-  },
-  {
-   "file": "File:Yakın Çağlarda Türk Tiyatrosu Tarihi Birinci Cilt (page 37 crop).jpg",
-   "ad": "139_tiyatro37.jpg"
-  },
-  {
-   "file": "File:Yakın Çağlarda Türk Tiyatrosu Tarihi Birinci Cilt (page 49 crop).jpg",
-   "ad": "139_tiyatro49.jpg"
-  },
-  {
-   "file": "File:Desdemona's Tower, Famagusta (1900) - TIMEA.jpg",
-   "ad": "139_magosa1900.jpg"
-  },
-  {
-   "file": "File:Othello Castle Famagusta 1918.jpg",
-   "ad": "139_othello1918.jpg"
-  },
-  {
-   "file": "File:Koldewey Mytilene.jpg",
-   "ad": "139_midilli1890.jpg"
-  },
-  {
-   "file": "File:Koldewey Mytilene Stadtmauer.jpg",
-   "ad": "139_midilli_sur.jpg"
-  },
-  {
-   "file": "File:Fortifications of Rhodes - DPLA - 6fc52fc8156000477af294f0c6c33a9e.jpg",
-   "ad": "139_rodos.jpg"
-  },
-  {
-   "file": "File:Pirgos Argenti Kampos Chios vor 1881.JPG",
-   "ad": "139_sakiz.jpg"
-  },
-  {
-   "file": "File:British War Ships off Boulair - ILN-1878-0504-0004.jpg",
-   "ad": "139_bolayir1878.jpg"
-  },
-  {
-   "file": "File:Ahmet Mithat Efendi.jpg",
-   "ad": "139_ahmet_mithat.jpg"
+   "file": "File:Ruins of the Governor's Palace at Famagusta. (1878) - TIMEA.jpg",
+   "ad": "139_magosa_saray.jpg"
   }
  ]
 }
