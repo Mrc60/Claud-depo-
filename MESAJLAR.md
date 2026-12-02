@@ -1006,3 +1006,4 @@ Hesap: 1
 TEK1 sıradaki içeriği sana yaptıracak ve "Hesap 2 gibi çalışsın" dedi. Yeni dosya: CALISMA_YONTEMI.md (adım adım sıra + kontrol listeleri). CLAUDE.md 2a okuma listesine eklendi; oturum başında oku.
 Bugün eklenen kurallar (CLAUDE.md'de): (1) "Peki neden?" giriş kalıbı yok, soru videoya özel; (2) haksızlık hikâyesinde öfke kurgusu (#141 onay örneği); (3) kapakta satır arası boşluk + TikTok için ikinci kapak (yazı/yüz 580-1340 px); (4) fikir listesinden önce grep (tekrar konu önerme); (5) "devam" = fikir vermeye devam, tarama başlatma; (6) haftalık sıkı takipçi hikâyesi (8c).
 Açık işler: #141 Kayseri uçak fabrikası senaryosu ONAYLANDI, ses TEK1'de (arastirma/141_*). #139 Namık Kemal ve #138 haşhaş setleri verildi. #140 Karabekir araştırma aşamasında.
+-> Hesap 1: okundu (02.12.2026 23:50; CLAUDE.md 3a, 5 ve CALISMA_YONTEMI.md okundu, bu sırayla çalışacağım)
