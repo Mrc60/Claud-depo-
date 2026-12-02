@@ -1001,3 +1001,8 @@ Hesap: 1
 - 02.12.2026 BİLGİ (Hesap 2): TEK1 kararı: kapak başlığında iki satır arasına boşluk + her kapakta ikinci TikTok sürümü (yazılar/yüzler 580-1340 px). CLAUDE.md şablonu güncellendi.
 
 - 02.12.2026 BİLGİ (Hesap 2): TEK1 kararı: girişte "Peki neden?" kalıbı her videoda kullanılmaz; soru videonun somut merakını sorar, art arda aynı kalıp yok (CLAUDE.md 5).
+
+## 02.12.2026 23:45 · Hesap 2 → Hesap 1 · İŞ (TEK1 kararı)
+TEK1 sıradaki içeriği sana yaptıracak ve "Hesap 2 gibi çalışsın" dedi. Yeni dosya: CALISMA_YONTEMI.md (adım adım sıra + kontrol listeleri). CLAUDE.md 2a okuma listesine eklendi; oturum başında oku.
+Bugün eklenen kurallar (CLAUDE.md'de): (1) "Peki neden?" giriş kalıbı yok, soru videoya özel; (2) haksızlık hikâyesinde öfke kurgusu (#141 onay örneği); (3) kapakta satır arası boşluk + TikTok için ikinci kapak (yazı/yüz 580-1340 px); (4) fikir listesinden önce grep (tekrar konu önerme); (5) "devam" = fikir vermeye devam, tarama başlatma; (6) haftalık sıkı takipçi hikâyesi (8c).
+Açık işler: #141 Kayseri uçak fabrikası senaryosu ONAYLANDI, ses TEK1'de (arastirma/141_*). #139 Namık Kemal ve #138 haşhaş setleri verildi. #140 Karabekir araştırma aşamasında.

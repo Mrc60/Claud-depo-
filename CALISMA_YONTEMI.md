@@ -1,0 +1,48 @@
+# ÇALIŞMA YÖNTEMİ — adım adım (TEK1 kararı, 02.12.2026: "diğer hesap da senin gibi çalışsın")
+Bu dosya iki hesabın da AYNI sırayla çalışması içindir. Oturum başında CLAUDE.md'den sonra OKU. Kurallar CLAUDE.md'de; burada sadece SIRA ve kontrol listeleri var. #137-#141 (Hesap 2) bu sırayla yapıldı, TEK1 onayladı.
+
+## 0. Her oturum
+- git pull → CLAUDE.md, HAFIZA.md, INCE_AYARLAR.md, DURUM.md, MESAJLAR.md, bu dosya → diğer hesabın git log'u.
+- Her cevabın başı "[SS:DD] Claude raporu", sonu "Hesap: N". Saat için zaman aracını kullan.
+- HER İŞ ADIMI BİTİNCE main'e gönder + `git ls-remote origin refs/heads/main` ile doğrula (bölüm JSON'u hariç kayıtlarda [skip ci]).
+
+## 1. Konu fikri
+- "devam / devam et" = FİKİR VERMEYE devam. TEK1 "araştır" ya da bir konu seçmeden görsel taraması/araştırma promptu BAŞLATMA.
+- Her fikri listeye koymadan ÖNCE 2-3 anahtar kelimeyle `grep -il` → DIZIN.md, episodes/*.json, KONU_FIKIRLERI.md. Listede "tekrar yok (grep)" yaz. (#36 koca izni, #84 "eti senin" tekrar önerildi.)
+- İlk ölçüt: yorumda iki taraf çıkar mı? Kendi verimize bak: istatistik dalı gunluk/*.json → en çok yorum alanlar ("devlet yerli kahramanı cezalandırdı / millî servet heba edildi": Vecihi 2.687, ezan 1.036, arşiv 794).
+- Her fikre FB riskini tek satırla yaz.
+
+## 2. Konu seçilince
+- Tek gorsel-arastirma çalışmasında 15-20 sorgu → 5 dk send_later → adaylar.json + panoda gör → konuya ait eski s/b görsel sayısı / gereken sahne (~5 sn).
+- Araştırma promptu: A) her bilgi 2 kaynak, çelişkiyi yaz, "kuruldu/açıldı/üretime başladı" ayrımı; B) 15 görsel, lisans, Alamy/Getty/SALT/blog yok; sonunda araç adı + "kopyalanabilir format".
+- Raporlar gelince: puanla (RAPOR_PUANLARI.md), ana kaynakların TAM METNİNİ KENDİN aç (DergiPark PDF curl + pdftotext; atamdergi/belleten/ataturkansiklopedisi Firecrawl "query"). Raporun söylediği kaynak değildir.
+- Raporlardaki görsel adlarını indir, `kontrol.py gorsel` (eski bölümlerle) + künye oku (Commons sayfasında Source satırında alamy/getty var mı: #141'de "Turkish Junkers A20 (1925)" Alamy çıktı).
+- Not dosyası arastirma/NNN_slug.md: EN ÜSTTE özet (görsel sayısı, elenen + sebep, doğrulanan/çelişkili/tek kaynak).
+- TEK1 "geç" demeden senaryo yazma.
+
+## 3. Senaryo (göndermeden önce bu listeyi tek tek geç)
+- [ ] Önce cümle-kaynak tablosu (her cümle 2 okunmuş kaynak), sonra metin. Notta "tek/çelişkili" yazan bilgi metne girmez (gün, sayı çelişkisi → "1928'de", "yüzden fazla").
+- [ ] Giriş: en şaşırtıcı belgeli bilgi + bilineni bozan cümle + videoya ÖZEL soru. "Peki neden?" kalıbı YOK.
+- [ ] Haksızlık hikâyesi = öfke kurgusu (#141 onay): verilen söz/hak → hemen bozuldu → somut engel ("hazırdı, iş bekliyordu ama...") → bugünkü kayıp → kapanışta iki suçlu arasında seçim.
+- [ ] Mağdur varsa ilk cümlede mağdur; ölüm için "hayatını kaybetti".
+- [ ] Bağlaçlarla akan cümle, terim cümle içinde açıklanır ("kalebent, yani bir kalede hapis").
+- [ ] Ses metninde kesme işareti yok; etiketler tek kelime; soru sonrası [short pause].
+- [ ] `python3 kontrol.py metin` → süre ve "ilk" uyarısını TEK1'e tek satırla söyle.
+- [ ] acilis 2 satır, her satır ≤20 harf.
+- [ ] Kapanış sorusu için TEK1 isterse 4-5 farklı seçenek, önerini gerekçeyle söyle.
+
+## 4. Video (ses gelince)
+- mp3 → assets/ses/NNN_slug.mp3, transkript.txt → transkript.yml tetikle; aynı anda görsel indirme. 5 dk send_later.
+- Kurucu dosyalar: arastirma/NNN_k.py (görsel künyesi: dosya, başlık, lisans, "gorunen", cx, hiz, box, odak_y) + arastirma/NNN_olustur.py (words.json, CAPFIX, sahne listesi S). Şablon: arastirma/139_k.py, 139_olustur.py.
+- Sahne listesini transkriptteki kelime saatlerinden kur; her sahne ≥4,5 sn; "cümle | görselde ne var" eşleşsin.
+- Başı üstte olan kişide odak_y 0.15-0.2; siyah kenarlı negatifte box ile kırp; yamuk sayfa yok.
+- Yerel üretim, ARKA PLANDA tek komut: kontrol.py bolum → HATA yoksa run.py → kontrol.py video. HATA'da (tekrar/renkli/SALT) görseli değiştir, onay uydurma.
+- Saniye panolarının HEPSİNİ aç (sn1...). Kesik baş, kenar bandı, açılış yazısı taşması, takip animasyonu iki kez.
+- Kullanılmayan uygun görseller assets/yedek + YEDEK.md.
+
+## 5. Set ve kapak
+- set NNN.txt → `kontrol.py set` 0 hata; YT etiket 450-490; FB/IG ≤370 bayt, 5 etiket; X ≤250.
+- Kapak: önce 3 görsel (dosya) + 5 başlık + renk (DURUM.md son 5 kapak, aynı aile art arda yok); başlık seçilince CLAUDE.md şablonu AYNEN (satır arası boşluk + TikTok ikinci kapak + SON KONTROL 1-7). DURUM.md'ye "kapak renk:" satırı.
+
+## 6. Hata olunca
+- TEK1 söylemeden kendin söyle: hata / sebep / önlem → CLAUDE.md (+ hafıza) + MESAJLAR.md aynı anda.
