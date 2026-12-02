@@ -1,5 +1,5 @@
 # Claude raporu — #141 cümle-kaynak tablosu (02.12.2026, Hesap 2)
-AA = Tayhani, "Kayseri Uçak Fabrikası", Atatürk Ansiklopedisi (2021) — ben okudum. DEN = Deniz, Kırklareli Ü. SBD 2(1) 2018 — ben okudum (tam metin). YAL = Yalçın, Atatürk Araştırma Merkezi Dergisi 26/78, 2010 — ben okudum (tam metin).
+AA = Tayhani, "Kayseri Uçak Fabrikası", Atatürk Ansiklopedisi (2021) — ben okudum. DEN = Deniz, Kırklareli Ü. SBD 2(1) 2018 — ben okudum (tam metin). YAL = Yalçın, Atatürk Araştırma Merkezi Dergisi 26/78, 2010 — ben okudum (tam metin). TÜRK = Fahri Türk, "Cumhuriyet Döneminde Türkiye ile Almanya Arasındaki Silah Ticareti 1923-1945", Belleten 79/285 (2015) — ben okudum (ilgili bölüm: Junkers sözleşmesi paragrafı, belleten.gov.tr tam metin sayfasından, 02.12 23:30).
 
 | Cümle | Kaynak | Birebir |
 |---|---|---|
