@@ -38,3 +38,11 @@ Benim kontrolüm: top kazasıyla ölüm (Eyicil 2020 s.~75 + Atatürk Ansikloped
 | ChatGPT | 7.5 | FRUS ve TBMM kaynakları, Nixon-Erim NARA görselleri; "%5-6" payı doğrulanmadı |
 | Genspark | 7 | Gülen 2019 iyi kullanılmış; karar no bulamadı; 0 görsel |
 | Manus | 8 | En dikkatli oran ayrımı (%60, %80-90, %5-6 farklı paydalar), CIA 1971 ve Windle 2014 kaynakları, GAO doğru; karar tarihini 26 Haziran sandı (RG 1974: 29.6.1971); 6 görsel, ikisi dönem içi
+
+## #139 Namık Kemal (02.12.2026)
+| Araç | Puan | Not |
+|---|---|---|
+| Manus | 9 | BOA belgesiyle Bolayır nakli, en dikkatli neden ayrımı, 19 görsel; ama bir portre SALT kaynaklı (4.1 a) |
+| ChatGPT | 8.5 | TDV ayrıntıları doğru (fener, zindan odası, Veliaht Murad), John Thomson 1878 Magosa CC BY görselleri; sürgün/memuriyet ayrımı iyi |
+| Perplexity | 7.5 | Aydoğan makalesini buldu (Abdülaziz oyunu sarayda izledi); 4 görsel |
+| Gemini | 3 | Bağlantı/kaynak yok, 0 görsel, hatalar (Hakkı Efendi, Trablusgarp) |
