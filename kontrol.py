@@ -7,6 +7,8 @@ Kullanım:
   python3 kontrol.py set    set.txt               # yükleme seti
   python3 kontrol.py gorsel a.jpg b.jpg ...       # aday/kapak görseli: eski görsellerle aynı fotoğraf mı
   python3 kontrol.py video  episodes/NNN_x.json NNN_x.mp4   # üretilen video: kare panosu + kenarlık/koyuluk
+  python3 kontrol.py kaynak arastirma/NNN_kaynak_tablosu.md  # her cümlede okunmuş 2 kaynak var mı (03.12.2026)
+  python3 kontrol.py fikir  fikirler.txt          # fikir listesi (her satır bir fikir): eski bölümlerle tekrar var mı (03.12.2026)
 
 Yükleme seti dosya biçimi: her alan "=== AD ===" satırıyla başlar. Adlar:
   YT_BASLIK, YT_ACIKLAMA, YT_ETIKET, YT_SABIT, TT_ACIKLAMA, TT_SABIT,
@@ -81,6 +83,16 @@ def metin_kontrol(yol):
         hata("metin tarihle açılıyor")
     if re.search(r"\bölü\b|\bölüler", duz, re.I):
         uyari("'ölü' geçiyor; şehit ise 'şehit' yaz")
+    # TEK1 01.12.2026 kesin: kişiler için "öldü" değil "hayatını kaybetti" (HATA, iki hesap 03.12.2026)
+    for m in re.finditer(r"\b(öldü(?:ler)?|ölmüş(?:tü|tür|ler)?)\b", duz, re.I):
+        hata(f"'{m.group()}' geçiyor; kişiler için 'hayatını kaybetti' yaz")
+    # TEK1 02.12.2026 kesin: "Peki neden?" kalıbı yasak
+    if re.search(r"peki,?\s+neden\s*\?", duz, re.I):
+        hata("'Peki neden?' kalıbı yasak; videonun kendi somut merakını sor")
+    # TEK1 01.12.2026: izleyiciyi seyirci yapan kapanış sorusu yok
+    if re.search(r"(orada|yerinde|yerine)\s+olsaydınız|olsaydınız\s+ne\s+yapardınız", duz, re.I):
+        hata("kapanışta 'siz orada olsaydınız' tipi soru var; mağdurun yaşadığını sor")
+    acilis_tekrar(yol, duz)
     for k in ("ilk ", "icat"):
         if k in duz.lower():
             uyari(f"'{k.strip()}' geçiyor: güçlü kanıt var mı?")
@@ -95,6 +107,143 @@ def metin_kontrol(yol):
     print(f"kelime: {kelime}, tahmini süre: {sn:.0f} sn")
     if sn > 75:
         uyari(f"tahmini süre {sn:.0f} sn (75 üstü; TEK1 isterse sorun değil)")
+
+
+def _ilk_soru(metin):
+    metin = re.sub(r"\[[^\]]+\]", " ", metin)
+    m = re.search(r"([^.!?\n]*\?)", metin)
+    return re.sub(r"\s+", " ", m.group(1)).strip() if m else ""
+
+
+def _kucuk(t):
+    return t.replace("I", "ı").replace("İ", "i").lower()
+
+
+def acilis_tekrar(yol, duz):
+    """TEK1 02.12.2026: açılış sorusu son 3 senaryoda aynı kalıp olmasın."""
+    soru = _ilk_soru(duz)
+    if not soru:
+        uyari("açılışta soru bulunamadı")
+        return
+    ad = os.path.basename(yol)
+    digerleri = sorted(f for f in glob.glob(os.path.join(KOK, "arastirma", "[0-9][0-9][0-9]_senaryo.txt"))
+                       if os.path.basename(f) != ad)
+    no = re.match(r"(\d{3})", ad)
+    if no:
+        digerleri = [f for f in digerleri if os.path.basename(f)[:3] < no.group(1)]
+    k = _kucuk(re.sub(r"[^\w\s]", "", soru)).split()
+    for f in digerleri[-3:]:
+        eski = _ilk_soru(open(f, encoding="utf-8").read())
+        e = _kucuk(re.sub(r"[^\w\s]", "", eski)).split()
+        if k == e:
+            hata(f"açılış sorusu {os.path.basename(f)[:3]} ile aynı: {soru}")
+        elif len(k) > 1 and k[:2] == e[:2]:
+            uyari(f"açılış sorusu {os.path.basename(f)[:3]} ile aynı kalıpla başlıyor ('{' '.join(k[:2])}'): {eski}")
+    print(f"açılış sorusu: {soru}")
+
+
+# ---------------- KAYNAK TABLOSU (03.12.2026, iki hesap) ----------------
+# Tablonun üstündeki "KIS = kaynak — ben okudum" satırlarından okunmuş kısaltmalar çıkarılır;
+# her tablo satırında en az 2 farklı OKUNMUŞ kısaltma aranır. "anlatım" satırları atlanır.
+KIS = re.compile(r"\b([A-ZÇĞİÖŞÜ][A-ZÇĞİÖŞÜ0-9]{1,5})\s*=\s*")
+OKUNMADI = re.compile(r"okunmad|okumad|indirilemedi|okunamad|sadece rapor|aktarım|manus okudu|gpt okudu", re.I)
+
+
+def kaynak_kontrol(yol):
+    t = open(yol, encoding="utf-8").read()
+    satirlar = t.split("\n")
+    ust = [x for x in satirlar if not x.lstrip().startswith("|")]
+    hepsi_okundu = any(re.search(r"hepsini ben okudum", x, re.I) for x in ust[:3])
+    okunan, tanimli = set(), set()
+    for x in ust:
+        bul = list(KIS.finditer(x))
+        for i, m in enumerate(bul):
+            parca = x[m.end(): bul[i + 1].start() if i + 1 < len(bul) else len(x)]
+            tanimli.add(m.group(1))
+            if (hepsi_okundu or re.search(r"\bben okudum\b|\bokudum\b", parca, re.I)) and not OKUNMADI.search(parca):
+                okunan.add(m.group(1))
+    if not tanimli:
+        hata("tablonun üstünde 'KIS = kaynak — ben okudum' satırı yok")
+    print("okunmuş kaynaklar:", ", ".join(sorted(okunan)) or "-")
+    okunmamis = sorted(tanimli - okunan)
+    if okunmamis:
+        uyari("okundu yazmayan kaynaklar (cümle desteği sayılmaz): " + ", ".join(okunmamis))
+    say = 0
+    for n, x in enumerate(satirlar, 1):
+        if not x.lstrip().startswith("|") or re.match(r"\s*\|\s*[-:]+", x):
+            continue
+        h = [c.strip() for c in x.strip().strip("|").split("|")]
+        if len(h) < 2 or h[0].lower() in ("cümle", "cumle"):
+            continue
+        say += 1
+        if "anlatım" in h[1].lower() or "anlatim" in h[1].lower():
+            continue
+        kis = set(re.findall(r"\b[A-ZÇĞİÖŞÜ][A-ZÇĞİÖŞÜ0-9]{1,5}\b", re.sub(r"\([^)]*\)", " ", h[1])))
+        bilinmeyen = kis - tanimli
+        if bilinmeyen:
+            hata(f"satır {n}: tanımsız kısaltma {', '.join(sorted(bilinmeyen))}")
+        iyi = kis & okunan
+        if len(iyi) < 2:
+            hata(f"satır {n}: okunmuş kaynak {len(iyi)} ({', '.join(sorted(iyi)) or '-'}), 2 gerekli: {h[0][:60]}")
+    print(f"tablo satırı: {say}")
+    # Araştırma notunda hâlâ "okunamadı" yazan satır kalmış mı (#141 yanlış alarmı, 03.12.2026)
+    no = re.match(r"(\d{3})", os.path.basename(yol))
+    if no:
+        for f in glob.glob(os.path.join(os.path.dirname(os.path.abspath(yol)), no.group(1) + "_*.md")):
+            if os.path.abspath(f) == os.path.abspath(yol):
+                continue
+            for i, x in enumerate(open(f, encoding="utf-8"), 1):
+                if re.search(r"indirilemedi|okunamad|okunmad", x, re.I):
+                    uyari(f"{os.path.basename(f)} satır {i}: '{x.strip()[:90]}' (kaynak sonradan okunduysa notu düzelt)")
+
+
+# ---------------- FİKİR TEKRARI (03.12.2026, "koca izni" hatası) ----------------
+DURAK = set("bir için olan gibi neden nasıl kadar sonra önce daha çok bile ancak ama veya yasak yasağı yasaklandı "
+             "türkiye türk osmanlı tarih tarihi eski zamanlar dönem dönemi kim hangi olarak oldu olmuş "
+             "bugün aslında gerçek hikâyesi hikayesi".split())
+
+
+def _kok(w):
+    return w[:5] if len(w) > 5 else w
+
+
+def fikir_kontrol(yol):
+    fikirler = [x.strip(" -*\t\n0123456789.)") for x in open(yol, encoding="utf-8") if x.strip()]
+    kaynaklar = {}
+    for f in sorted(glob.glob(os.path.join(KOK, "episodes", "[0-9][0-9][0-9]_*.json"))):
+        try:
+            d = json.load(open(f, encoding="utf-8"))
+        except Exception:
+            continue
+        metin = os.path.basename(f)[4:-5].replace("_", " ") + " " + " ".join(
+            str(sg.get("say", "")) + " " + str(sg.get("caption", "")) for sg in d.get("segments", []))
+        kaynaklar["#" + os.path.basename(f)[:3]] = (_kucuk(os.path.basename(f)[4:-5].replace("_", " ")), _kucuk(metin))
+    for ad in ("KONU_FIKIRLERI.md", "arastirma/konu_havuzu.md"):
+        p = os.path.join(KOK, ad)
+        if os.path.exists(p):
+            for i, x in enumerate(open(p, encoding="utf-8"), 1):
+                if x.strip():
+                    kaynaklar[f"{ad}:{i}"] = (_kucuk(x), _kucuk(x))
+    for fk in fikirler:
+        kel = [w for w in re.findall(r"\w+", _kucuk(fk)) if len(w) >= 4 and w not in DURAK]
+        kokler = {_kok(w) for w in kel}
+        if not kokler:
+            continue
+        bulgu = []
+        for ad, (baslik, metin) in kaynaklar.items():
+            ortak = {k for k in kokler if re.search(r"\b" + re.escape(k), metin)}
+            baslikta = {k for k in kokler if re.search(r"\b" + re.escape(k), baslik)}
+            if baslikta and (len(baslikta) >= min(2, len(kokler)) or len(ortak) >= 2):
+                bulgu.append((len(baslikta) * 3 + len(ortak), ad, sorted(ortak)))
+            elif len(ortak) >= max(3, len(kokler)):
+                bulgu.append((len(ortak), ad, sorted(ortak)))
+        bulgu.sort(reverse=True)
+        if any(b[1].startswith("#") and b[0] >= 5 for b in bulgu):
+            hata(f"'{fk}': yapılmış bölüm olabilir -> " + "; ".join(f"{a} ({', '.join(o)})" for _, a, o in bulgu[:3]))
+        elif bulgu:
+            uyari(f"'{fk}': benzer -> " + "; ".join(f"{a} ({', '.join(o)})" for _, a, o in bulgu[:3]))
+        else:
+            print(f"tekrar yok: {fk}")
 
 
 # ---------------- GÖRSEL BENZERLİĞİ (15.11.2026, #90 hatası) ----------------
@@ -588,11 +737,12 @@ def main():
         gorsel_kontrol(sys.argv[2:])
     elif len(sys.argv) == 4 and sys.argv[1] == "video":
         video_kontrol(sys.argv[2], sys.argv[3])
-    elif len(sys.argv) != 3 or sys.argv[1] not in ("metin", "bolum", "set"):
+    elif len(sys.argv) != 3 or sys.argv[1] not in ("metin", "bolum", "set", "kaynak", "fikir"):
         print(__doc__)
         sys.exit(2)
     else:
-        {"metin": metin_kontrol, "bolum": bolum_kontrol, "set": set_kontrol}[sys.argv[1]](sys.argv[2])
+        {"metin": metin_kontrol, "bolum": bolum_kontrol, "set": set_kontrol,
+         "kaynak": kaynak_kontrol, "fikir": fikir_kontrol}[sys.argv[1]](sys.argv[2])
     for m in hatalar:
         print("HATA  :", m)
     for m in uyarilar:

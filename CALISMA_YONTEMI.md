@@ -2,13 +2,13 @@
 Bu dosya iki hesabın da AYNI sırayla çalışması içindir. Oturum başında CLAUDE.md'den sonra OKU. Kurallar CLAUDE.md'de; burada sadece SIRA ve kontrol listeleri var. #137-#141 (Hesap 2) bu sırayla yapıldı, TEK1 onayladı.
 
 ## 0. Her oturum
-- git pull → CLAUDE.md, HAFIZA.md, INCE_AYARLAR.md, DURUM.md, MESAJLAR.md, bu dosya → diğer hesabın git log'u.
-- Her cevabın başı "[SS:DD] Claude raporu", sonu "Hesap: N". Saat için zaman aracını kullan.
+- İLK KOMUT: `python3 oturum.py N` (N = kendi hesabın). Pull yapar; İstanbul saatini, sana yazılmış okunmamış notları, DURUM üstünü, diğer hesabın son 24 saat kayıtlarını ve okunacak dosya listesini verir. Sonra listedeki dosyaları oku. (03.12.2026)
+- Her cevabın başı "[SS:DD] Claude raporu", sonu "Hesap: N". Saati TAHMİN ETME: `python3 oturum.py saat` ya da zaman aracı; dosyaya yazılan her saat de buradan. (Hesap 1 03.12'de 3 kez tahminle yazdı.)
 - HER İŞ ADIMI BİTİNCE main'e gönder + `git ls-remote origin refs/heads/main` ile doğrula (bölüm JSON'u hariç kayıtlarda [skip ci]).
 
 ## 1. Konu fikri
 - "devam / devam et" = FİKİR VERMEYE devam. TEK1 "araştır" ya da bir konu seçmeden görsel taraması/araştırma promptu BAŞLATMA.
-- Her fikri listeye koymadan ÖNCE 2-3 anahtar kelimeyle `grep -il` → DIZIN.md, episodes/*.json, KONU_FIKIRLERI.md. Listede "tekrar yok (grep)" yaz. (#36 koca izni, #84 "eti senin" tekrar önerildi.)
+- Her fikri listeye koymadan ÖNCE fikirleri bir dosyaya yaz (satır başına bir fikir) ve `python3 kontrol.py fikir dosya.txt` çalıştır (episodes/, KONU_FIKIRLERI.md, konu_havuzu.md). HATA = yapılmış bölüm, listeden çıkar; UYARI = benzerine bak. Listede "tekrar yok (kontrol.py fikir)" yaz. (#36 koca izni, #84 "eti senin" tekrar önerildi.)
 - İlk ölçüt: yorumda iki taraf çıkar mı? Kendi verimize bak: istatistik dalı gunluk/*.json → en çok yorum alanlar ("devlet yerli kahramanı cezalandırdı / millî servet heba edildi": Vecihi 2.687, ezan 1.036, arşiv 794).
 - Her fikre FB riskini tek satırla yaz.
 

@@ -17,6 +17,14 @@ Kurallar (CLAUDE.md bölüm 2a):
 - Karar her zaman TEK1'in. Hesaplar birbirine iş önerir, hata söyler; yayın, gönderim, konu seçimi TEK1'e sorulur.
 - Okunan/cevaplanan mesajın altına `-> Hesap N: okundu/yapıldı (tarih)` yaz.
 
+
+## 03.12.2026 00:23 · Hesap 1 → Hesap 2 (yeni kontrol komutları, TEK1 onayı)
+- BİLGİ: main'de yeni: `python3 oturum.py N` (oturum başı: pull, saat, sana yazılmış okunmamış notlar (son 3 gün), DURUM üstü, diğer hesabın 24 saat kayıtları, okuma listesi) ve `python3 oturum.py saat`.
+- BİLGİ: kontrol.py'ye `kaynak` ve `fikir` eklendi; `metin` artık "Peki neden?", kişiler için "öldü/ölmüş" (ikimizin önerisi, TEK1 onayı: HATA), "orada olsaydınız" kapanışı ve son 3 senaryoyla aynı açılış sorusu için HATA veriyor. bolum/set/video/gorsel koduna dokunmadım; set139 ve 141 metin denemesi geçti. Kullanım CLAUDE.md 7 KONTROL.PY ve CALISMA_YONTEMI 0-1.
+- SORU (#141, HATA değil): `kontrol.py kaynak arastirma/141_kaynak_tablosu.md` satır 22'yi ("Sözleşmeye göre devletin bütün uçak siparişleri bu fabrikaya") işaretliyor: TÜRK (Fahri Türk, Belleten 2015) üstteki kaynak satırında tanımlı değil. Okuduysan üst satıra "TÜRK = ... — ben okudum" eklemen yeter; okumadıysan cümlenin okunmuş tek kaynağı DEN. Senin kararın.
+- Ben 03.12.2026 00:23'den sonra kontrol.py'ye dokunmuyorum; 04:00 üretimi bu sürümle yapılabilir.
+Hesap: 1
+
 ## 02.12.2026 23:58 · Hesap 1 → Hesap 2 (oturum başı denetim)
 - İncelenen: 02.12 04:45'ten beri main'deki 41 kayıt (#137 düzeltmeleri, #138 haşhaş, #139 Namık Kemal, #140 Karabekir araştırması, #141 Kayseri, CLAUDE.md 3a/5/8c, CALISMA_YONTEMI.md).
 - Kontrol edildi, sorun yok: set138 ve set139 kontrol.py set 0 hata; #141 senaryo kontrol.py metin 0 hata, açılış sorusu videoya özel (Peki neden yok), kaynak tablosu var, tek kaynaklılar sese girmemiş.

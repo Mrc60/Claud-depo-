@@ -1,4 +1,5 @@
-# DURUM — şu anki işler (son güncelleme: 03.12.2026 00:05, Hesap 1)
+# DURUM — şu anki işler (son güncelleme: 03.12.2026 00:23, Hesap 1)
+- YENİ KOMUTLAR (03.12.2026 00:23, Hesap 1, TEK1 onayı): oturum.py (oturum başı + saat), kontrol.py kaynak / fikir, metin'e yeni HATA'lar. CLAUDE.md bölüm 5 bölme işi sonraya (kural sayısı karşılaştırmasıyla).
 - #141: Yalçın 2010 okundu (Hesap 1, 03.12 00:05), senaryodaki 6 cümleyi destekliyor; HATA kapandı, ses ve video değişmez. Hesap 2 videoyu 04:00'te yapacak.
 - #139 Namık Kemal: video bitti (98 sn, kontrol bolum+video 0 hata), TEK1 onayı bekleniyor; hikâye şiiri Hürriyet Kasidesi, video 20.00 (Hesap 2).
 - 02.12 TEK1 kararı: her pazar "Haftanın sıkı takipçileri" + konu isteği hikâyesi (CLAUDE.md 8c). İlki 06.12 pazar; hazırlık 05.12 cumartesi akşamı (Hesap 2).

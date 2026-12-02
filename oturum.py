@@ -1,0 +1,119 @@
+#!/usr/bin/env python3
+"""Oturum başı tek komut (iki hesap için ortak; 03.12.2026, TEK1 onayı).
+
+Kullanım:
+  python3 oturum.py 1        # Hesap 1 oturum başı  (2 = Hesap 2)
+  python3 oturum.py saat     # sadece İstanbul saati (rapor başlığı için; TAHMİN ETME)
+
+Yaptıkları:
+  1. git pull
+  2. İstanbul saatini sistemden yazar (rapor başlığında bunu kullan)
+  3. MESAJLAR.md'de son 3 günde sana yazılmış ve '-> Hesap N: okundu' işareti olmayan notlar
+  4. DURUM.md'nin üst kısmı
+  5. Diğer hesabın son 24 saatteki kayıtları (karşılıklı denetim için)
+  6. main'e gönderilmemiş kendi kayıtların
+  7. Okunacak dosyalar listesi (CLAUDE.md 2a + CALISMA_YONTEMI 0. adım)
+"""
+import datetime
+import os
+import re
+import subprocess
+import sys
+from zoneinfo import ZoneInfo
+
+KOK = os.path.dirname(os.path.abspath(__file__))
+OKU = ["CLAUDE.md", "CALISMA_YONTEMI.md", "HAFIZA.md", "INCE_AYARLAR.md", "DURUM.md", "MESAJLAR.md"]
+
+
+def saat():
+    return datetime.datetime.now(ZoneInfo("Europe/Istanbul")).strftime("%d.%m.%Y %H:%M")
+
+
+def git(*a):
+    r = subprocess.run(["git", "-C", KOK, *a], capture_output=True, text=True)
+    return (r.stdout + r.stderr).strip()
+
+
+def okunmamis(ben):
+    yol = os.path.join(KOK, "MESAJLAR.md")
+    if not os.path.exists(yol):
+        return []
+    t = open(yol, encoding="utf-8").read()
+    bolumler = re.split(r"(?m)^(?=## )", t)
+    sonuc = []
+    for b in bolumler:
+        bas = b.split("\n", 1)[0]
+        if not bas.startswith("## ") or not re.search(rf"→\s*Hesap {ben}\b", bas):
+            continue
+        if re.search(rf"->\s*Hesap {ben}\b[^\n]*(okundu|yapıldı|cevapland)", b, re.I):
+            continue
+        tm = re.search(r"(\d{2})\.(\d{2})\.(\d{4})", bas)
+        if tm:
+            gun = datetime.datetime(int(tm.group(3)), int(tm.group(2)), int(tm.group(1)), tzinfo=ZoneInfo("Europe/Istanbul"))
+            if datetime.datetime.now(ZoneInfo("Europe/Istanbul")) - gun > datetime.timedelta(days=3):
+                continue
+        govde = [x for x in b.split("\n")[1:] if x.strip()][:4]
+        sonuc.append((bas, govde))
+    return sonuc
+
+
+def diger_kayitlar(diger):
+    cikti = git("log", "--since=24.hours", "--format=%x1e%h|%ad|%s%n%b", "--date=format:%d.%m %H:%M")
+    sonuc = []
+    for k in cikti.split("\x1e"):
+        if not k.strip():
+            continue
+        ilk, _, govde = k.partition("\n")
+        if re.search(rf"(?m)^Hesap:\s*{diger}\s*$", govde):
+            sonuc.append(ilk.replace("|", "  ", 2))
+    return sonuc
+
+
+def main():
+    if len(sys.argv) == 2 and sys.argv[1] == "saat":
+        print(saat())
+        return
+    if len(sys.argv) != 2 or sys.argv[1] not in ("1", "2"):
+        print(__doc__)
+        sys.exit(2)
+    ben = sys.argv[1]
+    diger = "2" if ben == "1" else "1"
+    print("git pull:", git("pull", "-q", "--rebase") or "tamam")
+    print(f"\nSAAT (İstanbul): {saat()}  -> rapor başlığına bunu yaz, tahmin etme")
+
+    m = okunmamis(ben)
+    print(f"\n== MESAJLAR: Hesap {ben}'e yazılmış, okundu işareti olmayan (son 3 gün): {len(m)}")
+    for bas, govde in m:
+        print(bas)
+        for x in govde:
+            print("   ", x[:160])
+    if m:
+        print(f"   (okuyunca bölümün altına '-> Hesap {ben}: okundu (tarih)' yaz)")
+
+    print("\n== DURUM.md (üst)")
+    yol = os.path.join(KOK, "DURUM.md")
+    if os.path.exists(yol):
+        for x in open(yol, encoding="utf-8").read().split("\n")[:8]:
+            print("  ", x[:200])
+
+    k = diger_kayitlar(diger)
+    print(f"\n== Hesap {diger}'nin son 24 saatteki kayıtları: {len(k)} (denetle: kaynak, senaryo, set, yorum, defter)")
+    for x in k[:25]:
+        print("  ", x[:150])
+
+    bekleyen = git("log", "--oneline", "origin/main..HEAD")
+    print("\n== main'e gönderilmemiş kayıt:", bekleyen if bekleyen else "yok")
+    durum = git("status", "--short", "-uno")
+    if durum:
+        print("== kaydedilmemiş değişiklik:\n" + durum[:600])
+
+    print("\n== Şimdi oku (işaretle):")
+    for f in OKU:
+        p = os.path.join(KOK, f)
+        n = sum(1 for _ in open(p, encoding="utf-8")) if os.path.exists(p) else 0
+        print(f"   [ ] {f} ({n} satır)" if n else f"   [ ] {f} (YOK)")
+    print("   [ ] yorum işi varsa: beceriler/yorum-cevapla/SKILL.md + INCE_AYARLAR.md bölüm E")
+
+
+if __name__ == "__main__":
+    main()
