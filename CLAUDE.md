@@ -147,15 +147,19 @@ BAŞLIK: 770-1150 px arasında, çok büyük, iki satır:
 - "[SATIR 1]": [RENK 1 adı] (#KOD) renkli harfler.
 - "[SATIR 2]": kırık beyaz harfler, arkasında [RENK 2 adı] (#KOD) fırça darbesi bant.
 - Yazı tipi: 1930-40'lar Türk gazete manşeti gibi tırnaklı (serif), KALIN ve dolgun, matbaa baskısı harf, hafif mürekkep dokusu. İnce yazı YOK. Tek bir yazı ailesi. Süslü, el yazısı, dekoratif, modern, yuvarlak, sans-serif, parlak, neon, beyaz konturlu ya da üç boyutlu yazı YOK. Hafif yıpranma olsun ama net okunsun.
+- İki satır arasında belirgin boşluk olsun (en az bir harf yüksekliğinin yarısı kadar); satırlar, harfler ve fırça bandı birbirine değmesin, iç içe girmesin.
 
 ALT YAZI: Küçük ve kalın: "Sıradan Değil". Bu yazının ALT KENARI kapağın en altından yüksekliğin %15'i kadar yukarıda olsun (1630. piksel); yazının altında sadece kâğıt dokusu kalsın. Alttaki fotoğraflar da bu yazının üstünde bitsin.
 
 DOĞALLIK: Kapak yapay zekâ ile yapılmış gibi görünmesin: gerçek eski fotoğraf ve eski matbaa baskısı gibi doğal dursun; plastik, aşırı pürüzsüz, parlak, fazla keskin ya da yapay ışıklı görüntü olmasın.
 
-SON KONTROL (göndermeden önce kendin bak): (1) En üstteki 135 pikselde hiçbir şey yok mu? (2) En alttaki 290 pikselde hiçbir şey yok mu? (3) Başlık tam ortada mı? (4) Ekteki fotoğrafların hepsi var mı? (5) Hiçbir fotoğrafın etrafında çerçeve ya da kart kenarı yok mu? Biri tutmuyorsa düzelt, sonra gönder.
+İKİNCİ KAPAK (TİKTOK): Aynı tasarımın ikinci bir sürümünü de üret, yine 1080 x 1920. TikTok kapağın üstten %30'unu ve alttan %30'unu kesiyor; bu yüzden bu sürümde başlık, "Sıradan Değil" yazısı ve fotoğraflardaki yüzlerin HEPSİ 580-1340 px arasına sığsın (kapağın ortadaki %40'ı). Başlık ve fotoğraflar daha küçük ve birbirine daha yakın olsun; 0-580 ve 1340-1920 px arasında sadece arka plan (kâğıt dokusu, sis, dekor) kalsın, yazı ya da yüz olmasın. Önce birinci kapağı, sonra TikTok kapağını ayrı ayrı gönder.
+
+SON KONTROL (göndermeden önce kendin bak): (1) En üstteki 135 pikselde hiçbir şey yok mu? (2) En alttaki 290 pikselde hiçbir şey yok mu? (3) Başlık tam ortada mı? (4) Ekteki fotoğrafların hepsi var mı? (5) Hiçbir fotoğrafın etrafında çerçeve ya da kart kenarı yok mu? (6) Başlığın iki satırı arasında boşluk var mı, iç içe girmiyor mu? (7) TikTok kapağında bütün yazılar ve yüzler 580-1340 px arasında mı? Biri tutmuyorsa düzelt, sonra gönder.
 
 Cevabını bana kopyalanabilir formatta ver.
 ```
+- KAPAK SATIR ARASI + TİKTOK KAPAĞI (TEK1 kararı, 02.12.2026, kesin): (1) Başlığın üst ve alt satırı çok yakın, iç içe giriyordu; şablona satır arası boşluk cümlesi eklendi. (2) Her kapak İKİ sürüm üretilir: normal kapak + TikTok kapağı. TikTok kapağı üstten %30 ve alttan %30 kesiyor; TikTok sürümünde bütün yazılar ve yüzler ortadaki %40'ta (580-1340 px). Şablona 'İKİNCİ KAPAK (TİKTOK)' bölümü ve SON KONTROL (6)-(7) eklendi.
 - KAPAK YAPAY ZEKÂ GİBİ GÖRÜNMESİN (TEK1 kararı, 25.11.2026, kesin): Her ChatGPT kapak promptuna şunu yaz: "Kapak yapay zekâ ile yapılmış gibi görünmesin: gerçek eski fotoğraf ve eski matbaa baskısı gibi doğal dursun; plastik, aşırı pürüzsüz, parlak, fazla keskin ya da yapay ışıklı görüntü olmasın." (Şablonda 'Doğallık' satırı.)
 - KAPAK TASARIMI (TEK1, 16.11.2026): Talimatta ChatGPT'nin KENDİ görsel üretim aracıyla sinematik, eski gazete/afiş havasında tasarlaması istenir; "sadece yerleştir" yazılırsa kodla düz kolaj yapıyor (#93'te basit çıktı). Gerçek fotoğraflardaki kişiler değiştirilmez, sahte kişi/logo üretilmez.
 - KAPAK FOTOĞRAF ÇERÇEVESİZ (TEK1, 28.11.2026 00:27, kesin): Fotoğraflar çerçeve/kart/yırtık kâğıt içinde olmaz; arka plana karışır, kapak tek parça afiş gibi görünür (#127'de her fotoğrafın etrafında çerçeve vardı, 'oraya ait değil gibi' duruyordu). Şablon güncellendi.
