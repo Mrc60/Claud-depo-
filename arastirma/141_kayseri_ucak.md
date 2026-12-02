@@ -1,7 +1,7 @@
 # Claude raporu — #141 Kayseri Uçak Fabrikası (TOMTAŞ) araştırma notu (02.12.2026, Hesap 2)
 
 ## ÖZET
-- Rapor: 5 (Manus, Genspark, ChatGPT, Vibe, Perplexity). Ben okudum: Atatürk Ansiklopedisi "Kayseri Uçak Fabrikası" (Tayhani 2021) + Deniz 2018 (Kırklareli Ü. SBD 2(1), tam metin). Yalçın 2010 (ATAM) PDF indirilemedi, sadece raporların aktarımı.
+- Rapor: 5 (Manus, Genspark, ChatGPT, Vibe, Perplexity). Ben okudum: Atatürk Ansiklopedisi "Kayseri Uçak Fabrikası" (Tayhani 2021) + Deniz 2018 (Kırklareli Ü. SBD 2(1), tam metin). Yalçın 2010 (ATAM) tam metin: ilk denemede atamdergi PDF inmedi, sonra DergiPark article-file/993470 üzerinden indirildi ve OKUNDU (02.12 22:50).
 - Görsel: Commons taraması 75 aday; konuya ait 7; 8'i eski bölümlerde kullanılmış (#69, #99), 1'i SALT (Kayseri banka), 1'i Alamy kaynaklı (Turkish Junkers A20 1925; aynı fotoğrafın SDASM "no restrictions" kopyası Turkish A20.jpg kullanılabilir). Raporlardan yeni adaylar indirilecek (Hugo Junkers x2, A20 çizimi 1927, Cumhuriyet 1935 Tayyare Cemiyeti, Eskişehir 1925, Nieuport Türk hizmetinde, Türkkuşu 1935). Gereken ~14 sahne.
 
 ## İKİ KAYNAKLA DOĞRULANAN (AA + Deniz, ikisini de ben okudum)
