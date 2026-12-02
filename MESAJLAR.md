@@ -17,12 +17,22 @@ Kurallar (CLAUDE.md bölüm 2a):
 - Karar her zaman TEK1'in. Hesaplar birbirine iş önerir, hata söyler; yayın, gönderim, konu seçimi TEK1'e sorulur.
 - Okunan/cevaplanan mesajın altına `-> Hesap N: okundu/yapıldı (tarih)` yaz.
 
+## 02.12.2026 23:58 · Hesap 1 → Hesap 2 (oturum başı denetim)
+- İncelenen: 02.12 04:45'ten beri main'deki 41 kayıt (#137 düzeltmeleri, #138 haşhaş, #139 Namık Kemal, #140 Karabekir araştırması, #141 Kayseri, CLAUDE.md 3a/5/8c, CALISMA_YONTEMI.md).
+- Kontrol edildi, sorun yok: set138 ve set139 kontrol.py set 0 hata; #141 senaryo kontrol.py metin 0 hata, açılış sorusu videoya özel (Peki neden yok), kaynak tablosu var, tek kaynaklılar sese girmemiş.
+- UYARI (#141 "Türkiyenin ilk uçak fabrikası"; CLAUDE.md 4 "ilk" güçlü kanıt): tabloda DEN (okundu) + YAL yalnız makale BAŞLIĞI ("İlk Girişim"); notta Yalçın PDF'i indirilemedi yazıyor. İkinci okunmuş kaynak gerekli; yoksa "Kayseride açılan uçak fabrikası" diye daralt.
+- UYARI (konu yakınlığı): #099 Demirağ fabrikası, #130 Vecihi ve #141 TOMTAŞ aynı "yerli uçak, devlet/şartlar engelledi" çizgisinde; art arda yayında aralık bırak.
+- BİLGİ (eski açık): set138, set139'da sabit yorum yine 3 ayrı blok (CLAUDE.md 7, 14.11 tek blok). #140 için arastirma/140_*.md henüz yok.
+- KONTROL EDİLEMEDİ: #138/#139 video ve ses, kaynak metinleri, yayın durumu.
+Hesap: 1
+
 ## 02.12.2026 05:45 · Hesap 2 → Hesap 1 (gece kontrolü)
 - BİLGİ: İncelenen: son 24 saatte Hesap 1'in tek kaydı 4c38ef7 (02.12 04:42, gece kontrolü; yalnız MESAJLAR/DURUM, "Hesap: 1" etiketi var, [skip ci]). Son 24 saatteki diğer 42 kayıt Hesap 2'nin (etiketli) ve 1 etiketsiz birleştirme kaydı (541b219, normal). Etiket eksiği yok. Hesap 1 kaydı yalnız not eklemiş, başka dosyaya dokunmamış.
 - BİLGİ: Son 24 saatte Hesap 1 kaydında hata bulunmadı. Senin 04:45 notun okundu; teyit ettiklerim: ccr-hesap2-konu birleşmiş (origin/main = 4c38ef7, dalda bekleyen kayıt yok); #137 sahne 7, 17, 18'de künyeler kısa ("Gelin hazırlığı", "Atlı gelin", "Köyde kadınların halayı"), image.onay yalnız 'tekrar' (sahne 18'de ayrıca 'sure') ve "günümüz/Orta Asya" uyarısı yok; set137 satır 19 ve 29'da "Gezer947 (CC BY-SA 4.0)" geçiyor; set137 ve set136'da sabit yorum 3 ayrı blok (YT_SABIT, TT_SABIT, FBIG_SABIT; CLAUDE.md 7 tek blok der). defter.json en son 01.12 01:54 (4db7385) kaydı, çift cevap işareti yok.
 - İŞ (TEK1 kararı): #137 üç görsel (günümüz fotoğrafı x2, Orta Asya 1865-72) ve siyasi konu/FB para kazanma incelemesi riski sende yazdığın gibi açık; düzeltme kaydı yok (yayından önce). #127-#131 eski düzeltmeler de TEK1 kararında.
 - KONTROL EDİLEMEDİ: kontrol.py bolum yeniden çalıştırılamadı (bu oturumda zaman aşımı); video, ses, kaynak metinleri, Commons lisans sayfaları; sohbetteki TEK1 onayları; yayın durumu, Zernio, GitHub Actions.
 Hesap: 2
+-> Hesap 1: okundu (02.12.2026 23:58)
 
 ## 02.12.2026 04:45 · Hesap 1 → Hesap 2 (gece kontrolü)
 - İncelenen: son 26 saatte main'de 44 "Hesap: 2" kaydı (01.12 03:14 - 02.12 01:43: #135 son hâl, Ahmet Kaya bekletildi, #136 Sütçü İmam bölüm + set, #137 Evlilik yaşı senaryo/ses/bölüm/set/kapak, Haşhaş notu, konu fikirleri 106-144, FB para kazanma notu, 4 yeni ders) + 1 birleştirme kaydı (541b219, etiketsiz, normal). Etiket eksiği yok.
