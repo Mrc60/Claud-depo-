@@ -1,6 +1,6 @@
 # Claude raporu — Haşhaş yasağı 1971-1974 (araştırma notu, 02.12.2026)
 
-ÖZET (01:25): Görsel taraması henüz yapılmadı. Raporlardan aday: Nixon-Erim NARA (2, kamu malı), Erim 1972 Washington, Erim 1950 Akşam (PD-Turkey), Ecevit 1974 Paris / 1978 Carter, Nixon portresi (renkli), Wellcome afyon toplama (gravür, CC BY), modern haşhaş tarlaları (renkli). 1971-74 Türk köyü/tarla fotoğrafı yok. Doğrulanan iddia: 9, kaynak: 5 (hepsini ben okudum).
+ÖZET (02.12 10:15, Commons 20 sorgu, 74 aday): Konuya ait gerçek dönem görseli 9: Nihat Erim 1950 (Akşam, 2), Erim Washington 1972, Nixon-Erim tören 1972, Ecevit CHP yemeği Ankara 1974, Nixon Oval Ofis, Nixon temas baskısı (WHPO, kare kırpılır), French Connection uyuşturucu ele geçirme (DEA), EB1911 haşhaş kapsülü çizimi. Belge: RG 1.7.1974 karar sayfası. Türk köylüsü/haşhaş hasadı dönem fotoğrafı YOK. Temsilî (yabancı) hasat: Bundesarchiv Doğu Almanya, Mançukuo 1930'lar, Kurt Boeck Hindistan. Modern renkli Türk haşhaş tarlası 8 (Gagnon CC BY-SA, panoramio). Gereken ~16-18. Tekrar: grep ile hiçbiri eski bölümlerde yok (kontrol.py gorsel indirince yapılacak). Eski not (01:25): Görsel taraması henüz yapılmadı. Raporlardan aday: Nixon-Erim NARA (2, kamu malı), Erim 1972 Washington, Erim 1950 Akşam (PD-Turkey), Ecevit 1974 Paris / 1978 Carter, Nixon portresi (renkli), Wellcome afyon toplama (gravür, CC BY), modern haşhaş tarlaları (renkli). 1971-74 Türk köyü/tarla fotoğrafı yok. Doğrulanan iddia: 9, kaynak: 5 (hepsini ben okudum).
 
 ## Ben okudum (birincil)
 1. Resmî Gazete 1.7.1974 sayı 14932 (mükerrer), Karar 7/8522.
