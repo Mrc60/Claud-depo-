@@ -24,3 +24,12 @@
 - Rodos tayini 15 Eylül (TDV) / 15 Ekim (Atatürk Ans.) 1884 → sadece yıl.
 - Sakız tayini: TDV "1877" yazım hatası; doğrusu 1887 (raporlar).
 - İstanbul'a dönüş 18/19/29 Haziran → "Haziran 1876".
+
+## EK DOĞRULAMA (02.12.2026, Lovable + TraeCode sonrası)
+- Asıl sebep Veliaht Murad teması: 2. kaynak bulundu, BEN OKUDUM: Atatürk Ansiklopedisi (Ülgen 2021): "Bu sürgünün asıl sebebi Namık Kemal ve arkadaşlarının Veliaht Murad Efendi ile yakın temasta bulunmaları idi." → TDV + Atatürk Ans. = 2 kaynak, sese girebilir.
+- 38 ay ve 19 Haziran 1876 dönüş: Atatürk Ans. de aynı (TraeCode'un "Atatürk Ans. 18 Haziran" demesi YANLIŞ). → 2 kaynak.
+- Midilli: Atatürk Ans. "Beş ay hapis yattıktan sonra 10 Temmuz 1877'de tahliye ... Midilli'de ikâmete memur ... 19 Temmuz 1877'de hareket etti." → 2 kaynak (TDV + Atatürk Ans.).
+- İbret kapatılma günü: TDV 5 Nisan, Aydoğan 6 Nisan → ÇELİŞKİ, gün sese girmez ("birkaç gün içinde" denir).
+- Abdülaziz oyunu sarayda iki kez izledi: TraeCode'un iki kaynağı da Göçgün zincirine dayanıyor → hâlâ TEK KAYNAK, sese girmez.
+- "Allah muradımızı versin" nidası: sadece Çılgın 2005 (TraeCode aktarımı, ben okumadım) → girmez.
+- Görsel: Lovable 3 John Thomson 1878 Magosa (Wellcome L0056801, L0056837, L0056839, Public Domain Mark) teyit etti. TraeCode "SALT yok" dedi ama listesinde Namık Kemal-4.1 a.jpg (SALT) var → kullanılmaz.

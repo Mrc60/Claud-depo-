@@ -45,4 +45,6 @@ Benim kontrolüm: top kazasıyla ölüm (Eyicil 2020 s.~75 + Atatürk Ansikloped
 | Manus | 9 | BOA belgesiyle Bolayır nakli, en dikkatli neden ayrımı, 19 görsel; ama bir portre SALT kaynaklı (4.1 a) |
 | ChatGPT | 8.5 | TDV ayrıntıları doğru (fener, zindan odası, Veliaht Murad), John Thomson 1878 Magosa CC BY görselleri; sürgün/memuriyet ayrımı iyi |
 | Perplexity | 7.5 | Aydoğan makalesini buldu (Abdülaziz oyunu sarayda izledi); 4 görsel |
+| TraeCode (DeepSeek) | 7.5 | 5 kaynak sayfa numaralı, Atatürk Ans. Murad teması (doğrulandı), 31 görsel; hatalar: 'SALT yok' dedi ama 4.1 a SALT, Atatürk Ans. 18 Haziran dedi (doğrusu 19), K2/K3 etiketleri karışık |
+| Lovable | 7 | 5/6 Nisan İbret çelişkisini yakaladı, Thomson 1878 Magosa PD teyidi; rapor kısa |
 | Gemini | 3 | Bağlantı/kaynak yok, 0 görsel, hatalar (Hakkı Efendi, Trablusgarp) |
