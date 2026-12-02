@@ -65,6 +65,18 @@ Kalite ve doğrulama kurallarından ödün verme; sadece boşuna harcamayı kes.
 - İzleyici gurur duysun ve kendi hayatını videoda bulsun.
 - Her videoda "dede" çerçevesi kullanma. Atatürk görselini az kullan.
 
+## 3a. HESAP 2 HAFIZASINDAN DEPOYA AKTARILAN KURALLAR (02.12.2026; Hesap 1'in hafızası ayrı, bunlar sadece Hesap 2 hafızasındaydı)
+- GİRİŞ ÖNCE MAĞDURLA (TEK1, 30.11.2026, #133): ceza/sürgün hikâyesinde ilk cümle etkilenen insanların başına geleni söyler, arka plan ikinci paragrafta. ONAY: "Yüz elli kişi, tam on dört yıl vatanına giremedi. Kimi sürgünde yoksulluk içinde yaşadı, kimi ülkesini bir daha göremeden öldü." Açılışta kişinin adı geçer.
+- KAPANIŞ SORUSU AKIŞTAN (TEK1, 29.11.2026, #133): soru metnin anlattığı şeyin üstüne kurulur. RED: "Sizce bu yüz elli kişi affedilmeli miydi?" ONAY: "Sizce bu yüz elli kişi bu cezayı hak etti mi?" Mağdur varsa soru mağdurun yaşadığını sorar (ONAY, Ahmet Kaya: "yıllar sonra gelen özür ve ödül ... yaşadıklarını telafi edebilir mi?"); taraf tutan/ima eden soru yok.
+- AĞIR KONU KAPANIŞI: ölüm, idam, felaket konularında hafif merak sorusu yok; ciddi, ders çıkaran soru (#96: "Sizce bu olayların tarihten öğrettiği en önemli ders ne?").
+- TEMSİLİ GÖRSEL YOK (TEK1, 01.12.2026, #135): konuya ait gerçek görsel azsa boşluk başka ülke/olay/ilgisiz nesneyle doldurulmaz; senaryodan ÖNCE "konuya ait gerçek görsel sayısı / gereken sahne" yaz, yetmiyorsa TEK1'e sor. (TEK1 onay verirse JSON'a image.onay.temsili yazılır, #138.)
+- ATATÜRK'ÜN NÜFUS CÜZDANI görselleri kullanılmaz.
+- KONU ELEME (TEK1, 29.11.2026, "Rızayı eleme"): konu adayını tek aramada sağlam kaynak çıkmadı diye eleme; önce DergiPark/TDV/ansiklopedi ara, doğrulanan/doğrulanamayanı ayrı yaz, karar TEK1'in.
+- ŞİİR HİKÂYELERİ (TEK1, 29.11.2026): sadece telifi serbest şairler (ölüm + 70 yıl); şiir hikâye görseli ChatGPT talimatına piksel/boşluk ölçüsü yazılmaz.
+- TARİHÎ LİDER ADLARI (TEK1, 19.11.2026): tarihî lider isimleri erişimi kısıtlamıyor (Menderes ~150 bin); hassas konularda Atatürk adı yorumda sıkıntı çıkarabilir. Konu Türkiye dışından da olabilir.
+- KREDİ TASARRUFU (TEK1, 29.11.2026): video üretimini ön planda bekleme; arka plan komutu, cevabı bitir, bitince tek kontrol; görsel aramalarını tek çalışmada topla, panoları küçültüp az aç.
+- FİKİR SAYISI/İSTEK: TEK1 "kaydet" derse seçilen fikirler KONU_FIKIRLERI.md'ye; konu numarası seçilince verilir.
+
 ## 4. DOĞRULAMA PROTOKOLÜ (EN ÖNEMLİ)
 - Her önemli iddia en az 2 bağımsız, güvenilir kaynakla doğrulanacak: akademik, resmî veya birincil kaynak. Aynı iddianın kopyaları ayrı kaynak sayılmaz. Popüler web siteleri ve Wikipedia tek başına yetmez.
 - Okumadığın kaynağı kontrol edilmiş gibi gösterme. "Ben okudum" ve "Manus okudu" ayrımını yaz.

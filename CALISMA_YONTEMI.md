@@ -46,3 +46,10 @@ Bu dosya iki hesabın da AYNI sırayla çalışması içindir. Oturum başında 
 
 ## 6. Hata olunca
 - TEK1 söylemeden kendin söyle: hata / sebep / önlem → CLAUDE.md (+ hafıza) + MESAJLAR.md aynı anda.
+
+## 7. Yorum, hikâye, gece
+- Yorum işi: önce beceriler/yorum-cevapla/SKILL.md + INCE_AYARLAR E oku, raporun ilk satırı "Okundu: SKILL.md, INCE_AYARLAR E". Taslaktaki her bilgi 2 kaynakla (kaynak adları taslağın altına). Instagram'a 11.12.2026'ya kadar araçla gönderim yok.
+- Haftalık sıkı takipçi hikâyesi: CLAUDE.md 8c (cumartesi akşamı hazırlık).
+- Gece kontrolü: sadece MESAJLAR.md + DURUM.md, başka iş yok.
+- Bekleme: send_later (görsel 5 dk, video 10 dk), arada sorgu yok.
+- Hesap 2'nin hafızasındaki kurallar CLAUDE.md 3a'ya aktarıldı; hafıza hesaba özel, ortak kaynak depo.
