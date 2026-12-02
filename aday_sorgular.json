@@ -1,36 +1,25 @@
 {
- "bolum": "139",
- "min_w": 400,
- "sorgular": [],
+ "bolum": "140",
+ "min_w": 500,
+ "sorgular": [
+  "Zonguldak 1940",
+  "Zonguldak coal mine",
+  "Zonguldak kömür",
+  "Zonguldak madenci",
+  "Zonguldak miners",
+  "Ereğli kömür",
+  "Turkish coal miners",
+  "Kazım Karabekir",
+  "Kâzım Karabekir",
+  "Karabekir Pasha",
+  "İstiklal Harbimiz",
+  "Nazım Hikmet",
+  "Nâzım Hikmet",
+  "Nazim Hikmet",
+  "Nazım Hikmet Ran",
+  "Bursa Cezaevi",
+  "Nazım Hikmet Moskova"
+ ],
  "incele": [],
- "indir": [
-  {
-   "file": "File:Famagusta, Cyprus. Photograph by John Thomson, 1878. Wellcome L0056801.jpg",
-   "ad": "139_magosa_t1.jpg"
-  },
-  {
-   "file": "File:A distant view of Famagusta, Cyprus Wellcome L0056837.jpg",
-   "ad": "139_magosa_t2.jpg"
-  },
-  {
-   "file": "File:Ruins at Famagusta, Cyprus Wellcome L0056839.jpg",
-   "ad": "139_magosa_t3.jpg"
-  },
-  {
-   "file": "File:Famagosta harbour, Cyprus Wellcome L0056635.jpg",
-   "ad": "139_magosa_t4.jpg"
-  },
-  {
-   "file": "File:View over looking Famagusta, Cyprus. Wellcome L0018509.jpg",
-   "ad": "139_magosa_t5.jpg"
-  },
-  {
-   "file": "File:Famagusta Gate 1878.jpg",
-   "ad": "139_magosa_kapi.jpg"
-  },
-  {
-   "file": "File:Ruins of the Governor's Palace at Famagusta. (1878) - TIMEA.jpg",
-   "ad": "139_magosa_saray.jpg"
-  }
- ]
+ "indir": []
 }
