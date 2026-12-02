@@ -162,3 +162,15 @@ Hiçbir fikrin bilgisi doğrulanmadı; görsel taraması yapılmadı. Sıra TEK1
 | 142 | Talat Aydemir 1962-63 | YÜKSEK RİSK (GPT listesi 01.12) |
 | 143 | 1934 Trakya olayları | YÜKSEK RİSK (GPT listesi 01.12) |
 | 144 | Kadın çalışması tepkisi / İstanbul'da kaldırılan meslek / binlerce insan mahkemelik eden kanun | NETLEŞMELİ (hangi meslek, hangi kanun) (GPT listesi 01.12) |
+
+## TEK1'in seçtiği fikirler — "aşağılama ve haksızlık" çerçevesi (02.12.2026, Hesap 2)
+Bilgiler henüz doğrulanmadı. Sıra TEK1'in kararı. Görsel: Commons taraması 02.12 (sadece dosya adı/lisans, panoda açılmadı).
+| Fikir | Not | Görsel durumu |
+|---|---|---|
+| Zonguldak'ta zorla madencilik (maden mükellefiyeti, 1940-1947) | köylüler sırayla zorla madene; "savaş şartı mı, angarya mı" | Commons'ta eski foto neredeyse yok; DGPI/Europeana bakılacak |
+| Kâzım Karabekir'in "İstiklal Harbimiz" kitabının toplatılması | toplatılıp imha edildi, yıllar sonra yayımlandı; Atatürk adı geçer, yorum ve FB inceleme riski | ~4 eski (2 portre, kız öğrencilerle, kitap kapağı) |
+| Nâzım Hikmet'in vatandaşlıktan çıkarılması (1951) ve iadesi (2009) | siyasi çerçeve, orta risk; foto telifine bakılacak | ~4-5 eski (Berlin 1956, Bundesarchiv, çizim, pul); 2 CC0 şüpheli |
+| Kocanın izni olmadan çalışamayan kadınlar (Medeni Kanun, 1926-1990) | AYM 1990 iptal; kadın izleyici, FB riski düşük (Hesap 2 önerisi) | taranmadı |
+| Besleme kızlar | evlatlık adıyla ücretsiz hizmetçi; mağdur çocuk, dil dikkatli | taranmadı |
+| "Eti senin, kemiği benim" | öğretmene/ustaya dövme hakkı; çok güçlü tartışma (Hesap 2 önerisi) | taranmadı |
+| Solaklara zorla sağ el (okullar) | gündelik, aşağılama; akademik kaynak var mı bakılacak | taranmadı |
