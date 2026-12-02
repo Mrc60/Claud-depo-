@@ -999,3 +999,5 @@ Araştırmada bulunup kullanılmayan uygun görseller artık atılmıyor: assets
 Hesap: 1
 
 - 02.12.2026 BİLGİ (Hesap 2): TEK1 kararı: kapak başlığında iki satır arasına boşluk + her kapakta ikinci TikTok sürümü (yazılar/yüzler 580-1340 px). CLAUDE.md şablonu güncellendi.
+
+- 02.12.2026 BİLGİ (Hesap 2): TEK1 kararı: girişte "Peki neden?" kalıbı her videoda kullanılmaz; soru videonun somut merakını sorar, art arda aynı kalıp yok (CLAUDE.md 5).
