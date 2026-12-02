@@ -238,6 +238,12 @@ Cevabını bana kopyalanabilir formatta ver.
 - Seçim: kendi hikâyesini/büyüklerinden duyduğunu anlatan, saygılı, siyaset ve kavga içermeyen. Önce 3 yorumu göster, onaydan sonra kanal tarzında (eski kâğıt, siyah-beyaz) hikâye görseli hazırla; her yorumun altında hangi videoya yazıldığı küçük yazsın.
 - Duyuru metni: "Her gün iki videomuza yazılan en güzel 3 yorumu ertesi gün hikâyemizde paylaşıyoruz. Düşüncelerinizi yorumlarda yazın 👇"
 
+## 8c. HAFTANIN SIKI TAKİPÇİLERİ + KONU İSTEĞİ HİKÂYESİ (TEK1 kararı, 02.12.2026)
+- Her pazar tek hikâye (IG + FB): 1. kare "Haftanın sıkı takipçileri": haftanın en çok yorum yapan 5 saygılı kişisi (FB "Sıkı hayran" rozetlilerini TEK1 uygulamadan verir; IG yorumcularını Claude Zernio'dan SADECE OKUYARAK sayar). Eski kâğıt tarzı görsel; ses metnini TEK1 ElevenLabs'te seslendirir: "Bu hafta yorumlarıyla bize en çok eşlik eden takipçilerimiz: [isimler]. Hepinize çok teşekkür ederiz. Sizin adınızı da bir sonraki hafta okumak isteriz." 2. kare: soru etiketi "Hangi unutulmuş yasağı, olayı merak ediyorsunuz?"
+- Sadece herkese açık kullanıcı adı; profile girilmez. Kavga/siyaset yazan listeye girmez. Okunuşu zor adlar ses metnine okunduğu gibi, ekrana doğru yazılışıyla.
+- Hazırlık cumartesi akşamı (Claude: isimler + görsel + ses metni).
+- Video kapanışına ve sabit yoruma konu isteği EKLENMEZ (tek soru kuralı). İstenen konu yapılınca açıklamaya "Bu konuyu yorumlarda siz istediniz" notu. Yorumlardaki konu istekleri İSTEKLER.md'ye yazılır; konu önerirken önce oraya bakılır.
+
 ## 9. TEKNİK ALTYAPI
 - GitHub Actions. Tetiklemek için (gh varsa): gh api -X POST repos/Mrc60/Claud-depo-/actions/workflows/X.yml/dispatches -f ref=main
   - belge-indir.yml: belgeler.txt → 'belgeler' dalı. Çıktı rapor.txt ve .txt dosyaları. Ağ izni olmayan PDF'leri böyle indir.
