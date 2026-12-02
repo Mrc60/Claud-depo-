@@ -77,18 +77,18 @@
    [
     [
      54.7,
-     66.1
+     65.4
     ]
    ],
    [
     [
-     66.1,
-     73.0
+     65.4,
+     70.4
     ]
    ],
    [
     [
-     73.0,
+     70.4,
      78.2
     ]
    ],
@@ -113,6 +113,12 @@
    [
     [
      104.1,
+     110.3
+    ]
+   ],
+   [
+    [
+     110.3,
      117.55
     ]
    ]
@@ -391,7 +397,7 @@
    "caption": "Haziran 1971'de askerî muhtıranın ardından kurulan Nihat Erim",
    "key": [],
    "scene": "photo",
-   "gorunen": "Takım elbiseli Nihat Erim",
+   "gorunen": "Takım elbiseli Nihat Erim (gazete fotoğrafı)",
    "bolumler": [
     {
      "start": 39.3,
@@ -407,7 +413,7 @@
    "image": {
     "local": "assets/belgeler/138_erim1950.jpg",
     "fit": "doldur",
-    "hiz": 1.0,
+    "hiz": 0.5,
     "kirp": [
      0.251,
      0,
@@ -474,8 +480,8 @@
    }
   },
   {
-   "say": "Karşılığında Amerika köylülere tazminat ve yardım için 35 milyon dolar söz verdi. Ancak bu paranın yarıdan fazlası Türkiyeye hiç gönderilmedi. Üç yıl sonra",
-   "caption": "Karşılığında Amerika köylülere tazminat ve yardım için 35 milyon dolar söz verdi. Ancak bu paranın yarıdan fazlası Türkiye'ye hiç gönderilmedi. Üç yıl sonra",
+   "say": "Karşılığında Amerika köylülere tazminat ve yardım için 35 milyon dolar söz verdi. Ancak bu paranın yarıdan fazlası Türkiyeye hiç gönderilmedi.",
+   "caption": "Karşılığında Amerika köylülere tazminat ve yardım için 35 milyon dolar söz verdi. Ancak bu paranın yarıdan fazlası Türkiye'ye hiç gönderilmedi.",
    "key": [],
    "scene": "photo",
    "gorunen": "Tarlada haşhaş toplayan kadın",
@@ -502,13 +508,8 @@
     },
     {
      "start": 62.42,
-     "end": 65.42,
+     "end": 65.4,
      "n": 4
-    },
-    {
-     "start": 65.42,
-     "end": 66.1,
-     "n": 3
     }
    ],
    "image": {
@@ -530,25 +531,71 @@
    }
   },
   {
-   "say": "Bülent Ecevit hükümeti geldi. 1 Temmuz 1974te Amerikaya önceden haber vermeden yasağı",
-   "caption": "Bülent Ecevit hükümeti geldi. 1 Temmuz 1974'te Amerika'ya önceden haber vermeden yasağı",
+   "say": "Üç yıl sonra Bülent Ecevit hükümeti geldi. 1 Temmuz 1974te",
+   "caption": "Üç yıl sonra Bülent Ecevit hükümeti geldi. 1 Temmuz 1974'te",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Masada Bülent Ecevit (sağda, bıyıklı) ve partililer",
+   "bolumler": [
+    {
+     "start": 65.4,
+     "end": 66.52,
+     "n": 4
+    },
+    {
+     "start": 66.52,
+     "end": 68.46,
+     "n": 4
+    },
+    {
+     "start": 68.46,
+     "end": 70.4,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/138_ecevit_chp1974.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.312,
+     0,
+     1.0,
+     1
+    ],
+    "baslik": "Bülent Ecevit, CHP yemeği, Ankara (1974) · Juancho1222 (Commons, CC0)",
+    "kaynak": "Commons",
+    "lisans": "CC0",
+    "onay": {
+     "lisans": "TEK1 02.12 11:40 ('ecevit i de koyabilirsin'; yükleyenin CC0 beyanı şüpheli olduğu söylendi)"
+    }
+   }
+  },
+  {
+   "say": "Amerikaya önceden haber vermeden yasağı kaldırdı ve haşhaş ekimine yeniden izin verdi. Amerikanın tepkisi sert oldu.",
+   "caption": "Amerika'ya önceden haber vermeden yasağı kaldırdı ve haşhaş ekimine yeniden izin verdi. Amerika'nın tepkisi sert oldu.",
    "key": [],
    "scene": "photo",
    "gorunen": "Gazete sayfası: Kararnameler, 7/8522, B. ECEVİT imzası",
    "bolumler": [
     {
-     "start": 66.1,
-     "end": 68.24,
+     "start": 70.4,
+     "end": 72.42,
      "n": 4
     },
     {
-     "start": 68.24,
-     "end": 71.1,
+     "start": 72.42,
+     "end": 74.42,
      "n": 4
     },
     {
-     "start": 71.1,
-     "end": 73.0,
+     "start": 74.42,
+     "end": 76.52,
+     "n": 4
+    },
+    {
+     "start": 76.52,
+     "end": 78.2,
      "n": 4
     }
    ],
@@ -564,48 +611,9 @@
     ],
     "baslik": "Resmî Gazete, 1 Temmuz 1974, Karar 7/8522 (Başbakan B. Ecevit)",
     "kaynak": "Resmî Gazete 14932",
-    "lisans": "Kamu malı (Resmî Gazete)"
-   }
-  },
-  {
-   "say": "kaldırdı ve haşhaş ekimine yeniden izin verdi. Amerikanın tepkisi sert oldu.",
-   "caption": "kaldırdı ve haşhaş ekimine yeniden izin verdi. Amerika'nın tepkisi sert oldu.",
-   "key": [],
-   "scene": "photo",
-   "gorunen": "Beyaz çiçekli haşhaş tarlası",
-   "bolumler": [
-    {
-     "start": 73.0,
-     "end": 74.84,
-     "n": 4
-    },
-    {
-     "start": 74.84,
-     "end": 76.98,
-     "n": 4
-    },
-    {
-     "start": 76.98,
-     "end": 78.2,
-     "n": 3
-    }
-   ],
-   "image": {
-    "local": "assets/belgeler/138_tarla4.jpg",
-    "fit": "doldur",
-    "hiz": 1.0,
-    "kirp": [
-     0.297,
-     0,
-     0.703,
-     1
-    ],
-    "baslik": "Haşhaş tarlası, Türkiye (günümüz) · Bernard Gagnon, CC BY-SA 3.0",
-    "kaynak": "Commons",
-    "lisans": "CC BY-SA 3.0",
+    "lisans": "Kamu malı (Resmî Gazete)",
     "onay": {
-     "temsili": "TEK1 02.12 10:04 ('2 3': yabancı hasat ve günümüz tarla görselleri)",
-     "renkli": "TEK1 02.12 10:04 ('2 3': renkli günümüz tarla, siyah-beyaza çevrildi)"
+     "tekrar": "TEK1 02.12 11:40 ('Benzer olsun sorun yok': aynı kabine imza listesi #126 RG ile benzer)"
     }
    }
   },
@@ -747,8 +755,8 @@
    }
   },
   {
-   "say": "Peki sizce bu yasak Türkiyenin kendi kararı mıydı? Yoksa Amerikanın baskısı mı? Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
-   "caption": "Peki sizce bu yasak Türkiye'nin kendi kararı mıydı? Yoksa Amerika'nın baskısı mı? Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "say": "Peki sizce bu yasak Türkiyenin kendi kararı mıydı? Yoksa Amerikanın baskısı mı?",
+   "caption": "Peki sizce bu yasak Türkiye'nin kendi kararı mıydı? Yoksa Amerika'nın baskısı mı?",
    "key": [],
    "scene": "photo",
    "gorunen": "Haşhaş kapsülleri ve beyaz çiçek",
@@ -765,11 +773,38 @@
     },
     {
      "start": 107.78,
-     "end": 110.28,
+     "end": 110.3,
      "n": 4
-    },
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/138_tarla3.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.308,
+     0,
+     0.692,
+     1
+    ],
+    "baslik": "Haşhaş tarlası, Türkiye (günümüz) · Bernard Gagnon, CC BY-SA 3.0",
+    "kaynak": "Commons",
+    "lisans": "CC BY-SA 3.0",
+    "onay": {
+     "temsili": "TEK1 02.12 10:04 ('2 3': yabancı hasat ve günümüz tarla görselleri)",
+     "renkli": "TEK1 02.12 10:04 ('2 3': renkli günümüz tarla, siyah-beyaza çevrildi)"
+    }
+   }
+  },
+  {
+   "say": "Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "caption": "Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Beyaz çiçekli haşhaş tarlası",
+   "bolumler": [
     {
-     "start": 110.28,
+     "start": 110.3,
      "end": 113.12,
      "n": 4
     },
@@ -785,13 +820,13 @@
     }
    ],
    "image": {
-    "local": "assets/belgeler/138_tarla3.jpg",
+    "local": "assets/belgeler/138_tarla4.jpg",
     "fit": "doldur",
     "hiz": 1.0,
     "kirp": [
-     0.308,
+     0.297,
      0,
-     0.692,
+     0.703,
      1
     ],
     "baslik": "Haşhaş tarlası, Türkiye (günümüz) · Bernard Gagnon, CC BY-SA 3.0",
