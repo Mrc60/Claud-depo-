@@ -116,7 +116,7 @@
 - KARAR (TEK1 27.11 18:48): #126 düğün fotoğrafı (Fevzi Çakmak'ın kızının düğünü) olduğu gibi kalıyor: "Sorun olmaz". #125 fiyat ifadesi ve #123 görsel kararı bekliyor.
 - KARAR (TEK1 27.11 23:58): #127 sabit yorumu soru değil: "Lütfen düşüncelerinizi hakaret içermeden yazınız." (videodaki kapanış sorusu tartışma çıkarır diye). Ses değişmedi.
 - #136 kapak: başlık SÜTÇÜ İMAM (tek satır); kapak renk: top namlusu bronzu #B07A3B / barut dumanı kurşun grisi #3E4347; ton: soğuk duman grisi (01.12 Hesap 2)
-- #139 kapak (öneri, başlık bekleniyor): renk önerisi zindan kandili turuncusu #D9822B / Magosa denizi yeşil-mavisi #2E7D7A; ton: soğuk taş grisi (02.12 Hesap 2)
+- #139 kapak: başlık NAMIK KEMAL / SÜRGÜN; kapak renk: zindan kandili turuncusu #D9822B / Magosa denizi yeşil-mavisi #2E7D7A; ton: soğuk taş grisi (02.12 Hesap 2)
 - #137 kapak: başlık KÜÇÜK YAŞTA / EVLİLİK; kapak renk: gelin kuşağı gül pembesi #C76B8A / nüfus cüzdanı yeşili #4F7A5A; ton: soğuk yeşil-gri kâğıt (02.12 Hesap 2)
 - #134 kapak: başlık TÜRKÇE KONUŞ / CEZA YEME; kapak renk: ceza makbuzu mühür kırmızısı #B03A2E / eski mürekkep kahvesi #4B3621; ton: soğuk kâğıt grisi (01.12 Hesap 2)
 - #133 kapak: başlık 14 YIL / SÜRGÜN; kapak renk: Osmanlı pasaportu turuncusu #C9752E / sürgün denizi çelik mavisi #4A6B82; ton: soğuk çelik mavisi-gri (30.11 Hesap 2)
