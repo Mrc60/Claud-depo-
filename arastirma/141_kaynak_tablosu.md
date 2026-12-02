@@ -19,6 +19,10 @@ AA = Tayhani, "Kayseri Uçak Fabrikası", Atatürk Ansiklopedisi (2021) — ben 
 | 1930'larda devlet elinde yeniden açıldı | YAL; AA | YAL "1931 yılında MSB Hava Müsteşarlığına bağlı olarak yeniden"; AA "1933 yılında tamamen Milli Savunma Bakanlığı'na devredilmesi üzerine yeniden bir açılış" (yıl çelişkili, "1930'larda" dendi) |
 | Başka ülkelerin lisansıyla yüzden fazla uçak | YAL; AA | YAL "yaklaşık 200 adet uçağın üretimi"; AA "5 ayrı tipte ... 134 adet uçak"; ikisi de Curtiss/Gotha/PZL lisansı |
 | Sonra üretim bırakıldı, bugün bakım merkezi | YAL; AA | YAL "üretimden vazgeçilmiştir ... bakım ve revizyon ... Kayseri Hava İkmal Bakım Merkezi Komutanlığı olarak faaliyetini sürdürmektedir"; AA "1950 ... Hava İkmal Merkezi ... Hava İkmal ve Bakım Merkezi" |
+| Sözleşmeye göre devletin bütün uçak siparişleri bu fabrikaya | DEN; TÜRK | DEN sözleşme özeti "Hükümetin bütün uçak siparişlerinde bu firma tekel oluşturacaktı"; Fahri Türk, Belleten 79/285 (2015) "Söz konusu bu uçak fabrikası Türk hükümetinin verdiği bütün siparişleri alacaktı" (ben okudum) |
+| Hazırdı, iş bekliyordu; Hava Müsteşarlığı iş vermedi | AA; DEN | AA "inşa tesislerini kurmuş ve gerekli hazırlıklarını yapmış olan Tomtaş, Hava Müsteşarlığı'ndan iş beklemesine rağmen, şirkete iş de verilmiyordu"; DEN "uçak siparişleri verilmemiştir" |
+| Çoğunlukla bakım yapıldı | AA; YAL | AA "bakım, onarım ve revizyon işlemlerine başlandığı ... birkaç adet A-20 üzerinde montaj"; YAL "1927 ... bakım ve onarım–revizyon kabiliyeti başlamıştır" |
+| Amerika'dan hazır uçaklar gelince üretimden vazgeçildi | YAL; AA | YAL "kiralama kapsamında Amerikan uçaklarının bol miktarda ülkeye girişi ile üretimden vazgeçilmiştir"; AA "Marshal Planı'nda uçak yardımının da yer almış olması, yerli uçak sanayii faaliyetlerini baltalayan önemli bir faktördür" (dönem farkı yüzünden sese yıl girmedi) |
 | Kapanış sorusu | anlatım | |
 
 Sese girmeyen: sermaye rakamı, kapanış günü, A-20 sayısı, Vecihi'nin "hazineye altın yağacaktı" sözü (tek kaynak YAL), rakip firma kampanyası ve rüşvet söylentisi (tek kaynak DEN).
