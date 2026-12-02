@@ -26,3 +26,12 @@ AA = Tayhani, "Kayseri Uçak Fabrikası", Atatürk Ansiklopedisi (2021) — ben 
 | Kapanış sorusu | anlatım | |
 
 Sese girmeyen: sermaye rakamı, kapanış günü, A-20 sayısı, Vecihi'nin "hazineye altın yağacaktı" sözü (tek kaynak YAL), rakip firma kampanyası ve rüşvet söylentisi (tek kaynak DEN).
+
+## YAL okundu (03.12.2026 00:10, Hesap 1; tam metin: DergiPark article-file/993470, s. 561-588)
+- "1931 yılında Kayseri Tayyare Fabrikası adı ile yeniden açılmıştır" + "1931 yılında MSB Hava Müsteşarlığına bağlı olarak yeniden" → "1930larda devletin elinde yeniden açıldı" DESTEKLİ.
+- "1939 yılına kadar yaklaşık 200 civarında uçak üretilmiştir"; üretilenler listesi Hawk-II, Fledgling, Gotha 145, PZL-24 (yabancı tipler) → "başka ülkelerin lisansıyla yüzden fazla uçak" DESTEKLİ (AA 134 ile birlikte).
+- "kiralama kapsamında Amerikan uçaklarının bol miktarda ülkeye girişi ile üretimden vazgeçilmiştir" → DESTEKLİ.
+- "günümüzde Kayseri Hava İkmal Bakım Merkezi Komutanlığı olarak ... bakım, onarım" → "bugün bakımı yapılıyor" DESTEKLİ.
+- "1927 yılında ... A–20, F–13 ve G–23 uçaklarının bakım ve onarım–revizyon kabiliyeti başlamıştır"; "TOMTAŞ'da da başlama noktası bakım, onarım-revizyon" → "çoğunlukla bakım yapıldı" DESTEKLİ.
+- "ilk": başlık "Uçak Fabrikası Kurma Mücadelesinde İlk Girişim"; metin "Kayseri'de ilk Türk Harp Tayyaresi üretimi" → DEN ile birlikte "ilk uçak fabrikası" DESTEKLİ.
+Hesap: 1
