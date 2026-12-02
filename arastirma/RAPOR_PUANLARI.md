@@ -37,3 +37,4 @@ Benim kontrolüm: top kazasıyla ölüm (Eyicil 2020 s.~75 + Atatürk Ansikloped
 | Perplexity | 8.5 | 7/2654 (29.6.1971), 7/8522, RG 14932 doğru; FRUS alıntıları doğru; 89.283/64.000 aile çelişkisini işaretledi; 1 görsel |
 | ChatGPT | 7.5 | FRUS ve TBMM kaynakları, Nixon-Erim NARA görselleri; "%5-6" payı doğrulanmadı |
 | Genspark | 7 | Gülen 2019 iyi kullanılmış; karar no bulamadı; 0 görsel |
+| Manus | 8 | En dikkatli oran ayrımı (%60, %80-90, %5-6 farklı paydalar), CIA 1971 ve Windle 2014 kaynakları, GAO doğru; karar tarihini 26 Haziran sandı (RG 1974: 29.6.1971); 6 görsel, ikisi dönem içi
