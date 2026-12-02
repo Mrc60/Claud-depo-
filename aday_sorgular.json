@@ -1,26 +1,80 @@
 {
  "bolum": "141",
- "min_w": 500,
- "sorgular": [
-  "Kayseri Tayyare Fabrikası",
-  "Kayseri uçak fabrikası",
-  "TOMTAŞ",
-  "Tayyare ve Motor Türk Anonim Şirketi",
-  "Junkers Kayseri",
-  "Junkers A20",
-  "Junkers F 13",
-  "Gotha Go 145 Kayseri",
-  "Curtiss Hawk Turkey",
-  "Türk Hava Kuvvetleri 1930",
-  "Turkish Air Force 1930s",
-  "Turkish aviation 1920s",
-  "Türk Tayyare Cemiyeti",
-  "Kayseri 1930",
-  "Kayseri Hava İkmal",
-  "Vecihi Hürkuş",
-  "Gaziemir tayyare",
-  "Eskişehir tayyare mektebi"
- ],
+ "min_w": 300,
+ "sorgular": [],
  "incele": [],
- "indir": []
+ "indir": [
+  {
+   "file": "File:TOMTAS.jpg",
+   "ad": "141_tomtas_a.jpg"
+  },
+  {
+   "file": "File:Kayseri Aircraft Factory 2126.jpg",
+   "ad": "141_kayseri_fab.jpg"
+  },
+  {
+   "file": "File:Tomtas.jpg",
+   "ad": "141_tomtas_b.jpg"
+  },
+  {
+   "file": "File:Turkish Junkers A20 Aircraft (1925).jpg",
+   "ad": "141_junkers_a20.jpg"
+  },
+  {
+   "file": "File:TOMTAŞ (Tomtasch) - Turkish Junkers F13 (1925).jpg",
+   "ad": "141_junkers_f13.jpg"
+  },
+  {
+   "file": "File:Turkish A20.jpg",
+   "ad": "141_a20b.jpg"
+  },
+  {
+   "file": "File:Flying Festival.jpg",
+   "ad": "141_senlik.jpg"
+  },
+  {
+   "file": "File:Turkish delegation for research to Europe.jpg",
+   "ad": "141_heyet.jpg"
+  },
+  {
+   "file": "File:Giresun aircraft.jpg",
+   "ad": "141_giresun.jpg"
+  },
+  {
+   "file": "File:Istanbul Beyoglu aircraft.jpg",
+   "ad": "141_beyoglu.jpg"
+  },
+  {
+   "file": "File:Istanul Eminonu aircraft.jpg",
+   "ad": "141_eminonu.jpg"
+  },
+  {
+   "file": "File:Yesil Bursa aircraft.jpg",
+   "ad": "141_yesilbursa.jpg"
+  },
+  {
+   "file": "File:Izmir Maintenance Workshops.jpg",
+   "ad": "141_izmir_atolye.jpg"
+  },
+  {
+   "file": "File:1925 Air Routes in Western Anatolia.jpg",
+   "ad": "141_hava_yollari1925.jpg"
+  },
+  {
+   "file": "File:Kayseri Branch (14738709770).jpg",
+   "ad": "141_kayseri_sube.jpg"
+  },
+  {
+   "file": "File:Atatürk'ün Kayseri Erkek Lisesi'ni ziyareti, 19 Kasım 1930.png",
+   "ad": "141_kayseri_lise1930.png"
+  },
+  {
+   "file": "File:Bundesarchiv Bild 102-12108, Flugpost-Austausch in der Luft.jpg",
+   "ad": "141_a20_bundesarchiv.jpg"
+  },
+  {
+   "file": "File:Junkers F 13 (SA-kuva 92838).jpg",
+   "ad": "141_f13_sa.jpg"
+  }
+ ]
 }
