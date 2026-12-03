@@ -212,12 +212,12 @@
     "fit": "doldur",
     "hiz": 0.5,
     "kirp": [
-     0.0,
-     0.0,
-     1.0,
-     1.0
+     0,
+     0,
+     1,
+     1
     ],
-    "odak_y": 0.3,
+    "odak_y": 0.08,
     "baslik": "Milliyet gazetesi, 12 Mayıs 1932, s. 1 · kamu malı",
     "kaynak": "İÜ Nadir Eserler Kütüphanesi, Cumhuriyet arşivi",
     "lisans": "Kamu malı"
@@ -266,12 +266,12 @@
     "fit": "doldur",
     "hiz": 0.5,
     "kirp": [
-     0.0,
-     0.0,
-     1.0,
-     1.0
+     0,
+     0,
+     1,
+     1
     ],
-    "odak_y": 0.2,
+    "odak_y": 0.08,
     "baslik": "Milliyet gazetesi, 24 Temmuz 1933, s. 1 · kamu malı",
     "kaynak": "İÜ Nadir Eserler Kütüphanesi, Cumhuriyet arşivi",
     "lisans": "Kamu malı"
@@ -344,12 +344,12 @@
     "fit": "doldur",
     "hiz": 0.5,
     "kirp": [
-     0.0,
-     0.0,
-     1.0,
-     1.0
+     0,
+     0,
+     1,
+     1
     ],
-    "odak_y": 0.2,
+    "odak_y": 0.08,
     "baslik": "Cumhuriyet gazetesi, 1 Ağustos 1933, s. 1 · kamu malı",
     "kaynak": "İÜ Nadir Eserler Kütüphanesi, Cumhuriyet arşivi",
     "lisans": "Kamu malı"
@@ -471,10 +471,10 @@
     "fit": "doldur",
     "hiz": 0.3,
     "kirp": [
-     0.053,
-     0.0,
-     0.947,
-     1.0
+     0,
+     0,
+     1,
+     1
     ],
     "odak_y": 0.02,
     "baslik": "Philipp Schwartz, Almanya'dan kaçan bilim insanlarını Türkiye'ye getiren patolog · kamu malı",
@@ -570,5 +570,6 @@
     "lisans": "Kamu malı"
    }
   }
- ]
+ ],
+ "surum": "v5"
 }
