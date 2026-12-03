@@ -1,18 +1,36 @@
 {
  "bolum": "142",
- "min_w": 500,
- "sorgular": [
-  "Abdul Hamid II portrait",
-  "Abdülhamid II gravür",
-  "Sultan Abdul Hamid II engraving",
-  "Abdul Hamid II Illustrated London News",
-  "Abdul Hamid II accession 1876",
-  "Abdul Hamid II photograph Abdullah Frères",
-  "Abdul Hamid II Sebah Joaillier",
-  "Sultan Abdülhamid Han",
-  "Abdul Hamid II Gartenlaube",
-  "Abdul Hamid II L'Illustration"
- ],
+ "min_w": 300,
+ "sorgular": [],
  "incele": [],
- "indir": []
+ "indir": [
+  {
+   "file": "File:Sultan Abdul Hamid II of the Ottoman Empire.jpg",
+   "ad": "142c_ayakta_portre.jpg"
+  },
+  {
+   "file": "File:SPRY(1895) p344 - ABDUL HAMID II. (1876- ).jpg",
+   "ad": "142c_spry_1895.jpg"
+  },
+  {
+   "file": "File:Sultan Abdul Hamid (II).jpg",
+   "ad": "142c_gravur_portre.jpg"
+  },
+  {
+   "file": "File:Vive S. M. I. le Sultan! Abdoul Hamid Han II. Vive la Constitution! 11-24 Juillet 1908 - DPLA - 25f4bec144efff0cb748afd848358fda (page 1).jpg",
+   "ad": "142c_kartpostal_1908.jpg"
+  },
+  {
+   "file": "File:Die Gartenlaube (1884) b 353.jpg",
+   "ad": "142c_gartenlaube_1884.jpg"
+  },
+  {
+   "file": "File:Sultan Abdul Hamid II in 1899.jpg",
+   "ad": "142c_portre_1899.jpg"
+  },
+  {
+   "file": "File:Executed by Sami Efendi - Tuğra (imperial monogram) of Sultan Abdülhamid II (r. 1876-1909) - Google Art Project.jpg",
+   "ad": "142c_tugra.jpg"
+  }
+ ]
 }
