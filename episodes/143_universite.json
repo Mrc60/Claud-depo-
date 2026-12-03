@@ -1,0 +1,574 @@
+{
+ "series": "Sıradan Değil",
+ "voice": "ana",
+ "takip_cagrisi": false,
+ "episode": 143,
+ "slug": "universite",
+ "title": "Bir gecede kapanan üniversite",
+ "youtube_title": "",
+ "youtube_description": "",
+ "sources": 9,
+ "acilis": "151 hocadan 92'si\nbir gecede dışarıda",
+ "dis_ses": {
+  "file": "assets/ses/143_universite.mp3",
+  "kesimler": [
+   [
+    [
+     0.0,
+     7.7
+    ]
+   ],
+   [
+    [
+     7.7,
+     16.1
+    ]
+   ],
+   [
+    [
+     16.1,
+     26.3
+    ]
+   ],
+   [
+    [
+     26.3,
+     39.0
+    ]
+   ],
+   [
+    [
+     39.0,
+     43.6
+    ]
+   ],
+   [
+    [
+     43.6,
+     48.9
+    ]
+   ],
+   [
+    [
+     48.9,
+     53.4
+    ]
+   ],
+   [
+    [
+     53.4,
+     58.0
+    ]
+   ],
+   [
+    [
+     58.0,
+     67.5
+    ]
+   ],
+   [
+    [
+     67.5,
+     75.6
+    ]
+   ],
+   [
+    [
+     75.6,
+     82.36
+    ]
+   ]
+  ]
+ },
+ "segments": [
+  {
+   "say": "Bir üniversite düşünün, 151 hocası var. Ama bir karar çıkıyor ve 92si bir anda kürsüsünü kaybediyor.",
+   "caption": "Bir üniversite düşünün, 151 hocası var. Ama bir karar çıkıyor ve 92'si bir anda kürsüsünü kaybediyor.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Darülfünun Edebiyat Şubesi hocaları ve mezunları toplu fotoğrafta",
+   "bolumler": [
+    {
+     "start": 0.0,
+     "end": 2.22,
+     "n": 4
+    },
+    {
+     "start": 2.22,
+     "end": 3.66,
+     "n": 4
+    },
+    {
+     "start": 3.66,
+     "end": 5.54,
+     "n": 4
+    },
+    {
+     "start": 5.54,
+     "end": 7.7,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/143_darulfunun_heyet_1912.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.319,
+     0.0,
+     0.681,
+     1.0
+    ],
+    "odak_y": 0.4,
+    "baslik": "Darülfünun Edebiyat Şubesi heyeti ve mezunları, 1912 · Resne Fotoğrafhanesi, kamu malı",
+    "kaynak": "Wikimedia Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Peki koca bir üniversite nasıl olur da bir gecede tarihe karışır? Üniversitenin adı Darülfünun, yani bilimler evi.",
+   "caption": "Peki koca bir üniversite nasıl olur da bir gecede tarihe karışır? Üniversitenin adı Darülfünun, yani bilimler evi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Darülfünun hocası Babanzade Ahmed Naim, fesli, sakallı",
+   "bolumler": [
+    {
+     "start": 7.7,
+     "end": 9.28,
+     "n": 4
+    },
+    {
+     "start": 9.28,
+     "end": 10.32,
+     "n": 4
+    },
+    {
+     "start": 10.32,
+     "end": 12.92,
+     "n": 4
+    },
+    {
+     "start": 12.92,
+     "end": 14.46,
+     "n": 3
+    },
+    {
+     "start": 14.46,
+     "end": 16.1,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/143_babanzade_1912.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.102,
+     0.0,
+     0.898,
+     1.0
+    ],
+    "odak_y": 0.3,
+    "baslik": "Darülfünun hocası Babanzade Ahmed Naim, 1912 · kamu malı",
+    "kaynak": "Wikimedia Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "1932de İsviçreli profesör Albert Malş, Türkiye hükümetinin daveti üzerine bu kurumu inceliyor ve ezberci sınavlarla eksiklikleri sıralayıp çözüm öneriyor.",
+   "caption": "1932'de İsviçreli profesör Albert Malche, Türkiye hükümetinin daveti üzerine bu kurumu inceliyor ve ezberci sınavlarla eksiklikleri sıralayıp çözüm öneriyor.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Hükümet üyeleri ve bilim insanları uzun bir masa çevresinde toplantıda",
+   "bolumler": [
+    {
+     "start": 16.1,
+     "end": 18.54,
+     "n": 4
+    },
+    {
+     "start": 18.54,
+     "end": 20.54,
+     "n": 4
+    },
+    {
+     "start": 20.54,
+     "end": 22.06,
+     "n": 4
+    },
+    {
+     "start": 22.06,
+     "end": 24.42,
+     "n": 4
+    },
+    {
+     "start": 24.42,
+     "end": 26.3,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/143_tdk_1933.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.324,
+     0.0,
+     0.676,
+     1.0
+    ],
+    "odak_y": 0.45,
+    "baslik": "Hükümet üyeleri ve bilim insanları toplantıda, Dolmabahçe, 1933 · kamu malı",
+    "kaynak": "Wikimedia Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Ancak hükümet düzeltmeyi değil, kapatmayı seçiyor. 1933te çıkarılan kanunla Darülfünun 31 Temmuzda kadrosuyla birlikte kapatılıyor. Ertesi gün yerine İstanbul Üniversitesi kuruluyor.",
+   "caption": "Ancak hükümet düzeltmeyi değil, kapatmayı seçiyor. 1933'te çıkarılan kanunla Darülfünun 31 Temmuz'da kadrosuyla birlikte kapatılıyor. Ertesi gün yerine İstanbul Üniversitesi kuruluyor.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Atatürk İstanbul Üniversitesi'nde öğrenciler ve hocalar arasında",
+   "bolumler": [
+    {
+     "start": 26.3,
+     "end": 28.28,
+     "n": 4
+    },
+    {
+     "start": 28.28,
+     "end": 31.36,
+     "n": 4
+    },
+    {
+     "start": 31.36,
+     "end": 34.06,
+     "n": 4
+    },
+    {
+     "start": 34.06,
+     "end": 36.74,
+     "n": 4
+    },
+    {
+     "start": 36.74,
+     "end": 37.84,
+     "n": 3
+    },
+    {
+     "start": 37.84,
+     "end": 39.0,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/143_ataturk_iu_1933.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.536,
+     0.0,
+     0.904,
+     1.0
+    ],
+    "odak_y": 0.4,
+    "baslik": "Atatürk İstanbul Üniversitesi'nde, 1933 · kamu malı",
+    "kaynak": "Wikimedia Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Yeni kadroyu ise bizzat Eğitim Bakanı Reşit Galip belirliyor.",
+   "caption": "Yeni kadroyu ise bizzat Eğitim Bakanı Reşit Galip belirliyor.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Reşit Galip masanın başında, yeni üniversitenin emini ve dekanlarıyla",
+   "bolumler": [
+    {
+     "start": 39.0,
+     "end": 40.92,
+     "n": 4
+    },
+    {
+     "start": 40.92,
+     "end": 42.02,
+     "n": 3
+    },
+    {
+     "start": 42.02,
+     "end": 43.6,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/143_resitgalip_toplanti_1933.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.457,
+     0.13,
+     0.673,
+     0.75
+    ],
+    "odak_y": 0.45,
+    "baslik": "Maarif Vekili Reşit Galip yeni üniversitenin emini ve dekanlarıyla · Cumhuriyet, 1 Ağustos 1933, kamu malı",
+    "kaynak": "İÜ Nadir Eserler Kütüphanesi, Cumhuriyet arşivi",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Cumhuriyet gazetesine göre 151 hocadan yalnızca 59u yeni kadroda yer buluyor.",
+   "caption": "Cumhuriyet gazetesine göre 151 hocadan yalnızca 59'u yeni kadroda yer buluyor.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Cumhuriyet gazetesi manşeti: Mülga Darülfünunun 151 hocasından yalnız 59'u Üniversiteye alındı",
+   "bolumler": [
+    {
+     "start": 43.6,
+     "end": 45.8,
+     "n": 4
+    },
+    {
+     "start": 45.8,
+     "end": 47.92,
+     "n": 4
+    },
+    {
+     "start": 47.92,
+     "end": 48.9,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/143_cumhuriyet_manset.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0.0,
+     0.0,
+     1.0,
+     1.0
+    ],
+    "odak_y": 0.2,
+    "baslik": "Cumhuriyet gazetesi, 1 Ağustos 1933, s. 1 · kamu malı",
+    "kaynak": "İÜ Nadir Eserler Kütüphanesi, Cumhuriyet arşivi",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Dışarıda kalanlar arasında tarihçi Ahmed Refik de var. Düşünür",
+   "caption": "Dışarıda kalanlar arasında tarihçi Ahmed Refik de var. Düşünür",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Tarihçi Ahmed Refik Altınay'ın portresi, gözlüklü",
+   "bolumler": [
+    {
+     "start": 48.9,
+     "end": 51.42,
+     "n": 4
+    },
+    {
+     "start": 51.42,
+     "end": 52.32,
+     "n": 3
+    },
+    {
+     "start": 52.32,
+     "end": 53.4,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/143_ahmedrefik.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.192,
+     0.0,
+     0.808,
+     1.0
+    ],
+    "odak_y": 0.3,
+    "baslik": "Tarihçi Ahmed Refik Altınay · kamu malı",
+    "kaynak": "Wikimedia Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Ahmet Ağaoğlu ise muhalefet yaptığı gerekçesiyle görevini bırakmak zorunda kalıyor.",
+   "caption": "Ahmet Ağaoğlu ise muhalefet yaptığı gerekçesiyle görevini bırakmak zorunda kalıyor.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Ahmet Ağaoğlu'nun yuvarlak gözlüklü portresi",
+   "bolumler": [
+    {
+     "start": 53.4,
+     "end": 55.26,
+     "n": 4
+    },
+    {
+     "start": 55.26,
+     "end": 57.22,
+     "n": 4
+    },
+    {
+     "start": 57.22,
+     "end": 58.0,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/143_agaoglu.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.131,
+     0.0,
+     0.869,
+     1.0
+    ],
+    "odak_y": 0.25,
+    "baslik": "Ahmet Ağaoğlu · kamu malı",
+    "kaynak": "Wikimedia Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Aynı dönemde ise Nazi Almanyasından kaçan bilim insanları Philipp Schwartz aracılığıyla İstanbula gelip yeni üniversitede ders vermeye başlıyor.",
+   "caption": "Aynı dönemde ise Nazi Almanyası'ndan kaçan bilim insanları Philipp Schwartz aracılığıyla İstanbul'a gelip yeni üniversitede ders vermeye başlıyor.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Patolog Philipp Schwartz'ın gülümseyen portresi",
+   "bolumler": [
+    {
+     "start": 58.0,
+     "end": 59.98,
+     "n": 4
+    },
+    {
+     "start": 59.98,
+     "end": 62.1,
+     "n": 4
+    },
+    {
+     "start": 62.1,
+     "end": 64.2,
+     "n": 4
+    },
+    {
+     "start": 64.2,
+     "end": 65.92,
+     "n": 4
+    },
+    {
+     "start": 65.92,
+     "end": 67.5,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/143_schwartz_1960.png",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.053,
+     0.0,
+     0.947,
+     1.0
+    ],
+    "odak_y": 0.3,
+    "baslik": "Philipp Schwartz, Almanya'dan kaçan bilim insanlarını Türkiye'ye getiren patolog · kamu malı",
+    "kaynak": "Wikimedia Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Sizce bu 92 akademisyen gerçekten görevden alınmayı hak etmiş miydi, yoksa bu karar bir bilim reformunun ötesine mi geçmişti?",
+   "caption": "Sizce bu 92 akademisyen gerçekten görevden alınmayı hak etmiş miydi, yoksa bu karar bir bilim reformunun ötesine mi geçmişti?",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Ahmet Ağaoğlu fesli ve bıyıklı, genç yaşta portre",
+   "bolumler": [
+    {
+     "start": 67.5,
+     "end": 69.28,
+     "n": 4
+    },
+    {
+     "start": 69.28,
+     "end": 71.0,
+     "n": 4
+    },
+    {
+     "start": 71.0,
+     "end": 72.46,
+     "n": 4
+    },
+    {
+     "start": 72.46,
+     "end": 73.88,
+     "n": 4
+    },
+    {
+     "start": 73.88,
+     "end": 75.6,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/143_agaoglu2.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.066,
+     0.0,
+     0.934,
+     1.0
+    ],
+    "odak_y": 0.3,
+    "baslik": "Ahmet Ağaoğlu · kamu malı",
+    "kaynak": "Wikimedia Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "caption": "Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Matematikçi Richard von Mises'in portresi",
+   "bolumler": [
+    {
+     "start": 75.6,
+     "end": 78.22,
+     "n": 4
+    },
+    {
+     "start": 78.22,
+     "end": 80.5,
+     "n": 4
+    },
+    {
+     "start": 80.5,
+     "end": 82.36,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/143_mises_a.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.057,
+     0.0,
+     0.943,
+     1.0
+    ],
+    "odak_y": 0.3,
+    "baslik": "Richard von Mises, 1933-39 arası İstanbul Üniversitesi'nde · kamu malı",
+    "kaynak": "Wikimedia Commons",
+    "lisans": "Kamu malı"
+   }
+  }
+ ]
+}
