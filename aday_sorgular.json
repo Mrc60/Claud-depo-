@@ -1,18 +1,20 @@
 {
  "bolum": "144",
- "min_w": 500,
- "sorgular": [
-  "Ismet Inonu",
-  "İsmet Paşa",
-  "Ismet Pasha Lausanne",
-  "İsmet İnönü 1926",
-  "Kâzım Karabekir 1920"
- ],
+ "min_w": 400,
+ "sorgular": [],
  "incele": [],
  "indir": [
   {
-   "file": "File:I.-Türkiye-Büyük-Millet-Meclisi-Ankara-1920.jpg",
-   "ad": "144_tbmm_1920.jpg"
+   "file": "File:Prayers in the front of BMM large.jpg",
+   "ad": "144_bmm_dua.jpg"
+  },
+  {
+   "file": "File:İstiklal Harbimiz.png",
+   "ad": "144_karabekir_istiklal.png"
+  },
+  {
+   "file": "File:Anadolu hediyesi - Mücahede-i Milliye zamanına ait albüm (page 8 cropp).jpg",
+   "ad": "144_karabekir_album.jpg"
   }
  ]
 }
