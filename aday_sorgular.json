@@ -1,84 +1,18 @@
 {
  "bolum": "144",
- "min_w": 400,
- "sorgular": [],
+ "min_w": 500,
+ "sorgular": [
+  "Ismet Inonu",
+  "İsmet Paşa",
+  "Ismet Pasha Lausanne",
+  "İsmet İnönü 1926",
+  "Kâzım Karabekir 1920"
+ ],
  "incele": [],
  "indir": [
   {
-   "file": "File:Progressive Republican Party.jpg",
-   "ad": "144_tcf_grup.jpg"
-  },
-  {
-   "file": "File:Terakkiperver Cumhuriyet Fırkası.jpg",
-   "ad": "144_tcf_gazete.jpg"
-  },
-  {
-   "file": "File:Kazım Karabekir.jpg",
-   "ad": "144_karabekir.jpg"
-  },
-  {
-   "file": "File:Ali Fuat Bey 1915.jpg",
-   "ad": "144_alifuat_cadir.jpg"
-  },
-  {
-   "file": "File:Ali Fuat Bey and staffs 1915.jpg",
-   "ad": "144_alifuat_kurmay.jpg"
-  },
-  {
-   "file": "File:Rauf Orbay 1922.jpg",
-   "ad": "144_rauf_1922.jpg"
-  },
-  {
-   "file": "File:Refet Bele War of Independence.jpg",
-   "ad": "144_refet.jpg"
-  },
-  {
-   "file": "File:Refed Pasha leaving court.JPG",
-   "ad": "144_refet_mahkeme.jpg"
-  },
-  {
-   "file": "File:Ismet İnönü et Adnan Adıvar à la Sublime Porte (à Istanbul) après le retour d'Ismet de Lausanne (10 août 1923) - btv1b531185638.jpg",
-   "ad": "144_ismet_adnan.jpg"
-  },
-  {
-   "file": "File:Sheikh Said.jpg",
-   "ad": "144_seyhsaid.jpg"
-  },
-  {
-   "file": "File:Sheikh Sherif, Sheikh Said, Major Kasim.jpg",
-   "ad": "144_seyhsaid_grup.jpg"
-  },
-  {
-   "file": "File:Map of Sheikh Said rebellion, 1925.jpg",
-   "ad": "144_harita.jpg"
-  },
-  {
-   "file": "File:Milliyet Newspaper 14 July 1926.jpg",
-   "ad": "144_milliyet_1926.jpg"
-  },
-  {
-   "file": "File:Map Vakit Newspaper 21 June 1926.png",
-   "ad": "144_vakit_1926.png"
-  },
-  {
-   "file": "File:Grand National Assembly of Turkey (1928).jpg",
-   "ad": "144_meclis_1928.jpg"
-  },
-  {
-   "file": "File:Abidin Bey at the trial.JPG",
-   "ad": "144_abidin_mahkeme.jpg"
-  },
-  {
-   "file": "File:Ismail Djanbulad Bey at the trial.JPG",
-   "ad": "144_canbolat_mahkeme.jpg"
-  },
-  {
-   "file": "File:Three members of the Independence Tribunal.jpg",
-   "ad": "144_istiklal_heyet.jpg"
-  },
-  {
-   "file": "File:Court of Independence - 1926.png",
-   "ad": "144_mahkeme_1926.png"
+   "file": "File:I.-Türkiye-Büyük-Millet-Meclisi-Ankara-1920.jpg",
+   "ad": "144_tbmm_1920.jpg"
   }
  ]
 }
