@@ -6,17 +6,16 @@ VAN = Albert Vandal, Les Arméniens et la réforme de la Turquie, konferans 2.2.
 | Cümle | Kaynak | Birebir |
 |---|---|---|
 | Aynı padişaha bir tarafta Kızıl Sultan, öbür tarafta Ulu Hakan dendi | ISL; YAV | ISL "Kimilerine göre Kızıl Sultan olan padişah, başkaları nezdinde Ulu Hakan sıfatıyla anılmaktadır"; YAV "'Kızıl Sultan/Red Sultan'" |
-| Bu iki lakap aynı yerde doğmadı | VAN; GUN; TEIS | Kızıl Sultan: Fransız tarihçi Vandal (VAN, GUN); Ulu Hakan: Necip Fazıl'ın İstanbul'da çıkan kitabı (TEIS "Ötüken Yayınevi / İstanbul") |
 | Peki aynı adam nasıl hem kızıl hem ulu oldu? | anlatım | soru |
 | 1890'lardaki Ermeni olaylarının ardından Avrupa basını ağır sözler yöneltti | YAV; GUN | YAV (İng. öz) "Armenian Rebellions of 1890's ... improper expressions like 'Red Sultan', 'Great Assassin' and 'Abdul the Damned'. Newspapers..."; GUN "Ermeni olaylarının ardından ... Batı dünyasında boy gösteren bu yaklaşım" |
 | Gladstone ona büyük katil dedi | GUN; YAV | GUN "İngiltere'de Gladstone, Ermeni olaylarının ardından II. Abdülhamid'i büyük katil olarak adlandırmıştı"; YAV "Gladstone'un 'Büyük Katil/Cani' dediği" |
 | Fransız tarihçi Albert Vandal ise Kızıl Sultan dedi | VAN; GUN; ISL | VAN "l'homme qui portera dans l'histoire le surnom de Sultan rouge"; GUN "Albert Vandal, Le Sultan Rouge (Kızıl sultan)"; ISL "Albert Vandal'ın ortaya attığı 'Sultan Rouge' tâbiri" |
 | Bu lakabı padişaha muhalif Jön Türkler Türkçeye taşıdı | ISL; GUN | ISL "Jön Türklerce tercüme edilip 'Kızıl Sultan' diye kullanılmış"; GUN "bu yaklaşımda, Jön Türk propagandası da etkili olmuştu" |
 | Meclis 1878'de süresiz tatil edildi | TDV; MEC | TDV "13 Şubat 1878'de Meclis-i Meb'ûsan'ı süresiz olarak tatil etti"; MEC "II. Abdülhamid'in 13 Şubat 1878'de meclisi süresiz olarak tatil etmesiyle son buldu" |
-| Her şeyi öğrenmek için kurulan hafiye teşkilatı | TDV; HAF | TDV "devlette olup biten her şeyden haberdar olabilmek için kuvvetli bir hafiye teşkilâtı kurdu"; HAF "jurnallerin sayısı günde birkaç bini buluyordu" |
+| Devletin her köşesinde olup biteni öğrenmek için kurulan hafiye teşkilatı | TDV; HAF | TDV "devlette olup biten her şeyden haberdar olabilmek için kuvvetli bir hafiye teşkilâtı kurdu"; HAF "jurnallerin sayısı günde birkaç bini buluyordu" |
 | Şam'dan Medine'ye uzanan Hicaz Demiryolunu yaptırdı | TDV; HIC | TDV "Şam'dan Medine'ye kadar uzanan Hicaz demiryolunu inşa ettirdi"; HIC "1 Eylül 1908 ... bizzat II. Abdülhamid tarafından işletmeye açıldı" |
 | Kimsesizler için Darülacezeyi kurdurdu | DAR; TDV | DAR "Kimsesiz çocukları, yaşlı ve muhtaçları barındırmak amacıyla ... Dârülaceze'nin gerçek bânisi Sultan II. Abdülhamid'dir"; TDV "bir kısım masraflarını kesesinden karşıladığı Dârülaceze" |
 | Siyonistler Filistin karşılığında dış borçları silmeyi teklif etti, kabul etmedi | TDV; HRZ | TDV "Siyonistler, Filistin'de bir yahudi devleti kurulması için ... dış borçların bir kalemde silineceğini söylediler. Padişah bu para tekliflerini kabul etmediği gibi"; HRZ "we would give twenty million pounds in return for Palestine" |
 | Herzl'in günlüğüne göre cevabı: Bir karış toprak bile satamam, bu topraklar bana değil milletime aittir | HRZ; POL | HRZ "I cannot sell even a foot of land, for it does not belong to me, but to my people" (Newlinski'nin aktarımı); POL "Benim bir karış toprak vermem söz konusu olamaz. Zira, istenen toprak bana ait değildir. O, milletime aittir" |
 | Ulu Hakan lakabı çok sonra, Necip Fazıl'ın 1965'te bu adla yazdığı kitapla yaygınlaştı | ISL; TEIS; NFK | ISL "Necip Fazıl Kısakürek, 'Kızıl Sultan' olarak anılan II. Abdülhamid'e 'Ulu Hakan' nitelemesi yaparak"; TEIS "Ulu Hakan Abdülhamid Han / Ötüken Yayınevi / İstanbul / 1965"; NFK "Ulu Hakan Abdülhamid Han (1965, 1970)" |
-| Sizce hangisiydi: Kızıl Sultan mı, Ulu Hakan mı? | anlatım | kapanış sorusu |
+| Sizce bir padişahı daha doğru anlatan nedir? Ona takılan lakaplar mı, yoksa yaptıkları mı? | anlatım | kapanış sorusu (TEK1 metni, 03.12 16:57) |
