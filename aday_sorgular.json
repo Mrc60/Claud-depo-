@@ -1,28 +1,22 @@
 {
- "bolum": "142",
+ "bolum": "aselsan_on",
  "min_w": 500,
- "sorgular": [],
+ "sorgular": [
+  "ASELSAN",
+  "ASELSAN Macunköy",
+  "ASELSAN Akyurt",
+  "ASELSAN Gölbaşı",
+  "Aselsan facility",
+  "Aselsan engineer",
+  "Aselsan headquarters Ankara",
+  "Hüseyin Başbilen",
+  "TÜBİTAK Ankara",
+  "ODTÜ 2000s",
+  "Middle East Technical University campus",
+  "Turkish defence industry 2000s",
+  "Aselsan radio",
+  "Aselsan products"
+ ],
  "incele": [],
- "indir": [
-  {
-   "file": "File:Ahrar-i Osmaniye Heyeti.jpg",
-   "ad": "142_jonturk_heyet.jpg"
-  },
-  {
-   "file": "File:1st Young Turk Congress, 1902.jpg",
-   "ad": "142_jonturk_kongre.jpg"
-  },
-  {
-   "file": "File:L'ouverture du Parlement (Meclis-i Mebusan) le 19 mars 1877 - L'Illustration, 1877.jpg",
-   "ad": "142_meclis1877_a.jpg"
-  },
-  {
-   "file": "File:Opening of the Turkish Parliament by the Sultan, at the Palace of Dolma-Bagtche, Constantinople - ILN 1877.jpg",
-   "ad": "142_meclis1877_b.jpg"
-  },
-  {
-   "file": "File:Resneli Niyazi Bey.jpg",
-   "ad": "142_niyazi.jpg"
-  }
- ]
+ "indir": []
 }
