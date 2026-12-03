@@ -11,6 +11,7 @@
 
 ## TEK1 KARARLARI (03.12.2026)
 - 12:25: Abdülhamid'i kötü gösteren görsel/anlatım YOK. Karikatür ancak "Batı basını / düşmanları onu böyle çizdi" diye açıkça sunulursa (altyazıda dergi adı + yıl) kullanılır; bizim anlatımımızda kötüleyen görsel olmaz.
+- 12:36: Renk: görselin ASLI renkliyse renkli kalır (Le Rire 1897 baskısı, tuğra), sonradan renklendirilmişse siyah-beyaza çevrilir. 1899 'portre' renkli baskı mı sonradan renklendirme mi belirlenemedi (Commons sayfası açılamadı), bulanık; ELENDİ.
 - 12:25: Ermeni olayları senaryoya SAYI VERMEDEN girer (lakabın arka planı).
 - 12:23: Necip Fazıl cümlesinde Hicaz Demiryolu görseli kalır (Necip Fazıl'ın kamu malı fotoğrafı yok).
 
@@ -103,3 +104,13 @@
 142_punch_optimist.jpg | Punch 147 - The Unspeakable Turk - 14 - The Optimist.png | Punch | Public domain | https://commons.wikimedia.org/wiki/File:Punch_147_-_The_Unspeakable_Turk_-_14_-_The_Optimist.png
 142_when_keppler.jpg | When? - Keppler. LCCN2011645705.jpg | Udo Keppler | Public domain | https://commons.wikimedia.org/wiki/File:When%3F_-_Keppler._LCCN2011645705.jpg
 142_clemenceau_1909.jpg | 1909 Dutch caricature of Abdülhamid II and Georges Clemenceau.jpg | Johan Braakensiek | Public domain | https://commons.wikimedia.org/wiki/File:1909_Dutch_caricature_of_Abd%C3%BClhamid_II_and_Georges_Clemenceau.jpg
+
+## GÖRSEL SON DURUM (03.12 12:40, Hesap 1; 4 tur)
+- assets/belgeler/142_*: 24 görsel. Karikatür sadece 2 (Le Rire 1897 'Le Sultan Rouge', Punch 1896), sadece "Batı basını onu böyle çizdi" sahnesinde, altyazıda dergi + yıl.
+- 6 karikatür çıkarıldı (Puck x2, Der Floh, Braakensiek, Uncle Abdul, Punch Optimist) — TEK1 12:25.
+- 4. tur: SPRY 1895 gravür, 'Sultan Abdul Hamid' gravür (IA Book Images, no restrictions), 1908 'Vive le Sultan' kartpostalı (DPLA), Gartenlaube 1884 selamlık gravürü, tuğra (Sami Efendi, Google Art Project) eklendi. 'Sultan Abdul Hamid II of the Ottoman Empire' (Abdullah Frères ayakta) = #092 tekrar, elendi.
+142c_spry_1895.jpg | SPRY(1895) p344 - ABDUL HAMID II. (1876- ).jpg |  | Public domain | https://commons.wikimedia.org/wiki/File:SPRY(1895)_p344_-_ABDUL_HAMID_II._(1876-_).jpg
+142c_gravur_portre.jpg | Sultan Abdul Hamid (II).jpg | Internet Archive Book Images | No restrictions | https://commons.wikimedia.org/wiki/File:Sultan_Abdul_Hamid_(II).jpg
+142c_kartpostal_1908.jpg | Vive S. M. I. le Sultan! Abdoul Hamid Han II. Vive la Constitution! 11-24 Juillet 1908 - DPLA - 25f4bec144efff0cb748afd848358fda (page 1).jpg | Catsimpoolas, Nicholas | Public domain | https://commons.wikimedia.org/wiki/File:Vive_S._M._I._le_Sultan!_Abdoul_Hamid_Han_II._Vive_la_Constitution!_11-24_Juillet_1908_-_DPLA_-_25f4bec144efff0cb748afd848358fda_(page_1).jpg
+142c_gartenlaube_1884.jpg | Die Gartenlaube (1884) b 353.jpg | various | Public domain | https://commons.wikimedia.org/wiki/File:Die_Gartenlaube_(1884)_b_353.jpg
+142c_tugra.jpg | Executed by Sami Efendi - Tuğra (imperial monogram) of Sultan Abdülhamid II (r. 1876-1909) - Google Art Project.jpg | Executed by Sami Efendi 1838 Details on Google Art Project | Public domain | https://commons.wikimedia.org/wiki/File:Executed_by_Sami_Efendi_-_Tu%C4%9Fra_(imperial_monogram)_of_Sultan_Abd%C3%BClhamid_II_(r._1876-1909)_-_Google_Art_Project.jpg
