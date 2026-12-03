@@ -133,6 +133,7 @@
 - KARAR (TEK1 27.11 23:58): #127 sabit yorumu soru değil: "Lütfen düşüncelerinizi hakaret içermeden yazınız." (videodaki kapanış sorusu tartışma çıkarır diye). Ses değişmedi.
 - #136 kapak: başlık SÜTÇÜ İMAM (tek satır); kapak renk: top namlusu bronzu #B07A3B / barut dumanı kurşun grisi #3E4347; ton: soğuk duman grisi (01.12 Hesap 2)
 - #138 kapak: başlık AMERİKA İSTEDİ / HAŞHAŞ YASAKLANDI; kapak renk: haşhaş çiçeği moru #6B3F87 / haşhaş kapsülü gri-yeşili #9AA67E; ton: soğuk sabah sisi gri (02.12 Hesap 2)
+- #141 kapak: başlık İLK UÇAK FABRİKAMIZ / NEDEN KAPANDI; kapak renk: kokart kırmızısı #C1272D / duralümin çelik grisi #56616B; ton: soğuk bozkır gri-bej (03.12 Hesap 2)
 - #139 kapak: başlık NAMIK KEMAL / SÜRGÜN; kapak renk: zindan kandili turuncusu #D9822B / Magosa denizi yeşil-mavisi #2E7D7A; ton: soğuk taş grisi (02.12 Hesap 2)
 - #137 kapak: başlık KÜÇÜK YAŞTA / EVLİLİK; kapak renk: gelin kuşağı gül pembesi #C76B8A / nüfus cüzdanı yeşili #4F7A5A; ton: soğuk yeşil-gri kâğıt (02.12 Hesap 2)
 - #134 kapak: başlık TÜRKÇE KONUŞ / CEZA YEME; kapak renk: ceza makbuzu mühür kırmızısı #B03A2E / eski mürekkep kahvesi #4B3621; ton: soğuk kâğıt grisi (01.12 Hesap 2)
