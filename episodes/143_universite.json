@@ -163,10 +163,10 @@
     "fit": "doldur",
     "hiz": 1.0,
     "kirp": [
-     0.102,
+     0.252,
      0.0,
-     0.898,
-     1.0
+     0.849,
+     0.75
     ],
     "odak_y": 0.3,
     "baslik": "Darülfünun hocası Babanzade Ahmed Naim, 1912 · kamu malı",
@@ -179,7 +179,7 @@
    "caption": "1932'de İsviçreli profesör Albert Malche, Türkiye hükümetinin daveti üzerine bu kurumu inceliyor ve ezberci sınavlarla eksiklikleri sıralayıp çözüm öneriyor.",
    "key": [],
    "scene": "photo",
-   "gorunen": "Hükümet üyeleri ve bilim insanları uzun bir masa çevresinde toplantıda",
+   "gorunen": "Milliyet gazetesi haberi: Darülfünunda ıslaha muhtaç neler var? M. Malche izah ediyor, altta Malche'ın fotoğrafı",
    "bolumler": [
     {
      "start": 16.1,
@@ -208,18 +208,18 @@
     }
    ],
    "image": {
-    "local": "assets/belgeler/143_tdk_1933.jpg",
+    "local": "assets/belgeler/143_milliyet_malche_1932.jpg",
     "fit": "doldur",
-    "hiz": 1.0,
+    "hiz": 0.5,
     "kirp": [
-     0.324,
      0.0,
-     0.676,
+     0.0,
+     1.0,
      1.0
     ],
-    "odak_y": 0.45,
-    "baslik": "Hükümet üyeleri ve bilim insanları toplantıda, Dolmabahçe, 1933 · kamu malı",
-    "kaynak": "Wikimedia Commons",
+    "odak_y": 0.3,
+    "baslik": "Milliyet gazetesi, 12 Mayıs 1932, s. 1 · kamu malı",
+    "kaynak": "İÜ Nadir Eserler Kütüphanesi, Cumhuriyet arşivi",
     "lisans": "Kamu malı"
    }
   },
@@ -228,7 +228,7 @@
    "caption": "Ancak hükümet düzeltmeyi değil, kapatmayı seçiyor. 1933'te çıkarılan kanunla Darülfünun 31 Temmuz'da kadrosuyla birlikte kapatılıyor. Ertesi gün yerine İstanbul Üniversitesi kuruluyor.",
    "key": [],
    "scene": "photo",
-   "gorunen": "Atatürk İstanbul Üniversitesi'nde öğrenciler ve hocalar arasında",
+   "gorunen": "Milliyet gazetesi haberi: Üniversite kadrosu son şeklini dün aldı; Reşit Galip ve Malche Darülfünunda",
    "bolumler": [
     {
      "start": 26.3,
@@ -262,18 +262,18 @@
     }
    ],
    "image": {
-    "local": "assets/belgeler/143_ataturk_iu_1933.jpg",
+    "local": "assets/belgeler/143_milliyet_kadro_1933.jpg",
     "fit": "doldur",
-    "hiz": 1.0,
+    "hiz": 0.5,
     "kirp": [
-     0.536,
      0.0,
-     0.904,
+     0.0,
+     1.0,
      1.0
     ],
-    "odak_y": 0.4,
-    "baslik": "Atatürk İstanbul Üniversitesi'nde, 1933 · kamu malı",
-    "kaynak": "Wikimedia Commons",
+    "odak_y": 0.2,
+    "baslik": "Milliyet gazetesi, 24 Temmuz 1933, s. 1 · kamu malı",
+    "kaynak": "İÜ Nadir Eserler Kütüphanesi, Cumhuriyet arşivi",
     "lisans": "Kamu malı"
    }
   },
@@ -476,7 +476,7 @@
      0.947,
      1.0
     ],
-    "odak_y": 0.3,
+    "odak_y": 0.02,
     "baslik": "Philipp Schwartz, Almanya'dan kaçan bilim insanlarını Türkiye'ye getiren patolog · kamu malı",
     "kaynak": "Wikimedia Commons",
     "lisans": "Kamu malı"
