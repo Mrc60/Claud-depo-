@@ -1,62 +1,20 @@
 {
  "bolum": "141",
  "min_w": 300,
- "sorgular": [
-  "Hugo Junkers",
-  "Junkers Dessau factory 1925",
-  "Junkers Werke Dessau",
-  "Junkers G 24 Turkey",
-  "Curtiss Hawk Turkey",
-  "Gotha Go 145",
-  "PZL P.24 Turkey",
-  "Türkkuşu 1935",
-  "Havacılık ve Spor 1930"
- ],
+ "sorgular": [],
  "incele": [],
  "indir": [
   {
-   "file": "File:Hugo Junkers, 1929 - Foto Hugo Erfurth.jpg",
-   "ad": "141_hugo_junkers1929.jpg"
+   "file": "File:Bundesarchiv Bild 183-R14718, Dessau, Junkers-Werke.jpg",
+   "ad": "141_dessau.jpg"
   },
   {
-   "file": "File:Bundesarchiv Bild 146-2005-0007, Hugo Junkers.jpg",
-   "ad": "141_hugo_junkers_ba.jpg"
+   "file": "File:Gotha Go.145 photo L'Aerophile August 1937.jpg",
+   "ad": "141_gotha1937.jpg"
   },
   {
-   "file": "File:Junkers A 20 2-view Le Document aéronautique June,1927.png",
-   "ad": "141_a20_cizim1927.png"
-  },
-  {
-   "file": "File:1935 05 25 Cumhuriyet Tayyare Cemiyeti.jpg",
-   "ad": "141_cumhuriyet1935.jpg"
-  },
-  {
-   "file": "File:Eskisehir airfield 1925.jpg",
-   "ad": "141_eskisehir1925.jpg"
-  },
-  {
-   "file": "File:Nieuport Delage in Turkish service.jpg",
-   "ad": "141_nieuport_tr.jpg"
-  },
-  {
-   "file": "File:Atatürk Türkkuşu'nun açılışında US-4 planörü hakkında bilgi alıyor.jpg",
-   "ad": "141_turkkusu_us4.jpg"
-  },
-  {
-   "file": "File:Ismet Inonu on aircraft.jpg",
-   "ad": "141_inonu_ucak.jpg"
-  },
-  {
-   "file": "File:Turkish A20.jpg",
-   "ad": "141_a20_sdasm.jpg"
-  },
-  {
-   "file": "File:Hugo Junkers.jpg",
-   "ad": "141_hugo_junkers_b.jpg"
-  },
-  {
-   "file": "File:1930 03 30 Havacilik ve Spor Leyla Asim Turgut.jpg",
-   "ad": "141_leyla_asim.jpg"
+   "file": "File:Bundesarchiv Bild 102-08683, Hugo Junkers mit Mitarbeitern.jpg",
+   "ad": "141_junkers_ekip.jpg"
   }
  ]
 }
