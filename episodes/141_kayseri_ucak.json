@@ -56,18 +56,24 @@
    [
     [
      39.4,
-     45.6
+     45.2
     ]
    ],
    [
     [
-     45.6,
-     52.8
+     45.2,
+     49.8
     ]
    ],
    [
     [
-     52.8,
+     49.8,
+     55.0
+    ]
+   ],
+   [
+    [
+     55.0,
      60.5
     ]
    ],
@@ -121,7 +127,7 @@
    ]
   ]
  },
- "surum": 1,
+ "surum": 2,
  "segments": [
   {
    "say": "Türkiyenin ilk uçak fabrikası 1926da Kayseride açıldı, ama iki yıl bile dolmadan kapandı.",
@@ -166,7 +172,7 @@
    "caption": "Oysa sözleşmeye göre, devletin bütün uçak siparişleri bu fabrikaya verilecekti.",
    "key": [],
    "scene": "photo",
-   "gorunen": "Kanatlarında ay-yıldız ve kare işaret olan Junkers A20 uçakları",
+   "gorunen": "Yarım daire hangarların önünde tek motorlu Junkers F13",
    "bolumler": [
     {
      "start": 7.4,
@@ -185,18 +191,18 @@
     }
    ],
    "image": {
-    "local": "assets/belgeler/141_a20_sdasm.jpg",
+    "local": "assets/belgeler/141_junkers_f13.jpg",
     "fit": "doldur",
     "hiz": 1.0,
     "kirp": [
-     0.264,
+     0.315,
      0,
-     0.636,
+     0.585,
      1
     ],
-    "baslik": "Türk Junkers A20 uçakları (1925) · SDASM Arşivi, kısıtlama yok",
+    "baslik": "Kayseri'de TOMTAŞ hangarları ve Türk Junkers F13 (1925) · kamu malı",
     "kaynak": "Commons",
-    "lisans": "Kısıtlama yok"
+    "lisans": "Kamu malı"
    }
   },
   {
@@ -204,7 +210,7 @@
    "caption": "Ama fabrikaya iş verilmedi. Peki bu siparişleri kim, neden durdurdu?",
    "key": [],
    "scene": "photo",
-   "gorunen": "Üç motorlu Junkers yolcu uçağının önden, yandan ve üstten çizimi",
+   "gorunen": "Kanatlarında ay-yıldız ve kare işaret olan Junkers A20 uçakları",
    "bolumler": [
     {
      "start": 12.6,
@@ -223,18 +229,18 @@
     }
    ],
    "image": {
-    "local": "assets/belgeler/141_g23_cizim.png",
+    "local": "assets/belgeler/141_a20_sdasm.jpg",
     "fit": "doldur",
     "hiz": 1.0,
     "kirp": [
-     0.249,
+     0.264,
      0,
-     0.751,
+     0.636,
      1
     ],
-    "baslik": "Junkers G.23 çizimi (1926) · Les Ailes, kamu malı",
+    "baslik": "Türk Junkers A20 uçakları (1925) · SDASM Arşivi, kısıtlama yok",
     "kaynak": "Commons",
-    "lisans": "Kamu malı"
+    "lisans": "Kısıtlama yok"
    }
   },
   {
@@ -281,7 +287,7 @@
    "caption": "Amaç, Kayseri'de uçak yapmaktı. 6 Ekim 1926'da fabrika devlet töreniyle açıldı.",
    "key": [],
    "scene": "photo",
-   "gorunen": "Junkers A20 uçağının yandan ve üstten teknik çizimi",
+   "gorunen": "Atölyede uçak motorları başında üniformalı teknisyenler",
    "bolumler": [
     {
      "start": 25.4,
@@ -300,16 +306,16 @@
     }
    ],
    "image": {
-    "local": "assets/belgeler/141_a20_cizim1927.png",
+    "local": "assets/belgeler/141_izmir_atolye.jpg",
     "fit": "doldur",
     "hiz": 1.0,
     "kirp": [
-     0.237,
+     0.189,
      0,
-     0.763,
+     0.611,
      1
     ],
-    "baslik": "Junkers A20 çizimi (1927) · Le Document aéronautique, kamu malı",
+    "baslik": "İzmir bakım atölyesinde Türk teknisyenler · kamu malı",
     "kaynak": "Commons",
     "lisans": "Kamu malı"
    }
@@ -319,7 +325,7 @@
    "caption": "50 Türk ve 120 Alman çalışıyordu. Türk teknisyenler de eğitim için Almanya'ya gönderildi.",
    "key": [],
    "scene": "photo",
-   "gorunen": "Atölyede uçak motorları başında üniformalı teknisyenler",
+   "gorunen": "Pervaneli uçağın önünde paltolu, şapkalı adamlar",
    "bolumler": [
     {
      "start": 32.6,
@@ -338,18 +344,19 @@
     }
    ],
    "image": {
-    "local": "assets/belgeler/141_izmir_atolye.jpg",
+    "local": "assets/belgeler/141_junkers_ekip.jpg",
     "fit": "doldur",
     "hiz": 1.0,
     "kirp": [
-     0.189,
+     0.211,
      0,
-     0.611,
+     0.589,
      1
     ],
-    "baslik": "İzmir bakım atölyesinde Türk teknisyenler · kamu malı",
+    "odak_y": 0.25,
+    "baslik": "Hugo Junkers ve çalışma arkadaşları · Bundesarchiv, CC BY-SA 3.0 de",
     "kaynak": "Commons",
-    "lisans": "Kamu malı"
+    "lisans": "CC BY-SA 3.0 de"
    }
   },
   {
@@ -371,7 +378,7 @@
     },
     {
      "start": 43.54,
-     "end": 45.6,
+     "end": 45.2,
      "n": 4
     }
    ],
@@ -391,14 +398,14 @@
    }
   },
   {
-   "say": "Kendi payını nakit koymak yerine patent hakkı olarak saymak istedi. Başbakan İsmet Paşa ise buna razı olmadı.",
-   "caption": "Kendi payını nakit koymak yerine patent hakkı olarak saymak istedi. Başbakan İsmet Paşa ise buna razı olmadı.",
+   "say": "Kendi payını nakit koymak yerine patent hakkı olarak saymak istedi.",
+   "caption": "Kendi payını nakit koymak yerine patent hakkı olarak saymak istedi.",
    "key": [],
    "scene": "photo",
    "gorunen": "Masada kâğıtların başında oturan Hugo Junkers",
    "bolumler": [
     {
-     "start": 45.6,
+     "start": 45.2,
      "end": 46.96,
      "n": 4
     },
@@ -409,13 +416,8 @@
     },
     {
      "start": 48.56,
-     "end": 50.58,
-     "n": 4
-    },
-    {
-     "start": 50.58,
-     "end": 52.8,
-     "n": 5
+     "end": 49.8,
+     "n": 2
     }
    ],
    "image": {
@@ -435,31 +437,65 @@
    }
   },
   {
-   "say": "Fabrika hazırdı ve iş bekliyordu. Ama devletin havacılık işlerine bakan Hava Müsteşarlığı fabrikaya iş vermedi.",
-   "caption": "Fabrika hazırdı ve iş bekliyordu. Ama devletin havacılık işlerine bakan Hava Müsteşarlığı fabrikaya iş vermedi.",
+   "say": "Başbakan İsmet Paşa ise buna razı olmadı. Fabrika hazırdı ve iş bekliyordu.",
+   "caption": "Başbakan İsmet Paşa ise buna razı olmadı. Fabrika hazırdı ve iş bekliyordu.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Takım elbiseli, bıyıklı İsmet Paşa portresi, köşede imza",
+   "bolumler": [
+    {
+     "start": 49.8,
+     "end": 51.3,
+     "n": 4
+    },
+    {
+     "start": 51.3,
+     "end": 53.2,
+     "n": 4
+    },
+    {
+     "start": 53.2,
+     "end": 55.0,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/141_ismet_1927.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.207,
+     0.02,
+     0.898,
+     0.97
+    ],
+    "odak_y": 0.2,
+    "baslik": "İsmet Paşa'nın imzalı portresi (Ankara, 1926) · Museo Pietro Canonica, kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Ama devletin havacılık işlerine bakan Hava Müsteşarlığı fabrikaya iş vermedi.",
+   "caption": "Ama devletin havacılık işlerine bakan Hava Müsteşarlığı fabrikaya iş vermedi.",
    "key": [],
    "scene": "photo",
    "gorunen": "Uçağın önünde oturan Türk pilotlar ve askerler",
    "bolumler": [
     {
-     "start": 52.8,
-     "end": 54.34,
+     "start": 55.0,
+     "end": 57.06,
      "n": 4
     },
     {
-     "start": 54.34,
-     "end": 56.6,
+     "start": 57.06,
+     "end": 59.14,
      "n": 4
     },
     {
-     "start": 56.6,
-     "end": 58.5,
-     "n": 4
-    },
-    {
-     "start": 58.5,
+     "start": 59.14,
      "end": 60.5,
-     "n": 3
+     "n": 2
     }
    ],
    "image": {
@@ -554,7 +590,7 @@
    "caption": "Junkers bütün hisselerini 520.000 liraya Türk Tayyare Cemiyeti'ne bıraktı.",
    "key": [],
    "scene": "photo",
-   "gorunen": "Pervaneli uçağın önünde paltolu, şapkalı adamlar",
+   "gorunen": "Junkers A20 uçağının yandan ve üstten teknik çizimi",
    "bolumler": [
     {
      "start": 72.7,
@@ -573,19 +609,18 @@
     }
    ],
    "image": {
-    "local": "assets/belgeler/141_junkers_ekip.jpg",
+    "local": "assets/belgeler/141_a20_cizim1927.png",
     "fit": "doldur",
     "hiz": 1.0,
     "kirp": [
-     0.211,
+     0.237,
      0,
-     0.589,
+     0.763,
      1
     ],
-    "odak_y": 0.25,
-    "baslik": "Hugo Junkers ve çalışma arkadaşları · Bundesarchiv, CC BY-SA 3.0 de",
+    "baslik": "Junkers A20 çizimi (1927) · Le Document aéronautique, kamu malı",
     "kaynak": "Commons",
-    "lisans": "CC BY-SA 3.0 de"
+    "lisans": "Kamu malı"
    }
   },
   {
@@ -669,7 +704,7 @@
    "caption": "Bugün aynı tesiste uçak yapılmıyor, uçakların bakımı yapılıyor.",
    "key": [],
    "scene": "photo",
-   "gorunen": "Yarım daire hangarların önünde tek motorlu Junkers F13",
+   "gorunen": "Üç motorlu Junkers yolcu uçağının önden, yandan ve üstten çizimi",
    "bolumler": [
     {
      "start": 91.5,
@@ -683,16 +718,16 @@
     }
    ],
    "image": {
-    "local": "assets/belgeler/141_junkers_f13.jpg",
+    "local": "assets/belgeler/141_g23_cizim.png",
     "fit": "doldur",
     "hiz": 1.0,
     "kirp": [
-     0.315,
+     0.249,
      0,
-     0.585,
+     0.751,
      1
     ],
-    "baslik": "Kayseri'de TOMTAŞ hangarları ve Türk Junkers F13 (1925) · kamu malı",
+    "baslik": "Junkers G.23 çizimi (1926) · Les Ailes, kamu malı",
     "kaynak": "Commons",
     "lisans": "Kamu malı"
    }

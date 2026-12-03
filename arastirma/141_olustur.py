@@ -8,7 +8,7 @@ MAP={}
 EK=[MAP.get(x,x) for x in EK]
 CAPFIX=[("Hikaye","Hikâye"),("hava müsteşarlığı","Hava Müsteşarlığı"),("tesisde","tesiste"),("520 .000","520.000"),("iflası mıydı yoksa","iflası mıydı, yoksa")]
 D=111.15
-S=[(0,'tm'),(7.4,'a2'),(12.6,'g23'),(18.5,'h1'),(25.4,'cz'),(32.6,'iz'),(39.4,'de'),(45.6,'hb'),(52.8,'ni'),(60.5,'hj'),(65.2,'a3'),(72.7,'ek'),(78.4,'ks'),(86.4,'es'),(91.5,'f1'),(96.1,'g24'),(103.7,'an')]
+S=[(0,'tm'),(7.4,'f1'),(12.6,'a2'),(18.5,'h1'),(25.4,'iz'),(32.6,'ek'),(39.4,'de'),(45.2,'hb'),(49.8,'ip'),(55.0,'ni'),(60.5,'hj'),(65.2,'a3'),(72.7,'cz'),(78.4,'ks'),(86.4,'es'),(91.5,'g23'),(96.1,'g24'),(103.7,'an')]
 segs=[];kes=[]
 for j,(bas,f) in enumerate(S):
     bit=S[j+1][0] if j+1<len(S) else D
@@ -29,6 +29,6 @@ for j,(bas,f) in enumerate(S):
     kes.append([[round(bas,2),round(bit,2)]])
 ep={"series":"Sıradan Değil","voice":"ana","takip_cagrisi":False,"episode":141,"slug":"kayseri_ucak","title":"Kayseri Uçak Fabrikası","youtube_title":"","youtube_description":"",
 "sources":["Tayhani, Kayseri Tayyare Fabrikası, Atatürk Ansiklopedisi (2021)","Deniz, Türk-Alman ortaklığında TOMTAŞ (2018)","Yalçın, Kayseri Tayyare Fabrikası (2010)","Türk, Fahri, Belleten (2015)"],"acilis":"İlk uçak fabrikası\niki yılda kapandı",
-"dis_ses":{"file":"assets/ses/141_kayseri_ucak.mp3","kesimler":kes},"surum":1,"segments":segs}
+"dis_ses":{"file":"assets/ses/141_kayseri_ucak.mp3","kesimler":kes},"surum":2,"segments":segs}
 json.dump(ep,open('episodes/141_kayseri_ucak.json','w'),ensure_ascii=False,indent=1)
 for s,k in zip(segs,kes): print(k[0], round(k[0][1]-k[0][0],1), s['image']['local'][16:40], '|', s['caption'])

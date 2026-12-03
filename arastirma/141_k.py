@@ -21,6 +21,7 @@ K={
 'g23':k('141_g23_cizim.png',"Junkers G.23 çizimi (1926) · Les Ailes, kamu malı","Kamu malı","Üç motorlu Junkers yolcu uçağının önden, yandan ve üstten çizimi",.5),
 'an':k('141_a35_naca.png',"Junkers A35 çizimi · NACA, kamu malı","Kamu malı","Junkers A35 uçağının ölçülü teknik çizimi",.5),
 'g24':k('141_g24_kabin.jpg',"Junkers G.24 yolcu kabini (1926) · L'Aéronautique, kamu malı","Kamu malı","Junkers yolcu uçağının içi: deri koltuklar ve pencereler",.5),
+'ip':k('141_ismet_1927.jpg',"İsmet Paşa'nın imzalı portresi (Ankara, 1926) · Museo Pietro Canonica, kamu malı","Kamu malı","Takım elbiseli, bıyıklı İsmet Paşa portresi, köşede imza",.55,box=(0.03,0.98,0.02,0.97),oy=.2),
 }
 from PIL import Image
 def kirp(f):
