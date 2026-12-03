@@ -33,60 +33,60 @@
    [
     [
      19.0,
-     26.9
+     26.75
     ]
    ],
    [
     [
-     26.9,
-     34.8
+     26.75,
+     31.3
     ]
    ],
    [
     [
-     34.8,
-     39.6
+     31.3,
+     37.8
     ]
    ],
    [
     [
-     39.6,
+     37.8,
      44.3
     ]
    ],
    [
     [
      44.3,
-     49.5
+     49.0
     ]
    ],
    [
     [
-     49.5,
-     54.5
+     49.0,
+     53.6
     ]
    ],
    [
     [
-     54.5,
-     59.5
+     53.6,
+     59.4
     ]
    ],
    [
     [
-     59.5,
+     59.4,
      64.7
     ]
    ],
    [
     [
      64.7,
-     71.4
+     71.3
     ]
    ],
    [
     [
-     71.4,
+     71.3,
      78.8
     ]
    ],
@@ -155,7 +155,7 @@
    "caption": "Peki, aynı insan nasıl oldu da birileri için kızıl, diğerleri için ulu oldu?",
    "key": [],
    "scene": "photo",
-   "gorunen": "II. Abdülhamid portreli 1908 Meşrutiyet kartpostalı",
+   "gorunen": "II. Abdülhamid'in siyah-beyaz gravür portresi",
    "bolumler": [
     {
      "start": 5.2,
@@ -179,17 +179,17 @@
     }
    ],
    "image": {
-    "local": "assets/belgeler/142_kartpostal_1908.jpg",
+    "local": "assets/belgeler/142_asrar_yildiz.jpg",
     "fit": "doldur",
     "hiz": 1.0,
     "kirp": [
-     0.079,
+     0.136,
      0.0,
-     0.921,
+     0.864,
      1.0
     ],
-    "odak_y": 0.3,
-    "baslik": "'Yaşasın Sultan, Yaşasın Meşrutiyet' kartpostalı, Temmuz 1908 · kamu malı",
+    "odak_y": 0.25,
+    "baslik": "II. Abdülhamid, gravür portre · kamu malı",
     "kaynak": "Wikimedia Commons",
     "lisans": "Kamu malı"
    }
@@ -199,7 +199,7 @@
    "caption": "1890'lı yıllardaki Ermeni olaylarının ardından Avrupa basını, II. Abdülhamid'e ağır eleştiriler yöneltti.",
    "key": [],
    "scene": "photo",
-   "gorunen": "İngiliz Punch dergisinde Abdülhamid'i bir ilanın önünde gösteren karikatür",
+   "gorunen": "II. Abdülhamid'in 1895 tarihli gravür portresi (Batı yayını)",
    "bolumler": [
     {
      "start": 11.1,
@@ -215,50 +215,6 @@
      "start": 16.24,
      "end": 19.0,
      "n": 4
-    }
-   ],
-   "image": {
-    "local": "assets/belgeler/142_punch_1896.jpg",
-    "fit": "doldur",
-    "hiz": 0.5,
-    "kirp": [
-     0.11,
-     0.0,
-     0.89,
-     1.0
-    ],
-    "odak_y": 0.35,
-    "baslik": "Punch dergisi karikatürü, Londra, 28 Kasım 1896 · kamu malı",
-    "kaynak": "Wikimedia Commons",
-    "lisans": "Kamu malı"
-   }
-  },
-  {
-   "say": "İngiliz siyasetçi Gladstone ona Büyük Katil derken, Fransız tarihçi Albert Vandal Kızıl Sultan adını kullandı.",
-   "caption": "İngiliz siyasetçi Gladstone ona Büyük Katil derken, Fransız tarihçi Albert Vandal Kızıl Sultan adını kullandı.",
-   "key": [],
-   "scene": "photo",
-   "gorunen": "II. Abdülhamid'in 1895 tarihli gravür portresi",
-   "bolumler": [
-    {
-     "start": 19.0,
-     "end": 21.1,
-     "n": 4
-    },
-    {
-     "start": 21.1,
-     "end": 23.24,
-     "n": 4
-    },
-    {
-     "start": 23.24,
-     "end": 25.4,
-     "n": 4
-    },
-    {
-     "start": 25.4,
-     "end": 26.9,
-     "n": 3
     }
    ],
    "image": {
@@ -278,92 +234,136 @@
    }
   },
   {
-   "say": "Bu lakabı, padişaha muhalif Jön Türkler Türkçeye taşıdı. Eleştirenler yalnızca bunları söylemiyordu.",
-   "caption": "Bu lakabı, padişaha muhalif Jön Türkler Türkçeye taşıdı. Eleştirenler yalnızca bunları söylemiyordu.",
+   "say": "İngiliz siyasetçi Gladstone ona Büyük Katil derken, Fransız tarihçi Albert Vandal Kızıl Sultan adını kullandı.",
+   "caption": "İngiliz siyasetçi Gladstone ona Büyük Katil derken, Fransız tarihçi Albert Vandal Kızıl Sultan adını kullandı.",
    "key": [],
    "scene": "photo",
-   "gorunen": "II. Abdülhamid'in siyah-beyaz gravür portresi",
+   "gorunen": "Batı basınında Abdülhamid'i bir ilanın önünde gösteren Punch karikatürü",
    "bolumler": [
     {
-     "start": 26.9,
+     "start": 19.0,
+     "end": 21.1,
+     "n": 4
+    },
+    {
+     "start": 21.1,
+     "end": 23.24,
+     "n": 4
+    },
+    {
+     "start": 23.24,
+     "end": 25.4,
+     "n": 4
+    },
+    {
+     "start": 25.4,
+     "end": 26.75,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/142_punch_1896.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0.11,
+     0.0,
+     0.89,
+     1.0
+    ],
+    "odak_y": 0.35,
+    "baslik": "Punch dergisi karikatürü, Londra, 28 Kasım 1896 · kamu malı",
+    "kaynak": "Wikimedia Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Bu lakabı, padişaha muhalif Jön Türkler Türkçeye taşıdı.",
+   "caption": "Bu lakabı, padişaha muhalif Jön Türkler Türkçeye taşıdı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Jön Türk komitesi üyeleri (Ahmed Rıza Bey ve arkadaşları) kartpostalı",
+   "bolumler": [
+    {
+     "start": 26.75,
      "end": 29.08,
      "n": 4
     },
     {
      "start": 29.08,
-     "end": 31.34,
-     "n": 4
-    },
-    {
-     "start": 31.34,
-     "end": 34.8,
+     "end": 31.3,
      "n": 4
     }
    ],
    "image": {
-    "local": "assets/belgeler/142_asrar_yildiz.jpg",
+    "local": "assets/belgeler/142_jonturk_heyet.jpg",
     "fit": "doldur",
     "hiz": 1.0,
     "kirp": [
-     0.136,
+     0.322,
      0.0,
-     0.864,
+     0.678,
      1.0
     ],
-    "odak_y": 0.25,
-    "baslik": "II. Abdülhamid, gravür portre · kamu malı",
+    "odak_y": 0.35,
+    "baslik": "Jön Türk heyeti (Ahrar-i Osmaniye), Boghos Tarkulian · kamu malı",
     "kaynak": "Wikimedia Commons",
     "lisans": "Kamu malı"
    }
   },
   {
-   "say": "1878de Meclisin süresiz tatil edilmesini ve devletin her köşesinde",
-   "caption": "1878'de Meclis'in süresiz tatil edilmesini ve devletin her köşesinde",
+   "say": "Eleştirenler yalnızca bunları söylemiyordu. 1878de Meclisin süresiz tatil edilmesini",
+   "caption": "Eleştirenler yalnızca bunları söylemiyordu. 1878'de Meclis'in süresiz tatil edilmesini",
    "key": [],
    "scene": "photo",
-   "gorunen": "Padişahın Yıldız'da atla Cuma selamlığına gelişi, askerler ve kalabalık (gravür)",
+   "gorunen": "Padişahın 1877'de Dolmabahçe'de ilk Meclis'i açışı, sıra sıra mebuslar (gravür)",
    "bolumler": [
     {
-     "start": 34.8,
-     "end": 37.16,
+     "start": 31.3,
+     "end": 34.82,
      "n": 4
     },
     {
-     "start": 37.16,
-     "end": 38.82,
+     "start": 34.82,
+     "end": 36.76,
      "n": 3
     },
     {
-     "start": 38.82,
-     "end": 39.6,
+     "start": 36.76,
+     "end": 37.8,
      "n": 2
     }
    ],
    "image": {
-    "local": "assets/belgeler/142_gartenlaube_1884.jpg",
+    "local": "assets/belgeler/142_meclis1877_b.jpg",
     "fit": "doldur",
     "hiz": 0.5,
     "kirp": [
-     0.368,
+     0.393,
      0.0,
-     0.732,
+     0.807,
      1.0
     ],
-    "odak_y": 0.45,
-    "baslik": "Yıldız'da Cuma selamlığı, Die Gartenlaube, 1884 · kamu malı",
+    "odak_y": 0.5,
+    "baslik": "Meclis-i Mebusan'ın açılışı, Dolmabahçe, The Illustrated London News, 1877 · kamu malı",
     "kaynak": "Wikimedia Commons",
     "lisans": "Kamu malı"
    }
   },
   {
-   "say": "olup biteni öğrenmek için kurulan hafiye teşkilatını da hatırlatıyorlardı.",
-   "caption": "olup biteni öğrenmek için kurulan hafiye teşkilatını da hatırlatıyorlardı.",
+   "say": "ve devletin her köşesinde olup biteni öğrenmek için kurulan hafiye teşkilatını da hatırlatıyorlardı.",
+   "caption": "ve devletin her köşesinde olup biteni öğrenmek için kurulan hafiye teşkilatını da hatırlatıyorlardı.",
    "key": [],
    "scene": "photo",
-   "gorunen": "Yıldız Hamidiye Camii önünde Cuma selamlığında dizilmiş askerler",
+   "gorunen": "Padişahın yönetim merkezi Yıldızda Hamidiye Camii ve dizilmiş askerler",
    "bolumler": [
     {
-     "start": 39.6,
+     "start": 37.8,
+     "end": 39.64,
+     "n": 4
+    },
+    {
+     "start": 39.64,
      "end": 41.0,
      "n": 4
     },
@@ -379,17 +379,17 @@
     }
    ],
    "image": {
-    "local": "assets/belgeler/142_selamlik1.jpg",
+    "local": "assets/belgeler/142_selamlik3.jpg",
     "fit": "doldur",
     "hiz": 1.0,
     "kirp": [
-     0.282,
+     0.273,
      0.0,
-     0.718,
+     0.727,
      1.0
     ],
     "odak_y": 0.45,
-    "baslik": "Yıldız'da Cuma selamlığı, 1880'ler · kamu malı",
+    "baslik": "Yıldız Hamidiye Camii önünde Cuma selamlığı, 1880-90lar · kamu malı",
     "kaynak": "Wikimedia Commons",
     "lisans": "Kamu malı"
    }
@@ -413,7 +413,7 @@
     },
     {
      "start": 47.82,
-     "end": 49.5,
+     "end": 49.0,
      "n": 2
     }
    ],
@@ -434,21 +434,21 @@
    }
   },
   {
-   "say": "Kimsesizler için Darülacezeyi kurdurdu. Siyonistler, Filistin karşılığında",
-   "caption": "Kimsesizler için Darülaceze'yi kurdurdu. Siyonistler, Filistin karşılığında",
+   "say": "Kimsesizler için Darülacezeyi kurdurdu. Siyonistler, Filistin",
+   "caption": "Kimsesizler için Darülaceze'yi kurdurdu. Siyonistler, Filistin",
    "key": [],
    "scene": "photo",
    "gorunen": "Darülaceze binaları ve camisi, önünde toprak yol",
    "bolumler": [
     {
-     "start": 49.5,
+     "start": 49.0,
      "end": 52.12,
      "n": 4
     },
     {
      "start": 52.12,
-     "end": 54.5,
-     "n": 3
+     "end": 53.6,
+     "n": 2
     }
    ],
    "image": {
@@ -468,26 +468,26 @@
    }
   },
   {
-   "say": "devletin dış borçlarını silmeyi teklif ettiğinde ise bu parayı kabul etmedi.",
-   "caption": "devletin dış borçlarını silmeyi teklif ettiğinde ise bu parayı kabul etmedi.",
+   "say": "karşılığında devletin dış borçlarını silmeyi teklif ettiğinde ise bu parayı kabul etmedi.",
+   "caption": "karşılığında devletin dış borçlarını silmeyi teklif ettiğinde ise bu parayı kabul etmedi.",
    "key": [],
    "scene": "photo",
-   "gorunen": "Theodor Herzl'in siyah-beyaz portresi ve imzası",
+   "gorunen": "Siyonist lider Theodor Herzl'in portresi ve imzası",
    "bolumler": [
     {
-     "start": 54.5,
-     "end": 56.36,
+     "start": 53.6,
+     "end": 55.82,
      "n": 4
     },
     {
-     "start": 56.36,
-     "end": 57.9,
+     "start": 55.82,
+     "end": 57.54,
      "n": 4
     },
     {
-     "start": 57.9,
-     "end": 59.5,
-     "n": 3
+     "start": 57.54,
+     "end": 59.4,
+     "n": 4
     }
    ],
    "image": {
@@ -511,10 +511,10 @@
    "caption": "Herzl'in günlüğüne göre cevabı oldukça netti: Bir karış toprak bile satamam.",
    "key": [],
    "scene": "photo",
-   "gorunen": "Theodor Herzl'in kollarını kavuşturmuş portresi",
+   "gorunen": "II. Abdülhamid ayakta, fesli, siyah setreli fotoğraf",
    "bolumler": [
     {
-     "start": 59.5,
+     "start": 59.4,
      "end": 61.4,
      "n": 4
     },
@@ -530,19 +530,22 @@
     }
    ],
    "image": {
-    "local": "assets/belgeler/142_herzl_1896.jpg",
+    "local": "assets/belgeler/142_ah_ayakta.jpg",
     "fit": "doldur",
     "hiz": 1.0,
     "kirp": [
-     0.064,
+     0.067,
      0.0,
-     0.936,
+     0.933,
      1.0
     ],
-    "odak_y": 0.25,
-    "baslik": "Theodor Herzl, 1896 · kamu malı",
+    "odak_y": 0.15,
+    "baslik": "Sultan II. Abdülhamid · Abdullah Frères, kamu malı",
     "kaynak": "Wikimedia Commons",
-    "lisans": "Kamu malı"
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 03.12 (eski görsellerden de kullan; #92'de kullanıldı)"
+    }
    }
   },
   {
@@ -550,7 +553,7 @@
    "caption": "Çünkü bu topraklar bana değil, milletime aittir. Peki, Ulu Hakan lakabı nereden geldi?",
    "key": [],
    "scene": "photo",
-   "gorunen": "II. Abdülhamid'in altın yaldızlı tuğrası",
+   "gorunen": "II. Abdülhamid nişanlı üniformayla koltukta oturuyor",
    "bolumler": [
     {
      "start": 64.7,
@@ -569,26 +572,26 @@
     },
     {
      "start": 70.14,
-     "end": 71.4,
+     "end": 71.3,
      "n": 2
     }
    ],
    "image": {
-    "local": "assets/belgeler/142_tugra.jpg",
+    "local": "assets/belgeler/142_ah_oturan.jpg",
     "fit": "doldur",
     "hiz": 1.0,
     "kirp": [
-     0.271,
+     0.091,
      0.0,
-     0.729,
+     0.909,
      1.0
     ],
-    "odak_y": 0.45,
-    "baslik": "II. Abdülhamid'in tuğrası, hattat Sami Efendi · kamu malı",
+    "odak_y": 0.2,
+    "baslik": "II. Abdülhamid portresi · kamu malı",
     "kaynak": "Wikimedia Commons",
     "lisans": "Kamu malı",
     "onay": {
-     "renkli": "TEK1 03.12 (aslı renkliyse renkli kalsın)"
+     "tekrar": "TEK1 03.12 (eski görsellerden de kullan; #95'te kullanıldı)"
     }
    }
   },
@@ -600,7 +603,7 @@
    "gorunen": "Hicaz Demiryolu açılışında ray başında toplanmış fesli heyet",
    "bolumler": [
     {
-     "start": 71.4,
+     "start": 71.3,
      "end": 72.7,
      "n": 4
     },
@@ -641,7 +644,7 @@
    "caption": "Peki sizce bir padişahı daha doğru anlatan nedir? Ona takılan",
    "key": [],
    "scene": "photo",
-   "gorunen": "Yaşlı II. Abdülhamid'in fesli profil fotoğrafı",
+   "gorunen": "II. Abdülhamid'in nişanlı portresi, 1908 kartpostalı",
    "bolumler": [
     {
      "start": 78.8,
@@ -660,17 +663,17 @@
     }
    ],
    "image": {
-    "local": "assets/belgeler/142_illustration_1918.jpg",
+    "local": "assets/belgeler/142_kartpostal_1908.jpg",
     "fit": "doldur",
     "hiz": 1.0,
     "kirp": [
-     0.078,
+     0.079,
      0.0,
-     0.922,
+     0.921,
      1.0
     ],
     "odak_y": 0.3,
-    "baslik": "II. Abdülhamid, L'Illustration, 1918 · kamu malı",
+    "baslik": "'Yaşasın Sultan, Yaşasın Meşrutiyet' kartpostalı, Temmuz 1908 · kamu malı",
     "kaynak": "Wikimedia Commons",
     "lisans": "Kamu malı"
    }
@@ -714,7 +717,7 @@
    "caption": "Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
    "key": [],
    "scene": "photo",
-   "gorunen": "Darülaceze'nin tuğralı giriş kapısı önünde fesli görevliler",
+   "gorunen": "Yaşlı II. Abdülhamid'in fesli profil fotoğrafı",
    "bolumler": [
     {
      "start": 88.5,
@@ -733,17 +736,17 @@
     }
    ],
    "image": {
-    "local": "assets/belgeler/142_darulaceze_kapi.jpg",
+    "local": "assets/belgeler/142_illustration_1918.jpg",
     "fit": "doldur",
     "hiz": 1.0,
     "kirp": [
-     0.24,
-     0.145,
-     0.739,
-     0.835
+     0.078,
+     0.0,
+     0.922,
+     1.0
     ],
-    "odak_y": 0.45,
-    "baslik": "Darülaceze giriş kapısı, 1890'lar (Yıldız albümü) · kamu malı",
+    "odak_y": 0.3,
+    "baslik": "II. Abdülhamid, L'Illustration, 1918 · kamu malı",
     "kaynak": "Wikimedia Commons",
     "lisans": "Kamu malı"
    }

@@ -114,3 +114,9 @@
 142c_kartpostal_1908.jpg | Vive S. M. I. le Sultan! Abdoul Hamid Han II. Vive la Constitution! 11-24 Juillet 1908 - DPLA - 25f4bec144efff0cb748afd848358fda (page 1).jpg | Catsimpoolas, Nicholas | Public domain | https://commons.wikimedia.org/wiki/File:Vive_S._M._I._le_Sultan!_Abdoul_Hamid_Han_II._Vive_la_Constitution!_11-24_Juillet_1908_-_DPLA_-_25f4bec144efff0cb748afd848358fda_(page_1).jpg
 142c_gartenlaube_1884.jpg | Die Gartenlaube (1884) b 353.jpg | various | Public domain | https://commons.wikimedia.org/wiki/File:Die_Gartenlaube_(1884)_b_353.jpg
 142c_tugra.jpg | Executed by Sami Efendi - Tuğra (imperial monogram) of Sultan Abdülhamid II (r. 1876-1909) - Google Art Project.jpg | Executed by Sami Efendi 1838 Details on Google Art Project | Public domain | https://commons.wikimedia.org/wiki/File:Executed_by_Sami_Efendi_-_Tu%C4%9Fra_(imperial_monogram)_of_Sultan_Abd%C3%BClhamid_II_(r._1876-1909)_-_Google_Art_Project.jpg
+
+## v2 görselleri (03.12.2026, TEK1: "eskilerden de yenilerden de kullan")
+- 142_jonturk_heyet.jpg | Ahrar-i Osmaniye Heyeti.jpg | Boghos Tarkulian | kamu malı
+- 142_meclis1877_b.jpg | Opening of the Turkish Parliament by the Sultan, Dolma-Bagtche - ILN 7 Nisan 1877 | kamu malı (600 px, yumuşak)
+- 142_ah_ayakta.jpg = 092_abdulhamid (Abdullah Frères), 142_ah_oturan.jpg = 095_abdulhamid; tekrar onayı TEK1 03.12
+- Çıkarılanlar: gartenlaube_1884, selamlik1, herzl_1896, tugra, darulaceze_kapi (söz-görsel uyumu için)
