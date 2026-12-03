@@ -1,22 +1,82 @@
 {
  "bolum": "144",
- "min_w": 500,
+ "min_w": 400,
  "sorgular": [
-  "Terakkiperver Cumhuriyet Fırkası",
-  "Progressive Republican Party Turkey",
-  "Kazım Karabekir",
-  "Ali Fuat Cebesoy",
-  "Rauf Orbay",
-  "Refet Bele",
-  "Adnan Adıvar",
-  "Halide Edib 1924",
-  "Şeyh Said",
-  "Takrir-i Sükun",
-  "İstiklal Mahkemesi 1926",
-  "İzmir suikastı 1926",
-  "Ankara 1924 Meclis",
-  "Fethi Okyar 1925"
+  "Rüştü Paşa 1926",
+  "Rüştü Paşa Erzurum",
+  "İsmet İnönü 1925",
+  "İsmet Pasha 1924",
+  "Ankara Grand National Assembly 1920s",
+  "Büyük Millet Meclisi 1925",
+  "İzmir 1926 Mustafa Kemal",
+  "Kazım Karabekir Pasha uniform",
+  "İstiklal Mahkemesi"
  ],
  "incele": [],
- "indir": []
+ "indir": [
+  {
+   "file": "Progressive Republican Party.jpg",
+   "ad": "144_tcf_grup"
+  },
+  {
+   "file": "Terakkiperver Cumhuriyet Fırkası.jpg",
+   "ad": "144_tcf_gazete"
+  },
+  {
+   "file": "Kazım Karabekir.jpg",
+   "ad": "144_karabekir"
+  },
+  {
+   "file": "Ali Fuat Bey 1915.jpg",
+   "ad": "144_alifuat_cadir"
+  },
+  {
+   "file": "Ali Fuat Bey and staffs 1915.jpg",
+   "ad": "144_alifuat_kurmay"
+  },
+  {
+   "file": "Ali Fuad Bey verabschiedet in der Wüste Truppen, die am Kanal eingesetzt werden sollen.jpg",
+   "ad": "144_alifuat_atli"
+  },
+  {
+   "file": "Rauf Orbay 1922.jpg",
+   "ad": "144_rauf_1922"
+  },
+  {
+   "file": "Refet Bele War of Independence.jpg",
+   "ad": "144_refet"
+  },
+  {
+   "file": "Refed Pasha leaving court.JPG",
+   "ad": "144_refet_mahkeme"
+  },
+  {
+   "file": "Mustafa Kemal Pasha and Refet Pasha at the Ankara Hippodrome in 1921.jpg",
+   "ad": "144_refet_mk_1921"
+  },
+  {
+   "file": "Ismet İnönü et Adnan Adıvar à la Sublime Porte (à Istanbul) après le retour d'Ismet de Lausanne (10 août 1923) - btv1b531185638.jpg",
+   "ad": "144_ismet_adnan"
+  },
+  {
+   "file": "Sheikh Said.jpg",
+   "ad": "144_seyhsaid"
+  },
+  {
+   "file": "Sheikh Sherif, Sheikh Said, Major Kasim.jpg",
+   "ad": "144_seyhsaid_grup"
+  },
+  {
+   "file": "Map of Sheikh Said rebellion, 1925.jpg",
+   "ad": "144_harita"
+  },
+  {
+   "file": "Milliyet Newspaper 14 July 1926.jpg",
+   "ad": "144_milliyet_1926"
+  },
+  {
+   "file": "Map Vakit Newspaper 21 June 1926.png",
+   "ad": "144_vakit_1926"
+  }
+ ]
 }
