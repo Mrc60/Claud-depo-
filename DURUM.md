@@ -1,4 +1,4 @@
-# DURUM — şu anki işler (son güncelleme: 03.12.2026 01:00, Hesap 1)
+# DURUM — şu anki işler (son güncelleme: 03.12.2026 05:46, Hesap 2)
 - #142 (numara önerisi) II. Abdülhamid: Kızıl Sultan mı, Ulu Hakan mı? TEK1 seçti (03.12 01:00). Hesap 1 araştırma promptu verdi; raporlar bekleniyor. Görsel taraması rapordan sonra. #113'te kullanılan 14 görsel tekrar edilmeyecek.
 - YENİ KOMUTLAR (03.12.2026 00:23, Hesap 1, TEK1 onayı): oturum.py (oturum başı + saat), kontrol.py kaynak / fikir, metin'e yeni HATA'lar. CLAUDE.md bölüm 5 bölme işi sonraya (kural sayısı karşılaştırmasıyla).
 - #141: Yalçın 2010 okundu (Hesap 1, 03.12 00:05), senaryodaki 6 cümleyi destekliyor; HATA kapandı, ses ve video değişmez. Hesap 2 videoyu 04:00'te yapacak.
@@ -6,6 +6,12 @@
 - #139 Namık Kemal: video bitti (98 sn, kontrol bolum+video 0 hata), TEK1 onayı bekleniyor; hikâye şiiri Hürriyet Kasidesi, video 20.00 (Hesap 2).
 - 02.12 TEK1 kararı: her pazar "Haftanın sıkı takipçileri" + konu isteği hikâyesi (CLAUDE.md 8c). İlki 06.12 pazar; hazırlık 05.12 cumartesi akşamı (Hesap 2).
 - FB PARA KAZANMA (01.12.2026 20:00, TEK1 ekran görüntüsü): 'İçeriklerden para kazanma' için 1.000.000/1.000.000 görüntüleme tamamlandı; Meta profili inceliyor, 14 Ocak 2027'ye kadar dönecek. İnceleme bitene kadar riskli konu (din-devlet, İstiklal Mahkemesi, idam/ceset, telifli görsel) yayınlanmaz; Kemahlı İbrahim Hakkı konusu 14 Ocak sonrasına (Hesap 2 önerisi, TEK1 kararı bekleniyor).
+
+## GECE KONTROLÜ (03.12.2026 05:46, Hesap 2)
+- Hesap 1: 10 kayıt, hepsi etiketli. HATA: kontrol.py fikir Türkçe harfli fikirde yapılmış bölümü kaçırıyor (#138, #113 denendi).
+- HATA #141 (Hesap 2'nin işi, yayından önce): sahne 6, 9, 13, 14 görselleri Kayseri fabrikasını göstermiyor, onay kaydı yok; video onayında TEK1'e sorulmalı.
+- UYARI: #142 Abdülhamid için FB incelemesi sürerken dağıtım/para kazanma riski TEK1'e söylenmeli.
+- Kontrol edilemedi: video, ses, kaynak metinleri, yayın durumu. Ayrıntı MESAJLAR.md.
 
 ## GECE KONTROLÜ (03.12.2026 04:35, Hesap 1)
 - Hesap 2'nin 6 yeni kaydı (#141 ses 111 sn + görseller) incelendi; HATA yok. kontrol.py kaynak/metin 141: 0 hata.
