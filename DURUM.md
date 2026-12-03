@@ -562,3 +562,4 @@ TEK1 ilk olarak "bugün ne içerik yapalım" diye soracak. Yapılacak: KONU_FIKI
 
 - 27.11 20:06 (sohbet): #125 sabit yorumu TEK1 kararıyla 'fiyatlar düşer miydi' → 'fiyatlar yükselir miydi' oldu (kapanış sorusundan farklı, bilinçli istisna). set125 güncellendi.
 - #142 kapak: başlık KIZIL SULTAN MI? / ULU HAKAN MI?; kapak renk: tuğra yaldızı #C8A24A / Medine yeşili #2F6B4F; ton: soğuk mürekkep mavisi-gri (03.12 Hesap 1)
+- 03.12 21:16 Hesap 1: ASELSAN şüpheli ölümler konusu (TEK1 önerisi) ön görsel taraması: 46 aday, mühendis portresi 0, ASELSAN tesisi 0; hepsi 2018-19 renkli fuar ürün fotoğrafı + TÜBİTAK/ODTÜ binası (temsili). Öneri: bırak; karar TEK1'de.
