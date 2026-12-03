@@ -469,7 +469,7 @@
    "image": {
     "local": "assets/belgeler/143_schwartz_1960.png",
     "fit": "doldur",
-    "hiz": 1.0,
+    "hiz": 0.3,
     "kirp": [
      0.053,
      0.0,
