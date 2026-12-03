@@ -1,5 +1,5 @@
 # DURUM — şu anki işler (son güncelleme: 03.12.2026 17:43, Hesap 1)
-- #142 Abdülhamid: video v2 hazır (TEK1 18:03 düzeltmeleri: 14-20 sn takası, söz sahnesinde Abdülhamid, Jön Türk/1877 Meclis görselleri; 31917bd), kontrol.py video 0 hata; TEK1 setleri istedi, set142 verildi (kontrol 0 hata). Kapak: başlık onayı bekleniyor; önerilen renk: tuğra yaldızı #C8A24A / Medine yeşili #2F6B4F; ton: soğuk mürekkep mavisi-gri.
+- #142 Abdülhamid: video v2 hazır (TEK1 18:03 düzeltmeleri: 14-20 sn takası, söz sahnesinde Abdülhamid, Jön Türk/1877 Meclis görselleri; 31917bd), kontrol.py video 0 hata; TEK1 setleri istedi, set142 verildi (kontrol 0 hata). Kapak promptu verildi.
 - #142 (numara önerisi) II. Abdülhamid: Kızıl Sultan mı, Ulu Hakan mı? TEK1 seçti (03.12 01:00). Hesap 1 araştırma promptu verdi; raporlar bekleniyor. Görsel taraması rapordan sonra. #113'te kullanılan 14 görsel tekrar edilmeyecek.
 - YENİ KOMUTLAR (03.12.2026 00:23, Hesap 1, TEK1 onayı): oturum.py (oturum başı + saat), kontrol.py kaynak / fikir, metin'e yeni HATA'lar. CLAUDE.md bölüm 5 bölme işi sonraya (kural sayısı karşılaştırmasıyla).
 - #141: Yalçın 2010 okundu (Hesap 1, 03.12 00:05), senaryodaki 6 cümleyi destekliyor; HATA kapandı, ses ve video değişmez. Hesap 2 videoyu 04:00'te yapacak.
@@ -561,3 +561,4 @@ TEK1 ilk olarak "bugün ne içerik yapalım" diye soracak. Yapılacak: KONU_FIKI
 - 24.11 20:03 (sohbet): #118 sabit yorumu TEK1 kararıyla değişti → "Son padişahın bir daha İstanbul'a dönemediğini biliyor muydunuz? 👇" (kapanış sorusundan farklı, bilinçli istisna: 'kaçtı mı' kavga çıkarıyordu). set118 güncellendi.
 
 - 27.11 20:06 (sohbet): #125 sabit yorumu TEK1 kararıyla 'fiyatlar düşer miydi' → 'fiyatlar yükselir miydi' oldu (kapanış sorusundan farklı, bilinçli istisna). set125 güncellendi.
+- #142 kapak: başlık KIZIL SULTAN MI? / ULU HAKAN MI?; kapak renk: tuğra yaldızı #C8A24A / Medine yeşili #2F6B4F; ton: soğuk mürekkep mavisi-gri (03.12 Hesap 1)
