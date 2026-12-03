@@ -1,18 +1,16 @@
 {
  "bolum": "141",
- "min_w": 400,
- "sorgular": [
-  "İsmet İnönü 1925",
-  "İsmet İnönü 1926",
-  "İsmet Paşa",
-  "Ismet Inonu 1920s",
-  "İsmet İnönü 1927",
-  "Kayseri tayyare fabrikası",
-  "Kayseri aircraft factory",
-  "Kayseri 1926",
-  "TOMTAŞ",
-  "Kayseri hava ikmal"
- ],
+ "min_w": 300,
+ "sorgular": [],
  "incele": [],
- "indir": []
+ "indir": [
+  {
+   "file": "File:Pietro Canonica, 1927 - Museo Pietro Canonica - Villa Borghese - Rome, Italy - DSC05054.jpg",
+   "ad": "141_ismet_1927.jpg"
+  },
+  {
+   "file": "File:Ismet Inonu portrait.jpg",
+   "ad": "141_ismet_portre.jpg"
+  }
+ ]
 }
