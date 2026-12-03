@@ -15,11 +15,12 @@ K={
 'ni':k('141_nieuport_tr.jpg',"Türk hava kuvvetlerinde Nieuport uçağı ve pilotlar · kamu malı","Kamu malı","Uçağın önünde oturan Türk pilotlar ve askerler",.45),
 'a3':k('141_a35w.jpg',"Junkers A35 çizimi (1927) · Le Document aéronautique, kamu malı","Kamu malı","Junkers A35 deniz uçağı çizimi",.5),
 'hj':k('141_hugo_junkers_ba.jpg',"Hugo Junkers · Bundesarchiv, CC BY-SA 3.0 de","CC BY-SA 3.0 de","Siyah takım elbiseli Hugo Junkers portresi",.5,oy=.15),
-'co':k('141_corum.jpg',"Türk Tayyare Cemiyeti bağışı \"Çorum\" uçağı · kamu malı","Kamu malı","Gövdesinde Çorum yazan Türk uçağı",.5),
 'ks':k('141_kayseri_lise1930.png',"Kayseri (19 Kasım 1930) · kamu malı","Kamu malı","Kayseri'de bir okul önünde toplanan kalabalık (1930)",.5),
-'im':k('141_izmir_mektep.jpg',"Türk Tayyare Cemiyeti bağışı \"İzmir Mektepliler\" uçağı · kamu malı","Kamu malı","Gövdesinde İzmir Mektepliler yazan uçak",.5),
 'f1':k('141_junkers_f13.jpg',"Kayseri'de TOMTAŞ hangarları ve Türk Junkers F13 (1925) · kamu malı","Kamu malı","Yarım daire hangarların önünde tek motorlu Junkers F13",.45),
 'hy':k('141_hava_yollari1925.jpg',"Türkiye hava yolları haritası (1925) · Francis J. Field, kamu malı","Kamu malı","Batı Anadolu hava yollarını gösteren eski harita (İngilizce)",.5,hz=0.5,box=(0.04,0.96,0.03,0.97)),
+'g23':k('141_g23_cizim.png',"Junkers G.23 çizimi (1926) · Les Ailes, kamu malı","Kamu malı","Üç motorlu Junkers yolcu uçağının önden, yandan ve üstten çizimi",.5),
+'an':k('141_a35_naca.png',"Junkers A35 çizimi · NACA, kamu malı","Kamu malı","Junkers A35 uçağının ölçülü teknik çizimi",.5),
+'g24':k('141_g24_kabin.jpg',"Junkers G.24 yolcu kabini (1926) · L'Aéronautique, kamu malı","Kamu malı","Junkers yolcu uçağının içi: deri koltuklar ve pencereler",.5),
 }
 from PIL import Image
 def kirp(f):

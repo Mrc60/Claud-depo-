@@ -1,0 +1,782 @@
+{
+ "series": "Sıradan Değil",
+ "voice": "ana",
+ "takip_cagrisi": false,
+ "episode": 141,
+ "slug": "kayseri_ucak",
+ "title": "Kayseri Uçak Fabrikası",
+ "youtube_title": "",
+ "youtube_description": "",
+ "sources": [
+  "Tayhani, Kayseri Tayyare Fabrikası, Atatürk Ansiklopedisi (2021)",
+  "Deniz, Türk-Alman ortaklığında TOMTAŞ (2018)",
+  "Yalçın, Kayseri Tayyare Fabrikası (2010)",
+  "Türk, Fahri, Belleten (2015)"
+ ],
+ "acilis": "İlk uçak fabrikası\niki yılda kapandı",
+ "dis_ses": {
+  "file": "assets/ses/141_kayseri_ucak.mp3",
+  "kesimler": [
+   [
+    [
+     0,
+     7.4
+    ]
+   ],
+   [
+    [
+     7.4,
+     12.6
+    ]
+   ],
+   [
+    [
+     12.6,
+     18.5
+    ]
+   ],
+   [
+    [
+     18.5,
+     25.4
+    ]
+   ],
+   [
+    [
+     25.4,
+     32.6
+    ]
+   ],
+   [
+    [
+     32.6,
+     39.4
+    ]
+   ],
+   [
+    [
+     39.4,
+     45.6
+    ]
+   ],
+   [
+    [
+     45.6,
+     52.8
+    ]
+   ],
+   [
+    [
+     52.8,
+     60.5
+    ]
+   ],
+   [
+    [
+     60.5,
+     65.2
+    ]
+   ],
+   [
+    [
+     65.2,
+     72.7
+    ]
+   ],
+   [
+    [
+     72.7,
+     78.4
+    ]
+   ],
+   [
+    [
+     78.4,
+     86.4
+    ]
+   ],
+   [
+    [
+     86.4,
+     91.5
+    ]
+   ],
+   [
+    [
+     91.5,
+     96.1
+    ]
+   ],
+   [
+    [
+     96.1,
+     103.7
+    ]
+   ],
+   [
+    [
+     103.7,
+     111.15
+    ]
+   ]
+  ]
+ },
+ "surum": 1,
+ "segments": [
+  {
+   "say": "Türkiyenin ilk uçak fabrikası 1926da Kayseride açıldı, ama iki yıl bile dolmadan kapandı.",
+   "caption": "Türkiye'nin ilk uçak fabrikası 1926'da Kayseri'de açıldı, ama iki yıl bile dolmadan kapandı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Uçak resmi ve Osmanlıca-Latin harfli Tomtasch yazısı (eski reklam)",
+   "bolumler": [
+    {
+     "start": 0,
+     "end": 2.0,
+     "n": 4
+    },
+    {
+     "start": 2.0,
+     "end": 5.06,
+     "n": 4
+    },
+    {
+     "start": 5.06,
+     "end": 7.4,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/141_tomtas_b.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.132,
+     0.02,
+     0.868,
+     0.98
+    ],
+    "baslik": "TOMTAŞ reklamı, 1920'ler · kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Oysa sözleşmeye göre, devletin bütün uçak siparişleri bu fabrikaya verilecekti.",
+   "caption": "Oysa sözleşmeye göre, devletin bütün uçak siparişleri bu fabrikaya verilecekti.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kanatlarında ay-yıldız ve kare işaret olan Junkers A20 uçakları",
+   "bolumler": [
+    {
+     "start": 7.4,
+     "end": 9.38,
+     "n": 4
+    },
+    {
+     "start": 9.38,
+     "end": 10.86,
+     "n": 4
+    },
+    {
+     "start": 10.86,
+     "end": 12.6,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/141_a20_sdasm.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.264,
+     0,
+     0.636,
+     1
+    ],
+    "baslik": "Türk Junkers A20 uçakları (1925) · SDASM Arşivi, kısıtlama yok",
+    "kaynak": "Commons",
+    "lisans": "Kısıtlama yok"
+   }
+  },
+  {
+   "say": "Ama fabrikaya iş verilmedi. Peki bu siparişleri kim, neden durdurdu?",
+   "caption": "Ama fabrikaya iş verilmedi. Peki bu siparişleri kim, neden durdurdu?",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Üç motorlu Junkers yolcu uçağının önden, yandan ve üstten çizimi",
+   "bolumler": [
+    {
+     "start": 12.6,
+     "end": 14.76,
+     "n": 4
+    },
+    {
+     "start": 14.76,
+     "end": 16.86,
+     "n": 4
+    },
+    {
+     "start": 16.86,
+     "end": 18.46,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/141_g23_cizim.png",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.249,
+     0,
+     0.751,
+     1
+    ],
+    "baslik": "Junkers G.23 çizimi (1926) · Les Ailes, kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Hikâye 1925te başladı. Türkiye, Alman uçak şirketi Junkersle eşit ortak oldu.",
+   "caption": "Hikâye 1925'te başladı. Türkiye, Alman uçak şirketi Junkers'le eşit ortak oldu.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Ak saçlı, takım elbiseli Hugo Junkers portresi",
+   "bolumler": [
+    {
+     "start": 18.5,
+     "end": 22.22,
+     "n": 4
+    },
+    {
+     "start": 22.22,
+     "end": 23.94,
+     "n": 4
+    },
+    {
+     "start": 23.94,
+     "end": 25.4,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/141_hugo_junkers1929.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.108,
+     0,
+     0.892,
+     1
+    ],
+    "odak_y": 0.15,
+    "baslik": "Hugo Junkers (1929) · Hugo Erfurth, kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Amaç, Kayseride uçak yapmaktı. 6 Ekim 1926da fabrika devlet töreniyle açıldı.",
+   "caption": "Amaç, Kayseri'de uçak yapmaktı. 6 Ekim 1926'da fabrika devlet töreniyle açıldı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Junkers A20 uçağının yandan ve üstten teknik çizimi",
+   "bolumler": [
+    {
+     "start": 25.4,
+     "end": 27.92,
+     "n": 4
+    },
+    {
+     "start": 27.92,
+     "end": 30.64,
+     "n": 4
+    },
+    {
+     "start": 30.64,
+     "end": 32.6,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/141_a20_cizim1927.png",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.237,
+     0,
+     0.763,
+     1
+    ],
+    "baslik": "Junkers A20 çizimi (1927) · Le Document aéronautique, kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "50 Türk ve 120 Alman çalışıyordu. Türk teknisyenler de eğitim için Almanyaya gönderildi.",
+   "caption": "50 Türk ve 120 Alman çalışıyordu. Türk teknisyenler de eğitim için Almanya'ya gönderildi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Atölyede uçak motorları başında üniformalı teknisyenler",
+   "bolumler": [
+    {
+     "start": 32.6,
+     "end": 33.94,
+     "n": 4
+    },
+    {
+     "start": 33.94,
+     "end": 36.6,
+     "n": 4
+    },
+    {
+     "start": 36.6,
+     "end": 39.4,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/141_izmir_atolye.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.189,
+     0,
+     0.611,
+     1
+    ],
+    "baslik": "İzmir bakım atölyesinde Türk teknisyenler · kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Ama ortaklık daha başta sarsıldı. Junkers, Almanyada büyük bir mali bunalımın içindeydi.",
+   "caption": "Ama ortaklık daha başta sarsıldı. Junkers, Almanya'da büyük bir mali bunalımın içindeydi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Havadan Junkers fabrikası: hangarlar ve fabrika binaları",
+   "bolumler": [
+    {
+     "start": 39.4,
+     "end": 40.84,
+     "n": 4
+    },
+    {
+     "start": 40.84,
+     "end": 43.54,
+     "n": 4
+    },
+    {
+     "start": 43.54,
+     "end": 45.6,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/141_dessau.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.169,
+     0,
+     0.471,
+     1
+    ],
+    "baslik": "Dessau'daki Junkers fabrikası · Bundesarchiv, CC BY-SA 3.0 de",
+    "kaynak": "Commons",
+    "lisans": "CC BY-SA 3.0 de"
+   }
+  },
+  {
+   "say": "Kendi payını nakit koymak yerine patent hakkı olarak saymak istedi. Başbakan İsmet Paşa ise buna razı olmadı.",
+   "caption": "Kendi payını nakit koymak yerine patent hakkı olarak saymak istedi. Başbakan İsmet Paşa ise buna razı olmadı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Masada kâğıtların başında oturan Hugo Junkers",
+   "bolumler": [
+    {
+     "start": 45.6,
+     "end": 46.96,
+     "n": 4
+    },
+    {
+     "start": 46.96,
+     "end": 48.56,
+     "n": 4
+    },
+    {
+     "start": 48.56,
+     "end": 50.58,
+     "n": 4
+    },
+    {
+     "start": 50.58,
+     "end": 52.8,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/141_hugo_junkers_b.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.092,
+     0,
+     0.908,
+     1
+    ],
+    "odak_y": 0.15,
+    "baslik": "Hugo Junkers masa başında · kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Fabrika hazırdı ve iş bekliyordu. Ama devletin havacılık işlerine bakan Hava Müsteşarlığı fabrikaya iş vermedi.",
+   "caption": "Fabrika hazırdı ve iş bekliyordu. Ama devletin havacılık işlerine bakan Hava Müsteşarlığı fabrikaya iş vermedi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Uçağın önünde oturan Türk pilotlar ve askerler",
+   "bolumler": [
+    {
+     "start": 52.8,
+     "end": 54.34,
+     "n": 4
+    },
+    {
+     "start": 54.34,
+     "end": 56.6,
+     "n": 4
+    },
+    {
+     "start": 56.6,
+     "end": 58.5,
+     "n": 4
+    },
+    {
+     "start": 58.5,
+     "end": 60.5,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/141_nieuport_tr.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.239,
+     0,
+     0.661,
+     1
+    ],
+    "baslik": "Türk hava kuvvetlerinde Nieuport uçağı ve pilotlar · kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Junkersin batacağı söylentileri yayılınca uçak siparişleri de verilmedi.",
+   "caption": "Junkers'in batacağı söylentileri yayılınca uçak siparişleri de verilmedi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Siyah takım elbiseli Hugo Junkers portresi",
+   "bolumler": [
+    {
+     "start": 60.5,
+     "end": 63.0,
+     "n": 4
+    },
+    {
+     "start": 63.0,
+     "end": 65.2,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/141_hugo_junkers_ba.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.056,
+     0,
+     0.944,
+     1
+    ],
+    "odak_y": 0.15,
+    "baslik": "Hugo Junkers · Bundesarchiv, CC BY-SA 3.0 de",
+    "kaynak": "Commons",
+    "lisans": "CC BY-SA 3.0 de"
+   }
+  },
+  {
+   "say": "Kayseride çoğunlukla Junkers uçaklarının bakımı yapıldı. Sonunda 1928de ortaklık bitti.",
+   "caption": "Kayseri'de çoğunlukla Junkers uçaklarının bakımı yapıldı. Sonunda 1928'de ortaklık bitti.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Junkers A35 deniz uçağı çizimi",
+   "bolumler": [
+    {
+     "start": 65.2,
+     "end": 67.72,
+     "n": 4
+    },
+    {
+     "start": 67.72,
+     "end": 71.16,
+     "n": 4
+    },
+    {
+     "start": 71.16,
+     "end": 72.7,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/141_a35w.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.358,
+     0,
+     0.642,
+     1
+    ],
+    "baslik": "Junkers A35 çizimi (1927) · Le Document aéronautique, kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Junkers bütün hisselerini 520.000 liraya Türk Tayyare Cemiyetine bıraktı.",
+   "caption": "Junkers bütün hisselerini 520.000 liraya Türk Tayyare Cemiyeti'ne bıraktı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Pervaneli uçağın önünde paltolu, şapkalı adamlar",
+   "bolumler": [
+    {
+     "start": 72.7,
+     "end": 75.16,
+     "n": 4
+    },
+    {
+     "start": 75.16,
+     "end": 76.72,
+     "n": 4
+    },
+    {
+     "start": 76.72,
+     "end": 78.4,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/141_junkers_ekip.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.211,
+     0,
+     0.589,
+     1
+    ],
+    "odak_y": 0.25,
+    "baslik": "Hugo Junkers ve çalışma arkadaşları · Bundesarchiv, CC BY-SA 3.0 de",
+    "kaynak": "Commons",
+    "lisans": "CC BY-SA 3.0 de"
+   }
+  },
+  {
+   "say": "Fabrika 1930larda devletin elinde yeniden açıldı ve başka ülkelerin lisansıyla 100den fazla uçak üretti.",
+   "caption": "Fabrika 1930'larda devletin elinde yeniden açıldı ve başka ülkelerin lisansıyla 100'den fazla uçak üretti.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kayseri'de bir okul önünde toplanan kalabalık (1930)",
+   "bolumler": [
+    {
+     "start": 78.4,
+     "end": 81.18,
+     "n": 4
+    },
+    {
+     "start": 81.18,
+     "end": 82.88,
+     "n": 4
+    },
+    {
+     "start": 82.88,
+     "end": 85.2,
+     "n": 4
+    },
+    {
+     "start": 85.2,
+     "end": 86.4,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/141_kayseri_lise1930.png",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.323,
+     0,
+     0.677,
+     1
+    ],
+    "baslik": "Kayseri (19 Kasım 1930) · kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Ama Amerikadan hazır uçaklar gelmeye başlayınca uçak üretiminden vazgeçildi.",
+   "caption": "Ama Amerika'dan hazır uçaklar gelmeye başlayınca uçak üretiminden vazgeçildi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Havadan hava alanı: dizili uçaklar, hangarlar, kıvrılan nehir",
+   "bolumler": [
+    {
+     "start": 86.4,
+     "end": 88.0,
+     "n": 4
+    },
+    {
+     "start": 88.0,
+     "end": 91.5,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/141_eskisehir1925.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.302,
+     0.03,
+     0.698,
+     0.97
+    ],
+    "baslik": "Eskişehir hava alanı, havadan (1925) · kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Bugün aynı tesiste uçak yapılmıyor, uçakların bakımı yapılıyor.",
+   "caption": "Bugün aynı tesiste uçak yapılmıyor, uçakların bakımı yapılıyor.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Yarım daire hangarların önünde tek motorlu Junkers F13",
+   "bolumler": [
+    {
+     "start": 91.5,
+     "end": 93.0,
+     "n": 4
+    },
+    {
+     "start": 93.0,
+     "end": 96.08,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/141_junkers_f13.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.315,
+     0,
+     0.585,
+     1
+    ],
+    "baslik": "Kayseri'de TOMTAŞ hangarları ve Türk Junkers F13 (1925) · kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Peki sizce bu fabrikayı batıran Junkersin iflası mıydı, yoksa siparişi vermeyen kendi devletimiz mi?",
+   "caption": "Peki sizce bu fabrikayı batıran Junkers'in iflası mıydı, yoksa siparişi vermeyen kendi devletimiz mi?",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Junkers yolcu uçağının içi: deri koltuklar ve pencereler",
+   "bolumler": [
+    {
+     "start": 96.1,
+     "end": 97.94,
+     "n": 4
+    },
+    {
+     "start": 97.94,
+     "end": 100.22,
+     "n": 4
+    },
+    {
+     "start": 100.22,
+     "end": 102.32,
+     "n": 4
+    },
+    {
+     "start": 102.32,
+     "end": 103.7,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/141_g24_kabin.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.262,
+     0,
+     0.738,
+     1
+    ],
+    "baslik": "Junkers G.24 yolcu kabini (1926) · L'Aéronautique, kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "caption": "Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Junkers A35 uçağının ölçülü teknik çizimi",
+   "bolumler": [
+    {
+     "start": 103.7,
+     "end": 106.66,
+     "n": 4
+    },
+    {
+     "start": 106.66,
+     "end": 109.06,
+     "n": 4
+    },
+    {
+     "start": 109.06,
+     "end": 111.15,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/141_a35_naca.png",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.123,
+     0,
+     0.877,
+     1
+    ],
+    "baslik": "Junkers A35 çizimi · NACA, kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  }
+ ]
+}
