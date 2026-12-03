@@ -1,0 +1,829 @@
+{
+ "series": "Sıradan Değil",
+ "voice": "ana",
+ "takip_cagrisi": false,
+ "episode": 144,
+ "slug": "terakkiperver",
+ "title": "Kapatılan ilk muhalefet partisi",
+ "youtube_title": "",
+ "youtube_description": "",
+ "sources": 10,
+ "acilis": "Zafer komutanları\nsanık sandalyesinde",
+ "dis_ses": {
+  "file": "assets/ses/144_terakkiperver.mp3",
+  "kesimler": [
+   [
+    [
+     0.0,
+     4.5
+    ]
+   ],
+   [
+    [
+     4.5,
+     9.4
+    ]
+   ],
+   [
+    [
+     9.4,
+     15.6
+    ]
+   ],
+   [
+    [
+     15.6,
+     20.3
+    ]
+   ],
+   [
+    [
+     20.3,
+     25.1
+    ]
+   ],
+   [
+    [
+     25.1,
+     35.1
+    ]
+   ],
+   [
+    [
+     35.1,
+     40.2
+    ]
+   ],
+   [
+    [
+     40.2,
+     45.3
+    ]
+   ],
+   [
+    [
+     45.3,
+     53.2
+    ]
+   ],
+   [
+    [
+     53.2,
+     59.6
+    ]
+   ],
+   [
+    [
+     59.6,
+     64.8
+    ]
+   ],
+   [
+    [
+     64.8,
+     69.7
+    ]
+   ],
+   [
+    [
+     69.7,
+     74.4
+    ]
+   ],
+   [
+    [
+     74.4,
+     79.0
+    ]
+   ],
+   [
+    [
+     79.0,
+     84.3
+    ]
+   ],
+   [
+    [
+     84.3,
+     88.9
+    ]
+   ],
+   [
+    [
+     88.9,
+     96.5
+    ]
+   ],
+   [
+    [
+     96.5,
+     103.97
+    ]
+   ]
+  ]
+ },
+ "segments": [
+  {
+   "say": "Kurtuluş Savaşını kazanan paşalar, sadece birkaç yıl sonra kendi",
+   "caption": "Kurtuluş Savaşı'nı kazanan paşalar, sadece birkaç yıl sonra kendi",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Terakkiperver Cumhuriyet Fırkası kurucuları kalpaklı ve fesli, bir binanın önünde",
+   "bolumler": [
+    {
+     "start": 0.0,
+     "end": 2.2,
+     "n": 4
+    },
+    {
+     "start": 2.2,
+     "end": 3.46,
+     "n": 3
+    },
+    {
+     "start": 3.46,
+     "end": 4.5,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/144_tcf_grup.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.237,
+     0.0,
+     0.603,
+     1.0
+    ],
+    "odak_y": 0.3,
+    "baslik": "Terakkiperver Cumhuriyet Fırkası kurucuları, 1924 · kamu malı",
+    "kaynak": "Wikimedia Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "kurdukları devletin mahkemesinde sanık sandalyesine oturdu. Üstelik içlerinden",
+   "caption": "kurdukları devletin mahkemesinde sanık sandalyesine oturdu. Üstelik içlerinden",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "İsmail Canbolat Bey İstiklal Mahkemesi'nde sanık sandalyesinde oturuyor",
+   "bolumler": [
+    {
+     "start": 4.5,
+     "end": 6.72,
+     "n": 4
+    },
+    {
+     "start": 6.72,
+     "end": 9.4,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/144_canbolat_mahkeme.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.192,
+     0.0,
+     1.0,
+     1.0
+    ],
+    "odak_y": 0.4,
+    "baslik": "İsmail Canbolat Bey İzmir'de İstiklal Mahkemesi duruşmasında, 1926 · kamu malı",
+    "kaynak": "Wikimedia Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "biri, o mahkemeden sağ çıkamadı. Bu komutanların başına bunlar nasıl geldi?",
+   "caption": "biri, o mahkemeden sağ çıkamadı. Bu komutanların başına bunlar nasıl geldi?",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Abidin Bey duruşmada sandalyede, eli yüzünde düşünceli",
+   "bolumler": [
+    {
+     "start": 9.4,
+     "end": 10.98,
+     "n": 4
+    },
+    {
+     "start": 10.98,
+     "end": 13.36,
+     "n": 4
+    },
+    {
+     "start": 13.36,
+     "end": 15.6,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/144_abidin_mahkeme.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.082,
+     0.0,
+     0.918,
+     1.0
+    ],
+    "odak_y": 0.3,
+    "baslik": "Abidin Bey İzmir'de İstiklal Mahkemesi duruşmasında, 1926 · kamu malı",
+    "kaynak": "Wikimedia Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "1924te Kâzım Karabekir, Ali Fuat Cebesoy ve Refet Bele,",
+   "caption": "1924'te Kâzım Karabekir, Ali Fuat Cebesoy ve Refet Bele,",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kâzım Karabekir'in sivil kıyafetli portresi",
+   "bolumler": [
+    {
+     "start": 15.6,
+     "end": 18.16,
+     "n": 4
+    },
+    {
+     "start": 18.16,
+     "end": 19.3,
+     "n": 3
+    },
+    {
+     "start": 19.3,
+     "end": 20.3,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/144_karabekir.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.085,
+     0.0,
+     0.915,
+     1.0
+    ],
+    "odak_y": 0.3,
+    "baslik": "Kâzım Karabekir · kamu malı",
+    "kaynak": "Wikimedia Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "iktidar partisinden ayrılıp Cumhuriyetin ilk muhalefet partisini kurdu:",
+   "caption": "iktidar partisinden ayrılıp Cumhuriyetin ilk muhalefet partisini kurdu:",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Ali Fuat Bey çadırın önünde masada, yanında subaylar",
+   "bolumler": [
+    {
+     "start": 20.3,
+     "end": 23.0,
+     "n": 4
+    },
+    {
+     "start": 23.0,
+     "end": 25.1,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/144_alifuat_cadir.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.149,
+     0.0,
+     0.551,
+     1.0
+    ],
+    "odak_y": 0.3,
+    "baslik": "Ali Fuat (Cebesoy) Bey karargâhında, 1915 · kamu malı",
+    "kaynak": "Wikimedia Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Terakkiperver Cumhuriyet Fırkası. Ancak programlarındaki tek bir cümle, başlarını derde sokacaktı: Fırka, dinî inançlara saygılıdır.",
+   "caption": "Terakkiperver Cumhuriyet Fırkası. Ancak programlarındaki tek bir cümle, başlarını derde sokacaktı: Fırka, dinî inançlara saygılıdır.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Dönem dergisinde Rauf Bey, Kâzım Karabekir ve Refet Paşa fotoğrafları, altta kalabalık",
+   "bolumler": [
+    {
+     "start": 25.1,
+     "end": 28.04,
+     "n": 4
+    },
+    {
+     "start": 28.04,
+     "end": 29.96,
+     "n": 4
+    },
+    {
+     "start": 29.96,
+     "end": 32.62,
+     "n": 4
+    },
+    {
+     "start": 32.62,
+     "end": 35.1,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/144_tcf_gazete.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0.018,
+     0.0,
+     0.982,
+     1.0
+    ],
+    "odak_y": 0.2,
+    "baslik": "Rauf Bey, Kâzım Karabekir Paşa ve Refet Paşa; altta İstanbul halkı · dönem dergisi, kamu malı",
+    "kaynak": "Wikimedia Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Çünkü birkaç ay sonra Doğuda Şeyh Said İsyanı çıktı. Mahkeme, bazı",
+   "caption": "Çünkü birkaç ay sonra Doğu'da Şeyh Said İsyanı çıktı. Mahkeme, bazı",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Şeyh Said beyaz sarıklı, uzun sakallı oturuyor",
+   "bolumler": [
+    {
+     "start": 35.1,
+     "end": 36.52,
+     "n": 4
+    },
+    {
+     "start": 36.52,
+     "end": 38.4,
+     "n": 4
+    },
+    {
+     "start": 38.4,
+     "end": 40.2,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/144_seyhsaid.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.125,
+     0.0,
+     0.875,
+     1.0
+    ],
+    "odak_y": 0.3,
+    "baslik": "Şeyh Said, 1925 · kamu malı",
+    "kaynak": "Wikimedia Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "kişilerin ifadelerine dayanarak partinin bölgedeki bütün şubelerini kapattı.",
+   "caption": "kişilerin ifadelerine dayanarak partinin bölgedeki bütün şubelerini kapattı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Şeyh Said ve yanındakiler sarıklı, toplu fotoğraf",
+   "bolumler": [
+    {
+     "start": 40.2,
+     "end": 42.62,
+     "n": 4
+    },
+    {
+     "start": 42.62,
+     "end": 45.3,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/144_seyhsaid_grup.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.192,
+     0.0,
+     1.0,
+     1.0
+    ],
+    "odak_y": 0.3,
+    "baslik": "Şeyh Said ve yanındakiler, 1925 · kamu malı",
+    "kaynak": "Wikimedia Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "3 Haziran 1925te ise hükümet partiyi tamamen kapattı. Parti sadece yedi ay yaşayabildi.",
+   "caption": "3 Haziran 1925'te ise hükümet partiyi tamamen kapattı. Parti sadece yedi ay yaşayabildi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Parti başkanı Kâzım Karabekir askeri üniformalı, oval çerçeveli portre",
+   "bolumler": [
+    {
+     "start": 45.3,
+     "end": 47.7,
+     "n": 4
+    },
+    {
+     "start": 47.7,
+     "end": 50.44,
+     "n": 4
+    },
+    {
+     "start": 50.44,
+     "end": 51.8,
+     "n": 3
+    },
+    {
+     "start": 51.8,
+     "end": 53.2,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/144_karabekir_album.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.076,
+     0.0,
+     0.924,
+     1.0
+    ],
+    "odak_y": 0.25,
+    "baslik": "Kâzım Karabekir, Anadolu Hediyesi albümünden · kamu malı",
+    "kaynak": "Wikimedia Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Asıl darbe ise bir yıl sonra geldi. İzmirde Mustafa Kemale suikast hazırlandığı ortaya çıkınca,",
+   "caption": "Asıl darbe ise bir yıl sonra geldi. İzmir'de Mustafa Kemal'e suikast hazırlandığı ortaya çıkınca,",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Vakit gazetesinde İzmir suikast planının krokisi, köşede Ziya Hurşit fotoğrafı",
+   "bolumler": [
+    {
+     "start": 53.2,
+     "end": 54.64,
+     "n": 4
+    },
+    {
+     "start": 54.64,
+     "end": 56.5,
+     "n": 4
+    },
+    {
+     "start": 56.5,
+     "end": 58.52,
+     "n": 4
+    },
+    {
+     "start": 58.52,
+     "end": 59.6,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/144_vakit_1926.png",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0.354,
+     0.0,
+     0.846,
+     1.0
+    ],
+    "odak_y": 0.3,
+    "baslik": "Vakit gazetesi, 21 Haziran 1926: suikastın planlandığı Kemeraltı krokisi · kamu malı",
+    "kaynak": "Wikimedia Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "partinin önde gelen isimleri tutuklandı. Üstelik haklarında suikastla bağlantılı",
+   "caption": "partinin önde gelen isimleri tutuklandı. Üstelik haklarında suikastla bağlantılı",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "İstiklal Mahkemesi'nin üç üyesi otomobilde",
+   "bolumler": [
+    {
+     "start": 59.6,
+     "end": 61.32,
+     "n": 4
+    },
+    {
+     "start": 61.32,
+     "end": 63.5,
+     "n": 3
+    },
+    {
+     "start": 63.5,
+     "end": 64.8,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/144_istiklal_heyet.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.511,
+     0.0,
+     0.889,
+     1.0
+    ],
+    "odak_y": 0.4,
+    "baslik": "İstiklal Mahkemesi'nin üç üyesi, İzmir 1926 · kamu malı",
+    "kaynak": "Wikimedia Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "somut delil bulunmadığı yönündeki itirazlara rağmen tutuklamalar sürdü.",
+   "caption": "somut delil bulunmadığı yönündeki itirazlara rağmen tutuklamalar sürdü.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Refet Paşa kalpaklı, askeri üniformalı portre",
+   "bolumler": [
+    {
+     "start": 64.8,
+     "end": 66.72,
+     "n": 4
+    },
+    {
+     "start": 66.72,
+     "end": 69.7,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/144_refet.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.056,
+     0.0,
+     0.944,
+     1.0
+    ],
+    "odak_y": 0.25,
+    "baslik": "Refet (Bele) Paşa · kamu malı",
+    "kaynak": "Wikimedia Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Başbakan İsmet Paşa bile delil yetersizliğine dikkat çekerek itiraz etti.",
+   "caption": "Başbakan İsmet Paşa bile delil yetersizliğine dikkat çekerek itiraz etti.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Başbakan İsmet Paşa'nın sivil kıyafetli portresi",
+   "bolumler": [
+    {
+     "start": 69.7,
+     "end": 71.26,
+     "n": 4
+    },
+    {
+     "start": 71.26,
+     "end": 73.34,
+     "n": 4
+    },
+    {
+     "start": 73.34,
+     "end": 74.4,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/144_ismet_portre.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.112,
+     0.0,
+     0.888,
+     1.0
+    ],
+    "odak_y": 0.25,
+    "baslik": "İsmet (İnönü) Paşa · kamu malı",
+    "kaynak": "Wikimedia Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Sonunda Kâzım Karabekir, Ali Fuat ve Refet beraat etti.",
+   "caption": "Sonunda Kâzım Karabekir, Ali Fuat ve Refet beraat etti.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Refet Paşa elinde şapkasıyla mahkeme kapısından çıkıyor",
+   "bolumler": [
+    {
+     "start": 74.4,
+     "end": 76.74,
+     "n": 4
+    },
+    {
+     "start": 76.74,
+     "end": 77.76,
+     "n": 3
+    },
+    {
+     "start": 77.76,
+     "end": 79.0,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/144_refet_mahkeme.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.313,
+     0.0,
+     0.687,
+     1.0
+    ],
+    "odak_y": 0.3,
+    "baslik": "Refet Paşa İzmir'de mahkemeden çıkarken, 1926 · kamu malı",
+    "kaynak": "Wikimedia Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Ancak aynı davada Rüştü Paşa idam edildi. O sırada yurt dışında bulunan",
+   "caption": "Ancak aynı davada Rüştü Paşa idam edildi. O sırada yurt dışında bulunan",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Milliyet gazetesinin karar günü ön sayfası, sanıkların fotoğrafları",
+   "bolumler": [
+    {
+     "start": 79.0,
+     "end": 80.96,
+     "n": 4
+    },
+    {
+     "start": 80.96,
+     "end": 82.76,
+     "n": 4
+    },
+    {
+     "start": 82.76,
+     "end": 84.3,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/144_milliyet_1926.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0.14,
+     0.0,
+     0.86,
+     1.0
+    ],
+    "odak_y": 0.3,
+    "baslik": "Milliyet gazetesi, 14 Temmuz 1926 · kamu malı",
+    "kaynak": "Wikimedia Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Rauf Orbay ise gıyabında on yıl hapis cezasına çarptırıldı.",
+   "caption": "Rauf Orbay ise gıyabında on yıl hapis cezasına çarptırıldı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Rauf Orbay denizci şapkalı portre",
+   "bolumler": [
+    {
+     "start": 84.3,
+     "end": 86.2,
+     "n": 4
+    },
+    {
+     "start": 86.2,
+     "end": 87.06,
+     "n": 3
+    },
+    {
+     "start": 87.06,
+     "end": 88.9,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/144_rauf_1922.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.11,
+     0.0,
+     0.89,
+     1.0
+    ],
+    "odak_y": 0.25,
+    "baslik": "Rauf (Orbay) Bey, 1922 · Agence Rol, kamu malı",
+    "kaynak": "Wikimedia Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Sizce bir dinî ifadeyle başlayan bu süreç, kapatılmayı, hapsi ve idamı haklı çıkarabilir miydi?",
+   "caption": "Sizce bir dinî ifadeyle başlayan bu süreç, kapatılmayı, hapsi ve idamı haklı çıkarabilir miydi?",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Rauf Bey, Mustafa Kemal ve Ali Fuat masa başında harita üzerinde",
+   "bolumler": [
+    {
+     "start": 88.9,
+     "end": 90.72,
+     "n": 4
+    },
+    {
+     "start": 90.72,
+     "end": 93.28,
+     "n": 4
+    },
+    {
+     "start": 93.28,
+     "end": 94.98,
+     "n": 4
+    },
+    {
+     "start": 94.98,
+     "end": 96.5,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/144_rauf_mk_cebesoy.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.0,
+     0.0,
+     0.414,
+     1.0
+    ],
+    "odak_y": 0.3,
+    "baslik": "Rauf Bey, Mustafa Kemal ve Ali Fuat Paşa · kamu malı",
+    "kaynak": "Wikimedia Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "caption": "Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kâzım Karabekir'in kalpaklı, askeri üniformalı portresi",
+   "bolumler": [
+    {
+     "start": 96.5,
+     "end": 99.38,
+     "n": 4
+    },
+    {
+     "start": 99.38,
+     "end": 101.84,
+     "n": 4
+    },
+    {
+     "start": 101.84,
+     "end": 103.97,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/144_karabekir_istiklal.png",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.07,
+     0.0,
+     0.93,
+     1.0
+    ],
+    "odak_y": 0.25,
+    "baslik": "Kâzım Karabekir, İstiklal Harbimiz kitabından · kamu malı",
+    "kaynak": "Wikimedia Commons",
+    "lisans": "Kamu malı"
+   }
+  }
+ ]
+}
