@@ -1,28 +1,76 @@
 {
  "bolum": "143",
- "min_w": 500,
+ "min_w": 400,
  "sorgular": [
-  "Darülfünun",
-  "İstanbul Darülfünunu",
-  "Darülfünun-ı Osmani",
-  "Istanbul University 1933",
-  "Istanbul University 1930s",
+  "İsmayıl Hakkı Baltacıoğlu",
+  "Ahmet Refik Altınay",
+  "Ömer Ferit Kam",
+  "Ahmet Ağaoğlu",
+  "Besim Ömer Akalın",
+  "Babanzade Ahmed Naim",
+  "Avram Galanti",
+  "Ali Ekrem Bolayır",
+  "Hamdi Suat Aknar",
+  "Fuat Köprülü",
+  "Darülfünun binası",
   "Zeynep Hanım Konağı",
-  "Istanbul University Beyazit 1930",
-  "Seraskerlik Kapısı",
-  "Reşit Galip",
-  "Albert Malche",
-  "Philipp Schwartz",
-  "Ernst Hirsch Istanbul",
-  "Fritz Neumark",
-  "Wilhelm Röpke",
-  "Alexander Rüstow",
-  "Erich Auerbach",
-  "Richard von Mises",
-  "Felix Haurowitz",
-  "Ernst Reuter Ankara",
-  "Darülfünun hocaları"
+  "Darülfünun 1920",
+  "Istanbul University 1920s",
+  "Şehbal Darülfünun"
  ],
  "incele": [],
- "indir": []
+ "indir": [
+  {
+   "file": "File:Darülfünun Edebiyat Şubesi mezunları ve hocaları, 1911.jpg",
+   "ad": "143_darulfunun_hocalar_1911.jpg"
+  },
+  {
+   "file": "File:Philipp Schwartz (1894-1977) in 1960.png",
+   "ad": "143_schwartz_1960.png"
+  },
+  {
+   "file": "File:Philipp Schwartz (1894-1977) in 1953.jpg",
+   "ad": "143_schwartz_1953.jpg"
+  },
+  {
+   "file": "File:Erich Auerbach um 1930.jpg",
+   "ad": "143_auerbach_1930.jpg"
+  },
+  {
+   "file": "File:Portrait of Richard von Mises (1883-1953), Mathematician and Engineer (2551839576).jpg",
+   "ad": "143_mises_a.jpg"
+  },
+  {
+   "file": "File:Portrait of Richard von Mises (1883-1953), Mathematician and Engineer (2551839576) (cropped).jpg",
+   "ad": "143_mises_b.jpg"
+  },
+  {
+   "file": "File:1933 07 26 Cumhuriyet Resit Galip Ailesi.jpg",
+   "ad": "143_resitgalip_aile_1933.jpg"
+  },
+  {
+   "file": "File:Caferoğlu with his students at Istanbul University.jpg",
+   "ad": "143_caferoglu_ogrenciler.jpg"
+  },
+  {
+   "file": "File:Atatürk in Istanbul University Faculty of Law.jpg",
+   "ad": "143_ataturk_hukuk.jpg"
+  },
+  {
+   "file": "File:Atatürk's visit of Istanbul University, 1933.jpg",
+   "ad": "143_ataturk_iu_1933.jpg"
+  },
+  {
+   "file": "File:Ataturk Dolmabahce TDK meeting 1933 restored.jpg",
+   "ad": "143_tdk_1933.jpg"
+  },
+  {
+   "file": "File:Eski Darülfünun binası.jpg",
+   "ad": "143_eski_darulfunun_1909.jpg"
+  },
+  {
+   "file": "File:Reşit Galip Bey.jpg",
+   "ad": "143_resitgalip.jpg"
+  }
+ ]
 }
