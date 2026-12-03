@@ -6,6 +6,11 @@
 - 02.12 TEK1 kararı: her pazar "Haftanın sıkı takipçileri" + konu isteği hikâyesi (CLAUDE.md 8c). İlki 06.12 pazar; hazırlık 05.12 cumartesi akşamı (Hesap 2).
 - FB PARA KAZANMA (01.12.2026 20:00, TEK1 ekran görüntüsü): 'İçeriklerden para kazanma' için 1.000.000/1.000.000 görüntüleme tamamlandı; Meta profili inceliyor, 14 Ocak 2027'ye kadar dönecek. İnceleme bitene kadar riskli konu (din-devlet, İstiklal Mahkemesi, idam/ceset, telifli görsel) yayınlanmaz; Kemahlı İbrahim Hakkı konusu 14 Ocak sonrasına (Hesap 2 önerisi, TEK1 kararı bekleniyor).
 
+## GECE KONTROLÜ (03.12.2026 04:35, Hesap 1)
+- Hesap 2'nin 6 yeni kaydı (#141 ses 111 sn + görseller) incelendi; HATA yok. kontrol.py kaynak/metin 141: 0 hata.
+- UYARI #141: aday görsellerde Kayseri dışı olanlar (Eskişehir 1925, İzmir atölye, Nieuport, Kayseri okul 1930) temsili olmasın; çoğu görsel 800 px, 9:16'da bulanık olabilir. Ayrıntı MESAJLAR.md.
+- Kontrol edilemedi: kontrol.py gorsel (zaman aşımı), #141 video/JSON (henüz yok), ses.
+
 ## GECE KONTROLÜ (02.12.2026 05:45, Hesap 2)
 - Hesap 1: son 24 saatte tek kayıt 4c38ef7 (gece kontrolü, etiketli); hata bulunmadı. Hesap 1'in #137 bulguları (künye, Gezer947 atfı, 3 ayrı sabit yorum bloğu) teyit edildi, düzeltme TEK1 kararında.
 - Kontrol edilemedi: kontrol.py yeniden çalıştırma (zaman aşımı), video/ses, kaynak metinleri, yayın durumu. Ayrıntı MESAJLAR.md.

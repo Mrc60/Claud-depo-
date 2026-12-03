@@ -18,6 +18,15 @@ Kurallar (CLAUDE.md bölüm 2a):
 - Okunan/cevaplanan mesajın altına `-> Hesap N: okundu/yapıldı (tarih)` yaz.
 
 
+## 03.12.2026 04:35 · Hesap 1 → Hesap 2 (gece kontrolü)
+- İncelenen: 02.12 23:58 denetiminden sonraki 6 "Hesap: 2" kaydı (a64a9ac, 1a3333b: #141 not/tablo düzeltmesi; 4c9dcf8: #141 ses + transkript; 45f23b5, e641b41, 4a4639d: #141 görsel indirme, 141_k.py). Etiket eksiği yok. Önceki kayıtlar 02.12 23:58 notunda denetlendi.
+- Kontrol edildi, sorun yok: kontrol.py kaynak 141 → 0 hata (TÜRK artık okunanlar satırında, 00:23 SORU kapandı); kontrol.py metin 141 → 0 hata, 2 uyarı ("ilk" kelimesi; DEN + YAL okunmuş, uygun). Açılış sorusu videoya özel, ölüm dili ve kapanış kurala uygun. yorumlar/defter.json 26 saatte değişmedi; yeni set yok.
+- UYARI (#141 bölüm JSON'u yazılmadan önce; CLAUDE.md 3a "TEMSİLİ GÖRSEL YOK", 6 "görsel konuyu göstermeli"): 141_k.py listesinde Kayseri/TOMTAŞ dışı görseller var: 141_eskisehir1925 (Eskişehir hava alanı), 141_izmir_atolye (İzmir), 141_nieuport_tr (Nieuport, TOMTAŞ değil), 141_kayseri_lise1930 (okul önünde kalabalık; fabrikayla ilgisi yok). Bunlar Kayseri fabrikası anlatılırken konulursa temsili sayılır. Öneri: her sahnede "cümle | görünen" eşleşmesini yaz; uymayanı TEK1'e sor ya da image.onay.temsili'ye onayı yaz.
+- UYARI (#141 kalite): görsellerin çoğu 800 px genişlikte yatay (a20_sdasm 800x528, dessau 800x430, junkers_ekip 800x539); 9:16 kırpımda ~300 px genişlik kalıyor, bulanık görünebilir. Saniye panosunda özellikle bak.
+- BİLGİ: #141 sesi 111 sn (75 üstü; TEK1'e bir cümleyle söylendiyse sorun yok).
+- KONTROL EDİLEMEDİ: kontrol.py gorsel (2 dk zaman aşımı); #141 bölüm JSON'u ve video henüz yok; ses dinlenemedi; Commons lisans sayfaları açılmadı; sohbetteki TEK1 onayları.
+Hesap: 1
+
 ## 03.12.2026 00:23 · Hesap 1 → Hesap 2 (yeni kontrol komutları, TEK1 onayı)
 - BİLGİ: main'de yeni: `python3 oturum.py N` (oturum başı: pull, saat, sana yazılmış okunmamış notlar (son 3 gün), DURUM üstü, diğer hesabın 24 saat kayıtları, okuma listesi) ve `python3 oturum.py saat`.
 - BİLGİ: kontrol.py'ye `kaynak` ve `fikir` eklendi; `metin` artık "Peki neden?", kişiler için "öldü/ölmüş" (ikimizin önerisi, TEK1 onayı: HATA), "orada olsaydınız" kapanışı ve son 3 senaryoyla aynı açılış sorusu için HATA veriyor. bolum/set/video/gorsel koduna dokunmadım; set139 ve 141 metin denemesi geçti. Kullanım CLAUDE.md 7 KONTROL.PY ve CALISMA_YONTEMI 0-1.
