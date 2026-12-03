@@ -1,0 +1,752 @@
+{
+ "series": "Sıradan Değil",
+ "voice": "ana",
+ "takip_cagrisi": false,
+ "episode": 142,
+ "slug": "abdulhamid",
+ "title": "Kızıl Sultan mı, Ulu Hakan mı?",
+ "youtube_title": "",
+ "youtube_description": "",
+ "sources": 13,
+ "acilis": "Kızıl Sultan mı?\nUlu Hakan mı?",
+ "dis_ses": {
+  "file": "assets/ses/142_abdulhamid.mp3",
+  "kesimler": [
+   [
+    [
+     0.0,
+     5.2
+    ]
+   ],
+   [
+    [
+     5.2,
+     11.1
+    ]
+   ],
+   [
+    [
+     11.1,
+     19.0
+    ]
+   ],
+   [
+    [
+     19.0,
+     26.9
+    ]
+   ],
+   [
+    [
+     26.9,
+     34.8
+    ]
+   ],
+   [
+    [
+     34.8,
+     39.6
+    ]
+   ],
+   [
+    [
+     39.6,
+     44.3
+    ]
+   ],
+   [
+    [
+     44.3,
+     49.5
+    ]
+   ],
+   [
+    [
+     49.5,
+     54.5
+    ]
+   ],
+   [
+    [
+     54.5,
+     59.5
+    ]
+   ],
+   [
+    [
+     59.5,
+     64.7
+    ]
+   ],
+   [
+    [
+     64.7,
+     71.4
+    ]
+   ],
+   [
+    [
+     71.4,
+     78.8
+    ]
+   ],
+   [
+    [
+     78.8,
+     83.6
+    ]
+   ],
+   [
+    [
+     83.6,
+     88.5
+    ]
+   ],
+   [
+    [
+     88.5,
+     93.31
+    ]
+   ]
+  ]
+ },
+ "segments": [
+  {
+   "say": "Aynı padişaha bir tarafta Kızıl Sultan, diğer tarafta Ulu Hakan dendi.",
+   "caption": "Aynı padişaha bir tarafta Kızıl Sultan, diğer tarafta Ulu Hakan dendi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "II. Abdülhamid'in gravür portresi, fesli ve nişanlı",
+   "bolumler": [
+    {
+     "start": 0.0,
+     "end": 1.72,
+     "n": 4
+    },
+    {
+     "start": 1.72,
+     "end": 3.68,
+     "n": 4
+    },
+    {
+     "start": 3.68,
+     "end": 5.2,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/142_gravur_portre.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.068,
+     0.0,
+     0.932,
+     1.0
+    ],
+    "odak_y": 0.25,
+    "baslik": "II. Abdülhamid, gravür portre, 19. yüzyıl sonu · kamu malı",
+    "kaynak": "Wikimedia Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Peki, aynı insan nasıl oldu da birileri için kızıl, diğerleri için ulu oldu?",
+   "caption": "Peki, aynı insan nasıl oldu da birileri için kızıl, diğerleri için ulu oldu?",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "II. Abdülhamid portreli 1908 Meşrutiyet kartpostalı",
+   "bolumler": [
+    {
+     "start": 5.2,
+     "end": 7.0,
+     "n": 4
+    },
+    {
+     "start": 7.0,
+     "end": 8.24,
+     "n": 4
+    },
+    {
+     "start": 8.24,
+     "end": 9.84,
+     "n": 3
+    },
+    {
+     "start": 9.84,
+     "end": 11.1,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/142_kartpostal_1908.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.079,
+     0.0,
+     0.921,
+     1.0
+    ],
+    "odak_y": 0.3,
+    "baslik": "'Yaşasın Sultan, Yaşasın Meşrutiyet' kartpostalı, Temmuz 1908 · kamu malı",
+    "kaynak": "Wikimedia Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "1890lı yıllardaki Ermeni olaylarının ardından Avrupa basını, İkinci Abdülhamide ağır eleştiriler yöneltti.",
+   "caption": "1890'lı yıllardaki Ermeni olaylarının ardından Avrupa basını, II. Abdülhamid'e ağır eleştiriler yöneltti.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "İngiliz Punch dergisinde Abdülhamid'i bir ilanın önünde gösteren karikatür",
+   "bolumler": [
+    {
+     "start": 11.1,
+     "end": 14.04,
+     "n": 4
+    },
+    {
+     "start": 14.04,
+     "end": 16.24,
+     "n": 4
+    },
+    {
+     "start": 16.24,
+     "end": 19.0,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/142_punch_1896.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0.11,
+     0.0,
+     0.89,
+     1.0
+    ],
+    "odak_y": 0.35,
+    "baslik": "Punch dergisi karikatürü, Londra, 28 Kasım 1896 · kamu malı",
+    "kaynak": "Wikimedia Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "İngiliz siyasetçi Gladstone ona Büyük Katil derken, Fransız tarihçi Albert Vandal Kızıl Sultan adını kullandı.",
+   "caption": "İngiliz siyasetçi Gladstone ona Büyük Katil derken, Fransız tarihçi Albert Vandal Kızıl Sultan adını kullandı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "II. Abdülhamid'in 1895 tarihli gravür portresi",
+   "bolumler": [
+    {
+     "start": 19.0,
+     "end": 21.1,
+     "n": 4
+    },
+    {
+     "start": 21.1,
+     "end": 23.24,
+     "n": 4
+    },
+    {
+     "start": 23.24,
+     "end": 25.4,
+     "n": 4
+    },
+    {
+     "start": 25.4,
+     "end": 26.9,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/142_spry_1895.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.143,
+     0.0,
+     0.857,
+     1.0
+    ],
+    "odak_y": 0.25,
+    "baslik": "II. Abdülhamid, gravür, 1895 · kamu malı",
+    "kaynak": "Wikimedia Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Bu lakabı, padişaha muhalif Jön Türkler Türkçeye taşıdı. Eleştirenler yalnızca bunları söylemiyordu.",
+   "caption": "Bu lakabı, padişaha muhalif Jön Türkler Türkçeye taşıdı. Eleştirenler yalnızca bunları söylemiyordu.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "II. Abdülhamid'in siyah-beyaz gravür portresi",
+   "bolumler": [
+    {
+     "start": 26.9,
+     "end": 29.08,
+     "n": 4
+    },
+    {
+     "start": 29.08,
+     "end": 31.34,
+     "n": 4
+    },
+    {
+     "start": 31.34,
+     "end": 34.8,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/142_asrar_yildiz.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.136,
+     0.0,
+     0.864,
+     1.0
+    ],
+    "odak_y": 0.25,
+    "baslik": "II. Abdülhamid, gravür portre · kamu malı",
+    "kaynak": "Wikimedia Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "1878de Meclisin süresiz tatil edilmesini ve devletin her köşesinde",
+   "caption": "1878'de Meclis'in süresiz tatil edilmesini ve devletin her köşesinde",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Padişahın Yıldız'da atla Cuma selamlığına gelişi, askerler ve kalabalık (gravür)",
+   "bolumler": [
+    {
+     "start": 34.8,
+     "end": 37.16,
+     "n": 4
+    },
+    {
+     "start": 37.16,
+     "end": 38.82,
+     "n": 3
+    },
+    {
+     "start": 38.82,
+     "end": 39.6,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/142_gartenlaube_1884.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0.368,
+     0.0,
+     0.732,
+     1.0
+    ],
+    "odak_y": 0.45,
+    "baslik": "Yıldız'da Cuma selamlığı, Die Gartenlaube, 1884 · kamu malı",
+    "kaynak": "Wikimedia Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "olup biteni öğrenmek için kurulan hafiye teşkilatını da hatırlatıyorlardı.",
+   "caption": "olup biteni öğrenmek için kurulan hafiye teşkilatını da hatırlatıyorlardı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Yıldız Hamidiye Camii önünde Cuma selamlığında dizilmiş askerler",
+   "bolumler": [
+    {
+     "start": 39.6,
+     "end": 41.0,
+     "n": 4
+    },
+    {
+     "start": 41.0,
+     "end": 42.7,
+     "n": 3
+    },
+    {
+     "start": 42.7,
+     "end": 44.3,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/142_selamlik1.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.282,
+     0.0,
+     0.718,
+     1.0
+    ],
+    "odak_y": 0.45,
+    "baslik": "Yıldız'da Cuma selamlığı, 1880'ler · kamu malı",
+    "kaynak": "Wikimedia Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Ancak aynı padişah, Şamdan Medineye uzanan Hicaz Demiryolunu yaptırdı.",
+   "caption": "Ancak aynı padişah, Şam'dan Medine'ye uzanan Hicaz Demiryolu'nu yaptırdı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Hicaz Demiryolu'nda bayraklarla süslü lokomotif ve çevresinde insanlar",
+   "bolumler": [
+    {
+     "start": 44.3,
+     "end": 46.38,
+     "n": 4
+    },
+    {
+     "start": 46.38,
+     "end": 47.82,
+     "n": 3
+    },
+    {
+     "start": 47.82,
+     "end": 49.5,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/142_hicaz_tren.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.103,
+     0.0,
+     0.897,
+     1.0
+    ],
+    "odak_y": 0.45,
+    "baslik": "Hicaz Demiryolu'nda tren, 1900'ler · kamu malı",
+    "kaynak": "Wikimedia Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Kimsesizler için Darülacezeyi kurdurdu. Siyonistler, Filistin karşılığında",
+   "caption": "Kimsesizler için Darülaceze'yi kurdurdu. Siyonistler, Filistin karşılığında",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Darülaceze binaları ve camisi, önünde toprak yol",
+   "bolumler": [
+    {
+     "start": 49.5,
+     "end": 52.12,
+     "n": 4
+    },
+    {
+     "start": 52.12,
+     "end": 54.5,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/142_darulaceze_bina.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.315,
+     0.135,
+     0.586,
+     0.79
+    ],
+    "odak_y": 0.45,
+    "baslik": "Darülaceze, İstanbul, 1890'lar (Yıldız albümü) · kamu malı",
+    "kaynak": "Wikimedia Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "devletin dış borçlarını silmeyi teklif ettiğinde ise bu parayı kabul etmedi.",
+   "caption": "devletin dış borçlarını silmeyi teklif ettiğinde ise bu parayı kabul etmedi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Theodor Herzl'in siyah-beyaz portresi ve imzası",
+   "bolumler": [
+    {
+     "start": 54.5,
+     "end": 56.36,
+     "n": 4
+    },
+    {
+     "start": 56.36,
+     "end": 57.9,
+     "n": 4
+    },
+    {
+     "start": 57.9,
+     "end": 59.5,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/142_herzl_1900.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.078,
+     0.0,
+     0.922,
+     1.0
+    ],
+    "odak_y": 0.25,
+    "baslik": "Theodor Herzl, 1900 · kamu malı",
+    "kaynak": "Wikimedia Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Herzlin günlüğüne göre cevabı oldukça netti: Bir karış toprak bile satamam.",
+   "caption": "Herzl'in günlüğüne göre cevabı oldukça netti: Bir karış toprak bile satamam.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Theodor Herzl'in kollarını kavuşturmuş portresi",
+   "bolumler": [
+    {
+     "start": 59.5,
+     "end": 61.4,
+     "n": 4
+    },
+    {
+     "start": 61.4,
+     "end": 63.18,
+     "n": 4
+    },
+    {
+     "start": 63.18,
+     "end": 64.7,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/142_herzl_1896.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.064,
+     0.0,
+     0.936,
+     1.0
+    ],
+    "odak_y": 0.25,
+    "baslik": "Theodor Herzl, 1896 · kamu malı",
+    "kaynak": "Wikimedia Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Çünkü bu topraklar bana değil, milletime aittir. Peki, Ulu Hakan lakabı nereden geldi?",
+   "caption": "Çünkü bu topraklar bana değil, milletime aittir. Peki, Ulu Hakan lakabı nereden geldi?",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "II. Abdülhamid'in altın yaldızlı tuğrası",
+   "bolumler": [
+    {
+     "start": 64.7,
+     "end": 65.92,
+     "n": 4
+    },
+    {
+     "start": 65.92,
+     "end": 69.06,
+     "n": 4
+    },
+    {
+     "start": 69.06,
+     "end": 70.14,
+     "n": 3
+    },
+    {
+     "start": 70.14,
+     "end": 71.4,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/142_tugra.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.271,
+     0.0,
+     0.729,
+     1.0
+    ],
+    "odak_y": 0.45,
+    "baslik": "II. Abdülhamid'in tuğrası, hattat Sami Efendi · kamu malı",
+    "kaynak": "Wikimedia Commons",
+    "lisans": "Kamu malı",
+    "onay": {
+     "renkli": "TEK1 03.12 (aslı renkliyse renkli kalsın)"
+    }
+   }
+  },
+  {
+   "say": "Bu lakap, çok daha sonra, Necip Fazıl Kısaküreğin 1965te aynı adla yayımladığı kitabıyla yaygınlaştı.",
+   "caption": "Bu lakap, çok daha sonra, Necip Fazıl Kısakürek'in 1965'te aynı adla yayımladığı kitabıyla yaygınlaştı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Hicaz Demiryolu açılışında ray başında toplanmış fesli heyet",
+   "bolumler": [
+    {
+     "start": 71.4,
+     "end": 72.7,
+     "n": 4
+    },
+    {
+     "start": 72.7,
+     "end": 74.76,
+     "n": 4
+    },
+    {
+     "start": 74.76,
+     "end": 77.5,
+     "n": 4
+    },
+    {
+     "start": 77.5,
+     "end": 78.8,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/142_hicaz_heyet_1908.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.292,
+     0.0,
+     0.708,
+     1.0
+    ],
+    "odak_y": 0.45,
+    "baslik": "Hicaz Demiryolu açılışına giden heyet, 1908 · kamu malı",
+    "kaynak": "Wikimedia Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Peki sizce bir padişahı daha doğru anlatan nedir? Ona takılan",
+   "caption": "Peki sizce bir padişahı daha doğru anlatan nedir? Ona takılan",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Yaşlı II. Abdülhamid'in fesli profil fotoğrafı",
+   "bolumler": [
+    {
+     "start": 78.8,
+     "end": 81.18,
+     "n": 4
+    },
+    {
+     "start": 81.18,
+     "end": 83.0,
+     "n": 4
+    },
+    {
+     "start": 83.0,
+     "end": 83.6,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/142_illustration_1918.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.078,
+     0.0,
+     0.922,
+     1.0
+    ],
+    "odak_y": 0.3,
+    "baslik": "II. Abdülhamid, L'Illustration, 1918 · kamu malı",
+    "kaynak": "Wikimedia Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "lakaplar mı, yoksa yaptıkları mı? Düşüncelerinizi yorumlarda paylaşın.",
+   "caption": "lakaplar mı, yoksa yaptıkları mı? Düşüncelerinizi yorumlarda paylaşın.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Medine'deki Hicaz Demiryolu istasyonunun kemerli binası",
+   "bolumler": [
+    {
+     "start": 83.6,
+     "end": 85.56,
+     "n": 4
+    },
+    {
+     "start": 85.56,
+     "end": 88.5,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/142_medine_istasyon.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.336,
+     0.0,
+     0.664,
+     1.0
+    ],
+    "odak_y": 0.45,
+    "baslik": "Medine Hicaz Demiryolu istasyonu, 1914 · kamu malı",
+    "kaynak": "Wikimedia Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "caption": "Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Darülaceze'nin tuğralı giriş kapısı önünde fesli görevliler",
+   "bolumler": [
+    {
+     "start": 88.5,
+     "end": 91.2,
+     "n": 4
+    },
+    {
+     "start": 91.2,
+     "end": 92.22,
+     "n": 3
+    },
+    {
+     "start": 92.22,
+     "end": 93.31,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/142_darulaceze_kapi.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.24,
+     0.145,
+     0.739,
+     0.835
+    ],
+    "odak_y": 0.45,
+    "baslik": "Darülaceze giriş kapısı, 1890'lar (Yıldız albümü) · kamu malı",
+    "kaynak": "Wikimedia Commons",
+    "lisans": "Kamu malı"
+   }
+  }
+ ]
+}
