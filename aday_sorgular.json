@@ -1,32 +1,22 @@
 {
- "bolum": "143",
- "min_w": 400,
- "sorgular": [],
+ "bolum": "144",
+ "min_w": 500,
+ "sorgular": [
+  "Terakkiperver Cumhuriyet Fırkası",
+  "Progressive Republican Party Turkey",
+  "Kazım Karabekir",
+  "Ali Fuat Cebesoy",
+  "Rauf Orbay",
+  "Refet Bele",
+  "Adnan Adıvar",
+  "Halide Edib 1924",
+  "Şeyh Said",
+  "Takrir-i Sükun",
+  "İstiklal Mahkemesi 1926",
+  "İzmir suikastı 1926",
+  "Ankara 1924 Meclis",
+  "Fethi Okyar 1925"
+ ],
  "incele": [],
- "indir": [
-  {
-   "file": "File:Ahmet refik altinay.jpg",
-   "ad": "143_ahmedrefik.jpg"
-  },
-  {
-   "file": "File:Ahmet Agaoglu.jpg",
-   "ad": "143_agaoglu.jpg"
-  },
-  {
-   "file": "File:Ağaoğlu Ahmet Bey.jpg",
-   "ad": "143_agaoglu2.jpg"
-  },
-  {
-   "file": "File:Dârülfünûn Edebiyat Şubesi mezunları ve heyet-i talimiye, 1912.jpg",
-   "ad": "143_darulfunun_heyet_1912.jpg"
-  },
-  {
-   "file": "File:Ahmed Naim Baban, 1912 (Dârülfünûn Edebiyat Şubesi group portrait crop).jpg",
-   "ad": "143_babanzade_1912.jpg"
-  },
-  {
-   "file": "File:The Building in which the Turkish Parliament holds its Sittings at Constantinople - ILN 1877.jpg",
-   "ad": "143_darulfunun_bina_meclis.jpg"
-  }
- ]
+ "indir": []
 }
