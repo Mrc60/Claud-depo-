@@ -3,7 +3,9 @@
 ## ÖZET (en üstte)
 - Raporlar: 5 (Genspark, Manus, Vibe, Perplexity, ChatGPT). Puanlar RAPOR_PUANLARI.md'de.
 - Kaynak: 10 kaynağı BEN okudum (aşağıda). Doğrulanan iddia: 14 (iki okunmuş kaynak). Tek kaynakta kalan: 4. Doğrulanamayan: 6.
-- Görsel: 21 aday indirme + 18 sorgu hazır (arastirma/142_aday_sorgular.json). HENÜZ ÇALIŞTIRILMADI: 03.12 11:38'de Hesap 2 #141 için aynı iş akışını kullandı, benim çalıştırmam onun 'adaylar' çıktısını silerdi. Panoda görülmeden sayı yazılmayacak. Gereken ~14 sahne (70 sn / 5 sn).
+- GÖRSEL (03.12 12:15, Hesap 1, 2 tur, 36 indirme + 85 arama adayı panoda görüldü): KULLANILABİLİR 25 (hepsi Public domain, `kontrol.py gorsel` 0 hata) -> assets/belgeler/142_*.jpg. ELENEN 11: 3 tekrar (Balmoral 1867 ve Petit Journal 1897 = #095; 'Abdulhamid II at Selanik' = #113), 2 hassas (Rostro 'Boucherie' karikatürü Ermeni kanı yazılı; 1905 Yıldız suikastı çizimi), 1 modern (Hal' dioraması, renkli), 5 konu dışı/zayıf (Wilhelm, Servet-i Fünun 1908, Petit Journal 1908 Bosna, Puck 'When?', Clemenceau 1909). GEREKEN ~14 sahne.
+- RENKLİ 4: Le Rire 1897 (ayrıca sadece 304x420, ekranı dolduramaz), Puck 1896, Puck 'Abdul the damned', Der Floh 1882 -> TEK1: siyah-beyaza çevrilsin mi / renkli onayı mı.
+- EKSİK: Necip Fazıl'ın kamu malı fotoğrafı YOK (Commons'ta sadece mezar, metro, imza); Meclis kapatma ve hafiye için doğrudan görsel yok (Yıldız/selamlık fotoğrafları kullanılabilir).
 - Konuya ait gerçek görsel türleri: dönem karikatürleri (Le Rire 1897 "Le Sultan Rouge", Punch, Puck, Der Floh), Hicaz Demiryolu, Darülaceze, Abdülhamid portreleri, Necip Fazıl. "Ulu Hakan" tarafı için dönem görseli zayıf olabilir (1943-1965 Necip Fazıl / Büyük Doğu).
 - RİSK: "Kızıl Sultan" lakabı 1894-96 Ermeni olaylarına bağlı (Yavuz 2022, Güneş 2018). FB dağıtım ve yorumda etnik tartışma riski ORTA. Ölü sayıları kaynaklar arasında çok farklı ve ben okuyamadım (USHMM, AGMA sitesi kapalı) -> senaryoda SAYI VERİLMEZ.
 
@@ -58,3 +60,41 @@
 ## ÇELİŞKİ
 - Dârülaceze açılışı: DAR 2 Şubat 1896; kurum 1895 der (Vibe, Genspark). Yıl sese girmez.
 - "Ulu Hakan" eseri: kitap 1965 (TEIS, NFK), oyun 1969 (NFK). Sese "1965'te yazdığı kitap" girer.
+
+## GÖRSEL KÜNYELERİ (adaylar dalı, 70eb5fe + ae15840)
+142_le_rire_1897.jpg | “Le Rire”, Number 134, May 29, Paris, 1897.jpg | Jean Veber | Public domain | https://commons.wikimedia.org/wiki/File:%E2%80%9CLe_Rire%E2%80%9D,_Number_134,_May_29,_Paris,_1897.jpg
+142_punch_1896.jpg | Punch magazine - Turkey Ltd - 1896.jpg | Punch Magazine | Public domain | https://commons.wikimedia.org/wiki/File:Punch_magazine_-_Turkey_Ltd_-_1896.jpg
+142_petit_journal_1897.jpg | Abdel-Hamid II le petit journal 1897.jpg | Unknown authorUnknown author | Public domain | https://commons.wikimedia.org/wiki/File:Abdel-Hamid_II_le_petit_journal_1897.jpg
+142_puck_1896.jpg | PuckMagazine19Feb1896.jpg | Pughe, J. S. (John S.), 1870-1909, artist | Public domain | https://commons.wikimedia.org/wiki/File:PuckMagazine19Feb1896.jpg
+142_abdul_damned.jpg | Our "Abdul the damned" - Kep. LCCN2011647350.jpg | Udo Keppler | Public domain | https://commons.wikimedia.org/wiki/File:Our_%22Abdul_the_damned%22_-_Kep._LCCN2011647350.jpg
+142_der_floh_1882.jpg | Abdul Hamid, der Gendarm Europas - Der Floh, 2. Juli 1882.jpg | Karel Klíč | Public domain | https://commons.wikimedia.org/wiki/File:Abdul_Hamid,_der_Gendarm_Europas_-_Der_Floh,_2._Juli_1882.jpg
+142_braakensiek_1909.jpg | 1909 Dutch caricature of Abdulhamid II by Braakensiek.jpg | Johan Braakensiek | Public domain | https://commons.wikimedia.org/wiki/File:1909_Dutch_caricature_of_Abdulhamid_II_by_Braakensiek.jpg
+142_sultan_hamid_karikatur.jpg | Sultan Hamid.jpg | Rostro ? | Public domain | https://commons.wikimedia.org/wiki/File:Sultan_Hamid.jpg
+142_illustration_1918.jpg | No 3911 Page 162., Le sultan d'etron'e Abdul-Hamid.jpg | Unknown authorUnknown author | Public domain | https://commons.wikimedia.org/wiki/File:No_3911_Page_162.,_Le_sultan_d%27etron%27e_Abdul-Hamid.jpg
+142_hicaz_insaat.jpg | Buiding the Hejaz Railway.jpg | James Nicholson | Public domain | https://commons.wikimedia.org/wiki/File:Buiding_the_Hejaz_Railway.jpg
+142_hicaz_heyet_1908.jpg | Ottoman Delegation on their way to Damascus.jpg | Unknown photographer | Public domain | https://commons.wikimedia.org/wiki/File:Ottoman_Delegation_on_their_way_to_Damascus.jpg
+142_medine_istasyon.jpg | Medina. Hauptbahnhof vor dem Westtor. 1914. LCCN2002714726.jpg | Miscellaneous Items in High Demand, PPOC, Library of Congress | Public domain | https://commons.wikimedia.org/wiki/File:Medina._Hauptbahnhof_vor_dem_Westtor._1914._LCCN2002714726.jpg
+142_darulaceze_bina.jpg | Darülaceze Building.jpg | Ali Sami | Public domain | https://commons.wikimedia.org/wiki/File:Dar%C3%BClaceze_Building.jpg
+142_darulaceze_kapi.jpg | Gate of Darülaceze.jpg | Ali Sami | Public domain | https://commons.wikimedia.org/wiki/File:Gate_of_Dar%C3%BClaceze.jpg
+142_kilic_kusanma_1876.jpg | Girding the Sword in the Eyub Mosque for New Sultan Abdulhamid II, 1876.jpg | Henry Louis Scott / Fortuné Méaulle | Public domain | https://commons.wikimedia.org/wiki/File:Girding_the_Sword_in_the_Eyub_Mosque_for_New_Sultan_Abdulhamid_II,_1876.jpg
+142_balmoral_1867.jpg | Abdul Hamid II in Balmoral Castle in 1867.jpg | Unknown authorUnknown author | Public domain | https://commons.wikimedia.org/wiki/File:Abdul_Hamid_II_in_Balmoral_Castle_in_1867.jpg
+142_selanik.jpg | Abdulhamid II at Selanik.jpg | Edward Frederick Knight | Public domain | https://commons.wikimedia.org/wiki/File:Abdulhamid_II_at_Selanik.jpg
+142_servetifunun_1908.jpg | Servet-i Fünun, 24 Aralık 1908.jpg | Servetifunoun (Servet-i Fünun) | Public domain | https://commons.wikimedia.org/wiki/File:Servet-i_F%C3%BCnun,_24_Aral%C4%B1k_1908.jpg
+142_petit_journal_1908.jpg | Le Petit Journal Balkan Crisis (1908).jpg | Unknown authorUnknown author | Public domain | https://commons.wikimedia.org/wiki/File:Le_Petit_Journal_Balkan_Crisis_(1908).jpg
+142_herzl_1900.jpg | PORTRAIT OF THEODOR HERZL IN 1900.jpg | לשכת העיתונות הממשלתית | Public domain | https://commons.wikimedia.org/wiki/File:PORTRAIT_OF_THEODOR_HERZL_IN_1900.jpg
+142_wilhelm_abdulhamid.jpg | Kaiser Wilhelm II and Sultan Abdul Hamid II.jpg | Unknown authorUnknown author | Public domain | https://commons.wikimedia.org/wiki/File:Kaiser_Wilhelm_II_and_Sultan_Abdul_Hamid_II.jpg
+142_uncle_abdul_1909.jpg | Will Uncle Abdul abdicate?, April 20, 1909 (NBY 1272).jpg | McCutcheon, John T. (John Tinney), 1870-1949 | Public domain | https://commons.wikimedia.org/wiki/File:Will_Uncle_Abdul_abdicate%3F,_April_20,_1909_(NBY_1272).jpg
+142_selamlik1.jpg | Cuma selamlığı Abdül Hamid II Hamidiye Mosque 1.jpg | Abdullah frères | Public domain | https://commons.wikimedia.org/wiki/File:Cuma_selaml%C4%B1%C4%9F%C4%B1_Abd%C3%BCl_Hamid_II_Hamidiye_Mosque_1.jpg
+142_selamlik3.jpg | Cuma selamlığı Abdül Hamid II Hamidiye Mosque 3.jpg | Abdullah frères | Public domain | https://commons.wikimedia.org/wiki/File:Cuma_selaml%C4%B1%C4%9F%C4%B1_Abd%C3%BCl_Hamid_II_Hamidiye_Mosque_3.jpg
+142_selamlik5.jpg | Cuma selamlığı Abdül Hamid II Hamidiye Mosque 5..jpg | Abdullah frères | Public domain | https://commons.wikimedia.org/wiki/File:Cuma_selaml%C4%B1%C4%9F%C4%B1_Abd%C3%BCl_Hamid_II_Hamidiye_Mosque_5..jpg
+142_yildiz_portre.jpg | Yildizmahaports.jpg | Riccardo Salvadori | Public domain | https://commons.wikimedia.org/wiki/File:Yildizmahaports.jpg
+142_asrar_yildiz.jpg | Abdül Hamid II, Asrār Yildīz.png | Unknown authorUnknown author | Public domain | https://commons.wikimedia.org/wiki/File:Abd%C3%BCl_Hamid_II,_Asr%C4%81r_Yild%C4%ABz.png
+142_hicaz_vagon.jpg | Inside a wagon of the Hejaz train.jpg | Unknown authorUnknown author | Public domain | https://commons.wikimedia.org/wiki/File:Inside_a_wagon_of_the_Hejaz_train.jpg
+142_hicaz_tren.jpg | Hicaz Demiryolu'nda bulunan tren.jpg | Unknown authorUnknown author | Public domain | https://commons.wikimedia.org/wiki/File:Hicaz_Demiryolu%27nda_bulunan_tren.jpg
+142_hicaz_acilis.jpg | Hicaz Demiryolu'nun açılışı, 1908.jpg | Unknown authorUnknown author | Public domain | https://commons.wikimedia.org/wiki/File:Hicaz_Demiryolu%27nun_a%C3%A7%C4%B1l%C4%B1%C5%9F%C4%B1,_1908.jpg
+142_herzl_istanbul.jpg | PikiWiki Israel 7189 Herzl boarding a ship in Constantinople.jpg | אין מידע | Public domain | https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_7189_Herzl_boarding_a_ship_in_Constantinople.jpg
+142_herzl_1896.jpg | Theodor Herzl 1896.jpg | Carl Pietzner | Public domain | https://commons.wikimedia.org/wiki/File:Theodor_Herzl_1896.jpg
+142_hal.jpg | II. Abdülhamid’in Hal’i.jpg | Abdülmecid II | Public domain | https://commons.wikimedia.org/wiki/File:II._Abd%C3%BClhamid%E2%80%99in_Hal%E2%80%99i.jpg
+142_punch_optimist.jpg | Punch 147 - The Unspeakable Turk - 14 - The Optimist.png | Punch | Public domain | https://commons.wikimedia.org/wiki/File:Punch_147_-_The_Unspeakable_Turk_-_14_-_The_Optimist.png
+142_when_keppler.jpg | When? - Keppler. LCCN2011645705.jpg | Udo Keppler | Public domain | https://commons.wikimedia.org/wiki/File:When%3F_-_Keppler._LCCN2011645705.jpg
+142_clemenceau_1909.jpg | 1909 Dutch caricature of Abdülhamid II and Georges Clemenceau.jpg | Johan Braakensiek | Public domain | https://commons.wikimedia.org/wiki/File:1909_Dutch_caricature_of_Abd%C3%BClhamid_II_and_Georges_Clemenceau.jpg
