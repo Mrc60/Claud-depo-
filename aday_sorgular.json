@@ -1,20 +1,20 @@
 {
  "bolum": "141",
- "min_w": 300,
- "sorgular": [],
+ "min_w": 400,
+ "sorgular": [
+  "Curtiss Hawk II",
+  "Curtiss Hawk export",
+  "Türk Tayyare Cemiyeti",
+  "Tayyare Cemiyeti afiş",
+  "Junkers A 35",
+  "Junkers G 24",
+  "Turkish Air Force 1930s aircraft"
+ ],
  "incele": [],
  "indir": [
   {
-   "file": "File:Bundesarchiv Bild 183-R14718, Dessau, Junkers-Werke.jpg",
-   "ad": "141_dessau.jpg"
-  },
-  {
-   "file": "File:Gotha Go.145 photo L'Aerophile August 1937.jpg",
-   "ad": "141_gotha1937.jpg"
-  },
-  {
-   "file": "File:Bundesarchiv Bild 102-08683, Hugo Junkers mit Mitarbeitern.jpg",
-   "ad": "141_junkers_ekip.jpg"
+   "file": "File:Hawk II F11C.jpg",
+   "ad": "141_hawk2.jpg"
   }
  ]
 }
