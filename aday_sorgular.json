@@ -1,111 +1,68 @@
 {
  "bolum": "142",
- "min_w": 400,
- "sorgular": [
-  "Abdul Hamid II caricature",
-  "Sultan rouge Abdul Hamid",
-  "Abdul the Damned cartoon",
-  "Abdul Hamid II 1890s photograph",
-  "Abdul Hamid II Yildiz",
-  "Hejaz railway 1908",
-  "Hejaz railway opening Medina",
-  "Darülaceze",
-  "Necip Fazıl Kısakürek",
-  "Büyük Doğu dergisi",
-  "Theodor Herzl Constantinople",
-  "Le Petit Journal Abdul Hamid",
-  "Punch Abdul Hamid",
-  "Puck Abdul Hamid",
-  "Abdul Hamid II deposition 1909",
-  "Abdul Hamid II Salonica",
-  "Abdul Hamid II funeral 1918",
-  "Beylerbeyi Palace 1910"
- ],
+ "min_w": 300,
+ "sorgular": [],
  "incele": [],
  "indir": [
   {
-   "file": "File:“Le Rire”, Number 134, May 29, Paris, 1897.jpg",
-   "ad": "142_le_rire_1897.jpg"
+   "file": "File:Will Uncle Abdul abdicate?, April 20, 1909 (NBY 1272).jpg",
+   "ad": "142b_uncle_abdul_1909.jpg"
   },
   {
-   "file": "File:Punch magazine - Turkey Ltd - 1896.jpg",
-   "ad": "142_punch_1896.jpg"
+   "file": "File:Cuma selamlığı Abdül Hamid II Hamidiye Mosque 1.jpg",
+   "ad": "142b_selamlik1.jpg"
   },
   {
-   "file": "File:Abdel-Hamid II le petit journal 1897.jpg",
-   "ad": "142_petit_journal_1897.jpg"
+   "file": "File:Cuma selamlığı Abdül Hamid II Hamidiye Mosque 3.jpg",
+   "ad": "142b_selamlik3.jpg"
   },
   {
-   "file": "File:PuckMagazine19Feb1896.jpg",
-   "ad": "142_puck_1896.jpg"
+   "file": "File:Cuma selamlığı Abdül Hamid II Hamidiye Mosque 5..jpg",
+   "ad": "142b_selamlik5.jpg"
   },
   {
-   "file": "File:Our \"Abdul the damned\" - Kep. LCCN2011647350.jpg",
-   "ad": "142_abdul_damned.jpg"
+   "file": "File:Yildizmahaports.jpg",
+   "ad": "142b_yildiz_portre.jpg"
   },
   {
-   "file": "File:Abdul Hamid, der Gendarm Europas - Der Floh, 2. Juli 1882.jpg",
-   "ad": "142_der_floh_1882.jpg"
+   "file": "File:Abdül Hamid II, Asrār Yildīz.png",
+   "ad": "142b_asrar_yildiz.jpg"
   },
   {
-   "file": "File:1909 Dutch caricature of Abdulhamid II by Braakensiek.jpg",
-   "ad": "142_braakensiek_1909.jpg"
+   "file": "File:Inside a wagon of the Hejaz train.jpg",
+   "ad": "142b_hicaz_vagon.jpg"
   },
   {
-   "file": "File:Sultan Hamid.jpg",
-   "ad": "142_sultan_hamid_karikatur.jpg"
+   "file": "File:Hicaz Demiryolu'nda bulunan tren.jpg",
+   "ad": "142b_hicaz_tren.jpg"
   },
   {
-   "file": "File:No 3911 Page 162., Le sultan d'etron'e Abdul-Hamid.jpg",
-   "ad": "142_illustration_1918.jpg"
+   "file": "File:Hicaz Demiryolu'nun açılışı, 1908.jpg",
+   "ad": "142b_hicaz_acilis.jpg"
   },
   {
-   "file": "File:Buiding the Hejaz Railway.jpg",
-   "ad": "142_hicaz_insaat.jpg"
+   "file": "File:PikiWiki Israel 7189 Herzl boarding a ship in Constantinople.jpg",
+   "ad": "142b_herzl_istanbul.jpg"
   },
   {
-   "file": "File:Ottoman Delegation on their way to Damascus.jpg",
-   "ad": "142_hicaz_heyet_1908.jpg"
+   "file": "File:Theodor Herzl 1896.jpg",
+   "ad": "142b_herzl_1896.jpg"
   },
   {
-   "file": "File:Medina. Hauptbahnhof vor dem Westtor. 1914. LCCN2002714726.jpg",
-   "ad": "142_medine_istasyon.jpg"
+   "file": "File:II. Abdülhamid’in Hal’i.jpg",
+   "ad": "142b_hal.jpg"
   },
   {
-   "file": "File:Darülaceze Building.jpg",
-   "ad": "142_darulaceze_bina.jpg"
+   "file": "File:Punch 147 - The Unspeakable Turk - 14 - The Optimist.png",
+   "ad": "142b_punch_optimist.jpg"
   },
   {
-   "file": "File:Gate of Darülaceze.jpg",
-   "ad": "142_darulaceze_kapi.jpg"
+   "file": "File:When? - Keppler. LCCN2011645705.jpg",
+   "ad": "142b_when_keppler.jpg"
   },
   {
-   "file": "File:Girding the Sword in the Eyub Mosque for New Sultan Abdulhamid II, 1876.jpg",
-   "ad": "142_kilic_kusanma_1876.jpg"
-  },
-  {
-   "file": "File:Abdul Hamid II in Balmoral Castle in 1867.jpg",
-   "ad": "142_balmoral_1867.jpg"
-  },
-  {
-   "file": "File:Abdulhamid II at Selanik.jpg",
-   "ad": "142_selanik.jpg"
-  },
-  {
-   "file": "File:Servet-i Fünun, 24 Aralık 1908.jpg",
-   "ad": "142_servetifunun_1908.jpg"
-  },
-  {
-   "file": "File:Le Petit Journal Balkan Crisis (1908).jpg",
-   "ad": "142_petit_journal_1908.jpg"
-  },
-  {
-   "file": "File:PORTRAIT OF THEODOR HERZL IN 1900.jpg",
-   "ad": "142_herzl_1900.jpg"
-  },
-  {
-   "file": "File:Kaiser Wilhelm II and Sultan Abdul Hamid II.jpg",
-   "ad": "142_wilhelm_abdulhamid.jpg"
+   "file": "File:1909 Dutch caricature of Abdülhamid II and Georges Clemenceau.jpg",
+   "ad": "142b_clemenceau_1909.jpg"
   }
  ]
 }
