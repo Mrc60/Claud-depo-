@@ -21,3 +21,11 @@ KOC = Kocaman & Ceylan, Yasama Dergisi 34, 2016 — ben okudum. YES = Yeşil, AD
 | Kuruculardan Rüştü Paşa idam edildi | KOC; RUS | KOC "TpCF üyesi mebuslardan; İsmail Canbolat, Arif Bey, Rüştü Paşa ... idama mahkûm edilmiştir"; RUS "Terakkiperver Cumhuriyet Fırkasının hem kurucu ekibi ve hem idare heyeti içinde Rüştü Paşa'nın da yer aldığı" + "idam edilmiştir" |
 | Yurt dışındaki Rauf Orbay gıyabında on yıl ceza aldı | TDVR; CTT | TDVR "tedavi amacıyla İngiltere'de bulunduğu için gıyaben on yıl sürgün cezasına çarptırıldı"; CTT "gıyabında yargılanmış ... 111/69 sayılı kararıyla on yıl hapis cezasına mahkûm edilmişti" |
 | Kapanış sorusu | anlatım | iki görüş: OZ/KOC "susturuldu", karar metni OZ "irticaya vesile" |
+
+## v2 (00:30, TEK1: "akıcı değil, merak yok") yeni/değişen satırlar
+| Cümle | Kaynak | Birebir |
+|---|---|---|
+| İçlerinden biri o mahkemeden sağ çıkamadı (Rüştü Paşa idam) | KOC; RUS | KOC "Rüştü Paşa ... idama mahkûm edilmiştir"; RUS "paşa unvanını taşıyan tek kişi" idam edilen |
+| Cumhuriyetin ilk muhalefet partisi | KOC; TDVK; OZ | KOC "Türkiye Cumhuriyeti'nin ilk muhalefet fırkası olması nedeniyle"; TDVK "bu ilk muhalefet partisi"; OZ "Cumhuriyet tarihinin ilk muhalefet partisi" |
+| Mahkeme birkaç kişinin ifadesine dayanarak bölgedeki bütün şubeleri kapattı | ISM; YES | ISM "sanıkların ... 'Halk Fırkası dini batırdı, biz onu koruyacağız' dediklerini söyleyince mahkeme ... şubelerini kapattı"; YES "Fethi Bey aleyhindeki asıl ihbarın sahipleridir" + "Mahkeme görev mıntıkasındaki bütün TpCF şubelerini" |
+Not: v1'deki "hiçbir kanıt bulamadan" cümlesi tek kaynaklı (KOC) olduğu için v2'de çıkarıldı.
