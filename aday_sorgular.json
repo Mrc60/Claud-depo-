@@ -1,16 +1,28 @@
 {
  "bolum": "142",
  "min_w": 500,
- "sorgular": [
-  "Ottoman Parliament 1877 opening",
-  "Meclis-i Mebusan 1877",
-  "opening of the Turkish Parliament 1877 Illustrated London News",
-  "Ahmed Niyazi Bey",
-  "Young Turks 1908",
-  "Committee of Union and Progress 1908",
-  "Jön Türkler",
-  "Young Turk revolution 1908 Salonica"
- ],
+ "sorgular": [],
  "incele": [],
- "indir": []
+ "indir": [
+  {
+   "file": "File:Ahrar-i Osmaniye Heyeti.jpg",
+   "ad": "142_jonturk_heyet.jpg"
+  },
+  {
+   "file": "File:1st Young Turk Congress, 1902.jpg",
+   "ad": "142_jonturk_kongre.jpg"
+  },
+  {
+   "file": "File:L'ouverture du Parlement (Meclis-i Mebusan) le 19 mars 1877 - L'Illustration, 1877.jpg",
+   "ad": "142_meclis1877_a.jpg"
+  },
+  {
+   "file": "File:Opening of the Turkish Parliament by the Sultan, at the Palace of Dolma-Bagtche, Constantinople - ILN 1877.jpg",
+   "ad": "142_meclis1877_b.jpg"
+  },
+  {
+   "file": "File:Resneli Niyazi Bey.jpg",
+   "ad": "142_niyazi.jpg"
+  }
+ ]
 }
