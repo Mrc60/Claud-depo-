@@ -73,3 +73,11 @@ Benim kontrolüm: top kazasıyla ölüm (Eyicil 2020 s.~75 + Atatürk Ansikloped
 3. Manus: 8.5 — Maarif Encümeni mazbatası alıntısı, tarih ayrımları, Ayni/Tunç ihtiyatı; insan hikâyesi az.
 4. Vibe (GLM 5.3 Flash): 7 — zengin alıntı ama popüler kaynak karışık, yazım hataları.
 5. Perplexity: 6 — Togan ve Şekip Tunç'u yanlışlıkla tasfiye listesine koydu, popüler site kaynak.
+
+## #144 Terakkiperver (04.12.2026, Hesap 1)
+1. Genspark 9 — birebir alıntılar, okuduğu/okumadığı ayrımı net, Yeşil arşiv ayrıntısı doğrulandı
+2. Vibe 8 — zengin ve kaynaklı; bazı bilgiler popüler siteden (Adıvar 10 yıl, 6 mebus idam)
+3. Perplexity 7.5 — TDV ve Atatürk Ans. aktarımları doğru; tablo sade
+4. ChatGPT 7.5 — "39 istifa/28" TBMM bilgisi okunmadı; özet tabloda Karabekir dönüşü 1939 diyor, doğrulama tablosu boş
+5. Manus 7.5 — dengeli; Resmî Gazete 6 Haziran ve "5000 nüsha yakıldı" kaynaksız
+6. Grok 6 — bağlantı yok, Adıvar kısmı belirsiz
