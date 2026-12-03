@@ -565,3 +565,4 @@ TEK1 ilk olarak "bugün ne içerik yapalım" diye soracak. Yapılacak: KONU_FIKI
 - 03.12 21:16 Hesap 1: ASELSAN şüpheli ölümler konusu (TEK1 önerisi) ön görsel taraması: 46 aday, mühendis portresi 0, ASELSAN tesisi 0; hepsi 2018-19 renkli fuar ürün fotoğrafı + TÜBİTAK/ODTÜ binası (temsili). Öneri: bırak; karar TEK1'de.
 
 - 03.12 21:56 Hesap 1: #143 1933 Üniversite Reformu: 5 rapor alındı, puanlandı, 9 kaynak okundu (arastirma/143_universite_reformu.md). Senaryo için TEK1 onayı bekleniyor; önce 2. görsel taraması (eski Darülfünun binası, Reşit Galip, kadro dışı hocalar).
+- 03.12 22:16 Hesap 1: #143 senaryo taslağı + kaynak tablosu (kontrol.py metin 0 hata, kaynak 0 hata, ~87 sn) TEK1 onayına sunuldu.
