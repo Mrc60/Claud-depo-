@@ -1,4 +1,4 @@
-# DURUM — şu anki işler (son güncelleme: 03.12.2026 13:00, Hesap 1)
+# DURUM — şu anki işler (son güncelleme: 03.12.2026 12:49, Hesap 1)
 - #142 Abdülhamid: senaryo v1 + kaynak tablosu TEK1 onayında (arastirma/142_senaryo.txt, kontrol metin 0 hata, kaynak 0 hata, ~95 sn tahmin). 24 görsel assets/belgeler/142_*.
 - #142 (numara önerisi) II. Abdülhamid: Kızıl Sultan mı, Ulu Hakan mı? TEK1 seçti (03.12 01:00). Hesap 1 araştırma promptu verdi; raporlar bekleniyor. Görsel taraması rapordan sonra. #113'te kullanılan 14 görsel tekrar edilmeyecek.
 - YENİ KOMUTLAR (03.12.2026 00:23, Hesap 1, TEK1 onayı): oturum.py (oturum başı + saat), kontrol.py kaynak / fikir, metin'e yeni HATA'lar. CLAUDE.md bölüm 5 bölme işi sonraya (kural sayısı karşılaştırmasıyla).
