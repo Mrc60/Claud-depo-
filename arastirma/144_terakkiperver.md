@@ -31,3 +31,17 @@
 ## TARTIŞMA EKSENİ (tarafsız)
 - Resmî görüş: isyan ve irtica karşısında cumhuriyeti koruma (Nutuk; karar metni OZ)
 - Eleştirel görüş: kanıtsız kapatma, muhalefetin susturulması (KOC "siyasi bir tercih"; OZ "muhalif ses ... susturuldu")
+
+## 2. TUR (04.12.2026 00:30, TEK1: "tekrar araştır")
+Yeni okunan: Akcan, "İzmir Suikastı Teşebbüsü Sonrasında Mustafa Kemal Paşa ve İsmet Paşa İlişkileri", Tarih ve Günce 13, 2023 (AKC); ÇTTAD XII/25, 2012, "İzmir Suikasti Mahkûmları İçin 1956 ... İade-i İtibar" (CTT); Fırat Ünv. SBD 32/3, 2022, Rüştü Paşa makalesi (RUS)
+GÜÇLENDİ (2 kaynak):
+- Rauf Orbay gıyaben on yıl ceza (26.08.1926, 111/69) — TDVR + CTT (TDVR "sürgün", CTT "hapis" der → sese sadece "on yıl ceza")
+- Rauf 1939'da hükmün "adli hata" sayılması — sadece CTT (tek)
+- İsmet Paşa Karabekir'in tutuklanmasına engel oldu, delil yetersiz dedi — ISM + AKC
+- Karar 13 Temmuz 1926'da açıklandı — ISM + KOC (TDVK'nın "23 Temmuz"u hatalı görünüyor)
+- Paşalar mahkemede savunma yapmayı reddetti — ISM + RUS
+- Partinin kurucu/yöneticisi Rüştü Paşa idam edildi — KOC (Aybars) + RUS; KOC'a göre 6 TCF mebusu idama mahkûm (tek kaynak, sayı yazılmaz)
+ZAYIFLADI / ÇIKAR:
+- "Mahkeme İsmet Paşa'yı tutuklamak istedi": AKC arşivle bu iddiayı destekleyen bulgu bulamadı (kaynak Kılıç Ali anısı) → ÇIKAR
+- İsmet Paşa'nın "resmî özür"ü: sadece ISM → sese girmez
+- Siverek ihbarcıları: hâlâ sadece YES → sese girmez
