@@ -1,20 +1,18 @@
 {
  "bolum": "141",
- "min_w": 300,
- "sorgular": [],
+ "min_w": 400,
+ "sorgular": [
+  "İsmet İnönü 1925",
+  "İsmet İnönü 1926",
+  "İsmet Paşa",
+  "Ismet Inonu 1920s",
+  "İsmet İnönü 1927",
+  "Kayseri tayyare fabrikası",
+  "Kayseri aircraft factory",
+  "Kayseri 1926",
+  "TOMTAŞ",
+  "Kayseri hava ikmal"
+ ],
  "incele": [],
- "indir": [
-  {
-   "file": "File:Junkers G.23 3-view Les Ailes March 11, 1926.png",
-   "ad": "141_g23_cizim.png"
-  },
-  {
-   "file": "File:Junkers A 35 3-view NACA-TM-586.png",
-   "ad": "141_a35_naca.png"
-  },
-  {
-   "file": "File:Junkers G.24 cabin L'Aéronautique November,1926.jpg",
-   "ad": "141_g24_kabin.jpg"
-  }
- ]
+ "indir": []
 }
