@@ -1,0 +1,543 @@
+Genspark Derin Araştırma raporu
+Üretici: Genspark AI araştırma ajanı — model: Genspark AI (web araştırma + çoklu kaynak doğrulama)
+Tarih: 2 Aralık 2026 · Kapsam: 1876–1918 birincil/ikincil kaynaklar + dönem basını taraması
+
+Yöntem notu (şeffaflık): Aşağıdaki her tırnak içi alıntı, bu oturumda fiilen açılan sayfadan alınmıştır. Açamadığım ama arama sonucunda görünen bilgiler ayrı listeye (Bölüm A7-b) taşındı. TDV İslâm Ansiklopedisi maddelerinde cümle bazlı sayfa numarası verilemediği için maddenin tam sayfa aralığı verilmiştir.
+
+═══════════════════════════════════════════════════════════════
+Genspark Derin Araştırma raporu  ·  "Kızıl Sultan" / "Ulu Hakan"
+═══════════════════════════════════════════════════════════════
+
+A) BİLGİLER
+
+───────────────────────────────────────────────────────────────
+A1) "KIZIL SULTAN" (Red Sultan / Le Sultan Rouge): İLK KULLANIM
+───────────────────────────────────────────────────────────────
+
+Dönem belgesinden en erken tespit edilebilen izler (bu taramada):
+
+(1) ABD BASINI — 20 Kasım 1895
+Library of Congress, Chronicling America tam metin aramasında
+("red sultan", 01.01.1895–31.12.1897 aralığı) yalnızca İKİ isabet çıktı;
+en eskisi:
+  The Portland Daily Press (Portland, Maine), 20 Kasım 1895, s. 4
+  https://www.loc.gov/resource/sn83016025/1895-11-20/ed-1/?sp=4
+İkincisi: Vermont Phœnix (Brattleboro, Vt.), 27 Kasım 1896, s. 7
+  https://www.loc.gov/resource/sn98060050/1896-11-27/ed-1/?sp=7
+→ Bulgu: "Red Sultan" ifadesi, 1894–96 olaylarının hemen ortasında,
+  Kasım 1895'te ABD taşra basınına kadar girmiş durumdaydı.
+  UYARI: Bu iki sayfanın OCR metni teknik olarak çekilemedi; bu yüzden
+  cümlenin kendisi burada aynen aktarılamıyor (bkz. A7-b).
+
+(2) FRANSIZ BASINI — 29 Mayıs 1897 (başlıkta birebir "Le Sultan Rouge")
+  Jean Veber, Le Rire, no. 134, Paris, 29 mai 1897.
+  Dosya: File:“Le Rire”, Number 134, May 29, Paris, 1897.jpg
+  Commons açıklaması (aynen): «Abdul Hamid II, Le Sultan Rouge,
+  "Le Rire", Numéro 134, 29 mai, Paris, 1897.»
+  https://commons.wikimedia.org/wiki/File:%E2%80%9CLe_Rire%E2%80%9D,_Number_134,_May_29,_Paris,_1897.jpg
+  Lisans: Public domain.
+
+(3) İNGİLİZ BASINI — 28 Kasım 1896 (lakabı kullanmaz, çerçeveyi kurar)
+  Punch, "Turkey Ltd", 28 Kasım 1896. Karikatürde sultan, Osmanlı'nın
+  "limited şirket" olarak yeniden yapılandırıldığı afişin önünde:
+  «For God's sake! (Bismillah) Make me into a limited company?
+   M'M - AH - I suppose they'll allow me to join the board after allotment.»
+  https://commons.wikimedia.org/wiki/File:Punch_magazine_-Turkey_Ltd-_1896.jpg
+  → Bu, "hasta adam"ın alay konusu edildiği ama henüz "kan" imgesine
+    tam geçilmediği ara evreyi gösteren belgedir.
+
+Lakabı yaygınlaştıran olaylar (belgelenmiş sıra):
+ • Sasun, 1894: Britannica maddesi (Noah Tesch, güncel revizyon):
+   «When, in 1894, the Armenians in the Sasun region refused to pay an
+   oppressive tax, Ottoman troops and Kurdish tribesmen killed thousands
+   of them and burned their villages.»
+   https://www.britannica.com/topic/Hamidian-massacres
+ • Eylül 1895, İstanbul + Anadolu: «Another wave of killing began in
+   September 1895, when the Ottoman authorities' repression of an Armenian
+   protest in Istanbul turned into a massacre.» (aynı kaynak)
+ • Aralık 1895, Urfa: «nearly 3,000 Armenians who had taken refuge in the
+   cathedral of Urfa (modern Şanlıurfa) were burned alive.» (aynı kaynak)
+ • Ağustos 1896, Osmanlı Bankası baskını: «more than 5,000 Armenians were
+   killed by mobs of Muslim Turks whose actions were apparently coordinated
+   by government troops.» (aynı kaynak)
+Bu dizi, lakabın İngilizce/Fransızca kamuoyunda "kan" çağrışımıyla
+kurumsallaşmasının zeminidir.
+
+Gladstone'un rolü — DOĞRULANAN ve DOĞRULANAMAYAN kısım:
+ • DOĞRULANDI (1876, Balkanlar): Fahriye Begüm Yıldızeli'nin karşılaştırmalı
+   makalesi özetinde: «Gladstone had published his famous Turcophobic
+   pamphlet entitled "Bulgarian Horrors and the Question of the East"
+   only two days before.» (Academia.edu kayıt sayfası, Öz bölümü)
+   https://www.academia.edu/37957526/
+ • DOĞRULANAMADI: Gladstone'un ağzından "Red Sultan" ifadesinin geçtiği
+   tarihli bir konuşma metni (Hansard) bu taramada bulunamadı.
+   → "Lakabı Gladstone taktı" iddiası, bu rapor açısından kanıtlanmış
+     değildir (bkz. A7-b).
+
+Jön Türkler / muhalefet kullanımı: Bu taramada 1895–1908 Osmanlı muhalif
+basınından (ör. Meşveret, Şura-yı Ümmet) lakabı gösteren birincil örnek
+BULUNAMADI. Fransızca Vikipedi maddesi lakabın Avrupa'da yerleştiğini
+söylerken bile kim tarafından ilk kullanıldığını vermez:
+ «Ces massacres hamidiens ... valent au sultan le surnom de Kızıl Sultan,
+  le "Sultan rouge" ou le "Grand Saigneur".»
+ https://fr.wikipedia.org/wiki/Abd%C3%BClhamid_II
+(Yalnız Vikipedi olduğu için bağımsız kaynak sayılmadı; yön göstergesi
+olarak veriliyor.)
+
+───────────────────────────────────────────────────────────────
+A2) "ULU HAKAN": KİMDEN ÇIKTI, NE ZAMAN YAYGINLAŞTI
+───────────────────────────────────────────────────────────────
+
+Kitap künyesi (iki bağımsız kayıt):
+ • Necip Fazıl [Kısakürek], "Ulu Hakan Abdülhamid Han", Ötüken Yayınevi,
+   Alpkanlar Matbaası, İstanbul 1965, Birinci basım, 320 s.,
+   kapak: Özcan Arman. (Sahaf kataloğu kaydı, aynen:)
+   «Necip Fazıl [Kısakürek] - Kapak: Özcan Arman - Ötüken Yayınevi -
+    Alpkanlar Matbaası - İstanbul 1965 - Birinci basım [ilk baskı] -
+    320 sayfa»
+   https://literaturk.com/868
+ • TEİS (YÖK Akademik benzeri edebiyat ansiklopedisi) biyografya-bibliyografya
+   maddesinde eser «Ulu Hakan Abdülhamid Han (1965)» olarak listelenir.
+   https://teis.yesevi.edu.tr/madde-detay/kisakurek-necip-fazil/seray-sahiner
+   (Yazar: Seray Şahiner; Necip Fazıl 9 Haziran 1904 İstanbul – 25 Mayıs 1983.)
+
+Değerlendirme: "Ulu Hakan" bir 19. yüzyıl Osmanlı unvanı değil, 1965'te
+Necip Fazıl'ın kitabının başlığıyla siyasal-kültürel bir karşı-etiket
+olarak dolaşıma giren modern bir nitelemedir. Kitap, 1960'lar
+Türkiye'sinde "Kızıl Sultan" anlatısına karşı bir savunma metni olarak
+kurgulanmıştır; yaygınlaşması 1965 sonrası, özellikle 1980 sonrası
+muhafazakâr tarih yazımı ve 2000'lerin popüler tarih/TV anlatısı
+üzerinden gerçekleşmiştir (bu son cümle yorum niteliğindedir; kitap
+künyesi belgeli, yayılma kronolojisi belgelenmemiştir).
+
+───────────────────────────────────────────────────────────────
+A3) ELEŞTİRENLERİN DAYANDIĞI OLAYLAR (belgeli)
+───────────────────────────────────────────────────────────────
+
+• Meclis-i Meb'ûsan'ın süresiz tatili (13 Şubat 1878)
+  TDV İslâm Ansiklopedisi, "Abdülhamid II" (Cevdet Küçük), c. 1,
+  s. 216-224, İstanbul 1988 — aynen:
+  «Nihayet anayasanın kendisine tanıdığı yetkiye dayanarak, 13 Şubat
+   1878'de Meclis-i Meb'ûsan'ı süresiz olarak tatil etti, fakat meşrutiyet
+   ve anayasadan vazgeçtiğine dair hiçbir beyanda bulunmadı.»
+  https://islamansiklopedisi.org.tr/abdulhamid-ii
+
+• Hafiye / jurnal / sansür
+  Aynı madde — aynen:
+  «Bu yüzden devlette olup biten her şeyden haberdar olabilmek için
+   kuvvetli bir hafiye teşkilâtı kurdu. Abdülhamid'e göre, jurnalcilik ayıp
+   ve kötü bir şey olmakla birlikte, bundan vazgeçmek de mümkün değildi.»
+  «Bunun sonucu olarak da Avrupa'da yapılan bölücü yayın faaliyetlerine
+   karşı sıkı bir sansür uyguladı.»
+  Ölçek için TDV "Hafiye" maddesi (Emrullah Tekin, c. 15, s. 115-116, 1997):
+  «Bilhassa siyasî olayların arttığı zamanlarda verilen jurnallerin sayısı
+   günde birkaç bini buluyordu.»
+  «II. Abdülhamid tahttan indirildikten sonra (27 Nisan 1909) Yıldız
+   Sarayı'nda bulunan yüz binlerce jurnal büyük bir sıkıntıya yol açtı.»
+  https://islamansiklopedisi.org.tr/hafiye
+
+• 1894-1896 Ermeni olayları — SAYILAR AYRI AYRI (yöntem farkı belirtilerek):
+  1) ABD Holokost Müzesi (USHMM): «In all, at least 80,000 Armenians were
+     killed between 1894 and 1896.»
+     https://encyclopedia.ushmm.org/content/en/article/the-armenian-genocide-1915-16-in-depth
+  2) Ermeni Soykırımı Müzesi-Enstitüsü (Rouben Paul Adalian):
+     «Estimates of the dead run from 100,000 to 300,000. Tens of thousands
+     fled the country.»
+     https://www.armenian-genocide.org/hamidian.html
+  3) Britannica: sayı vermez, olay bazlı niteliksel anlatım verir (yukarıda A1).
+  → Fark, "olay mahallinde öldürülen" ile "kayıp + kaçan + zorla din
+    değiştiren" tanımlarının karışmasından doğar. Bu üç rakam
+    birbirinin alternatifi değil, farklı kapsam tanımlarıdır.
+
+• Türk akademik literatürünün çerçevesi (karşı tez hattı):
+  E. Şahin, "Arşiv Belgelerine Göre 1895 Trabzon Ermeni Olayları",
+  Karadeniz İncelemeleri Dergisi, 2006, c. 1, s. 1 — Öz'den aynen:
+  «1895 Ekim ayının ilk yarısında meydana gelen Trabzon Ermeni olayları,
+   bu "sun'î mesele"nin en çarpıcı örneklerinden birisini teşkil eder.
+   Zira bu olaylar, Ermenilerin % 4 gibi çok az bir yoğunlukta bulundukları
+   Trabzon Vilayeti'nde hak iddia etmek ... için ... hadiselerden sadece
+   birisidir.»
+  https://dergipark.org.tr/tr/pub/kid/article/674785
+  Bülent Cırık, "Sultan II. Abdülhamid'e Ermeni Komiteleri ve Faaliyetleriyle
+  İlgili Sunulan Bir Fezleke (1895)", Gazi Akademik Bakış, 2021, c. 15,
+  sy. 29, s. 19-38, DOI: 10.19060/gav.1035487 — Öz'den aynen:
+  «Sultan Abdülhamid, 1890-1894 yıllarında Anadolu'da ve başkent İstanbul'da
+   Ermeni komiteleri tarafından gerçekleştirilen olayların aydınlatılması ve
+   her yönüyle ortaya konulması için bir komisyon kurdurmuştur.»
+  https://dergipark.org.tr/tr/pub/gav/article/1035487
+
+• Ermeni meselesinde Abdülhamid'in tutumu (TDV, aynen):
+  «Abdülhamid, bunun Ermeni muhtariyetini doğuracağını ileri sürerek,
+   "ölürüm de 61. maddeyi uygulamam" diyordu.»
+  (Not: Bu söz TDV'nin dolaylı aktarımıdır; birincil arşiv belgesi
+   görülmediği için "birebir belge" sayılmamalıdır.)
+
+• Sürgünler: Bu taramada sürgün sayısı/kronolojisi için doğrulanabilir
+  akademik kaynak toplanamadı → A7-b.
+
+───────────────────────────────────────────────────────────────
+A4) SAVUNANLARIN DAYANDIĞI İCRAATLAR (belgeli)
+───────────────────────────────────────────────────────────────
+
+• Hicaz Demiryolu — TDV, "Hicaz Demiryolu" (Ufuk Gülsoy – William
+  Ochsenwald), c. 17, s. 441-445, İstanbul 1998 — aynen:
+  «II. Abdülhamid kesin kararını vererek 2 Mayıs 1900 tarihinde yayımladığı
+   bir irade ile inşaata başlanmasını emretti ve inşaat 1 Eylül 1900
+   tarihinde yapılan resmî bir törenden sonra başladı.»
+  «Hayfa şubesiyle birlikte 1464 kilometreyi bulan Hicaz demiryolu 1 Eylül
+   1908 tarihinde yapılan bir törenle bizzat II. Abdülhamid tarafından
+   işletmeye açıldı.»
+  «İlk bağış 50.000 lira ile II. Abdülhamid'den geldi.»
+  https://islamansiklopedisi.org.tr/hicaz-demiryolu
+  (Finansmanın uluslararası bir Müslüman dayanışma kampanyası olduğu da
+   aynı maddede: Hindistan, Mısır, Rusya, Fas, Endonezya, Singapur,
+   Güney Afrika, Tunus, Cezayir ve Amerika'dan bağış.)
+
+• Eğitim — TDV "Abdülhamid II", aynen:
+  «Mekteb-i Mülkiyye, Mekteb-i Hukuk, Sanâyi-i Nefîse Mektebi, Hendese-i
+   Mülkiyye, Dârülmuallimîn-i Âliye, Maliye Mektebi, Ticaret Mektebi,
+   Halkalı Ziraat Mekteb-i Âlîsi ... Dârülfünun hep Abdülhamid döneminde
+   açılmıştır.»
+  «Yalnız İstanbul'da açtırdığı idâdîlerin sayısı altıdır. İbtidâî denilen
+   ilk mektepleri köylere kadar götürdü.»
+
+• Telgraf — TDV, aynen: «Hicaz ve Basra'ya kadar telgraf hatları çekildi.»
+  (Madde kilometre/sayı vermiyor; sayısal iddialar için A7-b.)
+
+• Dârülaceze — TDV "Dârülaceze" (Hidayet Yavuz Nuhoğlu), c. 8, s. 512-514,
+  İstanbul 1993 — aynen:
+  «Kimsesiz çocukları, yaşlı ve muhtaçları barındırmak amacıyla 1896'da
+   İstanbul'da açılan bir hayır kurumu.»
+  «Dilencilikle mücadele yolunda atılmış önemli bir adım olan Dârülaceze'nin
+   gerçek bânisi Sultan II. Abdülhamid'dir.»
+  «İlk hediyeyi padişah verdi. On sekiz parça değerli eşyadan oluşan bu
+   hediye satılarak 7000 altın lira elde edildi. Padişah ayrıca 10.000 lira
+   da nakit olarak verdi.»
+  https://islamansiklopedisi.org.tr/darulaceze
+  → DİKKAT: TDV 1896 diyor; yaygın anlatı 1895 diyor (çelişki: A7-a/1).
+
+• Düyûn-ı Umûmiye — TDV "Abdülhamid II", aynen:
+  «Avrupalı alacaklıların temsilcileriyle 20 Aralık 1881'de bir anlaşma
+   imzalandı. Muharrem Kararnamesi adı verilen bu anlaşma ile alacaklı
+   ülkelere belli devlet gelirlerini toplamak üzere Düyûn-ı Umûmiyye'yi
+   kurma imtiyazı tanındı. Böylece Osmanlı Devleti'nin Batılı devletler
+   arasındaki itibarı oldukça düzeldi.»
+  Karşı-okuma için Atatürk Ansiklopedisi, "Düyûn-ı Umûmiye"
+  (yayım: 26 Haziran 2021) — aynen:
+  «Kurulun üyelerinin dolaylı yollardan Batılı ülkelerce atanması ...
+   nedeniyle, Osmanlı Devleti yarı sömürge hâline getirilmiştir.»
+  «1914 yılına gelindiğinde Osmanlı Devleti'nin dış borçları 160 milyon
+   İngiliz sterlinine ulaşmıştır.»
+  https://ataturkansiklopedisi.gov.tr/detay/656/D%C3%BCy%C3%BBn-%C4%B1-Um%C3%BBmiye
+
+• Filistin / Herzl — BİRİNCİL KAYNAK (günlükler):
+  Theodor Herzl, The Complete Diaries of Theodor Herzl, ed. Raphael Patai,
+  trans. Harry Zohn, New York: Herzl Press, 1960, c. I, s. 378-379
+  (Haziran 1896 kayıtları; metin archive.org tam OCR nüshasından okundu).
+  Newlinski'nin Yıldız'dan dönüşünde Herzl'e aktardığı, aynen:
+  «"The Sultan said: 'If Mr. Herzl is as much your friend as you are mine,
+   then advise him not to take another step in this matter. I cannot sell
+   even a foot of land, for it does not belong to me, but to my people.
+   My people have won this empire by fighting for it with their blood and
+   have fertilized it with their blood. We will again cover it with our
+   blood before we allow it to be wrested away from us. The men of two of
+   my regiments from Syria and Palestine let themselves be killed one by
+   one at Plevna. Not one of them yielded; they all gave their lives on
+   that battle-field. The Turkish Empire belongs not to me, but to the
+   Turkish people. I cannot give away any part of it. Let the Jews save
+   their billions. When my Empire is partitioned, they may get Palestine
+   for nothing. But only our corpse will be divided. I will not agree to
+   vivisection.'"»
+  https://archive.org/stream/TheCompleteDiariesOfTheodorHerzl_201606/
+
+  Aynı günlükte teklifin büyüklüğü (c. I, s. 379-381), aynen:
+  «We spend twenty million Turkish pounds to straighten out the Turkish
+   finances. Of that sum we give two millions in exchange for Palestine,
+   this amount being based on the capitalization of its present revenue of
+   eighty thousand Turkish pounds per annum. With the remaining 18 millions
+   we free Turkey from the European Control Commission.»
+
+  "Bir karış toprak bile vermem" sözü hakkında HÜKÜM:
+   • Günlükte geçen ifade "bir karış" değil, "a foot of land" (yaklaşık 30 cm).
+   • Söz, Herzl'in kendi kulağıyla duyduğu bir huzur kaydı değil;
+     Newlinski'nin aktarımıdır ("The Sultan said: ...") → ikinci elden.
+   • "150 milyon altın sterlin" gibi bir rakam günlükte YOK; rakam
+     20 milyon Osmanlı lirası (2 + 18).
+   • TDV madde ise isim vermeden aynı çerçeveyi doğrular (aynen):
+     «Siyonistler, Filistin'de bir yahudi devleti kurulması için
+      Abdülhamid'e başvurdular ve Osmanlı maliyesinin en büyük problemi
+      olan dış borçların bir kalemde silineceğini söylediler. Padişah bu
+      para tekliflerini kabul etmediği gibi, yahudilerin çeşitli yollarla
+      Filistin'e gelip yerleşmelerine engel olacak bazı tedbirler de aldı.»
+
+• Aynı günde iki zıt portre (çarpıcı): Herzl 17 Mayıs 1901 huzurundan
+  sonra (c. III, s. 1127), aynen:
+  «My impression of the Sultan was that he is a weak, cowardly, but
+   thoroughly good-natured man. I regard him as neither crafty nor cruel,
+   but as a profoundly unhappy prisoner in whose name a rapacious, infamous,
+   seedy camarilla perpetrates the vilest abominations.»
+  → "Kızıl Sultan" imgesini üreten Batılı kamuoyunun tam ortasından bir
+    tanık, sultanı "zalim" değil "esir" olarak görüyor.
+
+───────────────────────────────────────────────────────────────
+A5) TAHTTAN İNDİRİLME, SELANİK, ÖLÜM (tarih + yer)
+───────────────────────────────────────────────────────────────
+
+• 31 Mart Vak'ası: 31 Mart 1325 / 13 Nisan 1909.
+  Atatürk Ansiklopedisi, "31 Mart Vakası" — aynen:
+  «31 Mart 1325/13 Nisan 1909 sabahı patlak veren ve İstanbul'u günlerce
+   heyecan ve korku içerisinde bırakan 31 Mart Olayı'nın nedenleri hakkında
+   bugüne kadar yapılan araştırmalarda çeşitli yorumlar ve görüşler ileri
+   sürülmüştür.»
+  «Selanik'ten İstanbul üzerine yürüyecek olan bu kuvvetlere Kurmay Yüzbaşı
+   Mustafa Kemal tarafından "Hareket Ordusu" adı verilmiş ve bu isim
+   tarihimize bu şekilde geçmiştir.»
+  https://ataturkansiklopedisi.gov.tr/detay/160/31-Mart-Vakas%C4%B1
+
+• Hal' kararı: 27 Nisan 1909. TDV — aynen:
+  «Sonunda ittifakla Abdülhamid'in hal'ine karar verilmiş oldu.»
+  «Meclis 240 mebus, otuz dört âyan olmak üzere toplam 274 kişiden
+   oluşmakta idi.» (Fetva: Şeyhülislâm Ziyâeddin Efendi.)
+  Atatürk Ansiklopedisi — aynen: «Öte yandan 27 Nisan 1909 günü Meclisin
+  aldığı kararla II. Abdülhamit tahtan indirildi. Onun yerine Reşat
+  Efendi'nin V. Mehmet Reşat unvanıyla tahta çıkarılması kararlaştırıldı.»
+
+• Selanik sürgünü: Alâtini Köşkü. TDV — aynen:
+  «Eşyasını dahi alamadan birkaç bavulla gece yarısı Yıldız Sarayı'ndan
+   çıkarılan Abdülhamid, aile ve maiyet efradından oluşan otuz sekiz kişi
+   ile Sirkeci'den özel bir trenle Selânik'e götürüldü.»
+  «Selânik'te Alâtini Köşkü'ne yerleştirilen Abdülhamid, orada vaktini
+   marangozluk ve demircilikle geçirdi.»
+
+• İstanbul'a dönüş: 1 Kasım 1912, Alman harp gemisi Loreley ile;
+  Beylerbeyi Sarayı'na yerleştirildi (TDV, aynı madde).
+
+• Ölüm: 10 Şubat 1918 Pazar, Beylerbeyi Sarayı. TDV — aynen:
+  «10 Şubat 1918 Pazar günü hayata gözlerini yuman Abdülhamid'in cenazesi
+   Topkapı Sarayı'na nakledilerek teçhiz ve tekfini orada yapıldı. Sultan
+   Reşad'ın iradesiyle, ölümünün ertesi günü padişahlara mahsus muazzam bir
+   törenle Divanyolu'ndaki II. Mahmud Türbesi'ne defnedildi.»
+
+───────────────────────────────────────────────────────────────
+A6) ÇARPICI, AZ BİLİNEN BELGELİ AYRINTI: NEDEN İKİ ZIT LAKAP?
+───────────────────────────────────────────────────────────────
+
+Aynı adama iki zıt lakap, iki farklı "kimlik ihtiyacı"nın ürünüdür:
+
+• "Kızıl Sultan" = 1894-1896 krizinin ULUSLARARASI iletişim etiketi.
+  Kronolojik kanıt: Kasım 1895'te ABD taşra gazetesi (Portland Daily Press),
+  Mayıs 1897'de Paris mizah basını (Le Rire, "Le Sultan Rouge").
+  Yani etiket, Osmanlı içi muhalefetten değil, önce DIŞ basın kamuoyundan
+  doğdu; iç muhalefet (Jön Türkler) bunu 1908 sonrası devraldı
+  (bu devralma aşaması bu taramada birincil örnekle doğrulanamadı).
+  İşlevi: diplomatik müdahaleyi meşrulaştıran ahlaki etiket.
+
+• "Ulu Hakan" = 1965 sonrası ULUSAL hafıza etiketi. Belirli bir kitap
+  başlığından (Necip Fazıl, Ötüken 1965) çıktı ve "Kızıl Sultan"a karşı
+  simetrik bir karşı-anlatı kurdu. İşlevi: emperyal kaybı "ihanet" değil
+  "kuşatılma" olarak açıklayan bir savunma.
+
+• Hangi dönemde hangi lakap baskın?
+  1895-1909: Batı kamuoyunda "Red/Red Sultan" baskın (belgeli: Le Rire 1897).
+  1909-1965: Türkiye'de "Kızıl Sultan" eleştirel- Cumhuriyetçi tarih
+          yazımının standardı.
+  1965 sonrası: "Ulu Hakan" yükselişte; 1980 sonrası muhafazakâr
+          yayıncılıkla kurumsallaşıyor.
+  2000'ler: iki etiket de siyasal kimlik işareti olarak paralel yaşıyor.
+  ("Baskın" değerlendirmesi yorumdur; tarih aralıkları belgeli olaylara
+  dayandırılmıştır.)
+
+• En çarpıcı belge: Herzl'in 1901 kaydı (yukarıda A4) — dönemin en üst
+  düzey tanıklarından biri, "kanlı despot" imgesini reddedip "esir" imgesi
+  kuruyor. Lakap tartışmasının aslında bir KANIT değil, bir ÇERÇEVE
+  tartışması olduğunun belgesi budur.
+
+───────────────────────────────────────────────────────────────
+A7-a) KAYNAKLARIN ÇELİŞTİĞİ NOKTALAR (iki tarafın kaynağıyla)
+───────────────────────────────────────────────────────────────
+
+1) Dârülaceze'nin açılış yılı: 1896 / 1895
+   • 1896 → TDV "Dârülaceze" (Nuhoğlu, 1993, c. 8, s. 512): «…1896'da
+     İstanbul'da açılan bir hayır kurumu.»
+   • 1895 → yaygın anlatı (temel 1892, bina bitişi/açılış 1895) ve
+     kurumun kendi yayınları. Doğrulanmış akademik künye bulunamadı.
+   Hüküm: ihtilaf gerçek; kurum içi tarih (1895) ile ansiklopedik künye
+   (1896) farklı ölçüt (temel atma / hizmete giriş / resmî açılış) kullanıyor.
+
+2) Hareket Ordusu'nun İstanbul'a girişi: 23-24 Nisan 1909 "giriş" mi "yürüyüş
+   başlangıcı" mı?
+   • TDV: «…Hareket Ordusu'nun 23-24 Nisan 1909 gecesi İstanbul'a
+     girmesinden sonra bastırıldı.»
+   • Atatürk Ansiklopedisi: «Hareket Ordusu bundan sonra görevini
+     tamamlamak üzere 23-24 Nisan 1909'da İstanbul üzerine yürümeye
+     başladı.»
+   Hüküm: aynı tarih, farklı olay (giriş vs. yürüyüşün başlaması). Shorts'ta
+   "23-24 Nisan'da İstanbul'a girdi" demek TDV'ye, "yürüyüşe geçti" demek
+   Atatürk Ansiklopedisi'ne uygun düşer.
+
+3) Hal' kararının tarihi: 22 Nisan (gizli) / 27 Nisan (aleni)
+   • TDV: karar ilk kez 22 Nisan 1909'da Yeşilköy'de gizli bir toplantıda
+     alındı, gizli tutuldu; 27 Nisan'da Meclis-i Umûmî-yi Millî tasdik etti.
+   • Atatürk Ansiklopedisi yalnız 27 Nisan'ı verir.
+   Hüküm: çelişki değil, iki aşamalı süreç.
+
+4) Ermeni ölü sayısı: 80.000+ / 100.000-300.000
+   • USHMM: «at least 80,000»
+   • Adalian (AGMA): «from 100,000 to 300,000»
+   Hüküm: kapsam farkı (doğrudan öldürülen vs. kayıp+kaçan+zorla din
+   değiştirme). Shorts'ta "80 binden 300 bine uzanan tahminler" demek
+   en dürüst formüldür.
+
+5) "Bir karış toprak" sözü: günlükteki metin "a foot of land"; aktarım
+   Newlinski üzerinden ikinci el; para rakamı 20 milyon Osmanlı lirası,
+   "150 milyon" değil.
+
+6) "Kızıl Sultan"ın ilk kullanımı: Albert Vandal (1897) atfı ile
+   Le Rire (29 Mayıs 1897) ve ABD basını (20 Kasım 1895) arasında
+   kronolojik çelişki var. En erken BELGE bugün için Kasım 1895 ABD basınıdır;
+   "Vandal icat etti" iddiası belgeden geride kalıyor.
+
+7) Düyûn-ı Umûmiye yorumu: TDV «itibarı oldukça düzeldi»; Atatürk
+   Ansiklopedisi «yarı sömürge hâline getirilmiştir». Aynı kurum, iki zıt
+   değerlendirme — ikisi de "güvenilir" kaynak.
+
+───────────────────────────────────────────────────────────────
+A7-b) DOĞRULANAMADI / TEK KAYNAKLI / SADECE ARAMA ÖZETİ DÜZEYİNDE
+───────────────────────────────────────────────────────────────
+
+Aşağıdakileri Shorts'ta KESİN BİLGİ olarak kullanmayın:
+ 1. "Kızıl Sultan" lakabını ilk kez Albert Vandal'ın (Le Sultan Rouge, 1897)
+    taktığı iddiası — sadece ikincil Türkçe metinlerde ve tez özetlerinde
+    geçiyor; Vandal'ın metni bu taramada görülmedi.
+ 2. Gladstone'un "Red Sultan" ifadesini kullandığı tarihli konuşma (Hansard).
+    Yalnız Vikipedi ve blog düzeyinde; birincil tutanak yok.
+ 3. "150 milyon altın sterlin" / "dünyanın altınını verseniz" repliği —
+    Herzl günlüklerinde yok (günlükteki rakam 20 milyon Osmanlı lirası).
+ 4. Jön Türk basınının (Meşveret / Şura-yı Ümmet) "Kızıl Sultan" kullanımı —
+    dönem nüshasından örnek bulunamadı.
+ 5. Fizan/Bingazi sürgünlerinin sayısı ve listesi — doğrulanmış akademik
+    künye toplanamadı.
+ 6. Telgraf hattı kilometreleri ve "okul sayısı" istatistikleri — TDV sayı
+    vermiyor; dolaşımdaki rakamlar (ör. demiryolu 1780 km → 5883 km)
+    yalnız kişisel akademik web sayfası özetinde görüldü, doğrulanmadı.
+ 7. Nihal Atsız'ın "Gök Sultan" nitelemesi — yalnız PDF/özet düzeyinde.
+ 8. "Ulu Hakan" nitelemesini Necip Fazıl'dan ÖNCE kimin kullandığı —
+    belgelenemedi; 1965 kitabı bilinen ilk yaygın kullanım noktası.
+ 9. Abdülhamid'in kendi kaleminden "Kızıl Sultan" yorumu (hatırat) —
+    yalnız forum/sözlük aktarımı; birincil yayın görülmedi.
+10. Le Rire kapağının tirajı / Le Petit Journal'ın "Sultan Rouge" manşeti —
+    dönem nüshası künyesiyle doğrulanamadı (Gallica SRU arayüzü bu oturumda
+    yanıt vermedi).
+
+───────────────────────────────────────────────────────────────
+A8) TÜRKÇE AKADEMİK KAYNAK ÖNCELİĞİ (künyeler)
+───────────────────────────────────────────────────────────────
+ • TDV İslâm Ansiklopedisi, "Abdülhamid II", Cevdet Küçük, c. 1, s. 216-224,
+   İstanbul 1988 — https://islamansiklopedisi.org.tr/abdulhamid-ii
+ • TDV İA, "Hicaz Demiryolu", Ufuk Gülsoy – William Ochsenwald, c. 17,
+   s. 441-445, 1998 — https://islamansiklopedisi.org.tr/hicaz-demiryolu
+ • TDV İA, "Dârülaceze", Hidayet Yavuz Nuhoğlu, c. 8, s. 512-514, 1993 —
+   https://islamansiklopedisi.org.tr/darulaceze
+ • TDV İA, "Hafiye", Emrullah Tekin, c. 15, s. 115-116, 1997 —
+   https://islamansiklopedisi.org.tr/hafiye
+ • Atatürk Ansiklopedisi, "31 Mart Vakası" —
+   https://ataturkansiklopedisi.gov.tr/detay/160/31-Mart-Vakas%C4%B1
+ • Atatürk Ansiklopedisi, "Düyûn-ı Umûmiye", 26.06.2021 —
+   https://ataturkansiklopedisi.gov.tr/detay/656/D%C3%BCy%C3%BBn-%C4%B1-Um%C3%BBmiye
+ • E. Şahin, "Arşiv Belgelerine Göre 1895 Trabzon Ermeni Olayları",
+   Karadeniz İncelemeleri Dergisi, 2006, 1(1) —
+   https://dergipark.org.tr/tr/pub/kid/article/674785
+ • B. Cırık, "…Bir Fezleke (1895)", Gazi Akademik Bakış, 2021, 15(29),
+   s. 19-38, DOI 10.19060/gav.1035487 —
+   https://dergipark.org.tr/tr/pub/gav/article/1035487
+ • R. Narin, "Düyûn-ı Umûmiye İdaresi ve Adapazarı", Karadeniz
+   Araştırmaları, 2009, 21(21), s. 49-59 —
+   https://dergipark.org.tr/tr/pub/karadearas/article/124226
+ • Yabancı: Britannica "Hamidian massacres" (N. Tesch) · USHMM Ansiklopedisi ·
+   AGMA (R. P. Adalian) · T. Herzl, Complete Diaries (ed. R. Patai, 1960).
+
+═══════════════════════════════════════════════════════════════
+B) GÖRSELLER — 15 ADET (hepsi kamu malı / CC0, hepsi dönem belgesi)
+═══════════════════════════════════════════════════════════════
+Hariç tutulanlar (kullanılmadı): Bain 1908 portresi, Sytin 1907 portresi,
+Selamsız Karakolu, Hareket Ordusu'nun Yıldız fotoğrafları, Meclis-i Mebusan
+1908, Alatini Köşkü kartpostalı, hal' heyeti. NC/ND, Alamy/Getty/SALT ve
+blog kaynaklı hiçbir görsel listeye alınmadı.
+
+Dosya adı (Commons)                                   Tarih     Lisans
+── ───────────────────────────────────────────────────── ───────── ────────
+ 1  “Le Rire”, Number 134, May 29, Paris, 1897.jpg         1897-05-29 PD
+    Jean Veber — başlık birebir "Le Sultan Rouge"
+ 2  Punch magazine - Turkey Ltd - 1896.jpg                 1896-11-28 PD
+ 3  Sultan Hamid.jpg (Fransız karikatürü, "kasap")         y.1890'lar PD (ABD)
+ 4  Our "Abdul the damned" - Kep. LCCN2011647350.jpg       1908      PD
+    (Udo Keppler, Puck; LOC)
+ 5  Le Petit Journal Balkan Crisis (1908).jpg              1908-10-18 PD
+ 6  Servet-i Fünun, 24 Aralık 1908.jpg                     1908-12-24 PD
+ 7  No 3911 Page 162., Le sultan d'etron'e Abdul-Hamid.jpg 1918-02-16 PD
+    (L'Illustration, ölüm haberi)
+ 8  Hicaz Demiryolu Haritası.jpg                           y.1900-08  PD
+    (Osmanlıca harita)
+ 9  Bijâr Naṣîf ... Ḥiǧâzbahn ... 1910. LCCN2014648770.jpg 1910/1916 PD
+    (B. Moritz; Medine'nin 74 km kuzeyi)
+10  Medina. Hauptbahnhof vor dem Westtor. 1914. ...jpg     1914      PD
+11  Train medina station.jpg                               <1914     PD
+12  Ottoman Delegation on their way to Damascus.jpg        1908      PD
+    (Hicaz hattı açılışı için Şam'a giden heyet)
+13  Darülaceze Building.jpg (Ali Sami)                     y.1900    PD
+14  Gate of Darülaceze.jpg (Ali Sami)                      y.1900    PD
+15  Imperial Yildiz Sarayı ... Hamidiye Camii LCCN2003677086 1880    PD
+    (Abdullah Frères; LOC)
+Yedek (aynı lisans grubu, isterseniz 16-18):
+ • Cuma selamlığı Abdül Hamid II Hamidiye Mosque 1.jpg (Abdullah Frères,
+   1880-1893, PD) · V.M. Doroshevich ... Yıldız-Kiosk. Salamlik (1905, PD) ·
+   CLEMENT(1895) pg219 Yildiz Kiosk (1895, PD) ·
+   Panorama of Istanbul, 1899 (Jules Sandoz, CC0) ·
+   Sultan Abdul Hamid II Tour.webm (film, <27.04.1909, PD) ·
+   Abdulhamid II at Selanik.jpg (E. F. Knight, The Awakening of Turkey, 1909;
+   ABD'de PD — ABD dışında kısa süre kuralı geçerli olmayan ülkelerde
+   kullanım öncesi kontrol edin).
+
+Linkler (tam Commons künye sayfaları):
+ 1 https://commons.wikimedia.org/wiki/File:%E2%80%9CLe_Rire%E2%80%9D,_Number_134,_May_29,_Paris,_1897.jpg
+ 2 https://commons.wikimedia.org/wiki/File:Punch_magazine_-Turkey_Ltd-_1896.jpg
+ 3 https://commons.wikimedia.org/wiki/File:Sultan_Hamid.jpg
+ 4 https://commons.wikimedia.org/wiki/File:Our_%22Abdul_the_damned%22_-_Kep._LCCN2011647350.jpg
+ 5 https://commons.wikimedia.org/wiki/File:Le_Petit_Journal_Balkan_Crisis_(1908).jpg
+ 6 https://commons.wikimedia.org/wiki/File:Servet-i_F%C3%BCnun,_24_Aral%C4%B1k_1908.jpg
+ 7 https://commons.wikimedia.org/wiki/File:No_3911_Page_162.,_Le_sultan_d%27etron%27e_Abdul-Hamid.jpg
+ 8 https://commons.wikimedia.org/wiki/File:Hicaz_Demiryolu_Haritas%C4%B1.jpg
+ 9 https://commons.wikimedia.org/wiki/File:Bij%C3%A2r_Na%E1%B9%A3%C3%AEf_Befestigte_Station_der_%E1%B8%A4i%C7%A7%C3%A2zbahn,74_km_n%C3%B6rdlich_von_Medina,_489_m%C3%BC._M._1910._LCCN2014648770.jpg
+10 https://commons.wikimedia.org/wiki/File:Medina._Hauptbahnhof_vor_dem_Westtor._1914._LCCN2002714726.jpg
+11 https://commons.wikimedia.org/wiki/File:Train_medina_station.jpg
+12 https://commons.wikimedia.org/wiki/File:Ottoman_Delegation_on_their_way_to_Damascus.jpg
+13 https://commons.wikimedia.org/wiki/File:Dar%C3%BClaceze_Building.jpg
+14 https://commons.wikimedia.org/wiki/File:Gate_of_Dar%C3%BClaceze.jpg
+15 https://commons.wikimedia.org/wiki/File:Imperial_Yildiz_Saray%C4%B1_(palace)and_grounds,_and_the_Hamidiye_Camii(mosque)_LCCN2003677086.jpg
+
+═══════════════════════════════════════════════════════════════
+C) SHORTS İÇİN 60 SANİYELİK DENGELİ AKIŞ (kaynak bağlı)
+═══════════════════════════════════════════════════════════════
+0-8 sn   "Aynı adam, iki isim: Kızıl Sultan / Ulu Hakan."
+8-22 sn  Kasım 1895: Amerikan taşra gazetesi; Mayıs 1897: Le Rire kapağı.
+         (Lakap dış basından doğdu.)
+22-36 sn  Karşı taraf: 13 Şubat 1878 Meclis tatili; hafiye-jurnal; sansür (TDV).
+36-48 sn  Savunan taraf: 1 Eylül 1908'de 1464 km Hicaz hattı; okullar;
+         Dârülaceze (TDV). Ve Herzl'in kendi kaleminden "bir ayak toprak" reddi.
+48-56 sn  Herzl, 1901: "zalim değil, esir" — iki lakabın da çerçeve olduğu an.
+56-60 sn  "1965: 'Ulu Hakan' kitabı. İki lakap, iki hafıza savaşı."
+
+═══════════════════════════════════════════════════════════════
+Genspark Derin Araştırma raporu · Genspark AI araştırma ajanı
+═══════════════════════════════════════════════════════════════
+
+Görsel önizleme (hepsi kamu malı, doğrudan dönem belgesi — yapay zekâ görseli yok):
+
+Le Rire, no. 134, 29 Mayıs 1897 — "Le Sultan Rouge" (Jean Veber)
+Punch, 28 Kasım 1896 — "Turkey Ltd"
+Dönem Fransız karikatürü: Abdülhamid "kasap" olarak
+E. F. Knight, The Awakening of Turkey (1909) — Selanik'te II. Abdülhamid
+
+Kısa bir uyarı: 1894-96 rakamlarını tek bir sayıya indirmeyin — 80.000+ (USHMM), 100.000–300.000 (AGMA) ve olay-bazlı anlatım (Britannica) farklı kapsam tanımlarıdır; Shorts'ta "tahminler 80 binden 300 bine uzanıyor" formülü en savunulabilir olanı. Aynı şekilde "Kızıl Sultan'ı Gladstone taktı" ve "150 milyon altın teklif edildi" cümleleri belgeyle desteklenmiyor; Herzl günlüğündeki gerçek rakam 20 milyon Osmanlı lirası (2 milyonu Filistin için) ve söz Newlinski'nin aktarımı.
+
+Sonraki adım isterseniz: bu 60 saniyelik akışı saniye saniye çekim listesine (her kareye bir görsel + altyazı) dönüştürebilirim ya da 15 görselin tamamını indirilebilir bir klasör hâlinde hazırlayabilirim.

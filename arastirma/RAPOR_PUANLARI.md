@@ -57,3 +57,12 @@ Benim kontrolüm: top kazasıyla ölüm (Eyicil 2020 s.~75 + Atatürk Ansikloped
 | ChatGPT | 8 | Alamy kaynaklı A20 fotoğrafını yakaladı; çelişkiler iyi; görsel sayısını abartmadı |
 | Vibe | 7 | Çelişkileri işaretledi ama Havayolu101/Vikipedi gibi zayıf kaynağa çok dayandı; "27 Ekim 1928 iflas" zayıf |
 | Perplexity | 6.5 | Doğru çekirdek, ama görsel bağlantıları boş, defensehere gibi popüler kaynaklar |
+
+## #142 II. Abdülhamid: Kızıl Sultan / Ulu Hakan (03.12.2026, Hesap 1)
+| Araç | Puan | Not |
+|---|---|---|
+| Genspark | 9 | TDV maddelerinden birebir alıntılar (kontrol ettim, doğru); Herzl günlüğü c.I s.378 "a foot of land" ve 1901 "prisoner" pasajı doğru; Newlinski aktarımı olduğunu yakaladı; 15 somut Commons adı. Eksik: 1895 ABD gazetesi OCR'si gösterilemedi |
+| Manus | 8.5 | Vandal 1897 konferansındaki "Sultan rouge" cümlesini buldu (doğruladım); İşler 2021 (1943 Büyük Doğu) ve Yavuz 2022'yi buldu; Sasun sayı ayrımı dikkatli. Hata: Herzl sözünün günlükte olmadığını söyledi (c.I'de var); görsellerin bir kısmı konu dışı (1908 Selanik kutlamaları) |
+| Vibe | 7 | Dürüst çekinceler, Le Rire/Punch/Der Floh görselleri; ama Serbestiyet röportajı ve Caliphate Foundation gibi zayıf kaynaklara dayandı |
+| Perplexity | 6.5 | Doğru çekirdek (Vandal, 1965 Ötüken, Güneş 2018); kaynaklarda wikiwand/ihya; görseller sadece kategori linki |
+| ChatGPT | 3 | Linksiz; Darülaceze'yi Bakırköy sandı; Herzl sözünü "aynen bu şekilde, Herzl'e söyledi" dedi (aracıya söylenmiş, "karış" değil "foot"); "nükleer bomba" gibi saçma örnek; görseller tarif, dosya yok |

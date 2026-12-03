@@ -1,0 +1,236 @@
+**Vibe Derin Araştırma raporu** · Vibe Work (Mistral) · Model: GLM
+
+---
+
+# Kızıl Sultan mı, Ulu Hakan mı? II. Abdülhamid'e İki Zıt Lakabın Hikâyesi
+
+## Araştırma Sorusu
+
+II. Abdülhamid'e (saltanat 1876-1909) neden aynı anda iki zıt lakap verildi: Batı'da "Kızıl Sultan" (Red Sultan / Le Sultan Rouge), Türkiye'de ise 20. yüzyılın ikinci yarısından itibaren "Ulu Hakan"? Kısa bir YouTube Shorts tarihi videosu için her iki tarafın görüşü belgeleriyle, taraf tutmadan derlenmiştir.
+
+## Yönetici Özeti (En Önemli 5 Bulgu)
+
+1. "Kızıl Sultan" lakabının tek bir "ilk kullanıcısı" belgelenebilmiş değildir. Lakap, 1894-1896 Ermeni olayları sırasında Fransız (özellikle Paris merkezli) basınında hızla yayıldı; Türkiye'de yaygın anlatıda Fransız akademisyen Albert Vandal'a atfedilir ancak bu atfın birincil kaynağı bu araştırmada bulunamadı (bkz. "Doğrulanamadı" listesi).
+2. "Ulu Hakan" lakabını 1965'te Necip Fazıl Kısakürek'in aynı adlı kitabı Türkiye'de ana akım hale getirdi; ancak akademik bir röportaja göre "müspet Abdülhamid imajı"nın öncüsü Nihal Atsız'ın 1956 tarihli makalesidir (Atsız "Gök Sultan" kavramını kullandı).
+3. Eleştirinin dayanağı: 13 Şubat 1878'de Meclis-i Meb'ûsan'ın süresiz tatili, istibdat rejimi, sansür, hafiye ve jurnal ağı, sürgünler ve 1894-96 Ermeni olayları (ölü sayısı tahminleri kaynaklara göre 80 bin ile 300 bin arasında büyük fark gösterir).
+4. Savunmanın dayanağı: Hicaz Demiryolu (2 Mayıs 1900 iradesi), Darülaceze (1895-96), okullar ve telgraf ağı, Zionizme karşı Filistin'de Yahudi yerleşimine izin vermeme kararı (Herzl müzakereleri, 1896-1902). "Bir karış toprak bile vermem" sözü birincil kaynakta aynen geçmiyor; farklı çeviriler ve sonradan söylenmiş versiyonlar dolaşımda.
+5. Padişah 27 Nisan 1909'da (31 Mart Vakası sonrası) tahttan indirildi, 28/29 Nisan gecesi Selanik'e sürgün edildi (Alatini Köşkü), 1912'de İstanbul'a getirilip Beylerbeyi Sarayı'nda ev hapsine alındı ve 10 Şubat 1918'de orada öldü.
+
+## Metodoloji
+
+- Türkçe akademik öncelik: TDV İslâm Ansiklopedisi, DergiPark makaleleri, devlet ansiklopedileri, uluslararası kongre bildirileri (YTÜ Abdülhamid Kongresi).
+- Yabancı akademik ve birincil kaynak: Library of Congress (Abdul-Hamid II Collection), Gallica/BnF dönem yayınları, Herzl'in günlükleri hakkındaki arşiv satış kayıtları (Raab Collection), Gladstone'un 1876 risalesi.
+- Sınırlılık: Bazı akademik sayfalar (TDV İslâm Ansiklopedisi ve Academia.edu tam metinleri) otomatik erişime kapalı olduğu için bunlardan yalnızca arama sonuçlarındaki alıntı cümleler aktarılabildi; tam sayfa/satır numarası bazı kalemlerde verilemedi. Sayı ve tarih iddialarında kaynaklar arası farklar açıkça işaretlendi.
+
+---
+
+# A) BİLGİLER
+
+## 1. "Kızıl Sultan" (Le Sultan Rouge) lakabı: kökeni ve yayılışı
+
+**Ne zaman, nerede, kim?**
+
+Lakabın ilk kullanımı için kesin, belgelenmiş bir "ilk" yoktur. İki ayrı gelenek var:
+
+- **Yaygın (Türkiye'deki) anlatı:** Lakabı ilk kez Fransız tarihçi ve Académie française üyesi **Albert Vandal** kullandı. Bu atıf çok sayıda Türkçe kaynakta tekrarlanır, ama hiçbirinde Vandal'ın hangi eserinde, hangi sayfada geçtiği gösterilmez; bu araştırmada Vandal'ın metninde "Sultan Rouge" ifadesini birincil kaynak düzeyinde doğrulayan bir tarama sonucuna ulaşılamadı.
+- **Akademik media-tarihi tarama:** Jamil Adra, 2018 YTÜ/TTK "International Congress on Sultan Abdul Hamid II and His Era" (bildiri kitabı 2022) kapsamında Fransız basınındaki anlam kaymasını inceledi: bildirinin adı zaten süreci özetliyor: *"From the 'Intrepid Sultan' to the 'Red Sultan', the Long Journey of the Semantic Shift in the French Media"*. Adra'nın bildirisi, aynı padişah için 1880'lerde "mert/cesur sultan" (Sultan Intrépide) nitelemesinden 1890'ların ortasında "Kızıl Sultan"a geçildiğini, dönemin Fransız illüstrasyonlu gazetelerinin (Le Monde illustré, Le Petit Journal vb.) Ermeni olayları manşetleriyle bu dönüşümü geniş kitlelere taşıdığını belgeliyor. Adra'nın kaynakçasında geçen bir dönem yayını örneği: *"«Evènements d'Orient», Le Petit Journal, Supplément du dimanche, Paris, 6e année, dimanche 24 novembre 1895"* (Gallica'da dijital hali mevcut).
+
+**Hangi olaylar yüzünden yayıldı?**
+
+- 1876'da tahta çıktığında padişah "liberal ve hürriyetperver" olarak karşılanmıştı; kanunî istibdat imajı 1877-78 Savaşı ve Meclis'in kapatılmasıyla başladı, ancak lakabı kitleselleştiren kırılma **1894-1896 Hamidiye Ermeni olayları** oldu. Bu olaylar Batı basınında benzeri görülmemiş bir karikatür ve manşet dalgası üretti (Punch, Puck, Le Petit Journal, Le Rire, Der Floh).
+- Dönemin Amerikan basınından bir örnek: *New Orleans Bee*'nin "Sultan Is Amused By Protests" başlıklı karikatürü (Wikimedia Commons'ta taranmış nüsha mevcut).
+
+**Gladstone ve Batı siyasetçilerinin rolü**
+
+- Gladstone'un Osmanlı aleyhtarı söylemi Abdülhamid'den önce, **1876 Bulgar baskıları** üzerine yazdığı risaleyle başladı: *"Bulgarian Horrors and the Question of the East"* (6 Eylül 1876). Risaleden doğrudan alıntı: *"Let the Turks now carry away their abuses in the only possible manner, namely by carrying off themselves... one and all, bag and baggage, shall I hope clear out from the province they have desolated and profaned."* (Gladstone, Bulgarian Horrors, 1876). Bu metin, "kanlı Türk" imajının siyasi temelini kurdu ve Abdülhamid döneminde yeniden kullanıldı.
+- Gladstone 1895-96'da (Liberal muhalefet lideri, sonradan 1892-94 başbakanı; 1896'da tekrar milletvekili) Ermeni olayları üzerine yaptığı konuşmalarla padişahın tahttan inmesini açıkça istedi; dönemin yayınları bu konuşmaları "Red Sultan" söylemiyle birleştirdi (History Today'de Gladstone-Disraeli karşılaştırması; Gladstone'un 1896 Ermeni konuşmaları basında geniş yankı buldu).
+
+**Jön Türkler ve muhaliflerin kullanımı**
+
+- Jön Türk muhalefeti Yıldız karşıtı yayınlarında padişahı "istibdat", "kanlı diktatör" nitelemeleriyle hedef aldı; DergiPark'ta hakemli bir çalışma, Jön Türk yayın organlarında padişaha yönelik "suikast söylemi"nin otoriter yönetim, sansür ve hafiye ağı eleştirisine dayandırılarak meşrulaştırıldığını inceler (Armağan, "Jön Türklerin II. Abdülhamid'e Yönelik Suikast Tehdidi ve İktidarın Siyasî Refleksi", Journal of Modern Turkish History Studies).
+- Cumhuriyet döneminde "Kızıl Sultan" rejim resmî söyleminde Osmanlı/İslamî geçmişle hesaplaşma aracı olarak yerleşti. Konuyu çalıştıran araştırmacının ifadesiyle: *"Kemalistler ise bambaşka bir siyasi amaçla bu kavramı gündeme getirmişlerdir: 1923'de kurulan Cumhuriyet Türkiyesi siyasî ve kültürel alanlarda modern Avrupaî olarak inşa edilirken Osmanlı ve İslami geleneksel yapılarını reddetme aracı olarak Kızıl Sultan'ı kullanmışlardır."* (Serbestiyet röportajı, "Ulu Hakan'ı Necip Fazıl değil, Nihal Atsız yarattı").
+
+**İlk kullanımı dönem gazetesinden gösterme**
+
+- Fransız basınında: Le Petit Journal, "Supplément du dimanche", 24 Kasım 1895 (Adra'nın kaynakçasında "Évènements d'Orient" başlığıyla; Gallica'da taranmıştır) ve Le Monde illustré, 3 Ekim 1896 (Adra kaynakçası, Gallica: ark:/12148/bpt6k64390973).
+- İngiliz basınında: Punch, "Turkey Ltd" karikatürü, 1896 (Wikimedia Commons'ta taraması var; altyazısı padişahın "imparatorluğun yeniden düzenlenmesi" ilanının önünde durmasını alayla işler).
+- Not: Bu yayınlarda sultan "Red Sultan" başlığıyla anılmış olabilir; "başlıkta aynen bu ibare geçti" düzeyinde bir doğrulama ancak Gallica/LC taramalarının sayfa görüntüsüyle yapılabilir. Bu düzeyde doğrulanmış tek tek sayfa görüntüsü bu araştırmada listelenemedi; bunun yerine yukarıdaki karikatürlerin tamamı kamuya açık taramalardan doğrulanmıştır.
+
+## 2. "Ulu Hakan" lakabı: ne zaman, kimden çıktı?
+
+- **Kitap:** Necip Fazıl Kısakürek, *Ulu Hakan II. Abdülhamid Han*. İlk baskı yılı **1965** (kitabın b.d. [Büyük Doğu] yayınları künyesinde "İlk Basım Tarihi: 1965" yazar; kitap kataloglarında ise ilk baskı bazı satış kayıtlarında "Ötüken Yayınevi, 1965" olarak geçer; yayınevi bilgisinde kaynaklar çelişiyor, bkz. bölüm 7).
+- **Öncül:** Akademik bir değerlendirmeye göre müspet imajın asıl başlatıcısı Nihal Atsız: *"Nihal Atsız, Kızıl Sultan ifadesinin hakim paradigma olduğu yıllarda Gök Sultan kavramını tedavüle sokan kişidir. Daha da önemlisi 1956 yılında yayınladığı makalesinde kulla[nmıştır]..."* (Serbestiyet röportajı; röportajın iddiası başlıkta özetleniyor: "Ulu Hakan'ı Necip Fazıl değil, Nihal Atsız yarattı").
+- **Yaygınlaşma:** 1965 Necip Fazıl kitabıyla dava-çı bir Abdülhamid imajı İslamcı/ülkücü çevrelerde standart referans oldu; 2000'lerden sonra ise popüler tarih yazımı ve dizilerle (ör. "Payitaht Abdülhamid") ana akım laşıldı. Aynı röportaj, "Kızıl Sultan'dan bugünkü Ulu Hakan'a dönüşte iki önemli aktör" olarak Atsız'ı ve Necip Fazıl'ı gösteriyor.
+
+## 3. Eleştirenlerin dayandığı olaylar
+
+**İstibdat ve Meclis'in kapatılması**
+
+- TDV İslâm Ansiklopedisi, "Meclis-i Meb'ûsan" maddesi: *"Meclisle hükümet ve saray arasında oluşan gerilim, anayasanın kendisine verdiği yetkiye dayanan II. Abdülhamid'in 13 Şubat 1878'de meclisi süresiz olarak tatil etmesiyle son buldu."* (Kapatma tarihini bazı kaynaklar 14 Şubat 1878 verir; fark Rumi-Milâdî dönüşümünden kaynaklanır, bkz. bölüm 7.)
+- Aynı ansiklopedi ("Tanzimat" maddesi): *"Abdülhamid henüz parlamento açılmadan 5 Şubat 1877'de Midhat Paşa'yı sürgüne gönderdi. Osmanlı Parlamentosu (Meclis-i Umûmî) 19 Mart 1877'de Dolmabahçe Sarayı'nda yapılan törenle açıldı."*
+- Devlet ansiklopedisi (Türk Dünyası Ansiklopedisi, "II. Abdülhamid (1842-1918)"): *"Takip eden yıllarda Abdülhamid yavaş yavaş yasama ve yürütme erklerini tamamen kendi elinde topladığı otokratik bir rejim (istibdat) kurmaya başladı. Güvenlik sebebiyle taşındığı Yıldız Sarayı'nda kurduğu paralel iş yapan komisyonlarla Babıali ve nezaretlerin (bakanlıkların) gücünü azalttı."*
+
+**Sansür, hafiye ve jurnal**
+
+- Hakemli bir edebiyat-tarih çalışması: *"Abdülhamid Dönemi'nde (1876-1909) kurumsal bir yapı olarak öne çıkan hafiyelik; karmaşık, aydınlatılması zor bir görünüme bürünür ve pek çok kesim için korku ile anılan bir konuma yerleşir. İşte, kahvede, sokakta hatta evlerde yapılan devlet içerikli her türlü konuşma, hafiyelerin jurnal mevzuudur."* (Türkiyat Mecmuası, "İstibdâdî İdârenin Gizli Enstrümanlarından Hafiyelik ve Jurnalin Reşat Nuri Güntekin'in Romanlarına Yansıması").
+- Ayrı bir hakemli çalışma maddenin tamamını bu konuya ayırır: "II. Abdülhamid Döneminde Hafiyye Teşkilâtı ve Jurnaller" (FSM İlmi Araştırmalar İnsan ve Toplum Bilimleri Dergisi).
+- Muhalefete baskı: Jön Türk dergi ve gazeteleri sürekli kapatıldı, yazarları sürgüne gönderildi; bir hakemli makale bu sürgün pratiğini belgeler (Kastamonu Üniversitesi İlahiyat Fakültesi Dergisi'nde, Abdülhamid karşıtı beyanatı sebebiyle 27 yaşında Erzincan'a sürgün edilen bir müderris örneği).
+
+**1894-1896 Hamidiye Ermeni olayları: sayılar (tahmin farkları)**
+
+Sayılar bilimsel literatürde önemli ölçüde çelişir; farklı tahminler ayrı ayrı şunlardır:
+
+- **Johannes Lepsius (Alman papaz, dönemin saha verileri),** en çok atıf alan alt tahmin: **88.243 ölü**, 546.000 kişi yoksullaşmış, 2.493 köy yıkılmış, 456 köyün nüfusu zorla Müslümanlaştırılmış (Lepsius'un verileri, ikincil literatürde Hamidian massacres literatüründe aktarılır; Lepsius, *Armenia and Europe*).
+- **Ansiklopedik üst aralık:** ölü sayısı için **80.000-300.000** ve yaklaşık **50.000 yetim** (İngilizce/Vikipedi ve onun atıf ağı; tek başına kanıt sayılmaz, aralığın genişliğini göstermek için).
+- **Akademik monografi:** Ronald Grigor Suny, *The Hamidian Massacres, 1894-1897: Disinterring a Buried History* (2018): olayları devlet-elit-politika ilişkileri üzerinden okur ve sayısal kesinlikten çok mekanizma analizine odaklanır.
+- **Türkçe hakemli literatür:** Ali Sipahi, "Deception and Violence in the Ottoman Empire: The People's Theory of Crowd Behavior during the Hamidian Massacres of 1895", *Comparative Studies in Society and History*, 62/4 (2020), s. 810-835: olayları tek yönlü bir "padişah emri" anlatısından çıkarıp toplumsal dinamiklerle açıklamayı dener.
+- **Not (dengeli sunum için):** Türk akademik çevrelerde bu olaylar "Ermeni isyanları" çerçevesinde, komite faaliyetleri ve dış müdahale vurgusuyla değerlendirilir (ör. arastirmalar.com gibi popüler tarih sitelerindeki anlatı bu çizgidir; akademik değildir). Sayısal iddialarda her iki tarafta da spekülasyon vardır; raporda yalnızca yukarıdaki gibi atıflı tahminler kullanılmalı.
+
+## 4. Savunanların dayandığı icraatlar
+
+**Hicaz Demiryolu**
+
+- Hakemli bir çalışmadan: *"Sultan Abdülhamid'in 'Benim eski rüyamdır' dediği ve 2 Mayıs 1900 tarihinde çıkardığı irade ile hazırlıklarına başlanan Hicaz Demiryolu"* (DergiPark, "Osmanlı Devleti'nin II. Meşrutiyet Dönemi Demiryolu Politikaları"). Demiryolu büyük ölçüde Müslüman dünyadan gelen bağışlarla finanse edildi ve Panislamizm politikasının simgesi sayıldı (DergiPark, "II. Abdülhamid'in Panislamist Politikaları Çerçevesinde Hamidiye-Hicaz Demiryolu'nun İdeolojik ve Dini Rolü", Uluslararası Türk Dünyası Araştırmaları Dergisi).
+
+**Darülaceze**
+
+- TDV İslâm Ansiklopedisi ("Dârülaceze" maddesi): *"sakat ve kimsesizler için bir dârülaceze inşa edilecektir. Buraya alınacak kişilerde din ve milliyet farkı gözetilmeyecektir."* Kurum 1895-96'da Okmeydanı'nda açıldı (kurumun resmî sitesi kuruluşu 1895 olarak verir; bazı kaynaklar 1896 der).
+- Abdülhamid kurum için kendi kişisel eşyalarını satıp bağışladı; giderleri hayırsever bağışlarıyla karşılandı (Fikriyat, "Sultan Abdülhamid'in arşivinden fotoğraflarla Darülaceze", Yıldız Albümleri dayanaklı).
+
+**Okullar, telgraf, demiryolları**
+
+- Dönemde rüştiye/idadi ağı, Darülfünun, sanayi okulları ve telgraf şebekesi genişledi; Anadolu-Bağdat demiryolu imtiyazları (1888/1889) alındı. Ancak bu hatların tamamına yakını yabancı sermayeyle yapıldı: *"Hicaz demiryolu dışında Osmanlı Devleti'nde inşa edilen demiryolları, yabancı sermaye tarafından gerçekleştirilmiştir."* (DergiPark, BELLEK dergisi makalesi). Yani "okul-telgraf" savunması bu kadarıyla birincil belgeli değildir; gerekirse TDV "Abdülhamid II" maddesinden tek tek sayılarla desteklenmelidir.
+
+**Düyun-u Umumiye ve dış borçlar**
+
+- Düyun-u Umumiye İdaresi 1881'de kuruldu ve dış borçların denetimi yabancıların eline geçti; savunucular Abdülhamid'in bunu imzalamamakla birlikte borç krizini devraldığını, eleştirmenler ise muhalefeti finanse edebilecek kaynakların bu idareye kilitlendiğini söyler. Hakemli bir makale Düyun-u Umumiye'yi dönemin demiryolu politikasının belirleyicisi olarak çerçeveler: *"Osmanlı Devleti'nde demiryolu yapımı, 1881 yılında 'Düyun-u Umumiye İdaresi'nin kurulması ile hızlanmıştır."* (BELLEK dergisi). Not: Bu başlıkta iki tarafa da ait, doğrudan alıntılanabilir birincil belge bu taramada derlenemedi; videoda genel çerçeve olarak kullanılmalı.
+
+**Toprak kaybını önleme siyaseti**
+
+- Savunucuların tezi: 33 yıl boyunca yeni toprak kaybı yaşanmadı (1878 Berlin'den 1908'e kadar), Mısır'ın işgaline direnildi ve Avrupa'dan borç almadan idare edildi. Bu iddia popüler tarih anlatısında yaygındır; bu taramada doğrudan akademik alıntıyla belgelenecek bir metin derlenemedi (bkz. "Doğrulanamadı").
+
+**Herzl ve Filistin meselesi**
+
+- **Birincil kaynak bağlamı:** Theodor Herzl 1896-1902 arasında İstanbul'a beş kez gitti; müzakereler hem Herzl'in günlüklerinde (Theodor Herzl, *The Complete Diaries of Theodor Herzl*, ed. Raphael Patai, Herzl Press/Thomas Yoseloff, New York 1960) hem Osmanlı arşiv kayıtlarında (Mim Kemal Öke, *Siyonizm ve Filistin Sorunu 1880-1914*, İsfar/Boğaziçi, 1982; çalışmalarında Londra Public Record Office belgelerini de kullanır) belgelidir.
+- **Herzl'in günlüklerinden/padişahın cevabından aktarılan pasaj** (Türkçe literatürde Öke üzerinden yaygınlaşan İngilizce çevirisi): *"I do not wish to sell even a tiny portion of land, because this country does not belong to me. It belongs to my people. My nation has watered this fatherland with its blood... I do not wish to give up any part of the Ottoman state. Let the Jews keep their millions... I cannot allow surgery on a living body."* (Caliphate Foundation, "Sultan Abdulhamid, Theodor Herzl and Palestine"; kaynak olarak Mim Kemal Öke'nin Osmanlı arşivine dayalı çalışması gösterilir). Herzl'in kendi günlüğündeki karşılığı: müzakerelerin 1902'de başarısızlıkla bittiğini ve Osmanlı tarafının "Yahudiler imparatorluğun her yerine yerleşebilir, Filistin hariç" teklifini yaptığını Raab Collection'ın Herzl'e ait orijinal mektup kaydı da doğrular: Herzl, 1902'de Siyonist liderlik yazdığı mektupta Türkiye ile pazarlığın *"failure of negotiations with Turkey"* olarak özetlendiği belge satış kaydında tanımlanır.
+- **"Bir karış toprak bile vermem" sözü:** Bu halıyla bilinen cümlenin **birincil kaynakta aynen geçtiğine dair kanıt bulunamadı.** Cümle, yukarıdaki günlük/arşiv pasajının sonradan Türkçeleştirilmiş, kısaltılmış ve rhetorikleştirilmiş hali olarak dolaşımda; farklı popüler kaynaklarda farklı versiyonları veriliyor ("Ben bir karış dahi toprak satamam, zira o bana değil, halkıma aittir" gibi). Erhan Afyoncu'nun konuyla ilgili yazısı (Timeturk) bu meşhur sözü aktarır ama birincil belge göstermez. Video için öneri: sözü "dönemin arşiv kayıtlarına dayanan içerik şu..." diye çerçeveleyin, "padişahın kelimesi kelimesine sözü" demeyin.
+
+## 5. Tahttan indirilmesi, Selanik sürgünü ve ölüm
+
+- **31 Mart Vakası:** 13 Nisan 1909'da (Rumi 31 Mart) İstanbul'da ayaklanma; Hareket Ordusu bastırdı. TDV İslâm Ansiklopedisi ("Otuzbir Mart Vak'ası" maddesi) ayaklanmayı bastırmak için Selânik'ten ordu getirildiğini kaydeder.
+- **Tahttan indirilme:** Meclis-i Meb'ûsan 27 Nisan 1909'da toplandı ve padişahın hal'ini oy birliğiyle kabul etti (Türkçe Vikipedi "31 Mart Vakası"; bunu TDV maddesi çerçeveler).
+- **Sürgün:** *"27 Nisan 1909'da tahttan indirildi. Hal kararının ardından padişah ve yanındakiler, Sirkeci Tren İstasyonu'ndan özel bir trenle Selanik'e gönderildi."* (İktibas Dergisi). Bir hesap daha ayrıntılı: *"II. Abdülhamid (21 Eylül 1842 - 10 Şubat 1918), 31 Ağustos 1876 tarihinde çıktığı tahttan 32 yıl 7 ay 13 gün sonra 27 Nisan 1909 tarihinde indirildi. 27 Nisan 1909 Salı gününü 28 Nisan 1909 Çarşamba gününe bağlayan gece maiyetindekilerle trene bindirilerek"* Selanik'e gönderildi (Malumatfuruş, Alatini Köşkü incelemesi). Selanik'te Alatini Köşkü'ne yerleştirildi.
+- **Son yıllar:** 1912'de (Balkan Savaşı'nda Selanik'in düşme riskiyle) İstanbul'a getirildi; Beylerbeyi Sarayı'nda ev hapsinde tutuldu ve **10 Şubat 1918**'de orada öldü (Malumatfuruş tarih verisi; Commons'taki "Abdul-Hamid villa Allatini.jpg" dosya sayfası da "moved to Constantinople and placed under house arrest... until his death on Feb. 10th" der).
+
+## 6. Çarpıcı, az bilinen ve belgeli ayrıntı: neden iki zıt lakap?
+
+- Aynı kişinin iki lakabı aslında **iki farklı "izleyici kitlesi"nin ve iki farklı dönemin** ürünüdür:
+  - **1880-1909 (Batı):** Fransız basınında anlam kayması belgelidir: padişah önce "Sultan Intrépide" (Cesur Sultan) diye anılırken 1894-96 Ermeni olaylarıyla "Sultan Rouge" oldu (Adra 2022). Yani lakap tek bir olayla değil, on yıllar içindeki **imaj değişimiyle** üretildi.
+  - **1894-1923 (Batı ve Cumhuriyet dönemi Türkiye):** "Kızıl Sultan" baskın lakap; Cumhuriyet'in erken döneminde rejim, Osmanlı-İslamî geçmişle hesaplaşmanın simgesi olarak bu lakabı kullandı (Serbestiyet röportajı).
+  - **1956-1965'ten itibaren (Türkiye):** Atsız'ın 1956 makalesiyle "Gök Sultan", Necip Fazıl'ın 1965 kitabıyla "Ulu Hakan" müspet imajın isimleri oldu; 2000 sonrası popüler kültürle "Ulu Hakan" ana akımlaştı (Serbestiyet röportajı).
+- Videoda kullanılabilecek çarpıcı çerçeve: *"Bir sultan, iki tarih kitabı."* Batı basınının karikatürlerindeki Abdülhamid ile Necip Fazıl'ın kitabındaki Abdülhamid aynı kişiye ait ama tamamen zıt portrelerdir; iki lakabın çatışması aslında 1894-96 Ermeni olaylarının nasıl hatırlandığına dair siyasi bir çatışmadır.
+
+## 7. Çelişkiler ve "Doğrulanamadı" listesi
+
+**Belgeli çelişkiler**
+
+- **Meclis'in kapatılma tarihi:** TDV İslâm Ansiklopedisi **13 Şubat 1878** der ("süresiz tatil"); pek çok kaynak 14 Şubat 1878 verir (Rumi/Milâdî farkı). Video için: "13-14 Şubat 1878" denilebilir ya da TDV tarihi esas alınmalı.
+- **Necip Fazıl'ın kitabının ilk baskı yayınevi:** Kitabın kendi künyesi "b.d. (Büyük Doğu) yayınları, İlk Basım Tarihi: 1965"; sahaflar/kataloglar ise bazı nüshalarda "Ötüken Yayınevi, 1965" yazar. Yıl (1965) iki tarafta da tutarlı; yayınevi bilgisi çelişiyor.
+- **Ermeni olaylarında ölü sayısı:** 88.243 (Lepsius) ile 300.000'e kadar (ansiklopedik üst tahminler) arasında büyük fark; her tahmin kendi kaynağıyla verilmeli, tek sayı kesinmiş gibi sunulmamalı.
+- **Darülaceze kuruluş yılı:** Resmî kurum sitesi 1895; bazı kaynaklar 1896 (açılış töreni tarihiyle kuruluş kararının karışmasından kaynaklanıyor olabilir).
+
+**"Doğrulanamadı" (tek kaynaklı / popüler / birincil kanıtı bulunamayan iddialar)**
+
+- "Kızıl Sultan lakabını **ilk kez Albert Vandal** taktı" iddiası: birincil kanıt (Vandal'ın eserinde geçen sayfa) bulunamadı; yalnızca popüler Türkçe sitelerde tekrarlanıyor. Videoda " commonly attributed to" (yaygın olarak atfedilir) denmeli, "ilk kez ... icat etti" denmemeli.
+- "Bir karış toprak bile vermem": birincil kaynakta aynen geçmiyor; sonradan Türkçeleştirilmiş/meşhur edilmiş versiyonlar dolaşımda (bkz. bölüm 4).
+- Anatole France'ın "Kızıl Sultan" lakabını taktığı iddiası: yalnızca forum/sözlük kaynaklı (uludağ sözlük); hiçbir güvenilir kaynakta yok. Kullanmayın.
+- "33 yıl boyunca bir karış toprak kaybedilmedi" söylemi: popüler anlatı; bu taramada akademik kaynaktan alıntılanabilir hali derlenemedi.
+- "Okul ve telgraf" iddialarının sayılı versiyonları (ör. kaç rüştiye, kaç kilometre telgraf): sayılar popüler kaynaklarda değişken; tek tek doğrulanmadı, kullanılmamalı.
+
+---
+
+# B) GÖRSELLER (15 adet, tamamı kamu malı dönem taramaları)
+
+Not: Tüm dosyalar Wikimedia Commons ya da Library of Congress'ta kamu malı (19. yüzyıl / 1929 öncesi yayın) olarak listelenir. Dosya sayfalarından taramaları indirip altyazı yazısı olarak tarih/lisans bilgisi eklenebilir. İstediğiniz "daha önce kullanılanlar" listesi (Bain 1908 portresi, Sytin 1907 portresi, Selamsız Karakolu, Hareket Ordusu fotoğrafları, Meclis 1908, Alatini kartpostalı, tahttan indirme heyeti) tamamen dışlandı.
+
+**"Kızıl Sultan" dönemi karikatürleri ve gazete kapakları (9 adet)**
+
+1. **Punch, "Turkey Ltd" (1896):** Abdülhamid karikatürü. Dosya: `Punch magazine - Turkey Ltd - 1896.jpg` | https://commons.wikimedia.org/wiki/File:Punch_magazine_-_Turkey_Ltd_-_1896.jpg | 1896 | Kamu malı.
+2. **Le Petit Journal kapak/illüstrasyon (1897):** Dosya: `Abdel-Hamid II le petit journal 1897.jpg` | https://commons.wikimedia.org/wiki/File:Abdel-Hamid_II_le_petit_journal_1897.jpg | 1897 | Kamu malı.
+3. **Le Petit Journal, 1897 (alternatif tarama):** Dosya: `Le petit journal 1897.jpg` | https://commons.wikimedia.org/wiki/File:Le_petit_journal_1897.jpg | 1897 | Kamu malı.
+4. **Puck dergisi (19 Şubat 1896):** Ermeni olayları dönemi Amerikan karikatürü. Dosya: `PuckMagazine19Feb1896.jpg` | https://commons.wikimedia.org/wiki/File:PuckMagazine19Feb1896.jpg | 1896 | Kamu malı.
+5. **Puck dergisi (30 Eylül 1908):** Meşrutiyet dönemi Abdülhamid karikatürü. Dosya: `PuckMagazine30Sep1908.jpg` | https://commons.wikimedia.org/wiki/File:PuckMagazine30Sep1908.jpg | 1908 | Kamu malı.
+6. **Puck, "Our Abdul the Damned" (Keppler atölyesi, LOC):** Dosya: `Our "Abdul the damned" - Kep. LCCN2011647350.jpg` | https://commons.wikimedia.org/wiki/File:Our_%22Abdul_the_damned%22_-_Kep._LCCN2011647350.jpg | c. 1895-1900 | Kamu malı (LOC).
+7. **Puck, "Greedy Johnnie" (J. S. Pughe, LOC):** Dosya: `Greedy Johnnie - J.S. Pughe. LCCN2012648501.jpg` | https://commons.wikimedia.org/wiki/File:Greedy_Johnnie_-_J.S._Pughe._LCCN2012648501.jpg | c. 1890'lar | Kamu malı (LOC).
+8. **Der Floh (Viyana), "Abdul Hamid, der Gendarm Europas" (2 Temmuz 1882):** Abdülhamid'i "Avrupa jandarması" yapan erken dönem Almanca karikatür. Dosya: `Abdul Hamid, der Gendarm Europas - Der Floh, 2. Juli 1882.jpg` | https://commons.wikimedia.org/wiki/File:Abdul_Hamid,_der_Gendarm_Europas_-_Der_Floh,_2._Juli_1882.jpg | 1882 | Kamu malı.
+9. **Braakensiek, 1909 Hollanda karikatürü (tahttan indirilme):** Dosya: `1909 Dutch caricature of Abdulhamid II by Braakensiek.jpg` | https://commons.wikimedia.org/wiki/File:1909_Dutch_caricature_of_Abdulhamid_II_by_Braakensiek.jpg | 1909 | Kamu malı. (Aynı yazardan ikinci alternatif: `1909 Dutch caricature of Abdülhamid II and Georges Clemenceau.jpg`.)
+
+**Hicaz Demiryolu (2 adet)**
+
+10. **Hicaz Demiryolu inşaat fotoğrafı:** Dosya: `Buiding the Hejaz Railway.jpg` | https://commons.wikimedia.org/wiki/File:Buiding_the_Hejaz_Railway.jpg | c. 1900-1908 | Kamu malı.
+11. **Hicaz Demiryolu kavşağı (Matson/LOC koleksiyonu):** Dosya: `A Hedjaz R.R. (i.e., Railroad) junction in Gilead LOC matpc.15962.jpg` | https://commons.wikimedia.org/wiki/File:A_Hedjaz_R.R._(i.e.,_Railroad)_junction_in_Gilead_LOC_matpc.15962.jpg | c. 1900-1920 | Kamu malı (LOC Matson Collection).
+
+**Yıldız Sarayı dönem fotoğrafları (2 adet, Abdullah Frères, LOC Abdul-Hamid II Collection)**
+
+12. **Yıldız tören sarayı:** "[The Imperial Ceremonial Palace (Yıldız)] / Abdullah Frères" | https://www.loc.gov/item/2003664911/ | 1880-1893 | Kamu malı (LOC, No Reproduction Fee koleksiyonu).
+13. **Yıldız Sarayı ve Hamidiye Camii genel görünüm:** "[Imperial Yildiz Sarayı (palace) and grounds, and the Hamidiye Camii (mosque)]" | https://www.loc.gov/item/2003677086/ | 1880-1893 | Kamu malı (LOC).
+
+**Ek dönem görselleri (2 adet)**
+
+14. **Le Petit Journal, "Balkan Crisis" (1908):** Bosna-Hersek/Bulgaristan krizinde Abdülhamid'in Avrupa karşısındaki imajı. Dosya: `Le Petit Journal Balkan Crisis (1908).jpg` | https://commons.wikimedia.org/wiki/File:Le_Petit_Journal_Balkan_Crisis_(1908).jpg | 1908 | Kamu malı.
+15. **Kaiser Wilhelm II ve Abdülhamid II birlikte (Anadolu gezisi bağlamı):** Dosya: `Kaiser Wilhelm II and Sultan Abdul Hamid II.jpg` | https://commons.wikimedia.org/wiki/File:Kaiser_Wilhelm_II_and_Sultan_Abdul_Hamid_II.jpg | c. 1889-1898 | Kamu malı.
+
+**Görsel notları / boşluklar**
+
+- **Darülaceze:** Döneme ait Darülaceze fotoğrafları Yıldız Albümleri'nde bulunur ve LOC'un Abdul-Hamid II Collection'ında dijitalize edilmiştir (bkz. LOC rehberi: "Photographs - Turkey: Images in the Library of Congress", guides.loc.gov). Bu taramada tek tek dosya adı doğrulanamadı; videodan önce https://www.loc.gov/collections/abdul-hamid-ii/ içinde "Darülaceze" araması yapılmalı.
+- **Selanik sürgünü:** İstenmeyen Alatini kartpostalı dışında, sürgün anını gösteren özgün ve lisansı temiz bir fotoğraf bu taramada Commons/LOC'ta doğrulanamadı; yerine 9 numaralı 1909 Braakensiek karikatürü kullanılabilir.
+- Tüm dosya sayfalarında yayınlamadan önce sağ alttaki "Licensing" satırını teyit edin; Commons'ta PD etiketi dışında (CC BY-SA gibi) etiket varsa videoda atıf şartına uyun.
+
+---
+
+# Kaynak Notları
+
+| Kaynak | Güvenilirlik | Son güncelleme |
+|---|---|---|
+| [TDV İslâm Ansiklopedisi, "Meclis-i Meb'ûsan"](https://islamansiklopedisi.org.tr/meclis-i-mebusan) | 5/5 | - |
+| [TDV İslâm Ansiklopedisi, "Tanzimat"](https://islamansiklopedisi.org.tr/tanzimat) | 5/5 | - |
+| [TDV İslâm Ansiklopedisi, "Otuzbir Mart Vak'ası"](https://islamansiklopedisi.org.tr/otuzbir-mart-vakasi) | 5/5 | - |
+| [TDV İslâm Ansiklopedisi, "Dârülaceze"](https://islamansiklopedisi.org.tr/darulaceze) | 5/5 | - |
+| [Türk Dünyası Ansiklopedisi, "II. Abdülhamid (1842-1918)"](https://turkdunyasiansiklopedisi.gov.tr/detay/1603/II.-Abd%C3%BClhamid-(1842-1918)) | 4/5 | - |
+| [Jamil Adra, "From the 'Intrepid Sultan' to the 'Red Sultan'..." (YTÜ/TTK kongre bildirisi, 2022)](https://www.academia.edu/171048659/From_the_Intrepid_Sultan_to_the_Red_Sultan_the_Long_Journey_of_the_Semantic_Shift_in_the_French_Media) | 4/5 | 2022 |
+| [Serbestiyet röportajı: "Ulu Hakan'ı Necip Fazıl değil, Nihal Atsız yarattı"](https://serbestiyet.com/one-cikanlar/roportaj-i-ulu-hakani-necip-fazil-degil-nihal-atsiz-yaratti-251703/) | 4/5 | - |
+| [Necip Fazıl Kısakürek, Ulu Hakan II. Abdülhamid Han (ilk baskı 1965, kitap taraması)](https://epdf.pub/ulu-hakan-ii-abdlhamid-han.html) | 4/5 (birincil kitap) | 1965 |
+| [DergiPark: II. Meşrutiyet Dönemi Demiryolu Politikaları 1908-1914](https://dergipark.org.tr/tr/download/article-file/555419) | 5/5 | - |
+| [DergiPark: Hicaz Demiryolu'nun İdeolojik ve Dini Rolü (TÜDAD)](https://dergipark.org.tr/en/pub/tudad/article/1716481) | 4/5 | - |
+| [DergiPark: Hafiyelik ve Jurnal (Türkiyat Mecmuası)](https://dergipark.org.tr/tr/pub/iuturkiyat/article/991913) | 5/5 | - |
+| [DergiPark: Hafiyye Teşkilâtı ve Jurnaller (FSM İlmi Araştırmalar)](https://dergipark.org.tr/tr/pub/fsmiadeti/issue/6485/85817) | 4/5 | - |
+| [DergiPark: Jön Türklerin Suikast Tehdidi (CTTAD)](https://dergipark.org.tr/en/pub/cttad/article/1862861) | 4/5 | - |
+| [Ali Sipahi (2020), Comparative Studies in Society and History 62/4, s. 810-835](https://en.wikipedia.org/wiki/Hamidian_massacres) (atfı üzerinden; dergi sayfası) | 5/5 | 2020 |
+| [Ronald Grigor Suny (2018), The Hamidian Massacres, 1894-1897](https://en.wikipedia.org/wiki/Hamidian_massacres) (bibliyografya kaydı) | 5/5 | 2018 |
+| [Gladstone, Bulgarian Horrors and the Question of the East (1876)](https://books.google.com/books/about/Bulgarian_horrors_and_the_question_of_th.html?id=ppQDAAAAQAAJ) | 5/5 (birincil) | 1876 |
+| [History Today: Gladstone, Disraeli and the Bulgarian Horrors](https://www.historytoday.com/archive/gladstone-disraeli-and-bulgarian-horrors) | 4/5 | 2004 |
+| [Caliphate Foundation: Sultan Abdulhamid, Theodor Herzl and Palestine](https://caliphate.co.uk/2021/05/23/sultan-abdulhamid-theodor-herzl-and-palestine/) | 3/5 (Öke üzerinden çeviri) | 2021 |
+| [Raab Collection: Herzl'in Türkiye müzakereleri mektubu kaydı](https://www.raabcollection.com/theodor-herzl-autograph/theodor-herzl-reports-failure-negotiation-turkey) | 4/5 (birincil belge satışı, katalog) | - |
+| [Malumatfuruş: Alatini Köşkü / hal' tarihleri incelemesi](https://www.malumatfurus.org/2-abdulhamid-alatini-kosku/) | 3/5 (kaynaklarını listeler) | - |
+| [İktibas Dergisi: tahttan indirme ve Selanik sürgünü](https://iktibasdergisi.com/2020/08/31/2-abdulhamid-144-yil-once-31-agustosta-tahta-cikmisti/) | 3/5 | 2020 |
+| [LOC: Yıldız Sarayı fotoğrafı, Abdullah Frères (Abdul-Hamid II Collection)](https://www.loc.gov/item/2003664911/) | 5/5 | - |
+| [LOC rehberi: Photographs - Turkey](https://guides.loc.gov/turkey-images/selected-collections/photographs) | 5/5 | - |
+| [Wikimedia Commons: Caricatures of Abdül Hamid II kategorisi](https://commons.wikimedia.org/wiki/Category:Caricatures_of_Abd%C3%BCl_Hamid_II) | 4/5 (lisans dosya sayfasından teyit edilmeli) | - |
+
+**Çelişki ve ihtiyat notları:** Yukarıdaki tabloda bazı maddelerin erişimi arama sonuçları/snippet düzeyinde kaldı (TDV tam sayfaları otomatik erişime kapalı çıktı); cümleler birebir bu snippet'lerden alınmıştır. Albert Vandal "ilk kullanım" iddiası, Lepsius'un kitabındaki orijinal sayfa ve "Kızıl Sultan" başlığının birebir geçtiği tek tek gazete sayfaları bu taramada birincil düzeyde doğrulanamadı; bunlar Open Questions bölümünde izlenecek adımlar olarak listelendi.
+
+## Açık Sorular / İzlenecek Adımlar
+
+1. Vandal'ın "Sultan Rouge" ifadesini hangi eserinde geçirdiğinin sayfa düzeyinde teyidi (L'Odysée d'un ambassadeur, 1891 ve devam eserlerinin Gallica taramaları taranarak).
+2. "Red Sultan" başlığının birebir geçtiği bir dönem gazete sayfasının (Gallica/Chronicling America) görsel kanıtla tespiti; Adra'nın bildirisinin tam metnine erişim bunu kolaylaştırır.
+3. LOC Abdul-Hamid II Collection içinde Darülaceze fotoğraflarının dosya düzeyinde tespiti.
+4. Herzl'in günlüklerindeki ilgili günlük kaydının (14-15 Mayıs 1901 cülusu çevresi) Patai baskısından birebir sayfa numarasıyla aktarılması.
+5. "Ulu Hakan" kavramının 1965 öncesi kullanım izleri (Atsız'ın 1956 makalesinin tam metni: Ötüken dergisi taraması).
+
+## Video İçin Öneri (tarafsız anlatım iskeleti)
+
+1. Açılış: "Bir sultan, iki lakap, iki tarih kitabı." 2. 1894-96: Batı basınında karikatür dalgası ve Kızıl Sultan'ın doğuşu (3, 4, 5, 6, 8 numaralı görseller). 3. Eleştiri tarafı: Meclis kapatma, sansür, hafiye (belgeli cümleler ekranda alıntı olarak). 4. Savunma tarafı: Hicaz Demiryolu, Darülaceze, Herzl'e cevap (10, 11, 12 numaralı görseller). 5. Kapanış: 1909 hal' ve sürgün (9, 14 numaralı görseller) ve "lakaplar arasındaki savaş aslında hatırlama savaşıdır" tesbiti. Sayı verirken her seferinde kaynağı söyleyin; "ilk kez" iddiasını ve "bir karış toprak" sözünü doğrudan kullanmayın, "kaynaklar şunu gösteriyor / bu sözün birincil kaynağı yok" diyerek çerçeveleyin.
+
+---
+
+**Vibe Derin Araştırma raporu** · Vibe Work (Mistral) · Model: GLM
