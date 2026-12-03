@@ -9,6 +9,11 @@
 - Konuya ait gerçek görsel türleri: dönem karikatürleri (Le Rire 1897 "Le Sultan Rouge", Punch, Puck, Der Floh), Hicaz Demiryolu, Darülaceze, Abdülhamid portreleri, Necip Fazıl. "Ulu Hakan" tarafı için dönem görseli zayıf olabilir (1943-1965 Necip Fazıl / Büyük Doğu).
 - RİSK: "Kızıl Sultan" lakabı 1894-96 Ermeni olaylarına bağlı (Yavuz 2022, Güneş 2018). FB dağıtım ve yorumda etnik tartışma riski ORTA. Ölü sayıları kaynaklar arasında çok farklı ve ben okuyamadım (USHMM, AGMA sitesi kapalı) -> senaryoda SAYI VERİLMEZ.
 
+## TEK1 KARARLARI (03.12.2026)
+- 12:25: Abdülhamid'i kötü gösteren görsel/anlatım YOK. Karikatür ancak "Batı basını / düşmanları onu böyle çizdi" diye açıkça sunulursa (altyazıda dergi adı + yıl) kullanılır; bizim anlatımımızda kötüleyen görsel olmaz.
+- 12:25: Ermeni olayları senaryoya SAYI VERMEDEN girer (lakabın arka planı).
+- 12:23: Necip Fazıl cümlesinde Hicaz Demiryolu görseli kalır (Necip Fazıl'ın kamu malı fotoğrafı yok).
+
 ## BEN OKUDUM (kısaltma = kaynak)
 - TDV = Cevdet Küçük, "Abdülhamid II", TDV İA c.1 (1988), islamansiklopedisi.org.tr/abdulhamid-ii — ben okudum (tam madde).
 - HAF = Emrullah Tekin, "Hafiye", TDV İA c.15 (1997) — ben okudum.
