@@ -1,16 +1,111 @@
 {
- "bolum": "141",
- "min_w": 300,
- "sorgular": [],
+ "bolum": "142",
+ "min_w": 400,
+ "sorgular": [
+  "Abdul Hamid II caricature",
+  "Sultan rouge Abdul Hamid",
+  "Abdul the Damned cartoon",
+  "Abdul Hamid II 1890s photograph",
+  "Abdul Hamid II Yildiz",
+  "Hejaz railway 1908",
+  "Hejaz railway opening Medina",
+  "Darülaceze",
+  "Necip Fazıl Kısakürek",
+  "Büyük Doğu dergisi",
+  "Theodor Herzl Constantinople",
+  "Le Petit Journal Abdul Hamid",
+  "Punch Abdul Hamid",
+  "Puck Abdul Hamid",
+  "Abdul Hamid II deposition 1909",
+  "Abdul Hamid II Salonica",
+  "Abdul Hamid II funeral 1918",
+  "Beylerbeyi Palace 1910"
+ ],
  "incele": [],
  "indir": [
   {
-   "file": "File:Pietro Canonica, 1927 - Museo Pietro Canonica - Villa Borghese - Rome, Italy - DSC05054.jpg",
-   "ad": "141_ismet_1927.jpg"
+   "file": "File:“Le Rire”, Number 134, May 29, Paris, 1897.jpg",
+   "ad": "142_le_rire_1897.jpg"
   },
   {
-   "file": "File:Ismet Inonu portrait.jpg",
-   "ad": "141_ismet_portre.jpg"
+   "file": "File:Punch magazine - Turkey Ltd - 1896.jpg",
+   "ad": "142_punch_1896.jpg"
+  },
+  {
+   "file": "File:Abdel-Hamid II le petit journal 1897.jpg",
+   "ad": "142_petit_journal_1897.jpg"
+  },
+  {
+   "file": "File:PuckMagazine19Feb1896.jpg",
+   "ad": "142_puck_1896.jpg"
+  },
+  {
+   "file": "File:Our \"Abdul the damned\" - Kep. LCCN2011647350.jpg",
+   "ad": "142_abdul_damned.jpg"
+  },
+  {
+   "file": "File:Abdul Hamid, der Gendarm Europas - Der Floh, 2. Juli 1882.jpg",
+   "ad": "142_der_floh_1882.jpg"
+  },
+  {
+   "file": "File:1909 Dutch caricature of Abdulhamid II by Braakensiek.jpg",
+   "ad": "142_braakensiek_1909.jpg"
+  },
+  {
+   "file": "File:Sultan Hamid.jpg",
+   "ad": "142_sultan_hamid_karikatur.jpg"
+  },
+  {
+   "file": "File:No 3911 Page 162., Le sultan d'etron'e Abdul-Hamid.jpg",
+   "ad": "142_illustration_1918.jpg"
+  },
+  {
+   "file": "File:Buiding the Hejaz Railway.jpg",
+   "ad": "142_hicaz_insaat.jpg"
+  },
+  {
+   "file": "File:Ottoman Delegation on their way to Damascus.jpg",
+   "ad": "142_hicaz_heyet_1908.jpg"
+  },
+  {
+   "file": "File:Medina. Hauptbahnhof vor dem Westtor. 1914. LCCN2002714726.jpg",
+   "ad": "142_medine_istasyon.jpg"
+  },
+  {
+   "file": "File:Darülaceze Building.jpg",
+   "ad": "142_darulaceze_bina.jpg"
+  },
+  {
+   "file": "File:Gate of Darülaceze.jpg",
+   "ad": "142_darulaceze_kapi.jpg"
+  },
+  {
+   "file": "File:Girding the Sword in the Eyub Mosque for New Sultan Abdulhamid II, 1876.jpg",
+   "ad": "142_kilic_kusanma_1876.jpg"
+  },
+  {
+   "file": "File:Abdul Hamid II in Balmoral Castle in 1867.jpg",
+   "ad": "142_balmoral_1867.jpg"
+  },
+  {
+   "file": "File:Abdulhamid II at Selanik.jpg",
+   "ad": "142_selanik.jpg"
+  },
+  {
+   "file": "File:Servet-i Fünun, 24 Aralık 1908.jpg",
+   "ad": "142_servetifunun_1908.jpg"
+  },
+  {
+   "file": "File:Le Petit Journal Balkan Crisis (1908).jpg",
+   "ad": "142_petit_journal_1908.jpg"
+  },
+  {
+   "file": "File:PORTRAIT OF THEODOR HERZL IN 1900.jpg",
+   "ad": "142_herzl_1900.jpg"
+  },
+  {
+   "file": "File:Kaiser Wilhelm II and Sultan Abdul Hamid II.jpg",
+   "ad": "142_wilhelm_abdulhamid.jpg"
   }
  ]
 }
