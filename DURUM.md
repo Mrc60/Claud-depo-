@@ -1,3 +1,4 @@
+- [04.12.2026 01:15, Hesap 1] #143 v5 video (d371edd) hazır, TEK1'e gönderildi; onay bekliyor. #144 ses geldi (104 sn), transkript + görsel indirme çalışıyor.
 # DURUM — şu anki işler (son güncelleme: 03.12.2026 17:43, Hesap 1)
 - #142 Abdülhamid: video v2 hazır (TEK1 18:03 düzeltmeleri: 14-20 sn takası, söz sahnesinde Abdülhamid, Jön Türk/1877 Meclis görselleri; 31917bd), kontrol.py video 0 hata; TEK1 setleri istedi, set142 verildi (kontrol 0 hata). Kapak promptu verildi.
 - #142 (numara önerisi) II. Abdülhamid: Kızıl Sultan mı, Ulu Hakan mı? TEK1 seçti (03.12 01:00). Hesap 1 araştırma promptu verdi; raporlar bekleniyor. Görsel taraması rapordan sonra. #113'te kullanılan 14 görsel tekrar edilmeyecek.
