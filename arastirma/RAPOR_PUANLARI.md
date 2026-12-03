@@ -66,3 +66,10 @@ Benim kontrolüm: top kazasıyla ölüm (Eyicil 2020 s.~75 + Atatürk Ansikloped
 | Vibe | 7 | Dürüst çekinceler, Le Rire/Punch/Der Floh görselleri; ama Serbestiyet röportajı ve Caliphate Foundation gibi zayıf kaynaklara dayandı |
 | Perplexity | 6.5 | Doğru çekirdek (Vandal, 1965 Ötüken, Güneş 2018); kaynaklarda wikiwand/ihya; görseller sadece kategori linki |
 | ChatGPT | 3 | Linksiz; Darülaceze'yi Bakırköy sandı; Herzl sözünü "aynen bu şekilde, Herzl'e söyledi" dedi (aracıya söylenmiş, "karış" değil "foot"); "nükleer bomba" gibi saçma örnek; görseller tarif, dosya yok |
+
+## #143 1933 Üniversite Reformu (03.12.2026, Hesap 1)
+1. ChatGPT Derin Araştırma (GPT-6): 9 — birincil kaynak (Cumhuriyet 1.8.1933 151/59/92, Milliyet 11.5.1933) doğrudan bağlantılı, sayı farklarını doğru ayırdı, isim listesi; tablo son sütunu boş.
+2. Genspark: 9 — sayfa numaralı künye, Togan/Köprülü düzeltmesi, Ahmed Refik geçim bilgisi TDV ile birebir; Kam dizesi TDV'de yok.
+3. Manus: 8.5 — Maarif Encümeni mazbatası alıntısı, tarih ayrımları, Ayni/Tunç ihtiyatı; insan hikâyesi az.
+4. Vibe (GLM 5.3 Flash): 7 — zengin alıntı ama popüler kaynak karışık, yazım hataları.
+5. Perplexity: 6 — Togan ve Şekip Tunç'u yanlışlıkla tasfiye listesine koydu, popüler site kaynak.
