@@ -1,20 +1,20 @@
 {
  "bolum": "141",
- "min_w": 400,
- "sorgular": [
-  "Curtiss Hawk II",
-  "Curtiss Hawk export",
-  "Türk Tayyare Cemiyeti",
-  "Tayyare Cemiyeti afiş",
-  "Junkers A 35",
-  "Junkers G 24",
-  "Turkish Air Force 1930s aircraft"
- ],
+ "min_w": 300,
+ "sorgular": [],
  "incele": [],
  "indir": [
   {
-   "file": "File:Hawk II F11C.jpg",
-   "ad": "141_hawk2.jpg"
+   "file": "File:Corum aircraft.jpg",
+   "ad": "141_corum.jpg"
+  },
+  {
+   "file": "File:Izmir Mekteplileri aircraft.jpg",
+   "ad": "141_izmir_mektep.jpg"
+  },
+  {
+   "file": "File:Junkers A.35-W Le Document aéronautique August,1927.jpg",
+   "ad": "141_a35w.jpg"
   }
  ]
 }
