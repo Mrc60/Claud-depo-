@@ -138,6 +138,9 @@ Kalite ve doğrulama kurallarından ödün verme; sadece boşuna harcamayı kes.
 - KAPAK ÜST VE ALT BOŞLUK (TEK1 kararı, 12.11.2026; alt boşluk 16.11.2026: %10; 28.11.2026: alt %15, üst %7 (135 px), kesin): ChatGPT kapak talimatına HER ZAMAN şunu yaz: "Kapağın üst kısmında yüksekliğin %7'si, alt kısmında %15'i kadar boş alan bırak; bu alanlara yazı, logo ya da önemli görsel öğe (yüz, başlık) koyma." Sebep: platformlar kapağın üstünü ve altını kesiyor.
 - KAPAK TALİMAT ŞABLONU (TEK1, 16.11.2026; 28.11.2026 00:22 yeniden yazıldı: ChatGPT yüzdeli boşluklara uymadı (#127 üstte siluet/ay, altta yazı taştı); şablon artık 1080x1920 PİKSEL yerleşim haritası ve SON KONTROL listesiyle, kesin): ChatGPT kapak talimatı HER ZAMAN bu şablonla yazılır; köşeli parantezli yerler bölüme göre doldurulur:
 ```
+İKİ KAPAK İSTİYORUM: 1. KAPAK = NORMAL KAPAK (9:16, YouTube, Instagram, Facebook için). 2. KAPAK = TİKTOK KAPAĞI. İkisini ayrı ayrı, bu sırayla gönder ve her birinin başına adını yaz ("1. KAPAK: NORMAL 9:16", "2. KAPAK: TİKTOK").
+
+1. KAPAK: NORMAL 9:16
 Bu kapağı KENDİ GÖRSEL ÜRETİM ARACINLA tasarla. Python, kod ya da basit kolaj kullanma. Dikkat çekici, sinematik, profesyonel bir YouTube Shorts kapağı istiyorum.
 
 ÖLÇÜ: Dikey, 1080 x 1920 piksel (9:16).
@@ -169,12 +172,13 @@ ALT YAZI: Küçük ve kalın: "Sıradan Değil". Bu yazının ALT KENARI kapağ�
 
 DOĞALLIK: Kapak yapay zekâ ile yapılmış gibi görünmesin: gerçek eski fotoğraf ve eski matbaa baskısı gibi doğal dursun; plastik, aşırı pürüzsüz, parlak, fazla keskin ya da yapay ışıklı görüntü olmasın.
 
-İKİNCİ KAPAK (TİKTOK): Aynı tasarımın ikinci bir sürümünü de üret, yine 1080 x 1920. TikTok kapağın üstten 580 pikselini ve alttan 580 pikselini KESİYOR; ekranda sadece 580-1340 px arası görünür. Bu sürümde: 0-580 px SADECE arka plan; 600-860 px fotoğraflar küçük ve yan yana, yüzler tam; 880-1180 px başlık iki satır (birinci kapaktaki renk, yazı tipi ve eskilikle AYNI); 1220-1300 px küçük kalın "Sıradan Değil"; 1340-1920 px SADECE arka plan. Önce birinci kapağı, sonra TikTok kapağını ayrı ayrı gönder.
+2. KAPAK: TİKTOK KAPAĞI. Aynı tasarımın ikinci bir sürümünü de üret, yine 1080 x 1920. TikTok kapağın üstten 580 pikselini ve alttan 580 pikselini KESİYOR; ekranda sadece 580-1340 px arası görünür. Bu sürümde: 0-580 px SADECE arka plan; 600-860 px fotoğraflar küçük ve yan yana, yüzler tam; 880-1180 px başlık iki satır (birinci kapaktaki renk, yazı tipi ve eskilikle AYNI); 1220-1300 px küçük kalın "Sıradan Değil"; 1340-1920 px SADECE arka plan. Önce 1. KAPAK: NORMAL 9:16, sonra 2. KAPAK: TİKTOK olarak ayrı ayrı gönder.
 
 SON KONTROL (göndermeden önce kendin bak): (1) En üstteki 135 pikselde hiçbir şey yok mu? (2) En alttaki 290 pikselde hiçbir şey yok mu? (3) Başlık tam ortada mı? (4) Ekteki fotoğrafların hepsi var mı? (5) Hiçbir fotoğrafın etrafında çerçeve ya da kart kenarı yok mu? (6) Başlığın iki satırı arasında boşluk var mı, iç içe girmiyor mu? (7) TikTok kapağında bütün yazılar ve yüzler 580-1340 px arasında mı? Biri tutmuyorsa düzelt, sonra gönder.
 
 Cevabını bana kopyalanabilir formatta ver.
 ```
+- İKİ KAPAK ADIYLA (TEK1 kararı, 04.12.2026 02:16, kesin): Her kapak promptunda en başta ve bölüm başlıklarında açıkça yaz: "1. KAPAK: NORMAL 9:16" (YouTube/Instagram/Facebook) ve "2. KAPAK: TİKTOK". Şablon güncellendi.
 - KAPAK YAZISI ÇOK ESKİ + TİKTOK PİKSEL (TEK1 kararı, 03.12.2026 19:32, kesin): (1) Başlığın üst ve alt satırı İKİSİ DE büyük ve kalın, çok eski matbaa yazısı gibi (aşınmış, mürekkep izli); şablona satır eklendi. (2) #142'de ChatGPT TikTok kapağını orta banda sığdırmadı; şablondaki TikTok bölümü piksel yerleşimiyle yeniden yazıldı. (3) 'Yapay zekâ ile yapılmış gibi görünmesin' (DOĞALLIK) satırı her promptta kalır.
 - KAPAK SATIR ARASI + TİKTOK KAPAĞI (TEK1 kararı, 02.12.2026, kesin): (1) Başlığın üst ve alt satırı çok yakın, iç içe giriyordu; şablona satır arası boşluk cümlesi eklendi. (2) Her kapak İKİ sürüm üretilir: normal kapak + TikTok kapağı. TikTok kapağı üstten %30 ve alttan %30 kesiyor; TikTok sürümünde bütün yazılar ve yüzler ortadaki %40'ta (580-1340 px). Şablona 'İKİNCİ KAPAK (TİKTOK)' bölümü ve SON KONTROL (6)-(7) eklendi.
 - KAPAK YAPAY ZEKÂ GİBİ GÖRÜNMESİN (TEK1 kararı, 25.11.2026, kesin): Her ChatGPT kapak promptuna şunu yaz: "Kapak yapay zekâ ile yapılmış gibi görünmesin: gerçek eski fotoğraf ve eski matbaa baskısı gibi doğal dursun; plastik, aşırı pürüzsüz, parlak, fazla keskin ya da yapay ışıklı görüntü olmasın." (Şablonda 'Doğallık' satırı.)

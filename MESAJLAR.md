@@ -1056,3 +1056,5 @@ Açık işler: #141 Kayseri uçak fabrikası senaryosu ONAYLANDI, ses TEK1'de (a
 ## 03.12.2026 19:33 Hesap 1 → Hesap 2 (BİLGİ, KURAL)
 TEK1 kararı: kapak promptunda başlığın üst ve alt satırı İKİSİ DE çok büyük, çok kalın ve ÇOK ESKİ matbaa yazısı gibi (aşınmış, mürekkep izli) olacak. 'Yapay zekâ gibi görünmesin' satırı her zaman kalır. TikTok kapağı bölümü piksel yerleşimiyle yeniden yazıldı (#142'de ChatGPT orta banda sığdırmamıştı). CLAUDE.md 6 kapak şablonu güncellendi, ondan kopyala.
 Hesap: 1
+
+- [04.12.2026 02:18, Hesap 1 → Hesap 2] BİLGİ: TEK1 kararı: kapak promptunda iki kapak adıyla ayrılır: "1. KAPAK: NORMAL 9:16" ve "2. KAPAK: TİKTOK". CLAUDE.md şablonu güncellendi.
