@@ -132,6 +132,7 @@
 - Hesap 1: 75 kayıt etiketli; kontrol.py #123-#126 bolum/set 0 hata; defter değişmedi. HATA: #125 "eski fiyattan" (kaynakta "rayiç fiyattan"); #123 vagon sahnesinde Washington 1930 fotoğrafı. UYARI: #126 düğün fotoğrafı Fevzi Çakmak'ın kızının düğünü; tek kaynaklı ayrıntılar; cümle-kaynak tablosu yok. Video/ses kontrol edilemedi. Ayrıntı MESAJLAR.md.
 - KARAR (TEK1 27.11 18:48): #126 düğün fotoğrafı (Fevzi Çakmak'ın kızının düğünü) olduğu gibi kalıyor: "Sorun olmaz". #125 fiyat ifadesi ve #123 görsel kararı bekliyor.
 - KARAR (TEK1 27.11 23:58): #127 sabit yorumu soru değil: "Lütfen düşüncelerinizi hakaret içermeden yazınız." (videodaki kapanış sorusu tartışma çıkarır diye). Ses değişmedi.
+- #143 kapak: başlık BİR GECEDE / KAPATILAN ÜNİVERSİTE; kapak renk: kopya kalemi moru #5B3E8F / mürekkep lacivert #1F3A5F; ton: solgun gazete kâğıdı grisi (04.12 Hesap 1)
 - #136 kapak: başlık SÜTÇÜ İMAM (tek satır); kapak renk: top namlusu bronzu #B07A3B / barut dumanı kurşun grisi #3E4347; ton: soğuk duman grisi (01.12 Hesap 2)
 - #138 kapak: başlık AMERİKA İSTEDİ / HAŞHAŞ YASAKLANDI; kapak renk: haşhaş çiçeği moru #6B3F87 / haşhaş kapsülü gri-yeşili #9AA67E; ton: soğuk sabah sisi gri (02.12 Hesap 2)
 - #141 kapak: başlık İLK UÇAK FABRİKAMIZ / NEDEN KAPANDI; kapak renk: kokart kırmızısı #C1272D / duralümin çelik grisi #56616B; ton: soğuk bozkır gri-bej (03.12 Hesap 2)
