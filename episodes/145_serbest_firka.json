@@ -487,7 +487,7 @@
    "caption": "ve Cumhuriyet Halk Fırkası'nın, yani bugünkü CHP'nin genel başkanı olduğunu açıkça söyledi.",
    "key": [],
    "scene": "photo",
-   "gorunen": "Mustafa Kemal smokinle bir davette, sağında Fethi Bey",
+   "gorunen": "Mustafa Kemal smokinle bir davette oturuyor",
    "bolumler": [
     {
      "start": 55.05,
@@ -510,13 +510,13 @@
     "fit": "doldur",
     "hiz": 1.0,
     "kirp": [
-     0.3,
-     0,
-     1,
-     1
+     0.285,
+     0.0,
+     0.675,
+     1.0
     ],
     "odak_y": 0.3,
-    "baslik": "Mustafa Kemal ve Fethi (Okyar) Bey bir davette · kamu malı",
+    "baslik": "Mustafa Kemal bir davette · kamu malı",
     "kaynak": "Wikimedia Commons",
     "lisans": "Kamu malı"
    }
@@ -614,7 +614,7 @@
    "caption": "İki gün sonra Fethi Bey, Mustafa Kemal'le karşı karşıya gelmemek için partiyi kendi eliyle kapattı.",
    "key": [],
    "scene": "photo",
-   "gorunen": "Fethi Bey ve fırkanın genel kâtibi Nuri Bey konuşurken",
+   "gorunen": "Cumhuriyet gazetesi: Fethi Bey, Gazi ile siyasi sahada karşı karşıya gelmemek için fırkayı feshettiğini söylüyor; altta Fethi Bey ve Nuri Bey",
    "bolumler": [
     {
      "start": 75.85,
@@ -642,13 +642,13 @@
     "fit": "doldur",
     "hiz": 0.5,
     "kirp": [
-     0,
-     0,
-     1,
-     1
+     0.0,
+     0.0,
+     1.0,
+     1.0
     ],
-    "odak_y": 0.35,
-    "baslik": "Cumhuriyet gazetesi, 18 Kasım 1930: partiyi kapatan Fethi Bey ve Nuri Bey · kamu malı",
+    "odak_y": 0.05,
+    "baslik": "Cumhuriyet gazetesi, 18 Kasım 1930 · kamu malı",
     "kaynak": "Cumhuriyet gazetesi arşivi (İstanbul Üniversitesi NEK)",
     "lisans": "Kamu malı"
    }
@@ -785,5 +785,6 @@
     "lisans": "Kamu malı"
    }
   }
- ]
+ ],
+ "surum": "v2"
 }
