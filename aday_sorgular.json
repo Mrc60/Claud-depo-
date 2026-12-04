@@ -1,32 +1,20 @@
 {
- "bolum": 145,
- "min_w": 300,
- "sorgular": [],
+ "bolum": 146,
+ "min_w": 500,
+ "sorgular": [
+  "Ottoman soldiers Gallipoli 1915",
+  "Ottoman soldiers young recruits 1915",
+  "Turkish soldiers Gallipoli trench",
+  "Ottoman army recruits 1914 mobilization",
+  "Ottoman soldiers Dardanelles 1915 photograph",
+  "Tokat Ottoman 1910",
+  "Turkish soldiers 1915 Bundesarchiv",
+  "Ottoman infantry 1916",
+  "Ottoman soldiers marching 1914",
+  "Mekteb-i Tıbbiye students 1915",
+  "Ottoman soldiers Gallipoli Library of Congress",
+  "Turkish prisoners of war Gallipoli 1915"
+ ],
  "incele": [],
- "indir": [
-  {
-   "file": "File:Fethi Bey, président de l'assemblée d'Angora - btv1b53120919z.jpg",
-   "ad": "145_fethi_meclis_portre.jpg"
-  },
-  {
-   "file": "File:Fethi Bey - btv1b531386922.jpg",
-   "ad": "145_fethi_masa.jpg"
-  },
-  {
-   "file": "File:Fethi Bey - btv1b53138716x.jpg",
-   "ad": "145_fethi_masa2.jpg"
-  },
-  {
-   "file": "File:Atatürk Tokat'ta bir vatandaşı dinliyor (1930).jpg",
-   "ad": "145_ataturk_tokat_1930.jpg"
-  },
-  {
-   "file": "File:Portrait photograph of Mustafa Kemal in military uniform 1930.jpg",
-   "ad": "145_ataturk_1930_portre.jpg"
-  },
-  {
-   "file": "File:Atatürk Türk Ocağı Merkezinde, Ankara, 3 Nisan 1930.jpg",
-   "ad": "145_ataturk_turkocagi_1930.jpg"
-  }
- ]
+ "indir": []
 }
