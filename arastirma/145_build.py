@@ -29,23 +29,23 @@ def kk(ad,cx,cy=0.5,tam=False):
     x0=min(max(cx*w-cw/2,0),w-cw); y0=min(max(cy*h-ch/2,0),h-ch)
     return [round(x0/w,3),round(y0/h,3),round((x0+cw)/w,3),round((y0+ch)/h,3)]
 CM="Wikimedia Commons"; NEK="Cumhuriyet gazetesi arşivi (İstanbul Üniversitesi NEK)"
-S=[ # bas, dosya, cx, tam(kaydır), gorunen, baslik, kaynak, odak_y, hiz
-(0.0,"ataturk_makbule.jpg",.22,False,"Mustafa Kemal bir kalabalığın önünde, takım elbiseli","Mustafa Kemal ve kız kardeşi Makbule Hanım · kamu malı",CM,0.25,1.0),
+S=[ # bas, dosya, cx, tam/kirp, gorunen, baslik, kaynak, odak_y, hiz
+(0.0,"ataturk_makbule.jpg",.22,False,"Mustafa Kemal bir kalabalığın önünde, takım elbiseli","Mustafa Kemal ve kız kardeşi Makbule Hanım (sağda) · kamu malı",CM,0.25,1.0),
 (7.95,"kurucular.jpg",.45,False,"Serbest Cumhuriyet Fırkası'nın kurucuları bir masanın başında oturuyor","Serbest Cumhuriyet Fırkası kurucuları, 1930 · kamu malı",CM,0.35,1.0),
-(14.5,"fethi_portre.jpg",.5,False,"Ali Fethi Bey'in kalpaklı portresi","Ali Fethi (Okyar) Bey · kamu malı",CM,0.2,1.0),
-(20.85,"cum_5eylul_rihtim.jpg",.5,False,"Cumhuriyet gazetesi: İzmir rıhtımında tezahürat haberi ve Fethi Bey'in çıktığı rıhtımın fotoğrafı","Cumhuriyet gazetesi, 5 Eylül 1930: Fethi Bey'in çıktığı İzmir rıhtımı · kamu malı",NEK,0.45,0.5),
+(14.5,"fethi_meclis_portre.jpg",.5,[0.225,0.06,0.894,0.92],"Ali Fethi Bey'in yakın portresi, bıyıklı, takım elbiseli","Ali Fethi (Okyar) Bey · Agence Rol, kamu malı",CM,0.15,1.0),
+(20.85,"cum_5eylul_rihtim.jpg",.5,False,"Cumhuriyet gazetesi: İzmir rıhtımında tezahürat haberi ve Fethi Bey'in çıktığı rıhtımın fotoğrafı","Cumhuriyet gazetesi, 5 Eylül 1930 · kamu malı",NEK,0.05,0.5),
 (26.95,"cum_7eylul_anadolu.jpg",.5,False,"Cumhuriyet gazetesinde İzmir hadiseleri haberi ve taşlanan Anadolu gazetesi binası","Cumhuriyet gazetesi, 7 Eylül 1930 · kamu malı",NEK,0.3,0.5),
 (33.2,"cum_6eylul_manset.jpg",.5,False,"Cumhuriyet gazetesi manşeti: İzmirde kanlı nümayişler, iki kişi öldü on beş yaralı var","Cumhuriyet gazetesi, 6 Eylül 1930 · kamu malı",NEK,0.05,0.5),
 (37.75,"cum_6eylul_numayis.jpg",.5,False,"Aynı sayfada kanlı hadiselerin ayrıntısı ve İzmir Alsancak iskelesinde kalabalık","Cumhuriyet gazetesi, 6 Eylül 1930 · kamu malı",NEK,0.1,0.5),
 (45.35,"samsun_ocak.jpg",.65,False,"Serbest Cumhuriyet Fırkası Samsun ocağının bayraklı binası ve önündeki kalabalık","Serbest Cumhuriyet Fırkası Samsun vilayet ocağı, 1930 · kamu malı",CM,0.4,1.0),
-(50.4,"nuri_gazi.jpg",.66,False,"Gazi Mustafa Kemal melon şapkalı, paltolu","Gazi Mustafa Kemal ve Nuri (Conker) Bey, 1931 · kamu malı",CM,0.25,1.0),
-(55.05,"fethi_ataturk.jpg",.48,False,"Mustafa Kemal smokinle bir davette oturuyor","Mustafa Kemal bir davette · kamu malı",CM,0.3,1.0),
-(60.85,"cum_6ekim_secim.jpg",.5,False,"Cumhuriyet gazetesi: belediye seçimi haberi, sandık başında oy veren bir kadın","Cumhuriyet gazetesi, 6 Ekim 1930: Galata'da sandık başı · kamu malı",NEK,0.4,0.5),
-(67.95,"cum_16ts_meclis.jpg",.5,False,"Cumhuriyet gazetesinde Meclis tartışması haberi: Fethi Bey'in münakaşası, milletvekili fotoğrafları, kürsüdeki Fethi Bey","Cumhuriyet gazetesi, 16 Kasım 1930: Meclis'teki seçim tartışması · kamu malı",NEK,0.1,0.5),
-(75.85,"cum_18ts_fesih.jpg",.5,False,"Cumhuriyet gazetesi: Fethi Bey, Gazi ile siyasi sahada karşı karşıya gelmemek için fırkayı feshettiğini söylüyor; altta Fethi Bey ve Nuri Bey","Cumhuriyet gazetesi, 18 Kasım 1930 · kamu malı",NEK,0.05,0.5),
-(81.85,"cum_13agustos.jpg",.5,False,"Cumhuriyet gazetesi: yeni fırkanın programı haberi, İsmet Paşa ile Fethi Bey yan yana yürüyor","Cumhuriyet gazetesi, 13 Ağustos 1930: İsmet Paşa ile Fethi Bey bir arada · kamu malı",NEK,0.25,0.5),
-(88.6,"cum_11ekim_sandik.jpg",.5,False,"Cumhuriyet gazetesi: sandıklara hücum haberi, pankartlarla toplanan kalabalık","Cumhuriyet gazetesi, 11 Ekim 1930: seçim günü İstanbul'da kalabalık · kamu malı",NEK,0.4,0.5),
-(94.55,"fethi_briand.jpg",.5,[0.48,0.05,0.846,0.95],"Fethi Bey Paris'te bir masada oturuyor, arkasında ayakta diplomatlar","Fethi Bey Paris'te Türk-Fransız dostluk antlaşmasının imzasında, 3 Şubat 1930 · Agence Rol, kamu malı",CM,0.3,1.0),
+(50.4,"ataturk_tokat_1930.jpg",.5,[0.5,0,0.89,1],"Mustafa Kemal paltolu, bir vatandaşı dinliyor","Mustafa Kemal Tokat'ta bir vatandaşı dinlerken, 1930 · kamu malı",CM,0.3,1.0),
+(55.05,"ataturk_1930_portre.jpg",.5,False,"Mustafa Kemal'in 1930 tarihli portresi","Mustafa Kemal, 1930 · kamu malı",CM,0.25,1.0),
+(60.85,"cum_6ekim_secim.jpg",.5,False,"Cumhuriyet gazetesi: belediye seçimi haberi, sandık başında oy veren bir kadın","Cumhuriyet gazetesi, 6 Ekim 1930 · kamu malı",NEK,0.05,0.5),
+(67.95,"tbmm_milletvekilleri.jpg",.5,False,"Milletvekilleri Türkiye Büyük Millet Meclisi binasından toplu halde çıkıyor","Milletvekilleri Türkiye Büyük Millet Meclisi önünde · kamu malı",CM,0.6,1.0),
+(75.85,"fethi_masa.jpg",.5,[0.41,0.03,0.787,0.96],"Fethi Bey çalışma masasında oturuyor","Fethi (Okyar) Bey çalışma masasında · Agence Rol, kamu malı",CM,0.3,1.0),
+(81.85,"nuri_gazi.jpg",.66,False,"Gazi Mustafa Kemal melon şapkalı, paltolu","Gazi Mustafa Kemal, 1931 · kamu malı",CM,0.25,1.0),
+(88.6,"cum_11ekim_sandik.jpg",.5,False,"Cumhuriyet gazetesi: sandıklara hücum haberi, pankartlarla toplanan kalabalık","Cumhuriyet gazetesi, 11 Ekim 1930 · kamu malı",NEK,0.1,0.5),
+(94.55,"fethi_masa2.jpg",.5,[0.33,0.03,0.707,0.96],"Fethi Bey masasında evrak inceliyor","Fethi (Okyar) Bey çalışma masasında · Agence Rol, kamu malı",CM,0.3,1.0),
 ]
 segs=[];kes=[]
 for i,(b,img,cx,tam,gor,bas,kay,oy,hz) in enumerate(S):
@@ -59,6 +59,7 @@ for i,(b,img,cx,tam,gor,bas,kay,oy,hz) in enumerate(S):
         bol.append({"start":round(st,2),"end":round(en,2),"n":n}); j+=n
     say=cap.replace("'","").replace('"',"").replace("Kemalin","Kemal in").replace("Kemalle","Kemal ile")
     im={"local":f"assets/belgeler/145_{img}","fit":"doldur","hiz":hz,"kirp":kk(img,cx,tam=tam),"odak_y":oy,"baslik":bas,"kaynak":kay,"lisans":"Kamu malı"}
+    if "tbmm_milletvekilleri" in img: im["onay"]={"tekrar":"TEK1 04.12.2026 (Onayladım) — #58 görseli"}
     segs.append({"say":say,"caption":cap,"key":[],"scene":"photo","gorunen":gor,"bolumler":bol,"image":im})
     kes.append([[round(b,2),round(e,2)]])
     print(i+1,f"{b:5.1f}-{e:5.1f} ({e-b:.1f})",img,'|',cap[:80])
@@ -67,5 +68,5 @@ ODAK={'5eylul_rihtim':0.05,'6ekim_secim':0.05,'11ekim_sandik':0.1,'13agustos':0.
 for s in d['segments']:
     for k,v in ODAK.items():
         if k in s['image']['local']: s['image']['odak_y']=v
-d['surum']='v3'
+d['surum']='v4'
 json.dump(d,open('episodes/145_serbest_firka.json','w'),ensure_ascii=False,indent=1)

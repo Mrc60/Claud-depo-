@@ -155,7 +155,7 @@
      1.0
     ],
     "odak_y": 0.25,
-    "baslik": "Mustafa Kemal ve kız kardeşi Makbule Hanım · kamu malı",
+    "baslik": "Mustafa Kemal ve kız kardeşi Makbule Hanım (sağda) · kamu malı",
     "kaynak": "Wikimedia Commons",
     "lisans": "Kamu malı"
    }
@@ -209,7 +209,7 @@
    "caption": "Yıl 1930. Ali Fethi Bey, Mustafa Kemal'in desteğiyle Serbest Cumhuriyet Fırkası'nı kurdu.",
    "key": [],
    "scene": "photo",
-   "gorunen": "Ali Fethi Bey'in kalpaklı portresi",
+   "gorunen": "Ali Fethi Bey'in yakın portresi, bıyıklı, takım elbiseli",
    "bolumler": [
     {
      "start": 14.5,
@@ -228,17 +228,17 @@
     }
    ],
    "image": {
-    "local": "assets/belgeler/145_fethi_portre.jpg",
+    "local": "assets/belgeler/145_fethi_meclis_portre.jpg",
     "fit": "doldur",
     "hiz": 1.0,
     "kirp": [
-     0.156,
-     0.0,
-     0.844,
-     1.0
+     0.225,
+     0.06,
+     0.894,
+     0.92
     ],
-    "odak_y": 0.2,
-    "baslik": "Ali Fethi (Okyar) Bey · kamu malı",
+    "odak_y": 0.15,
+    "baslik": "Ali Fethi (Okyar) Bey · Agence Rol, kamu malı",
     "kaynak": "Wikimedia Commons",
     "lisans": "Kamu malı"
    }
@@ -282,7 +282,7 @@
      1.0
     ],
     "odak_y": 0.05,
-    "baslik": "Cumhuriyet gazetesi, 5 Eylül 1930: Fethi Bey'in çıktığı İzmir rıhtımı · kamu malı",
+    "baslik": "Cumhuriyet gazetesi, 5 Eylül 1930 · kamu malı",
     "kaynak": "Cumhuriyet gazetesi arşivi (İstanbul Üniversitesi NEK)",
     "lisans": "Kamu malı"
    }
@@ -453,7 +453,7 @@
    "caption": "İzmir'deki büyük kalabalıktan sonra Mustafa Kemal tarafsızlığını bıraktı",
    "key": [],
    "scene": "photo",
-   "gorunen": "Gazi Mustafa Kemal melon şapkalı, paltolu",
+   "gorunen": "Mustafa Kemal paltolu, bir vatandaşı dinliyor",
    "bolumler": [
     {
      "start": 50.4,
@@ -467,17 +467,17 @@
     }
    ],
    "image": {
-    "local": "assets/belgeler/145_nuri_gazi.jpg",
+    "local": "assets/belgeler/145_ataturk_tokat_1930.jpg",
     "fit": "doldur",
     "hiz": 1.0,
     "kirp": [
-     0.45,
-     0.0,
-     0.87,
-     1.0
+     0.5,
+     0,
+     0.89,
+     1
     ],
-    "odak_y": 0.25,
-    "baslik": "Gazi Mustafa Kemal ve Nuri (Conker) Bey, 1931 · kamu malı",
+    "odak_y": 0.3,
+    "baslik": "Mustafa Kemal Tokat'ta bir vatandaşı dinlerken, 1930 · kamu malı",
     "kaynak": "Wikimedia Commons",
     "lisans": "Kamu malı"
    }
@@ -487,7 +487,7 @@
    "caption": "ve Cumhuriyet Halk Fırkası'nın, yani bugünkü CHP'nin genel başkanı olduğunu açıkça söyledi.",
    "key": [],
    "scene": "photo",
-   "gorunen": "Mustafa Kemal smokinle bir davette oturuyor",
+   "gorunen": "Mustafa Kemal'in 1930 tarihli portresi",
    "bolumler": [
     {
      "start": 55.05,
@@ -506,17 +506,17 @@
     }
    ],
    "image": {
-    "local": "assets/belgeler/145_fethi_ataturk.jpg",
+    "local": "assets/belgeler/145_ataturk_1930_portre.jpg",
     "fit": "doldur",
     "hiz": 1.0,
     "kirp": [
-     0.285,
+     0.132,
      0.0,
-     0.675,
+     0.868,
      1.0
     ],
-    "odak_y": 0.3,
-    "baslik": "Mustafa Kemal bir davette · kamu malı",
+    "odak_y": 0.25,
+    "baslik": "Mustafa Kemal, 1930 · kamu malı",
     "kaynak": "Wikimedia Commons",
     "lisans": "Kamu malı"
    }
@@ -560,7 +560,7 @@
      1.0
     ],
     "odak_y": 0.05,
-    "baslik": "Cumhuriyet gazetesi, 6 Ekim 1930: Galata'da sandık başı · kamu malı",
+    "baslik": "Cumhuriyet gazetesi, 6 Ekim 1930 · kamu malı",
     "kaynak": "Cumhuriyet gazetesi arşivi (İstanbul Üniversitesi NEK)",
     "lisans": "Kamu malı"
    }
@@ -570,7 +570,7 @@
    "caption": "Seçimlere ilişkin şikâyetler Meclis'e taşındı. Ancak Meclis'te yapılan oylamada yalnızca on milletvekili Fethi Bey'in yanında kaldı.",
    "key": [],
    "scene": "photo",
-   "gorunen": "Cumhuriyet gazetesinde Meclis tartışması haberi: Fethi Bey'in münakaşası, milletvekili fotoğrafları, kürsüdeki Fethi Bey",
+   "gorunen": "Milletvekilleri Türkiye Büyük Millet Meclisi binasından toplu halde çıkıyor",
    "bolumler": [
     {
      "start": 67.95,
@@ -594,19 +594,22 @@
     }
    ],
    "image": {
-    "local": "assets/belgeler/145_cum_16ts_meclis.jpg",
+    "local": "assets/belgeler/145_tbmm_milletvekilleri.jpg",
     "fit": "doldur",
-    "hiz": 0.5,
+    "hiz": 1.0,
     "kirp": [
+     0.301,
      0.0,
-     0.0,
-     1.0,
+     0.699,
      1.0
     ],
-    "odak_y": 0.1,
-    "baslik": "Cumhuriyet gazetesi, 16 Kasım 1930: Meclis'teki seçim tartışması · kamu malı",
-    "kaynak": "Cumhuriyet gazetesi arşivi (İstanbul Üniversitesi NEK)",
-    "lisans": "Kamu malı"
+    "odak_y": 0.6,
+    "baslik": "Milletvekilleri Türkiye Büyük Millet Meclisi önünde · kamu malı",
+    "kaynak": "Wikimedia Commons",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 04.12.2026 (Onayladım) — #58 görseli"
+    }
    }
   },
   {
@@ -614,7 +617,7 @@
    "caption": "İki gün sonra Fethi Bey, Mustafa Kemal'le karşı karşıya gelmemek için partiyi kendi eliyle kapattı.",
    "key": [],
    "scene": "photo",
-   "gorunen": "Cumhuriyet gazetesi: Fethi Bey, Gazi ile siyasi sahada karşı karşıya gelmemek için fırkayı feshettiğini söylüyor; altta Fethi Bey ve Nuri Bey",
+   "gorunen": "Fethi Bey çalışma masasında oturuyor",
    "bolumler": [
     {
      "start": 75.85,
@@ -638,18 +641,18 @@
     }
    ],
    "image": {
-    "local": "assets/belgeler/145_cum_18ts_fesih.jpg",
+    "local": "assets/belgeler/145_fethi_masa.jpg",
     "fit": "doldur",
-    "hiz": 0.5,
+    "hiz": 1.0,
     "kirp": [
-     0.0,
-     0.0,
-     1.0,
-     1.0
+     0.41,
+     0.03,
+     0.787,
+     0.96
     ],
-    "odak_y": 0.05,
-    "baslik": "Cumhuriyet gazetesi, 18 Kasım 1930 · kamu malı",
-    "kaynak": "Cumhuriyet gazetesi arşivi (İstanbul Üniversitesi NEK)",
+    "odak_y": 0.3,
+    "baslik": "Fethi (Okyar) Bey çalışma masasında · Agence Rol, kamu malı",
+    "kaynak": "Wikimedia Commons",
     "lisans": "Kamu malı"
    }
   },
@@ -658,7 +661,7 @@
    "caption": "Peki, asıl soru şu: Mustafa Kemal'in istediği bir siyasi rekabet neden bu kadar kısa sürede çatışmaya dönüştü?",
    "key": [],
    "scene": "photo",
-   "gorunen": "Cumhuriyet gazetesi: yeni fırkanın programı haberi, İsmet Paşa ile Fethi Bey yan yana yürüyor",
+   "gorunen": "Gazi Mustafa Kemal melon şapkalı, paltolu",
    "bolumler": [
     {
      "start": 81.85,
@@ -687,18 +690,18 @@
     }
    ],
    "image": {
-    "local": "assets/belgeler/145_cum_13agustos.jpg",
+    "local": "assets/belgeler/145_nuri_gazi.jpg",
     "fit": "doldur",
-    "hiz": 0.5,
+    "hiz": 1.0,
     "kirp": [
+     0.45,
      0.0,
-     0.0,
-     1.0,
+     0.87,
      1.0
     ],
-    "odak_y": 0.1,
-    "baslik": "Cumhuriyet gazetesi, 13 Ağustos 1930: İsmet Paşa ile Fethi Bey bir arada · kamu malı",
-    "kaynak": "Cumhuriyet gazetesi arşivi (İstanbul Üniversitesi NEK)",
+    "odak_y": 0.25,
+    "baslik": "Gazi Mustafa Kemal, 1931 · kamu malı",
+    "kaynak": "Wikimedia Commons",
     "lisans": "Kamu malı"
    }
   },
@@ -741,7 +744,7 @@
      1.0
     ],
     "odak_y": 0.1,
-    "baslik": "Cumhuriyet gazetesi, 11 Ekim 1930: seçim günü İstanbul'da kalabalık · kamu malı",
+    "baslik": "Cumhuriyet gazetesi, 11 Ekim 1930 · kamu malı",
     "kaynak": "Cumhuriyet gazetesi arşivi (İstanbul Üniversitesi NEK)",
     "lisans": "Kamu malı"
    }
@@ -751,7 +754,7 @@
    "caption": "Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
    "key": [],
    "scene": "photo",
-   "gorunen": "Fethi Bey Paris'te bir masada oturuyor, arkasında ayakta diplomatlar",
+   "gorunen": "Fethi Bey masasında evrak inceliyor",
    "bolumler": [
     {
      "start": 94.55,
@@ -770,21 +773,21 @@
     }
    ],
    "image": {
-    "local": "assets/belgeler/145_fethi_briand.jpg",
+    "local": "assets/belgeler/145_fethi_masa2.jpg",
     "fit": "doldur",
     "hiz": 1.0,
     "kirp": [
-     0.48,
-     0.05,
-     0.846,
-     0.95
+     0.33,
+     0.03,
+     0.707,
+     0.96
     ],
     "odak_y": 0.3,
-    "baslik": "Fethi Bey Paris'te Türk-Fransız dostluk antlaşmasının imzasında, 3 Şubat 1930 · Agence Rol, kamu malı",
+    "baslik": "Fethi (Okyar) Bey çalışma masasında · Agence Rol, kamu malı",
     "kaynak": "Wikimedia Commons",
     "lisans": "Kamu malı"
    }
   }
  ],
- "surum": "v3"
+ "surum": "v4"
 }

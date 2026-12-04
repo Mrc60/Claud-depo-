@@ -82,3 +82,7 @@ assets/yedek, kontrol.py karşılaştırma havuzunda DEĞİL (kullanılmamış g
 | 139_magosa_t4.jpg | Magosa limanı, 1878 (J. Thomson; siyah kenar kırpılmalı) | Magosa, liman, Kıbrıs | Famagosta harbour, Cyprus Wellcome L0056635.jpg | CC BY 4.0 | #139 Namık Kemal |
 | 139_nk6.jpg | Namık Kemal ve bir arkadaşı, 1867 (Reutlinger, kahverengi ton) | Namık Kemal, Yeni Osmanlılar | Namık Kemal-6.jpg | Kamu malı | #139 Namık Kemal |
 | 139_othello1918.jpg | Magosa kalesi planı, 1918 (çizim) | Magosa, kale, plan | Othello Castle Famagusta 1918.jpg | Kamu malı | #139 Namık Kemal |
+| fethi_okyar_kalpakli_portre.jpg | Ali Fethi Okyar kalpaklı portre (küçük, 596 px) | Fethi Okyar, Serbest Fırka, 1930 | Ali Fethi Okyar.jpg | Public domain | #145 araştırma |
+| ataturk_fethi_okyar_davet.jpg | Atatürk smokinle davette, sağda Fethi Okyar, solda Nermin Kırdar (yatay, küçük) | Atatürk, Fethi Okyar, Serbest Fırka | Ataturk and Fethi Okyar.jpg | Public domain | #145 araştırma |
+| fethi_briand_paris_1930.jpg | Fethi Bey Paris'te Türk-Fransız dostluk antlaşması imzası, 3 Şubat 1930 (Agence Rol) | Fethi Okyar, Paris, diplomasi, 1930 | 3-2-30, signature du pacte d'amitié franco-turc (M. Briand et Fethi bey) - btv1b532268209.jpg | Public domain | #145 araştırma |
+| ataturk_turkocagi_1930.jpg | Atatürk Türk Ocağı merkezinde heyetle, Ankara 3 Nisan 1930 | Atatürk, Türk Ocağı, Ankara, 1930 | Atatürk Türk Ocağı Merkezinde, Ankara, 3 Nisan 1930.jpg | Public domain | #145 araştırma |
