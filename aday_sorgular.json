@@ -1,20 +1,18 @@
 {
- "bolum": "144",
- "min_w": 400,
- "sorgular": [],
+ "bolum": "145",
+ "min_w": 500,
+ "sorgular": [
+  "Ali Fethi Okyar",
+  "Fethi Okyar 1930",
+  "Serbest Cumhuriyet Fırkası",
+  "Liberal Republican Party Turkey",
+  "Makbule Atadan",
+  "Nuri Conker",
+  "Ahmet Ağaoğlu",
+  "İzmir 1930",
+  "Menemen 1930",
+  "Kubilay"
+ ],
  "incele": [],
- "indir": [
-  {
-   "file": "File:Prayers in the front of BMM large.jpg",
-   "ad": "144_bmm_dua.jpg"
-  },
-  {
-   "file": "File:İstiklal Harbimiz.png",
-   "ad": "144_karabekir_istiklal.png"
-  },
-  {
-   "file": "File:Anadolu hediyesi - Mücahede-i Milliye zamanına ait albüm (page 8 cropp).jpg",
-   "ad": "144_karabekir_album.jpg"
-  }
- ]
+ "indir": []
 }

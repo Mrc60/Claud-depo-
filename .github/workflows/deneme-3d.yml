@@ -13,10 +13,10 @@ jobs:
   hazirla:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Doku indir
         run: pip install -q requests && python3 deneme3d/doku_indir.py dunya.jpg
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with: { name: doku, path: "dunya.jpg*" }
 
   render:
@@ -28,8 +28,8 @@ jobs:
       matrix:
         parca: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15]   # 16 parça x 30 kare = 480 kare
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/download-artifact@v4
+      - uses: actions/checkout@v7
+      - uses: actions/download-artifact@v8
         with: { name: doku }
       - name: Blender kur
         run: |
@@ -46,16 +46,16 @@ jobs:
           ./blender/blender -b -t 0 -P deneme3d/kurtulus_rota.py -- "$PWD/dunya.jpg" "$PWD/fonts/InterDisplay-Black.otf" "$PWD/kare" $B $S 2>&1 \
             | grep --line-buffered -E "Saved:|Error|Traceback|HATA"
           ls kare | wc -l
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with: { name: "kare-${{ matrix.parca }}", path: kare/ }
 
   birlestir:
     needs: render
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@v8
         with: { pattern: "kare-*", path: kare, merge-multiple: true }
-      - uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@v8
         with: { name: doku }
       - name: Videoya çevir
         run: |
