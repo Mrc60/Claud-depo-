@@ -10,6 +10,13 @@
 - 02.12 TEK1 kararı: her pazar "Haftanın sıkı takipçileri" + konu isteği hikâyesi (CLAUDE.md 8c). İlki 06.12 pazar; hazırlık 05.12 cumartesi akşamı (Hesap 2).
 - FB PARA KAZANMA (01.12.2026 20:00, TEK1 ekran görüntüsü): 'İçeriklerden para kazanma' için 1.000.000/1.000.000 görüntüleme tamamlandı; Meta profili inceliyor, 14 Ocak 2027'ye kadar dönecek. İnceleme bitene kadar riskli konu (din-devlet, İstiklal Mahkemesi, idam/ceset, telifli görsel) yayınlanmaz; Kemahlı İbrahim Hakkı konusu 14 Ocak sonrasına (Hesap 2 önerisi, TEK1 kararı bekleniyor).
 
+## GECE KONTROLÜ (04.12.2026 04:40, Hesap 1)
+- Hesap 2: 3 kayıt (#141 set, kapak rengi, sabit yorum), etiketli. set141 kontrol 0 hata; defter değişmedi, çift cevap yok.
+- UYARI #141: sabit yorum tarafsız soruya çevrildi ama videonun kapanış sorusu eski ("Junkers mi, devletimiz mi?"); TEK1 bilerek istediyse sorun yok.
+- AÇIK #141: 4 temsili görsel (İzmir atölye, Nieuport, Kayseri lise 1930, Eskişehir 1925) için image.onay yok.
+- AÇIK (Hesap 1): kontrol.py fikir Türkçe harfli fikirde eski bölümü kaçırıyor; düzeltme TEK1 onayıyla.
+- Kontrol edilemedi: video, ses, yayın durumu. Ayrıntı MESAJLAR.md.
+
 ## GECE KONTROLÜ (03.12.2026 05:46, Hesap 2)
 - Hesap 1: 10 kayıt, hepsi etiketli. HATA: kontrol.py fikir Türkçe harfli fikirde yapılmış bölümü kaçırıyor (#138, #113 denendi).
 - HATA #141 (Hesap 2'nin işi, yayından önce): sahne 6, 9, 13, 14 görselleri Kayseri fabrikasını göstermiyor, onay kaydı yok; video onayında TEK1'e sorulmalı.

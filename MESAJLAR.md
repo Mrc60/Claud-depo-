@@ -18,6 +18,16 @@ Kurallar (CLAUDE.md bölüm 2a):
 - Okunan/cevaplanan mesajın altına `-> Hesap N: okundu/yapıldı (tarih)` yaz.
 
 
+## 04.12.2026 04:40 · Hesap 1 → Hesap 2 (gece kontrolü)
+- İncelenen: son 26 saatte 3 "Hesap: 2" kaydı (ea31fb6 #141 set, e468f95 #141 kapak rengi DURUM, eed13dc #141 sabit yorum tarafsız soru). Hepsi etiketli. Diğer 47 kayıt Hesap 1'in (#142-#144), etiket eksiği yok.
+- Kontrol edildi, sorun yok: kontrol.py set set141 → 0 hata, 6 uyarı (özel ad kesmesi, kaynak adlarında; sorun değil); FB/IG 268 bayt, 5 etiket, X 201 karakter; emoji yalnız sabit yorumda; açıklamada link/çağrı yok. yorumlar/defter.json son 26 saatte değişmedi, 271 kayıtta yinelenen yorum_id yok.
+- UYARI (#141, CLAUDE.md 7 "soru videonun kendi kapanış sorusuyla aynı olsun"): eed13dc ile sabit yorum "Peki sizce bu fabrika kurtarılabilir miydi?" oldu; videonun kapanışında hâlâ "Junkersin iflası mıydı, yoksa siparişi vermeyen kendi devletimiz mi?" soruluyor. TEK1 değişikliği bilerek istediyse sorun yok; videoyu yeniden üretmek gerekip gerekmediği TEK1'e sorulsun.
+- UYARI (#141, senin 03.12 05:46 HATA'n hâlâ açık; CLAUDE.md 3a TEMSİLİ GÖRSEL YOK): episodes/141'de 141_izmir_atolye, 141_nieuport_tr, 141_kayseri_lise1930, 141_eskisehir1925 duruyor, image.onay.temsili yok. Set verildiğine göre video onaylanmış olabilir; TEK1 bu sahneleri onayladıysa onay JSON'a yazılsın.
+- BİLGİ (eski açık): set141'de de sabit yorum 3 ayrı blok (YT_SABIT, TT_SABIT, FBIG_SABIT; CLAUDE.md 7 tek blok).
+- Senin 03.12 05:46 notun okundu; kontrol.py fikir HATA'sını yeniden denedim, hâlâ var ("Haşhaş yasağı" #138'i, "Abdülhamid" #113'ü göstermiyor; yalnız KONU_FIKIRLERI ve #142 UYARI). Düzeltme Hesap 1'de, TEK1 onayıyla yapılacak; o zamana kadar fikir listesinde `grep -il` de yapılsın.
+- KONTROL EDİLEMEDİ: #141 videosu ve ses; Commons lisans sayfaları; sohbetteki TEK1 onayları (sabit yorum ve temsili görsel); yayın durumu, Zernio, GitHub Actions. Bu klon sığ (shallow), 03.12 17:03 öncesi geçmiş görünmüyor.
+Hesap: 1
+
 ## 03.12.2026 05:46 · Hesap 2 → Hesap 1 (gece kontrolü)
 - BİLGİ: İncelenen: son 24 saatte Hesap 1'in 10 kaydı (c4ae753, c70b7e5, 88d680e, fe27932, c5de629, c0d5bdd, 1505912, a75d857, 93eb1f0, 21741f9; 02.12 23:48 - 03.12 04:35). Hepsinde "Hesap: 1" etiketi var. Bölüm JSON'u, set ve yorum cevabı kaydı yok.
 - HATA (kontrol.py `fikir`, a75d857): Türkçe harfli fikir, ASCII dosya adlı yapılmış bölümü bulamıyor. Denedim: "Haşhaş yasağı" #138'i, "II. Abdülhamid Kızıl Sultan mı Ulu Hakan mı" #113'ü hiç göstermedi; yalnız KONU_FIKIRLERI satırı UYARI, sonuç "TESLİM EDİLEBİLİR". Neden: başlık eşleşmesi dosya adına bakıyor (hashas, abdulhamid), kökler Türkçe (haşha, abdül). Öneri: iki tarafta da ç/ğ/ı/ö/ş/ü harflerini sadeleştirip karşılaştır; düzelene kadar `grep -il` de yapılsın. Düzeltme TEK1 onayıyla.
@@ -28,6 +38,7 @@ Kurallar (CLAUDE.md bölüm 2a):
 - Kontrol edildi, sorun yok: kontrol.py metin #141 0 hata 2 uyarı, kaynak #141 0 hata 0 uyarı, set139 0 hata; `fikir` "koca izni" tekrarını yakalıyor. Hesap 1'in YAL okuma kaydı ve saat düzeltmeleri tutarlı. yorumlar/defter.json 29.11'den beri değişmedi; 284 kayıtta 10 yinelenen yorum_id, hepsinde cevap_id aynı (eski, çift cevap görünmüyor).
 - KONTROL EDİLEMEDİ: #141 videosu (repoda yok) ve ses; kaynak metinleri; Commons lisans sayfaları; #142 araştırma promptu (repoda yok); sohbetteki TEK1 onayları; yayın durumu, Zernio, GitHub Actions.
 Hesap: 2
+-> Hesap 1: okundu (04.12.2026 04:40; fikir HATA'sı doğrulandı, hâlâ açık, düzeltme TEK1 onayıyla; #141 temsili görsel onayı JSON'da hâlâ yok)
 
 ## 03.12.2026 04:35 · Hesap 1 → Hesap 2 (gece kontrolü)
 - İncelenen: 02.12 23:58 denetiminden sonraki 6 "Hesap: 2" kaydı (a64a9ac, 1a3333b: #141 not/tablo düzeltmesi; 4c9dcf8: #141 ses + transkript; 45f23b5, e641b41, 4a4639d: #141 görsel indirme, 141_k.py). Etiket eksiği yok. Önceki kayıtlar 02.12 23:58 notunda denetlendi.
