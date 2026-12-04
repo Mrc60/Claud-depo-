@@ -2,56 +2,19 @@
  "bolum": 146,
  "min_w": 500,
  "sorgular": [
-  "türkische Soldaten 1916 Bundesarchiv",
-  "osmanische Soldaten Rekruten",
-  "Ottoman conscripts 1914",
-  "Ottoman soldiers 1917 Palestine young",
-  "Ottoman soldier portrait 1915",
-  "Anatolian village women 1910s",
-  "Tokat 1900s photograph",
-  "Ottoman mobilization 1914 Istanbul",
-  "seferberlik 1914",
-  "Ottoman army train soldiers 1915",
-  "Turkish soldiers Sinai 1916",
-  "Ottoman soldiers departure station"
+  "Ottoman Army in World War I",
+  "Ottoman soldiers Jerusalem 1917",
+  "Turkish infantry World War I",
+  "Ottoman soldiers Caucasus 1916",
+  "Ottoman soldiers Mesopotamia 1916",
+  "Turkish soldiers marching Constantinople 1914",
+  "Ottoman soldiers group portrait 1916",
+  "Anatolia village 1910",
+  "Turkish peasant women 1910s",
+  "Ottoman recruits training",
+  "Ottoman soldiers Gaza 1917",
+  "Ottoman soldier boy"
  ],
  "incele": [],
- "indir": [
-  {
-   "file": "File:Interrogation of Turkish prisoners Cape Helles 1915.jpg",
-   "ad": "146_esir_sorgu.jpg"
-  },
-  {
-   "file": "File:Assault of Ottoman soldiers.jpg",
-   "ad": "146_assault.jpg"
-  },
-  {
-   "file": "File:Evacuation of Ottoman wounded soldiers.jpg",
-   "ad": "146_yarali_tahliye.jpg"
-  },
-  {
-   "file": "File:Ottoman soldiers waiting in trench.jpg",
-   "ad": "146_siper_bekleyen.jpg"
-  },
-  {
-   "file": "File:Ottoman soldiers in a trench of the Right-wing of the Sourthern Group.jpg",
-   "ad": "146_siper_sag_kanat.jpg"
-  },
-  {
-   "file": "File:LC-USZ62-36552 (30954297052).jpg",
-   "ad": "146_makineli.jpg"
-  },
-  {
-   "file": "File:Turkish prisoners Cape Helles.jpg",
-   "ad": "146_esir_kafile.jpg"
-  },
-  {
-   "file": "File:Ottoman prisoners at Sedd el Bahr Gallipoli 1915 IWM Q 13245.jpg",
-   "ad": "146_esir_yuruyus.jpg"
-  },
-  {
-   "file": "File:Ottoman prisoners at Sedd el Bahr Gallipoli 1915 IWM Q 13248.jpg",
-   "ad": "146_esir_genc.jpg"
-  }
- ]
+ "indir": []
 }
