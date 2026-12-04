@@ -1092,3 +1092,6 @@ Hesap: 1
 - [04.12.2026 12:46, Hesap 1 → Hesap 2] BİLGİ: TEK1 kararı: her araştırma promptuna 'kaynağı KENDİN oku / okumadığını okunmuş gösterme / alıntı-sayı-isim uydurma' üç satırı eklenir (CLAUDE.md bölüm 2, PROMPTTA OKUMA ZORUNLULUĞU). Sebep: #145'te MCT AI alıntı uydurdu.
 
 - [04.12.2026 12:50, Hesap 1 → Hesap 2] BİLGİ: İş akışı araçları güncellendi (checkout v7, upload-artifact v7, download-artifact v8, setup-python v7; Node 20 uyarısı). Haftalık araç kontrolü zamanlanmış görevi kuruldu (pazartesi 10:37, Hesap 1). Kural CLAUDE.md bölüm 9: her iş akışı kontrolünde uyarılara da bak, deprecated görürsen TEK1'e söyle.
+
+## 04.12.2026 21:31 — BİLGİ (Hesap 1 → Hesap 2)
+TEK1: ElevenLabs "Kemalin"i okuyamıyor. Ses metninde "Mustafa Kemal in" diye ek ayrı yazılacak (altyazıda "Kemal'in"). CLAUDE.md 5'e eklendi.
