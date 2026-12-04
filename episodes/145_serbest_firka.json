@@ -1,0 +1,789 @@
+{
+ "series": "Sıradan Değil",
+ "voice": "ana",
+ "takip_cagrisi": false,
+ "episode": 145,
+ "slug": "serbest_firka",
+ "title": "Serbest Cumhuriyet Fırkası",
+ "youtube_title": "",
+ "youtube_description": "",
+ "sources": 8,
+ "acilis": "Atatürk'ün istediği\nmuhalefet partisi",
+ "dis_ses": {
+  "file": "assets/ses/145_serbest_firka.mp3",
+  "kesimler": [
+   [
+    [
+     0.0,
+     7.95
+    ]
+   ],
+   [
+    [
+     7.95,
+     14.5
+    ]
+   ],
+   [
+    [
+     14.5,
+     20.85
+    ]
+   ],
+   [
+    [
+     20.85,
+     26.95
+    ]
+   ],
+   [
+    [
+     26.95,
+     33.2
+    ]
+   ],
+   [
+    [
+     33.2,
+     37.75
+    ]
+   ],
+   [
+    [
+     37.75,
+     45.35
+    ]
+   ],
+   [
+    [
+     45.35,
+     50.4
+    ]
+   ],
+   [
+    [
+     50.4,
+     55.05
+    ]
+   ],
+   [
+    [
+     55.05,
+     60.85
+    ]
+   ],
+   [
+    [
+     60.85,
+     67.95
+    ]
+   ],
+   [
+    [
+     67.95,
+     75.85
+    ]
+   ],
+   [
+    [
+     75.85,
+     81.85
+    ]
+   ],
+   [
+    [
+     81.85,
+     88.6
+    ]
+   ],
+   [
+    [
+     88.6,
+     94.55
+    ]
+   ],
+   [
+    [
+     94.55,
+     99.47
+    ]
+   ]
+  ]
+ },
+ "segments": [
+  {
+   "say": "Mustafa Kemal, kendisine rakip olacak bir parti kurulmasını istedi. Hatta kız kardeşi Makbule Hanımı bile bu partiye üye yapacağını söyledi.",
+   "caption": "Mustafa Kemal, kendisine rakip olacak bir parti kurulmasını istedi. Hatta kız kardeşi Makbule Hanım'ı bile bu partiye üye yapacağını söyledi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Mustafa Kemal ve kız kardeşi Makbule Hanım bir kalabalığın önünde yan yana",
+   "bolumler": [
+    {
+     "start": 0.0,
+     "end": 1.8,
+     "n": 4
+    },
+    {
+     "start": 1.8,
+     "end": 3.2,
+     "n": 4
+    },
+    {
+     "start": 3.2,
+     "end": 5.04,
+     "n": 4
+    },
+    {
+     "start": 5.04,
+     "end": 6.26,
+     "n": 4
+    },
+    {
+     "start": 6.26,
+     "end": 7.95,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/145_ataturk_makbule.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "odak_y": 0.25,
+    "baslik": "Mustafa Kemal ve kız kardeşi Makbule Hanım · kamu malı",
+    "kaynak": "Wikimedia Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Peki, Mustafa Kemal in bizzat teşvik ettiği bu parti nasıl oldu da kanlı olayların ortasında kaldı?",
+   "caption": "Peki, Mustafa Kemal'in bizzat teşvik ettiği bu parti nasıl oldu da kanlı olayların ortasında kaldı?",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Serbest Cumhuriyet Fırkası'nın kurucuları bir masanın başında oturuyor",
+   "bolumler": [
+    {
+     "start": 7.95,
+     "end": 10.12,
+     "n": 4
+    },
+    {
+     "start": 10.12,
+     "end": 11.4,
+     "n": 4
+    },
+    {
+     "start": 11.4,
+     "end": 12.72,
+     "n": 4
+    },
+    {
+     "start": 12.72,
+     "end": 14.5,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/145_kurucular.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "odak_y": 0.35,
+    "baslik": "Serbest Cumhuriyet Fırkası kurucuları, 1930 · kamu malı",
+    "kaynak": "Wikimedia Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Yıl 1930. Ali Fethi Bey, Mustafa Kemal in desteğiyle Serbest Cumhuriyet Fırkasını kurdu.",
+   "caption": "Yıl 1930. Ali Fethi Bey, Mustafa Kemal'in desteğiyle Serbest Cumhuriyet Fırkası'nı kurdu.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Ali Fethi Bey'in kalpaklı portresi",
+   "bolumler": [
+    {
+     "start": 14.5,
+     "end": 17.02,
+     "n": 4
+    },
+    {
+     "start": 17.02,
+     "end": 18.7,
+     "n": 4
+    },
+    {
+     "start": 18.7,
+     "end": 20.85,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/145_fethi_portre.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.156,
+     0.0,
+     0.844,
+     1.0
+    ],
+    "odak_y": 0.2,
+    "baslik": "Ali Fethi (Okyar) Bey · kamu malı",
+    "kaynak": "Wikimedia Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Parti kısa sürede büyük ilgi gördü. Fethi Bey İzmire geldiğinde onu on binlerce kişi karşıladı.",
+   "caption": "Parti kısa sürede büyük ilgi gördü. Fethi Bey İzmir'e geldiğinde onu on binlerce kişi karşıladı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Fethi Bey'in İzmir'de karaya çıktığı rıhtım, bayraklı vapur",
+   "bolumler": [
+    {
+     "start": 20.85,
+     "end": 22.44,
+     "n": 4
+    },
+    {
+     "start": 22.44,
+     "end": 24.18,
+     "n": 4
+    },
+    {
+     "start": 24.18,
+     "end": 25.8,
+     "n": 4
+    },
+    {
+     "start": 25.8,
+     "end": 26.95,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/145_cum_5eylul_rihtim.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "odak_y": 0.45,
+    "baslik": "Cumhuriyet gazetesi, 5 Eylül 1930: Fethi Bey'in çıktığı İzmir rıhtımı · kamu malı",
+    "kaynak": "Cumhuriyet gazetesi arşivi (İstanbul Üniversitesi NEK)",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Ancak kalabalığın bir kısmı iktidar partisinin binasını taşladı. Ardından silahlar ateşlendi.",
+   "caption": "Ancak kalabalığın bir kısmı iktidar partisinin binasını taşladı. Ardından silahlar ateşlendi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Cumhuriyet gazetesinde İzmir hadiseleri haberi ve taşlanan Anadolu gazetesi binası",
+   "bolumler": [
+    {
+     "start": 26.95,
+     "end": 29.02,
+     "n": 4
+    },
+    {
+     "start": 29.02,
+     "end": 31.48,
+     "n": 4
+    },
+    {
+     "start": 31.48,
+     "end": 33.2,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/145_cum_7eylul_anadolu.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0.0,
+     0.0,
+     1.0,
+     1.0
+    ],
+    "odak_y": 0.3,
+    "baslik": "Cumhuriyet gazetesi, 7 Eylül 1930 · kamu malı",
+    "kaynak": "Cumhuriyet gazetesi arşivi (İstanbul Üniversitesi NEK)",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Cumhuriyet gazetesi manşetini attı: İzmirde kanlı nümayişler!",
+   "caption": "Cumhuriyet gazetesi manşetini attı: \"İzmir'de kanlı nümayişler!\"",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Cumhuriyet gazetesi manşeti: İzmirde kanlı nümayişler, iki kişi öldü on beş yaralı var",
+   "bolumler": [
+    {
+     "start": 33.2,
+     "end": 35.84,
+     "n": 4
+    },
+    {
+     "start": 35.84,
+     "end": 37.75,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/145_cum_6eylul_manset.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0.0,
+     0.0,
+     1.0,
+     1.0
+    ],
+    "odak_y": 0.05,
+    "baslik": "Cumhuriyet gazetesi, 6 Eylül 1930 · kamu malı",
+    "kaynak": "Cumhuriyet gazetesi arşivi (İstanbul Üniversitesi NEK)",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "İki kişi hayatını kaybetti, on beş kişi yaralandı. Hayatını kaybedenlerden biri henüz on dört yaşında bir çocuktu.",
+   "caption": "İki kişi hayatını kaybetti, on beş kişi yaralandı. Hayatını kaybedenlerden biri henüz on dört yaşında bir çocuktu.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Aynı sayfada kanlı hadiselerin ayrıntısı ve İzmir Alsancak iskelesinde kalabalık",
+   "bolumler": [
+    {
+     "start": 37.75,
+     "end": 39.74,
+     "n": 4
+    },
+    {
+     "start": 39.74,
+     "end": 41.46,
+     "n": 4
+    },
+    {
+     "start": 41.46,
+     "end": 43.54,
+     "n": 4
+    },
+    {
+     "start": 43.54,
+     "end": 44.36,
+     "n": 3
+    },
+    {
+     "start": 44.36,
+     "end": 45.35,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/145_cum_6eylul_numayis.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0.0,
+     0.0,
+     1.0,
+     1.0
+    ],
+    "odak_y": 0.1,
+    "baslik": "Cumhuriyet gazetesi, 6 Eylül 1930 · kamu malı",
+    "kaynak": "Cumhuriyet gazetesi arşivi (İstanbul Üniversitesi NEK)",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Mustafa Kemal in teşvikiyle kurulan muhalefet partisinin etrafında artık kan dökülmüştü.",
+   "caption": "Mustafa Kemal'in teşvikiyle kurulan muhalefet partisinin etrafında artık kan dökülmüştü.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Serbest Cumhuriyet Fırkası Samsun ocağının bayraklı binası ve önündeki kalabalık",
+   "bolumler": [
+    {
+     "start": 45.35,
+     "end": 47.24,
+     "n": 4
+    },
+    {
+     "start": 47.24,
+     "end": 49.56,
+     "n": 4
+    },
+    {
+     "start": 49.56,
+     "end": 50.4,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/145_samsun_ocak.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "odak_y": 0.4,
+    "baslik": "Serbest Cumhuriyet Fırkası Samsun vilayet ocağı, 1930 · kamu malı",
+    "kaynak": "Wikimedia Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "İzmirdeki büyük kalabalıktan sonra Mustafa Kemal tarafsızlığını bıraktı",
+   "caption": "İzmir'deki büyük kalabalıktan sonra Mustafa Kemal tarafsızlığını bıraktı",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Gazi Mustafa Kemal ve Nuri Bey melon şapkalı, yan yana",
+   "bolumler": [
+    {
+     "start": 50.4,
+     "end": 52.86,
+     "n": 4
+    },
+    {
+     "start": 52.86,
+     "end": 55.05,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/145_nuri_gazi.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "odak_y": 0.25,
+    "baslik": "Gazi Mustafa Kemal ve Nuri (Conker) Bey, 1931 · kamu malı",
+    "kaynak": "Wikimedia Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "ve Cumhuriyet Halk Fırkasının, yani bugünkü CHPnin genel başkanı olduğunu açıkça söyledi.",
+   "caption": "ve Cumhuriyet Halk Fırkası'nın, yani bugünkü CHP'nin genel başkanı olduğunu açıkça söyledi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Mustafa Kemal smokinle bir davette, sağında Fethi Bey",
+   "bolumler": [
+    {
+     "start": 55.05,
+     "end": 56.72,
+     "n": 4
+    },
+    {
+     "start": 56.72,
+     "end": 58.84,
+     "n": 4
+    },
+    {
+     "start": 58.84,
+     "end": 60.85,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/145_fethi_ataturk.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.3,
+     0,
+     1,
+     1
+    ],
+    "odak_y": 0.3,
+    "baslik": "Mustafa Kemal ve Fethi (Okyar) Bey bir davette · kamu malı",
+    "kaynak": "Wikimedia Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Ardından belediye seçimleri geldi. Serbest Fırkaya oy vermek isteyen pek çok seçmene Defterde ismin yok denildi.",
+   "caption": "Ardından belediye seçimleri geldi. Serbest Fırka'ya oy vermek isteyen pek çok seçmene \"Defterde ismin yok\" denildi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "1930 belediye seçiminde sandık başında oy veren bir kadın ve kalabalık",
+   "bolumler": [
+    {
+     "start": 60.85,
+     "end": 63.36,
+     "n": 4
+    },
+    {
+     "start": 63.36,
+     "end": 64.62,
+     "n": 4
+    },
+    {
+     "start": 64.62,
+     "end": 66.24,
+     "n": 4
+    },
+    {
+     "start": 66.24,
+     "end": 67.95,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/145_cum_6ekim_secim.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "odak_y": 0.4,
+    "baslik": "Cumhuriyet gazetesi, 6 Ekim 1930: Galata'da sandık başı · kamu malı",
+    "kaynak": "Cumhuriyet gazetesi arşivi (İstanbul Üniversitesi NEK)",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Seçimlere ilişkin şikâyetler Meclise taşındı. Ancak Mecliste yapılan oylamada yalnızca on milletvekili Fethi Beyin yanında kaldı.",
+   "caption": "Seçimlere ilişkin şikâyetler Meclis'e taşındı. Ancak Meclis'te yapılan oylamada yalnızca on milletvekili Fethi Bey'in yanında kaldı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Cumhuriyet gazetesinde Meclis tartışması haberi: Fethi Bey'in münakaşası, milletvekili fotoğrafları, kürsüdeki Fethi Bey",
+   "bolumler": [
+    {
+     "start": 67.95,
+     "end": 70.28,
+     "n": 4
+    },
+    {
+     "start": 70.28,
+     "end": 72.32,
+     "n": 4
+    },
+    {
+     "start": 72.32,
+     "end": 74.5,
+     "n": 4
+    },
+    {
+     "start": 74.5,
+     "end": 75.85,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/145_cum_16ts_meclis.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0.0,
+     0.0,
+     1.0,
+     1.0
+    ],
+    "odak_y": 0.1,
+    "baslik": "Cumhuriyet gazetesi, 16 Kasım 1930: Meclis'teki seçim tartışması · kamu malı",
+    "kaynak": "Cumhuriyet gazetesi arşivi (İstanbul Üniversitesi NEK)",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "İki gün sonra Fethi Bey, Mustafa Kemal ile karşı karşıya gelmemek için partiyi kendi eliyle kapattı.",
+   "caption": "İki gün sonra Fethi Bey, Mustafa Kemal'le karşı karşıya gelmemek için partiyi kendi eliyle kapattı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Fethi Bey ve fırkanın genel kâtibi Nuri Bey konuşurken",
+   "bolumler": [
+    {
+     "start": 75.85,
+     "end": 77.22,
+     "n": 4
+    },
+    {
+     "start": 77.22,
+     "end": 78.7,
+     "n": 4
+    },
+    {
+     "start": 78.7,
+     "end": 80.54,
+     "n": 4
+    },
+    {
+     "start": 80.54,
+     "end": 81.85,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/145_cum_18ts_fesih.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "odak_y": 0.35,
+    "baslik": "Cumhuriyet gazetesi, 18 Kasım 1930: partiyi kapatan Fethi Bey ve Nuri Bey · kamu malı",
+    "kaynak": "Cumhuriyet gazetesi arşivi (İstanbul Üniversitesi NEK)",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Peki, asıl soru şu: Mustafa Kemal in istediği bir siyasi rekabet neden bu kadar kısa sürede çatışmaya dönüştü?",
+   "caption": "Peki, asıl soru şu: Mustafa Kemal'in istediği bir siyasi rekabet neden bu kadar kısa sürede çatışmaya dönüştü?",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Başbakan İsmet Paşa ve Fethi Bey yan yana yürüyor",
+   "bolumler": [
+    {
+     "start": 81.85,
+     "end": 83.4,
+     "n": 4
+    },
+    {
+     "start": 83.4,
+     "end": 85.28,
+     "n": 4
+    },
+    {
+     "start": 85.28,
+     "end": 86.84,
+     "n": 4
+    },
+    {
+     "start": 86.84,
+     "end": 87.72,
+     "n": 3
+    },
+    {
+     "start": 87.72,
+     "end": 88.6,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/145_cum_13agustos.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0.135,
+     0.0,
+     0.865,
+     1.0
+    ],
+    "odak_y": 0.25,
+    "baslik": "Cumhuriyet gazetesi, 13 Ağustos 1930: İsmet Paşa ile Fethi Bey bir arada · kamu malı",
+    "kaynak": "Cumhuriyet gazetesi arşivi (İstanbul Üniversitesi NEK)",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Türkiye o günlerde gerçek bir çok partili hayata hazır mıydı? Düşüncelerinizi yorumlarda paylaşın.",
+   "caption": "Türkiye o günlerde gerçek bir çok partili hayata hazır mıydı? Düşüncelerinizi yorumlarda paylaşın.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Seçim günü pankartlarla sokakta toplanan kalabalık",
+   "bolumler": [
+    {
+     "start": 88.6,
+     "end": 90.64,
+     "n": 4
+    },
+    {
+     "start": 90.64,
+     "end": 91.9,
+     "n": 4
+    },
+    {
+     "start": 91.9,
+     "end": 93.64,
+     "n": 3
+    },
+    {
+     "start": 93.64,
+     "end": 94.55,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/145_cum_11ekim_sandik.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "odak_y": 0.4,
+    "baslik": "Cumhuriyet gazetesi, 11 Ekim 1930: seçim günü İstanbul'da kalabalık · kamu malı",
+    "kaynak": "Cumhuriyet gazetesi arşivi (İstanbul Üniversitesi NEK)",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "caption": "Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Fethi Bey Paris'te bir masada oturuyor, arkasında ayakta diplomatlar",
+   "bolumler": [
+    {
+     "start": 94.55,
+     "end": 97.58,
+     "n": 4
+    },
+    {
+     "start": 97.58,
+     "end": 98.5,
+     "n": 3
+    },
+    {
+     "start": 98.5,
+     "end": 99.47,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/145_fethi_briand.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.48,
+     0.05,
+     0.846,
+     0.95
+    ],
+    "odak_y": 0.3,
+    "baslik": "Fethi Bey Paris'te Türk-Fransız dostluk antlaşmasının imzasında, 3 Şubat 1930 · Agence Rol, kamu malı",
+    "kaynak": "Wikimedia Commons",
+    "lisans": "Kamu malı"
+   }
+  }
+ ]
+}

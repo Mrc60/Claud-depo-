@@ -21,4 +21,5 @@ ERT = Ertem, Türk Sosyal Araştırmalar Dergisi 17/2, 2013 — ben okudum. OZ =
 | 15 Kasım oylamasında yalnızca on milletvekili Fethi Bey'in yanında kaldı | TBM; AYS | TBM oylama sonucu (221'e 10); AYS (222'ye 10) — karşı sayı yazılmadı |
 | İki gün sonra Gazi ile karşı karşıya gelebileceğini söyleyerek partiyi kapattı | ERT; AYS; TDVO | ERT bildiri "fırkamızın atiyen Gazi Hazretleri ile siyasî sahada karşı karşıya gelmek vaziyetinde kalabileceği anlaşılmıştır"; ERT "17 Kasım 1930 tarihinde, kurucusu Ali Fethi Bey'in kararıyla kendisini feshetmiştir"; AYS "17 Kasım 1930 günü partisini feshet[ti]"; TDVO "Kasım 1930" |
 | İzmir'den sonra Mustafa Kemal tarafsızlığını bıraktı, Halk Fırkası genel başkanı olduğunu açıkça söyledi | OZ; ERT; AYS | OZ "Cumhurbaşkanı anında tarafsızlığını bozarak, Halk Fırkası'na bağlılığını vurgulamak zorunda kalır"; ERT "halen Cumhuriyet Halk Fırkası'nın genel başkanı olduğunu açıkça ifade eden Mustafa Kemal Paşa"; AYS "Gazi'nin partiden desteğini çekmesiyle" |
+| Cumhuriyet Halk Fırkası, yani bugünkü CHP | anlatım | ad açıklaması (parti 1935'te Cumhuriyet Halk Partisi adını aldı) |
 | Kapanış sorusu | anlatım | soru |
