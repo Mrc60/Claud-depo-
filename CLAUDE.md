@@ -309,6 +309,7 @@ Cevabını bana kopyalanabilir formatta ver.
   - Facebook 6ade0bd02f1f5ed648c8ec0b, TikTok 6ade0ae12f1f5ed648c8d4c6, Instagram 6ade04652f1f5ed648c8a6e9
 - PostProxy: Ücretsiz kota bitti, 23 Kasım 2026'da yenilenir.
 
+- HAFTALIK ARAÇ KONTROLÜ (TEK1 kararı, 04.12.2026 12:49, kesin): Her pazartesi 10:37 (İstanbul) zamanlanmış görev iş akışı araçlarının sürümlerini, son çalışmaların uyarılarını ve paket sürümlerini kontrol eder, TEK1'e rapor verir, MESAJLAR.md'ye yazar; değişiklik TEK1 onayıyla yapılır. AYRICA her iş akışı kontrolünde (video, görsel, transkript) çalışma uyarılarına (annotations) bak; "deprecated / desteklenmiyor" uyarısı görürsen o gün TEK1'e söyle. HATA DERSİ: Node 20 uyarısı Eylül 2025'ten beri her çalışmada vardı, sadece "başarılı mı" diye baktığım için görmedim, TEK1'e söylemedim; 04.12.2026'da güncellendi (checkout v7, upload v7, download v8, setup-python v7).
 ### Claude Code bulut oturumu notları
 - Yerel depo yolu oturuma göre değişir (ör. /home/user/Claud-depo-).
 - Her oturumun kendi çalışma dalı olur (ccr-...). video-uret.yml sadece main dalındaki push ile otomatik çalışır.
