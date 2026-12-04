@@ -1,0 +1,304 @@
+**Solas (Base44 Superagent) araştırma raporu · model: Automatic**
+*Rapor tarihi: 5 Aralık 2026*
+
+---
+
+## 0. Yöntem ve okuma beyanı
+
+Bu raporda her bilginin yanında kaynak kodu var. Kaynakların tam künyesi ve doğrudan bağlantısı §9'da. Okuma durumu şu üç etiketle belirtildi:
+
+- **okudum**: metni kendim açtım, kendi gözümle okudum (PDF indirip metne çevirdim veya sayfayı açtım).
+- **kısmen okudum**: metnin bir bölümünü açabildim, tamamını değil.
+- **aktarım: X üzerinden**: metni açmadım, başka bir eserin aktardığı bilgiyi veriyorum.
+- **okumadım / erişemedim**: yalnızca arama motoru özetini gördüm veya site beni engelledi.
+
+Bunu özellikle yazıyorum, çünkü bu konuda internetteki metinlerin çoğu birbirinin kopyası ve kaynağın kendisine inildiğinde iddia çoğu zaman çöküyor.
+
+---
+
+## 1. "Onbeşli" neyi anlatır: yaşı mı, 1315 doğumluları mı?
+
+**Sonuç: Yaş değil, doğum yılıdır. Ve o yıl Rumi 1315'tir, Hicri değil.**
+
+**1.1. Sözlük anlamı**
+TDK Güncel Türkçe Sözlük'te madde aynen şöyle: *"Rumi takvime göre 1899 veya 1900 yılında doğanlar arasından Birinci Dünya Savaşı'na çağrılan (kimse)"* **[K8: okudum, sozluk.gov.tr API'sinden doğrudan çektim]**.
+
+**1.2. Rumi 1315'in Miladi karşılığı (gün aralığıyla)**
+Diyanet İşleri Başkanlığı'nın resmî dönüşüm tablosunda: **1 Mart 1315 = 13 Mart 1899**, **1 Mart 1316 = 14 Mart 1900** **[K7: okudum, tabloyu doğrudan açtım]**.
+
+Bundan çıkan aralık:
+> **Rumi 1315 = 13 Mart 1899 ile 13 Mart 1900 arası.**
+
+Yani "1315 doğumlu", Mart 1899'dan Mart 1900'e kadar doğan herkesi kapsıyor. TDK'nın "1899 **veya** 1900" demesi tam olarak bu yüzden: Rumi yıl Mart'ta başladığı için tek bir Rumi yıl iki Miladi yıla yayılıyor. **[K7: okudum] [K8: okudum]**
+
+**1.3. Hicri 1315 olsaydı ne olurdu?**
+Hicri 1315, **2 Haziran 1897 ile 21 Mayıs 1898** aralığına denk gelir (dönüştürücü hesabı; Hicri çevrimlerinde ±1-2 gün sapma normaldir). Doğrulama için: 13 Mart 1899 tarihi Hicri 1 Zilkade 1316 çıkıyor ve bu sonuç Diyanet'in kendi tablosundaki Hicri sütunuyla birebir uyuşuyor **[K7: okudum]**. Yani kullandığım çevrim güvenilir.
+
+**1.4. Hangisi doğru: Rumi mi Hicri mi?**
+Belge dili Rumi diyor. Askerlik künye defterlerini doğrudan kullanan akademik çalışmanın başlığı bile şöyle: *"Rumi 1304-1315 (M. 1888-1899)"* **[K6: okudum]**. TÜBA yayınında da "*1315 (1899-1900) doğumlu ihtiyatlılar*" ifadesi geçiyor **[K13: okudum]**. Kurt da 1315'i 1899'a bağlıyor **[K3: okudum]**.
+
+**Uyarı, kaynak çelişkisi:** Necdet Kurt metninde "1315 (1898-1899)" yazıyor **[K4: kısmen okudum]**. Uzunöz ise "hicri 1315, miladi 1899-1900" diyor **[K2: okudum, s. 42]**, ki burada "hicri" kelimesi hatalı, kastettiği Rumi. Bu tür kaymalar literatürde yaygın. Karar vermiyorum, üçünü de yazdım. Resmî takvim tablosu ve künye defterleri Rumi 1315 = 1899/1900 okumasını destekliyor.
+
+**1.5. "15 yaşında" okuması nereden çıkıyor?**
+Türkünün "Hey onbeşli onbeşli" nakaratı ile "fistan aldım endazesi on yediye" dizesi yaş sanılıyor. Oysa "endaze" kumaş ölçüsüdür, yaş değil **[K3: okudum]**. Türküdeki "onbeşli" bir yaş tarifi değil, bir tertip (sınıf) adı.
+
+---
+
+## 2. 1315'liler ne zaman, hangi kararla silah altına alındı?
+
+**2.1. Hukuki çerçeve: Mükellefiyet-i Askeriye Kanun-ı Muvakkati**
+
+Mehmet Arslan'ın arşiv ve Düstur/Takvim-i Vekayi belgelerine dayanan makalesine göre **[K1: okudum, s. 225-230]**:
+
+- Kanun, Padişah V. Mehmed Reşad'ın iradesiyle **12 Mayıs 1914**'te yürürlüğe girdi; **Takvim-i Vekayi'nin 1815 numaralı nüshasında, 1 Mayıs 1330 (14 Mayıs 1914) tarihiyle** yayımlandı (md. 1-3, s. 18-19).
+- Temel kural: her erkek, **18 yaşını doldurduğu seneyi takip eden Mart ayı başında** askerlik görevine başlar; **19 ve 20 yaşındakiler ancak savaş halinde** silah altına alınır.
+- Savaş sırasında değişiklikler: **14 Mart 1915** (yürürlük süresi uzatıldı), **29 Nisan 1915** (md. 2-5 yeniden yazıldı), **8 Ağustos 1915** (md. 51: yoklamaya geleceklerin **18 yaşından küçük olmaması**).
+
+Not: Arslan metinde "12 Mayıs 1914'te Takvim-i Vekayi'de yayınlanarak" diyor, dipnotta ise 1 Mayıs 1330 tarihini veriyor. Bu küçük iç tutarsızlığı olduğu gibi aktarıyorum **[K1: okudum, s. 225-226, dn. 32 ve 34]**.
+
+**2.2. 1315 tertibinin fiilen celbi: tarih**
+
+Burada kaynaklar aynı tarihi vermiyor. Üç ayrı veri var:
+
+| Veri | Tarih | Kaynak | Okuma |
+|---|---|---|---|
+| 1315 (1899) doğumlular 18 yaşında | **Haziran 1917** | Güçtekin 2015, Günergun tanıtımı s. 126 | okudum **[K5]** |
+| 1315/1899 doğumluların künyelerdeki celp yılı | **1333 (1917)**, bir kısmı **1334 (1918)**; terhis 1335 (1919) | Başaran ve Çetin 2018, künye defterleri | okudum **[K6]** |
+| "315 (1899) doğumlular 25 Eylül 1916'da askere çağrıldı" | **25 Eylül 1916** | İSAM'daki bir makale | **okumadım**, yalnızca arama özeti; site Cloudflare ile kapalı |
+| "Harbiye Nezareti 1916 yılında 1315 doğumluları askere almaya başlamıştır" | **1916** | Bir biyografi çalışması | **okumadım**, yalnızca arama özeti |
+
+**Benim okuduğum iki bağımsız kaynak 1917'de birleşiyor:** biri devlet yayını tanıtımı **[K5]**, diğeri doğrudan askerlik şubesi künye defterleri **[K6]**. 1916 diyen iki kaynağı açamadım, bu yüzden onları "doğrulanamadı" tarafına koydum.
+
+**2.3. Çağrıldıklarında kaç yaşındaydılar?**
+Haziran 1917 esas alınırsa: Mart 1899 doğumlu **18**, Ocak 1900 doğumlu **17** yaşında. Yani tertibin tamamı 17-18 yaş aralığında. Eğer 1916 tarihi doğruysa 16-17 olur. Bu yüzden "15" hiçbir hesapta çıkmıyor **[K5, K6, K7: okudum]**.
+
+**2.4. Çağrı tebliğinin numarası ve tarihi**
+**Doğrulanamadı.** 1315 tertibini celbeden Harbiye Nezareti tebliğinin/celp duyurusunun tarih ve sayısını hiçbir açtığım kaynakta bulamadım. Elimde olan belge numarası, kanunun kendisine ait: **Takvim-i Vekayi, no. 1815** **[K1: okudum]**. Bu ayrımı özellikle koruyorum, çünkü "kanun" ile "celp tebliği" aynı belge değil.
+
+---
+
+## 3. 1315'liler Çanakkale'ye gitti mi?
+
+**Sonuç: Kronoloji buna izin vermiyor. Belge de yok.**
+
+**3.1. Kronolojik engel**
+Çanakkale Cephesi **9 Ocak 1916**'da sona erdi **[K5: okudum, s. 126]**. 1315 tertibi ise bundan sonra, 1916 sonu veya 1917'de silah altına alındı **[K5, K6: okudum]**. Yani 1315'liler askere alındığında Çanakkale'de savaş bitmişti. Bu, tek başına iddiayı çürütmeye yeter.
+
+**3.2. Resmî şehit kayıtları ne diyor?**
+MSB Şehit Bilgi Kapısı'ndan Tokat ilinin tam dökümünü indirdim (1.181 kayıt) ve analiz ettim **[K9: okudum, veriyi indirip hesapladım]**:
+
+- **Çanakkale Cephesi kaydı: 41.**
+- Bu 41 kişinin doğum yılları **1874 ile 1893 arasında** (39 kayıtta yıl belli, 2'sinde boş).
+- **1899 veya 1900 doğumlu tek bir Çanakkale şehidi yok.** Yani 1315 tertibinden tek kayıt yok.
+- 1899 doğumlu 70 kaydın **5'i Şark (Kafkas) cephesinde**, 54'ü Batı Cephesi'nde (Kurtuluş Savaşı).
+- 1900 doğumlu 37 kaydın **1'i Şark cephesinde**, 26'sı Batı Cephesi'nde.
+
+1916-1918'de şehit olan 1315'lilerin kayıtlardaki yeri: **Bakü civarı, Bakü'nün garp sırtları, Şuşa Kalesi, Kırmızıtepe, 2. Kolordu Kafkas 23. Seyyar Hastanesi** **[K9: okudum]**.
+
+Yani belge dili net: bu tertip **Kafkas/Şark cephesinde** ve sonrasında **Kurtuluş Savaşı'nda** savaştı, Çanakkale'de değil.
+
+**3.3. Hangi birlikler?**
+Torbalı künye defterlerinde 1315/1899 doğumluların birlikleri şöyle geçiyor: 5. Depo Alayı (İzmir), 17. Kolordu 66. Alay, 47. Fırka 12. Alay, 42. Fırka 12. Alay, 57. Fırka 39. Alay, 161. Alay, İzmir Muhabere Taburu, İhtiyat Küçük Zabit Alayı **[K6: okudum, s. 337-338]**. Bunların hiçbiri Çanakkale'deki 5. Ordu birlikleri değil.
+
+**3.4. Karşı iddia ve zayıflığı**
+2026 tarihli hakemli bir dergi makalesi hâlâ şunu yazıyor: *"Hey Onbeşli ... Çanakkale Savaşı dönemi; 15 yaşındaki gençlerin askere alınması"* **[K11: okudum, s. 472]**. Ama makale bunun için tek bir arşiv belgesi göstermiyor. Bu, efsanenin akademik metinlere de sızdığının kanıtı, iddianın kanıtı değil.
+
+**3.5. Kimler Çanakkale'ye gitmiş olabilir?**
+Güçtekin'in verilerine göre 1312 (1896) doğumlular Ekim 1915'te, 1313 (1897) doğumlular Kasım 1915'te celp edildi ve Çanakkale'ye sevk edildi, ancak cephe Ocak 1916'da bittiği için büyük kısmı başka cephelere gitti **[K5: okudum, s. 126]**. Yani "çocuk yaşta Çanakkale" anlatısının belgeye en yakın tanıkları 1312-1313'lüler, 1315'liler değil.
+
+---
+
+## 4. 18 yaşından küçük asker alındı mı?
+
+**4.1. Zorunlu askerlikte hayır, gönüllüde evet**
+
+Arslan'ın belgelere dayanan tespitleri **[K1: okudum, s. 232-234]**:
+
+- **Zorunlu** askerlik için yaş sınırı 18. 8 Ağustos 1915 tarihli değişiklikle "yoklamalara gelecek kişilerin 18 yaşından küçük olmaması" karara bağlandı.
+- **Gönüllüler** için kapı açıktı: *"Askerlik çağına gelmemiş gönüllüler ise bulundukları bölgede askerlik şubelerine başvurarak bedenen ve ahlâken yeterli görüldükleri takdirde ihtiyaca göre ya birliklere gönderildi ya da depo taburlarında tutuldu."*
+- Yurt dışından gelen gönüllülerde önce 20 yaş altı kabul edilmedi, sonra Harbiye Nezareti gönüllü yaş sınırını **18** olarak belirledi.
+- 1915'te 3. ve 5. Orduların asker ihtiyacı yüzünden *"askerlik çağına girmeyen gençlerin silahaltına alınması için genelgeler hazırlandı"*.
+
+Güçtekin'in kitabını tanıtan yazıda ise kanunun sonradan değiştiği ve **17 yaşını tamamlayanların padişah iradesiyle savaş halinde silah altına alınabildiği** belirtiliyor **[K5: okudum, s. 125]**.
+
+**4.2. Nüfus kayıtlarının yaş bakımından güvenilmezliği**
+1830'lar nüfus defterleri üzerine hakemli bir çalışma, kayıtların yaş konusunda ne kadar esnek olduğunu belgeliyor: *"1826 tarihli kanunname uyarınca asker olabilmek için tespit edilmiş en küçük yaş 15'tir. Bununla beraber dikkat çeken husus nüfus defterlerinde bu yaşın daha aşağıya çekilmesi ve yaşları 15'ten küçük olanların da matluba uygun olarak işaretlenmesidir."* **[K12: okudum]**
+
+Bu, 1830'lar için belgelenmiş bir pratik. **Birinci Dünya Savaşı'nda "yaşını büyütenler" veya "15 yaşında yazılanlar" için spesifik arşiv belgesi bulamadım**, o kısmı doğrulanamadı hanesine yazdım.
+
+**4.3. Özet**
+Kanun 18 diyor, gönüllü kapısı açık, 17'ye padişah iradesiyle inilebiliyor. Yani "15 yaşında askere alındılar" cümlesi **hukuken mümkün değil**, "18 altı gönüllü vardı" cümlesi ise **belgeli**.
+
+---
+
+## 5. Tokat bağlantısı
+
+**5.1. Tokat'tan giden 1315'liler hakkında belge var mı?**
+Doğrudan "Tokat'ın 1315'lileri" üzerine yapılmış bir monografi bulamadım. Ama iki dolaylı belge kümesi var:
+
+- **MSB Şehit Bilgi Kapısı Tokat dökümü** (yukarıda): 1.181 kayıt, 41 Çanakkale şehidi, hiçbiri 1899/1900 doğumlu değil **[K9: okudum]**.
+- **Tokat Şer'iyye Sicilleri** üzerinden şehit tespiti yapan bir kitap bölümü var: Murat Hanilçe, *"Tokatlı Şehitlerin Tespitinde Bir Kaynak Olarak Tokat Şer'iyye Sicilleri"*, *Tarihi Süreçte Şehit Kavramı ve Tokatlı Şehitler* (Berikan Yayınları) içinde. **Künyeyi gördüm, metni açamadım (ResearchGate 403)**. Aktarım olarak bile kullanmıyorum, sadece varlığını bildiriyorum.
+
+**5.2. "Tokat'tan giden 20 gençten 1'i döndü" iddiası**
+**Kaynak bulunamadı.** Bu cümleyi ne akademik bir yayında, ne resmî bir raporda, ne de bir derleme kaydında bulabildim. Arama sonuçlarında yalnızca sosyal medya ve haber tekrarları çıktı, hiçbiri kaynak göstermiyor. **Doğrulanamadı.**
+
+Elimdeki resmî veri bu iddiayı desteklemiyor: Tokat'ın 1899 doğumlu 70 şehit kaydının 54'ü **Kurtuluş Savaşı'nda**, yani bu insanlar I. Dünya Savaşı'ndan sağ çıkıp 1919-1922'de savaşmış **[K9: okudum]**. "Yirmide on dokuzu öldü" tablosuyla bağdaşmıyor.
+
+---
+
+## 6. Türkünün kaynağı: TRT 1616, İboş Ali, Sarısözen
+
+**6.1. TRT repertuvar kaydı**
+
+| Alan | Değer |
+|---|---|
+| Repertuar no | **1616** |
+| Yöre | Tokat |
+| Kaynak kişi | **Hamdi Tüfekçi** |
+| Derleyen | **Nida Tüfekçi** |
+| Notaya alan | Nida Tüfekçi |
+| Makam / usul | Hüseyni / 4/4 |
+| Tür | Kırık hava |
+
+**[K10: okudum, repertukul.com]** ve **[K3: okudum, s. 90: "TRT kayıtlarında 1616 sıra numarası ile kaydedilen, Nida Tüfekçi derlemesi"]**.
+
+**6.2. "1977" bilgisi**
+Repertukul kaydında yıl yok. 1977 tarihi, malumatfuruş'un ve popüler kaynakların verdiği bilgi **[K12: okudum, ancak kaynak orada da ikincil]**. **Resmî TRT Nota Arşivi giriş istediği için 1616 numaralı kaydın tarihini birincil kaynaktan doğrulayamadım.** "TRT inceleme tarihi 24 Mayıs 1977" bilgisi yalnızca sosyal medya gönderilerinde dolaşıyor, **doğrulanamadı**.
+
+**6.3. Nida Tüfekçi derlemesinin niteliği**
+Kurt'un tespiti önemli: Bu derlemenin **ne ses kaydı ne derleme fişi var**, nota üzerinde tarih yok, üzerinde "ağıt" ibaresi de yok, icra "son derece kıvrak ve oyun havası niteliğinde" **[K2: okudum, s. 44, Kurt 2018: 342'den aktarım]**.
+
+**6.4. "İboş Ali" iddiası**
+Bu iddianın kaynağı **Halil Atılgan, Çukurova Türküleri, Burcu Ofset, 1. baskı, Ankara 1998, s. 282-283**. İddia şöyle: türküyü Adanalı halk ozanı İboş Ali Ağa yazmış, kendisi 1315 doğumluymuş, askerliğini Tokat'ta yapmış, Hediye adlı kıza âşık olmuş; türküyü Muzaffer Sarısözen 1952'de Ankara'da "Adanalılar gecesi"nde notasıyla okutmuş **[K12: okudum, ancak bu bir AKTARIM, Atılgan'ın kitabını açmadım]**.
+
+**Bu iddiada iki ciddi iç çelişki var:**
+1. Malumatfuruş'un aktardığı mezar taşı bilgisi: *"doğumu 1889, ölümü 1959"* **[K12: aktarım]**. 1889 doğumlu biri 1315 (1899) doğumlu olamaz. Ya taş tarihi yanlış okunmuş, ya "1315 doğumlu" iddiası sonradan eklenmiş.
+2. Türkünün bilinen en eski kaydı **1927** taş plağı **[K3: okudum]**. "1952'de Sarısözen okuttu" anlatısı, türkünün 25 yıl önce plağa okunduğu gerçeğiyle yan yana durunca, en iyi ihtimalle "yaygınlaşma" anlatısı olabilir, "kaynak" anlatısı olamaz.
+
+Ayrıca Tokat yöresi kaydı ile Adana iddiası **iki ayrı köken iddiası** olarak duruyor. Karar vermiyorum, ikisini de kaynağıyla yazdım.
+
+**6.5. Muzaffer Sarısözen: 1943, 1952 değil**
+Türkünün Sarısözen bağlantısı **1943**'te: *"1943 yılında Muzaffer Sarısözen başkanlığındaki Ankara Devlet Konservatuvarı derleme ekibi tarafından o zamanki Tokat Belediye Başkanı Mustafa Yolcu ve yerel müzisyen Emin Diker'den derlenmiştir"* **[K3: okudum, s. 79]** ve **[K2: okudum, s. 43-44]**. Bu derleme konservatuvar arşivinde kalmış, yayımlanmamış.
+
+Yani "Sarısözen 1952" bilgisi belgeli değil, **aktarım**.
+
+**6.6. Türkü Çanakkale için mi yakıldı?**
+**Hayır, en azından belge bunu desteklemiyor.** Kurt'un ulaştığı en eski kayıt olan **1927 Feryadi Hafız Hakkı** plağında sözler bir aşk/kaçamak türküsü: *"Damdan attım kendimi / Bulamadım rengimi / Hovardalık pek kolay / Öğrenmeli fendini"* ve nakaratta **"Bağdat yolları taşlı"**, "Tokat yolları" değil **[K3: okudum, s. 79-82]** ve **[K4: kısmen okudum]**.
+
+Kurt'un argümanı: 1927 kaydı Çanakkale'den sadece 12 yıl sonra yapıldı; gerçek bir ağıt olsaydı bu kadar değişmezdi; ayrıca türkü Anadolu'da bağ/oturak kültürünün yaygın olduğu Kayseri, Konya, Kastamonu, Nevşehir varyantlarıyla aynı ezgi omurgasını taşıyor **[K3: okudum]**.
+
+Buna karşılık 1968 tarihli yerel dergideki öykü, türküyü 1315'lilerin celbiyle ilişkilendiriyor (bkz. §7). Yani "Çanakkale ağıdı" anlatısı **1960'larda yazılı hale gelmiş bir yorum**, 1915 kaynaklı bir belge değil.
+
+---
+
+## 7. "Tokatlı Halil ile Hediye" hikâyesinin en eski yazılı kaynağı
+
+**7.1. En eski tarihli metin: 1968, İlk Çaba dergisi**
+Necdet Kurt'un tespiti, Uzunöz'ün doğrudan alıntısıyla: *"Tokat'ta yerel olarak yayımlanan 1968 yılına ait İlk Çaba isimli derginin on dördüncü sayfasında 'Hey Onbeşli' türküsüne ait bir nota ve kısa hikâye yer almaktadır... Dergideki öyküde Osmanlı İmparatorluğunun 5-6 cephede savaştığı ve çok şehit verildiği, bundan dolayı da 1315 doğumluların askere alındığını ve Tokat'ta yaşayan Hediye adlı bir kızın 1315 doğumlu olan nişanlısının da askere alındığını... yazıyordu. Bugüne kadar Hey Onbeşli türküsü ile ilgili bulabildiğimiz en eski tarihli nota ve öykü buydu. Ancak ağıt olduğuna dair bir ibare yoktu."* **[K2: okudum, s. 44-45; Kurt 2018: 345'ten aktarım]**
+
+**7.2. Daha da erken bir iz: 1961 Topçam**
+Uzunöz, "Hey Onbeşli" üzerine yapılan yayınlarda tek istisnanın Ufuk Günesen'in yayınları olduğunu, bunların **"Topçam 1961 - İlk Çaba 1968"** olduğunu ve bu iki yayın dışındaki herkesin türküye "ağıt" dediğini yazıyor **[K2: okudum, s. 45]**. Yani 1961'de bir yerel yayında türküye dair bir metin olabilir. **Bu yayını açamadım, aktarım.**
+
+**7.3. "Halil" ismi belgeli değil**
+1968 öyküsünde nişanlının adı **geçmiyor**, sadece "1315 doğumlu nişanlısı" deniyor. "Tokatlı Halil" adı, bugün dolaşan anlatılarda (ödev siteleri, sosyal medya, blog) geçiyor **[K12: okudum, malumatfuruş da bu varyantları "rivayet" olarak aktarıyor]**. Aynı havuzda **"Tahtobalı Hüseyin"** varyantı da var **[K12: okudum]**.
+
+**Sonuç:** Hikâyenin belgelenmiş en eski yazılı hali **1968 İlk Çaba** (muhtemelen 1961 Topçam) ve bu metin **bir belge değil, bir dergi öyküsü**. "Tokatlı Halil" adı sonradan eklenmiş bir ayrıntı. Yani bu hikâye **sonradan yazılmış anlatı**, birincil tanıklık değil.
+
+---
+
+## 8. Akademik çalışmalar
+
+**8.1. Doğrudan "Hey Onbeşli" üzerine**
+
+1. **Necdet Kurt**, "Hey Onbeşli Ağlatmalı mı, Oynatmalı mı?", *Uluslararası Etnomüzikoloji Sempozyumu Bildiri Kitabı: Müzik ve Politika*, 22-24 Mart 2018, Bursa, ss. 327-347. **Ana bulgu:** türkü ağıt değil, oturak havası; 1927 plağı ve 1943 derlemesi bunu gösteriyor; "Bağdat yolları" vurgusu Osmanlı arşivindeki Bağdat Caddesi belgesiyle açıklanıyor. **[K4: kısmen okudum]**
+
+2. **Necdet Kurt**, "Anadolu Coğrafyası Dışındaki Hey Onbeşli Çeşitlemeleri", *Etnomüzikoloji Dergisi* 3(1), 2020, 77-96. **Ana bulgu:** Kerkük, Kırım, Romanya varyantları; 1927 plağı ana metin kabul ediliyor; TRT 1616 Nida Tüfekçi derlemesi. **[K3: okudum]**
+
+3. **Emine Uzunöz**, "Bağlam ve İşlevlerine Göre Tokat Türküleri", *Culture and Civilization* 1(3), 2022, 29-49. **Ana bulgu:** 101 Tokat türküsü bağlam/işlev tasnifi; Hey Onbeşli'nin "ağıt mı oturak mı" tartışmasının literatür özeti; 1968 İlk Çaba dergisi tespiti. **[K2: okudum]**
+
+4. **Mahmut Hasgül**, "Hey Onbeşli Onbeşli Türküsü ve Bu Türküyü İlk Kez Plağa Alan Feryadi Hafız Hakkı", *Tokat Tarihi ve Kültürü Sempozyumu* (25-26 Eylül 2014), Cilt II, GOP Üniversitesi, ss. 105-111. **Ana bulgu:** Feryadi Hafız Hakkı'nın 1927-28 plağı; yetim kızlara "Hediye", erkeklere "Yadigâr" adı verilmesi geleneği. **[Aktarım: Uzunöz 2022 üzerinden, s. 42]**
+
+5. **Tibet Sarıca ve Selin Özdemir**, "Tokat Yöresindeki Hikâyeli Türkülerin İncelenmesi ve Müzik Eğitiminde Kullanılabilirliği", *Motif Akademi Halkbilimi Dergisi* 19(53), 2026, 456-478, DOI: 10.12981/mahder.1613741. **Ana bulgu:** popüler anlatıyı ("15 yaşındaki gençler", "1915 Seferberlik") sorgulamadan tekrarlıyor, arşiv belgesi yok. **[K11: okudum]**
+
+**8.2. Askerlik, celp ve yaş üzerine**
+
+6. **Mehmet Arslan**, "Birinci Dünya Harbinde Çanakkale Cephesine Asker Alım İşlemleri ve Askerlerin Cepheye İntikalleri", *Çanakkale Araştırmaları Türk Yıllığı* 13(18), 2015, 219-248. **Ana bulgu:** Mükellefiyet-i Askeriye Kanun-ı Muvakkati, 18 yaş kuralı, 1915 değişiklikleri, gönüllü alımları, Takvim-i Vekayi 1815. **[K1: okudum]**
+
+7. **Nuri Güçtekin**, *Eğitimli Neslin I. Dünya Savaşı'yla İmtihanı*, İskenderiye Kitap, İstanbul 2015 (ISBN 978-605-9900-11-9); tanıtım: **Feza Günergun**, *Osmanlı Bilimi Araştırmaları* XIX, "Savaş ve Bilim" Özel Sayısı, 2018, 124-127. **Ana bulgu:** 1315 (1899) doğumlular 18 yaşında **Haziran 1917**'de celp edildi; Çanakkale 9 Ocak 1916'da bittiği için sonraki celpler diğer cephelere gitti. **[K5: okudum]**
+
+8. **Mehmet Başaran ve Necat Çetin**, "Rumi 1304-1315 (M. 1888-1899) Torbalı Doğumlu Askerlerle İlgili Analitik İnceleme", *Çağdaş Türkiye Tarihi Araştırmaları Dergisi* 18, 2018, 315-340. **Ana bulgu:** MSB arşivindeki 391 künye kaydı; yaş aralığı 18-33, ağırlık 18; 1315'lilerin celbi 1333-1334. **[K6: okudum]**
+
+9. **Mustafa Mesut Özekmekçi**, "1830'ların Nüfus Defterlerinden Hareketle Osmanlı'da Askere Alınacakların Tespiti", *Belgi Dergisi* 22 (Yaz 2021/II), DOI: 10.33431/belgi.886297. **Ana bulgu:** nüfus defterlerinde yaş kaydı standart değil, 15 yaş altı da "askerliğe uygun" işaretlenebiliyor. **[K12: okudum]**
+
+**8.3. Aradığım ama bulamadığım çalışmalar**
+TTK Belleten, ATASE yayınları ve Çanakkale Savaşları Enstitüsü yayınlarında **doğrudan "Onbeşliler" veya "1315 doğumlular" başlıklı** bir makale bulamadım. YÖK Tez'de "Hey Onbeşli" üzerine ayrı bir tez de çıkmadı; yalnızca Tokat türküleri tezleri içinde alt başlık olarak geçiyor (Uzunöz 2019 tezi gibi) **[K2: okudum, tezin künyesi orada]**.
+
+---
+
+## 9. Kaynakça (tam künye ve bağlantı)
+
+- **[K1]** Arslan, Mehmet (2015). "Birinci Dünya Harbinde Çanakkale Cephesine Asker Alım İşlemleri ve Askerlerin Cepheye İntikalleri". *Çanakkale Araştırmaları Türk Yıllığı*, 13(18), 219-248. https://dergipark.org.tr/tr/download/article-file/45154 (okudum)
+- **[K2]** Uzunöz, Emine (2022). "Bağlam ve İşlevlerine Göre Tokat Türküleri". *Culture and Civilization*, 1(3), 29-49. https://dergipark.org.tr/tr/pub/culture/article/1195798 · PDF: https://dergipark.org.tr/tr/download/article-file/2735909 (okudum)
+- **[K3]** Kurt, Necdet (2020). "Anadolu Coğrafyası Dışındaki Hey Onbeşli Çeşitlemeleri". *Etnomüzikoloji Dergisi*, 3(1), 77-96. https://dergipark.org.tr/tr/pub/etnomuzikoloji/article/771374 · PDF: https://dergipark.org.tr/tr/download/article-file/1208087 (okudum)
+- **[K4]** Kurt, Necdet (2018). "Hey Onbeşli Ağlatmalı mı, Oynatmalı mı?". *Uluslararası Etnomüzikoloji Sempozyumu Bildiri Kitabı: Müzik ve Politika*, 22-24 Mart 2018, Bursa, ss. 327-347. Yeniden yayım: http://www.geliboluyuanlamak.com/2051_hey-onbesli-aglatmali-mi-oynatmali-mi-necdet-kurt.html (kısmen okudum; bildiri kitabının kendisini açamadım)
+- **[K5]** Günergun, Feza (2018). "Birinci Dünya Savaşı'na Katılan Türk Öğrenci ve Öğretmenler" [Nuri Güçtekin, *Eğitimli Neslin I. Dünya Savaşı'yla İmtihanı*, İstanbul 2015 kitabının tanıtımı]. *Osmanlı Bilimi Araştırmaları*, XIX, "Savaş ve Bilim" Özel Sayısı, 124-127. https://dergipark.org.tr/tr/download/article-file/589787 (okudum)
+- **[K6]** Başaran, Mehmet ve Çetin, Necat (2018). "Rumi 1304-1315 (M. 1888-1899) Torbalı Doğumlu Askerlerle İlgili Analitik İnceleme". *Çağdaş Türkiye Tarihi Araştırmaları Dergisi*, 18, 315-340. https://dergipark.org.tr/tr/pub/cttad/article/503304 · PDF: https://dergipark.org.tr/tr/download/article-file/608256 (okudum)
+- **[K7]** T.C. Diyanet İşleri Başkanlığı, Vakit Hesaplama. "Rumi Takvim ve Tarih Dönüşümleri" ve 1315-1320 dönüşüm tablosu. https://vakithesaplama.diyanet.gov.tr/rumiden_miladiye.php · https://vakithesaplama.diyanet.gov.tr/icerik.php?icerik=95 (okudum)
+- **[K8]** TDK Güncel Türkçe Sözlük, "onbeşli" maddesi. https://sozluk.gov.tr/gts?ara=onbe%C5%9Fli (okudum)
+- **[K9]** T.C. Millî Savunma Bakanlığı, Şehit Bilgi Kapısı, Tokat ili dökümü (05.12.2026 tarihli Excel çıktısı, 1.181 kayıt). https://www.msb.gov.tr/SehitBilgiKapisi (okudum, indirdim ve hesapladım)
+- **[K10]** Repertükül (Türküpedia), "Hey Onbeşli Onbeşli", Repertuar No 1616. https://www.repertukul.com/HEY-ONBESLI-ONBESLI-1616 (okudum; resmî TRT kaydı değil, uzman veritabanı)
+- **[K11]** Sarıca, Tibet ve Özdemir, Selin (2026). "Tokat Yöresindeki Hikâyeli Türkülerin İncelenmesi ve Müzik Eğitiminde Kullanılabilirliği". *Motif Akademi Halkbilimi Dergisi*, 19(53), 456-478. DOI: 10.12981/mahder.1613741 · https://dergipark.org.tr/tr/download/article-file/4494590 (okudum)
+- **[K12]** Özekmekçi, Mustafa Mesut (2021). "1830'ların Nüfus Defterlerinden Hareketle Osmanlı'da Askere Alınacakların Tespiti". *Belgi Dergisi*, 22, DOI: 10.33431/belgi.886297. https://dergipark.org.tr/tr/download/article-file/1600054 (okudum)
+- **[K13]** Çelebi, Ercan. "Millî Mücadele Döneminde Kastamonu". TÜBA yayını, DOI: 10.53478/TUBA.978-625-8352-69-6.ch01. https://www.tuba.gov.tr/files/yayinlar/tarih-serisi/TUBA-978-625-8352-69-6_ch01.pdf (okudum)
+- **[K14]** Malumatfuruş (18 Mart 2020). "Hey Onbeşli Türküsünün Çanakkale Savaşı'na Katılan 15 Yaşındaki Askerleri Anlattığı İddiası". https://www.malumatfurus.org/hey-onbesli-turkusunun-canakkale-savasina-katilan-15-yasindaki-askerleri-anlattigi-iddiasi/ (okudum; doğrulama sitesi, ikincil)
+
+**Erişemediklerim:** belgeseltarih.com, "Polemik-11: Hey Onbeşli dediklerimiz, askerlik çağında mıydı?" (Tayfun Çavuşoğlu), Cloudflare 403; İSAM'daki Çanakkale asker alımı makalesi, Cloudflare doğrulaması; TRT Nota Arşivi, üyelik istiyor; Halil Atılgan'ın *Çukurova Türküleri* kitabı, basılı eser.
+
+---
+
+## 10. Belgeyle doğrulanan
+
+1. "Onbeşli", 15 yaş değil, **Rumi 1315 doğumlu** kimse anlamına gelir. TDK ve Diyanet tablosu bunu doğruluyor. **[K7, K8]**
+2. **Rumi 1315 = 13 Mart 1899 – 13 Mart 1900.** **[K7]**
+3. **Hicri 1315 = 2 Haziran 1897 – 21 Mayıs 1898** (Hicri çevriminde ±1-2 gün). **[K7 ile çapraz doğrulandı]**
+4. Zorunlu askerlik yaşı **18**; 19-20 yaşlılar ancak savaşta; 8 Ağustos 1915'te yoklamada 18 yaş altı yasağı. Kanun: **Takvim-i Vekayi no. 1815**. **[K1]**
+5. **Gönüllü** olarak askerlik çağına gelmemişlerin alındığı belgeli; yurt dışı gönüllülerde sınır 18. **[K1]**
+6. 1315 (1899) doğumlular **Haziran 1917'de, 18 yaşında** celp edildi. **[K5]** Künye defterlerinde celp yılı **1333/1334**. **[K6]**
+7. **Çanakkale Cephesi 9 Ocak 1916'da sona erdi.** **[K5]**
+8. Tokat'ın resmî şehit dökümünde **41 Çanakkale şehidi var, doğum yılları 1874-1893, 1899/1900 doğumlu hiç yok.** **[K9]**
+9. 1899 doğumlu Tokatlı şehitlerin **5'i Şark (Kafkas) cephesinde**, 54'ü **Kurtuluş Savaşı Batı Cephesi'nde**. **[K9]**
+10. TRT repertuvar no **1616**, kaynak kişi **Hamdi Tüfekçi**, derleyen **Nida Tüfekçi**. **[K3, K10]**
+11. Türkünün **1927** taş plak kaydı (Feryadi Hafız Hakkı) ve **1943** Ankara Devlet Konservatuvarı derlemesi (Mustafa Yolcu, Emin Diker) mevcut. **[K3, K2]**
+12. 1927 kaydında sözler **"Bağdat yolları taşlı"** ve bir aşk/kaçamak anlatısı; ağıt ibaresi yok. **[K3]**
+
+---
+
+## 11. Efsane / sözlü anlatı
+
+1. **"Onbeşliler 15 yaşındaydı."** Hiçbir belgede 15 yaş yok; tertip adı yaş sanılmış. **[K5, K6, K8]**
+2. **"1315'liler Çanakkale'ye gitti."** Kronoloji izin vermiyor; resmî kayıtlarda tek örnek yok. **[K5, K9]**
+3. **"Tokat'tan giden 20 gençten 1'i döndü."** Hiçbir kaynakta bulunamadı. Sözlü anlatı.
+4. **"Tokatlı Halil ile Hediye."** 1968 dergi öyküsünde nişanlının adı yok; "Halil" sonradan eklenmiş. **[K2]**
+5. **"Türküyü İboş Ali Ağa yazdı, 1315 doğumluydu."** Tek kaynak Atılgan 1998; mezar taşındaki 1889 doğumuyla çelişiyor. **[K14: aktarım]**
+6. **"Sarısözen türküyü 1952'de okuttu."** Sarısözen bağlantısı belgeli tarih **1943**; 1952 anlatısı Atılgan'a dayanıyor. **[K3, K14: aktarım]**
+7. **"Türkü Çanakkale için yakılmış bir ağıttır."** En eski kayıt bir aşk türküsü; ağıt yorumu 1960'lardan sonra yazılı hale gelmiş. **[K3, K2]**
+
+---
+
+## 12. Doğrulanamadı
+
+1. **1315 tertibini celbeden tebliğin/celp duyurusunun tarihi ve sayısı.** Bulamadım.
+2. **1315'lilerin celp tarihi kesin günü.** İki okuduğum kaynak 1917 diyor, iki okuyamadığım kaynak 1916 diyor. Çelişki çözülmedi.
+3. **TRT 1616 kaydının resmî tarihi (1977 iddiası).** Resmî arşiv üyelik istiyor.
+4. **"İboş Ali Ağa"nın kimliği ve 1315 doğumlu olduğu.** Kitabı açamadım, mezar taşı bilgisi çelişkili.
+5. **Birinci Dünya Savaşı'nda 15 yaşında askere alınmış somut bir kişi ve belgesi.** Hukuken yasak, gönüllü kapısı açık, ama isimli vaka belgesi bulamadım.
+6. **"Yaşını büyütme" pratiğinin I. Dünya Savaşı'ndaki belgeli örnekleri.** Yalnızca 1830'lar için belge var. **[K12]**
+7. **Tokat'a özgü "1315'liler" monografisi.** Böyle bir çalışma bulamadım.
+8. **Tokat Şer'iyye Sicilleri'nden şehit tespiti bölümünün içeriği.** Metni açamadım.
+9. **TTK Belleten, ATASE ve Çanakkale Savaşları Enstitüsü yayınlarında "Onbeşliler" başlıklı makale.** Bulamadım.
+
+---
+
+**Solas (Base44 Superagent) araştırma raporu · model: Automatic**
+
+Kısa not: Bu konuda internette dolaşan anlatının neredeyse tamamı tek bir zincirden geliyor, 1977 TRT kaydı ve 1968 yerel dergi öyküsü. Belgeye inildiğinde tablo tersine dönüyor: tertip 1917'de celp edilmiş, Çanakkale 1916'da bitmiş, Tokat kayıtlarında 1315'li tek Çanakkale şehidi yok. Shors senaryosunun omurgası bu üç cümle olabilir.

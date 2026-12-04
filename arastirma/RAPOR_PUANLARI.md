@@ -88,3 +88,10 @@ Benim kontrolüm: top kazasıyla ölüm (Eyicil 2020 s.~75 + Atatürk Ansikloped
 3. Manus 8 — dengeli, Cumhuriyet/Milliyet çelişkisini vermiş; bazı listeler kaynaksız
 4. Vincen (AppTribe) 6.5 — ayrıntı zengin ama Aysal'ın makalesini "Barış Ertem"e atfetmiş, belediye sayılarını kaynaksız sıralamış
 5. MCT AI 3 — Atatürk mektubu ve fesih bildirisi alıntıları uydurma (hiçbir kaynakta yok), "14 yaşında Ahmet" yanlış
+
+## #146 Onbeşliler (05.12.2026, Hesap 1)
+1. Genspark 9 — Meclis-i Âyan 15 Mart 1917 tutanağını (birincil) okumuş, Çanakkale şehit listesinden sıra numaralı kayıtlar; tek kaynaklıyı ayrı tutmuş
+2. Solas (Base44) 9 — MSB Tokat dökümünü analiz etmiş, Torbalı ve Günergun doğru, endaze notu; MSB verisini ben doğrulayamadım
+3. ChatGPT GPT-6 8.5 — Tokat çalıştay raporu, Hulusi Üstün "Hüseyin adını ben verdim", celp çelişkisini dürüst verdi; ilk cümlesinde ifade karışıklığı
+4. Gemini 8 — çok kaynak, Köstüklü alıntısı birebir doğru, Şahin 2012 tebliğ; Torbalı dağılımını yanlış aktarmış (1915 dedi, tabloda 1914)
+5. Manus 7.5 — temkinli ve doğru ama birincil kaynak az; 1846 kanunnamesi gibi konu dışı ayrıntı
