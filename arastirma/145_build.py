@@ -30,21 +30,21 @@ def kk(ad,cx,cy=0.5,tam=False):
     return [round(x0/w,3),round(y0/h,3),round((x0+cw)/w,3),round((y0+ch)/h,3)]
 CM="Wikimedia Commons"; NEK="Cumhuriyet gazetesi arşivi (İstanbul Üniversitesi NEK)"
 S=[ # bas, dosya, cx, tam(kaydır), gorunen, baslik, kaynak, odak_y, hiz
-(0.0,"ataturk_makbule.jpg",.5,True,"Mustafa Kemal ve kız kardeşi Makbule Hanım bir kalabalığın önünde yan yana","Mustafa Kemal ve kız kardeşi Makbule Hanım · kamu malı",CM,0.25,1.0),
-(7.95,"kurucular.jpg",.5,True,"Serbest Cumhuriyet Fırkası'nın kurucuları bir masanın başında oturuyor","Serbest Cumhuriyet Fırkası kurucuları, 1930 · kamu malı",CM,0.35,1.0),
+(0.0,"ataturk_makbule.jpg",.22,False,"Mustafa Kemal bir kalabalığın önünde, takım elbiseli","Mustafa Kemal ve kız kardeşi Makbule Hanım · kamu malı",CM,0.25,1.0),
+(7.95,"kurucular.jpg",.45,False,"Serbest Cumhuriyet Fırkası'nın kurucuları bir masanın başında oturuyor","Serbest Cumhuriyet Fırkası kurucuları, 1930 · kamu malı",CM,0.35,1.0),
 (14.5,"fethi_portre.jpg",.5,False,"Ali Fethi Bey'in kalpaklı portresi","Ali Fethi (Okyar) Bey · kamu malı",CM,0.2,1.0),
-(20.85,"cum_5eylul_rihtim.jpg",.5,True,"Fethi Bey'in İzmir'de karaya çıktığı rıhtım, bayraklı vapur","Cumhuriyet gazetesi, 5 Eylül 1930: Fethi Bey'in çıktığı İzmir rıhtımı · kamu malı",NEK,0.45,0.5),
+(20.85,"cum_5eylul_rihtim.jpg",.5,False,"Cumhuriyet gazetesi: İzmir rıhtımında tezahürat haberi ve Fethi Bey'in çıktığı rıhtımın fotoğrafı","Cumhuriyet gazetesi, 5 Eylül 1930: Fethi Bey'in çıktığı İzmir rıhtımı · kamu malı",NEK,0.45,0.5),
 (26.95,"cum_7eylul_anadolu.jpg",.5,False,"Cumhuriyet gazetesinde İzmir hadiseleri haberi ve taşlanan Anadolu gazetesi binası","Cumhuriyet gazetesi, 7 Eylül 1930 · kamu malı",NEK,0.3,0.5),
 (33.2,"cum_6eylul_manset.jpg",.5,False,"Cumhuriyet gazetesi manşeti: İzmirde kanlı nümayişler, iki kişi öldü on beş yaralı var","Cumhuriyet gazetesi, 6 Eylül 1930 · kamu malı",NEK,0.05,0.5),
 (37.75,"cum_6eylul_numayis.jpg",.5,False,"Aynı sayfada kanlı hadiselerin ayrıntısı ve İzmir Alsancak iskelesinde kalabalık","Cumhuriyet gazetesi, 6 Eylül 1930 · kamu malı",NEK,0.1,0.5),
-(45.35,"samsun_ocak.jpg",.5,True,"Serbest Cumhuriyet Fırkası Samsun ocağının bayraklı binası ve önündeki kalabalık","Serbest Cumhuriyet Fırkası Samsun vilayet ocağı, 1930 · kamu malı",CM,0.4,1.0),
-(50.4,"nuri_gazi.jpg",.5,True,"Gazi Mustafa Kemal ve Nuri Bey melon şapkalı, yan yana","Gazi Mustafa Kemal ve Nuri (Conker) Bey, 1931 · kamu malı",CM,0.25,1.0),
+(45.35,"samsun_ocak.jpg",.65,False,"Serbest Cumhuriyet Fırkası Samsun ocağının bayraklı binası ve önündeki kalabalık","Serbest Cumhuriyet Fırkası Samsun vilayet ocağı, 1930 · kamu malı",CM,0.4,1.0),
+(50.4,"nuri_gazi.jpg",.66,False,"Gazi Mustafa Kemal melon şapkalı, paltolu","Gazi Mustafa Kemal ve Nuri (Conker) Bey, 1931 · kamu malı",CM,0.25,1.0),
 (55.05,"fethi_ataturk.jpg",.48,False,"Mustafa Kemal smokinle bir davette oturuyor","Mustafa Kemal bir davette · kamu malı",CM,0.3,1.0),
-(60.85,"cum_6ekim_secim.jpg",.5,True,"1930 belediye seçiminde sandık başında oy veren bir kadın ve kalabalık","Cumhuriyet gazetesi, 6 Ekim 1930: Galata'da sandık başı · kamu malı",NEK,0.4,0.5),
+(60.85,"cum_6ekim_secim.jpg",.5,False,"Cumhuriyet gazetesi: belediye seçimi haberi, sandık başında oy veren bir kadın","Cumhuriyet gazetesi, 6 Ekim 1930: Galata'da sandık başı · kamu malı",NEK,0.4,0.5),
 (67.95,"cum_16ts_meclis.jpg",.5,False,"Cumhuriyet gazetesinde Meclis tartışması haberi: Fethi Bey'in münakaşası, milletvekili fotoğrafları, kürsüdeki Fethi Bey","Cumhuriyet gazetesi, 16 Kasım 1930: Meclis'teki seçim tartışması · kamu malı",NEK,0.1,0.5),
 (75.85,"cum_18ts_fesih.jpg",.5,False,"Cumhuriyet gazetesi: Fethi Bey, Gazi ile siyasi sahada karşı karşıya gelmemek için fırkayı feshettiğini söylüyor; altta Fethi Bey ve Nuri Bey","Cumhuriyet gazetesi, 18 Kasım 1930 · kamu malı",NEK,0.05,0.5),
-(81.85,"cum_13agustos.jpg",.5,False,"Başbakan İsmet Paşa ve Fethi Bey yan yana yürüyor","Cumhuriyet gazetesi, 13 Ağustos 1930: İsmet Paşa ile Fethi Bey bir arada · kamu malı",NEK,0.25,0.5),
-(88.6,"cum_11ekim_sandik.jpg",.5,True,"Seçim günü pankartlarla sokakta toplanan kalabalık","Cumhuriyet gazetesi, 11 Ekim 1930: seçim günü İstanbul'da kalabalık · kamu malı",NEK,0.4,0.5),
+(81.85,"cum_13agustos.jpg",.5,False,"Cumhuriyet gazetesi: yeni fırkanın programı haberi, İsmet Paşa ile Fethi Bey yan yana yürüyor","Cumhuriyet gazetesi, 13 Ağustos 1930: İsmet Paşa ile Fethi Bey bir arada · kamu malı",NEK,0.25,0.5),
+(88.6,"cum_11ekim_sandik.jpg",.5,False,"Cumhuriyet gazetesi: sandıklara hücum haberi, pankartlarla toplanan kalabalık","Cumhuriyet gazetesi, 11 Ekim 1930: seçim günü İstanbul'da kalabalık · kamu malı",NEK,0.4,0.5),
 (94.55,"fethi_briand.jpg",.5,[0.48,0.05,0.846,0.95],"Fethi Bey Paris'te bir masada oturuyor, arkasında ayakta diplomatlar","Fethi Bey Paris'te Türk-Fransız dostluk antlaşmasının imzasında, 3 Şubat 1930 · Agence Rol, kamu malı",CM,0.3,1.0),
 ]
 segs=[];kes=[]
@@ -63,4 +63,9 @@ for i,(b,img,cx,tam,gor,bas,kay,oy,hz) in enumerate(S):
     kes.append([[round(b,2),round(e,2)]])
     print(i+1,f"{b:5.1f}-{e:5.1f} ({e-b:.1f})",img,'|',cap[:80])
 d={"series":"Sıradan Değil","voice":"ana","takip_cagrisi":False,"episode":145,"slug":"serbest_firka","title":"Serbest Cumhuriyet Fırkası","youtube_title":"","youtube_description":"","sources":8,"acilis":"Atatürk'ün istediği\nmuhalefet partisi","dis_ses":{"file":"assets/ses/145_serbest_firka.mp3","kesimler":kes},"segments":segs}
+ODAK={'5eylul_rihtim':0.05,'6ekim_secim':0.05,'11ekim_sandik':0.1,'13agustos':0.1}
+for s in d['segments']:
+    for k,v in ODAK.items():
+        if k in s['image']['local']: s['image']['odak_y']=v
+d['surum']='v3'
 json.dump(d,open('episodes/145_serbest_firka.json','w'),ensure_ascii=False,indent=1)

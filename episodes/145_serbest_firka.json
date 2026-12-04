@@ -116,7 +116,7 @@
    "caption": "Mustafa Kemal, kendisine rakip olacak bir parti kurulmasını istedi. Hatta kız kardeşi Makbule Hanım'ı bile bu partiye üye yapacağını söyledi.",
    "key": [],
    "scene": "photo",
-   "gorunen": "Mustafa Kemal ve kız kardeşi Makbule Hanım bir kalabalığın önünde yan yana",
+   "gorunen": "Mustafa Kemal bir kalabalığın önünde, takım elbiseli",
    "bolumler": [
     {
      "start": 0.0,
@@ -149,10 +149,10 @@
     "fit": "doldur",
     "hiz": 1.0,
     "kirp": [
-     0,
-     0,
-     1,
-     1
+     0.014,
+     0.0,
+     0.426,
+     1.0
     ],
     "odak_y": 0.25,
     "baslik": "Mustafa Kemal ve kız kardeşi Makbule Hanım · kamu malı",
@@ -193,10 +193,10 @@
     "fit": "doldur",
     "hiz": 1.0,
     "kirp": [
-     0,
-     0,
-     1,
-     1
+     0.273,
+     0.0,
+     0.627,
+     1.0
     ],
     "odak_y": 0.35,
     "baslik": "Serbest Cumhuriyet Fırkası kurucuları, 1930 · kamu malı",
@@ -248,7 +248,7 @@
    "caption": "Parti kısa sürede büyük ilgi gördü. Fethi Bey İzmir'e geldiğinde onu on binlerce kişi karşıladı.",
    "key": [],
    "scene": "photo",
-   "gorunen": "Fethi Bey'in İzmir'de karaya çıktığı rıhtım, bayraklı vapur",
+   "gorunen": "Cumhuriyet gazetesi: İzmir rıhtımında tezahürat haberi ve Fethi Bey'in çıktığı rıhtımın fotoğrafı",
    "bolumler": [
     {
      "start": 20.85,
@@ -276,12 +276,12 @@
     "fit": "doldur",
     "hiz": 0.5,
     "kirp": [
-     0,
-     0,
-     1,
-     1
+     0.0,
+     0.0,
+     1.0,
+     1.0
     ],
-    "odak_y": 0.45,
+    "odak_y": 0.05,
     "baslik": "Cumhuriyet gazetesi, 5 Eylül 1930: Fethi Bey'in çıktığı İzmir rıhtımı · kamu malı",
     "kaynak": "Cumhuriyet gazetesi arşivi (İstanbul Üniversitesi NEK)",
     "lisans": "Kamu malı"
@@ -437,10 +437,10 @@
     "fit": "doldur",
     "hiz": 1.0,
     "kirp": [
-     0,
-     0,
-     1,
-     1
+     0.455,
+     0.0,
+     0.845,
+     1.0
     ],
     "odak_y": 0.4,
     "baslik": "Serbest Cumhuriyet Fırkası Samsun vilayet ocağı, 1930 · kamu malı",
@@ -453,7 +453,7 @@
    "caption": "İzmir'deki büyük kalabalıktan sonra Mustafa Kemal tarafsızlığını bıraktı",
    "key": [],
    "scene": "photo",
-   "gorunen": "Gazi Mustafa Kemal ve Nuri Bey melon şapkalı, yan yana",
+   "gorunen": "Gazi Mustafa Kemal melon şapkalı, paltolu",
    "bolumler": [
     {
      "start": 50.4,
@@ -471,10 +471,10 @@
     "fit": "doldur",
     "hiz": 1.0,
     "kirp": [
-     0,
-     0,
-     1,
-     1
+     0.45,
+     0.0,
+     0.87,
+     1.0
     ],
     "odak_y": 0.25,
     "baslik": "Gazi Mustafa Kemal ve Nuri (Conker) Bey, 1931 · kamu malı",
@@ -526,7 +526,7 @@
    "caption": "Ardından belediye seçimleri geldi. Serbest Fırka'ya oy vermek isteyen pek çok seçmene \"Defterde ismin yok\" denildi.",
    "key": [],
    "scene": "photo",
-   "gorunen": "1930 belediye seçiminde sandık başında oy veren bir kadın ve kalabalık",
+   "gorunen": "Cumhuriyet gazetesi: belediye seçimi haberi, sandık başında oy veren bir kadın",
    "bolumler": [
     {
      "start": 60.85,
@@ -554,12 +554,12 @@
     "fit": "doldur",
     "hiz": 0.5,
     "kirp": [
-     0,
-     0,
-     1,
-     1
+     0.0,
+     0.0,
+     1.0,
+     1.0
     ],
-    "odak_y": 0.4,
+    "odak_y": 0.05,
     "baslik": "Cumhuriyet gazetesi, 6 Ekim 1930: Galata'da sandık başı · kamu malı",
     "kaynak": "Cumhuriyet gazetesi arşivi (İstanbul Üniversitesi NEK)",
     "lisans": "Kamu malı"
@@ -658,7 +658,7 @@
    "caption": "Peki, asıl soru şu: Mustafa Kemal'in istediği bir siyasi rekabet neden bu kadar kısa sürede çatışmaya dönüştü?",
    "key": [],
    "scene": "photo",
-   "gorunen": "Başbakan İsmet Paşa ve Fethi Bey yan yana yürüyor",
+   "gorunen": "Cumhuriyet gazetesi: yeni fırkanın programı haberi, İsmet Paşa ile Fethi Bey yan yana yürüyor",
    "bolumler": [
     {
      "start": 81.85,
@@ -691,12 +691,12 @@
     "fit": "doldur",
     "hiz": 0.5,
     "kirp": [
-     0.135,
      0.0,
-     0.865,
+     0.0,
+     1.0,
      1.0
     ],
-    "odak_y": 0.25,
+    "odak_y": 0.1,
     "baslik": "Cumhuriyet gazetesi, 13 Ağustos 1930: İsmet Paşa ile Fethi Bey bir arada · kamu malı",
     "kaynak": "Cumhuriyet gazetesi arşivi (İstanbul Üniversitesi NEK)",
     "lisans": "Kamu malı"
@@ -707,7 +707,7 @@
    "caption": "Türkiye o günlerde gerçek bir çok partili hayata hazır mıydı? Düşüncelerinizi yorumlarda paylaşın.",
    "key": [],
    "scene": "photo",
-   "gorunen": "Seçim günü pankartlarla sokakta toplanan kalabalık",
+   "gorunen": "Cumhuriyet gazetesi: sandıklara hücum haberi, pankartlarla toplanan kalabalık",
    "bolumler": [
     {
      "start": 88.6,
@@ -735,12 +735,12 @@
     "fit": "doldur",
     "hiz": 0.5,
     "kirp": [
-     0,
-     0,
-     1,
-     1
+     0.0,
+     0.0,
+     1.0,
+     1.0
     ],
-    "odak_y": 0.4,
+    "odak_y": 0.1,
     "baslik": "Cumhuriyet gazetesi, 11 Ekim 1930: seçim günü İstanbul'da kalabalık · kamu malı",
     "kaynak": "Cumhuriyet gazetesi arşivi (İstanbul Üniversitesi NEK)",
     "lisans": "Kamu malı"
@@ -786,5 +786,5 @@
    }
   }
  ],
- "surum": "v2"
+ "surum": "v3"
 }
