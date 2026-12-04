@@ -81,3 +81,10 @@ Benim kontrolüm: top kazasıyla ölüm (Eyicil 2020 s.~75 + Atatürk Ansikloped
 4. ChatGPT 7.5 — "39 istifa/28" TBMM bilgisi okunmadı; özet tabloda Karabekir dönüşü 1939 diyor, doğrulama tablosu boş
 5. Manus 7.5 — dengeli; Resmî Gazete 6 Haziran ve "5000 nüsha yakıldı" kaynaksız
 6. Grok 6 — bağlantı yok, Adıvar kısmı belirsiz
+
+## #145 Serbest Cumhuriyet Fırkası (04.12.2026, Hesap 1)
+1. Lovable 9 — TBMM tutanağını kendisi okumuş (221/10 doğru), sayfa numaraları ve "okudum/okumadım" ayrımı net, çelişkileri (fail, belediye sayısı) dürüst vermiş
+2. ChatGPT 8.5 — Aysal ve Cumhuriyet 6 Eylül manşeti doğru; 222/10 Aysal'dan (tutanak 221)
+3. Manus 8 — dengeli, Cumhuriyet/Milliyet çelişkisini vermiş; bazı listeler kaynaksız
+4. Vincen (AppTribe) 6.5 — ayrıntı zengin ama Aysal'ın makalesini "Barış Ertem"e atfetmiş, belediye sayılarını kaynaksız sıralamış
+5. MCT AI 3 — Atatürk mektubu ve fesih bildirisi alıntıları uydurma (hiçbir kaynakta yok), "14 yaşında Ahmet" yanlış
