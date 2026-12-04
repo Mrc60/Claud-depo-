@@ -585,4 +585,4 @@ TEK1 ilk olarak "bugün ne içerik yapalım" diye soracak. Yapılacak: KONU_FIKI
 - 03.12 22:16 Hesap 1: #143 senaryo taslağı + kaynak tablosu (kontrol.py metin 0 hata, kaynak 0 hata, ~87 sn) TEK1 onayına sunuldu.
 - 03.12 23:47 Hesap 1: #143 1933 Üniversite Reformu video v2 hazır (videolar 916af7b, 82 sn, 11 sahne), kontrol.py video 0 hata; TEK1 onayı bekliyor.
 - 04.12 00:06 Hesap 1: TEK1 kararı: 'Kapatılan Partiler' serisi, her videoda TEK parti (kim kurdu, neden, zorluklar, neden kapandı/kapatıldı; amaç tartışma+yorum). Sıra: #144 Terakkiperver (1924), Serbest Fırka, Millet Partisi, Demokrat Parti. #144 araştırma promptu verildi, görsel taraması başladı.
-- #145 kapak (öneri, başlık onayı bekliyor): kapak renk: Ege portakalı #D8822A / Cumhuriyet manşet mavisi #2F4F9B; ton: soğuk gazete kâğıdı grisi-mavi (04.12 Hesap 1)
+- #145 kapak: başlık 97 GÜNLÜK / PARTİ (TEK1 onayı); kapak renk: Ege portakalı #D8822A / Cumhuriyet manşet mavisi #2F4F9B; ton: soğuk gazete kâğıdı grisi-mavi (04.12 Hesap 1)
