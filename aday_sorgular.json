@@ -1,24 +1,7 @@
 {
  "bolum": 145,
- "min_w": 500,
- "sorgular": [
-  "Fethi bey Agence Rol",
-  "Fethi bey ambassadeur de Turquie",
-  "Ali Fethi Okyar 1930",
-  "Mustafa Kemal Atatürk 1930",
-  "Atatürk 1930 Yalova",
-  "Atatürk İzmir",
-  "Grand National Assembly of Turkey building 1930",
-  "Türkiye Büyük Millet Meclisi 1930",
-  "İzmir 1930",
-  "Kordon İzmir eski",
-  "İsmet İnönü 1930",
-  "Nuri Conker",
-  "Ahmet Ağaoğlu",
-  "Turkey election 1930s",
-  "Türkiye seçim sandık 1935",
-  "Ankara 1930"
- ],
+ "min_w": 300,
+ "sorgular": [],
  "incele": [],
  "indir": []
 }
