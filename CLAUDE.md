@@ -282,7 +282,7 @@ Cevabını bana kopyalanabilir formatta ver.
     - Çıktı: pano_*.jpg, adaylar.json, incele.json, paket/ + kunyeler.txt
     - Not: Her çalışma bir öncekini siler.
   - transkript.yml: transkript.txt (ses yolu) → 'transkript' dalı words.json. Format [[başlangıç, bitiş, kelime], …]
-  - video-uret.yml: main dalında episodes/ klasörüne push yapınca → 'videolar' dalı NNN_slug.mp4
+  - video-uret.yml: main dalında episodes/ klasörüne push yapınca → Releases (TEK1 kararı 04.12.2026): sürüm etiketi video-YYYY-MM, dosya NNN_slug_rÇALIŞMANO.mp4 (üzerine yazılmaz). İndir: https://github.com/Mrc60/Claud-depo-/releases/download/video-YYYY-MM/DOSYA (dosya adı çalışmanın 'loglar' kaydında ve Releases listesinde; API: /repos/Mrc60/Claud-depo-/releases/tags/video-YYYY-MM). Sebep: depo 8,7 GB (GitHub önerisi <5 GB), dala kaydetmek her videoda ~6,5 dk sürüyordu. ESKİ videolar 'videolar' dalında kalır; o dal ve eski veriler SİLİNMEZ (TEK1: 'eski veriler silinmesin').
 - Bölüm JSON'u episodes/NNN_slug.json:
   - dis_ses: {file, kesimler: [[[bas, bit]], …]}
   - segments: [{say, caption, key[], image:{local, fit:"doldur", kirp:[x0,y0,x1,y1], baslik, kaynak}, scene:"photo"}]

@@ -1,7 +1,7 @@
 name: Video üret
 
 # Çalışır: (1) episodes/ klasörüne yeni/değişen bölüm gönderilince, (2) Actions sekmesinden elle.
-# Üretilen video ve YouTube metni "videolar" dalına kaydedilir (indirmek ve kontrol etmek için).
+# Üretilen video ve YouTube metni Releases'a (video-YYYY-MM) yüklenir; eski videolar "videolar" dalında durur.
 on:
   push:
     branches: [main]
@@ -67,18 +67,25 @@ jobs:
           set -o pipefail
           python3 run.py "${{ steps.sec.outputs.dosya }}" 2>&1 | tee /tmp/uretim.log
 
-      - name: Videoyu 'videolar' dalına kaydet
+      - name: Videoyu Releases'a yükle
+        # TEK1 kararı 04.12.2026: videolar artık depoya (videolar dalı) değil Releases'a gider.
+        # Sebep: depo 8,7 GB'a çıktı, dala kaydetmek her videoda ~6,5 dk sürüyordu.
+        # Eski videolar 'videolar' dalında olduğu gibi kalır, hiçbir şey silinmez.
+        # Her ay ayrı sürüm (video-YYYY-MM); dosya adına çalışma numarası eklenir, üzerine yazılmaz.
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          mkdir -p /tmp/cikti && cp out/* /tmp/cikti/
-          git fetch origin videolar 2>/dev/null && git checkout videolar 2>/dev/null || git checkout --orphan videolar
-          git rm -rq --cached . 2>/dev/null || true
-          find . -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +
-          cp /tmp/cikti/* .
-          git add -A
-          git commit -qm "Video: $(basename ${{ steps.sec.outputs.dosya }} .json)" || echo "değişiklik yok"
-          git push origin videolar 2>&1 | tee -a /tmp/uretim.log
+          TAG="video-$(date -u +%Y-%m)"
+          gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --title "Videolar $(date -u +%Y-%m)" --notes "Video üret iş akışının çıktıları (Sıradan Değil)." --latest=false
+          mkdir -p /tmp/rel
+          for f in out/*; do
+            b=$(basename "$f"); ext="${b##*.}"; ad="${b%.*}"
+            cp "$f" "/tmp/rel/${ad}_r${{ github.run_number }}.${ext}"
+          done
+          ls -la /tmp/rel
+          gh release upload "$TAG" /tmp/rel/* 2>&1 | tee -a /tmp/uretim.log
+          echo "indir: https://github.com/${{ github.repository }}/releases/download/$TAG/" | tee -a /tmp/uretim.log
+          for f in /tmp/rel/*; do echo "  $(basename $f)"; done | tee -a /tmp/uretim.log
 
       - name: Kaydı 'loglar' dalına yaz
         if: always()
