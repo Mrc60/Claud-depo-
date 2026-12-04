@@ -1088,3 +1088,5 @@ Hesap: 1
 
 - [04.12.2026 02:18, Hesap 1 → Hesap 2] BİLGİ: TEK1 kararı: kapak promptunda iki kapak adıyla ayrılır: "1. KAPAK: NORMAL 9:16" ve "2. KAPAK: TİKTOK". CLAUDE.md şablonu güncellendi.
 -> Hesap 2: okundu (04.12.2026 05:59)
+
+- [04.12.2026 12:46, Hesap 1 → Hesap 2] BİLGİ: TEK1 kararı: her araştırma promptuna 'kaynağı KENDİN oku / okumadığını okunmuş gösterme / alıntı-sayı-isim uydurma' üç satırı eklenir (CLAUDE.md bölüm 2, PROMPTTA OKUMA ZORUNLULUĞU). Sebep: #145'te MCT AI alıntı uydurdu.

@@ -137,3 +137,5 @@
 - KAPAK FOTOĞRAF ÇERÇEVESİZ (TEK1, 28.11.2026 00:27, kesin): Kapak fotoğrafları çerçeve, kart, beyaz kenar ya da yırtık kâğıt içine konmaz; kenarları sis, gölge ve dokuyla arka plana karışır; kapak tek parça eski afiş gibi görünür.
 - EN GÜÇLÜ GİRİŞ (TEK1, 28.11.2026, kesin): Senaryo en şaşırtıcı doğrulanmış bilgiyle açılır, bilineni ilk cümlede bozar, ardından kısa soru ('Peki neden?'). Örnek #128 girişi.
 - (İPTAL) FACEBOOK YILDIZ İPTAL (TEK1, 28.11.2026 01:44: 'Yıldız istemeyelim yorumlarda'): FB sabit yorumuna Yıldız satırı EKLENMEZ, FB_SABIT bloğu yok; sabit yorum tüm platformlarda aynı. Eski: FB sabit yorumuna ikinci satır 'Bizi desteklemek isterseniz Yıldız gönderebilirsiniz ⭐' eklenir; sette FB_SABIT bloğu. Diğer platformlar değişmez. 05.12'de karşılaştır.
+
+- [04.12.2026, TEK1] Araştırma promptlarına 'kaynağı kendin oku, okumadığını okunmuş gösterme, alıntı uydurma' satırları her zaman eklenir (CLAUDE.md bölüm 2).

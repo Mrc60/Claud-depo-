@@ -29,6 +29,10 @@ Her oturumda önce bu dosyayı oku ve kurallara uy.
 - PROAKTİF OL (TEK1 kararı, 30.10.2026): Yönlendirme bekleme. TEK1'in ana hedefi para kazanmak ve kanalı büyütmek; bunu her işte aklında tut. Fırsat, risk ya da daha iyi bir yol görürsen kendin söyle ve "bunu böyle yapalım" diye gerekçeli öneri getir. Öneri getirmek serbest; uygulamak yine TEK1'in onayına bağlı.
 - Diğer yapay zekâlara (GPT, Manus, Perplexity) prompt yazarken sonuna şunu ekle: "Cevabını bana kopyalanabilir formatta ver."
 - PROMPTTA ARAÇ ADI (TEK1, 01.12.2026, hata dersi): Araştırma promptunun sonuna HER ZAMAN yaz: "Cevabının en başına ve en sonuna kendi uygulama adını ve modelini yaz (ör. 'ChatGPT Derin Araştırma raporu', 'Perplexity raporu', 'Manus raporu', 'Gemini raporu')." Sabit "GPT raporu" YAZMA (Ahmet Kaya turunda 5 rapor aynı başlıkla geldi, araçlar ayırt edilemedi). Gelen raporları her turda sırala ve 10 üzerinden puanla, arastirma/RAPOR_PUANLARI.md'ye yaz.
+- PROMPTTA OKUMA ZORUNLULUĞU (TEK1 kararı, 04.12.2026 12:45, kesin; hata dersi: #145'te MCT AI Atatürk mektubu ve fesih bildirisi alıntılarını uydurdu, talimatta "kendin oku" yazmamıştım): Her araştırma promptuna şu üç satırı AYNEN ekle:
+  "- Her kaynağı KENDİN aç ve oku. Hangi kaynağı gerçekten okuduğunu, hangisini sadece başka bir eserin aktarımından gördüğünü her bilginin yanında ayrı ayrı yaz ("okudum" / "aktarım: X üzerinden")."
+  "- Okumadığın kaynağı okunmuş gibi gösterme. Birebir alıntıyı sadece kendi açtığın metinden ver; bulamadığın alıntıyı yazma, "bulunamadı" de."
+  "- Alıntı, tarih, sayı ya da isim UYDURMA. Emin olmadığın her bilgiyi "doğrulanamadı" başlığına koy."
 - RAPOR ADI (TEK1 kararı, 31.10.2026): Her araştırma raporunun EN BAŞINDA hangi uygulamanın yazdığı yazsın: "Claude raporu", "Manus raporu", "GPT raporu", "Perplexity raporu" vb. Diğer yapay zekâlara yazılan her araştırma promptuna şunu ekle: "Cevabının en başına '[Uygulama adın] raporu' yaz." Kendi raporlarımı "Claude raporu" diye başlat.
 
 ## 2a. İKİ HESAP, TEK BEYİN (TEK1 kararı, 31.10.2026)
