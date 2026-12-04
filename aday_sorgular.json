@@ -3,5 +3,30 @@
  "min_w": 300,
  "sorgular": [],
  "incele": [],
- "indir": []
+ "indir": [
+  {
+   "file": "File:Fethi Bey, président de l'assemblée d'Angora - btv1b53120919z.jpg",
+   "ad": "145_fethi_meclis_portre.jpg"
+  },
+  {
+   "file": "File:Fethi Bey - btv1b531386922.jpg",
+   "ad": "145_fethi_masa.jpg"
+  },
+  {
+   "file": "File:Fethi Bey - btv1b53138716x.jpg",
+   "ad": "145_fethi_masa2.jpg"
+  },
+  {
+   "file": "File:Atatürk Tokat'ta bir vatandaşı dinliyor (1930).jpg",
+   "ad": "145_ataturk_tokat_1930.jpg"
+  },
+  {
+   "file": "File:Portrait photograph of Mustafa Kemal in military uniform 1930.jpg",
+   "ad": "145_ataturk_1930_portre.jpg"
+  },
+  {
+   "file": "File:Atatürk Türk Ocağı Merkezinde, Ankara, 3 Nisan 1930.jpg",
+   "ad": "145_ataturk_turkocagi_1930.jpg"
+  }
+ ]
 }
