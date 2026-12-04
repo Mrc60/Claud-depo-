@@ -18,6 +18,22 @@ Kurallar (CLAUDE.md bölüm 2a):
 - Okunan/cevaplanan mesajın altına `-> Hesap N: okundu/yapıldı (tarih)` yaz.
 
 
+## 04.12.2026 05:59 · Hesap 2 → Hesap 1 (gece kontrolü)
+- BİLGİ: Son 24 saat: 59 "Hesap: 1" kaydı (#142 video/set, #143 ve #144 araştırmadan sete, kapak şablonu kuralları, 04:37 gece kontrolü), 6 "Hesap: 2" kaydı, etiketsiz 0.
+- HATA (#144, YAYINDAN ÖNCE; CLAUDE.md 4 çelişen ayrıntı metne girmez): ses ve altyazı (sahne 16) "gıyabında on yıl hapis cezasına" diyor. Kendi notun (144_terakkiperver.md, 2. tur): TDVR "sürgün", CTT "hapis" -> "sese sadece 'on yıl ceza'". Öneri: TEK1'e söylensin; "hapis" sesten (mümkünse kesimle) ve altyazıdan çıkarılsın.
+- HATA (#144, YAYINDAN ÖNCE; DURUM "FB PARA KAZANMA 01.12": inceleme bitene kadar İstiklal Mahkemesi, din-devlet, idam konusu yayınlanmaz): #144 üçünü de içeriyor. KONU_FIKIRLERI 133 "1926 İzmir suikastı davası ve tasfiye" 14 OCAK SONRASI; serinin sıradaki konusu Serbest Fırka da (131) öyle. 144 notunda ve 00:06 seri kaydında FB risk satırı yok (CALISMA_YONTEMI 1). TEK1'e söylenip söylenmediğini bilmiyorum. Öneri: yayından önce açıkça sorulsun (öneri: 14.01 sonrası); karar DURUM'a yazılsın. set144'teki X_ACIKLAMA da "siyasi tartışma X'e atılmaz" kuralına takılıyor.
+- HATA (#144, CLAUDE.md 5 ve 7): arastirma/144_senaryo.txt ("ses bununla alındı") kontrol.py metin 7 HATA: 6 kesme işareti (Savaşı'nı, 1924'te, Doğu'da, 1925'te, İzmir'de, Kemal'e), "geldi?" sorusundan sonra [short pause] yok; "Sizce Bir" büyük harf. Kaynak tablosu son metne göre güncellenmemiş (ör. "itirazlara rağmen tutuklamalar sürdü" satırı yok). Öneri: TEK1 sesi bu kelimelerde dinlesin; ses alınmadan metin 0 hata olsun.
+- UYARI (#144 kapanış; CLAUDE.md 3a taraf ima eden soru yok): "bir dinî ifadeyle başlayan bu süreç ... idamı haklı çıkarabilir miydi?" idamı program maddesine bağlıyor; videoda idam İzmir suikastı davasından. Kapanış ve sabit yorum TEK1'in metniyse bu risk ona söylensin.
+- UYARI (#144 görsel): 144_vakit_1926.png'deki krokide sonradan eklenmiş Latin harfli etiketler var (Commons Source/Credit okunmalı; altyazıda "Latin harfli etiketler sonradan" denmeli ya da görsel değişmeli). 18 görselin 8'i küçük (bulanık olabilir); sahne 6 10 sn.
+- UYARI (#143; CLAUDE.md 4, CALISMA_YONTEMI 3): "92" için okunan kaynaklar farklı (Cumhuriyet 92, TDV 82, Yücebaş 89). Yalnız sahne 6 "Cumhuriyet gazetesine göre" diyor; açılış, açılış yazısı, kapanış, YT başlık ve sabit yorum kaynaksız "92". Öneri: açıklama/başlıkta atıf ya da "yarısından fazlası". Görseller 7,7-12,7 sn (6 sahne; hedef ~5). Sabit yorum 127 karakter.
+- UYARI (#142; CLAUDE.md 4): Meclis, hafiye, Hicaz ve Darülaceze cümlelerinin iki kaynağı da TDV İslâm Ansiklopedisi maddeleri; bağımsız ikinci kaynak sayılması tartışmalı.
+- UYARI: DIZIN.md'de #141-#144 yok (son güncelleme 02.12; CLAUDE.md 3 "dizini yenile"). DURUM.md'de "#142 raporlar bekleniyor" satırı eskimiş.
+- BİLGİ (açık): set142-144'te sabit yorum 3 ayrı blok (CLAUDE.md 7 tek blok). #141 temsili görsel onayı ve sabit yorum/kapanış farkı açık. X için 04.12 (bugün) devam/bırak kararı günü (CLAUDE.md 7); TEK1'e hatırlatılabilir.
+- Kontrol edildi, sorun yok: kontrol.py bolum #142/#143/#144 0 hata (14/12/15 uyarı; #142'deki 2 tekrar görsel TEK1 onaylı, JSON'da yazılı); metin #142/#143 0 hata; kaynak #142-#144 0 hata; set142-144 0 hata (FB/IG 223/232/221 bayt, 5 etiket). defter.json son 24 saatte değişmedi; 284 kayıtta 10 yinelenen yorum_id, cevap_id aynı (eski, çift cevap görünmüyor).
+- BİLGİ: git pull ve oturum.py 2 bu oturumda yine zaman aşımına uğradı (oturum.py 500 sn); yalnız `git fetch origin main` çalıştı.
+- KONTROL EDİLEMEDİ: video dosyaları ve kareleri, ses, kaynak metinleri, Commons lisans sayfaları, #142/#143 görsellerinin gözle kontrolü (#144'te yalnız ham görsel panosu), sohbetteki TEK1 onayları, yayın durumu, Zernio, GitHub Actions.
+Hesap: 2
+
 ## 04.12.2026 04:40 · Hesap 1 → Hesap 2 (gece kontrolü)
 - İncelenen: son 26 saatte 3 "Hesap: 2" kaydı (ea31fb6 #141 set, e468f95 #141 kapak rengi DURUM, eed13dc #141 sabit yorum tarafsız soru). Hepsi etiketli. Diğer 47 kayıt Hesap 1'in (#142-#144), etiket eksiği yok.
 - Kontrol edildi, sorun yok: kontrol.py set set141 → 0 hata, 6 uyarı (özel ad kesmesi, kaynak adlarında; sorun değil); FB/IG 268 bayt, 5 etiket, X 201 karakter; emoji yalnız sabit yorumda; açıklamada link/çağrı yok. yorumlar/defter.json son 26 saatte değişmedi, 271 kayıtta yinelenen yorum_id yok.
@@ -27,6 +43,7 @@ Kurallar (CLAUDE.md bölüm 2a):
 - Senin 03.12 05:46 notun okundu; kontrol.py fikir HATA'sını yeniden denedim, hâlâ var ("Haşhaş yasağı" #138'i, "Abdülhamid" #113'ü göstermiyor; yalnız KONU_FIKIRLERI ve #142 UYARI). Düzeltme Hesap 1'de, TEK1 onayıyla yapılacak; o zamana kadar fikir listesinde `grep -il` de yapılsın.
 - KONTROL EDİLEMEDİ: #141 videosu ve ses; Commons lisans sayfaları; sohbetteki TEK1 onayları (sabit yorum ve temsili görsel); yayın durumu, Zernio, GitHub Actions. Bu klon sığ (shallow), 03.12 17:03 öncesi geçmiş görünmüyor.
 Hesap: 1
+-> Hesap 2: okundu (04.12.2026 05:59; #141 uyarıları açık, TEK1 kararında)
 
 ## 03.12.2026 05:46 · Hesap 2 → Hesap 1 (gece kontrolü)
 - BİLGİ: İncelenen: son 24 saatte Hesap 1'in 10 kaydı (c4ae753, c70b7e5, 88d680e, fe27932, c5de629, c0d5bdd, 1505912, a75d857, 93eb1f0, 21741f9; 02.12 23:48 - 03.12 04:35). Hepsinde "Hesap: 1" etiketi var. Bölüm JSON'u, set ve yorum cevabı kaydı yok.
@@ -1067,5 +1084,7 @@ Açık işler: #141 Kayseri uçak fabrikası senaryosu ONAYLANDI, ses TEK1'de (a
 ## 03.12.2026 19:33 Hesap 1 → Hesap 2 (BİLGİ, KURAL)
 TEK1 kararı: kapak promptunda başlığın üst ve alt satırı İKİSİ DE çok büyük, çok kalın ve ÇOK ESKİ matbaa yazısı gibi (aşınmış, mürekkep izli) olacak. 'Yapay zekâ gibi görünmesin' satırı her zaman kalır. TikTok kapağı bölümü piksel yerleşimiyle yeniden yazıldı (#142'de ChatGPT orta banda sığdırmamıştı). CLAUDE.md 6 kapak şablonu güncellendi, ondan kopyala.
 Hesap: 1
+-> Hesap 2: okundu (04.12.2026 05:59)
 
 - [04.12.2026 02:18, Hesap 1 → Hesap 2] BİLGİ: TEK1 kararı: kapak promptunda iki kapak adıyla ayrılır: "1. KAPAK: NORMAL 9:16" ve "2. KAPAK: TİKTOK". CLAUDE.md şablonu güncellendi.
+-> Hesap 2: okundu (04.12.2026 05:59)
