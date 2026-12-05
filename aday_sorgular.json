@@ -1,18 +1,56 @@
 {
  "bolum": "148",
- "min_w": 500,
- "sorgular": [
-  "Mehmed VI Vahideddin",
-  "Sultan Mehmed VI",
-  "Hüseyin Rauf Bey",
-  "Ankara 1920 Büyük Millet Meclisi",
-  "Hacı Bayram 1920",
-  "HMS Benbow",
-  "Constantinople 1920 Allied troops",
-  "Damat Ferid Pasha",
-  "Malta 1920 prisoners",
-  "Istanbul 1920 occupation soldiers"
- ],
+ "min_w": 300,
+ "sorgular": [],
  "incele": [],
- "indir": []
+ "indir": [
+  {
+   "file": "File:Mehmed VI praying.jpg",
+   "ad": "148_vh_dua.jpg"
+  },
+  {
+   "file": "File:Mehmed VI leaving Yıldız Mosque.JPG",
+   "ad": "148_vh_yildiz.jpg"
+  },
+  {
+   "file": "File:Sultan Mehmed VI of the Ottoman Empire.jpg",
+   "ad": "148_vh_portre1.jpg"
+  },
+  {
+   "file": "File:Sébah & Joaillier - Sultan Mehmed VI.jpg",
+   "ad": "148_vh_sebah.jpg"
+  },
+  {
+   "file": "File:Sultan Mehmed VI LCCN2014708082.jpg",
+   "ad": "148_vh_lcc2.jpg"
+  },
+  {
+   "file": "File:Sultan Mehmed VI Vahideddin.jpg",
+   "ad": "148_vh_portre2.jpg"
+  },
+  {
+   "file": "File:Rauf Orbay, Kemal Atatürk and Rüstem Bilinski at the Sivas Congress (1919).png",
+   "ad": "148_rauf_sivas.png"
+  },
+  {
+   "file": "File:The Angora Government and its Claims.jpg",
+   "ad": "148_angora.jpg"
+  },
+  {
+   "file": "File:HMS Benbow (1913).jpg",
+   "ad": "148_benbow1913.jpg"
+  },
+  {
+   "file": "File:HMS 'Benbow' at Christmas, 1918 RMG PV2761.jpg",
+   "ad": "148_benbow1918.jpg"
+  },
+  {
+   "file": "File:St. Clement's camp for prisoners of war, Fort Verdala, Cospicua, Malta (1).jpg",
+   "ad": "148_malta_kamp.jpg"
+  },
+  {
+   "file": "File:Imam of the Muslim prisoners of war at Polverista, Malta.jpg",
+   "ad": "148_malta_polverista.jpg"
+  }
+ ]
 }
