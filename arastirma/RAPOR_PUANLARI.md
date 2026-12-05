@@ -101,4 +101,5 @@ Benim kontrolüm: top kazasıyla ölüm (Eyicil 2020 s.~75 + Atatürk Ansikloped
 2. Base44 8.5 — TBMM 18 Mart s.68-77 doğru ve birebir (ben okudum); Vatan/Son Posta/Akşam saat ve ölü tablosu iyi. 1942 tabanca bilgisini ikincilden aldı.
 3. Manus 7 — dengeli, iddia/doğrulanan ayrımı doğru; dipnot numaraları karışık ([18] hem Yeni Sabah hem TBMM), Eyüpsultan Kaymakamlığı gibi zayıf kaynak.
 4. ChatGPT GPT-6 7 — yeni izler (Vatan 28.8.1949 "fabrika tekrar çalışmış", Cumhuriyet 17.11.1950 af) ama ikisini de ben açamadım; Suriye/Mısır/Pakistan izin sözünü 23 Mart'a yazdı, tutanakta 18 Mart s.77; kapsül şefi adı "Salih Ali" (Karaköse: Seyit Ali Oral).
-5. Adsız araç (İngilizce "Research Notes") 0 — günlük kota doldu, rapor yok.
+5. Gemini 7 — Karaköse'den 1940 İzmir Fuarı (tabanca sergisi) ve Özarslan'dan 29 ölü doğru (ikisini ben okudum); ama tezde 'okudum' dediği halde 16.50/17.10/kimyahane bilgisini 'kesinleşmemiş' saydı, 1941 kararnamesini kaçırdı, TBMM tutanağını okumadı.
+6. Adsız araç (İngilizce "Research Notes") 0 — günlük kota doldu, rapor yok.

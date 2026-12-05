@@ -33,3 +33,8 @@
 - 1941 10.000 tabanca ve "başka fabrika yok" (sadece Karaköse/BCA; ikinci kaynak lazım).
 - Erkilet yargılanıp aklandı (Ünal 2003 tek kök). 1950 af (ChatGPT, açılamadı). Fabrika Ağustos 1949'da tekrar çalıştı (açılamadı).
 - İsrail, Atina zehirlenme, Yahudi işçiler: iddia; ilk iz 1949 (Ulus 6.3 Şükrü Oğuz; anonim broşür), belge yok.
+
+## Gemini raporu sonrası ben okudum (05.12.2026)
+- Özarslan, Karadeniz Araştırmaları 36 (2013), Karaköse kitabının incelemesi: "toplam 29 kişinin hayatını kaybettiği bu patlamada, Nuri Paşa'nın cesedi bulunamamıştır"; eşyaları bulununca öldüğüne karar verildi; "Karaköse, patlamanın kaza mı sabotaj mı olduğu konusunda kesin bir kanıya varılamayacağını belirtmektedir". (Karaköse'ye dayanır, bağımsız sayılmaz.)
+- Karaköse s.~320: Ağustos 1940 İzmir Fuarı'nda tabanca, havan, mermi, tapa sergiledi (Gemini doğru).
+- Ölü sayısı: 27 (Bakan, TBMM) / 28 (milletvekili, TBMM) / 29 (Özarslan; TBMM'de "29 eder" sesi). Seste: "Meclis'te bile sayı üzerinde anlaşılamadı" tarzı, tek rakam söylenmez ya da "en az 27".
