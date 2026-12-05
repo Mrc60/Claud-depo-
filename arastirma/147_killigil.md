@@ -37,7 +37,7 @@
 ## Gemini raporu sonrası ben okudum (05.12.2026)
 - Özarslan, Karadeniz Araştırmaları 36 (2013), Karaköse kitabının incelemesi: "toplam 29 kişinin hayatını kaybettiği bu patlamada, Nuri Paşa'nın cesedi bulunamamıştır"; eşyaları bulununca öldüğüne karar verildi; "Karaköse, patlamanın kaza mı sabotaj mı olduğu konusunda kesin bir kanıya varılamayacağını belirtmektedir". (Karaköse'ye dayanır, bağımsız sayılmaz.)
 - Karaköse s.~320: Ağustos 1940 İzmir Fuarı'nda tabanca, havan, mermi, tapa sergiledi (Gemini doğru).
-- Ölü sayısı: 27 (Bakan, TBMM) / 28 (milletvekili, TBMM) / 29 (Özarslan; TBMM'de "29 eder" sesi). Seste: "Meclis'te bile sayı üzerinde anlaşılamadı" tarzı, tek rakam söylenmez ya da "en az 27".
+- Ölü sayısı: 27 (Bakan, TBMM) / 28 (milletvekili, TBMM) / 29 (Özarslan; TBMM'de "29 eder" sesi); mezar taşı 28 (kendisiyle birlikte). Seste: "Meclis'te bile sayı üzerinde anlaşılamadı" tarzı, tek rakam söylenmez ya da "en az 27".
 
 ## Yeni Sabah 3 Mart 1949 (11. yıl, No. 3569) — ben okudum (TEK1 indirdi, Ankara Üniv. DSpace; 6 sayfa PDF)
 - NOT/HATA: bu DSpace kaydını önce "Cumhuriyet" sanmıştım; gazete Yeni Sabah.
@@ -49,4 +49,4 @@
 - Lisans: gazete 1949 (yayından 70 yıl geçti); ama tahkikat fotoğrafında fotoğrafçı adı var (Burhan) → FSEK'e göre eser sahibi gerçek kişi ise ölümden +70 yıl; ölüm tarihi bilinmiyor → emin değilim, TEK1'e soruldu.
 - Aynı sayfada: H. Cahid Yalçın (Filistin uzlaştırma komisyonu Türk delegesi) İsrail Dışişleri Bakanı Shertok ile fotoğraf — bağlam, patlamayla ilişkilendirilmez.
 - TEK1 kararı 05.12.2026 11:51: 'Burhan' imzalı tahkikat fotoğrafı KULLANILMAZ (telif kesin değil). Çocuk fotoğrafı da kullanılmaz. Kullanılabilir: kordon, yaralılar, Yeni Sabah 1. sayfa (Kasıt var mı? manşeti).
-- TEK1 kararı 05.12.2026 11:58: mezar fotoğrafı siyah-beyaza çevrilip kullanılır (147_mezar_sehitlik_sb.jpg); plaket kullanılmaz. Görsel süresi 5-6 sn olabilir. Mezar taşında: '29 kişi ile birlikte şehid olmuştur, ... 21 kişi burada medfundur' (gözle okudum).
+- TEK1 kararı 05.12.2026 11:58: mezar fotoğrafı siyah-beyaza çevrilip kullanılır (147_mezar_sehitlik_sb.jpg); plaket kullanılmaz. Görsel süresi 5-6 sn olabilir. DÜZELTME: mezar taşında birebir 'KENDİSİYLE BİRLİKTE 28 KİŞİ ŞEHİD OLMUŞTUR. ŞEHİD OLANLARDAN 21 KİŞİ BURADA MEDFUNDUR' (büyütüp okudum; önce küçük görselden 29 diye yanlış okumuştum).
