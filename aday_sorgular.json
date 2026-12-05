@@ -2,38 +2,19 @@
  "bolum": 146,
  "min_w": 500,
  "sorgular": [
-  "Ottoman soldiers marching column 1915",
-  "Turkish troops marching 1917 photograph",
-  "Ottoman volunteers departing 1914",
-  "Ottoman cadets 1915",
-  "Turkish recruits 1916",
-  "Ottoman soldiers rifles group 1917 Library of Congress",
-  "Turkish army marching Jerusalem American Colony",
-  "Ottoman young soldiers portrait group",
-  "türkische Rekruten 1916",
-  "soldats ottomans 1915 marche"
+  "Turkish troops Beersheba 1917",
+  "Turkish soldiers Bain News Service",
+  "Turkish troops LOC matpc 1917",
+  "Turkish infantry Bain",
+  "Osmanlı askerleri",
+  "Ottoman troops Bundesarchiv Bild 1917",
+  "Turkish soldiers Palestine 1917 American Colony",
+  "Turkish army camp 1916 soldiers",
+  "Ottoman soldiers train station 1915",
+  "Turkish soldiers Galicia 1916",
+  "türkische Truppen Galizien 1916",
+  "Ottoman infantry marching LOC"
  ],
  "incele": [],
- "indir": [
-  {
-   "file": "File:Turkish Infantry Column at rest (LOC).jpg",
-   "ad": "146_kol_mola.jpg"
-  },
-  {
-   "file": "File:OttomanMilitaryMiddleEast.jpg",
-   "ad": "146_ortadogu.jpg"
-  },
-  {
-   "file": "File:LC-USZ62-36552 (30954297052).jpg",
-   "ad": "146_lc36552.jpg"
-  },
-  {
-   "file": "File:Ottoman soldiers recreating themselves.jpg",
-   "ad": "146_dinlenme.jpg"
-  },
-  {
-   "file": "File:Turkish soldiers & bayonet.jpg",
-   "ad": "146_sungu.jpg"
-  }
- ]
+ "indir": []
 }
