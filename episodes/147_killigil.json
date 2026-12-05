@@ -1,0 +1,690 @@
+{
+ "series": "Sıradan Değil",
+ "voice": "ana",
+ "takip_cagrisi": false,
+ "episode": 147,
+ "slug": "killigil",
+ "title": "Sütlüce Faciası",
+ "youtube_title": "",
+ "youtube_description": "",
+ "sources": 7,
+ "acilis": "Sabotaj mı,\nihmal mi?",
+ "dis_ses": {
+  "file": "assets/ses/147_killigil.mp3",
+  "kesimler": [
+   [
+    [
+     0.0,
+     4.5
+    ]
+   ],
+   [
+    [
+     4.5,
+     10.14
+    ]
+   ],
+   [
+    [
+     10.14,
+     18.74
+    ]
+   ],
+   [
+    [
+     18.74,
+     30.54
+    ]
+   ],
+   [
+    [
+     30.54,
+     38.7
+    ]
+   ],
+   [
+    [
+     38.7,
+     44.3
+    ]
+   ],
+   [
+    [
+     44.3,
+     54.06
+    ]
+   ],
+   [
+    [
+     54.06,
+     60.02
+    ]
+   ],
+   [
+    [
+     60.02,
+     67.48
+    ]
+   ],
+   [
+    [
+     67.48,
+     77.12
+    ]
+   ],
+   [
+    [
+     77.12,
+     88.56
+    ]
+   ],
+   [
+    [
+     88.56,
+     99.76
+    ]
+   ],
+   [
+    [
+     99.76,
+     106.98
+    ]
+   ]
+  ]
+ },
+ "segments": [
+  {
+   "say": "Bir fabrika patladı… İçeride onlarca insan vardı. Başında",
+   "caption": "Bir fabrika patladı… İçeride onlarca insan vardı. Başında",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Olay yerinde kordon kuran askerler",
+   "bolumler": [
+    {
+     "start": 0.0,
+     "end": 2.34,
+     "n": 4
+    },
+    {
+     "start": 2.34,
+     "end": 4.5,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/147_ys_kordon.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.321,
+     0.0,
+     0.679,
+     1.0
+    ],
+    "odak_y": 0.4,
+    "baslik": "Sütlüce'de patlama bölgesindeki kordon · Yeni Sabah, 3 Mart 1949",
+    "kaynak": "Yeni Sabah, 3 Mart 1949, s.1 (Ankara Üniv. DSpace)",
+    "lisans": "Kamu malı (1949, yayından 70 yıl geçti; imzasız gazete fotoğrafı)"
+   }
+  },
+  {
+   "say": "ise Enver Paşanın kardeşi, Kafkas İslam Ordusu Komutanı Nuri Paşa bulunuyordu.",
+   "caption": "ise Enver Paşa'nın kardeşi, Kafkas İslam Ordusu Komutanı Nuri Paşa bulunuyordu.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Enver Paşa, babası Ahmet Bey ve kardeşi Nuri",
+   "bolumler": [
+    {
+     "start": 4.5,
+     "end": 6.76,
+     "n": 4
+    },
+    {
+     "start": 6.76,
+     "end": 8.48,
+     "n": 4
+    },
+    {
+     "start": 8.48,
+     "end": 10.14,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/147_enver_ahmet_nuri_1909.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.596,
+     0.0,
+     1.0,
+     1.0
+    ],
+    "odak_y": 0.25,
+    "baslik": "Enver, babası Ahmet ve Nuri, 1909 · kamu malı",
+    "kaynak": "Wikimedia Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Yıllardır bu facianın sabotaj olduğu anlatılıyor. Ama Meclis tutanaklarında, bambaşka bir ihtimale işaret eden sözler de vardı.",
+   "caption": "Yıllardır bu facianın sabotaj olduğu anlatılıyor. Ama Meclis tutanaklarında, bambaşka bir ihtimale işaret eden sözler de vardı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Nuri Paşa'nın portresi",
+   "bolumler": [
+    {
+     "start": 10.14,
+     "end": 12.12,
+     "n": 4
+    },
+    {
+     "start": 12.12,
+     "end": 14.26,
+     "n": 4
+    },
+    {
+     "start": 14.26,
+     "end": 16.62,
+     "n": 4
+    },
+    {
+     "start": 16.62,
+     "end": 17.84,
+     "n": 3
+    },
+    {
+     "start": 17.84,
+     "end": 18.74,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/147_nuri_portre.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.143,
+     0,
+     0.857,
+     0.92
+    ],
+    "odak_y": 0.3,
+    "baslik": "Nuri Killigil (Nuri Paşa) · Wikimedia Commons, CC BY-SA",
+    "kaynak": "Wikimedia Commons",
+    "lisans": "CC BY-SA"
+   }
+  },
+  {
+   "say": "Peki, 2 Mart 1949da Sütlücede gerçekte ne yaşandı? Fabrikanın kimya laboratuvarında yangın çıktı. Ardından art arda üç patlama meydana geldi.",
+   "caption": "Peki, 2 Mart 1949'da Sütlüce'de gerçekte ne yaşandı? Fabrikanın kimya laboratuvarında yangın çıktı. Ardından art arda üç patlama meydana geldi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Gazetedeki resmî tebliğ: şimdilik 7 ölü 16 yaralı",
+   "bolumler": [
+    {
+     "start": 18.74,
+     "end": 21.5,
+     "n": 4
+    },
+    {
+     "start": 21.5,
+     "end": 24.3,
+     "n": 4
+    },
+    {
+     "start": 24.3,
+     "end": 26.52,
+     "n": 4
+    },
+    {
+     "start": 26.52,
+     "end": 28.38,
+     "n": 4
+    },
+    {
+     "start": 28.38,
+     "end": 30.54,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/147_ys_teblig.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0.0,
+     0.0,
+     1.0,
+     1.0
+    ],
+    "odak_y": 0.4,
+    "baslik": "İstanbul Valiliği tebliği · Yeni Sabah, 3 Mart 1949",
+    "kaynak": "Yeni Sabah, 3 Mart 1949, s.1 (Ankara Üniv. DSpace)",
+    "lisans": "Kamu malı (1949, yayından 70 yıl geçti; imzasız gazete fotoğrafı)"
+   }
+  },
+  {
+   "say": "Tanıklara göre Nuri Paşa, herkese kaçmalarını söyledi. Kendisi ise mermi deposuna doğru koştu. Bir daha hiç görülmedi.",
+   "caption": "Tanıklara göre Nuri Paşa, herkese kaçmalarını söyledi. Kendisi ise mermi deposuna doğru koştu. Bir daha hiç görülmedi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Hastanede yatan yaralı kadın ve başında hemşire",
+   "bolumler": [
+    {
+     "start": 30.54,
+     "end": 32.1,
+     "n": 4
+    },
+    {
+     "start": 32.1,
+     "end": 34.64,
+     "n": 4
+    },
+    {
+     "start": 34.64,
+     "end": 36.02,
+     "n": 4
+    },
+    {
+     "start": 36.02,
+     "end": 37.3,
+     "n": 3
+    },
+    {
+     "start": 37.3,
+     "end": 38.7,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/147_ys_kasiyer.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.083,
+     0.0,
+     0.917,
+     1.0
+    ],
+    "odak_y": 0.4,
+    "baslik": "Nuri Paşa'yı depoya girerken gören yaralı kasiyer · Yeni Sabah, 3 Mart 1949",
+    "kaynak": "Yeni Sabah, 3 Mart 1949, s.1 (Ankara Üniv. DSpace)",
+    "lisans": "Kamu malı (1949, yayından 70 yıl geçti; imzasız gazete fotoğrafı)"
+   }
+  },
+  {
+   "say": "Yangına müdahale eden altı itfaiye eri ve fabrika işçileri de hayatını kaybetti.",
+   "caption": "Yangına müdahale eden altı itfaiye eri ve fabrika işçileri de hayatını kaybetti.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Edirnekapı'da Nuri Paşa ve patlamada hayatını kaybedenlerin mezar taşı ve isimleri",
+   "bolumler": [
+    {
+     "start": 38.7,
+     "end": 40.26,
+     "n": 4
+    },
+    {
+     "start": 40.26,
+     "end": 41.9,
+     "n": 4
+    },
+    {
+     "start": 41.9,
+     "end": 44.3,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/147_mezar_sehitlik.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.467,
+     0.0,
+     0.733,
+     1.0
+    ],
+    "odak_y": 0.4,
+    "baslik": "Edirnekapı Şehitliği, Nuri Killigil ve Sütlüce şehitleri · Wikimedia Commons, CC0",
+    "kaynak": "Wikimedia Commons",
+    "lisans": "CC0"
+   }
+  },
+  {
+   "say": "Peki, sabotaj şüphesi neden ortaya çıktı? Nuri Paşa, Suriye ve Mısır için silah siparişlerine izin verilmesini istemişti. Ancak bu izinler verilmedi.",
+   "caption": "Peki, sabotaj şüphesi neden ortaya çıktı? Nuri Paşa, Suriye ve Mısır için silah siparişlerine izin verilmesini istemişti. Ancak bu izinler verilmedi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Meclis tutanağı: Suriye, Mısır ve Pakistan sipariş izni",
+   "bolumler": [
+    {
+     "start": 44.3,
+     "end": 46.18,
+     "n": 4
+    },
+    {
+     "start": 46.18,
+     "end": 48.18,
+     "n": 4
+    },
+    {
+     "start": 48.18,
+     "end": 49.54,
+     "n": 4
+    },
+    {
+     "start": 49.54,
+     "end": 51.58,
+     "n": 4
+    },
+    {
+     "start": 51.58,
+     "end": 53.04,
+     "n": 3
+    },
+    {
+     "start": 53.04,
+     "end": 54.06,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/147_tbmm_77_suriye.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0.0,
+     0.0,
+     1.0,
+     1.0
+    ],
+    "odak_y": 0.4,
+    "baslik": "TBMM Tutanak Dergisi, 18 Mart 1949, s.77",
+    "kaynak": "TBMM Tutanak Dergisi, D.VIII C.17 B.57, 18.3.1949",
+    "lisans": "Kamu malı (resmî tutanak)"
+   }
+  },
+  {
+   "say": "Facianın ertesi günü bir gazetenin manşetinde şu soru vardı: Kasıt var mı?",
+   "caption": "Facianın ertesi günü bir gazetenin manşetinde şu soru vardı: Kasıt var mı?",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Gazete manşeti: mühimmat fabrikası berhava oldu, Kasıt var mı?",
+   "bolumler": [
+    {
+     "start": 54.06,
+     "end": 56.26,
+     "n": 4
+    },
+    {
+     "start": 56.26,
+     "end": 57.94,
+     "n": 4
+    },
+    {
+     "start": 57.94,
+     "end": 60.02,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/147_ys_manset.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0.001,
+     0.0,
+     0.999,
+     1.0
+    ],
+    "odak_y": 0.3,
+    "baslik": "Yeni Sabah manşeti, 3 Mart 1949",
+    "kaynak": "Yeni Sabah, 3 Mart 1949, s.1 (Ankara Üniv. DSpace)",
+    "lisans": "Kamu malı (1949, yayından 70 yıl geçti; imzasız gazete fotoğrafı)"
+   }
+  },
+  {
+   "say": "Fakat Mecliste dile getirilen başka bir ihtimal daha vardı. Bir milletvekili, mermileri ateşleyen kapsüllerin ısıtıldığı",
+   "caption": "Fakat Meclis'te dile getirilen başka bir ihtimal daha vardı. Bir milletvekili, mermileri ateşleyen kapsüllerin ısıtıldığı",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Meclis tutanağı: milletvekili Kocagüney'in konuşması",
+   "bolumler": [
+    {
+     "start": 60.02,
+     "end": 61.84,
+     "n": 4
+    },
+    {
+     "start": 61.84,
+     "end": 63.08,
+     "n": 4
+    },
+    {
+     "start": 63.08,
+     "end": 65.56,
+     "n": 4
+    },
+    {
+     "start": 65.56,
+     "end": 67.48,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/147_tbmm_74_ust.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0.0,
+     0.0,
+     1.0,
+     1.0
+    ],
+    "odak_y": 0.4,
+    "baslik": "TBMM Tutanak Dergisi, 18 Mart 1949, s.74",
+    "kaynak": "TBMM Tutanak Dergisi, D.VIII C.17 B.57, 18.3.1949",
+    "lisans": "Kamu malı (resmî tutanak)"
+   }
+  },
+  {
+   "say": "dolabın termometresini kontrol eden kimsenin olmadığını söylüyordu. Yani mesele yalnızca sabotaj şüphesi değildi. Bir ihmal ihtimali de vardı.",
+   "caption": "dolabın termometresini kontrol eden kimsenin olmadığını söylüyordu. Yani mesele yalnızca sabotaj şüphesi değildi. Bir ihmal ihtimali de vardı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Meclis tutanağı: kapsül dolabının termometresi",
+   "bolumler": [
+    {
+     "start": 67.48,
+     "end": 69.5,
+     "n": 4
+    },
+    {
+     "start": 69.5,
+     "end": 72.08,
+     "n": 4
+    },
+    {
+     "start": 72.08,
+     "end": 74.18,
+     "n": 4
+    },
+    {
+     "start": 74.18,
+     "end": 76.24,
+     "n": 4
+    },
+    {
+     "start": 76.24,
+     "end": 77.12,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/147_tbmm_74_termometre.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0.0,
+     0.0,
+     1.0,
+     1.0
+    ],
+    "odak_y": 0.6,
+    "baslik": "TBMM Tutanak Dergisi, 18 Mart 1949, s.74",
+    "kaynak": "TBMM Tutanak Dergisi, D.VIII C.17 B.57, 18.3.1949",
+    "lisans": "Kamu malı (resmî tutanak)"
+   }
+  },
+  {
+   "say": "Üstelik facianın üzerinden on altı gün geçmişti. Bakan ise hâlâ şu sözleri söylüyordu: “Şimdiden infilâkın sebebi hakkında bir şey söylemeye imkân yoktur.”",
+   "caption": "Üstelik facianın üzerinden on altı gün geçmişti. Bakan ise hâlâ şu sözleri söylüyordu: “Şimdiden infilâkın sebebi hakkında bir şey söylemeye imkân yoktur.”",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Meclis tutanağı: Millî Savunma Bakanı Hüsnü Çakır'ın cevabı",
+   "bolumler": [
+    {
+     "start": 77.12,
+     "end": 79.22,
+     "n": 4
+    },
+    {
+     "start": 79.22,
+     "end": 81.01,
+     "n": 4
+    },
+    {
+     "start": 81.01,
+     "end": 82.5,
+     "n": 4
+    },
+    {
+     "start": 82.5,
+     "end": 85.18,
+     "n": 4
+    },
+    {
+     "start": 85.18,
+     "end": 86.7,
+     "n": 4
+    },
+    {
+     "start": 86.7,
+     "end": 88.56,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/147_tbmm_68_bakan.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0.0,
+     0.0,
+     1.0,
+     1.0
+    ],
+    "odak_y": 0.4,
+    "baslik": "TBMM Tutanak Dergisi, 18 Mart 1949, s.68",
+    "kaynak": "TBMM Tutanak Dergisi, D.VIII C.17 B.57, 18.3.1949",
+    "lisans": "Kamu malı (resmî tutanak)"
+   }
+  },
+  {
+   "say": "Peki, aradan bunca yıl geçmesine rağmen cevabını aradığımız soru hâlâ aynı: Sütlücedeki patlama bir sabotaj mıydı, yoksa bir ihmalin sonucu muydu?",
+   "caption": "Peki, aradan bunca yıl geçmesine rağmen cevabını aradığımız soru hâlâ aynı: Sütlüce'deki patlama bir sabotaj mıydı, yoksa bir ihmalin sonucu muydu?",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kafkas İslam Ordusu kurmay heyeti toplu fotoğrafı",
+   "bolumler": [
+    {
+     "start": 88.56,
+     "end": 90.26,
+     "n": 4
+    },
+    {
+     "start": 90.26,
+     "end": 92.54,
+     "n": 4
+    },
+    {
+     "start": 92.54,
+     "end": 95.0,
+     "n": 4
+    },
+    {
+     "start": 95.0,
+     "end": 97.04,
+     "n": 4
+    },
+    {
+     "start": 97.04,
+     "end": 98.6,
+     "n": 3
+    },
+    {
+     "start": 98.6,
+     "end": 99.76,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/147_kafkas_kurmay.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.292,
+     0.0,
+     0.708,
+     1.0
+    ],
+    "odak_y": 0.4,
+    "baslik": "Kafkas İslam Ordusu kurmay heyeti, 1918 · kamu malı",
+    "kaynak": "Wikimedia Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "caption": "Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Bayrak dalgalanan bir mevzide topçular",
+   "bolumler": [
+    {
+     "start": 99.76,
+     "end": 102.66,
+     "n": 4
+    },
+    {
+     "start": 102.66,
+     "end": 105.1,
+     "n": 4
+    },
+    {
+     "start": 105.1,
+     "end": 106.98,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/147_baku_topcu.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.618,
+     0.0,
+     0.942,
+     1.0
+    ],
+    "odak_y": 0.4,
+    "baslik": "Kafkas İslam Ordusu topçuları, 1918 · kamu malı",
+    "kaynak": "Wikimedia Commons",
+    "lisans": "Kamu malı"
+   }
+  }
+ ],
+ "surum": "v1"
+}
