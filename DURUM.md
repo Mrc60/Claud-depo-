@@ -1,3 +1,4 @@
+- 05.12.2026 17:05 (Hesap 1): #147 v2 video (r231, 107 sn) TEK1e gönderildi: belgeler genişten yakına (yaklas), belge sahnesi azaldı, mezar taşı yakın, TBMM binası eklendi. kontrol.py video 0 hata. Kendi bulgum: 44-60 sn arası iki belge art arda (TBMM s.77 + gazete manşeti, ~16 sn), kurala aykırı; düzeltme önerildi, TEK1 kararı bekleniyor.
 - 05.12.2026 14:50 (Hesap 1): #147 Sütlüce/Nuri Killigil v1 video (r230, 107 sn) TEK1'e gönderildi. Senaryo v3 (GPT metni, Claude düzeltmesi, 3 kontrol temiz). kontrol.py video 0 hata. Not: açılış (kordon, 0-4 sn) koyu; TEK1'e düzeltme önerildi. Onay bekleniyor.
 - [04.12.2026 02:12, Hesap 1] #144 Terakkiperver v1 video (18 sahne, 104 sn) TEK1'e gönderildi; #143 v5 + set + kapak promptu verildi.
 - [05.12.2026 04:00, Hesap 1] #146 Onbeşliler v1 video (r229, 76 sn, 13 sahne) TEK1'e gönderildi; kontrol.py bolum+video 0 hata. Senaryo TEK1'in kendi metni (SORU-CEVAP AKIŞI kuralı CLAUDE.md 5). Onay bekleniyor.
