@@ -144,7 +144,7 @@ Hiçbir fikrin bilgisi doğrulanmadı; görsel taraması yapılmadı. Sıra TEK1
 | 124 | Harem dizilerdeki gibi miydi | ÖNERİLDİ (GPT) (GPT listesi 01.12) |
 | 125 | Fatih zehirlenerek mi öldü (1481) | ÖNERİLDİ (GPT); Fatih portresi #89'da kullanıldı (GPT listesi 01.12) |
 | 126 | Hilafet gerçekten Mısır'dan mı getirildi (1517) | ÖNERİLDİ (GPT); din, orta risk (GPT listesi 01.12) |
-| 127 | 16 Mart 1920 İstanbul'un işgali, Meclis basıldı, Malta sürgünleri | ÖNERİLDİ (GPT, TEK1 👍) (GPT listesi 01.12) |
+| 127 | 16 Mart 1920 İstanbul'un işgali, Meclis basıldı, Malta sürgünleri | SEÇİLDİ #148 (TEK1 06.12.2026 00:51), araştırma promptu verildi |
 | 128 | İzmir yangını 1922: sorumluluk tartışması | 14 OCAK SONRASI; etnik kavga riski (GPT listesi 01.12) |
 | 129 | 1944 Irkçılık-Turancılık davası | 14 OCAK SONRASI (TEK1 👍) (GPT listesi 01.12) |
 | 130 | Menemen olayı 1930 | 14 OCAK SONRASI (GPT listesi 01.12) |

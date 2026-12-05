@@ -1,3 +1,4 @@
+- 06.12.2026 00:55 (Hesap 2): #148 seçildi: 16 Mart 1920 Meclis baskını, Malta, Ankara Meclisi (TEK1). Araştırma promptu verildi, raporlar bekleniyor.
 - 05.12.2026 19:30 (Hesap 2): DEVİR ALINDI; DIZIN.md #141-#147 eklendi. Bekleyen TEK1 kararları TEK1e hatırlatıldı (#146 esir, #147 44-60 sn belge, #145 X, #144/#141).
 - #146 v2 VİDEO HAZIR (05.12.2026 22:26, Hesap 2): Releases video-2026-12 146_onbesliler_r234.mp4, kontrol.py video 0 hata 0 uyarı, çalışmada uyarı yok; TEK1e gönderildi. r229 kullanılmasın.
 - #146 v2 (05.12.2026 22:15, Hesap 2, TEK1 "Tamam değiştir"): sahne 3 ve 13 esir fotoğrafları çıkarıldı; yerine 146_ordu_fesli (Bain/LOC, tarihsiz, kamu malı) ve 146_galicya1916 (XV. Kolordu, Galiçya 15.08.1916, kamu malı). Senaryo, ses, set146 aynı. Yerel kontrol.py video 0 hata; GitHub üretimi bekleniyor. Önceki r229 yerine yeni video kullanılacak.
