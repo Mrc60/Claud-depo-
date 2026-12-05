@@ -1,4 +1,5 @@
 - [04.12.2026 02:12, Hesap 1] #144 Terakkiperver v1 video (18 sahne, 104 sn) TEK1'e gönderildi; #143 v5 + set + kapak promptu verildi.
+- [05.12.2026 04:00, Hesap 1] #146 Onbeşliler v1 video (r229, 76 sn, 13 sahne) TEK1'e gönderildi; kontrol.py bolum+video 0 hata. Senaryo TEK1'in kendi metni (SORU-CEVAP AKIŞI kuralı CLAUDE.md 5). Onay bekleniyor.
 - [04.12.2026 01:15, Hesap 1] #143 v5 video (d371edd) hazır, TEK1'e gönderildi; onay bekliyor. #144 ses geldi (104 sn), transkript + görsel indirme çalışıyor.
 # DURUM — şu anki işler (son güncelleme: 04.12.2026 05:59, Hesap 2)
 - #142 Abdülhamid: video v2 hazır (TEK1 18:03 düzeltmeleri: 14-20 sn takası, söz sahnesinde Abdülhamid, Jön Türk/1877 Meclis görselleri; 31917bd), kontrol.py video 0 hata; TEK1 setleri istedi, set142 verildi (kontrol 0 hata). Kapak promptu verildi.
