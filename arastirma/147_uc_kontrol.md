@@ -1,29 +1,23 @@
-# #147 — 3 KONTROL (TEK1 05.12.2026 13:57 kuralı) — Hesap 1
-senaryo_md5: ac750a224e00acffb8ab57c14d326f80
+# #147 — 3 KONTROL (v3: ChatGPT metni, Claude düzeltmesi) — Hesap 1, 05.12.2026 14:25
+senaryo_md5: 20c02e1d74ddbe33268f126505e3cfaf
+Önceki sürüm (v2, Claude): 147_senaryo_v2_claude.txt — o sürümün 3 kontrolü de TEMİZ'di.
 
-## 1. KAYNAK (her cümle kaynağından yeniden açıldı; sayı/tarih/isim/alıntı birebir karşılaştırıldı)
-- Bulunan ve düzeltilen: "iki bin havan mermisinin durduğu depo" ÇIKARILDI. Yeni Sabah s.3 "söylendiğine göre" zemin anbarı diyor; Karaköse bir yerde "depo dediği yerde 2000", bir yerde "diğer bir depoda 2000" diyor → kaynaklar çelişiyor.
-- Bulunan ve düzeltilen: mezar taşı "28 kişi" (önce küçük görselden 29 okunmuştu); metinde sayı yok.
-- "On altı gün": 2 Mart → 18 Mart 1949 (TBMM 57. Birleşim) = 16 ✓. Bakan alıntısı TBMM s.68 ile harfi harfine ✓.
-- "Suriye ve Mısır izni verilmedi" TBMM s.77 ✓ (Pakistan'a verildi; metinde sadece iki ülke adı geçtiği için yanıltıcı değil).
-- "Kasıt var mı" Yeni Sabah 3.3.1949 s.1 başlık bloğu, gözle ✓.
-- Kaynak tablosu: kontrol.py kaynak 0 hata.
-SONUÇ: TEMİZ (2 düzeltmeden sonra)
+## 1. KAYNAK
+- GPT'nin eklediği "art arda üç BÜYÜK patlama": "büyük" Valilik tebliğinde yok ("üstüste vukua gelen üç infilâk") → çıkarıldı.
+- "İçeride onlarca insan vardı": Cumhuriyet 3.3.1949 s.4 "dün 125 kişi çalışmıştır" + TBMM "mütebakisi işçidir" (yaklaşık 20 işçi) → "onlarca" destekli.
+- "Bir daha hiç görülmedi", "altı itfaiye eri", "Suriye ve Mısır izni", "Kasıt var mı", termometre, bakan alıntısı, "on altı gün": v2 ile aynı kaynaklar, birebir kontrol edildi ✓.
+- "cevabını aradığımız soru hâlâ aynı" (bugün de bilinmiyor): Türkgün/AA 2025 özeti "bugüne kadar aydınlatılamadı" + Özarslan ✓.
+SONUÇ: TEMİZ (1 düzeltmeden sonra)
 
-## 2. HUKUK (suç/fail isnadı, kişilik hakkı, ölülerin hatırası, etnik/dinî, platform, telif)
-- Hiçbir kişi, devlet ya da topluluk fail gösterilmiyor; İsrail, Yahudi, Arap adı yok. "Sabotaj" yalnızca dönemin şüphesi ve bugünkü anlatı olarak, soru biçiminde.
-- İhmal iddiası bir milletvekiline dayandırıldı ("bir milletvekili söyledi"), mahkeme kararı gibi sunulmadı. Fabrika müdürü ve yargılananların adı yok (yargılama sonucu tek kaynaklı).
-- Nuri Paşa'ya yasa dışı satış isnadı yok: sadece "izin istedi, verilmedi" (resmî tutanak).
-- Ölüler için "hayatını kaybetti"; ceset/uzuv ayrıntısı yok; çocuk ve "Burhan" imzalı fotoğraf kullanılmıyor.
-- Bakü 1918 ve Ermeni meselesi metinde yok (yükleme setinde de "Bakü'yü kurtardı" gibi ifade kullanılmayacak).
-- Facebook: Suriye/Mısır 1949 bağlamında; güncel siyaset yok. Risk düşük.
-- Alıntılar kısa, resmî tutanak ve gazete başlığı.
-SONUÇ: TEMİZ
+## 2. HUKUK
+- GPT kapanışındaki "göz göre göre gelen bir ihmal" ÇIKARILDI: ihmalin bilinçli/öngörülebilir olduğu yargısı ekliyordu; belgede yok, yargılama sonucu bilinmiyor. "bir ihmalin sonucu mu" olarak kaldı.
+- Fail isnadı yok; İsrail/Yahudi/Arap adı yok; ihmal bir milletvekiline dayandırılıyor ✓.
+- Ölüler "hayatını kaybetti" ✓.
+SONUÇ: TEMİZ (1 düzeltmeden sonra)
 
-## 3. ANLAM (metin baştan sona izleyici gözüyle okundu)
-- Bulunan ve düzeltilen: açılıştaki "Çoğumuz bunu bir kaza diye biliriz" yaygın anlatının TERSİYDİ; bugün çoğunlukla sabotaj anlatılıyor (TRT, Milliyet, Sabah özetleri). Açılış buna göre yeniden yazıldı.
-- "Kapsül" terimi açıklandı ("mermileri ateşleyen kapsüller").
-- "Bir daha görülmedi" + sonraki "de hayatını kaybetti" → Nuri Paşa'nın da öldüğü anlaşılıyor.
-- Kapanış sorusunun cevabı videoda verilmiyor; iki taraf da ("ihmal" ve "sabotaj") belgeli cümleyle sunuldu.
-- Açılış sorusu son 3 senaryodan farklı (kontrol.py).
+## 3. ANLAM
+- Açılış: "Bir fabrika patladı… onlarca insan… başında Nuri Paşa" sonra yaygın inanış (sabotaj) ve Meclis ihtimali → doğru sırayla.
+- "Kasıt var mı?" tırnaksız yazıldı (ses için; kontrol.py soru sonrası duraklamayı tırnak yüzünden görmüyordu).
+- Kapanış sorusunun cevabı videoda yok ✓.
+- Sabit kapanış GPT'de değişmişti ("Siz ne düşünüyorsunuz? ... unutmayın") → kanal cümlesine döndürüldü.
 SONUÇ: TEMİZ (1 düzeltmeden sonra)
