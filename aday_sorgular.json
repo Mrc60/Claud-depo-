@@ -1,18 +1,20 @@
 {
  "bolum": 147,
  "min_w": 500,
- "sorgular": [
-  "Hüsnü Çakır",
-  "Hüseyin Hüsnü Çakır",
-  "Türkiye Büyük Millet Meclisi 1949",
-  "Grand National Assembly of Turkey 1940s",
-  "TBMM Genel Kurul 1940",
-  "Golden Horn 1940s",
-  "Haliç Sütlüce",
-  "Istanbul 1949 fire",
-  "Şemsettin Günaltay",
-  "Nuri Killigil"
- ],
+ "sorgular": [],
  "incele": [],
- "indir": []
+ "indir": [
+  {
+   "file": "File:2nd Turkish Grand National Assembly, late 1940s (16665085570).jpg",
+   "ad": "147_tbmm_bina_1940lar.jpg"
+  },
+  {
+   "file": "File:Nuri Killigil 1.jpg",
+   "ad": "147_sehitlik_genis.jpg"
+  },
+  {
+   "file": "File:Nuri Killigil 3.jpg",
+   "ad": "147_sehitlik_genis2.jpg"
+  }
+ ]
 }
