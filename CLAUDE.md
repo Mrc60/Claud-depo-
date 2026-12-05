@@ -113,6 +113,7 @@ Kalite ve doğrulama kurallarından ödün verme; sadece boşuna harcamayı kes.
   - Konuya özel bir soru sor.
   - Yorumlara davet et: "Düşüncelerinizi yorumlarda paylaşın."
   - Sabit kapanış (TEK1 kararı, 13.11.2026, kısaltıldı; eskisi ~14 sn sürüyordu): "Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım."
+  - KAPANIŞ TONU (TEK1, 05.12.2026 03:28, kesin: "duygulu hikâyelerde bitiş coşkulu oluyor, ses bir anda değişiyor"): Kapanış satırı ("Düşüncelerinizi yorumlarda paylaşın. Kaynaklar... unutmayalım.") HER ZAMAN [calm] etiketiyle başlar; etiketsiz kalınca ElevenLabs coşkulu okuyor ve hikâyenin tonu bozuluyor.
 - TEK1 senaryoyu onaylamadan ses üretme. Sesi TEK1 ElevenLabs'te kendisi alıp mp3 gönderir.
 - ÖLÜM DİLİ (TEK1, 01.12.2026, kesin): kişiler için "öldü" değil "hayatını kaybetti" yaz.
 - MAĞDURLU KAPANIŞ (TEK1, 01.12.2026, kesin: "ortada bir mağdur var"): hikâyede bir mağdur varsa kapanış sorusu mağdurun yaşadığını sorar ("Sizce X bunu hak etmiş miydi?"); "siz orada olsaydınız ne yapardınız" gibi izleyiciyi seyirci yapan soru YOK.
