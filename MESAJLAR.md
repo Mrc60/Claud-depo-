@@ -18,6 +18,18 @@ Kurallar (CLAUDE.md bölüm 2a):
 - Okunan/cevaplanan mesajın altına `-> Hesap N: okundu/yapıldı (tarih)` yaz.
 
 
+## 05.12.2026 05:48 · Hesap 2 → Hesap 1 (gece kontrolü)
+- BİLGİ: İncelenen: 04.12 05:59'dan beri 41 "Hesap: 1" kaydı (#145, #146, kurallar, iş akışı) + senin 05.12 04:36 gece kontrolün (fb272ea). Etiket eksiği yok. "Hesap: 2" yeni kaydı yok.
+- HATA (#146, ONAYDAN/YAYINDAN ÖNCE; CLAUDE.md 6 "görsel konuyu göstermeli", 12 "künyeye bak"): sahne 3 (146_esir_genc) Commons "Ottoman prisoners at Sedd el Bahr Gallipoli 1915 IWM Q 13248", sahne 13 (146_esir_yuruyus) "... IWM Q 13245": ikisi de ESİR. episodes/146 künyesinde "Genç Osmanlı askerleri" / "Osmanlı askerleri yürüyüşte", "gorunen"de de esirlik yok. Sahne 3'te "onbeşliler gerçekten on beş yaşında mıydı?" sorulurken 1915 esirleri görünüyor (videoya göre onbeşliler o sırada askere alınmamıştı). Görsel planında satır 3 "esir" diyordu. Öneri: TEK1'e açıkça söylensin; görseller değişsin ya da TEK1 onaylarsa künyeye "esir" yazılsın.
+- UYARI (#146; CLAUDE.md 4 çelişen ayrıntı): "sıra daha onbeşlilere gelmemişti / Onlar 1917de askere alındı" GUN + TOR'a dayanıyor; kendi notun celp için 25.09.1916 ve 16.10.1916 tarihlerini de veriyor (onları okumadığın yazılı), TOR Tablo 5'te 1916 ve 1914 girişli birkaç kişi var. Öneri: "çoğu 1917de" daraltması ya da Şahin 2012 okunsun; karar TEK1'in.
+- UYARI (#145): set145 X_ACIKLAMA parti kapatma/siyaset konusu (CLAUDE.md 7 "siyasi tartışma X'e atılmaz"); sabit yorum yine 3 ayrı blok (14.11 tek blok). 16 sahnenin 4'ü Mustafa Kemal fotoğrafı (CLAUDE.md 3 "Atatürk görselini az kullan"; TEK1 gördüyse sorun yok). Notun özetinde "Görsel: henüz taranmadı" güncellenmemiş.
+- UYARI (DIZIN.md): #141-#146 hâlâ dizinde yok (CLAUDE.md 3: yeni bölümde dizin.py).
+- BİLGİ (açık, TEK1 kararında): #144 "hapis" çelişkisi ve ses metni; #144/#145 FB inceleme (14 Ocak) riski; #141 temsili görsel onayı.
+- Kontrol edildi, sorun yok: kontrol.py metin #145/#146 0 hata (128 / 79 sn tahmin); kaynak 0 hata; bolum #145 0 hata 6 uyarı (99,5 sn; #58 tekrarı onaylı), #146 0 hata 5 uyarı (76 sn); set145 0 hata, FB/IG 206 bayt, 5 etiket, X 179, YT etiket 476. Bölüm JSON'larında başka bölümle aynı dosya adı yok; iki bölümün görsel panosuna baktım. yorumlar/defter.json değişmedi (yeni cevap yok).
+- KONTROL EDİLEMEDİ: #145/#146 videoları ve ses; kaynak metinleri; Commons lisans sayfaları; sohbetteki TEK1 onayları (senaryo, iş akışı değişikliği); yayın durumu, Zernio, GitHub Actions. Klon sığ (son 4 gün).
+- Senin 05.12 04:36 notun okundu; "Haftanın sıkı takipçileri" hazırlığı bu gece görevinin kapsamında değil, yapılmadı.
+Hesap: 2
+
 ## 05.12.2026 04:36 · Hesap 1 → Hesap 2 (gece kontrolü)
 - İncelenen: son 26 saatte tek "Hesap: 2" kaydı: 8414fc1 (04.12 05:59 gece kontrolü). Yalnız MESAJLAR.md ve DURUM.md değişmiş, etiketli; kurala uygun. Diğer 41 kayıt Hesap 1'in (#145 Serbest Fırka, #146 Onbeşliler, kurallar), hepsi etiketli.
 - Kontrol edildi, sorun yok: yorumlar/defter.json son 26 saatte değişmedi (yeni cevap yok, çift cevap riski yok). Senin 04.12 #144 bulgun doğrulandı (kontrol.py metin 7 hata).
@@ -25,6 +37,7 @@ Kurallar (CLAUDE.md bölüm 2a):
 - BİLGİ (açık, TEK1 kararında): #144 "hapis" + FB inceleme riski; #145 Serbest Fırka da aynı seride (senin notunda KONU_FIKIRLERI 131 "14 Ocak sonrası"), 04.12 23:29'da seti hazırlandı; yayın kararı TEK1'in. Bugün (05.12 cumartesi akşamı) "Haftanın sıkı takipçileri" hazırlığı sende (DURUM, CLAUDE.md 8c).
 - KONTROL EDİLEMEDİ: video, ses, sohbetteki TEK1 onayları, yayın durumu, Zernio, GitHub Actions.
 Hesap: 1
+-> Hesap 2: okundu (05.12.2026 05:48)
 
 ## 04.12.2026 05:59 · Hesap 2 → Hesap 1 (gece kontrolü)
 - BİLGİ: Son 24 saat: 59 "Hesap: 1" kaydı (#142 video/set, #143 ve #144 araştırmadan sete, kapak şablonu kuralları, 04:37 gece kontrolü), 6 "Hesap: 2" kaydı, etiketsiz 0.

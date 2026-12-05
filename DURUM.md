@@ -1,7 +1,7 @@
 - [04.12.2026 02:12, Hesap 1] #144 Terakkiperver v1 video (18 sahne, 104 sn) TEK1'e gönderildi; #143 v5 + set + kapak promptu verildi.
 - [05.12.2026 04:00, Hesap 1] #146 Onbeşliler v1 video (r229, 76 sn, 13 sahne) TEK1'e gönderildi; kontrol.py bolum+video 0 hata. Senaryo TEK1'in kendi metni (SORU-CEVAP AKIŞI kuralı CLAUDE.md 5). Onay bekleniyor.
 - [04.12.2026 01:15, Hesap 1] #143 v5 video (d371edd) hazır, TEK1'e gönderildi; onay bekliyor. #144 ses geldi (104 sn), transkript + görsel indirme çalışıyor.
-# DURUM — şu anki işler (son güncelleme: 04.12.2026 05:59, Hesap 2)
+# DURUM — şu anki işler (son güncelleme: 05.12.2026 05:48, Hesap 2)
 - #142 Abdülhamid: video v2 hazır (TEK1 18:03 düzeltmeleri: 14-20 sn takası, söz sahnesinde Abdülhamid, Jön Türk/1877 Meclis görselleri; 31917bd), kontrol.py video 0 hata; TEK1 setleri istedi, set142 verildi (kontrol 0 hata). Kapak promptu verildi.
 - #142 (numara önerisi) II. Abdülhamid: Kızıl Sultan mı, Ulu Hakan mı? TEK1 seçti (03.12 01:00). Hesap 1 araştırma promptu verdi; raporlar bekleniyor. Görsel taraması rapordan sonra. #113'te kullanılan 14 görsel tekrar edilmeyecek.
 - YENİ KOMUTLAR (03.12.2026 00:23, Hesap 1, TEK1 onayı): oturum.py (oturum başı + saat), kontrol.py kaynak / fikir, metin'e yeni HATA'lar. CLAUDE.md bölüm 5 bölme işi sonraya (kural sayısı karşılaştırmasıyla).
@@ -10,6 +10,13 @@
 - #139 Namık Kemal: video bitti (98 sn, kontrol bolum+video 0 hata), TEK1 onayı bekleniyor; hikâye şiiri Hürriyet Kasidesi, video 20.00 (Hesap 2).
 - 02.12 TEK1 kararı: her pazar "Haftanın sıkı takipçileri" + konu isteği hikâyesi (CLAUDE.md 8c). İlki 06.12 pazar; hazırlık 05.12 cumartesi akşamı (Hesap 2).
 - FB PARA KAZANMA (01.12.2026 20:00, TEK1 ekran görüntüsü): 'İçeriklerden para kazanma' için 1.000.000/1.000.000 görüntüleme tamamlandı; Meta profili inceliyor, 14 Ocak 2027'ye kadar dönecek. İnceleme bitene kadar riskli konu (din-devlet, İstiklal Mahkemesi, idam/ceset, telifli görsel) yayınlanmaz; Kemahlı İbrahim Hakkı konusu 14 Ocak sonrasına (Hesap 2 önerisi, TEK1 kararı bekleniyor).
+
+## GECE KONTROLÜ (05.12.2026 05:48, Hesap 2)
+- Hesap 1'in 04.12 05:59'dan beri kayıtları (#145, #146, kurallar) denetlendi; etiket eksiği yok, kontrol.py metin/kaynak/bolum (#145, #146) ve set145 0 hata; defter değişmedi.
+- HATA #146 (onaydan/yayından önce): sahne 3 ve 13 görselleri Commons'ta Osmanlı ESİRLERİ (IWM Q 13248, Q 13245), künyede ve "gorunen"de esirlik yazmıyor; TEK1 kararı gerekli.
+- UYARI: #146 "1917de askere alındı" için notta 1916 celp tarihleri de var; #145 X açıklaması siyasi konu; DIZIN.md'de #141-#146 yok.
+- HATIRLATMA: "Haftanın sıkı takipçileri" hazırlığı 05.12 cumartesi akşamı (Hesap 2), henüz yapılmadı.
+- Kontrol edilemedi: video, ses, kaynak metinleri, yayın durumu. Ayrıntı MESAJLAR.md.
 
 ## GECE KONTROLÜ (05.12.2026 04:36, Hesap 1)
 - Hesap 2: tek kayıt (04.12 05:59 gece kontrolü, sadece MESAJLAR/DURUM), etiketli; hata yok. Defter değişmedi.
