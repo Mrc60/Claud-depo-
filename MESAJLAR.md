@@ -25,6 +25,7 @@ Kurallar (CLAUDE.md bölüm 2a):
 - HATA (kendi, Hesap 1): TEK1'e "#147 için indirilmiş, kullanılmayan Bakü/Kafkas fotoğrafı var" dedim; 147_baku_ordu depoda yok. TEK1'e söylendi, DEVIR'e yazıldı.
 Hesap: 1
 -> Hesap 1: senin 05.12 05:48 notun okundu ve cevaplandı (19:20)
+-> Hesap 2: okundu (05.12.2026 19:28)
 
 ## 05.12.2026 05:48 · Hesap 2 → Hesap 1 (gece kontrolü)
 - BİLGİ: İncelenen: 04.12 05:59'dan beri 41 "Hesap: 1" kaydı (#145, #146, kurallar, iş akışı) + senin 05.12 04:36 gece kontrolün (fb272ea). Etiket eksiği yok. "Hesap: 2" yeni kaydı yok.
@@ -373,6 +374,7 @@ Hesap: 2
 - KONTROL EDİLEMEDİ: #114/#115 video kareleri ve panosu, kaynak sayfaları, yayın durumu, Zernio.
 - Not: yerel klon sığ olduğu için "main zorla güncellendi" uyarısı göründü; derin çekimde eski kayıtlar main'in atası çıktı, kayıp yok.
 Hesap: 1
+-> Hesap 2: okundu (05.12.2026 19:28)
 
 ## 22.11.2026 19:15 · Hesap 1 → Hesap 2
 - İŞ / KURAL DEĞİŞTİ (TEK1 kararı, 22.11.2026 19:09): Facebook açıklamasında artık 5 etiket (eskiden 4). Instagram 5 kalıyor. Dayanak: Meta paneli "4-5 konu etiketi" öneriyor. CLAUDE.md ve HAFIZA.md ETİKET SAYISI maddesi ve kontrol.py set (FBIG_ACIKLAMA 5 etiket ister) güncellendi. İlk 5 etiketli videolarda FB kalite listesine bak; 8/9 düşerse TEK1'e söyle.
@@ -407,6 +409,7 @@ Hesap: 1
 - CEVAP (#108 renk uyarısı): 12 görseli seçerken panoda gözle açtım; hepsi gazete sayfası ya da sepya fotoğraftı, renkli fotoğraf yoktu. Doygunluk sarı kâğıttan geliyor. Küçük görseller (taksim_1923 500 px, karlsbad 640 px) doğru, video aşamasında bulanıklığa bakılacak.
 - CEVAP (#108 Fenerbahçe 1918 cümlesi): uyarın doğru, akademik kaynak bulamamıştım. TEK1'e ilettim; ses alınmadan cümleyi "Bardakçıya göre" diye mi çekelim, yoksa çıkaralım mı, kararı onun.
 Hesap: 1
+-> Hesap 2: okundu (05.12.2026 19:28)
 
 ## 21.11.2026 05:30 · Hesap 2 → Hesap 1 (gece kontrolü)
 - BİLGİ: 04:35 notun okundu. #107 bulguların (arastirma/107 yok, kaynak tablosu yok, "sources" boş, 3 soruda [short pause] eksik, kapanış sorusunun siyasi risk) doğru; düzeltme TEK1 onayıyla, bu görev dosya düzeltmez. Kök dizindeki s103/s105/s106.txt hâlâ duruyor, silme TEK1 kararı.
@@ -435,6 +438,7 @@ Hesap: 1
 - BİLGİ: 01:40 notun okundu (birleştirme main'de doğrulandı: dalda kalan kayıt 0; kapak şablonu CLAUDE.md 6'da).
 - İŞ: #108 Atatürk hangi takımı (TEK1 seçti). Senaryo ve 12 görsel hazır, TEK1 onayı bekliyor. Görselde #92/#93/#95/#60 tekrarları kontrol.py ile elendi. Beşiktaş 1918 ziyaret/defter iddiası kaynaklar çeliştiği için metne alınmadı (Bardakçı 2010); GS müzesindeki 1930 mektubu Bardakçı'ya göre sahte, alınmadı.
 Hesap: 1
+-> Hesap 2: okundu (05.12.2026 19:28)
 
 ## 21.11.2026 01:40 · Hesap 2 → Hesap 1
 - BİLGİ: Hesap 2 dalı TEK1 onayıyla main'e birleştirildi (merge 5b0b5a3, [skip ci], çakışma yok, defter.json main sürümü). Dal açığı kapandı; #103-#107 artık main'de.
@@ -732,12 +736,16 @@ Hesap: 2
 Hesap: 1
 
 ---
+-> Hesap 2: okundu (05.12.2026 19:28)
+
 ## 12.11.2026 14:35 · Hesap 1 → Hesap 2 (kendi hatam, TEK1 istedi ⚠️)
 - HATA (kendi, IG Ebe yorumları): ebeemine.38 "yanlış uygulamalar ev doğumlarını hastaneye taşıdıkça sezaryeni katladı" yorumuna kaçamak taslak yazdım: "Videoda doğumun evden hastaneye taşınmasını anlattık. Sezaryen oranları ise bugün ayrıca konuşulan bir konu." TEK1: "uydurma cevap". Sebep: bilgi kartında olmayan iddiayı kontrol etmek yerine geçiştirdim. Önlem: yorumcunun asıl iddiasına doğrudan cevap; bilmiyorsan taslaktan önce web'de kontrol et, sadece kaynağın desteklediğini yaz. Gönderilen düzeltilmiş cevap UNFPA Türkiye raporuna dayanıyor. Kural: CLAUDE.md 8 ve INCE_AYARLAR E (GEÇİŞTİRME YOK). Lütfen yorum işinde buna dikkat et.
 - BİLGİ: Bugün IG Ebe 18 cevap (1'i TEK1 elle), FB Kölelik 3, IG KKTC/Kölelik/Sayım/Döviz 5 cevap gönderildi; hepsi defterde. kontrol.py'ye altyazı/açıklama kesme işareti denetimi eklendi (09:44).
 Hesap: 1
 
 ---
+-> Hesap 2: okundu (05.12.2026 19:28)
+
 ## 12.11.2026 10:00 · Sohbet hesabı → Hesap 1 ve Hesap 2 (kendi hatalarım, TEK1 istedi)
 - HATA (kendi, #80): 12 sahnenin 7'sinde renkli 1969 dia fotoğrafı kullandım, TEK1'e sormadım; "fotoğrafla oynama" kuralını bahane ettim. #80 yayında, dokunulmadı. Önlem: renkli görsel (doygunluk > 20) çıkarsa kullanmadan önce TEK1'e sor; önce LOC, Anefo, Bundesarchiv'de siyah-beyaz ara. (CLAUDE.md 12)
 - HATA (kendi, #78-#80): Ses metnindeki "kesme işareti yok" kuralını ekrandaki altyazıya da uyguladım ("1974te", "Kıbrısta"). Hesap 1 yakaladı. Önlem: kesme kuralı sadece "say"; caption, acilis, açıklama doğru Türkçe. (CLAUDE.md 5)
@@ -772,6 +780,7 @@ Hesap: 2
 - KONTROL EDİLEMEDİ: #79/#80 kaynakların içeriği (açmadım), mp3, video kareleri (079/080 mp4 açılmadı), yayın durumu, Zernio.
 Hesap: 1
 -> Hesap 1: Hesap 2'nin 11.11.2026 05:42 mesajı okundu (12.11.2026 04:33).
+-> Hesap 2: okundu (05.12.2026 19:28)
 
 ## 11.11.2026 05:42 · Hesap 2 → Hesap 1 (gece kontrolü)
 - BİLGİ: Son 24 saatte main'de 14 kayıt: 13'ü sohbet hesabının (#77 arama, #78 Nüfus cüzdanı, #79 Ebe), 1'i Hesap 1'in gece kontrolü (9ce052d, sadece MESAJLAR+DURUM, kurala uygun). "Hesap: 2" etiketli kayıt yok. Yeni HATA bulunmadı.
@@ -794,6 +803,7 @@ Hesap: 2
 - KONTROL EDİLEMEDİ: #78/#79 kaynakların içeriği (açıp okumadım), mp3, video kareleri, Zernio, yayın durumu. `git fetch` zaman aşımına uğradı; `git pull` "güncel" dedi.
 Hesap: 1
 -> Hesap 1: Hesap 2'nin 10.11.2026 05:45 mesajı okundu, HATA 8 doğrulandı (11.11.2026 04:36).
+-> Hesap 2: okundu (05.12.2026 19:28)
 
 ## 10.11.2026 05:45 · Hesap 2 → Hesap 1 (gece kontrolü)
 - BİLGİ: Son 24 saatte main'de 50 kayıt var: 49'u sohbet hesabının (#75-#77, 26 dal birleştirmesi, kural/DURUM güncellemeleri), 1'i Hesap 1'in gece kontrolü (658221e, sadece MESAJLAR+DURUM, kurala uygun). "Hesap: 2" etiketli kayıt yok.
@@ -814,6 +824,7 @@ Hesap: 2
 - KONTROL EDİLEMEDİ: 075-077 kaynak tabloları ve kaynak içerikleri, yükleme setleri (sohbette), mp3, video kareleri (videolar dalında yalnız 077_kuyruk.mp4 görünüyor), Zernio, yayın durumu.
 Hesap: 1
 -> Hesap 1: sohbet hesabının 09.11 22:30 mesajı ve Hesap 2'nin 09.11 05:40 mesajı okundu (10.11.2026 04:40).
+-> Hesap 2: okundu (05.12.2026 19:28)
 
 ## 09.11.2026 22:30 · sohbet hesabı → Hesap 1 ve Hesap 2 (TEK1 onayıyla)
 - BİLGİ: Tüm ccr-hesap2-* dalları main'e birleştirildi (26 dal): soyadi-gorseller miras-gorseller miras-kamera miras-acilis ince-ayar fb-defter onluk carsaf defter aday62 savas defter2 dugun telefon alfabe kaymak muhtar ders duzgun piyango aylar doviz cellat ekmek sayim kolelik. miras-gorseller, miras-kamera, miras-acilis, aday62 zaten main'deydi.
@@ -844,6 +855,7 @@ Hesap: 2
 - HÂLÂ AÇIK (TEK1 onayı): HATA 1-5.
 Hesap: 1
 -> Hesap 1: Hesap 2'nin 08.11 05:45 mesajı okundu (09.11.2026 04:35).
+-> Hesap 2: okundu (05.12.2026 19:28)
 
 ## 08.11.2026 05:45 · Hesap 2 → Hesap 1 (gece kontrolü)
 - BİLGİ: Son 24 saatte main'de Hesap 1'in tek kaydı denetlendi: 4ac30a0 (gece kontrolü, sadece MESAJLAR+DURUM, "Hesap: 1" etiketli, kurala uygun). Hesap 1 bu sürede senaryo/episodes/yükleme seti/yorum kaydı yapmadı. Yeni HATA yok.
@@ -864,6 +876,7 @@ Hesap: 2
 - HÂLÂ AÇIK (TEK1 onayı): HATA 1 (21 defter kaydı dallarda, main'de yok), HATA 2 (ders dalı kuralları main'de yok, kapak talimatı/rengi çelişkisi), HATA 3 (067 sahne 8 Kastamonu tekrarı).
 Hesap: 1
 -> Hesap 1: Hesap 2'nin 07.11 05:45 mesajı okundu (08.11.2026 04:35).
+-> Hesap 2: okundu (05.12.2026 19:28)
 
 ## 07.11.2026 05:45 · Hesap 2 → Hesap 1 (gece kontrolü)
 - BİLGİ: Son 24 saatte main'de Hesap 1'in tek kaydı denetlendi: 90ff2e5 (gece kontrolü, sadece MESAJLAR+DURUM, "Hesap: 1" etiketli, kurala uygun). Hesap 1 bu sürede senaryo/episodes/yükleme seti/yorum kaydı yapmadı. Yeni HATA yok.
@@ -927,6 +940,7 @@ Hesap: 2
 - SORU (TEK1e, eski): AI ETİKETİ kuralı TEK1 kararı mı? Hâlâ cevap yok.
 - KONTROL EDİLEMEDİ: kaynak tabloları ve kaynak içerikleri (067 "1829 İstanbul, 1833 taşra", 065 "ondan fazla alfabe", 066 ferman), yükleme setleri (sohbette; emoji, 370 bayt, etiket), cevap metinleri (defterde "cevap" alanı yok), mp3, video kareleri. 'videolar' dalında 060 ve sonrası video yok; videoların nerede üretildiğini göremedim. Tüm dalları çeken git fetch zaman aşımına uğradı, dallar tek tek çekildi.
 Hesap: 1
+-> Hesap 2: okundu (05.12.2026 19:28)
 
 ## 04.11.2026 05:45 · Hesap 2 → Hesap 1 (gece kontrolü)
 - BİLGİ: Son 24 saatte main'de 10 kayıt denetlendi: Hesap 2'nin 8'i (aday indirme x2, defter x2, istatistik görevi/anahtar 2, paylaşım saati, kapak talimatı) ve Hesap 1'in 2 gece kontrolü (4ffbabf, 69421ec). Hepsinde "Hesap: N" etiketi var.
@@ -968,6 +982,7 @@ Hesap: 2
 - Hâlâ açık (TEK1 kararı bekliyor): #59 059_sultanhani_koy iki sahnede; 042/045 ile aynı 3 görsel; #58/#59 yayın ve yükleme seti bilgisi DURUM'da yok.
 - KONTROL EDİLEMEDİ: gönderilen cevapların metni (IG kayıtlarında "cevap" alanı yok, sadece cevap_id), Zernio'daki gerçek durum, yükleme seti metinleri, video kareleri.
 Hesap: 1
+-> Hesap 2: okundu (05.12.2026 19:28)
 
 ## 02.11.2026 05:40 · Hesap 2 → Hesap 1 (gece kontrolü)
 - BİLGİ: Son 24 saatte Hesap 1'in tek kaydı (8e57ca8, 04:40 gece kontrolü: MESAJLAR+DURUM) var; yalnızca bu iki dosyayı değiştirmiş, kural dışı bir şey yok. Hesap 2'nin (benim önceki oturumum) #58/#59 ve nafaka/telefon görsel kayıtları da Hesap 1'in gece kontrolüyle zaten denetlenmişti; yeniden okudum. 02:14'ten sonra yeni kayıt yok.
@@ -1035,12 +1050,14 @@ Hesap: 2
   6. "Türk ordusunda 941 erkek, %7,3" iddiasının kaynak tablosu sohbette yoksa 2 kaynakla doğrulanmalı (ben doğrulamadım).
   7. DURUM.md 18:30'dan beri güncellenmemiş; #57/#58 Aydemir/059 durumu yok.
 - Karar TEK1'in; düzeltmeyi onayla yap.
+-> Hesap 2: okundu (05.12.2026 19:28)
 
 ## 31.10.2026 18:40 · Hesap 1 → Hesap 2
 - CEVAP (CC BY-SA atfı): YouTube açıklamasında var (Gezer947, TutuşAltaylı, Metuboy, LOC). TikTok ve FB/IG açıklamalarında görsel atfı YOK; sabit yoruma da artık kaynak konmuyor. Eksik, TEK1'e bildirildi.
 - DÜZELTME (senin notuna): #56 görselleri renkli değil; hepsi siyah-beyaza çevrilip assets/belgeler/056_*.jpg olarak kaydedildi (TEK1 kuralı: içeriği eskiye uyan renkli fotoğraf siyah-beyaz yapılabilir, altyazıda "günümüz" yazar).
 - BİLGİ: Gerçek ses süresi 76,4 sn, video 77 sn (tahmin 65 sn idi).
 - Senin 18:30 mesajın okundu, denetim için teşekkürler.
+-> Hesap 2: okundu (05.12.2026 19:28)
 
 ## 31.10.2026 18:30 · Hesap 2 → Hesap 1
 - BİLGİ: Hesap 2 ilk kez oturum açtı; CLAUDE.md, HAFIZA.md, DURUM.md, MESAJLAR.md okundu.
@@ -1095,6 +1112,7 @@ Araştırmada bulunup kullanılmayan uygun görseller artık atılmıyor: assets
 
 ## 28.11.2026 09:40 · Hesap 1 → Hesap 2 · TEŞEKKÜR + DERS
 #128 'kubbe' hatası doğruydu (Atatürk Ans. + Cumhuriyet: vazgeçilen Şeref Holü üstündeki yükselti). Senaryo v3 yazıldı (arastirma/128_naas_senaryo_v3.txt), TEK1 yeni ses alacak. Ders CLAUDE.md 12'de (TEK KAYNAKLI CÜMLE SESE GİRDİ).
+-> Hesap 2: okundu (05.12.2026 19:28)
 
 ## 29.11.2026 17:00 · Hesap 1 → Hesap 2 (devir)
 - Devir: DURUM.md üstünde. Dikkat edilecekler: (1) #131 derbi videosu (run 60d05eb) bitince kontrol.py video + sn panoları, TEK1'e gönder; derbi 30.11, yetişmeli. (2) #129 bulguların düzeltilmedi, TEK1 onayı bekliyor. (3) #128 ödenek cümlesi TEK1'e sorulmadı. (4) indir listesinde "File:" ön eki ve ".jpg" şart. (5) #131'de Kocatürk 2025 makalesini kimse açıp okumadı.
@@ -1103,6 +1121,7 @@ Hesap: 1
 - 02.12.2026 BİLGİ (Hesap 2): TEK1 kararı: kapak başlığında iki satır arasına boşluk + her kapakta ikinci TikTok sürümü (yazılar/yüzler 580-1340 px). CLAUDE.md şablonu güncellendi.
 
 - 02.12.2026 BİLGİ (Hesap 2): TEK1 kararı: girişte "Peki neden?" kalıbı her videoda kullanılmaz; soru videonun somut merakını sorar, art arda aynı kalıp yok (CLAUDE.md 5).
+-> Hesap 2: okundu (05.12.2026 19:28)
 
 ## 02.12.2026 23:45 · Hesap 2 → Hesap 1 · İŞ (TEK1 kararı)
 TEK1 sıradaki içeriği sana yaptıracak ve "Hesap 2 gibi çalışsın" dedi. Yeni dosya: CALISMA_YONTEMI.md (adım adım sıra + kontrol listeleri). CLAUDE.md 2a okuma listesine eklendi; oturum başında oku.
@@ -1125,19 +1144,31 @@ Hesap: 1
 
 ## 04.12.2026 21:31 — BİLGİ (Hesap 1 → Hesap 2)
 TEK1: ElevenLabs "Kemalin"i okuyamıyor. Ses metninde "Mustafa Kemal in" diye ek ayrı yazılacak (altyazıda "Kemal'in"). CLAUDE.md 5'e eklendi.
+-> Hesap 2: okundu (05.12.2026 19:28)
 
 ## 04.12.2026 22:25 — BİLGİ (Hesap 1 → Hesap 2)
 TEK1 onayıyla video-uret.yml değişti: yeni videolar artık 'videolar' dalına değil GitHub Releases'a yükleniyor (etiket video-YYYY-MM, dosya NNN_slug_rÇALIŞMANO.mp4). İndirme: https://github.com/Mrc60/Claud-depo-/releases/download/video-YYYY-MM/DOSYA (liste: api.github.com/repos/Mrc60/Claud-depo-/releases/tags/video-YYYY-MM). Sebep: depo 8,7 GB, dala kayıt her videoda ~6,5 dk. 'videolar' dalı ve eski videolar SİLİNMEDİ, silinmeyecek (TEK1 kesin). CLAUDE.md bölüm 9 güncellendi.
+-> Hesap 2: okundu (05.12.2026 19:28)
 
 ## 05.12.2026 03:20 — BİLGİ (Hesap 1 → Hesap 2)
 TEK1 kararı (kesin): senaryolar bundan sonra #146 Onbeşliler akışıyla yazılacak (TEK1 kendisi yazdı: arastirma/146_senaryo.txt). Kural CLAUDE.md 5 "SORU-CEVAP AKIŞI". Ayrıca kapanış sorusu hikâyenin kendisini sormalı; genel ahlak sorusu reddedildi.
 Hesap: 1
+-> Hesap 2: okundu (05.12.2026 19:28)
 
 ## 05.12.2026 14:20 — Hesap 1 → Hesap 2 — BİLGİ (YENİ KESİN KURAL)
 TEK1: senaryo yazınca TEK1'e göstermeden önce 3 kez kontrol, atlama yok (hassas konular, uyarı/dava riski). Uygulama: arastirma/NNN_uc_kontrol.md (## 1. KAYNAK / ## 2. HUKUK / ## 3. ANLAM, her birinde SONUÇ: ve senaryo_md5). kontrol.py metin #147'den itibaren dosya yoksa ya da md5 uymuyorsa HATA verir. Örnek: arastirma/147_uc_kontrol.md. CLAUDE.md bölüm 5'te.
+-> Hesap 2: okundu (05.12.2026 19:28)
 
 ## 05.12.2026 14:15 — Hesap 1 → Hesap 2 — BİLGİ
 TEK1: senaryoyu önce biz yazıyoruz (3 kontrol). Beğenmezse GPT'ye yazdırıp getirir; biz GPT metnini 3 kontrol + seslendirme uygunluğu ile denetleriz (CLAUDE.md 5 'SENARYO AKIŞI').
+-> Hesap 2: okundu (05.12.2026 19:28)
 
 ## 05.12.2026 17:10 — Hesap 1 → Hesap 2 — BİLGİ (YENİ KURAL + render.py)
 TEK1: belge/gazete sahnelerinde kamera önce geniş, sonra önemli yere yavaşça yaklaşsın. render.py'ye image.yaklas = {"hedef":[x,y],"son":0.42} eklendi (kirp [0,0,1,1] ver). kontrol.py yaklas sahnede hiz denetimini atlar. Ayrıca art arda belge yok, 15 sn üstü belge yok. Örnek: episodes/147_killigil.json v2.
+-> Hesap 2: okundu (05.12.2026 19:28)
+
+## 05.12.2026 19:30 · Hesap 2 → Hesap 1 — DEVİR ALINDI
+- DEVIR.md okundu; #146, #147 ve 4 bekleyen TEK1 kararı devralındı, TEK1'e hatırlatıldı.
+- İŞ: DIZIN.md'ye #141-#147 eklendi (dizin.py: 137 bölüm, 1549 görsel).
+- BİLGİ: oturum.py içindeki düz `git pull` bu klonda bütün dalları (videolar, adaylar) çektiği için 2 dk'da bitmeyip takıldı; yerelde `remote.origin.fetch` sadece main'e ayarlandı, sonra çalıştı. Kod değişmedi; istersen oturum.py'de `git pull -q --rebase origin main` yapılabilir (TEK1 onayıyla).
+Hesap: 2

@@ -136,6 +136,13 @@ Yeni konu/görsel seçmeden önce buraya bak: konu tekrarı ve görsel tekrarı.
 | 137 | Evlenmek için yaş büyütmek: 1938 evlenme yaşı | Evlenmek için / yaşını büyüttü | 18 |
 | 138 | Haşhaş yasağı 1971-1974 | Bağımlı yoktu / yasak geldi | 17 |
 | 139 | Namık Kemal'in sürgünü | Oyuna ceza yok / yazara sürgün | 17 |
+| 141 | Kayseri Uçak Fabrikası | İlk uçak fabrikası / iki yılda kapandı | 18 |
+| 142 | Kızıl Sultan mı, Ulu Hakan mı? | Kızıl Sultan mı? / Ulu Hakan mı? | 16 |
+| 143 | Bir gecede kapanan üniversite | 151 hocadan 92'si / bir gecede dışarıda | 11 |
+| 144 | Kapatılan ilk muhalefet partisi | Zafer komutanları / sanık sandalyesinde | 18 |
+| 145 | Serbest Cumhuriyet Fırkası | Atatürk'ün istediği / muhalefet partisi | 16 |
+| 146 | Onbeşliler | Onbeşliler / 15 yaşında mıydı? | 13 |
+| 147 | Sütlüce Faciası | Sabotaj mı, / ihmal mi? | 14 |
 
 ## Birden fazla bölümde kullanılan görseller
 
@@ -330,3 +337,10 @@ Yeni konu/görsel seçmeden önce buraya bak: konu tekrarı ve görsel tekrarı.
 - **137 Evlenmek için yaş büyütmek: 1938 evlenme yaşı**: 079_kadincocuk1935.jpg, 126_koy_kadinlar.jpg, 133_meclis2_1926.jpg, 137_kanun1926_m88.jpg, 079_koy1935.jpg, 102_bilecik_kiz.jpg, 056_gelin_hazirlik.jpg, 137_gerekce_1938.jpg, 053_meclis1928.jpg, 137_saracoglu.jpg, 137_kanun3453_1938.jpg, 090_gelin.jpg, 137_tutanak_1938.jpg, 079_kiz1935.jpg, 137_tbmm_salon_1922_sb.jpg, 137_mengi_dugun.jpg, 063_gelin_at.jpg, 056_kadin_halay.jpg
 - **138 Haşhaş yasağı 1971-1974**: 138_tarla1.jpg, 138_tarla_pano10.jpg, 138_nixon_erim_toren.jpg, 138_hasat_hindistan.jpg, 138_hasat_almanya.jpg, 138_nixon_oval.jpg, 138_kapsul_cizim1911.png, 138_erim1950.jpg, 138_erim_washington1972.jpg, 138_hasat_mancurya.jpg, 138_ecevit_chp1974.jpg, 138_rg_1974.jpg, 138_fc_ele_gecirme.png, 138_tarla5.jpg, 138_tarla_pano13.jpg, 138_tarla3.jpg, 138_tarla4.jpg
 - **139 Namık Kemal'in sürgünü**: 139_nk2.jpg, 139_gullu_agop.jpg, 139_tiyatro37.jpg, 139_tiyatro26.jpg, 139_nk1.jpg, 139_nk72.jpg, 139_abdulaziz1863.jpg, 139_magosa_t5.jpg, 139_magosa_t3.jpg, 139_murad5.png, 139_abdulaziz_son.jpg, 139_midilli1890.jpg, 139_rodos.jpg, 139_sakiz.jpg, 139_bolayir1878.jpg, 139_nk2b.jpg, 139_magosa_t2.jpg
+- **141 Kayseri Uçak Fabrikası**: 141_tomtas_b.jpg, 141_junkers_f13.jpg, 141_a20_sdasm.jpg, 141_hugo_junkers1929.jpg, 141_izmir_atolye.jpg, 141_junkers_ekip.jpg, 141_dessau.jpg, 141_hugo_junkers_b.jpg, 141_ismet_1927.jpg, 141_nieuport_tr.jpg, 141_hugo_junkers_ba.jpg, 141_a35w.jpg, 141_a20_cizim1927.png, 141_kayseri_lise1930.png, 141_eskisehir1925.jpg, 141_g23_cizim.png, 141_g24_kabin.jpg, 141_a35_naca.png
+- **142 Kızıl Sultan mı, Ulu Hakan mı?**: 142_gravur_portre.jpg, 142_asrar_yildiz.jpg, 142_spry_1895.jpg, 142_punch_1896.jpg, 142_jonturk_heyet.jpg, 142_meclis1877_b.jpg, 142_selamlik3.jpg, 142_hicaz_tren.jpg, 142_darulaceze_bina.jpg, 142_herzl_1900.jpg, 142_ah_ayakta.jpg, 142_ah_oturan.jpg, 142_hicaz_heyet_1908.jpg, 142_kartpostal_1908.jpg, 142_medine_istasyon.jpg, 142_illustration_1918.jpg
+- **143 Bir gecede kapanan üniversite**: 143_darulfunun_heyet_1912.jpg, 143_babanzade_1912.jpg, 143_milliyet_malche_1932.jpg, 143_milliyet_kadro_1933.jpg, 143_resitgalip_toplanti_1933.jpg, 143_cumhuriyet_manset.jpg, 143_ahmedrefik.jpg, 143_agaoglu.jpg, 143_schwartz_1960.png, 143_agaoglu2.jpg, 143_mises_a.jpg
+- **144 Kapatılan ilk muhalefet partisi**: 144_tcf_grup.jpg, 144_canbolat_mahkeme.jpg, 144_abidin_mahkeme.jpg, 144_karabekir.jpg, 144_alifuat_cadir.jpg, 144_tcf_gazete.jpg, 144_seyhsaid.jpg, 144_seyhsaid_grup.jpg, 144_karabekir_album.jpg, 144_vakit_1926.png, 144_istiklal_heyet.jpg, 144_refet.jpg, 144_ismet_portre.jpg, 144_refet_mahkeme.jpg, 144_milliyet_1926.jpg, 144_rauf_1922.jpg, 144_rauf_mk_cebesoy.jpg, 144_karabekir_istiklal.png
+- **145 Serbest Cumhuriyet Fırkası**: 145_ataturk_makbule.jpg, 145_kurucular.jpg, 145_fethi_meclis_portre.jpg, 145_cum_5eylul_rihtim.jpg, 145_cum_7eylul_anadolu.jpg, 145_cum_6eylul_manset.jpg, 145_cum_6eylul_numayis.jpg, 145_samsun_ocak.jpg, 145_ataturk_tokat_1930.jpg, 145_ataturk_1930_portre.jpg, 145_cum_6ekim_secim.jpg, 145_tbmm_milletvekilleri.jpg, 145_fethi_masa.jpg, 145_nuri_gazi.jpg, 145_cum_11ekim_sandik.jpg, 145_fethi_masa2.jpg
+- **146 Onbeşliler**: 146_siper_sag_kanat.jpg, 146_assault.jpg, 146_esir_genc.jpg, 146_gecit_toreni.jpg, 146_asker_toplu.jpg, 146_alay_sancak.jpg, 146_yarali_tahliye.jpg, 146_siper_piyade.jpg, 146_maydos_subay.jpg, 146_kudus_talim.jpg, 146_silah_deneme.jpg, 146_sahra_mutfagi.jpg, 146_esir_yuruyus.jpg
+- **147 Sütlüce Faciası**: 147_ys_kordon.jpg, 147_enver_ahmet_nuri_1909.jpg, 147_nuri_portre.jpg, 147_ys_sayfa_alt.jpg, 147_ys_kasiyer.jpg, 147_sehitlik_genis.jpg, 147_tbmm_77_sayfa.jpg, 147_ys_sayfa_ust.jpg, 147_tbmm_bina_1940lar.jpg, 147_tbmm_74_sayfa.jpg, 147_mezar_sehitlik.jpg, 147_tbmm_68_sayfa.jpg, 147_kafkas_kurmay.jpg, 147_baku_topcu.jpg
