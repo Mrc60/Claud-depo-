@@ -48,3 +48,4 @@
 - kontrol.py gorsel: 3 aday, 0 hata 0 uyarı.
 - Lisans: gazete 1949 (yayından 70 yıl geçti); ama tahkikat fotoğrafında fotoğrafçı adı var (Burhan) → FSEK'e göre eser sahibi gerçek kişi ise ölümden +70 yıl; ölüm tarihi bilinmiyor → emin değilim, TEK1'e soruldu.
 - Aynı sayfada: H. Cahid Yalçın (Filistin uzlaştırma komisyonu Türk delegesi) İsrail Dışişleri Bakanı Shertok ile fotoğraf — bağlam, patlamayla ilişkilendirilmez.
+- TEK1 kararı 05.12.2026 11:51: 'Burhan' imzalı tahkikat fotoğrafı KULLANILMAZ (telif kesin değil). Çocuk fotoğrafı da kullanılmaz. Kullanılabilir: kordon, yaralılar, Yeni Sabah 1. sayfa (Kasıt var mı? manşeti).
