@@ -139,3 +139,5 @@
 - (İPTAL) FACEBOOK YILDIZ İPTAL (TEK1, 28.11.2026 01:44: 'Yıldız istemeyelim yorumlarda'): FB sabit yorumuna Yıldız satırı EKLENMEZ, FB_SABIT bloğu yok; sabit yorum tüm platformlarda aynı. Eski: FB sabit yorumuna ikinci satır 'Bizi desteklemek isterseniz Yıldız gönderebilirsiniz ⭐' eklenir; sette FB_SABIT bloğu. Diğer platformlar değişmez. 05.12'de karşılaştır.
 
 - [04.12.2026, TEK1] Araştırma promptlarına 'kaynağı kendin oku, okumadığını okunmuş gösterme, alıntı uydurma' satırları her zaman eklenir (CLAUDE.md bölüm 2).
+
+- [05.12.2026, TEK1] Senaryolar #146 Onbeşliler akışıyla yazılır: bilineni söyleyen açılış + "size … söylesem?" hitabı, bölüm başında soru → cevap, "Demek ki" ara sonuç, denge cümlesi, kapanışta "Peki, asıl soru şu:" + iki yorum arasında seçim. Ayrıntı CLAUDE.md 5 SORU-CEVAP AKIŞI.

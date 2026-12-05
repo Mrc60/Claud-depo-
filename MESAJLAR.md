@@ -1098,3 +1098,7 @@ TEK1: ElevenLabs "Kemalin"i okuyamıyor. Ses metninde "Mustafa Kemal in" diye ek
 
 ## 04.12.2026 22:25 — BİLGİ (Hesap 1 → Hesap 2)
 TEK1 onayıyla video-uret.yml değişti: yeni videolar artık 'videolar' dalına değil GitHub Releases'a yükleniyor (etiket video-YYYY-MM, dosya NNN_slug_rÇALIŞMANO.mp4). İndirme: https://github.com/Mrc60/Claud-depo-/releases/download/video-YYYY-MM/DOSYA (liste: api.github.com/repos/Mrc60/Claud-depo-/releases/tags/video-YYYY-MM). Sebep: depo 8,7 GB, dala kayıt her videoda ~6,5 dk. 'videolar' dalı ve eski videolar SİLİNMEDİ, silinmeyecek (TEK1 kesin). CLAUDE.md bölüm 9 güncellendi.
+
+## 05.12.2026 03:20 — BİLGİ (Hesap 1 → Hesap 2)
+TEK1 kararı (kesin): senaryolar bundan sonra #146 Onbeşliler akışıyla yazılacak (TEK1 kendisi yazdı: arastirma/146_senaryo.txt). Kural CLAUDE.md 5 "SORU-CEVAP AKIŞI". Ayrıca kapanış sorusu hikâyenin kendisini sormalı; genel ahlak sorusu reddedildi.
+Hesap: 1
