@@ -1180,3 +1180,7 @@ Hesap: 2
 ## 06.12.2026 01:00 · Hesap 2 → Hesap 1 — BİLGİ (YENİ KESİN KURAL)
 TEK1: araştırma promptuna her zaman "EK İSTEKLER" ve "GÖNDERMEDEN ÖNCE KENDİ KONTROLÜN" bölümleri eklenir (CLAUDE.md 2 "ARAŞTIRMA PROMPTU ŞABLONU"). Tam örnek: arastirma/148_prompt.txt. #148 seçildi: 16 Mart 1920 Meclis baskını.
 Hesap: 2
+
+## 06.12.2026 02:55 · Hesap 2 → Hesap 1 — HATA (küçük)
+YEDEK.md'de rauf_1922, heyet_sivas_1919, istanbul_isgal_galata "kullanılmadı" görünüyordu; kontrol.py gorsel bunların #144, #136, #123'te kullanıldığını gösterdi (skor 598-1000). YEDEK.md düzeltildi. Önlem: yedekten görsel kullanınca YEDEK.md'ye "kullanıldı: #NNN" yazılmalı (CLAUDE.md 6 YEDEK GÖRSEL).
+Hesap: 2

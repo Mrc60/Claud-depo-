@@ -42,7 +42,7 @@ assets/yedek, kontrol.py karşılaştırma havuzunda DEĞİL (kullanılmamış g
 | kongre_delegeler.jpg | Sivas Kongresi delegeleri bahçede (dikey) | Sivas Kongresi, 1919 | Delegates of the Sivas Congress-1.jpg | Public domain | #119 manda (iptal) |
 | sivas_1919_servetifunun.jpg | Sivas, kongre binası ve cadde (Servet-i Fünun 1919) | Sivas, 1919, şehir | Serveti funun-1919-10-23-1 Sivas kongre.jpg | Public domain | #119 manda (iptal) |
 | bekirsami_mk.jpg | Bekir Sami, Mustafa Kemal ve subaylar 1919 | Milli Mücadele, 1919, Atatürk | Bekir Sami Mustafa Kemal.jpg | Public domain | #119 manda (iptal) |
-| heyet_sivas_1919.jpg | Mustafa Kemal ve Heyet-i Temsiliye, Sivas 1919 (LOC) | Heyet-i Temsiliye, Sivas, 1919, Atatürk | Mustapha Kemal Pasha & members of his Nationalist Committee, Sivas, 1919.jpg | Public domain | #119 manda (iptal) |
+| heyet_sivas_1919.jpg | Mustafa Kemal ve Heyet-i Temsiliye, Sivas 1919 (LOC) | Heyet-i Temsiliye, Sivas, 1919, Atatürk | Mustapha Kemal Pasha & members of his Nationalist Committee, Sivas, 1919.jpg | Public domain | kullanıldı: #136 (aynı fotoğraf 136_sivas_heyet; 06.12 Hesap 2 tespit) |
 | harbord.jpg | General James Harbord portresi (üniformalı) | ABD, Harbord, 1919, manda | James Harbord.jpg | Public domain | #119 manda (iptal) |
 | harbord_lcc.jpg | General Harbord sivil, gemide (LOC) | ABD, Harbord | Gen. J.G. Harbord LCCN2014718405.jpg | Public domain | #119 manda (iptal) |
 | erzurum_yetim_harbord.jpg | Erzurum yetimhanesi çocukları Harbord heyetini bekliyor, 1919 | Erzurum, yetim, 1919, çocuk | Boys from the Turkish orphanage at Ezerum waiting for the coming of General Harbord's party at Ezerum, Turkey (1919-11-25).jpg | Public domain | #119 manda (iptal) |
@@ -57,12 +57,12 @@ assets/yedek, kontrol.py karşılaştırma havuzunda DEĞİL (kullanılmamış g
 | rauf_mk_cebesoy.jpg | Rauf, Mustafa Kemal, Cebesoy masa başında (küçük) | Milli Mücadele, Atatürk | Orbay, Atatürk and Cebesoy.jpg | Public domain | #119 manda (iptal) |
 | mk_sivas_cemilcahit.jpg | Mustafa Kemal ve Cemil Cahit, Sivas Eylül 1919 | Sivas, 1919, Atatürk | Mustafa Kemal Paşa Cemil Cahit Bey ile, Sivas, Eylül 1919.png | Public domain | #119 manda (iptal) |
 | bekirsami_mk_rauf.jpg | Bekir Sami, Mustafa Kemal, Rauf, Ekim 1919 | Milli Mücadele, Atatürk, 1919 | Bekir Sami Kunduh, Mustafa Kemal Atatürk, Rauf Orbay (Ekim 1919).png | Public domain | #119 manda (iptal) |
-| rauf_1922.jpg | Rauf Orbay portresi 1922 (denizci şapkalı) | Rauf Orbay, 1922 | Rauf Orbay 1922.jpg | Public domain | #119 manda (iptal) |
+| rauf_1922.jpg | Rauf Orbay portresi 1922 (denizci şapkalı) | Rauf Orbay, 1922 | Rauf Orbay 1922.jpg | Public domain | kullanıldı: #144 (aynı fotoğraf 144_rauf_1922; 06.12 Hesap 2 tespit) |
 | karabekir.jpg | Kazım Karabekir ileri yaş portresi (sivil) | Karabekir | Kazım Karabekir.jpg | Public domain | #119 manda (iptal) |
 | bristol.jpg | Amiral Mark Bristol portresi | ABD, İstanbul, Bristol | Mark Lambert Bristol.jpg | Public domain | #119 manda (iptal) |
 | bristol_istanbul.jpg | Amiral Bristol İstanbul terasında | ABD, İstanbul, 1920 | Admiral Bristol the American High Commissioner in Constantinople tells Mr. Carpenter that the Turks should be given a chance and he believes they will make progress LCCN2002709172.jpg | Public domain | #119 manda (iptal) |
 | buyuk_dortler.jpg | Paris Barış Konferansı Büyük Dörtler 1919 | Paris, 1919, İtilaf, barış | Big four.jpg | Public domain | #119 manda (iptal) |
-| istanbul_isgal_galata.jpg | İngiliz askerleri Galata, işgal (küçük) | İstanbul, işgal, İngiliz | Occupation of Istanbul - British troops in Galata.png | Public domain | #119 manda (iptal) |
+| istanbul_isgal_galata.jpg | İngiliz askerleri Galata, işgal (küçük) | İstanbul, işgal, İngiliz | Occupation of Istanbul - British troops in Galata.png | Public domain | kullanıldı: #123 (aynı fotoğraf 123_isgal_galata; 06.12 Hesap 2 tespit) |
 | istanbul_isgal_2.jpg | İstanbul işgali, asker geçişi (küçük) | İstanbul, işgal | Occupation of Constantinople 2.jpg | Public domain | #119 manda (iptal) |
 | crane.jpg | Charles R. Crane portresi | ABD, King-Crane, 1919 | Portrait of Charles Richard Crane.jpg | Public domain | #119 manda (iptal) |
 | king_crane_1919.jpg | King-Crane Komisyonu masa başında 1919 | ABD, King-Crane, 1919 | 1919 Photo of the King Crane Commission.jpg | Public domain | #119 manda (iptal) |
