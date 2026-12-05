@@ -17,3 +17,8 @@
 | 14 | Sabit kapanış | 146_esir_yuruyus | yürüyen asker kafilesi |
 Açılış yazısı: "Onbeşliler\n15 yaşında mıydı?"
 Not: Tokat/köy/kadın görseli yok; temsili görsel KULLANILMAYACAK.
+
+## v2 (05.12.2026, Hesap 2, TEK1: "Tamam değiştir")
+Esir fotoğrafları (146_esir_genc IWM Q 13248, 146_esir_yuruyus IWM Q 13245) videodan çıkarıldı.
+- Sahne 3: 146_ordu_fesli = Commons "Turkish army LCCN2014680092.jpg" (Bain News Service, kamu malı, TARİHSİZ)
+- Sahne 13: 146_galicya1916 = Commons "Offiziere und Mannschaften des XV. ottomanischen Korps in Galizien, 15. August 1916 (BildID 15542709).jpg" (kamu malı)

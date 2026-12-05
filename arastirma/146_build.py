@@ -30,7 +30,7 @@ CM="Wikimedia Commons"
 S=[ # bas, dosya, cx, kirp, gorunen, baslik, odak_y
 (0.0,"siper_sag_kanat.jpg",.3,False,"Siperde başlıklı Osmanlı askerleri yan yana oturuyor","Çanakkale, Güney Grubu sağ kanadında Osmanlı askerleri, 1915 · kamu malı",0.3),
 (5.12,"assault.jpg",.6,False,"Osmanlı askerleri tüfekleriyle hücuma kalkıyor","Osmanlı askerleri hücumda, Birinci Dünya Savaşı · kamu malı",0.5),
-(10.36,"esir_genc.jpg",.3,False,"Genç yüzlü Osmanlı askerleri bir top arabasının yanında duruyor","Genç Osmanlı askerleri, Seddülbahir 1915 · Ernest Brooks, kamu malı",0.35),
+(10.36,"ordu_fesli.jpg",.5,[0.33, 0.045, 0.669, 0.875],"Fesli genç Osmanlı askerleri silahlarıyla sıra halinde duruyor","Osmanlı askerleri (tarihsiz) · Bain News Service, LOC, kamu malı",0.15),
 (18.14,"gecit_toreni.jpg",.45,[0.25,0.05,0.625,0.95],"Sıra sıra dizilmiş Osmanlı askerleri ve atlı subaylar","Osmanlı askerleri toplu halde, Birinci Dünya Savaşı · kamu malı",0.5),
 (23.84,"asker_toplu.jpg",.5,[0.31,0.02,0.684,0.96],"Bir binanın önünde toplanmış kalabalık Osmanlı askerleri","Osmanlı askerleri, Birinci Dünya Savaşı · kamu malı",0.5),
 (30.84,"alay_sancak.jpg",.5,False,"Bayraklarla dizilmiş Osmanlı askerleri, sancak töreni","27. Alay sancağına İmtiyaz Madalyası takılırken · kamu malı",0.4),
@@ -40,7 +40,7 @@ S=[ # bas, dosya, cx, kirp, gorunen, baslik, odak_y
 (52.3,"kudus_talim.jpg",.5,False,"Kudüs'te Davut Kulesi önünde talim yapan Osmanlı askerleri","Osmanlı askerleri Kudüs'te talimde (tarih kesin değil) · LOC, kamu malı",0.6),
 (58.34,"silah_deneme.jpg",.55,[0.391,0.08,0.709,1],"Osmanlı askerleri ve subaylar bir silahın başında toplanmış","Osmanlı askerleri, Birinci Dünya Savaşı · kamu malı",0.5),
 (63.42,"sahra_mutfagi.jpg",.4,[0.21,0,0.594,0.9],"Atlı sahra mutfağı arabası ve başında bir Osmanlı askeri","Osmanlı ordusunun sahra mutfağı, Birinci Dünya Savaşı · kamu malı",0.4),
-(68.6,"esir_yuruyus.jpg",.6,False,"Yürüyen bir asker kafilesi","Osmanlı askerleri yürüyüşte, Seddülbahir 1915 · Ernest Brooks, kamu malı",0.4),
+(68.6,"galicya1916.jpg",.5,[0.34, 0.0, 0.76, 1.0],"Çadırlı ordugâhta çatılmış tüfeklerin ardında oturan Osmanlı askerleri","XV. Osmanlı Kolordusu askerleri, Galiçya, 15 Ağustos 1916 · kamu malı",0.45),
 ]
 segs=[];kes=[]
 for i,(b,img,cx,tam,gor,bas,oy) in enumerate(S):
@@ -57,5 +57,5 @@ for i,(b,img,cx,tam,gor,bas,oy) in enumerate(S):
     segs.append({"say":say,"caption":cap,"key":[],"scene":"photo","gorunen":gor,"bolumler":bol,"image":im})
     kes.append([[round(b,2),round(e,2)]])
     print(i+1,f"{b:5.1f}-{e:5.1f} ({e-b:.1f})",img,'|',cap[:70])
-d={"series":"Sıradan Değil","voice":"ana","takip_cagrisi":False,"episode":146,"slug":"onbesliler","title":"Onbeşliler","youtube_title":"","youtube_description":"","sources":6,"acilis":"Onbeşliler\n15 yaşında mıydı?","dis_ses":{"file":"assets/ses/146_onbesliler.mp3","kesimler":kes},"segments":segs,"surum":"v1"}
+d={"series":"Sıradan Değil","voice":"ana","takip_cagrisi":False,"episode":146,"slug":"onbesliler","title":"Onbeşliler","youtube_title":"","youtube_description":"","sources":6,"acilis":"Onbeşliler\n15 yaşında mıydı?","dis_ses":{"file":"assets/ses/146_onbesliler.mp3","kesimler":kes},"segments":segs,"surum":"v2"}
 json.dump(d,open('episodes/146_onbesliler.json','w'),ensure_ascii=False,indent=1)

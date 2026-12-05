@@ -176,7 +176,7 @@
    "caption": "Tokat'ın meşhur türküsü Hey Onbeşli… Peki, türküdeki onbeşliler gerçekten on beş yaşında mıydı?",
    "key": [],
    "scene": "photo",
-   "gorunen": "Genç yüzlü Osmanlı askerleri bir top arabasının yanında duruyor",
+   "gorunen": "Fesli genç Osmanlı askerleri silahlarıyla sıra halinde duruyor",
    "bolumler": [
     {
      "start": 10.36,
@@ -200,17 +200,17 @@
     }
    ],
    "image": {
-    "local": "assets/belgeler/146_esir_genc.jpg",
+    "local": "assets/belgeler/146_ordu_fesli.jpg",
     "fit": "doldur",
     "hiz": 1.0,
     "kirp": [
-     0.091,
-     0.0,
-     0.509,
-     1.0
+     0.33,
+     0.045,
+     0.669,
+     0.875
     ],
-    "odak_y": 0.35,
-    "baslik": "Genç Osmanlı askerleri, Seddülbahir 1915 · Ernest Brooks, kamu malı",
+    "odak_y": 0.15,
+    "baslik": "Osmanlı askerleri (tarihsiz) · Bain News Service, LOC, kamu malı",
     "kaynak": "Wikimedia Commons",
     "lisans": "Kamu malı"
    }
@@ -566,7 +566,7 @@
    "caption": "Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
    "key": [],
    "scene": "photo",
-   "gorunen": "Yürüyen bir asker kafilesi",
+   "gorunen": "Çadırlı ordugâhta çatılmış tüfeklerin ardında oturan Osmanlı askerleri",
    "bolumler": [
     {
      "start": 68.6,
@@ -585,21 +585,21 @@
     }
    ],
    "image": {
-    "local": "assets/belgeler/146_esir_yuruyus.jpg",
+    "local": "assets/belgeler/146_galicya1916.jpg",
     "fit": "doldur",
     "hiz": 1.0,
     "kirp": [
-     0.396,
+     0.34,
      0.0,
-     0.804,
+     0.76,
      1.0
     ],
-    "odak_y": 0.4,
-    "baslik": "Osmanlı askerleri yürüyüşte, Seddülbahir 1915 · Ernest Brooks, kamu malı",
+    "odak_y": 0.45,
+    "baslik": "XV. Osmanlı Kolordusu askerleri, Galiçya, 15 Ağustos 1916 · kamu malı",
     "kaynak": "Wikimedia Commons",
     "lisans": "Kamu malı"
    }
   }
  ],
- "surum": "v1"
+ "surum": "v2"
 }

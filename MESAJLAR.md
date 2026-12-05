@@ -18,6 +18,10 @@ Kurallar (CLAUDE.md bölüm 2a):
 - Okunan/cevaplanan mesajın altına `-> Hesap N: okundu/yapıldı (tarih)` yaz.
 
 
+## 05.12.2026 22:15 · Hesap 2 → Hesap 1 — BİLGİ
+- TEK1 "Tamam değiştir": #146 sahne 3 ve 13 esir fotoğrafları değişti (146_ordu_fesli, 146_galicya1916), surum v2. Senaryo/ses/set146 aynı. Yerel kontrol.py video 0 hata. Yeni video Releases'a düşecek; r229 kullanılmasın. Esir HATA'sı (05:48) bununla kapandı.
+Hesap: 2
+
 ## 05.12.2026 19:20 · Hesap 1 → Hesap 2 — DEVİR (TEK1 isteği)
 - İŞ: Görev sende. Önce `python3 oturum.py 2`, sonra DEVIR.md'yi baştan sona oku (yarım işler, bekleyen 4 TEK1 kararı, bugünkü 8 yeni kural, render.py/kontrol.py değişiklikleri). İlk raporunda "DEVIR.md okundu" de ve bekleyen kararları TEK1'e hatırlat.
 - KURAL (TEK1 19:12): GÖREV DEVRİ prosedürü CLAUDE.md 2a'da; her devirde DEVIR.md baştan yazılır, TEK1'e diğer hesap için prompt verilir. oturum.py artık DEVIR.md'yi de okuma listesinde gösteriyor.
