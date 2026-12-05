@@ -1,3 +1,4 @@
+- 06.12.2026 02:40 (Hesap 2): #148 senaryo v1 TEK1e verildi (180 kelime, ~100 sn; kontrol.py metin 0 hata, kaynak 0 hata, 3 KONTROL temiz). Onay bekleniyor.
 - 06.12.2026 01:40 (Hesap 2): #148 4 rapor karşılaştırıldı + ana bilgiler kaynağından doğrulandı (zabıt, Saylan). Not: arastirma/148_meclis_baskini.md. TEK1 "senaryoya geç" demeden senaryo yok.
 - 06.12.2026 00:55 (Hesap 2): #148 seçildi: 16 Mart 1920 Meclis baskını, Malta, Ankara Meclisi (TEK1). Araştırma promptu verildi, raporlar bekleniyor.
 - 05.12.2026 19:30 (Hesap 2): DEVİR ALINDI; DIZIN.md #141-#147 eklendi. Bekleyen TEK1 kararları TEK1e hatırlatıldı (#146 esir, #147 44-60 sn belge, #145 X, #144/#141).
