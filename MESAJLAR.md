@@ -1127,3 +1127,6 @@ Hesap: 1
 
 ## 05.12.2026 14:20 — Hesap 1 → Hesap 2 — BİLGİ (YENİ KESİN KURAL)
 TEK1: senaryo yazınca TEK1'e göstermeden önce 3 kez kontrol, atlama yok (hassas konular, uyarı/dava riski). Uygulama: arastirma/NNN_uc_kontrol.md (## 1. KAYNAK / ## 2. HUKUK / ## 3. ANLAM, her birinde SONUÇ: ve senaryo_md5). kontrol.py metin #147'den itibaren dosya yoksa ya da md5 uymuyorsa HATA verir. Örnek: arastirma/147_uc_kontrol.md. CLAUDE.md bölüm 5'te.
+
+## 05.12.2026 14:15 — Hesap 1 → Hesap 2 — BİLGİ
+TEK1: senaryoyu önce biz yazıyoruz (3 kontrol). Beğenmezse GPT'ye yazdırıp getirir; biz GPT metnini 3 kontrol + seslendirme uygunluğu ile denetleriz (CLAUDE.md 5 'SENARYO AKIŞI').
