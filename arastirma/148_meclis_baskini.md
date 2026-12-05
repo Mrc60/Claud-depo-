@@ -35,3 +35,26 @@
 - ChatGPT GPT-6: 6,5/10 — genel, ayrıntı az, temkinli.
 - 5. rapor (base44): okunamadı, puanlanmadı. TEK1'in özetindeki 18 Mart karar metni ZAB ile, Rauf belgesi SAY ile uyuşuyor.
 Hesap: 2
+
+## EK DOĞRULAMA (06.12.2026 02:10, Hesap 2 — hepsini ben açıp okudum)
+Okunan: ZAB (zabıt 18 Mart), SAY (Saylan 2014), SUR (Sürmeli 2010, Atatürk Yolu 45), SON (Sönmez, Dumlupınar SBD 14), GUR (Gürkan 2015, Ermeni Araştırmaları 50), ERD (Erdem 2021, Fırat SBD 31/2), MUT (Mutlu 2021, TDA 254), BAL (Bal 2022).
+Açılamayan/okunmayan: Orbay hatıratı (çevrimiçi yok), Şimşir Atatürk Ans. maddesi (site bu oturumda açılmadı), Nutuk, Çapa 1989, Özkaya, Hansard.
+
+| Bilgi | 2 kaynak (ben okudum) | Not |
+|---|---|---|
+| Şehzadebaşı baskını sabaha karşı, uyuyan askerlere ateş | SAY (06.00), SUR ("sabaha karşı") | saat 05.45/06.00 farklı → "sabaha karşı" |
+| 5 asker şehit, 10 yaralı | SAY (5/10), SUR (4 şehit + 1 sonra vefat, 10 yaralı, 1 kayıp) | "beş asker şehit oldu" güvenli |
+| Karakolda 61 Türk askeri vardı | SUR | tek kaynak → girmez |
+| Meclis'e öğleden sonra İngiliz polisi girdi; Rauf, Kara Vasıf, Şeref, Faik | SAY, ZAB (zabıt ayrıca Numan Efendi) | "Rauf Bey ve arkadaşları" |
+| Kaçış teklifi + "cebren aldık" belgesi | SAY (Orbay + Yunus Nadi aktarımı) | Orbay'ı ben okumadım; Genspark okumuş (s.37-38). Senaryoda "hatıratına göre" ile |
+| 18 Mart oybirliğiyle erteleme | ZAB, ERD | kesin |
+| 19 Mart genelgesi | ERD (BCA belgesi + Nutuk), MUT | kesin |
+| 11 Nisan fesih iradesi | ERD (BOA İ.DUİT 10/52), ZAB değil → 2. kaynak: Genspark/Gemini Sancaktar (okumadım) | ERD + raporlar; gerekirse "Nisan'da padişah Meclis'i kapattı" |
+| Aynı gün (11 Nisan) Kuva-yı Milliye aleyhine fetva | ERD (Takvim-i Vekayi 11 Nisan), Gemini (Erdem) | 2. bağımsız kaynak gerek |
+| 23 Nisan 115 kadar mebus, 13.45 | ERD | 2. kaynak: TBMM zabıt (Genspark okumuş) |
+| Meclis'i İstanbul'da toplama tartışması: Karabekir, Ali Fuat, Rauf İstanbul'dan; M. Kemal güvenli yer istedi | SON (İğdemir zabıtlarına dayalı) | 2. kaynak: Nutuk (okunmadı) |
+| Malta toplamı 144/145 | BAL (144), GUR (144 ve 145) | "yüz kırkı aşkın" |
+| Malta'dakiler hakkında İngiliz mahkemesinde geçerli kanıt bulunamadı, 29 Temmuz 1921 başsavcılık yazısı | GUR | 2. kaynak: Şimşir (açılamadı); Manus/Gemini aktarımı |
+| Malta'dakiler İngiliz esirlerle karşılıklı serbest bırakıldı (1921) | BAL, GUR | kesin |
+| Ankara halkı evlerinden kiremit söküp Meclis çatısına taşıdı | ERD (Şapolyo + Kansu), MUT (hatırat alıntısı) | hatırat; "anlatılır" diye |
+Hesap: 2
