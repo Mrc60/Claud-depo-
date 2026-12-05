@@ -22,7 +22,7 @@ import sys
 from zoneinfo import ZoneInfo
 
 KOK = os.path.dirname(os.path.abspath(__file__))
-OKU = ["CLAUDE.md", "CALISMA_YONTEMI.md", "HAFIZA.md", "INCE_AYARLAR.md", "DURUM.md", "MESAJLAR.md"]
+OKU = ["CLAUDE.md", "CALISMA_YONTEMI.md", "HAFIZA.md", "INCE_AYARLAR.md", "DURUM.md", "MESAJLAR.md", "DEVIR.md"]
 
 
 def saat():
