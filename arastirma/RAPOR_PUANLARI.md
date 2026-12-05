@@ -95,3 +95,10 @@ Benim kontrolüm: top kazasıyla ölüm (Eyicil 2020 s.~75 + Atatürk Ansikloped
 3. ChatGPT GPT-6 8.5 — Tokat çalıştay raporu, Hulusi Üstün "Hüseyin adını ben verdim", celp çelişkisini dürüst verdi; ilk cümlesinde ifade karışıklığı
 4. Gemini 8 — çok kaynak, Köstüklü alıntısı birebir doğru, Şahin 2012 tebliğ; Torbalı dağılımını yanlış aktarmış (1915 dedi, tabloda 1914)
 5. Manus 7.5 — temkinli ve doğru ama birincil kaynak az; 1846 kanunnamesi gibi konu dışı ayrıntı
+
+## #147 Nuri Killigil / Sütlüce patlaması (05.12.2026, Hesap 1)
+1. Genspark 9.5 — Karaköse tezinin Ek 20'sindeki BCA kararnamesini bulmuş: 1941'de 10.000 tabanca alım kararı, 1942'de sadece teslim süresi uzatıldı (Atatürk Ans. "1942'de istendi" yanlışını yakaladı; ben tezde okudum, doğru). Sipariş/izin/teslim ayrımı çok iyi.
+2. Base44 8.5 — TBMM 18 Mart s.68-77 doğru ve birebir (ben okudum); Vatan/Son Posta/Akşam saat ve ölü tablosu iyi. 1942 tabanca bilgisini ikincilden aldı.
+3. Manus 7 — dengeli, iddia/doğrulanan ayrımı doğru; dipnot numaraları karışık ([18] hem Yeni Sabah hem TBMM), Eyüpsultan Kaymakamlığı gibi zayıf kaynak.
+4. ChatGPT GPT-6 7 — yeni izler (Vatan 28.8.1949 "fabrika tekrar çalışmış", Cumhuriyet 17.11.1950 af) ama ikisini de ben açamadım; Suriye/Mısır/Pakistan izin sözünü 23 Mart'a yazdı, tutanakta 18 Mart s.77; kapsül şefi adı "Salih Ali" (Karaköse: Seyit Ali Oral).
+5. Adsız araç (İngilizce "Research Notes") 0 — günlük kota doldu, rapor yok.

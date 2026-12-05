@@ -2,7 +2,7 @@
 
 ## ÖZET (05.12.2026 10:10)
 - Görsel: arama sürüyor (03d2ea1).
-- Raporlar: prompt TEK1'e verildi, bekleniyor.
+- Raporlar: 5 geldi (Genspark, Base44, Manus, ChatGPT, 1 boş). Puanlar RAPOR_PUANLARI.md. Kopyalar 147_raporlar/.
 - Birincil kaynak: Cumhuriyet 3 Mart 1949 (no. 8821) s.4 kupürleri, İstanbul Ansiklopedisi kaydı rek/19928 (Kadir Has Üniv., açık erişim) — ben okudum (OCR + taramaya baktım). Görsel olarak KULLANILMAZ (hak sahibi KHAS, SALT altyapısı); sadece kaynak.
 
 ## Cumhuriyet 3 Mart 1949 s.4 — ben okudum (OCR; birebir)
@@ -17,3 +17,19 @@
 ## Haber sitelerinde görülen (okunmadı/ikincil, sese girmez)
 - 27 / 28 ölü çelişkisi; naaşın bulunamaması; "İsrail istihbaratı", "Atina'da zehirlendi" iddiaları.
 - Atatürk Ansiklopedisi: 1942'de Müdafaa-i Milliye Vekâleti Killigil'den tabanca fabrikası kurmasını istedi (arama özeti; okunacak).
+
+## Raporlardan sonra ben okudum (05.12.2026)
+- TBMM 18 Mart 1949, 57. Birleşim (147_belgeler/tbmm_*): s.68 Çakır "infilâkın sebebi hakkında bir şey söylemeye imkân yoktur"; "ölenlerin miktarı yirmi yedi kişidir. Fabrika sahibi, altı itfaiye neferi ve mütebakisi işçidir. Bir bu kadar da yaralı vardır"; 1938'de 2251 nolu ruhsatla devir, ruhsatta "matara, demir çubuk, gaz maskesi" + mermi meşruhatı. s.72 Zeytinoğlu "27 değildir... 28 kişidir"; Sirer hesabında "(29 eder sesleri)". s.73 Kocagüney "1945 den sonra Zeytinburnu..." s.74 "termometre... asla 70 dereceyi aşmıyacak". s.77 "Suriye ve Mısır için ... kabul edilmemiştir. ... Pakistan için ... mahzur görülmemiştir"; ardından kapalı oturum.
+- Karaköse, DEÜ doktora tezi 2010 (tam metin): s.318 21.8.1941 kararname 10.000 tabanca (BCA 030.18.01.02.96.74.4), Ekim 1942 süre 18→24 ay; MSB yazısı "Memleketimiz içinde başka bir fabrika da tabanca yapacak bir kudrette değildir". s.361-362: 16.50 kapsül dolabı 80 dereceyi aştı, 17.10 döşeme çöktü büyük patlama, itfaiye erleri çatıda; Nuri Paşa depoya (2000 havan mermisi) koştu; Valilik 7 ölü/16 yaralı, Cumhuriyet 11 ölü. Halil Paşa: "kabirden mahrum bir halde". s.370-371: Şükrü Oğuz (Ulus 6.3.1949) Atina zehirlenme iddiası; muhasebeci Suriye'ye 2000 havan mermisi; savcılık hem ihmal hem sabotaj ihtimaline baktı. s.377: Erkilet ve kapsülhane şefi Seyit Ali Oral yargılandı, Erkilet aklandı (kaynağı Ertan Ünal 2003; mahkeme ilâmı yok).
+- Utaş, Marmara YL tezi 2019, s.57-59: Valilik tebliği "saat 16:50de kimya laboratuvarında ... üstüste vukua gelen üç infilak" (Vakit 3.3.1949); Çakır'ın 27 ölü sözü; savcılık envanteri; ihmal nedeniyle 5 kişi soruşturmaya (Akşam 13.3.1949).
+- AÇILAMADI: gastearsivi.com (403) → Vatan 3.3, Akşam 4.3, Vatan 28.8.1949, Cumhuriyet 17.11.1950 okunamadı.
+
+## İki kaynakla sağlam (sese girebilir)
+- 2 Mart 1949, kimyahane/kapsül bölümünde yangın, art arda üç patlama (Cumhuriyet OCR + Utaş/Vakit tebliği + Karaköse).
+- 27 ölü: Nuri Paşa, 6 itfaiye eri, kalanı işçi (TBMM s.68 + Utaş). 28 diyen milletvekili de var (TBMM s.72) → "27" + "Meclis'te bile sayı tartışıldı" denebilir.
+- Sebep açıklanmadı: TBMM s.68 + AA 2024 ("aydınlatılamadı").
+- Suriye/Mısır'a izin yok, Pakistan'a var (TBMM s.77 birincil + Karaköse s.371 "resmi açıklamaya göre Pakistan'a"); muhasebeci "Suriye için 2000 mermi" (Karaköse + Doğruluk Payı aktarımı; ikisi aynı gazeteye dayanır → tek kaynak sayılır, sese ancak "dedi" diye).
+## Tek kaynak / sese girmez
+- 1941 10.000 tabanca ve "başka fabrika yok" (sadece Karaköse/BCA; ikinci kaynak lazım).
+- Erkilet yargılanıp aklandı (Ünal 2003 tek kök). 1950 af (ChatGPT, açılamadı). Fabrika Ağustos 1949'da tekrar çalıştı (açılamadı).
+- İsrail, Atina zehirlenme, Yahudi işçiler: iddia; ilk iz 1949 (Ulus 6.3 Şükrü Oğuz; anonim broşür), belge yok.

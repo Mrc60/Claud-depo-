@@ -1,0 +1,320 @@
+**Base 1 (Base44) araştırma raporu**
+
+Aşağıdaki rapor, yalnızca kendim açıp okuduğum metinlere dayanıyor. Okumadığım hiçbir kaynağı okumuş gibi göstermedim; açamadıklarımı da ilgili yerde yazdım.
+
+---
+
+## 0. Yöntem ve okuma beyanı
+
+**Doğrudan okuduğum kaynaklar (K):**
+
+- **K1.** TBMM Tutanak Dergisi, Dönem VIII, Cilt 17, Birleşim 57, 18.III.1949, s. 68–77. Sayfa sayfa PDF olarak açtım ve okudum. https://www5.tbmm.gov.tr/tutanaklar/TUTANAK/TBMM/d08/c017/b057/tbmm080170570068.pdf (68), .../tbmm080170570069.pdf, .../070, 071, 072, 073, 074, 075, 076, 077 (aynı klasör, son iki hane sayfa numarası).
+- **K2.** Vatan gazetesi, 3 Mart 1949, s. 1, "Nuri Paşa silâh fabrikası yandı" (Yıl 9, Sayı 2793). Valilik tebliği aynen verilmiş. https://www.gastearsivi.com/gazete/vatan/1949-03-03/1 (okudum, OCR metni)
+- **K3.** Son Posta gazetesi, 3 Mart 1949, s. 1, "İstanbul büyük bir tehlike atlattı". https://www.gastearsivi.com/gazete/son_posta/1949-03-03/1 (okudum, OCR metni)
+- **K4.** Akşam gazetesi, 4 Mart 1949, s. 1, "Sütlüce faciasının kurbanları". https://www.gastearsivi.com/gazete/aksam/1949-03-04/1 (okudum, OCR metni). Künyedeki "10916" sayı numarasını sayfada göremedim, doğrulayamadım.
+- **K5.** Türk Dünyası Ansiklopedisi (ayk.gov.tr), "Nuri Killigil", yayım 30.12.2023. https://turkdunyasiansiklopedisi.gov.tr/detay/819/Nuri-Killigil (okudum; metnin Bakü harekâtından sonrası araç sınırına takıldı, o kısmı okuyamadım)
+- **K6.** Atatürk Ansiklopedisi (ataturkansiklopedisi.gov.tr), "Atatürk Döneminde Türk Savunma Sanayii", yayım 20.05.2024. https://ataturkansiklopedisi.gov.tr/detay/923/Atat%C3%BCrk-D%C3%B6neminde-T%C3%BCrk-Savunma-Sanayii (okudum)
+- **K7.** Nejdet Karaköse, *Askeri, Siyasi ve Silah Sanayicisi Kişiliği ile Nuri Paşa (Killigil)*, DEÜ Atatürk İlkeleri ve İnkılap Tarihi Enstitüsü, yayımlanmamış doktora tezi, 2010. https://acikerisim.deu.edu.tr/xmlui/handle/20.500.12397/6609 (künye ve özeti okudum; 12 MB'lık tam metni sayfa sayfa okuyamadım)
+- **K8.** Enes Kurt, Yasin Şehitoğlu, "Erken Cumhuriyet Dönemi Türk Savunma Sanayi Fabrikaları (1923–1950)", *Yıldız Sosyal Bilimler Enstitüsü Dergisi*, 7(1), 2023, s. 39–48. https://dergipark.org.tr/tr/pub/ysbed/article/408707 ve PDF: https://dergipark.org.tr/tr/download/article-file/445642 (metnin ilk bölümünü okudum; Killigil bölümü araç sınırının ötesinde kaldı)
+- **K9.** Serpil Sürmeli, "Nuri (Killigil) Paşa'nın Trablusgarp Savaşı Hatıraları", *Atatürk Dergisi*, 1(1), 2012, s. 137–170. https://dergipark.org.tr/tr/pub/atauniad/article/30369 (özet ve kaynakçayı okudum)
+- **K10.** F. Rezzan Ünalp, "Trablusgarp Notlarından Mustafa Kemal, Enver ve Nuri Paşalar Üzerine Bir İnceleme", *CTAD*, Yıl 18, Sayı 36 (Güz 2022), s. 639–668. https://ctad.hacettepe.edu.tr/18_36/3.pdf (özet ve girişi okudum)
+- **K11.** Anadolu Ajansı, "Yerli ve milli silah sanayisinin temellerini atan isim: Nuri Killigil Paşa", 27.03.2018. https://www.aa.com.tr/tr/turkiye/yerli-ve-milli-silah-sanayisinin-temellerini-atan-isim-nuri-killigil-pasa/1100413 (okudum)
+- **K12.** Anadolu Ajansı, "Nuri Killigil Paşa'nın mezarı onarıldı", 28.09.2016. https://www.aa.com.tr/tr/kultur-sanat/nuri-killigil-pasanin-mezari-onarildi/654675 (okudum)
+- **K13.** Anadolu Ajansı, "Türk savunma sanayisinin öncülerinden Nuri Killigil'in vefatının 75. yılı", 02.03.2024. https://www.aa.com.tr/tr/gundem/turk-savunma-sanayisinin-onculerinden-nuri-killigilin-vefatinin-75-yili/3153052 (okudum)
+- **K14.** Doğruluk Payı, "Nuri Killigil ve Silah Fabrikası ile İlgili İddialar Doğru mu?", 14.07.2021. https://www.dogrulukpayi.com/dogruluk-kontrolu/nuri-killigil-ve-silah-fabrikasiyla-ilgili-iddialar (okudum; sonuç bölümünün bir kısmı araç sınırına takıldı)
+- **K15.** NTV, "Okul inşaatında 30 tane havan topu bulundu", 03.05.2024 (İstanbul Valiliği açıklaması aynen). https://www.ntv.com.tr/turkiye/okul-insaatinda-30-tane-havan-topu-bulundu,O1ttfiWEekyPgUg8VQhDiA (okudum)
+- **K16.** İhlas Haber Ajansı, "Okul inşaatında ortaya çıkan havan topları...", 10.05.2024. https://www.iha.com.tr/istanbul-haberleri/okul-insaatinda-ortaya-cikan-havan-toplari-savunma-sanayiinin-onculerinden-nuri-killigilin-hazin-hikayesini-gundeme-getirdi-81157869 (okudum)
+- **K17.** UTED, "Türk Savunma Sanayiinin Öncüsü, Nuri Killigil Paşa", 20.06.2023. https://www.uted.org/turk-savunma-sanayiinin-oncusu (okudum; metin kendi içinde 1933/1938 çelişkisi taşıyor)
+- **K18.** Haber7, "Tam 67 yıl sonra cenaze namazı kılınan kumandan: Bakü Fatihi Nuri Killigil Paşa", 2023. https://m.haber7.com/guncel/haber/3298094-tam-67-yil-sonra-cenaze-namazi-kilinan-kumandan-baku-fatihi-nuri-killigil-pasa (okudum; popüler anlatı örneği)
+
+**Açamadığım / okuyamadığım kaynaklar:** Cumhuriyet 3 Mart 1949 (sayı 8821) ve 8 Mart 1949 sayıları: gastearsivi.com arşivinde Cumhuriyet'in 1949 dosyası yok, "404" döndü, **okuyamadım**. Hürriyet 1949: açmadım. archive.is bağlantıları (K14'ün atıf verdiği tanık ifadeleri ve cenaze kupürü): CAPTCHA nedeniyle **açamadım**. Atilla Oral'ın *Enver Paşa'nın Kardeşi Nuri Killigil* (Demkar, 2016) kitabı: **okumadım**, yalnızca K11 ve K12'deki aktarımları üzerinden biliyorum.
+
+**Kritik uyarı:** Aşağıdaki "okudum" işaretleri yalnızca yukarıdaki listeye aittir. Bir bilgi yalnızca bir kaynakta geçiyorsa bunu ayrıca belirttim.
+
+---
+
+## 1. Nuri Killigil kimdir
+
+**Doğum yılı ve yeri.** Okuduğum kaynaklarda **1881 yılı hiç geçmiyor**. Üç ayrı tarih var:
+
+- **1890, Manastır:** "Nuri Paşa, 23 Nisan 1306 (1890) tarihinde Manastır'da doğdu." (K7, DEÜ doktora tezi özeti, okudum). Aynı yıl bilgisi K13'te de var: "Nuri Paşa, 1890'da Manastır'da doğdu." (okudum)
+- **5 Mayıs 1890, nüfusta İstanbul:** "Nuri Killigil, 5 Mayıs 1890'da (15 Ramazan 1307) İstanbul'da doğduğu kayıtlarda yer alsa da... doğum yerinin Manastır olduğu anlaşılmaktadır." (K5, TDV/Türk Dünyası Ansiklopedisi, okudum)
+- **1889, Manastır:** "Nuri Killigil Paşa 1889 yılında Manastır'da dünyaya geldi." (K17, UTED, okudum)
+
+**Değerlendirme:** Belgeye en yakın ifade K5'tir: nüfus kaydı İstanbul'u gösteriyor, ancak araştırmacı ailenin o yıllarda Manastır'da oturduğunu, nüfus kaydının babası tarafından İstanbul'a yapıldığını söylüyor. Yani "İstanbul doğumlu" bilgisi nüfus kaydından, "Manastır doğumlu" bilgisi aile biyografisinden geliyor. **1881 iddiasını hiçbir kaynakta bulamadım; doğrulanamadı.**
+
+**Enver Paşa ile kardeşliği.** "Hacı Ahmet Bey'in Ayşe Hanım'dan Enver (Paşa), Nuri (Paşa), Kamil, Ertuğrul, Hasene ve Mediha isimlerinde altı çocuğu dünyaya gelmiştir." (K5, okudum). K11: "Enver Paşa'nın kardeşi, Kut'ül Amare Zaferi fatihi Halil (Kut) Paşa'nın da yeğeni olan Nuri Paşa..." (okudum). K12: "Enver Paşa'nın kardeşi olan Killigil..." (okudum). **Üç bağımsız kaynak, çelişki yok.**
+
+**Askerî kariyerin başı.** "1903'te Nuri Killigil, Kuleli Askeri Lisesine girdi... Harp Okulundan 26 Ağustos 1909'da teğmen rütbesiyle mezun olarak 3. Ordu Karargâhına tayin edilmiştir." (K5, okudum). K7 özeti: Trablusgarp (1911-12), Balkan Savaşı, I. Dünya Savaşı'nda Trablusgarp ve Kafkas cepheleri, İstiklal Savaşı'nda Doğu Cephesi (okudum).
+
+**Kafkas İslam Ordusu komutanlığı.** "Enver Paşa... Halil (Kut) Paşa'yı Şark Orduları Grup Komutanlığına, kardeşi Nuri Paşa'yı da Kafkas İslam Ordusu Komutanlığına getirmiştir. Nuri Paşa'nın rütbesi bu tarihte yarbay olduğu için komutanlığı yürütebilmesi için rütbesi fahri tümgeneralliğe (Ferik) yükseltilmiştir." (K5, okudum). K7: "Kafkas Cephesi'nde, Kafkas İslam Ordusu Komutanı olarak padişah fermanıyla... siyasi ve askeri faaliyetlerde bulunma yetkisi verilmişti. Aynı zamanda Azerbaycan Hükümeti'nin Milli Savunma Bakanıydı." (okudum). K6 ve K13 de aynı görevi doğruluyor (okudum).
+
+**1918'de Bakü'nün alınması.** "Kafkas İslam Ordusu, 15 Eylül 1918'de Bakü'yü kurtardı." (K13, AA, okudum). K5'te harekâtın ayrıntısı var: Gence'ye 25 Mayıs 1918'de giriş, 30 Haziran 1918 Gökçay, 2 Temmuz 1918 Salyan zaferleri (okudum). Bakü'nün alınma tarihini K5'in okuduğum kısmında göremedim. Bağımsız ikinci kaynak olarak K17: "15 Eylül 1918'de Bakü'yü düşman işgalinden kurtardı" (okudum) ve K16: "15 Eylül 1918'de ise Bakü'yü kurtaran Nuri Paşa, 'Bakü Fatihi' olarak anılmaya başladı" (okudum). **15 Eylül 1918 tarihi üç ayrı kaynakta birbirini tutuyor.** Şehit sayısı için K13 "1130 şehit", K16 "yaklaşık bin şehit" diyor; bu rakam çelişkili, ikisini de aktarıyorum.
+
+---
+
+## 2. Fabrikalar
+
+### Zeytinburnu'ndaki ilk fabrika: 1933 mü, 1938 mi?
+
+İki tarih de kaynaklarda var ve ikisi de belgeye dayandırılabiliyor:
+
+- **1938 (belgeye dayanan tarih):** Dönemin Millî Savunma Bakanı Hüsnü Çakır, TBMM kürsüsünde şunu söylüyor: *"Bu fabrika binasında 1935 tarihine kadar kok kömürü imâl edilmekte iken bir Limited şirketi tarafından madeni eşya fabrikası haline getirilerek bu namla çalıştırılmaya başlanmış ve 1938 tarihinde Teşviki Sanayi Kanunu mucibince 2251 numaralı muafiyet ruhsatnamesiyle Nuri Killigil'e devredilmiştir."* (K1, s. 68, okudum)
+- **1938 (telif):** "Nuri Killigil, 1938 yılında Zeytinburnu'nda kok kömürü satan bir şirketi satın alarak, şirketi madeni eşya fabrikası haline getirdi." (K17, okudum)
+- **1933 (telif):** "Nuri Paşa, 1933 yılında Zeytinburnu'nda bir demir eşya fabrikası kurdu." Aynı metin birkaç paragraf sonra 1938'i de yazıyor; yani K17 kendi içinde çelişkili (okudum).
+- **1931 (telif):** "Killigil'in 1931 yılında kardeşi hayatını kaybedince bu işi bırakarak Sütlüce ile Zeytinburnu'nda silah fabrikası kurduğunu kaydetti." (Atilla Oral'ın söyleşisi, K11, okudum)
+
+**Sonuç:** Belge niteliğindeki tek ifade 1938 devir tarihidir. 1933 iddiasının kaynağı, kendi içinde tutarsız bir dernek yazısıdır. **1933'ü doğrulayan bir arşiv belgesi bulamadım.**
+
+### Ne üretiyordu?
+
+"Matara, demir çubuk, gaz maskesi ve buna mümasil eşya imal edileceği yazılı olan ruhsatnamede tesisatını tevsi etmek suretiyle mermi de imâl edeceğine dair bir meşruhat bulunmaktadır." (K1, s. 68, okudum). K17: "tabanca, matara, demir çubuk, gaz maskesi ve mermi üretimi" (okudum). K6: "matara, gaz maskesi, çelik başlık, soba gibi eşyaların yanında tabanca, 81 milimetre havan, mühimmat, tapa, uçak bombası, tahrip kalıpları" (okudum).
+
+Yani resmî ruhsat "madeni eşya" diyor, fiilî üretim mühimmatı da kapsıyor. Bu ikilik, 1949 soruşturmasının merkezinde.
+
+### Sütlüce'ye taşınma: 1938 mi, 1946 mı?
+
+Üç ayrı tarih var, üçünü de kaynağıyla veriyorum:
+
+- **1938:** Sütlüce'deki binanın ruhsatının 1938'de Killigil'e devredildiği resmî ifadedir (K1, s. 68). Bu, "Sütlüce'ye 1938'de geçti" iddiasının dayanağı olabilir, ancak metin taşınmadan değil, **ruhsat devrinden** söz ediyor.
+- **1945:** "1945 den sonra Zeytinburnu Fabrikasındaki işler Sütlüce'ye naklediliyor." (Erzurum milletvekili Vehbi Kocagüney, K1, s. 73, okudum)
+- **1946:** "Nuri Paşa, Zeytinburnu fabrikasını Haziran 1946'da kapatarak Sütlüce'ye taşır." (K11, okudum). K17: "fabrikasını genişleterek 1946 yılında Sütlüce'ye taşıdı." (okudum). K16: "1946'da... Sütlüce'de... bir fabrikayı satın alarak" (okudum)
+
+**Sonuç:** Meclis kürsüsündeki 1945 ifadesi ile 1946 tarihi arasında bir yıllık fark var; ikisi de kaynaklı. **Kesin taşınma tarihi belirsiz, 1945-1946 aralığı.**
+
+### 1942'de devlet tabanca fabrikası kurmasını istedi mi?
+
+**Evet, resmî ansiklopedide bu açıkça yazıyor:** *"İkinci Dünya Savaşı yıllarında Türk ordusunun tabanca ihtiyacını karşılamak maksadıyla 1942 yılında askerî fabrikaların dışında faaliyet gösteren ve demir eşya fabrikası sahibi olan Nuri Killigil'den bir tabanca fabrikası kurması istenmiştir. Nuri Killigil, Müdafaa-i Millîye Vekâletinin teşvik ve yardımları ile tabanca fabrikasını üretime açmıştır."* (K6, Atatürk Ansiklopedisi, okudum)
+
+İkinci kaynak: K7 doktora tezi özetinde tabanca üretiminden söz ediliyor, ancak 1942 tarihini ben özet kısmında göremedim; tezin tam metninde geçtiğini arama sonucu özetinden görüyorum: "Nuri Killigil'i teşvik edilerek bir tabanca fabrikası kurmağa tahrik edilmiş..." (bu cümleyi **tezin tam metninde okumadım**, arama motoru özetinde gördüm, aktarım olarak veriyorum).
+
+### "Nuri tabancası" / Killigil tabancası: kaç adet üretildi, orduya teslim edildi mi?
+
+- **Teknik künye:** "yarı otomatik ve 9 milimetre çapındaki bu ilk yerli ve millî tabanca" (K6, okudum). K11: "9 mm tabanca üretimidir. 1927'de Polonya Patent Enstitüsü'nden 20'ye yakın beratını aldığı ürünleri var." (Atilla Oral, okudum). K13: "Türkiye'nin ilk 9 milimetrelik silahının seri imalatını gerçekleştirdi." (okudum)
+- **Adet:** Okuduğum hiçbir kaynakta **üretim adedi yok**. K16 "sınırlı sayıda" diyor (okudum). Yani "kaç adet üretildi" sorusu **doğrulanamadı**.
+- **Orduya teslim:** K6 "Müdafaa-i Millîye Vekâletinin teşvik ve yardımları ile... üretime açmıştır" diyor, teslimattan söz etmiyor. K11 "Millî Savunma Bakanlığı'na sattığı gibi yurt dışına da ihraç eder" diyor (okudum). **Teslim edildiğine dair belge (sevk listesi, tesellüm tutanağı) bulamadım.**
+- **Mısır siparişi iddiası:** Meclis kürsüsünde, bir milletvekilinin sözü olarak: *"Son yıllarda Mısır Hükümeti hesabına 50 bin tabanca siparişi almıştır. Ancak esefle kaydetmeliyim ki, bunların hepsi gizlidir, hiç kimseye haber verilmemiştir."* (K1, s. 73, okudum). Bu bir **iddia**, bakanın cevabında doğrulanmıyor; bakanın cevabı sadece 1948'de Suriye, Mısır, Pakistan için **sipariş müsaadesi istendiğini** söylüyor (aşağıda).
+
+---
+
+## 3. Siparişler ve ihracat
+
+**Belge niteliğindeki tek kaynak TBMM tutanağıdır ve şunları söylüyor:** *"Bu zatın son 1948 senesi zarfında Suriye için, Mısır için ve Pakistan için sipariş müsaadesi istediği doğrudur. Suriye ve Mısır için, Güvenlik Konseyinin bu memleketlere silâh ve mühimmat sevkedilmemesi yolundaki kararına binaen, Bakanlıkça kabul edilmemiştir. Yalnız Güvenlik Konseyinin Pakistan hakkında bir kararı olmaması hasebiyle Pakistan için senenin son ayında böyle bir sipariş müsaadesinin kabulünde bir mahzur görülmemiştir."* (Millî Savunma Bakanı Hüsnü Çakır, K1, s. 77, okudum)
+
+Bunun anlamı: **Suriye ve Mısır siparişleri için izin verilmemiş, Pakistan için verilmiş.** Yani resmî kayıt, "Mısır'a ve Suriye'ye satış yapıldı" iddiasını doğrulamıyor, tam tersini gösteriyor: izin verilmemiş.
+
+**Diğer kaynaklar:**
+- "Mısır, Pakistan, Suriye gibi ülkelere de silah, tapa ve mermi satmıştır." (K11, okudum)
+- "Mısır, Filistin, Pakistan ve Suriye gibi müttefik ülkelere de silah ihraç etmeye başladı." (K17, okudum)
+- "Ürdün, Mısır, Filistin, Suriye, Irak ve Suudi Arabistan'a sevkiyatı yapılacak silahları hazırlamaktaydı." (K18, okudum)
+- **Dönem gazetesi:** "Suriye'ye mermi imal etmekte olan fabrikanın pavyonları havaya uçtu" (K3, Son Posta, 3 Mart 1949, s. 1, okudum)
+- **Fabrika muhasebecisinin ifadesi:** "Biz bu ikibin mermiyi Suriye Hükümetinin siparişi üzerine yaptık... Fabrikamız ayrıca Pakistan'dan da top siparişleri almıştı." (K14'te aktarılan 3 Mart 1949 tarihli gazete ifadesi; **ben bu gazete sayfasını açamadım**, aktarım: Doğruluk Payı üzerinden)
+
+**Değerlendirme:** Suriye için üretim yapıldığı hem dönem gazetesinde hem fabrika muhasebecisinin ifadesinde geçiyor; ancak bakan "izin verilmedi" diyor. Yani **üretim ile ihracat ayrı şeyler**: sipariş üzerine üretilmiş, ama resmî izin verilmemiş olabilir. **Ürdün ve Filistin'e satış yapıldığına dair belge bulamadım**; bu ülkeler yalnızca popüler anlatılarda geçiyor.
+
+---
+
+## 4. Patlama
+
+### Saat kaçta, nerede başladı?
+
+**Valilik tebliği (birincil belge, K2):** *"Sütlücede Emekli General Nuri Kıllıgil'e ait madeni sanayi fabrikasında 2 Mart 1949 çarşamba günü saat 16,50 de kimya lâboratuvarında ameliye yapılmakta iken kimyevi maddelerde çıkan yangın derhal orada bulunduğu anlaşılan infilâk maddelerine de sirayet etmiş ve üst üste vukua gelen üç infilâk ile fabrika yanmağa başlamıştır."* (Vatan, 3 Mart 1949, s. 1, okudum)
+
+Aynı sayfadaki muhabir anlatımı biraz farklı saat veriyor: *"Saat 16,35 de fabrikanın kimya hanesinde kapsül tecrübeleri yapılırken kimyevi maddelerin alev alması ile bir yangın başlangıcı olmuştur... Bu arada saat 16,45 de ilk infilâk vuku bulmuş ve bunu 16,55 deki ikinci infilâk takip etmiştir. Aradan tahminen yirmi yirmi beş dakika sonra üçüncü büyük infilâk de vuku bulmuştur."* (K2, okudum)
+
+**Son Posta (K3):** *"Dün saat on yediyi iki dakika geçe"* (17:02) (okudum).
+
+**Yani:** Yangın **kimyahane / kimya laboratuvarında**, kapsül tecrübeleri sırasında başlıyor. Saat için iki resmî/gazete verisi var: tebliğ **16:50**, muhabir **16:35**. Büyük infilak ise **17:02 (Son Posta)** ile **17:10 (Vatan muhabiri)** arasında. Popüler anlatılardaki "17.10'da başladı" ifadesi, aslında **en büyük patlamanın** saatidir, yangının değil. Bu ayrımı raporda özellikle tutuyorum.
+
+### Kaç patlama oldu?
+
+**Üç.** Valilik tebliği: "üst üste vukua gelen üç infilâk" (K2, okudum). Vatan muhabiri üçünü saatleriyle veriyor (16:45, 16:55, ~17:15-17:20) (K2, okudum). K17, K18 de "üç büyük patlama" diyor (okudum).
+
+### Kaç kişi öldü, kaç kişi yaralandı?
+
+Bu, raporun en çok çelişki içeren maddesi. Sayı **gün geçtikçe artıyor**:
+
+| Tarih / kaynak | Ölü | Yaralı |
+|---|---|---|
+| 3 Mart 1949, Valilik tebliği (K2) | 7 | 16 |
+| 3 Mart 1949, Son Posta (K3) | 11 | 50 (yaralı), 5 itfaiyeci + 1 polis şehit |
+| 4 Mart 1949, Akşam (K4) | 17 | 16 (4'ü ağır) |
+| 18 Mart 1949, MSB Hüsnü Çakır (K1, s. 68) | 27 | "bir bu kadar" |
+| 18 Mart 1949, Çalışma Bakanı Sirer (K1, s. 72) | 27 | tedavi altında |
+| 18 Mart 1949, Kemal Zeytinoğlu (K1, s. 72) | 28 | belirtilmemiş |
+
+**Bakanın cümlesi aynen:** *"Ölenlerin miktarı yirmi yedi kişidir. Fabrika sahibi, altı itfaiye neferi ve mütebakisi işçidir. Bir bu kadar da yaralı vardır."* (K1, s. 68, okudum)
+
+**Çalışma Bakanının cümlesi aynen:** *"Elimizdeki son mâlûmata göre 7 ölü vardır. 15 kişinin akıbeti tespit edilememiştir, bunlar da ölmüş olarak kabul ediliyor. Bu suretle işçilerden vefat edenlerin sayısı 22'ye baliğ oluyor. Bunlara ölen 6 itfaiye eri ve Nuri Paşa da katılınca ölenlerin sayısı 27'ye çıkıyor"* ve tutanakta hemen ardından **"(29 eder sesleri)"** kaydı var (K1, s. 72, okudum). Yani Meclis'in kendi içinde bile toplama itiraz edilmiş.
+
+**Milletvekilinin cümlesi aynen:** *"Evvelâ ölü miktarı, sayın Bakanın buyurdukları gibi, 27 değildir. Benim tespitime göre 28 kişidir. Bunun 21'i işçi, 6'sı itfaiye neferi, birisi de Nuri Paşa'dır. Bundan başka... 21 aded kayıp vardır."* (K1, s. 72, okudum)
+
+**Sonuç:** **27 ile 28 arasındaki fark, "Nuri Paşa + 6 itfaiyeci + 22 işçi = 29" ile "21 işçi" sayımı arasındaki farktan doğuyor.** Resmî rakam 27'dir; 28 rakamı bir milletvekilinin tespitidir. Yaralı sayısı için resmî ifade "bir bu kadar", yani yaklaşık 27'dir; ilk gün 16-50 arası rakamlar verilmiş.
+
+### Nuri Killigil'in naaşı bulundu mu?
+
+**Tam naaşı bulunmadı, bir parçası bulundu.**
+
+- **4 Mart 1949, Akşam manşeti:** *"Nuri (paşa)'nın cesedi bulunamadı: Cumhuriyet savcısının mühim beyanatı"* (K4, s. 1, okudum)
+- **AA, 2016:** *"Killigil, 1949'da bir fabrikada meydana gelen patlamada hayatını kaybetmiş ve vücudunun bir parçası 10 gün sonra Haliç'ten çıkarılmış bu nedenle cenaze namazı kılınmadan Edirnekapı Şehitliği'ne defnedilmişti."* (K12, okudum)
+- **Atilla Oral, aynı haberde:** "Killigil'in sadece yüzü ve göğsünün bir kısmının bulunduğunu ve bu yüzden cenaze namazının kılınamadığını" söylüyor (K12, okudum)
+- **Doğruluk Payı:** olaydan birkaç gün sonra bir ayakkabı teki, not defteri, parçalanmış bir kravat ve bileğinden kopuk bir el bulunduğu, bunun üzerine ölmüş olduğunun kabul edildiği (K14, okudum)
+- **K17:** "Cesedi bulunamayan Nuri Killigil boş tabutla defnedildi." (okudum)
+
+**Not:** "Boş tabut" (K17) ile "vücudunun bir parçası defnedildi" (K12) ifadeleri çelişiyor. İkisini de veriyorum.
+
+### Dönem gazeteleri ne yazdı?
+
+**Vatan, 3 Mart 1949, s. 1 (K2, okudum):** Manşet "Nuri Paşa silâh fabrikası yandı". Valilik tebliği aynen. "Fabrika sahibi de kaybolanlar arasında", "İnfilâklar civardaki evleri harap etti, geçenleri yaraladı", "Yangını söndürmeye giden itfaiye grubu arabasıyle beraber havaya uçtu".
+
+**Son Posta, 3 Mart 1949, s. 1 (K3, okudum):** "Fabrikadaki 125 işçiden kaçının ölüp yaralandığı henüz belli değil", "11 ölü tesbit edildi", "Nuri Paşa kayıp", "ilk yardıma giden itfaiyeden 5 kişi ile bir polis şehit oldu", "Suriye'ye mermi imal etmekte olan fabrika".
+
+**Akşam, 4 Mart 1949, s. 1 (K4, okudum):** "Dün akşama kadar 17 ölü ve 16 yaralı tesbit edildi", "fabrika kimyageri İbrahim Alay'ın cesedi de bir duvar dibinde bulunmuş", "Nuri (paşa)'nın cesedi bulunamadı".
+
+**Cumhuriyet 3 Mart 1949, sayı 8821:** **Açamadım.** gastearsivi.com arşivinde o tarih için Cumhuriyet dosyası yok, "404" döndü. Bu sayıyı okumuş gibi aktarmıyorum. K14'te Cumhuriyet'in 8 Mart 1949 tarihli cenaze fotoğrafına atıf var, ama o da benim açtığım bir metin değil.
+
+**Hürriyet:** 1949 sayısını açmadım. **Vatan:** 3 Mart 1949 sayısını okudum (K2).
+
+---
+
+## 5. Soruşturma
+
+**Resmî soruşturma yapıldı, ancak kamuoyuna açıklanmış bir sonuç belgesi bulamadım.**
+
+- **Adli soruşturma açık:** *"Hâdise hakkında İstanbul Adliyesince tahkikat devam etmektedir. Şimdiden infilâkın sebebi hakkında bir şey söylemeye imkân yoktur."* (Millî Savunma Bakanı, K1, s. 68, okudum)
+- **Askerî adli soruşturma da var:** *"Kanunun neşrinden bu güne kadar cereyan eden tatbikat ve kontrol tarzında ilk intiba olarak anlaşılan vazife ihmalleri üzerine Askerlik Adliyesince tatbikat bağlanmıştır."* (K1, s. 69, okudum)
+- **Soruşturmanın odağı ihmal:** 1940 tarihli ve 3763 sayılı kanuna uyulmadığı, fabrikanın beyanname vermediği (1948 dahil), denetimin yapılmadığı Meclis kürsüsünde uzun uzun anlatılıyor (K1, s. 71-76, okudum).
+- **Yangının çıkış noktası teknik olarak tarif ediliyor:** *"Kapsüllerin tavlandığı dolabın termometresi vardır, termometre daima göz önünde tutulacak ve asla 70 dereceyi aşmıyacak. Fakat buna bakan da olmamış. Derken kapsül dolabı infilâk ediyor, yangın buradan çıkıyor, oradan da kimyahanedeki eczalara geçiyor."* (Vehbi Kocagüney, K1, s. 74, okudum)
+- **TBMM'de soru önergesi var:** İki ayrı sözlü soru önergesi: Eskişehir milletvekili Kemal Zeytinoğlu'nun 6/278 sayılı sorusu (5 maddelik) ve Erzurum milletvekili General Vehbi Kocagüney'in 6/279 sayılı sorusu (5 maddelik) (K1, s. 68 ve 73, okudum). Ayrıca İstanbul milletvekili Ali Rıza Arı'nın "flüminat ve kapsül imali için müsaade verilmediği" hakkındaki 6/284 sayılı sorusu Başbakanlığa havale edilmiş (K1, s. 58, okudum).
+- **Kapalı oturum yapıldı:** *"Geçen celsede kapalı oturum yapılmasına Meclis karar vermişti. Millî Savunma Bakanı huzuru ile görüşmeye devam edilecektir."* ve oturum "(İkinci Oturum kapalıdır)" kaydıyla kapanıyor (K1, s. 77, okudum). **Bu, kapalı oturum iddiasını belgeleyen birincil kayıttır**; ancak tutanağın kendisi kapalı olduğu için içeriği yayımlanmamış.
+- **Sonuç:** AA, 75. yıl haberinde *"kazaya mı kurban gittiği yoksa suikast kurbanı mı olduğu, bugüne kadar aydınlatılamadı"* diyor (K13, okudum). K14 de iki ihtimalin (kaza / sabotaj) üzerinde durulduğunu, kesin karar vermenin güç olduğunu yazıyor (okudum).
+
+**Cevap:** Resmî sonuç **"kaza" da "sabotaj" da değil, açık kaldı.** Bakan 18 Mart 1949'da "sebep hakkında bir şey söylemeye imkân yok" diyor; bugüne kadar yayımlanmış bir iddianame, bilirkişi raporu veya mahkeme kararı bulamadım. "İtfaiye ve adli tıp raporlarının kayıp olduğu" iddiası Atilla Oral'a aittir (K11, okudum), belgeyle doğrulayamadım.
+
+---
+
+## 6. Sabotaj iddiaları
+
+**"İsrail istihbaratı" iddiası.**
+- AA, 2024: *"Patlama, kimileri tarafından kaza kimileri tarafındansa İsrail istihbaratı tarafından organize edilen suikast olarak değerlendirildi."* (K13, okudum). Dikkat: AA bunu **kendi tespiti olarak değil, "kimileri tarafından" diyerek** aktarıyor.
+- İHA, 2024: Tarihçi Zafer Bilgi: *"İsrail'e karşı verdiği mücadele nedeniyle Nuri Bey'in fabrikasının İngiliz veya İsrail ajanları tarafından infilak ettirildiği, suikasta kurban gittiği ve şehit olduğu yazıldı."* (K16, okudum). Burada da "yazıldı" deniyor, belge gösterilmiyor.
+- K14 (Doğruluk Payı), 2021'de sosyal medyada dolaşan "Araplara silah sattığı için fabrikası havaya uçuruldu" iddiasını incelemiş; "bu üretimle alakalı düzenlenmiş bir saldırı sonucu hayatlarını kaybettiklerine dair kesin bir karar vermek oldukça güç" sonucuna varıyor (okudum).
+- **İlk yazılı kaynak:** Bulamadım. Okuduğum hiçbir metin, iddiayı bir arşiv belgesine, istihbarat raporuna veya mahkeme dosyasına bağlamıyor.
+
+**"Atina'da zehirlendi" iddiası.**
+- Haber7, 2023: *"Atina dönüşü sırasında zehirlenmesi bunu kanıtlar nitelikteydi."* (K18, okudum)
+- İHA, 2024: *"Paşa, 1949 yılının Ocak ayında Avrupa seyahati sırasında Atina'da zehirlendi..."* (K16, okumaya başladığım metnin devamı; bu cümle okuduğum bölümde yer alıyor)
+- **İlk yazılı kaynak:** Bulamadım. İddia, popüler biyografi anlatısında dolaşıyor; tıbbi rapor, doktor beyanı veya dönem gazetesi kupürü olarak **doğrulayamadım**. Bu iddianın Atilla Oral'ın kitabından (2016) yaygınlaştığını **tahmin ediyorum, ama doğrulayamadım**.
+
+**"Silah lobisi / Batılı rakipler" iddiası.**
+- Atilla Oral, AA'ya: *"Nuri Paşa'yı da bu yardımları sebebiyle öldürdüklerini düşünüyorum. Bu amaçla yok ettiklerini de ölümünün hemen ardından Londra'da bir araya gelen Araplar da söylemişti."* (K11, okudum). Bu açıkça bir **yorum** ve kaynağı gösterilmemiş bir aktarım.
+- Prof. Dr. Zekeriya Kurşun, aynı haberde: *"Fabrika havaya uçtuğu için gelen sevkiyat ticaret anlaşmalarını kesin olarak bilemiyoruz."* (K11, okudum). Yani akademisyen de kesinlik iddia etmiyor.
+
+**"Yahudi işçiler o gün işe gelmemiş" iddiası.**
+- Haber7: *"İlk başta 'kaza eseri' olduğu düşünülen yangın öncesinde Yahudi işçiler organize olup işe gelmemiş..."* (K18, okudum). **Hiçbir belge yok**, tek kaynak popüler anlatı.
+
+**"Cenaze namazı kılınmadı, devlet törene katılmadı" iddiası.**
+- **Namaz kılınmadığı doğru:** K12'de "cenaze namazı kılınmadan defnedilmişti" ve 2016'da 67 yıl sonra kılındığı yazıyor (okudum). Atilla Oral'ın gerekçesi: vücudun yüzde 50'sinden azı bulunduğu için müftülük izin vermemiş (K12, okumam).
+- **"Devlet katılmadı" iddiası yanlış:** K14'e göre 7 Mart 1949'da Beyazıt Camii'nden kaldırılan törende İçişleri Bakanı Mehmet Emin Erişirgil, Çalışma Bakanı Reşad Şemsettin Sirer, İstanbul Savcısı İhsan Köknel ve Orgeneral Kazım Orbay hazır bulundu (aktarım: Doğruluk Payı; **cenaze kupürünü ben açamadım**).
+- **"Diyanet kıldırmadı" ifadesi:** 1949'da Diyanet İşleri Başkanlığı'nın böyle bir yetkisi/talebi olduğuna dair belge bulamadım. K12'deki gerekçe müftülük ve "vücudun yarısından fazlası" kuralıdır. Bu, "Diyanet engelledi" çerçevesini **desteklemiyor**.
+
+---
+
+## 7. Sonrası
+
+**Fabrikaya ve üretime ne oldu?**
+- Okuduğum kaynaklarda **üretimin devam ettiğine dair hiçbir bilgi yok.** K8'in arama özetinde "1946 yılı itibariyle faaliyetlerini durdurduğunu bildirmiştir" cümlesi görünüyor, ancak bunu **makalenin tam metninde okuyamadım**; aktarım olarak veriyorum.
+- Ailesinin veya devletin fabrikayı devralıp üretime devam ettiğine dair **hiçbir kayıt bulamadım.**
+- **Mezar:** Edirnekapı Şehitliği'nde. 2016'da mezarı onarıldı, 67 yıl sonra cenaze namazı kılındı, mezarına Bakü ve Kastamonu'dan getirilen topraklar serpildi (K12, okudum).
+
+**2025-2026'da Sütlüce'de okul inşaatında havan topu bulunduğu haberi doğru mu?**
+
+**Haber doğru, ancak tarih yanlış: 2025-2026 değil, 3 Mayıs 2024.**
+
+- **İstanbul Valiliği açıklaması, aynen:** *"03.05.2024 Cuma günü saat 10:30 sıralarında Beyoğlu İlçesi Örnektepe Mahallesi İmrahor Caddesi üzerinde devam eden Beyoğlu İmam Hatip Ortaokulu inşaat alanında 30 adet askeri mühimmat bulunmuştur. Korozyona uğrayan havan topu olduğu değerlendirilen mühimmat, savcılık talimatıyla bertaraf edilmek üzere emniyet birimlerimizce muhafaza altına alınmıştır."* (K15, NTV, okudum)
+- **Resmî açıklama var**, ama **mühimmatın Nuri Killigil'in fabrikasına ait olduğunu söylemiyor.** Valilik "havan topu olduğu değerlendirilen" diyor, aidiyet belirtmiyor.
+- **Aidiyet iddiası:** İHA: "Beyoğlu'nda okul inşaatında ortaya çıkan 30 havan topunun bulunduğu tarihi Sütlüce Baruthanesi alanı, Cumhuriyet'in ilk yıllarında Nuri Killigil'in silah fabrikasına ev sahipliği yaptı. Topların silah fabrikasından kaldığı değerlendirilirken..." (K16, okudum). Bu bir **değerlendirme**, resmî tespit değil.
+- K16'daki "28 çalışanın cesetlerine dahi ulaşılamadı" sözü de bir tarihçinin ifadesidir, belgeye dayanmıyor.
+
+---
+
+## 8. Akademik çalışmalar
+
+**Doğrudan Nuri Killigil üzerine:**
+
+1. **Nejdet Karaköse**, *Askeri, Siyasi ve Silah Sanayicisi Kişiliği ile Nuri Paşa (Killigil)*, Dokuz Eylül Üniversitesi Atatürk İlkeleri ve İnkılap Tarihi Enstitüsü, **doktora tezi, 2010**. Künye ve özet: https://acikerisim.deu.edu.tr/xmlui/handle/20.500.12397/6609. **Ana bulgular (özetten, okudum):** 23 Nisan 1306 (1890) Manastır doğumu, 2 Mart 1949 İstanbul ölümü; Afrika Gruplar Komutanlığı; Kafkas İslam Ordusu Komutanlığı ve padişah fermanıyla siyasi yetki; Azerbaycan Hükümeti Millî Savunma Bakanlığı; Zeytinburnu ve Sütlüce fabrikalarında silah, mermi, tapa üretimi; Karaburun'da cıva üretimi; ithalat-ihracat faaliyetleri. **Bu, konunun en kapsamlı akademik çalışması olarak görünüyor.** Tam metni sayfa sayfa okuyamadım.
+2. **Serpil Sürmeli**, "Nuri (Killigil) Paşa'nın Trablusgarp Savaşı Hatıraları", *Atatürk Dergisi*, 1(1), 2012, s. 137-170. https://dergipark.org.tr/tr/pub/atauniad/article/30369. **Ana bulgu (özetten, okudum):** Nuri Paşa'nın Trablusgarp hatıraları, "Albay C.C.S." kısaltmasını kullanan bir subay tarafından kendisinden dinlenerek toplanmış ve 1941'de yayına hazırlanmış; metin İstanbul-Paris-Marsilya-Tunus yolculuğu ile Homs Merkez Cephesi Margab Karargâhı'nı anlatıyor.
+3. **F. Rezzan Ünalp**, "Trablusgarp Notlarından Mustafa Kemal, Enver ve Nuri Paşalar Üzerine Bir İnceleme", *CTAD (Cumhuriyet Tarihi Araştırmaları Dergisi)*, Yıl 18, Sayı 36, Güz 2022, s. 639-668. https://ctad.hacettepe.edu.tr/18_36/3.pdf. **Ana bulgu (özet ve girişten, okudum):** Üç ismin Trablusgarp'taki faaliyetlerinin karşılaştırmalı tahlili; Nuri Paşa'nın askerî kariyerinde Trablusgarp'ın yeri.
+
+**Fabrika ve sanayi tarihi içinde:**
+
+4. **Enes Kurt, Yasin Şehitoğlu**, "Erken Cumhuriyet Dönemi Türk Savunma Sanayi Fabrikaları (1923-1950)", *Yıldız Sosyal Bilimler Enstitüsü Dergisi*, 7(1), 2023, s. 39-48. https://dergipark.org.tr/tr/pub/ysbed/article/408707. **Ana bulgu (okuduğum bölümden):** 22 işletmenin kuruluş, sermaye, alt sektör, faaliyet ve ihracatı envanteri; "Şakir Zümre'ye ve Nuri Killigil'e ait işletmeler ihracat yapma başarısı gösterirken..." ifadesi giriş bölümünde geçiyor (okudum). Killigil bölümünü ("b) Sütlüce Madeni Eşya Fabrikası") **tam metinde okuyamadım.**
+5. **Atilla Oral**, *Enver Paşa'nın Kardeşi Nuri Killigil*, Demkar Yayınevi, İstanbul, 2016. **Kitabı okumadım**; künyesini K8'in kaynakçasından ve K11/K12'deki söyleşilerden biliyorum. Konu üzerine en çok atıf alan popüler-tarih çalışması görünüyor.
+6. **Atatürk Ansiklopedisi** (T.C. Kültür ve Turizm Bakanlığı yayını), "Atatürk Döneminde Türk Savunma Sanayii", 20.05.2024. https://ataturkansiklopedisi.gov.tr/detay/923/... **Ana bulgu (okudum):** 1942'de Nuri Killigil'den tabanca fabrikası kurmasının istendiği ve Müdafaa-i Millîye Vekâleti'nin teşvik ve yardımıyla fabrikanın açıldığı bilgisi burada resmî ansiklopedi düzeyinde yer alıyor.
+7. **Türk Dünyası Ansiklopedisi** (Atatürk Kültür, Dil ve Tarih Yüksek Kurumu), "Nuri Killigil", 30.12.2023. https://turkdunyasiansiklopedisi.gov.tr/detay/819/Nuri-Killigil. **Ana bulgu (okudum):** Aile kökeni (Gagauz/Kırım-Abana), nüfus kaydı- doğum yeri tartışması, Kuleli ve Harp Okulu yılları, Trablusgarp, Kafkas İslam Ordusu kuruluşu ve Gence-Gökçay-Salyan harekâtı.
+
+**Bulamadıklarım:**
+- **TTK Belleten**'de Nuri Killigil veya Sütlüce infilakı üzerine bir makale **bulamadım** (belleten.gov.tr aramasında sonuç çıkmadı).
+- **ATAM Dergisi**'nde (atamdergi.gov.tr) doğrudan bir çalışma **bulamadım**; Sürmeli'nin makalesi Atatürk Üniversitesi'nin *Atatürk Dergisi*'nde, farklı bir dergi.
+- **Savunma Sanayii Başkanlığı** yayınlarında Killigil'e dair ayrı bir monografi **bulamadım**; yalnızca genel savunma sanayii tarihi yayınlarında adı geçiyor.
+- **Dünden Bugüne İstanbul Ansiklopedisi**'nin "Killigil" veya "Sütlüce" maddesini **açamadım**, içeriğini doğrulayamadım.
+- **YÖK Tez**'te Karaköse dışında bir tez **bulamadım** (yalnızca bu tez görünüyor).
+
+---
+
+## Belgeyle doğrulanan
+
+1. Enver Paşa'nın kardeşi olduğu. (K5, K11, K12: üç bağımsız kaynak)
+2. Kafkas İslam Ordusu komutanlığı. (K1 dolaylı, K5, K6, K7, K13)
+3. Bakü'nün 15 Eylül 1918'de alındığı. (K13, K16, K17: üç kaynak)
+4. Sütlüce'deki binanın 1938'de 2251 numaralı muafiyet ruhsatnamesiyle Killigil'e devredildiği. (K1, s. 68, resmî beyan)
+5. 1942'de devletin tabanca fabrikası kurmasını istediği. (K6, resmî ansiklopedi)
+6. Patlamanın 2 Mart 1949 Çarşamba günü, kimyahane/kimya laboratuvarında kapsül işi sırasında başladığı. (K1 s. 74, K2 valilik tebliği, K4)
+7. Üç patlama olduğu. (K2 valilik tebliği, K17, K18)
+8. İlk gün 7 ölü 16 yaralı, 4 Mart'ta 17 ölü, 18 Mart'ta resmî rakamın 27 olduğu. (K2, K3, K4, K1)
+9. Nuri Paşa'nın naaşının tam olarak bulunmadığı, bir parçasının 10 gün sonra Haliç'ten çıktığı. (K4 manşeti, K12)
+10. Cenaze namazının 1949'da kılınmadığı, 2016'da kılındığı. (K12)
+11. TBMM'de iki sözlü soru önergesi verildiği (6/278 ve 6/279) ve 18 Mart 1949'da kapalı oturum yapıldığı. (K1, s. 58, 68, 73, 77)
+12. 1948'de Suriye, Mısır ve Pakistan için sipariş müsaadesi istendiği; Suriye ve Mısır'a izin verilmediği, Pakistan'a verildiği. (K1, s. 77, bakan beyanı)
+13. 3 Mayıs 2024'te Beyoğlu İmam Hatip Ortaokulu inşaatında 30 askerî mühimmat bulunduğu ve Valiliğin açıklama yaptığı. (K15)
+14. Mezarının Edirnekapı Şehitliği'nde olduğu. (K12)
+
+## İddia / sonradan anlatılan
+
+1. **"Fabrika 1933'te kuruldu."** Kaynak kendi içinde çelişkili (K17 hem 1933 hem 1938 diyor). Belge 1938 diyor.
+2. **"Sütlüce'ye 1938'de taşındı."** Belge 1938'de yalnızca **ruhsat devrini** gösteriyor; taşınma için Meclis'te 1945, diğer kaynaklarda 1946 deniyor.
+3. **"Mısır'a 50 bin tabanca siparişi verildi."** Bir milletvekilinin Meclis kürsüsündeki sözü (K1, s. 73); bakanın cevabında doğrulanmıyor.
+4. **"Mısır, Suriye, Ürdün, Filistin'e silah satıldı."** Mısır ve Suriye için bakan "izin verilmedi" diyor (K1, s. 77). Ürdün ve Filistin yalnızca popüler anlatıda var (K17, K18), belgesi yok.
+5. **"İsrail istihbaratı fabrikayı havaya uçurdu."** AA "kimileri tarafından... değerlendirildi" diyerek aktarıyor (K13); İHA "yazıldı" diyor (K16); Doğruluk Payı kesin karar vermenin güç olduğunu söylüyor (K14). Belge yok.
+6. **"Atina'da zehirlendi."** Haber7 (K18) ve İHA (K16) yazıyor; tıbbi belge, tanık veya dönem gazetesi yok.
+7. **"Silah lobisi öldürdü."** Atilla Oral'ın kişisel görüşü: "öldürdüklerini düşünüyorum" (K11).
+8. **"Yahudi işçiler o gün işe gelmemişti."** Tek kaynak popüler anlatı (K18), belge yok.
+9. **"Devlet cenazeye katılmadı."** Yanlış: İçişleri ve Çalışma bakanları, İstanbul Savcısı ve Orgeneral Kazım Orbay törendeydi (K14 aktarımı; kupürü ben açamadım).
+10. **"Diyanet cenaze namazını kıldırmadı."** Belgesi yok; K12'deki gerekçe müftülüğün "vücudun yarısından fazlası" kuralı.
+11. **"Boş tabutla defnedildi."** K17 böyle diyor, K12 "vücudunun bir parçası defnedildi" diyor. İkisi çelişiyor.
+12. **"İtfaiye ve adli tıp raporları kayıp."** Atilla Oral'ın ifadesi (K11), belgeyle doğrulanamadı.
+13. **"Okul inşaatındaki toplar Killigil fabrikasından."** Valilik yalnızca "havan topu olduğu değerlendirilen" diyor (K15); aidiyet İHA'nın ve bir tarihçinin değerlendirmesi (K16).
+
+## Doğrulanamadı
+
+1. **1881 doğum yılı.** Hiçbir okuduğum kaynakta yok. Kaynaklar 1889 ve 1890 veriyor.
+2. **Killigil tabancasının üretim adedi.** Hiçbir kaynakta sayı yok.
+3. **Tabancaların orduya teslim edilip edilmediği.** Sevk/tesellüm belgesi bulunamadı.
+4. **Kesin taşınma yılı (1938 / 1945 / 1946).** Üç tarih de kaynaklı, hiçbiri diğerini dışlamıyor.
+5. **Patlamanın kesin saati.** Valilik tebliği 16:50, muhabir 16:35, Son Posta 17:02, popüler anlatı 17:10. Hangisinin "resmî" olduğu net değil.
+6. **Kesin ölü sayısı (27 / 28 / 29).** Meclis tutanağında üç rakam da geçiyor.
+7. **Resmî soruşturmanın sonucu.** Yayımlanmış iddianame, bilirkişi raporu veya mahkeme kararı bulunamadı.
+8. **18 Mart 1949 kapalı oturumunun içeriği.** Oturumun yapıldığı belgeli, tutanağı yayımlanmamış.
+9. **"İsrail istihbaratı", "Atina'da zehirlenme", "Yahudi işçiler" iddialarının ilk yazılı kaynağı.** Hiçbirini belgeye bağlayamadım.
+10. **Ürdün ve Filistin'e silah satışı.** Belge yok.
+11. **Fabrikanın/üretimin sonrası.** Ailenin veya devletin üretimi sürdürdüğüne dair kayıt yok.
+12. **Cumhuriyet 3 Mart 1949, sayı 8821.** Açamadım, içeriğini doğrulayamadım.
+13. **Akşam 4 Mart 1949, sayı 10916.** Sayfayı okudum, sayı numarasını doğrulayamadım.
+14. **TTK Belleten, ATAM Dergisi, Savunma Sanayii Başkanlığı ve İstanbul Ansiklopedisi'nde konuya dair ayrı çalışma.** Bulamadım.
+15. **Okul inşaatındaki mühimmatın Killigil fabrikasına aidiyeti.** Resmî tespit yok.
+
+---
+
+**Şu iki noktayı Shorts metnine koymadan önce tekrar kontrol etmenizi öneririm:** patlamanın saati (16:35 mi 17:10 mu) ve ölü sayısı (27 mi 28 mi). İkisi de dönem belgelerinde birden fazla değerle geçiyor, tek bir sayı söylemek belgeye aykırı olur.
+
+**Base 1 (Base44) araştırma raporu**
