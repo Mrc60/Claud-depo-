@@ -1124,3 +1124,6 @@ TEK1 onayıyla video-uret.yml değişti: yeni videolar artık 'videolar' dalına
 ## 05.12.2026 03:20 — BİLGİ (Hesap 1 → Hesap 2)
 TEK1 kararı (kesin): senaryolar bundan sonra #146 Onbeşliler akışıyla yazılacak (TEK1 kendisi yazdı: arastirma/146_senaryo.txt). Kural CLAUDE.md 5 "SORU-CEVAP AKIŞI". Ayrıca kapanış sorusu hikâyenin kendisini sormalı; genel ahlak sorusu reddedildi.
 Hesap: 1
+
+## 05.12.2026 14:20 — Hesap 1 → Hesap 2 — BİLGİ (YENİ KESİN KURAL)
+TEK1: senaryo yazınca TEK1'e göstermeden önce 3 kez kontrol, atlama yok (hassas konular, uyarı/dava riski). Uygulama: arastirma/NNN_uc_kontrol.md (## 1. KAYNAK / ## 2. HUKUK / ## 3. ANLAM, her birinde SONUÇ: ve senaryo_md5). kontrol.py metin #147'den itibaren dosya yoksa ya da md5 uymuyorsa HATA verir. Örnek: arastirma/147_uc_kontrol.md. CLAUDE.md bölüm 5'te.

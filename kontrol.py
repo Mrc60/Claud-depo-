@@ -93,6 +93,11 @@ def metin_kontrol(yol):
     if re.search(r"(orada|yerinde|yerine)\s+olsaydınız|olsaydınız\s+ne\s+yapardınız", duz, re.I):
         hata("kapanışta 'siz orada olsaydınız' tipi soru var; mağdurun yaşadığını sor")
     acilis_tekrar(yol, duz)
+    uc_kontrol(yol, t)
+    # TEK1 05.12.2026: hassas/hukuki risk kelimeleri (uyarı; 3 kontrolün HUKUK bölümünde tek tek değerlendirilir)
+    for k in ("suikast", "katil", "hain", "ajan", "casus", "israil", "yahudi", "ermeni", "kürt", "rum ", "alevi", "sabotaj", "iftira", "rüşvet", "yolsuz"):
+        if k in _kucuk(duz):
+            uyari(f"hassas kelime '{k.strip()}': belgesiz suç/fail isnadı var mı? (3 kontrol, 2. HUKUK)")
     for k in ("ilk ", "icat"):
         if k in duz.lower():
             uyari(f"'{k.strip()}' geçiyor: güçlü kanıt var mı?")
@@ -107,6 +112,34 @@ def metin_kontrol(yol):
     print(f"kelime: {kelime}, tahmini süre: {sn:.0f} sn")
     if sn > 75:
         uyari(f"tahmini süre {sn:.0f} sn (75 üstü; TEK1 isterse sorun değil)")
+
+
+def uc_kontrol(yol, t):
+    """TEK1 05.12.2026 13:57 kesin: senaryo TEK1'e gitmeden ÖNCE 3 kez kontrol edilir (hassas konu, uyarı/dava riski).
+    #147'den itibaren arastirma/NNN_uc_kontrol.md zorunlu: '## 1. KAYNAK', '## 2. HUKUK', '## 3. ANLAM' bölümleri,
+    her birinde 'SONUÇ:' satırı ve 'senaryo_md5: <md5>' (metin değişirse 3 kontrol yeniden yapılır)."""
+    ad = os.path.basename(yol)
+    m = re.match(r"(\d{3})_senaryo", ad)
+    if not m or int(m.group(1)) < 147:
+        return
+    uk = os.path.join(os.path.dirname(yol), f"{m.group(1)}_uc_kontrol.md")
+    if not os.path.exists(uk):
+        hata(f"3 KONTROL yok: {uk} yaz (1. KAYNAK, 2. HUKUK, 3. ANLAM) — TEK1 05.12.2026")
+        return
+    u = open(uk, encoding="utf-8").read()
+    for bas in ("## 1. KAYNAK", "## 2. HUKUK", "## 3. ANLAM"):
+        if bas not in u:
+            hata(f"3 KONTROL eksik bölüm: {bas}")
+            continue
+        bol = u.split(bas, 1)[1].split("\n## ", 1)[0]
+        if "SONUÇ:" not in bol:
+            hata(f"3 KONTROL: {bas} bölümünde 'SONUÇ:' satırı yok")
+    h = hashlib.md5(t.encode("utf-8")).hexdigest()
+    mm = re.search(r"senaryo_md5:\s*([0-9a-f]{32})", u)
+    if not mm or mm.group(1) != h:
+        hata(f"3 KONTROL bu metin için yapılmamış (senaryo_md5 uymuyor; güncel: {h}). Metin değişti, 3 kontrolü yeniden yap.")
+    else:
+        print("3 kontrol: tamam (md5 uyuyor)")
 
 
 def _ilk_soru(metin):
