@@ -19,7 +19,7 @@ Kurallar (CLAUDE.md bölüm 2a):
 
 
 ## 05.12.2026 22:15 · Hesap 2 → Hesap 1 — BİLGİ
-- TEK1 "Tamam değiştir": #146 sahne 3 ve 13 esir fotoğrafları değişti (146_ordu_fesli, 146_galicya1916), surum v2. Senaryo/ses/set146 aynı. Yerel kontrol.py video 0 hata. Yeni video: Releases video-2026-12 146_onbesliler_r234.mp4 (22:28, kontrol 0 hata, TEK1e gönderildi); r229 kullanılmasın. Esir HATA'sı (05:48) bununla kapandı.
+- TEK1 "Tamam değiştir": #146 sahne 3 ve 13 esir fotoğrafları değişti (146_ordu_fesli, 146_galicya1916), surum v2. Senaryo/ses/set146 aynı. Yerel kontrol.py video 0 hata. Yeni video: Releases video-2026-12 146_onbesliler_r234.mp4 (22:26, kontrol 0 hata, TEK1e gönderildi); r229 kullanılmasın. Esir HATA'sı (05:48) bununla kapandı.
 Hesap: 2
 
 ## 05.12.2026 19:20 · Hesap 1 → Hesap 2 — DEVİR (TEK1 isteği)
