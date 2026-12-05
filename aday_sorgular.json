@@ -1,20 +1,24 @@
 {
  "bolum": 146,
  "min_w": 500,
- "sorgular": [
-  "Turkish troops Beersheba 1917",
-  "Turkish soldiers Bain News Service",
-  "Turkish troops LOC matpc 1917",
-  "Turkish infantry Bain",
-  "Osmanlı askerleri",
-  "Ottoman troops Bundesarchiv Bild 1917",
-  "Turkish soldiers Palestine 1917 American Colony",
-  "Turkish army camp 1916 soldiers",
-  "Ottoman soldiers train station 1915",
-  "Turkish soldiers Galicia 1916",
-  "türkische Truppen Galizien 1916",
-  "Ottoman infantry marching LOC"
- ],
+ "sorgular": [],
  "incele": [],
- "indir": []
+ "indir": [
+  {
+   "file": "File:Turkish army LCCN2014680092.jpg",
+   "ad": "146_ordu_fesli.jpg"
+  },
+  {
+   "file": "File:Offiziere und Mannschaften des XV. ottomanischen Korps in Galizien, 15. August 1916 (BildID 15542709).jpg",
+   "ad": "146_galicya1916.jpg"
+  },
+  {
+   "file": "File:Turkish soldiers, with their guns LCCN2014683921.jpg",
+   "ad": "146_bain_silahli.jpg"
+  },
+  {
+   "file": "File:Geri hizmetteki Osmanlı askerleri 1917-70955.jpg",
+   "ad": "146_geri1917.jpg"
+  }
+ ]
 }
