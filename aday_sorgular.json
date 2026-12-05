@@ -1,24 +1,59 @@
 {
- "bolum": 146,
+ "bolum": "148",
  "min_w": 500,
- "sorgular": [],
+ "sorgular": [
+  "Meclis-i Mebusan",
+  "Ottoman parliament 1920",
+  "Occupation of Constantinople 1920",
+  "İstanbul'un işgali",
+  "Şehzadebaşı",
+  "Malta exiles",
+  "Rauf Orbay",
+  "TBMM 1920",
+  "Grand National Assembly 1920 Ankara",
+  "Constantinople British troops 1920"
+ ],
  "incele": [],
  "indir": [
   {
-   "file": "File:Turkish army LCCN2014680092.jpg",
-   "ad": "146_ordu_fesli.jpg"
+   "file": "File:Seyhun Binzet Malta Surgunleri 1.jpg",
+   "ad": "148_malta_grup1.jpg"
   },
   {
-   "file": "File:Offiziere und Mannschaften des XV. ottomanischen Korps in Galizien, 15. August 1916 (BildID 15542709).jpg",
-   "ad": "146_galicya1916.jpg"
+   "file": "File:Seyhun Binzet Malta Surgunleri 2.jpg",
+   "ad": "148_malta_grup2.jpg"
   },
   {
-   "file": "File:Turkish soldiers, with their guns LCCN2014683921.jpg",
-   "ad": "146_bain_silahli.jpg"
+   "file": "File:Seyhun Binzet Malta Surgunleri 3.jpg",
+   "ad": "148_malta_grup3.jpg"
   },
   {
-   "file": "File:Geri hizmetteki Osmanlı askerleri 1917-70955.jpg",
-   "ad": "146_geri1917.jpg"
+   "file": "File:Vasif Karakol.jpg",
+   "ad": "148_kara_vasif.jpg"
+  },
+  {
+   "file": "File:Kara Vasif.jpg",
+   "ad": "148_kara_vasif2.jpg"
+  },
+  {
+   "file": "File:Occupation of Constantinople LCCN2010650577.jpg",
+   "ad": "148_isgal_lcc.jpg"
+  },
+  {
+   "file": "File:British occupation troops in Galata.jpg",
+   "ad": "148_isgal_galata.jpg"
+  },
+  {
+   "file": "File:British occupation troops marching in Beyoglu.jpg",
+   "ad": "148_isgal_beyoglu.jpg"
+  },
+  {
+   "file": "File:Occupation of Constantinople 3.jpg",
+   "ad": "148_isgal_istiklal.jpg"
+  },
+  {
+   "file": "File:Sultan Mehmed VI.jpg",
+   "ad": "148_vahdettin_lcc.jpg"
   }
  ]
 }
