@@ -133,7 +133,8 @@ Kalite ve doğrulama kurallarından ödün verme; sadece boşuna harcamayı kes.
 - Görsel ekranı doldurmalı (fit "doldur" + kirp). Küçük pencere olmamalı.
 - Yazı kutularının koyu gölgesi fotoğrafı kapatmasın.
 - Kamera hareketi yavaş olsun.
-- "Sıradan Değil · #N" etiketi kenarda yavaşça hareket etsin, ekranın ortasından geçmesin.
+- KAMERA HEP AYNI YAVAŞ HIZ (TEK1 kararı, 05.12.2026 17:25, kesin: "kamera hep yavaş olacak, hız aynı olacak"; #147 v2 hatası: belgelere yaklaşma sahne süresine göre hesaplandığı için kısa sahnede hızlıydı, 1:22 mezar taşı yarım göründü, sınıra çarpınca belgeye ani kayma oluyordu). render.py: yaklas sahnelerinde pencere saniyede sabit %2,5 daralır (sahne süresinden bağımsız), merkez başlangıçtan hedefe düz çizgide aynı oranda gider, ani kayma yok; normal fotoğraflarda kaydırma hızı sabit (geniş fotoğrafta hızlanmaz). Teslimden önce yaklas sahnelerinin baş ve son karesi panoda kontrol edilir: metin/taş yarım kesilmesin.
+- MARKA YAZISI (TEK1 kararı, 05.12.2026 17:25, kesin; eski "kenarda dikey" kuralının yerine): "SIRADAN DEĞİL · #N" yatay yazı, "Takip et" düğmesinin çok az altından (merkez y=1668) soldan sağa yavaşça akar (bir geçiş 16 sn), takip düğmesi çıkınca da görünür kalır. render.py varsayılanı.
 - Her zamanki arka plan müziğini kullan.
 - Lisans:
   - Kamu malı veya CC olmalı.

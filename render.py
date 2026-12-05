@@ -300,6 +300,24 @@ def chrome(frame, t):
     # hareketli marka şeridi: kenarda dikey yazı, aşağıdan yukarı yavaşça yürür; her geçişte sol/sağ kenar değişir
     global _WM
     txt = f"{EP['series'].upper()}  ·  #{EP['episode']}"
+    if EP.get("marka", "alt_serit") == "alt_serit":   # TEK1 05.12.2026 17:25: varsayılan
+        # TEK1 05.12.2026 örnek: yatay yazı, altyazının hemen altından soldan sağa yavaşça akar.
+        # TEK1 17:22: takip düğmesinin çok az altında (merkez y=1668), takip çıkınca da görünür kalır.
+        if _WM is None:
+            f = F_UI(38); bb = f.getbbox(txt); tw, th = bb[2] + 12, bb[3] + 12
+            _WM = Image.new("RGBA", (tw, th), (0, 0, 0, 0))
+            ImageDraw.Draw(_WM).text((6, 6), txt, font=f, fill=(255, 255, 255, 175), stroke_width=3, stroke_fill=(0, 0, 0, 130))
+        PER = 16.0
+        u = (t % PER) / PER
+        x = lerp(-_WM.width, W, u)
+        a = 1.0
+        a = min(a, min(u, 1 - u) / 0.04)            # kenarlarda yumuşak giriş/çıkış
+        if a <= 0.01: return
+        spr = _WM if a >= 0.99 else Image.fromarray((np.array(_WM) * np.array([1, 1, 1, a])).astype("uint8"))
+        katman = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        katman.paste(spr, (int(x), int(1668 - spr.height / 2)), spr)
+        frame.alpha_composite(katman)
+        return
     if "_WM" not in globals() or _WM is None:
         f = F_UI(30); bb = f.getbbox(txt); tw, th = bb[2] + 8, bb[3] + 8
         spr = Image.new("RGBA", (tw, th), (0, 0, 0, 0))
@@ -532,10 +550,20 @@ def photo_scene(layer, seg_idx, lt, dur):
         asp = W / H
         if im.width / im.height > asp: ch0 = im.height; cw0 = ch0 * asp
         else: cw0 = im.width; ch0 = cw0 / asp
-        e = 0.2 * u + 0.8 * (u * u * (3 - 2 * u))
-        cw = cw0 * lerp(1.0, son, e); ch = ch0 * lerp(1.0, son, e)
-        cx = min(max(hx * im.width, cw / 2), im.width - cw / 2)
-        cy = min(max(hy * im.height, ch / 2), im.height - ch / 2)
+        # TEK1 05.12.2026 17:25: hız her belgede AYNI ve yavaş; ani kayma yok. Yakınlaşma sahne süresine göre
+        # değil sabit hızla (pencere saniyede HIZ kadar daralır); merkez başlangıçtan hedefe DÜZ çizgide,
+        # yakınlaşmayla aynı oranda ilerler (sınıra çarpıp kayma yapmaz). son = en fazla yakınlaşma sınırı.
+        HIZ = 0.025
+        z_son = min(1.0 - son, HIZ * dur)
+        z = min(z_son, HIZ * max(lt, 0.0))
+        p = z / z_son if z_son > 0 else 0.0
+        cw_s, ch_s = cw0 * (1 - z_son), ch0 * (1 - z_son)
+        def _yer(cw_, ch_):
+            return (min(max(hx * im.width, cw_ / 2), im.width - cw_ / 2),
+                    min(max(hy * im.height, ch_ / 2), im.height - ch_ / 2))
+        bx0, by0 = _yer(cw0, ch0); bx1, by1 = _yer(cw_s, ch_s)
+        cw, ch = lerp(cw0, cw_s, p), lerp(ch0, ch_s, p)
+        cx, cy = lerp(bx0, bx1, p), lerp(by0, by1, p)
         crop = im.resize((W, H), Image.LANCZOS, box=(cx - cw / 2, cy - ch / 2, cx + cw / 2, cy + ch / 2))
         layer.paste(crop.convert("RGBA"), (0, 0)); layer.alpha_composite(SHADE)
         return
@@ -545,9 +573,8 @@ def photo_scene(layer, seg_idx, lt, dur):
     VMIN = 1.2 * hiz                              # ekran px / kare
     need = VMIN * FPS * dur * SS                  # sahne boyunca gereken kayma (fotoğraf pikseli)
     span0 = im.width - W * SS
-    frac = 0.72 * hiz
-    if span0 * frac < need:
-        frac = min(0.95 * hiz, need / max(span0, 1))
+    # TEK1 05.12.2026: kamera hep aynı yavaş hızda (geniş fotoğrafta da hızlanmasın)
+    frac = min(0.95 * hiz, need / max(span0, 1))
     z_end = 1 + 0.056 * hiz
     if span0 * frac < need:                       # kayma payı yetmiyorsa eksik hızı yakınlaşmayla tamamla
         z_end = min(1 + 0.12 * hiz, z_end + (need - span0 * frac) / (W * SS))

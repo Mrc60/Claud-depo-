@@ -57,7 +57,7 @@
 - Yazı kutularının koyu gölgesi fotoğrafı kapatmasın. Videoda foto künyesi yazısı olmasın.
 - Atatürk görselini az kullan.
 - Kamera hareketi yavaş (eskisinin ~%20 yavaşı); ama çok yavaş yerler "takılma" gibi görünüyor.
-- "Sıradan Değil · #N" etiketi hareketli olsun ama ekranın ortasından geçmesin, kenarda yavaşça. Üstte ilerleme çubuğu yok.
+- "SIRADAN DEĞİL · #N" yatay yazı, takip düğmesinin çok az altından soldan sağa yavaşça akar (TEK1 05.12.2026; eski "kenarda" kuralı kalktı). Kamera hep aynı yavaş hızda; belgelere yaklaşma sabit hızda, ani kayma yok (TEK1 05.12.2026). Üstte ilerleme çubuğu yok.
 - Her zamanki arka plan müziği; duygusal müziği TEK1 ayarlar.
 - Kapak: TEK1 ChatGPT'de kendisi yapar; sen 2–3 arka plan fotoğrafı + başlık fikri verirsin. Eski kapak tarzı, yıpranma efekti hafif.
 
