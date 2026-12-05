@@ -1,59 +1,64 @@
 {
  "bolum": "148",
- "min_w": 500,
- "sorgular": [
-  "Meclis-i Mebusan",
-  "Ottoman parliament 1920",
-  "Occupation of Constantinople 1920",
-  "İstanbul'un işgali",
-  "Şehzadebaşı",
-  "Malta exiles",
-  "Rauf Orbay",
-  "TBMM 1920",
-  "Grand National Assembly 1920 Ankara",
-  "Constantinople British troops 1920"
- ],
+ "min_w": 300,
+ "sorgular": [],
  "incele": [],
  "indir": [
   {
-   "file": "File:Seyhun Binzet Malta Surgunleri 1.jpg",
-   "ad": "148_malta_grup1.jpg"
+   "file": "File:Meclis-i-mebusan.jpg",
+   "ad": "148_meclis_bina1.jpg"
   },
   {
-   "file": "File:Seyhun Binzet Malta Surgunleri 2.jpg",
-   "ad": "148_malta_grup2.jpg"
+   "file": "File:Ottoman parliament building.jpg",
+   "ad": "148_meclis_bina2.jpg"
   },
   {
-   "file": "File:Seyhun Binzet Malta Surgunleri 3.jpg",
-   "ad": "148_malta_grup3.jpg"
+   "file": "File:Member of Turkish Parliament in chamber LCCN2014684001.jpg",
+   "ad": "148_meclis_salon1.jpg"
   },
   {
-   "file": "File:Vasif Karakol.jpg",
-   "ad": "148_kara_vasif.jpg"
+   "file": "File:Members of Turkish Parliament in chamber LCCN2014684022.jpg",
+   "ad": "148_meclis_salon2.jpg"
   },
   {
-   "file": "File:Kara Vasif.jpg",
-   "ad": "148_kara_vasif2.jpg"
+   "file": "File:British occupation troops marching in front of the British Embassy.jpg",
+   "ad": "148_isgal_elcilik.jpg"
   },
   {
-   "file": "File:Occupation of Constantinople LCCN2010650577.jpg",
-   "ad": "148_isgal_lcc.jpg"
+   "file": "File:British occupation troops marching in Tophane.jpg",
+   "ad": "148_isgal_tophane.jpg"
   },
   {
-   "file": "File:British occupation troops in Galata.jpg",
-   "ad": "148_isgal_galata.jpg"
+   "file": "File:Occupation de Constantinople par les Alliés, à bord d'un navire de guerre anglais, la femme du fils aîné du sultan - btv1b530369961.jpg",
+   "ad": "148_isgal_gemi.jpg"
   },
   {
-   "file": "File:British occupation troops marching in Beyoglu.jpg",
-   "ad": "148_isgal_beyoglu.jpg"
+   "file": "File:Occupation of Istanbul Seyhun Binzet Koleksiyonu 1.jpg",
+   "ad": "148_isgal_sb1.jpg"
   },
   {
-   "file": "File:Occupation of Constantinople 3.jpg",
-   "ad": "148_isgal_istiklal.jpg"
+   "file": "File:Occupation of Istanbul Seyhun Binzet Koleksiyonu 2.jpg",
+   "ad": "148_isgal_sb2.jpg"
   },
   {
-   "file": "File:Sultan Mehmed VI.jpg",
-   "ad": "148_vahdettin_lcc.jpg"
+   "file": "File:Occupation of Istanbul.jpg",
+   "ad": "148_isgal_genel.jpg"
+  },
+  {
+   "file": "File:Prayers in the front of BMM large.jpg",
+   "ad": "148_bmm_dua.jpg"
+  },
+  {
+   "file": "File:Opening of the Grand National Assembly, 23 April 1920.jpg",
+   "ad": "148_bmm_acilis.jpg"
+  },
+  {
+   "file": "File:I.-Türkiye-Büyük-Millet-Meclisi-Ankara-1920.jpg",
+   "ad": "148_bmm_bina.jpg"
+  },
+  {
+   "file": "File:TGNA circa 1920.jpg",
+   "ad": "148_tgna_1920.jpg"
   }
  ]
 }
