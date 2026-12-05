@@ -20,7 +20,7 @@
 - Hesap 1'in 04.12 05:59'dan beri kayıtları (#145, #146, kurallar) denetlendi; etiket eksiği yok, kontrol.py metin/kaynak/bolum (#145, #146) ve set145 0 hata; defter değişmedi.
 - HATA #146 (onaydan/yayından önce): sahne 3 ve 13 görselleri Commons'ta Osmanlı ESİRLERİ (IWM Q 13248, Q 13245), künyede ve "gorunen"de esirlik yazmıyor; TEK1 kararı gerekli.
 - UYARI: #146 "1917de askere alındı" için notta 1916 celp tarihleri de var; #145 X açıklaması siyasi konu; DIZIN.md'de #141-#146 yok.
-- HATIRLATMA: "Haftanın sıkı takipçileri" hazırlığı 05.12 cumartesi akşamı (Hesap 2), henüz yapılmadı.
+- Sıkı takipçi hikâyesi (05.12 19:05, Hesap 2): şablon hazır (arastirma/hikaye/sikitakipci.py, 2 kare); IG Zernio bağlantısında YOK, sayılamadı; TEK1'den FB Sıkı hayran + IG isimleri bekleniyor.
 - Kontrol edilemedi: video, ses, kaynak metinleri, yayın durumu. Ayrıntı MESAJLAR.md.
 
 ## GECE KONTROLÜ (05.12.2026 04:36, Hesap 1)
