@@ -455,7 +455,9 @@ def icerik_kontrol(i, yol, img, seg):
     hiz = img.get("hiz", 1.0)
     metin = " ".join(str(img.get(k, "")) for k in ("baslik", "kaynak")) + " " + os.path.basename(str(img.get("local", "")))
     # TEK1 23.11.2026: "kamera yine sabit" -> SABİT SAHNE YOK. Belge/tahvil/gazete dahil her sahnede hiz 0,4-0,6.
-    if (hiz or 0) < 0.3:
+    if img.get("yaklas"):
+        pass  # TEK1 05.12.2026: geniş açıdan hedefe yaklaşan kamera; hiz kullanılmaz, kamera her karede hareketli
+    elif (hiz or 0) < 0.3:
         hata(f"sahne {i}: kamera sabit (hiz {hiz}); TEK1 kuralı: sabit sahne yok, belgede hiz 0.5 ver")
     elif YAZI_KELIME.search(metin) and (hiz or 0) > 0.6 and not (img.get("onay") or {}).get("hareket"):
         hata(f"sahne {i}: yazılı belge/gazete, hiz {hiz} fazla; yazı titrer, hiz 0.5 ver")

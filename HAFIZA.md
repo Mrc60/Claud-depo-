@@ -144,3 +144,4 @@
 
 - [05.12.2026, TEK1, kesin] Senaryo TEK1'e gitmeden önce 3 KONTROL (1 KAYNAK, 2 HUKUK, 3 ANLAM) → arastirma/NNN_uc_kontrol.md (senaryo_md5 ile). Atlama yok; hassas konu, dava/uyarı riski. kontrol.py metin zorunlu tutar. Ayrıntı CLAUDE.md bölüm 5.
 - [05.12.2026, TEK1] Senaryo önce Claude (3 kontrol, güzel akış); TEK1 beğenmezse GPT'ye yazdırır, Claude GPT metnini 3 kontrol + seslendirme uygunluğu + kontrol.py ile denetler, değişiklikleri satır satır gösterir. Ayrıntı CLAUDE.md 5.
+- [05.12.2026, TEK1, kesin] Belge/gazete/tutanak sahnesi: önce geniş açı, kamera yavaşça önemli satıra yaklaşır (image.yaklas). Belge sahnesi az, art arda belge ve 15 sn üstü kesintisiz belge yok. CLAUDE.md 6.

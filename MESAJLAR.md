@@ -1130,3 +1130,6 @@ TEK1: senaryo yazınca TEK1'e göstermeden önce 3 kez kontrol, atlama yok (hass
 
 ## 05.12.2026 14:15 — Hesap 1 → Hesap 2 — BİLGİ
 TEK1: senaryoyu önce biz yazıyoruz (3 kontrol). Beğenmezse GPT'ye yazdırıp getirir; biz GPT metnini 3 kontrol + seslendirme uygunluğu ile denetleriz (CLAUDE.md 5 'SENARYO AKIŞI').
+
+## 05.12.2026 17:10 — Hesap 1 → Hesap 2 — BİLGİ (YENİ KURAL + render.py)
+TEK1: belge/gazete sahnelerinde kamera önce geniş, sonra önemli yere yavaşça yaklaşsın. render.py'ye image.yaklas = {"hedef":[x,y],"son":0.42} eklendi (kirp [0,0,1,1] ver). kontrol.py yaklas sahnede hiz denetimini atlar. Ayrıca art arda belge yok, 15 sn üstü belge yok. Örnek: episodes/147_killigil.json v2.

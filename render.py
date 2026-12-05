@@ -524,6 +524,21 @@ def photo_for(seg_idx):
 def photo_scene(layer, seg_idx, lt, dur):
     p = PHOTOS[photo_for(seg_idx)]; im = p["img"]
     u = clamp(lt / max(dur, 0.1))                 # doğrusal: kamera sahne başında/sonunda yavaşlayıp durmasın
+    _spec = (SEGS[seg_idx].get("image") or {}) if seg_idx < len(SEGS) else {}
+    if _spec.get("yaklas"):
+        # TEK1 05.12.2026: belge/gazete/mezar: önce GENİŞ açı (görselin sığabilen en büyük 9:16 penceresi),
+        # sonra kamera yavaşça önemli yere (hedef) yaklaşır. hedef=[x,y] oran (kirp sonrası görselde), son=bitiş pencere oranı.
+        yk = _spec["yaklas"]; hx, hy = yk.get("hedef", [0.5, 0.5]); son = float(yk.get("son", 0.45))
+        asp = W / H
+        if im.width / im.height > asp: ch0 = im.height; cw0 = ch0 * asp
+        else: cw0 = im.width; ch0 = cw0 / asp
+        e = 0.2 * u + 0.8 * (u * u * (3 - 2 * u))
+        cw = cw0 * lerp(1.0, son, e); ch = ch0 * lerp(1.0, son, e)
+        cx = min(max(hx * im.width, cw / 2), im.width - cw / 2)
+        cy = min(max(hy * im.height, ch / 2), im.height - ch / 2)
+        crop = im.resize((W, H), Image.LANCZOS, box=(cx - cw / 2, cy - ch / 2, cx + cw / 2, cy + ch / 2))
+        layer.paste(crop.convert("RGBA"), (0, 0)); layer.alpha_composite(SHADE)
+        return
     # En düşük kamera hızı: kare başına 1 pikselin altı "takılma" gibi görünüyor (dikey/dar fotoğraflar, uzun sahneler)
     # sahneye özel hız çarpanı (bölüm JSON'unda image.hiz, ör. banknotlar için 0.5)
     hiz = float(((SEGS[seg_idx].get("image") or {}) if seg_idx < len(SEGS) else {}).get("hiz", 1.0))
