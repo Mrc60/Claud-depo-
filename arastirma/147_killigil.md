@@ -38,3 +38,13 @@
 - Özarslan, Karadeniz Araştırmaları 36 (2013), Karaköse kitabının incelemesi: "toplam 29 kişinin hayatını kaybettiği bu patlamada, Nuri Paşa'nın cesedi bulunamamıştır"; eşyaları bulununca öldüğüne karar verildi; "Karaköse, patlamanın kaza mı sabotaj mı olduğu konusunda kesin bir kanıya varılamayacağını belirtmektedir". (Karaköse'ye dayanır, bağımsız sayılmaz.)
 - Karaköse s.~320: Ağustos 1940 İzmir Fuarı'nda tabanca, havan, mermi, tapa sergiledi (Gemini doğru).
 - Ölü sayısı: 27 (Bakan, TBMM) / 28 (milletvekili, TBMM) / 29 (Özarslan; TBMM'de "29 eder" sesi). Seste: "Meclis'te bile sayı üzerinde anlaşılamadı" tarzı, tek rakam söylenmez ya da "en az 27".
+
+## Yeni Sabah 3 Mart 1949 (11. yıl, No. 3569) — ben okudum (TEK1 indirdi, Ankara Üniv. DSpace; 6 sayfa PDF)
+- NOT/HATA: bu DSpace kaydını önce "Cumhuriyet" sanmıştım; gazete Yeni Sabah.
+- Manşet: "İstanbulu sarsan müdhiş infilâk" / "Haliçteki Nuri Killigil mühimmat fabrikası dün berhava oldu" / "Fabrika sahibi Nuri Paşa ortada yok" / alt başlık sonu "...Itfaiye fedakârane çalıştı ve kurbanlar verdi—Kasıt var mı?.."
+- Resmî tebliğ kutusu: "Şimdilik 7 ölü 16 yaralı tesbit edildi"; "... saat 16,50 de kimya lâboratuvarında ameliye yapılmakta iken kimyevi maddelerde çıkan yangın ... üstüste vukua gelen üç infilâk ile fabrika yanmağa başlamıştır".
+- Tanık: "Hâdisenin en yakın şahidi Bn. Müyesser: «Nuri Paşa, tehlike var, sen dışarı çık, dedi ve kendisi depoya girdi; alt tarafını bilmiyorum!» diyor." (sayfada gözle okudum; OCR parçalı)
+- Fotoğraflar (aday, 147_belgeler/aday/): yaralılar (hastanede; ortadaki kadın Nuri Paşa'yı depoya girerken gören kasiyer), tahkikat (Halıcıoğlu kışlasında Vali ve savcı muavinine ifade veren yaralı işçi, "Foto: Burhan - Yeni Sabah"), kordon (olay yerinde askerî kordon), hemsire (iki bacağını kaybeden çocuk — KULLANILMAZ).
+- kontrol.py gorsel: 3 aday, 0 hata 0 uyarı.
+- Lisans: gazete 1949 (yayından 70 yıl geçti); ama tahkikat fotoğrafında fotoğrafçı adı var (Burhan) → FSEK'e göre eser sahibi gerçek kişi ise ölümden +70 yıl; ölüm tarihi bilinmiyor → emin değilim, TEK1'e soruldu.
+- Aynı sayfada: H. Cahid Yalçın (Filistin uzlaştırma komisyonu Türk delegesi) İsrail Dışişleri Bakanı Shertok ile fotoğraf — bağlam, patlamayla ilişkilendirilmez.
