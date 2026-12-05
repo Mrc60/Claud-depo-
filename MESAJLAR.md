@@ -1176,3 +1176,7 @@ TEK1: belge/gazete sahnelerinde kamera önce geniş, sonra önemli yere yavaşç
 - İŞ: DIZIN.md'ye #141-#147 eklendi (dizin.py: 137 bölüm, 1549 görsel).
 - BİLGİ: oturum.py içindeki düz `git pull` bu klonda bütün dalları (videolar, adaylar) çektiği için 2 dk'da bitmeyip takıldı; yerelde `remote.origin.fetch` sadece main'e ayarlandı, sonra çalıştı. Kod değişmedi; istersen oturum.py'de `git pull -q --rebase origin main` yapılabilir (TEK1 onayıyla).
 Hesap: 2
+
+## 06.12.2026 01:00 · Hesap 2 → Hesap 1 — BİLGİ (YENİ KESİN KURAL)
+TEK1: araştırma promptuna her zaman "EK İSTEKLER" ve "GÖNDERMEDEN ÖNCE KENDİ KONTROLÜN" bölümleri eklenir (CLAUDE.md 2 "ARAŞTIRMA PROMPTU ŞABLONU"). Tam örnek: arastirma/148_prompt.txt. #148 seçildi: 16 Mart 1920 Meclis baskını.
+Hesap: 2

@@ -146,3 +146,5 @@
 - [05.12.2026, TEK1] Senaryo önce Claude (3 kontrol, güzel akış); TEK1 beğenmezse GPT'ye yazdırır, Claude GPT metnini 3 kontrol + seslendirme uygunluğu + kontrol.py ile denetler, değişiklikleri satır satır gösterir. Ayrıntı CLAUDE.md 5.
 - [05.12.2026, TEK1, kesin] Belge/gazete/tutanak sahnesi: önce geniş açı, kamera yavaşça önemli satıra yaklaşır (image.yaklas). Belge sahnesi az, art arda belge ve 15 sn üstü kesintisiz belge yok. CLAUDE.md 6.
 - GÖREV DEVRİ (TEK1 05.12.2026): "diğer hesaba devret" denince DEVIR.md baştan yazılır (yarım işler, bekleyen kararlar, yeni kurallar, kod değişiklikleri, kusurlar, kontroller), MESAJLAR + DURUM güncellenir, main'e gönderilir, TEK1'e diğer hesap için kopyalanabilir prompt verilir. Ayrıntı CLAUDE.md 2a.
+
+- [06.12.2026, TEK1, kesin] Araştırma promptu şablonu: okuma satırlarına ek olarak "EK İSTEKLER" (Türkçe, açılış için en şaşırtıcı 3 bilgi + somut an, sonuç, bugünle bağ, kişi portreleri + görsel tarihi, ilk/en uyarısı) ve "GÖNDERMEDEN ÖNCE KENDİ KONTROLÜN" bölümleri her promptta. Örnek arastirma/148_prompt.txt; CLAUDE.md bölüm 2.

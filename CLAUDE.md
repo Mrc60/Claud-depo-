@@ -33,6 +33,10 @@ Her oturumda önce bu dosyayı oku ve kurallara uy.
   "- Her kaynağı KENDİN aç ve oku. Hangi kaynağı gerçekten okuduğunu, hangisini sadece başka bir eserin aktarımından gördüğünü her bilginin yanında ayrı ayrı yaz ("okudum" / "aktarım: X üzerinden")."
   "- Okumadığın kaynağı okunmuş gibi gösterme. Birebir alıntıyı sadece kendi açtığın metinden ver; bulamadığın alıntıyı yazma, "bulunamadı" de."
   "- Alıntı, tarih, sayı ya da isim UYDURMA. Emin olmadığın her bilgiyi "doğrulanamadı" başlığına koy."
+- ARAŞTIRMA PROMPTU ŞABLONU (TEK1 kararı, 06.12.2026 00:54, kesin: "bundan sonra prompt dediğin gibi yazılacak"): Her araştırma promptunda yukarıdaki okuma satırlarına EK olarak şu iki bölüm "Cevabını bana kopyalanabilir formatta ver." satırının hemen üstünde AYNEN yer alır (örnek: arastirma/148_prompt.txt):
+  GÖNDERMEDEN ÖNCE KENDİ KONTROLÜN (zorunlu): her bilgiyi (tarih, sayı, isim, alıntı) açtığı kaynakla yeniden karşılaştırır; birebir bulamadığını çıkarır ya da "doğrulanamadı"ya taşır; tek kaynaklıyı "tek kaynak" diye işaretler; açılmayan bağlantıyı yazar; sonda "Kontrol özeti" (kontrol edilen / çıkarılan / tek kaynaklı sayısı).
+  EK İSTEKLER: cevap TÜRKÇE; AÇILIŞ İÇİN en şaşırtıcı 3 doğrulanmış bilgi + mağdurun/tanığın somut anı (hatırat, kitap ve sayfa); SONUÇ (kişilerin ve olayın sonrası); BUGÜNLE BAĞ; GÖRSEL EKİ (konudaki kişilerin portreleri adıyla, görselin tarihi dönemle uyuşuyor mu, belirsizse "tarih belirsiz"); "ilk / en büyük / tek" iddiası sadece güçlü kanıtla.
+  Ayrıca her promptta: konuya özel TARTIŞMA NOKTALARI (iki taraf, kaynaklı) ve "videoya eklenmesi gereken başka önemli bilgi" maddesi (TEK1: "hem bilgi hem tartışma gerek").
 - RAPOR ADI (TEK1 kararı, 31.10.2026): Her araştırma raporunun EN BAŞINDA hangi uygulamanın yazdığı yazsın: "Claude raporu", "Manus raporu", "GPT raporu", "Perplexity raporu" vb. Diğer yapay zekâlara yazılan her araştırma promptuna şunu ekle: "Cevabının en başına '[Uygulama adın] raporu' yaz." Kendi raporlarımı "Claude raporu" diye başlat.
 
 ## 2a. İKİ HESAP, TEK BEYİN (TEK1 kararı, 31.10.2026)
