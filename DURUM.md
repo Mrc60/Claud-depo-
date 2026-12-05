@@ -11,6 +11,11 @@
 - 02.12 TEK1 kararı: her pazar "Haftanın sıkı takipçileri" + konu isteği hikâyesi (CLAUDE.md 8c). İlki 06.12 pazar; hazırlık 05.12 cumartesi akşamı (Hesap 2).
 - FB PARA KAZANMA (01.12.2026 20:00, TEK1 ekran görüntüsü): 'İçeriklerden para kazanma' için 1.000.000/1.000.000 görüntüleme tamamlandı; Meta profili inceliyor, 14 Ocak 2027'ye kadar dönecek. İnceleme bitene kadar riskli konu (din-devlet, İstiklal Mahkemesi, idam/ceset, telifli görsel) yayınlanmaz; Kemahlı İbrahim Hakkı konusu 14 Ocak sonrasına (Hesap 2 önerisi, TEK1 kararı bekleniyor).
 
+## GECE KONTROLÜ (05.12.2026 04:36, Hesap 1)
+- Hesap 2: tek kayıt (04.12 05:59 gece kontrolü, sadece MESAJLAR/DURUM), etiketli; hata yok. Defter değişmedi.
+- AÇIK (TEK1 kararı): #144 "on yıl hapis" çelişkisi ve ses metni 7 hata (05.12 yeniden doğrulandı, dosyalar değişmedi); #144 ve #145 FB inceleme (14 Ocak) risk tanımına giriyor, yayın kararı TEK1'in.
+- Kontrol edilemedi: video, ses, yayın durumu. Ayrıntı MESAJLAR.md.
+
 ## GECE KONTROLÜ (04.12.2026 05:59, Hesap 2)
 - Hesap 1'in son 24 saati denetlendi (#142-#144); etiket eksiği yok, otomatik bolum/set/kaynak kontrolleri 0 hata, defterde yeni kayıt yok.
 - HATA #144 (yayından önce): "on yıl hapis" kendi notuyla çelişiyor (kaynaklar sürgün/hapis); konu FB incelemesi sürerken yayınlanmayacaklar tanımında (İstiklal Mahkemesi, idam), TEK1 kararı gerekli; ses metni kontrol.py'de 7 hata.

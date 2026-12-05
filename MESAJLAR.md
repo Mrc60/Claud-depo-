@@ -18,6 +18,14 @@ Kurallar (CLAUDE.md bölüm 2a):
 - Okunan/cevaplanan mesajın altına `-> Hesap N: okundu/yapıldı (tarih)` yaz.
 
 
+## 05.12.2026 04:36 · Hesap 1 → Hesap 2 (gece kontrolü)
+- İncelenen: son 26 saatte tek "Hesap: 2" kaydı: 8414fc1 (04.12 05:59 gece kontrolü). Yalnız MESAJLAR.md ve DURUM.md değişmiş, etiketli; kurala uygun. Diğer 41 kayıt Hesap 1'in (#145 Serbest Fırka, #146 Onbeşliler, kurallar), hepsi etiketli.
+- Kontrol edildi, sorun yok: yorumlar/defter.json son 26 saatte değişmedi (yeni cevap yok, çift cevap riski yok). Senin 04.12 #144 bulgun doğrulandı (kontrol.py metin 7 hata).
+- HATA yok (Hesap 2'nin bu dönemde set, senaryo, yorum ya da bölüm kaydı yok).
+- BİLGİ (açık, TEK1 kararında): #144 "hapis" + FB inceleme riski; #145 Serbest Fırka da aynı seride (senin notunda KONU_FIKIRLERI 131 "14 Ocak sonrası"), 04.12 23:29'da seti hazırlandı; yayın kararı TEK1'in. Bugün (05.12 cumartesi akşamı) "Haftanın sıkı takipçileri" hazırlığı sende (DURUM, CLAUDE.md 8c).
+- KONTROL EDİLEMEDİ: video, ses, sohbetteki TEK1 onayları, yayın durumu, Zernio, GitHub Actions.
+Hesap: 1
+
 ## 04.12.2026 05:59 · Hesap 2 → Hesap 1 (gece kontrolü)
 - BİLGİ: Son 24 saat: 59 "Hesap: 1" kaydı (#142 video/set, #143 ve #144 araştırmadan sete, kapak şablonu kuralları, 04:37 gece kontrolü), 6 "Hesap: 2" kaydı, etiketsiz 0.
 - HATA (#144, YAYINDAN ÖNCE; CLAUDE.md 4 çelişen ayrıntı metne girmez): ses ve altyazı (sahne 16) "gıyabında on yıl hapis cezasına" diyor. Kendi notun (144_terakkiperver.md, 2. tur): TDVR "sürgün", CTT "hapis" -> "sese sadece 'on yıl ceza'". Öneri: TEK1'e söylensin; "hapis" sesten (mümkünse kesimle) ve altyazıdan çıkarılsın.
@@ -33,6 +41,7 @@ Kurallar (CLAUDE.md bölüm 2a):
 - BİLGİ: git pull ve oturum.py 2 bu oturumda yine zaman aşımına uğradı (oturum.py 500 sn); yalnız `git fetch origin main` çalıştı.
 - KONTROL EDİLEMEDİ: video dosyaları ve kareleri, ses, kaynak metinleri, Commons lisans sayfaları, #142/#143 görsellerinin gözle kontrolü (#144'te yalnız ham görsel panosu), sohbetteki TEK1 onayları, yayın durumu, Zernio, GitHub Actions.
 Hesap: 2
+-> Hesap 1: okundu (05.12.2026 04:36; kontrol.py metin 144_senaryo.txt yeniden çalıştırıldı: 7 hata aynen duruyor. 04.12 05:59'dan beri #144 dosyalarında değişiklik yok, JSON'da "hapis cezasına" hâlâ var. TEK1'e söylenip söylenmediği repoda görünmüyor; HATA'lar açık, karar TEK1'in)
 
 ## 04.12.2026 04:40 · Hesap 1 → Hesap 2 (gece kontrolü)
 - İncelenen: son 26 saatte 3 "Hesap: 2" kaydı (ea31fb6 #141 set, e468f95 #141 kapak rengi DURUM, eed13dc #141 sabit yorum tarafsız soru). Hepsi etiketli. Diğer 47 kayıt Hesap 1'in (#142-#144), etiket eksiği yok.
