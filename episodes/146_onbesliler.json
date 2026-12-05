@@ -1,0 +1,605 @@
+{
+ "series": "Sıradan Değil",
+ "voice": "ana",
+ "takip_cagrisi": false,
+ "episode": 146,
+ "slug": "onbesliler",
+ "title": "Onbeşliler",
+ "youtube_title": "",
+ "youtube_description": "",
+ "sources": 6,
+ "acilis": "Onbeşliler\n15 yaşında mıydı?",
+ "dis_ses": {
+  "file": "assets/ses/146_onbesliler.mp3",
+  "kesimler": [
+   [
+    [
+     0.0,
+     5.12
+    ]
+   ],
+   [
+    [
+     5.12,
+     10.36
+    ]
+   ],
+   [
+    [
+     10.36,
+     18.14
+    ]
+   ],
+   [
+    [
+     18.14,
+     23.84
+    ]
+   ],
+   [
+    [
+     23.84,
+     30.84
+    ]
+   ],
+   [
+    [
+     30.84,
+     36.1
+    ]
+   ],
+   [
+    [
+     36.1,
+     41.86
+    ]
+   ],
+   [
+    [
+     41.86,
+     46.5
+    ]
+   ],
+   [
+    [
+     46.5,
+     52.3
+    ]
+   ],
+   [
+    [
+     52.3,
+     58.34
+    ]
+   ],
+   [
+    [
+     58.34,
+     63.42
+    ]
+   ],
+   [
+    [
+     63.42,
+     68.6
+    ]
+   ],
+   [
+    [
+     68.6,
+     76.04
+    ]
+   ]
+  ]
+ },
+ "segments": [
+  {
+   "say": "On beş yaşında çocuklar… Çanakkaleye gidip şehit oldular diye biliyoruz.",
+   "caption": "On beş yaşında çocuklar… Çanakkale'ye gidip şehit oldular diye biliyoruz.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Siperde başlıklı Osmanlı askerleri yan yana oturuyor",
+   "bolumler": [
+    {
+     "start": 0.0,
+     "end": 2.18,
+     "n": 4
+    },
+    {
+     "start": 2.18,
+     "end": 3.88,
+     "n": 4
+    },
+    {
+     "start": 3.88,
+     "end": 5.12,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/146_siper_sag_kanat.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.061,
+     0.0,
+     0.539,
+     1.0
+    ],
+    "odak_y": 0.3,
+    "baslik": "Çanakkale, Güney Grubu sağ kanadında Osmanlı askerleri, 1915 · kamu malı",
+    "kaynak": "Wikimedia Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Peki ya size, bu hikâyenin aslında anlatılandan farklı olduğunu söylesem?",
+   "caption": "Peki ya size, bu hikâyenin aslında anlatılandan farklı olduğunu söylesem?",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Osmanlı askerleri tüfekleriyle hücuma kalkıyor",
+   "bolumler": [
+    {
+     "start": 5.12,
+     "end": 6.48,
+     "n": 4
+    },
+    {
+     "start": 6.48,
+     "end": 8.82,
+     "n": 4
+    },
+    {
+     "start": 8.82,
+     "end": 10.36,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/146_assault.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.411,
+     0.0,
+     0.789,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Osmanlı askerleri hücumda, Birinci Dünya Savaşı · kamu malı",
+    "kaynak": "Wikimedia Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Tokatın meşhur türküsü Hey Onbeşli… Peki, türküdeki onbeşliler gerçekten on beş yaşında mıydı?",
+   "caption": "Tokat'ın meşhur türküsü Hey Onbeşli… Peki, türküdeki onbeşliler gerçekten on beş yaşında mıydı?",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Genç yüzlü Osmanlı askerleri bir top arabasının yanında duruyor",
+   "bolumler": [
+    {
+     "start": 10.36,
+     "end": 12.38,
+     "n": 4
+    },
+    {
+     "start": 12.38,
+     "end": 15.52,
+     "n": 4
+    },
+    {
+     "start": 15.52,
+     "end": 16.84,
+     "n": 3
+    },
+    {
+     "start": 16.84,
+     "end": 18.14,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/146_esir_genc.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.091,
+     0.0,
+     0.509,
+     1.0
+    ],
+    "odak_y": 0.35,
+    "baslik": "Genç Osmanlı askerleri, Seddülbahir 1915 · Ernest Brooks, kamu malı",
+    "kaynak": "Wikimedia Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Osmanlıda gençler, doğum yıllarına göre askere çağrılırdı. Onbeşli denilen gençler,",
+   "caption": "Osmanlı'da gençler, doğum yıllarına göre askere çağrılırdı. Onbeşli denilen gençler,",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Sıra sıra dizilmiş Osmanlı askerleri ve atlı subaylar",
+   "bolumler": [
+    {
+     "start": 18.14,
+     "end": 20.4,
+     "n": 4
+    },
+    {
+     "start": 20.4,
+     "end": 22.7,
+     "n": 4
+    },
+    {
+     "start": 22.7,
+     "end": 23.84,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/146_gecit_toreni.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.25,
+     0.05,
+     0.625,
+     0.95
+    ],
+    "odak_y": 0.5,
+    "baslik": "Osmanlı askerleri toplu halde, Birinci Dünya Savaşı · kamu malı",
+    "kaynak": "Wikimedia Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Rumi takvimle 1315 doğumlulardı. Yani bugünkü takvimle 1899…",
+   "caption": "Rumi takvimle 1315 doğumlulardı. Yani bugünkü takvimle 1899…",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Bir binanın önünde toplanmış kalabalık Osmanlı askerleri",
+   "bolumler": [
+    {
+     "start": 23.84,
+     "end": 26.76,
+     "n": 4
+    },
+    {
+     "start": 26.76,
+     "end": 30.84,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/146_asker_toplu.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.31,
+     0.02,
+     0.684,
+     0.96
+    ],
+    "odak_y": 0.5,
+    "baslik": "Osmanlı askerleri, Birinci Dünya Savaşı · kamu malı",
+    "kaynak": "Wikimedia Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Demek ki türküdeki on beş, yaşlarını değil, doğum yıllarını anlatıyordu.",
+   "caption": "Demek ki türküdeki on beş, yaşlarını değil, doğum yıllarını anlatıyordu.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Bayraklarla dizilmiş Osmanlı askerleri, sancak töreni",
+   "bolumler": [
+    {
+     "start": 30.84,
+     "end": 32.34,
+     "n": 4
+    },
+    {
+     "start": 32.34,
+     "end": 34.38,
+     "n": 4
+    },
+    {
+     "start": 34.38,
+     "end": 36.1,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/146_alay_sancak.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.275,
+     0.0,
+     0.725,
+     1.0
+    ],
+    "odak_y": 0.4,
+    "baslik": "27. Alay sancağına İmtiyaz Madalyası takılırken · kamu malı",
+    "kaynak": "Wikimedia Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Peki, bu gençler Çanakkalede miydi? Çanakkaledeki kayıplar o kadar ağırdı ki",
+   "caption": "Peki, bu gençler Çanakkale'de miydi? Çanakkale'deki kayıplar o kadar ağırdı ki",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Cepheden yaralı Türk askerleri sıra halinde tahliye ediliyor",
+   "bolumler": [
+    {
+     "start": 36.1,
+     "end": 38.06,
+     "n": 4
+    },
+    {
+     "start": 38.06,
+     "end": 40.54,
+     "n": 4
+    },
+    {
+     "start": 40.54,
+     "end": 41.86,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/146_yarali_tahliye.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.05,
+     0,
+     0.417,
+     0.87
+    ],
+    "odak_y": 0.4,
+    "baslik": "Cephede yaralanan Türk askerlerinin tahliyesi, Çanakkale · kamu malı",
+    "kaynak": "Wikimedia Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "devlet, henüz askerlik çağına gelmemiş gençleri de silah altına almaya başladı.",
+   "caption": "devlet, henüz askerlik çağına gelmemiş gençleri de silah altına almaya başladı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Siperde tüfeğiyle bekleyen genç bir Osmanlı piyadesi",
+   "bolumler": [
+    {
+     "start": 41.86,
+     "end": 43.36,
+     "n": 4
+    },
+    {
+     "start": 43.36,
+     "end": 44.9,
+     "n": 4
+    },
+    {
+     "start": 44.9,
+     "end": 46.5,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/146_siper_piyade.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.179,
+     0.0,
+     1.0,
+     1.0
+    ],
+    "odak_y": 0.4,
+    "baslik": "Siperde Osmanlı piyadeleri, Birinci Dünya Savaşı · kamu malı",
+    "kaynak": "Wikimedia Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Ancak savaş Ocak 1916da sona erdiğinde, sıra daha onbeşlilere gelmemişti.",
+   "caption": "Ancak savaş Ocak 1916'da sona erdiğinde, sıra daha onbeşlilere gelmemişti.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Bombardımanla yıkılmış bir evin önünde üç Osmanlı subayı",
+   "bolumler": [
+    {
+     "start": 46.5,
+     "end": 49.06,
+     "n": 4
+    },
+    {
+     "start": 49.06,
+     "end": 50.72,
+     "n": 4
+    },
+    {
+     "start": 50.72,
+     "end": 52.3,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/146_maydos_subay.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0.315,
+     0,
+     0.686,
+     0.88
+    ],
+    "odak_y": 0.4,
+    "baslik": "Maydos'ta yıkılan ev harabelerinde subaylar, Çanakkale · kamu malı",
+    "kaynak": "Wikimedia Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Onlar 1917de, yaklaşık on yedi, on sekiz yaşlarında askere alındı.",
+   "caption": "Onlar 1917'de, yaklaşık on yedi, on sekiz yaşlarında askere alındı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kudüs'te Davut Kulesi önünde talim yapan Osmanlı askerleri",
+   "bolumler": [
+    {
+     "start": 52.3,
+     "end": 55.64,
+     "n": 4
+    },
+    {
+     "start": 55.64,
+     "end": 56.98,
+     "n": 4
+    },
+    {
+     "start": 56.98,
+     "end": 58.34,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/146_kudus_talim.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.222,
+     0.0,
+     0.778,
+     1.0
+    ],
+    "odak_y": 0.6,
+    "baslik": "Osmanlı askerleri Kudüs'te talimde (tarih kesin değil) · LOC, kamu malı",
+    "kaynak": "Wikimedia Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Elbette yaşı tutmadığı hâlde Çanakkaleye gönüllü giden gençler de vardı.",
+   "caption": "Elbette yaşı tutmadığı hâlde Çanakkale'ye gönüllü giden gençler de vardı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Osmanlı askerleri ve subaylar bir silahın başında toplanmış",
+   "bolumler": [
+    {
+     "start": 58.34,
+     "end": 60.34,
+     "n": 4
+    },
+    {
+     "start": 60.34,
+     "end": 62.3,
+     "n": 4
+    },
+    {
+     "start": 62.3,
+     "end": 63.42,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/146_silah_deneme.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.391,
+     0.08,
+     0.709,
+     1
+    ],
+    "odak_y": 0.5,
+    "baslik": "Osmanlı askerleri, Birinci Dünya Savaşı · kamu malı",
+    "kaynak": "Wikimedia Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Peki, onbeşlilerin bu gerçek hikâyesini daha önce duymuş muydunuz?",
+   "caption": "Peki, onbeşlilerin bu gerçek hikâyesini daha önce duymuş muydunuz?",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Atlı sahra mutfağı arabası ve başında bir Osmanlı askeri",
+   "bolumler": [
+    {
+     "start": 63.42,
+     "end": 65.54,
+     "n": 4
+    },
+    {
+     "start": 65.54,
+     "end": 66.98,
+     "n": 3
+    },
+    {
+     "start": 66.98,
+     "end": 68.6,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/146_sahra_mutfagi.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.21,
+     0,
+     0.594,
+     0.9
+    ],
+    "odak_y": 0.4,
+    "baslik": "Osmanlı ordusunun sahra mutfağı, Birinci Dünya Savaşı · kamu malı",
+    "kaynak": "Wikimedia Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "caption": "Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Yürüyen bir asker kafilesi",
+   "bolumler": [
+    {
+     "start": 68.6,
+     "end": 71.54,
+     "n": 4
+    },
+    {
+     "start": 71.54,
+     "end": 73.9,
+     "n": 4
+    },
+    {
+     "start": 73.9,
+     "end": 76.04,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/146_esir_yuruyus.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.396,
+     0.0,
+     0.804,
+     1.0
+    ],
+    "odak_y": 0.4,
+    "baslik": "Osmanlı askerleri yürüyüşte, Seddülbahir 1915 · Ernest Brooks, kamu malı",
+    "kaynak": "Wikimedia Commons",
+    "lisans": "Kamu malı"
+   }
+  }
+ ],
+ "surum": "v1"
+}
