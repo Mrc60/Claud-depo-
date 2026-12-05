@@ -1,5 +1,5 @@
-# #148 — 3 KONTROL (v1, Claude) — Hesap 2, 06.12.2026
-senaryo_md5: 99a713706e63b766e110bd075f04baed
+# #148 — 3 KONTROL (v2: TEK1 metni, Claude düzeltmesi; v1: 148_senaryo_v1_claude.txt) — Hesap 2, 06.12.2026
+senaryo_md5: f2ee107663c82c17a1fc7438eaacfbf5
 
 ## 1. KAYNAK
 - Her cümle kaynağından yeniden açıldı (ZAB, SAY, SUR, ERD, MUT, SAN, OZD, SON, BAL, GUR); tablo: arastirma/148_kaynak_tablosu.md.
@@ -11,6 +11,8 @@ senaryo_md5: 99a713706e63b766e110bd075f04baed
 - 1919 toplanma yeri: M. Kemal'in İstanbul'a karşı çıkması SON + ERD + MUT; Sivas'ta İstanbul kararı MUT + SON. "Rauf Bey İstanbul'u savunanlardandı" tek kaynak (SON) → ÇIKARILDI (TEK1 isterse ikinci kaynakla geri eklenir).
 SONUÇ: TEMİZ
 
+- v2: "İstanbuldaki Meclisin İngiliz askerleri tarafından basıldığını" → kaynakta Meclis'e giren İngiliz POLİSLERİ (SAY), zabıtta "kuvve-i işgaliyye" → "İngilizler tarafından" yapıldı. Diğer cümleler v1 ile aynı bilgi, yeniden karşılaştırıldı ✓. "Yani Meclisin kapanışında yalnızca bir tarafın kararı yoktu" ve "asıl tartışma şimdi başlıyor": anlatım.
+
 ## 2. HUKUK
 - Fail isnadı sadece belgeli olayda: baskını İngiliz askerleri/polisleri yaptı (SAY, ZAB, SUR).
 - Malta suçlamalarına (1915) hiç girilmedi; sürgünlerin suçlu/suçsuz olduğuna dair yargı yok.
@@ -18,10 +20,13 @@ SONUÇ: TEMİZ
 - Şehitler "şehit"; "öldü" yok.
 SONUÇ: TEMİZ
 
+- v2: yeni eklenen cümlelerde fail/suç isnadı yok ✓.
+
 ## 3. ANLAM
 - Açılış bilineni söylüyor (23 Nisan), hemen bozuyor (bir ay önce İstanbul Meclisi basıldı); "Peki ya size" kalıbı (#146) ve "Peki neden?" kullanılmadı.
 - Sıra: sabah karakol → öğleden sonra Meclis → Malta → 18 Mart → 11 Nisan → tartışma → 1921 dönüş; zaman sırası net.
 - Her soru sonrası [short pause]; kapanış [calm]; sabit cümleler birebir.
 - Kapanış sorusu iki seçenekli, cevabı videoda yok.
+- v2 seslendirme düzeltmeleri: kesme işaretleri kaldırıldı (Ankarada, 1920de, İstanbuldaki, Şehzadebaşında, Rauf Beyi, Maltaya, Nisanda, Sivastaki, Maltadan); [dramatic] etiketi izinli değil → [serious]; soru sonrası eksik [short pause] eklendi (Meclis ne yaptı?, Sizce hangisi?); sabit kapanış birebir geri alındı ("Yorumlarda düşüncelerinizi paylaşın ... unutmayın" → kanal cümlesi), kapanış [calm] ile başlıyor. Açılış "Peki ya size ... söylesem?" #146 kalıbı (TEK1 seçimi, uyarı).
 SONUÇ: TEMİZ
 Hesap: 2
