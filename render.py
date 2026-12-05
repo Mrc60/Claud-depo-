@@ -294,15 +294,27 @@ def draw_acilis(frame, t):
 
 # ---------- sahneler ----------
 _WM = None
+_WMD = None
 def chrome(frame, t):
     d = ImageDraw.Draw(frame)
     # üst marka çubuğu
     # hareketli marka şeridi: kenarda dikey yazı, aşağıdan yukarı yavaşça yürür; her geçişte sol/sağ kenar değişir
-    global _WM
+    global _WM, _WMD
     txt = f"{EP['series'].upper()}  ·  #{EP['episode']}"
-    if EP.get("marka", "alt_serit") == "alt_serit":   # TEK1 05.12.2026 17:25: varsayılan
-        # TEK1 05.12.2026 örnek: yatay yazı, altyazının hemen altından soldan sağa yavaşça akar.
-        # TEK1 17:22: takip düğmesinin çok az altında (merkez y=1668), takip çıkınca da görünür kalır.
+    # TEK1 05.12.2026 17:49: İKİ yazı birlikte kalır: (1) eski dikey yazı kenarda aşağıdan yukarı,
+    # (2) yeni yatay yazı takip düğmesinin çok az altında (merkez y=1668) soldan sağa.
+    if globals().get("_WMD") is None:
+        f = F_UI(30); bb = f.getbbox(txt); tw, th = bb[2] + 8, bb[3] + 8
+        spr = Image.new("RGBA", (tw, th), (0, 0, 0, 0))
+        ImageDraw.Draw(spr).text((4, 4), txt, font=f, fill=(255, 255, 255, 95), stroke_width=2, stroke_fill=(0, 0, 0, 55))
+        _WMD = spr.rotate(90, expand=True)
+    PERIYOT = 36.0                                  # yavaş: dikkat dağıtmasın
+    u = (t % PERIYOT) / PERIYOT
+    cy = lerp(H - 260, 260, u)
+    sol = int(t // PERIYOT) % 2 == 0
+    cx = 58 if sol else W - 58
+    frame.alpha_composite(_WMD, (int(cx - _WMD.width / 2), int(cy - _WMD.height / 2)))
+    if EP.get("marka", "alt_serit") == "alt_serit":
         if _WM is None:
             f = F_UI(38); bb = f.getbbox(txt); tw, th = bb[2] + 12, bb[3] + 12
             _WM = Image.new("RGBA", (tw, th), (0, 0, 0, 0))
@@ -310,25 +322,12 @@ def chrome(frame, t):
         PER = 16.0
         u = (t % PER) / PER
         x = lerp(-_WM.width, W, u)
-        a = 1.0
-        a = min(a, min(u, 1 - u) / 0.04)            # kenarlarda yumuşak giriş/çıkış
-        if a <= 0.01: return
-        spr = _WM if a >= 0.99 else Image.fromarray((np.array(_WM) * np.array([1, 1, 1, a])).astype("uint8"))
-        katman = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-        katman.paste(spr, (int(x), int(1668 - spr.height / 2)), spr)
-        frame.alpha_composite(katman)
-        return
-    if "_WM" not in globals() or _WM is None:
-        f = F_UI(30); bb = f.getbbox(txt); tw, th = bb[2] + 8, bb[3] + 8
-        spr = Image.new("RGBA", (tw, th), (0, 0, 0, 0))
-        ImageDraw.Draw(spr).text((4, 4), txt, font=f, fill=(255, 255, 255, 95), stroke_width=2, stroke_fill=(0, 0, 0, 55))
-        _WM = spr.rotate(90, expand=True)
-    PERIYOT = 36.0                                  # yavaş: dikkat dağıtmasın
-    u = (t % PERIYOT) / PERIYOT
-    cy = lerp(H - 260, 260, u)
-    sol = int(t // PERIYOT) % 2 == 0
-    cx = 58 if sol else W - 58
-    frame.alpha_composite(_WM, (int(cx - _WM.width / 2), int(cy - _WM.height / 2)))
+        a = min(1.0, min(u, 1 - u) / 0.04)          # kenarlarda yumuşak giriş/çıkış
+        if a > 0.01:
+            spr = _WM if a >= 0.99 else Image.fromarray((np.array(_WM) * np.array([1, 1, 1, a])).astype("uint8"))
+            katman = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+            katman.paste(spr, (int(x), int(1668 - spr.height / 2)), spr)
+            frame.alpha_composite(katman)
     # İlerleme çubuğu kullanılmıyor (TEK1'in tercihi: hiçbir videoda olmasın)
 
 def sc_hook(f, lt, dur, t):

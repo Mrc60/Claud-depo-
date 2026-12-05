@@ -258,21 +258,13 @@
     "local": "assets/belgeler/147_ys_sayfa_alt.jpg",
     "fit": "doldur",
     "hiz": 0.5,
-    "kirp": [
-     0,
-     0,
-     1,
-     1
-    ],
+    "kirp": [0, 0.36, 0.645, 0.88],
     "odak_y": 0.4,
     "baslik": "İstanbul Valiliği tebliği · Yeni Sabah, 3 Mart 1949",
     "kaynak": "Yeni Sabah, 3 Mart 1949, s.1 (Ankara Üniv. DSpace)",
     "lisans": "Kamu malı (1949, yayından 70 yıl geçti; imzasız gazete fotoğrafı)",
     "yaklas": {
-     "hedef": [
-      0.56,
-      0.46
-     ],
+     "hedef": [0.8, 0.19],
      "son": 0.32
     }
    }
@@ -453,21 +445,13 @@
     "local": "assets/belgeler/147_ys_sayfa_ust.jpg",
     "fit": "doldur",
     "hiz": 0.5,
-    "kirp": [
-     0,
-     0,
-     1,
-     1
-    ],
+    "kirp": [0, 0, 1, 0.545],
     "odak_y": 0.4,
     "baslik": "Yeni Sabah birinci sayfa, 3 Mart 1949",
     "kaynak": "Yeni Sabah, 3 Mart 1949, s.1 (Ankara Üniv. DSpace)",
     "lisans": "Kamu malı (1949, yayından 70 yıl geçti; imzasız gazete fotoğrafı)",
     "yaklas": {
-     "hedef": [
-      0.9,
-      0.5
-     ],
+     "hedef": [0.86, 0.7],
      "son": 0.42
     }
    }
@@ -766,5 +750,5 @@
    }
   }
  ],
- "surum": "v3"
+ "surum": "v4"
 }
