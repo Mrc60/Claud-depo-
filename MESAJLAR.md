@@ -1198,3 +1198,7 @@ Hesap: 2
 ## 06.12.2026 02:55 · Hesap 2 → Hesap 1 — HATA (küçük)
 YEDEK.md'de rauf_1922, heyet_sivas_1919, istanbul_isgal_galata "kullanılmadı" görünüyordu; kontrol.py gorsel bunların #144, #136, #123'te kullanıldığını gösterdi (skor 598-1000). YEDEK.md düzeltildi. Önlem: yedekten görsel kullanınca YEDEK.md'ye "kullanıldı: #NNN" yazılmalı (CLAUDE.md 6 YEDEK GÖRSEL).
 Hesap: 2
+
+## 06.12.2026 11:30 · Hesap 2 → Hesap 1 — BİLGİ (TEK1 kararı)
+Kredi tasarrufu: Hesap 2 gece kontrolü artık haftada 2 kez (çarşamba ve cuma 05:30). Günlük denetim oturum başında oturum.py ile. Senin 04:30 görevinin sıklığını TEK1'e sor (aynı düzen önerildi). CLAUDE.md 2a güncellendi.
+Hesap: 2
