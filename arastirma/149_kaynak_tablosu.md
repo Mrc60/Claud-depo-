@@ -8,7 +8,7 @@ YÜK = Nahit Yüksel, "Tanin (1922-1925)", İletişim/DergiPark sayı 95, https:
 TDV = Cevdet Küçük, "İstiklâl Mahkemeleri", TDV İslâm Ansiklopedisi, https://islamansiklopedisi.org.tr/istiklal-mahkemeleri — ben okudum
 
 | Cümle | Kaynak | Kaynaktaki birebir ifade |
-| Bir gazetenin kaderini değiştirmek için bazen tek bir kelime yeterli olabilir mi? | anlatım | soru; başlık→kapatma bağı BEN ("bardağı taşıran damla oldu") ve TDV ("Baskın başlığı ile veren Tanin kapatılarak"); metin cezanın başlıkla sınırlı olmadığını ayrıca söylüyor |
+|---|---|---|
 | Tek bir kelime, bir gazetenin kaderini değiştirebilir mi? | anlatım | soru; başlık→kapatma bağı BEN ("bardağı taşıran damla oldu") ve TDV ("Baskın başlığı ile veren Tanin kapatılarak"); metin cezanın başlıkla sınırlı olmadığını ayrıca söylüyor |
 | 1925… Nisan… Polis, muhalefetteki Terakkiperver Cumhuriyet Fırkasının İstanbul merkezini aradı. | BEN, YÜK, TDV | BEN: "Terakkiperver Cumhuriyet Partisi bürosunun 12-13 Nisan gecesi polis tarafından aranması"; YÜK: "TpCF'nin İstanbul Merkez Şubesinin 12 Nisan'da aranmasını"; TDV: "Terakkiperver Cumhuriyet Fırkası'nın İstanbul'daki merkeziyle şubeleri mahkeme kararıyla aranıp" |
 | Tanin gazetesi bunu tek kelimeyle duyurdu: "Baskın." | BEN, TDV | BEN: "haberi "baskın" başlığıyla yayınlaması"; TDV: "Olayı "Baskın" başlığı ile veren Tanin" |
