@@ -1,3 +1,4 @@
+- 06.12.2026 11:35 (Hesap 2): #148 VİDEO v2 hazır (out/148_meclis_baskini.mp4, 116 sn, 20 sahne; bolum 0 hata, video 0 hata, saniye panoları gözle). Ankara görselleri tekrar kullanılmadı (TEK1: seçenek 2). TEK1 onayı bekleniyor, sonra set + kapak.
 - 06.12.2026 02:50 (Hesap 2): #148 senaryo v2 (TEK1 metni + seslendirme düzeltmesi) verildi, kontrol.py metin 0 hata, ~110 sn.
 - 06.12.2026 02:40 (Hesap 2): #148 senaryo v1 TEK1e verildi (180 kelime, ~100 sn; kontrol.py metin 0 hata, kaynak 0 hata, 3 KONTROL temiz). Onay bekleniyor.
 - 06.12.2026 01:40 (Hesap 2): #148 4 rapor karşılaştırıldı + ana bilgiler kaynağından doğrulandı (zabıt, Saylan). Not: arastirma/148_meclis_baskini.md. TEK1 "senaryoya geç" demeden senaryo yok.

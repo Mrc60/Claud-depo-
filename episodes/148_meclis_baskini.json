@@ -1,0 +1,898 @@
+{
+ "series": "Sıradan Değil",
+ "voice": "ana",
+ "takip_cagrisi": false,
+ "episode": 148,
+ "slug": "meclis_baskini",
+ "title": "İstanbul Meclisi basıldı",
+ "youtube_title": "",
+ "youtube_description": "",
+ "sources": [
+  "Meclis-i Mebusan Zabıt Ceridesi, 18 Mart 1336",
+  "Saylan 2014, Öneri",
+  "Sürmeli 2010, Atatürk Yolu",
+  "Erdem 2021, Fırat SBD",
+  "Sönmez, Dumlupınar SBD",
+  "Bal 2022, TDA",
+  "Gürkan 2015"
+ ],
+ "acilis": "Meclis basıldı\nmilletvekili götürüldü",
+ "dis_ses": {
+  "file": "assets/ses/148_meclis_baskini.mp3",
+  "kesimler": [
+   [
+    [
+     0,
+     5.0
+    ]
+   ],
+   [
+    [
+     5.0,
+     9.6
+    ]
+   ],
+   [
+    [
+     9.6,
+     14.2
+    ]
+   ],
+   [
+    [
+     14.2,
+     19.0
+    ]
+   ],
+   [
+    [
+     19.0,
+     24.8
+    ]
+   ],
+   [
+    [
+     24.8,
+     30.7
+    ]
+   ],
+   [
+    [
+     30.7,
+     36.0
+    ]
+   ],
+   [
+    [
+     36.0,
+     41.0
+    ]
+   ],
+   [
+    [
+     41.0,
+     46.8
+    ]
+   ],
+   [
+    [
+     46.8,
+     51.5
+    ]
+   ],
+   [
+    [
+     51.5,
+     59.2
+    ]
+   ],
+   [
+    [
+     59.2,
+     63.9
+    ]
+   ],
+   [
+    [
+     63.9,
+     70.8
+    ]
+   ],
+   [
+    [
+     70.8,
+     81.7
+    ]
+   ],
+   [
+    [
+     81.7,
+     86.8
+    ]
+   ],
+   [
+    [
+     86.8,
+     91.5
+    ]
+   ],
+   [
+    [
+     91.5,
+     96.0
+    ]
+   ],
+   [
+    [
+     96.0,
+     100.7
+    ]
+   ],
+   [
+    [
+     100.7,
+     107.2
+    ]
+   ],
+   [
+    [
+     107.2,
+     115.88
+    ]
+   ]
+  ]
+ },
+ "surum": 2,
+ "segments": [
+  {
+   "say": "Ankarada Meclisin 23 Nisan 1920de açıldığını hepimiz biliriz.",
+   "caption": "Ankara'da Meclisin 23 Nisan 1920'de açıldığını hepimiz biliriz.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Sivas'ta kongre binası önünde toplu fotoğraf veren heyet",
+   "bolumler": [
+    {
+     "start": 0,
+     "end": 2.36,
+     "n": 4
+    },
+    {
+     "start": 2.36,
+     "end": 5.0,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/148_kongre_heyet.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.328,
+     0,
+     0.672,
+     1
+    ],
+    "baslik": "Sivas Kongresi heyeti (Eylül 1919) · kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Peki ya size o Meclisin açılmasından yalnızca bir ay önce",
+   "caption": "Peki ya size o Meclisin açılmasından yalnızca bir ay önce",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Fesli milletvekilleriyle dolu Meclis-i Mebusan salonu",
+   "bolumler": [
+    {
+     "start": 5.0,
+     "end": 6.96,
+     "n": 4
+    },
+    {
+     "start": 6.96,
+     "end": 9.08,
+     "n": 4
+    },
+    {
+     "start": 9.08,
+     "end": 9.6,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/148_meclis_salon1.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.263,
+     0.04,
+     0.643,
+     0.96
+    ],
+    "baslik": "Meclis-i Mebusan'da oturum (1910'lar) · Bain News Service/LOC, kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "İstanbuldaki Meclisin İngilizler tarafından basıldığını söylesem?",
+   "caption": "İstanbul'daki Meclisin İngilizler tarafından basıldığını söylesem?",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Elçilik önünde kalabalık arasından geçen askerler",
+   "bolumler": [
+    {
+     "start": 9.6,
+     "end": 12.38,
+     "n": 4
+    },
+    {
+     "start": 12.38,
+     "end": 14.2,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/148_isgal_elcilik.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.33,
+     0,
+     0.67,
+     1
+    ],
+    "baslik": "İngiliz Elçiliği önünde işgal askerleri · kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "16 Mart 1920 sabahı... Şehzadebaşında İngiliz askerleri",
+   "caption": "16 Mart 1920 sabahı... Şehzadebaşı'nda İngiliz askerleri",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Meydanda tören düzeninde atlı ve yaya İngiliz askerleri",
+   "bolumler": [
+    {
+     "start": 14.2,
+     "end": 16.98,
+     "n": 4
+    },
+    {
+     "start": 16.98,
+     "end": 19.0,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/148_isgal_sb1.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.351,
+     0,
+     0.649,
+     0.93
+    ],
+    "baslik": "İstanbul'da İngiliz birlikleri (işgal yılları) · Seyhun Binzet Koleksiyonu, kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "bir karakolu bastı. Uykudaki askerlere ateş açıldı. Beş asker şehit oldu.",
+   "caption": "bir karakolu bastı. Uykudaki askerlere ateş açıldı. Beş asker şehit oldu.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Tramvay raylı caddede yürüyen İngiliz askerleri, kenarda halk",
+   "bolumler": [
+    {
+     "start": 19.0,
+     "end": 21.14,
+     "n": 4
+    },
+    {
+     "start": 21.14,
+     "end": 23.24,
+     "n": 4
+    },
+    {
+     "start": 23.24,
+     "end": 24.8,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/148_isgal_beyoglu.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.267,
+     0,
+     0.733,
+     1
+    ],
+    "baslik": "Beyoğlu'nda yürüyen İngiliz işgal askerleri · kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Ama yaşananlar bununla sınırlı değildi. Öğleden sonra sıra doğrudan Meclise geldi.",
+   "caption": "Ama yaşananlar bununla sınırlı değildi. Öğleden sonra sıra doğrudan Meclise geldi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Meclis sıralarında oturan fesli milletvekilleri",
+   "bolumler": [
+    {
+     "start": 24.8,
+     "end": 26.64,
+     "n": 4
+    },
+    {
+     "start": 26.64,
+     "end": 28.74,
+     "n": 4
+    },
+    {
+     "start": 28.74,
+     "end": 30.7,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/148_meclis_salon2.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.264,
+     0.04,
+     0.642,
+     0.96
+    ],
+    "baslik": "Meclis-i Mebusan'da milletvekilleri (1910'lar) · Bain News Service/LOC, kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "İngiliz polisleri Sivas milletvekili Rauf Beyi istiyordu. Rauf Bey teslim olmadan",
+   "caption": "İngiliz polisleri Sivas milletvekili Rauf Bey'i istiyordu. Rauf Bey teslim olmadan",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Sivas'ta Rauf Bey (solda) ve Mustafa Kemal, paltolu kalabalık içinde",
+   "bolumler": [
+    {
+     "start": 30.7,
+     "end": 32.86,
+     "n": 4
+    },
+    {
+     "start": 32.86,
+     "end": 34.9,
+     "n": 4
+    },
+    {
+     "start": 34.9,
+     "end": 36.0,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/148_rauf_sivas.png",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.023,
+     0,
+     0.417,
+     1
+    ],
+    "odak_y": 0.2,
+    "baslik": "Rauf Bey ve Mustafa Kemal, Sivas Kongresi (1919) · kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "önce İngilizlerden bir kâğıt aldı. Bu kâğıtta kendisini görüşme sırasında",
+   "caption": "önce İngilizlerden bir kâğıt aldı. Bu kâğıtta kendisini görüşme sırasında",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Bir binanın önünde sıra olmuş İngiliz subayları ve askerleri",
+   "bolumler": [
+    {
+     "start": 36.0,
+     "end": 37.82,
+     "n": 4
+    },
+    {
+     "start": 37.82,
+     "end": 39.9,
+     "n": 4
+    },
+    {
+     "start": 39.9,
+     "end": 41.0,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/148_isgal_sb2.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.287,
+     0,
+     0.613,
+     0.93
+    ],
+    "baslik": "İstanbul'da İngiliz subayları (işgal yılları) · Seyhun Binzet Koleksiyonu, kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Meclisten zorla aldıkları yazıyordu. Üstelik altında İngilizlerin imzaları vardı.",
+   "caption": "Meclisten zorla aldıkları yazıyordu. Üstelik altında İngilizlerin imzaları vardı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Bıyıklı, takım elbiseli Kara Vasıf Bey portresi",
+   "bolumler": [
+    {
+     "start": 41.0,
+     "end": 43.64,
+     "n": 4
+    },
+    {
+     "start": 43.64,
+     "end": 46.8,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/148_kara_vasif2.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.097,
+     0,
+     0.903,
+     1
+    ],
+    "odak_y": 0.2,
+    "baslik": "Kara Vasıf Bey · kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Ardından Rauf Bey ve arkadaşları Maltaya sürgüne gönderildi. Peki bütün",
+   "caption": "Ardından Rauf Bey ve arkadaşları Malta'ya sürgüne gönderildi. Peki bütün",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Denizde dumanı tüten İngiliz savaş gemisi",
+   "bolumler": [
+    {
+     "start": 46.8,
+     "end": 48.06,
+     "n": 4
+    },
+    {
+     "start": 48.06,
+     "end": 50.92,
+     "n": 4
+    },
+    {
+     "start": 50.92,
+     "end": 51.5,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/148_benbow1913.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.377,
+     0,
+     0.623,
+     1
+    ],
+    "baslik": "İngiliz zırhlısı HMS Benbow · kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "bunlar yaşanırken Meclis ne yaptı? İki gün sonra milletvekilleri görüşmeleri oybirliğiyle erteledi.",
+   "caption": "bunlar yaşanırken Meclis ne yaptı? İki gün sonra milletvekilleri görüşmeleri oybirliğiyle erteledi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Zabıt sayfası: 'müttefikan tehir-i müzakere kabul edildi' satırı",
+   "bolumler": [
+    {
+     "start": 51.5,
+     "end": 53.8,
+     "n": 4
+    },
+    {
+     "start": 53.8,
+     "end": 55.48,
+     "n": 4
+    },
+    {
+     "start": 55.48,
+     "end": 59.2,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/148_zabit_497.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Meclis-i Mebusan Zabıt Ceridesi, 18 Mart 1336 (1920), s.497 · TBMM",
+    "kaynak": "TBMM Kütüphanesi",
+    "lisans": "Kamu malı",
+    "yaklas": {
+     "hedef": [
+      0.78,
+      0.14
+     ],
+     "son": 0.4
+    }
+   }
+  },
+  {
+   "say": "11 Nisanda ise Padişah Vahdettin Meclisi resmen kapattı.",
+   "caption": "11 Nisan'da ise Padişah Vahdettin Meclisi resmen kapattı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Paltolu, fesli Vahdettin halı üzerinde yürürken",
+   "bolumler": [
+    {
+     "start": 59.2,
+     "end": 60.9,
+     "n": 4
+    },
+    {
+     "start": 60.9,
+     "end": 63.9,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/148_vh_lcc2.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.16,
+     0.09,
+     0.84,
+     0.97
+    ],
+    "odak_y": 0.2,
+    "baslik": "Padişah Vahdettin · Bain News Service/LOC, kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Yani Meclisin kapanışında yalnızca bir tarafın kararı yoktu. Ama asıl tartışma şimdi başlıyor...",
+   "caption": "Yani Meclisin kapanışında yalnızca bir tarafın kararı yoktu. Ama asıl tartışma şimdi başlıyor...",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Caddede atlı subaylar ve askerler, kenarda halk",
+   "bolumler": [
+    {
+     "start": 63.9,
+     "end": 66.12,
+     "n": 4
+    },
+    {
+     "start": 66.12,
+     "end": 68.08,
+     "n": 4
+    },
+    {
+     "start": 68.08,
+     "end": 70.8,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/148_isgal_1919.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.328,
+     0,
+     0.672,
+     1
+    ],
+    "baslik": "İstanbul'da işgal kuvvetlerinin geçişi (1919) · kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Çünkü aylar önce Mustafa Kemal Meclisin işgal altındaki İstanbulda toplanmasına karşı çıkmıştı. Ancak Sivastaki toplantıda Meclisin İstanbulda toplanması kararı çıktı.",
+   "caption": "Çünkü aylar önce Mustafa Kemal Meclisin işgal altındaki İstanbul'da toplanmasına karşı çıkmıştı. Ancak Sivas'taki toplantıda Meclisin İstanbul'da toplanması kararı çıktı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Bankta ortada oturan Mustafa Kemal, yanında Bekir Sami ve Rauf Bey",
+   "bolumler": [
+    {
+     "start": 70.8,
+     "end": 72.3,
+     "n": 4
+    },
+    {
+     "start": 72.3,
+     "end": 74.4,
+     "n": 4
+    },
+    {
+     "start": 74.4,
+     "end": 77.1,
+     "n": 4
+    },
+    {
+     "start": 77.1,
+     "end": 79.58,
+     "n": 4
+    },
+    {
+     "start": 79.58,
+     "end": 81.7,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/148_mk_rauf_1919.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.294,
+     0,
+     0.706,
+     1
+    ],
+    "baslik": "Bekir Sami, Mustafa Kemal ve Rauf Bey (Ekim 1919) · kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Ve o Meclis açıldıktan yalnızca iki ay sonra basıldı.",
+   "caption": "Ve o Meclis açıldıktan yalnızca iki ay sonra basıldı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Bir sokakta sıra hâlinde yürüyen askerler, arkada binalar",
+   "bolumler": [
+    {
+     "start": 81.7,
+     "end": 84.04,
+     "n": 4
+    },
+    {
+     "start": 84.04,
+     "end": 86.78,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/148_isgal_tophane.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.391,
+     0,
+     0.609,
+     1
+    ],
+    "baslik": "Tophane'de yürüyen İngiliz işgal askerleri · kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Rauf Bey ise ancak 1921 yılında İngiliz esirlerle yapılan takas",
+   "caption": "Rauf Bey ise ancak 1921 yılında İngiliz esirlerle yapılan takas",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kemerli bir binanın önünde toplu poz veren Malta sürgünleri",
+   "bolumler": [
+    {
+     "start": 86.8,
+     "end": 88.04,
+     "n": 4
+    },
+    {
+     "start": 88.04,
+     "end": 90.92,
+     "n": 4
+    },
+    {
+     "start": 90.92,
+     "end": 91.5,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/148_malta_grup1.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.33,
+     0,
+     0.67,
+     0.92
+    ],
+    "baslik": "Malta sürgünleri (1920) · Seyhun Binzet Koleksiyonu, kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "sonucunda Maltadan dönebildi. Şimdi kendimize şu soruyu soralım:",
+   "caption": "sonucunda Malta'dan dönebildi. Şimdi kendimize şu soruyu soralım:",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Malta'daki Polverista kışlasında, ay-yıldızlı kürsünün yanında imam",
+   "bolumler": [
+    {
+     "start": 91.5,
+     "end": 94.26,
+     "n": 4
+    },
+    {
+     "start": 94.26,
+     "end": 96.0,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/148_malta_polverista.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.036,
+     0,
+     0.964,
+     0.95
+    ],
+    "baslik": "Malta, Polverista kışlası: Müslüman esirlerin imamı · kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Meclisi işgal altındaki İstanbulda toplamak büyük bir hata mıydı?",
+   "caption": "Meclisi işgal altındaki İstanbul'da toplamak büyük bir hata mıydı?",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Dikenli tellerle çevrili kampta sürgünler",
+   "bolumler": [
+    {
+     "start": 96.0,
+     "end": 98.4,
+     "n": 4
+    },
+    {
+     "start": 98.4,
+     "end": 100.7,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/148_malta_grup3.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.338,
+     0.05,
+     0.662,
+     0.95
+    ],
+    "baslik": "Malta'da sürgün kampı (1920) · Seyhun Binzet Koleksiyonu, kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Yoksa yaşanan bütün bu gelişmeler Ankarada yeni bir Meclisin açılmasına giden yolu mu hazırladı?",
+   "caption": "Yoksa yaşanan bütün bu gelişmeler Ankara'da yeni bir Meclisin açılmasına giden yolu mu hazırladı?",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Ağaçlar önünde toplu poz veren Malta sürgünleri",
+   "bolumler": [
+    {
+     "start": 100.7,
+     "end": 102.3,
+     "n": 4
+    },
+    {
+     "start": 102.3,
+     "end": 104.3,
+     "n": 4
+    },
+    {
+     "start": 104.3,
+     "end": 106.02,
+     "n": 4
+    },
+    {
+     "start": 106.02,
+     "end": 107.2,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/148_malta_grup2.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.348,
+     0,
+     0.652,
+     0.92
+    ],
+    "baslik": "Malta sürgünleri (1920) · Seyhun Binzet Koleksiyonu, kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Sizce hangisi? Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "caption": "Sizce hangisi? Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Bayraklarla süslü caddede atlı ve yaya işgal askerlerinin geçişi, kenarda halk",
+   "bolumler": [
+    {
+     "start": 107.2,
+     "end": 109.96,
+     "n": 4
+    },
+    {
+     "start": 109.96,
+     "end": 113.04,
+     "n": 4
+    },
+    {
+     "start": 113.04,
+     "end": 114.7,
+     "n": 4
+    },
+    {
+     "start": 114.7,
+     "end": 115.88,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/148_isgal_istiklal.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.309,
+     0,
+     0.691,
+     1
+    ],
+    "baslik": "İstanbul'da işgal kuvvetlerinin geçişi (1918-1919) · kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  }
+ ]
+}
