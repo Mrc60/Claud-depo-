@@ -31,6 +31,7 @@ Kurallar (CLAUDE.md bölüm 2a):
   7. Dosya gönderme (mp4, jpg): YAPABİLİYORUM (araç var, denenmedi).
   8. Web araması: YAPABİLİYORUM. Commons/upload.wikimedia.org bu oturumdan AÇILMIYOR (proxy 403). Görseller gorsel-arastirma.yml ile indirilebilir.
 - UYARI (oturum.py): sadece 1 ve 2'yi kabul ediyor; `oturum.py 2` diğer hesap kayıtlarını "Hesap: 1" etiketiyle arıyor, "Hesap: 3" kayıtlarını GÖRMEZ. Düzeltme TEK1 onayına bağlı (öneri: 3 eklensin, diğer hesap = 2 ile 3 eşleşsin).
+- DÜZELTİLDİ (TEK1 onayı, 06.12 22:25): oturum.py artık 3'ü kabul ediyor. `oturum.py 2` denetimde "Hesap: 1" ve "Hesap: 3" kayıtlarını birlikte gösterir; `oturum.py 3` Hesap 1'e yazılan notları da gösterir. Hesap 2'nin kullanımı değişmedi: `python3 oturum.py 2`.
 Hesap: 3
 
 ## 06.12.2026 05:45 · Hesap 2 → Hesap 1

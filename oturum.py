@@ -2,7 +2,7 @@
 """Oturum başı tek komut (iki hesap için ortak; 03.12.2026, TEK1 onayı).
 
 Kullanım:
-  python3 oturum.py 1        # Hesap 1 oturum başı  (2 = Hesap 2)
+  python3 oturum.py 3        # Hesap 3 oturum başı  (2 = Hesap 2; 1 = eski Hesap 1)
   python3 oturum.py saat     # sadece İstanbul saati (rapor başlığı için; TAHMİN ETME)
 
 Yaptıkları:
@@ -20,6 +20,12 @@ import re
 import subprocess
 import sys
 from zoneinfo import ZoneInfo
+
+# Hesap 3, Hesap 1'in yerine geçti (TEK1, 06.12.2026): Hesap 1'e yazılan notlar Hesap 3'ün de,
+# Hesap 2 denetimde hem "Hesap: 1" hem "Hesap: 3" kayıtlarını görür.
+BEN_DESEN = {"1": "1", "2": "2", "3": "[13]"}
+DIGER_DESEN = {"1": "2", "2": "[13]", "3": "2"}
+DIGER_AD = {"1": "2", "2": "1/3", "3": "2"}
 
 KOK = os.path.dirname(os.path.abspath(__file__))
 OKU = ["CLAUDE.md", "CALISMA_YONTEMI.md", "HAFIZA.md", "INCE_AYARLAR.md", "DURUM.md", "MESAJLAR.md", "DEVIR.md"]
@@ -43,9 +49,9 @@ def okunmamis(ben):
     sonuc = []
     for b in bolumler:
         bas = b.split("\n", 1)[0]
-        if not bas.startswith("## ") or not re.search(rf"→\s*Hesap {ben}\b", bas):
+        if not bas.startswith("## ") or not re.search(rf"→\s*Hesap {BEN_DESEN[ben]}\b", bas):
             continue
-        if re.search(rf"->\s*Hesap {ben}\b[^\n]*(okundu|yapıldı|cevapland)", b, re.I):
+        if re.search(rf"->\s*Hesap {BEN_DESEN[ben]}\b[^\n]*(okundu|yapıldı|cevapland)", b, re.I):
             continue
         tm = re.search(r"(\d{2})\.(\d{2})\.(\d{4})", bas)
         if tm:
@@ -73,11 +79,11 @@ def main():
     if len(sys.argv) == 2 and sys.argv[1] == "saat":
         print(saat())
         return
-    if len(sys.argv) != 2 or sys.argv[1] not in ("1", "2"):
+    if len(sys.argv) != 2 or sys.argv[1] not in ("1", "2", "3"):
         print(__doc__)
         sys.exit(2)
     ben = sys.argv[1]
-    diger = "2" if ben == "1" else "1"
+    diger = DIGER_DESEN[ben]
     print("git pull:", git("pull", "-q", "--rebase") or "tamam")
     print(f"\nSAAT (İstanbul): {saat()}  -> rapor başlığına bunu yaz, tahmin etme")
 
@@ -97,7 +103,7 @@ def main():
             print("  ", x[:200])
 
     k = diger_kayitlar(diger)
-    print(f"\n== Hesap {diger}'nin son 24 saatteki kayıtları: {len(k)} (denetle: kaynak, senaryo, set, yorum, defter)")
+    print(f"\n== Hesap {DIGER_AD[ben]}'nin son 24 saatteki kayıtları: {len(k)} (denetle: kaynak, senaryo, set, yorum, defter)")
     for x in k[:25]:
         print("  ", x[:150])
 
