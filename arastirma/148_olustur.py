@@ -6,9 +6,9 @@ for i in range(len(EK)):
     if EK[i].startswith("'") and i>0: EK[i-1]=EK[i-1]+EK[i]; EK[i]=""
 MAP={}
 EK=[MAP.get(x,x) for x in EK]
-CAPFIX=[("Şehzade başında","Şehzadebaşı'nda"),("kağıt","kâğıt"),("oy birliğiyle","oybirliğiyle"),("meclis","Meclis"),("sabahı.","sabahı..."),("başlıyor.","başlıyor..."),("soralım.","soralım:"),("1920'de","1920'de")]
-D=115.88
-S=[(0,'kh'),(5.0,'m1'),(9.6,'el'),(14.2,'s1'),(19.0,'by'),(24.8,'m2'),(30.7,'rs'),(36.0,'s2'),(41.0,'kv'),(46.8,'bn'),(51.5,'zb'),(59.2,'vh2'),(63.9,'i9'),(70.8,'mk'),(81.7,'tp'),(86.8,'g1'),(91.5,'pv'),(96.0,'g3'),(100.7,'g2'),(107.2,'ist')]
+CAPFIX=[("Sivas Milletvekili","Sivas milletvekili"),("Şehzade başında","Şehzadebaşı'nda"),("kağıt","kâğıt"),("oy birliğiyle","oybirliğiyle"),("meclis","Meclis"),("sabahı.","sabahı..."),("başlıyor.","başlıyor..."),("soralım.","soralım:"),("1920'de","1920'de")]
+D=118.36
+S=[(0,'rs'),(5.4,'m1'),(10.0,'el'),(15.3,'s1'),(21.6,'by'),(26.2,'m2'),(32.0,'mk'),(38.0,'s2'),(42.8,'kv'),(48.0,'bn'),(52.6,'zb'),(61.0,'vh2'),(65.9,'i9'),(74.2,'kh'),(79.6,'ist'),(90.4,'g1'),(95.0,'pv'),(100.4,'g3'),(104.9,'g2'),(110.0,'tp')]
 segs=[];kes=[]
 for j,(bas,f) in enumerate(S):
     bit=S[j+1][0] if j+1<len(S) else D
@@ -28,7 +28,7 @@ for j,(bas,f) in enumerate(S):
       "image":{"local":B+p,"fit":"doldur","hiz":hiz,"kirp":kirp(f),**({"odak_y":oy} if oy is not None else {}),"baslik":bs,"kaynak":kay,"lisans":lis,**({"onay":on} if on else {}),**({"yaklas":yk} if yk else {})}})
     kes.append([[round(bas,2),round(bit,2)]])
 ep={"series":"Sıradan Değil","voice":"ana","takip_cagrisi":False,"episode":148,"slug":"meclis_baskini","title":"İstanbul Meclisi basıldı","youtube_title":"","youtube_description":"",
-"sources":["Meclis-i Mebusan Zabıt Ceridesi, 18 Mart 1336","Saylan 2014, Öneri","Sürmeli 2010, Atatürk Yolu","Erdem 2021, Fırat SBD","Sönmez, Dumlupınar SBD","Bal 2022, TDA","Gürkan 2015"],"acilis":"Meclis basıldı\nmilletvekili götürüldü",
-"dis_ses":{"file":"assets/ses/148_meclis_baskini.mp3","kesimler":kes},"surum":2,"segments":segs}
+"sources":["Meclis-i Mebusan Zabıt Ceridesi, 18 Mart 1336","Saylan 2014, Öneri","Sürmeli 2010, Atatürk Yolu","Erdem 2021, Fırat SBD","Sönmez, Dumlupınar SBD","Bal 2022, TDA","Gürkan 2015"],"acilis":"Uyarıldı ama\nMeclis basıldı",
+"dis_ses":{"file":"assets/ses/148_meclis_baskini.mp3","kesimler":kes},"surum":3,"segments":segs}
 json.dump(ep,open('episodes/148_meclis_baskini.json','w'),ensure_ascii=False,indent=1)
 for s,k in zip(segs,kes): print(k[0], round(k[0][1]-k[0][0],1), s['image']['local'][16:40], '|', s['caption'])
