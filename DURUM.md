@@ -1,3 +1,4 @@
+- 07.12.2026 01:32 (Hesap 3): TEK1 onayıyla ortama www5/cdn.tbmm.gov.tr eklendi. #149 TBMM zabtı 4.3.1341 okundu: 122/22, Karabekir sözü, 22 ret ismi doğrulandı (arastirma/149_takrir_sukun.md).
 - 07.12.2026 01:28 (Hesap 3): #149 Takrir-i Sükûn: 5 rapor kaydedildi (arastirma/149_raporlar), doğrulandı (Demirel ATAM, Yüksel Tanin, TDV okundu), not arastirma/149_takrir_sukun.md, puanlar RAPOR_PUANLARI.md. Senaryo TEK1 "senaryoya geç" bekliyor.
 - 07.12.2026 01:17 (Hesap 3): TEK1 kuralı: AÇIK İTİRAZ (ağır yanlış/önemli kural çelişkisinde uygulamadan önce söyle, karar TEK1in). CLAUDE.md 2 + HAFIZA.md.
 - 07.12.2026 01:13 (Hesap 3): TEK1: muhalif gazeteler (Takrir-i Sükûn 1925, fikir #134) 14 Ocak ÖNCESİ yapılabilir ("sorun yok"). Araştırma promptu TEK1e verildi (148 şablonu); raporlar bekleniyor.

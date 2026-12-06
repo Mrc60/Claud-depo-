@@ -115,4 +115,4 @@ Benim kontrolüm: top kazasıyla ölüm (Eyicil 2020 s.~75 + Atatürk Ansikloped
 | 3 | ChatGPT GPT-6 | 7,5 | Cahit 8 Mayıs doğru, Karabekir alıntısı (doğrulanmadı), 22 ismi uydurmadı. Eksi: Tanin 15/16, Vatan 12 Ağustos, 2 görsel |
 | 4 | Gemini | 7 | 12 Commons görsel (en çok), çelişkileri işaretledi. Eksi: 9 Eylül tek kaynak, Tanin 15 Nisan, "müebbet" |
 | 5 | Base44 Superagent | 6,5 | 16 Eylül ve Vatan 11 Ağustos doğru (DEM). Eksi: Tanin 14 Nisan, Cahit 7 Mayıs, 0 görsel |
-Benim kontrolüm: Demirel (ATAM 2016), Yüksel (Tanin), TDV okundu. Ayrıntı arastirma/149_takrir_sukun.md
+Benim kontrolüm: Demirel (ATAM 2016), Yüksel (Tanin), TDV okundu. 07.12: TBMM zabtı (4.3.1341) okundu: 122/22, Karabekir sözü (ChatGPT) ve Genspark'ın 22 isimlik ret listesi birebir doğru; Gemini'nin 154/24/2 güvenoyu aktarımı yanlış (tutanak 153/23/1). Puanlar değişmedi. Ayrıntı arastirma/149_takrir_sukun.md
