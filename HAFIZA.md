@@ -148,3 +148,4 @@
 - GÖREV DEVRİ (TEK1 05.12.2026): "diğer hesaba devret" denince DEVIR.md baştan yazılır (yarım işler, bekleyen kararlar, yeni kurallar, kod değişiklikleri, kusurlar, kontroller), MESAJLAR + DURUM güncellenir, main'e gönderilir, TEK1'e diğer hesap için kopyalanabilir prompt verilir. Ayrıntı CLAUDE.md 2a.
 
 - [06.12.2026, TEK1, kesin] Araştırma promptu şablonu: okuma satırlarına ek olarak "EK İSTEKLER" (Türkçe, açılış için en şaşırtıcı 3 bilgi + somut an, sonuç, bugünle bağ, kişi portreleri + görsel tarihi, ilk/en uyarısı) ve "GÖNDERMEDEN ÖNCE KENDİ KONTROLÜN" bölümleri her promptta. Örnek arastirma/148_prompt.txt; CLAUDE.md bölüm 2.
+- [TEK1 06.12.2026] "Hafta tatili" (cuma→pazar) konusu yapılmaz, önerilmez.
