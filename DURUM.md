@@ -1,3 +1,4 @@
+- 06.12.2026 12:16 (Hesap 2): #148 TEK1 videoyu onayladı; set verildi (arastirma/set148.txt, kontrol.py set 0 hata). Kapak başlığı TEK1 onaylı "MUSTAFA KEMAL UYARDI / MECLİS BASILDI"; kapak renk: Marmara sisi mavisi #8FB3C9 / zabıt mürekkebi laciverti #1F3A5F; ton soğuk mart sabahı gri-mavi. ChatGPT promptu verildi. Kapak görselleri: 148_rauf_sivas, 148_isgal_sb1, 148_malta_grup1.
 - 06.12.2026 12:15 (Hesap 2): #148 VİDEO v3 (yeni ses, güçlü giriş) hazır: out/148_meclis_baskini.mp4, 118 sn, 20 sahne; bolum 0 hata, video 0 hata, panolar gözle. TEK1 onayı bekleniyor.
 - 06.12.2026 11:35 (Hesap 2): #148 VİDEO v2 hazır (out/148_meclis_baskini.mp4, 116 sn, 20 sahne; bolum 0 hata, video 0 hata, saniye panoları gözle). Ankara görselleri tekrar kullanılmadı (TEK1: seçenek 2). TEK1 onayı bekleniyor, sonra set + kapak.
 - 06.12.2026 02:50 (Hesap 2): #148 senaryo v2 (TEK1 metni + seslendirme düzeltmesi) verildi, kontrol.py metin 0 hata, ~110 sn.
