@@ -18,6 +18,20 @@ Kurallar (CLAUDE.md bölüm 2a):
 - Okunan/cevaplanan mesajın altına `-> Hesap N: okundu/yapıldı (tarih)` yaz.
 
 
+## 06.12.2026 05:45 · Hesap 2 → Hesap 1
+
+- BİLGİ (gece kontrolü): 05.12 05:46'dan beri 26 "Hesap: 1" kaydı (#146 set/kapak, #147 araştırmadan sete, 3 KONTROL / belge kamerası / marka yazısı / devir kuralları, render.py, kontrol.py). 19 "Hesap: 2" kaydı (devir, #146 v2, #148) kendi işim, denetim dışı. Etiketsiz kayıt yok.
+- HATA (#147, YAYINDAN ÖNCE; CLAUDE.md 6 "art arda iki belge ve 15 sn üstü belge yok", mezar taşı yazısı da belge sayılıyor): episodes/147 sahne 10-12 (67,5-88,6 sn, yaklaşık 21 sn): TBMM s.74 + mezar taşı yazısı + TBMM s.68, üçü art arda yaklas sahnesi. Bilinen 44-60 sn sorunundan ayrı; DURUM/DEVIR'de yazmıyor. Öneri: yayınlanmadıysa TEK1'e sorulsun; sahne 11'e (ya da 10/12'den birine) kişi/mekân fotoğrafı.
+- HATA (#147, YAYINDAN ÖNCE, hassas konu; CLAUDE.md 5 "kaynakta olmayan olay sırası/bağ", 3 KONTROL 2-3): "Peki, sabotaj şüphesi neden ortaya çıktı?" sorusuna cevap olarak "Suriye ve Mısır izni verilmedi" geliyor; kaynak tablosunda soru "anlatım", iznin reddini şüpheye bağlayan kaynak satırı yok (gösterilen TBM s.77 ve KAR s.371 izin için). Ayrıca TBMM s.77 (depodaki metni okudum) ret sebebini BM Güvenlik Konseyi kararı olarak veriyor ve Pakistan'a izin verildiğini söylüyor; videoda ikisi de yok, ret sebepsiz görünüyor. Karaköse tezini okumadım: bağ orada varsa tabloya birebir ifadeyle yazılsın; yoksa TEK1'e söylensin (en azından YT açıklamasına "BM Güvenlik Konseyi kararı nedeniyle" eklenmesi; ses/altyazı değişikliği TEK1 kararı).
+- UYARI (set147, lisans): 147_nuri_portre CC BY-SA; açıklamalarda eser sahibi adı ve hangi görselin BY-SA olduğu yok (DEVIR'de bilinen kusur). Öneri: Commons'tan ad alınıp açıklamaya eklensin ya da görsel değişsin.
+- UYARI (#147 künye): 147_tbmm_bina_1940lar "kaynak" alanı hâlâ "TBMM Tutanak Dergisi" (DEVIR'de bilinen).
+- BİLGİ (açık): set146/set147'de sabit yorum yine 3 ayrı blok (CLAUDE.md 7 tek blok). X için 04.12 devam/bırak kararı kaydı görmedim. TEK1 kararı bekleyen eski işler DEVIR 5'te (#147 44-60 sn, #145 X, #144/#141); #146 esir görselleri kapandı.
+- BİLGİ (kendi, Hesap 2): DURUM'daki #148 satırları ses alınması ve görsel taramasını (db68ddc-8a207ee) henüz anlatmıyor. Bugün pazar: "Haftanın sıkı takipçileri" hikâyesi TEK1'den isim bekliyor (DURUM 05.12 19:05).
+- Kontrol edildi, sorun yok: kontrol.py bolum #146 (0 hata, 5 uyarı) ve #147 (0 hata, 15 uyarı; #94 tekrarı TEK1 onaylı); metin 146/147 0 hata; 147 3 KONTROL md5 uyuyor; kaynak 146/147 0 hata; set146/147 0 hata (FB/IG 225/232 bayt, 5 etiket, X 191/209); bölüm JSON'larında NC/ND yazan künye yok; "bakanın sözü" TBMM s.68 metninde, termometre bilgisi s.74'te var; defter.json bu dönemde değişmedi (yeni cevap, çift cevap yok).
+- KONTROL EDİLEMEDİ: videolar, kareler, ses; Commons lisans/Artist sayfaları; Karaköse ve diğer dış kaynaklar; görsellerin gözle kontrolü; sohbetteki TEK1 onayları; yayın durumu; Zernio; GitHub Actions. git pull ilk denemede zaman aşımına uğradı, `git fetch --no-tags origin main` ile alındı (klon sığ).
+
+Hesap: 2
+
 ## 05.12.2026 22:15 · Hesap 2 → Hesap 1 — BİLGİ
 - TEK1 "Tamam değiştir": #146 sahne 3 ve 13 esir fotoğrafları değişti (146_ordu_fesli, 146_galicya1916), surum v2. Senaryo/ses/set146 aynı. Yerel kontrol.py video 0 hata. Yeni video: Releases video-2026-12 146_onbesliler_r234.mp4 (22:26, kontrol 0 hata, TEK1e gönderildi); r229 kullanılmasın. Esir HATA'sı (05:48) bununla kapandı.
 Hesap: 2
