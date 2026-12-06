@@ -1,3 +1,4 @@
+- 06.12.2026 23:38 (Hesap 3): TEK1: SÜREKLİ GELİŞ kuralı kaydedildi (CLAUDE.md 2, HAFIZA, CALISMA 0: hata ön kontrolü). Haftalık gelişim raporu zamanlanmış görevi kuruldu: her pazartesi 08:33 İstanbul, ilki 07.12.2026; çıktı arastirma/gelisim/.
 - 06.12.2026 23:27 (Hesap 3): claud-depo ortamına başlangıç ayarı eklendi (TEK1 onayı): her yeni oturumda OpenCV otomatik kurulur. İlk yeni oturumda doğrulanacak.
 - 06.12.2026 23:21 (Hesap 3): TEK1: X bırakıldı. CLAUDE.md/HAFIZA/CALISMA'da X kuralı BIRAKILDI işaretlendi; kontrol.py set X_ACIKLAMA istemiyor (varsa uyarı). Eski set dosyalarına dokunulmadı.
 - 06.12.2026 23:17 (Hesap 3): claud-depo ortamına atamdergi.gov.tr ve ttk.gov.tr eklendi (www.ttk.gov.tr oraya yönlendiriyor). Test: atamdergi, Wellcome, JSTOR, tr/en Wikipedia, TTK, api.github.com, ISAM açıldı; api.europeana.eu 401 (API anahtarı istiyor).

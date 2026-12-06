@@ -3,7 +3,9 @@ Bu dosya iki hesabın da AYNI sırayla çalışması içindir. Oturum başında 
 
 ## 0. Her oturum
 - İLK KOMUT: `python3 oturum.py N` (N = kendi hesabın). Pull yapar; İstanbul saatini, sana yazılmış okunmamış notları, DURUM üstünü, diğer hesabın son 24 saat kayıtlarını ve okunacak dosya listesini verir. Sonra listedeki dosyaları oku. (03.12.2026)
-- Her cevabın başı "[SS:DD] Claude raporu", sonu "Hesap: N". Saati TAHMİN ETME: `python3 oturum.py saat` ya da zaman aracı; dosyaya yazılan her saat de buradan. (Hesap 1 03.12'de 3 kez tahminle yazdı.)
+- Her cevabın başı "[SS:DD] Claude raporu", sonu "Hesap: N".
+- HATA ÖN KONTROLÜ (TEK1 06.12.2026): işe başlamadan o işle ilgili dersleri grep ile bul (CLAUDE.md, INCE_AYARLAR.md, MESAJLAR HATA), uygula, raporda say. Ayrıntı CLAUDE.md 2 'SÜREKLİ GELİŞ'.
+- Saati TAHMİN ETME: `python3 oturum.py saat` ya da zaman aracı; dosyaya yazılan her saat de buradan. (Hesap 1 03.12'de 3 kez tahminle yazdı.)
 - HER İŞ ADIMI BİTİNCE main'e gönder + `git ls-remote origin refs/heads/main` ile doğrula (bölüm JSON'u hariç kayıtlarda [skip ci]).
 
 ## 1. Konu fikri
