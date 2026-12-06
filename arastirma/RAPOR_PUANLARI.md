@@ -106,3 +106,13 @@ Benim kontrolüm: top kazasıyla ölüm (Eyicil 2020 s.~75 + Atatürk Ansikloped
 
 ## #148 16 Mart 1920 Meclis baskını (06.12.2026, Hesap 2)
 - Genspark 9 · Gemini 8 · Manus 7,5 · ChatGPT GPT-6 6,5 · 5. rapor (base44) okunamadı. Ayrıntı arastirma/148_meclis_baskini.md
+
+## #149 Takrir-i Sükûn ve muhalif gazeteler (06.12.2026, Hesap 3)
+| Sıra | Araç | Puan | Not |
+|---|---|---|---|
+| 1 | Genspark | 8,5 | Tanin 16 Nisan, Cahit 8 Mayıs, Vatan 11/12 farkı doğru işaretli; 13 Eylül TDV'den. Eksi: 0 görsel, 22 kişilik ret listesi doğrulanamadı |
+| 2 | Manus | 8 | Tanin 16 Nisan doğru, 1911 kapatmasını ayırdı, 7 Commons görsel. Eksi: "ömür boyu sürgün" kaynakta yok |
+| 3 | ChatGPT GPT-6 | 7,5 | Cahit 8 Mayıs doğru, Karabekir alıntısı (doğrulanmadı), 22 ismi uydurmadı. Eksi: Tanin 15/16, Vatan 12 Ağustos, 2 görsel |
+| 4 | Gemini | 7 | 12 Commons görsel (en çok), çelişkileri işaretledi. Eksi: 9 Eylül tek kaynak, Tanin 15 Nisan, "müebbet" |
+| 5 | Base44 Superagent | 6,5 | 16 Eylül ve Vatan 11 Ağustos doğru (DEM). Eksi: Tanin 14 Nisan, Cahit 7 Mayıs, 0 görsel |
+Benim kontrolüm: Demirel (ATAM 2016), Yüksel (Tanin), TDV okundu. Ayrıntı arastirma/149_takrir_sukun.md

@@ -1,0 +1,204 @@
+Bu ciddi bir araştırma — birincil kaynakları açıp okuyacağım. Başlıyorum.
+
+**Base44 Superagent — derin araştırma raporu**
+
+---
+
+## 1) Kısa özet
+
+Takrir-i Sükûn Kanunu (Kanun No: **578**), 4 Mart 1925'te, Şeyh Said İsyanı'nın (13 Şubat 1925) sürdüğü günlerde, Ali Fethi Bey'in istifası ve İsmet Paşa'nın başvekillige gelmesinin hemen ardından kabul edildi. Kanun hükümete, "irtica, isyan ve memleketin nizam-ı içtimaisini bozacak" her türlü teşkilat, tahrik, teşvik ve **yayını**, Cumhurbaşkanının tasdikiyle **re'sen ve idareten** yasaklama; failleri İstiklal Mahkemesine verme yetkisi tanıdı. Kanun iki yıl için çıkarıldı, 1927'de bir kez uzatıldı ve **4 Mart 1929'da** yürürlükten kaldırıldı. Uygulamada ilk büyük adım basına yöneldi: 6 Mart 1925'te altı gazete kapatıldı, Nisan 1925'te Tanin süresiz kapatıldı, gazeteciler Şark ve Ankara İstiklal Mahkemelerinde yargılandı. Gazeteciler davasında mahkûmiyet çıkmadı; amaç yargılamaktan çok **sindirmekti** — dönemin Amerikan diplomatları da davaları "siyasi" buldu.
+
+---
+
+## 2) Olay sırası (tarih tarih)
+
+| Tarih | Olay | Kaynak durumu |
+|---|---|---|
+| 13 Şubat 1925 | Şeyh Said İsyanı başlar | okudum (TBMM, İstiklal Mahkemeleri, C.1) |
+| 4 Mart 1925 | Ali Fethi Bey başvekillikten istifa eder, İsmet Paşa başvekil olur; **aynı gün 578 sayılı Takrir-i Sükûn Kanunu kabul edilir** | okudum (TBMM, C.1) |
+| 4 Mart 1925 | **117 sayılı Meclis Kararı** ile Ankara ve Şark İstiklal Mahkemeleri kurulur. Şark'a idam kararlarını doğrudan uygulama yetkisi; Ankara'nın idam kararları Meclis onayına bağlanır | okudum (TBMM, C.1) |
+| 5 Mart 1925 | Kanun Resmî Gazete'de yayımlanır | aktarım: "Sıkıyönetim Dönemlerinde Türk Basını" makalesi (RG 5 Mart 1925 atfı) |
+| 6 Mart 1925 | Tevhid-i Efkâr, Son Telgraf, İstiklal, Sebilürreşad, Aydınlık, Orak Çekiç kapatılır; Adana-İstanbul-İzmir'de birçok gazete ve dergi de kapatılır; Fransızca *Presse du Soir* kapatılır | okudum (TCF makalesi; Vatan makalesi; sıkıyönetim makalesi) |
+| 7 Mart 1925 | İki mahkemenin üyeleri TBMM'ce seçilir | okudum (Çetinoğlu) |
+| 12 Nisan 1925 | Şark İstiklal Mahkemesi göreve başlar | okudum (Demirel) |
+| 14 Nisan 1925 | **Tanin** kapatılır (bazı kaynaklar 16 Nisan der — çelişki, bkz. bölüm 9) | okudum (sıkıyönetim makalesi); çelişki: Atatürk Ansiklopedisi/İnönü Vakfı özetleri "16 Nisan" |
+| 20 Nisan 1925 | 136 sayılı Meclis Kararı: Meclis tatildeyken **Ankara İstiklal Mahkemesine de** idam kararlarını uygulama yetkisi | okudum (TBMM, C.1) |
+| 7 Mayıs 1925 | Hüseyin Cahit Yalçın, Ankara İstiklal Mahkemesinde **ömür boyu sürgün** (Çorum) cezası alır | aktarım: Atatürk Ansiklopedisi özeti (sayfa JS nedeniyle açılamadı); okudum: Tanin makalesi (Matbuat Kanunu 17. madde, Çorum) |
+| 7 Haziran 1925 | Şark İstiklal Mahkemesi oy birliğiyle beş gazete sahibi/yazarı hakkında tutuklama kararı verir | okudum (Demirel) |
+| 11 Ağustos 1925 | Elazığ'da gazeteciler davasının ilk oturumu; Savcı Avni Bey'in talebiyle **Vatan gazetesi kapatılır**, beş gazeteci tutuklanır | okudum (Demirel) |
+| 16 Eylül 1925 | Gazeteciler davası sonuçlanır: sanıklar hakkında mahkûmiyet yok | okudum (Demirel) |
+| 7 Mart 1927 | İki İstiklal Mahkemesi kapatılır (görev süresi uzatılmaz) | okudum (TBMM, C.1) |
+| 1927 | Kanun **979 sayılı Kanun**la 4 Mart 1929'a kadar uzatılır | okudum (TBMM, C.1); aktarım: Atatürk Ansiklopedisi özeti |
+| 4 Mart 1929 | Takrir-i Sükûn Kanunu yürürlükten kaldırılır | okudum (TBMM, C.1: "4 Mart 1929 tarihine kadar yürürlükte kalmış") |
+
+**Kanunun gerekçesi (birebir, TBMM yayınından okudum — 1/638 numaralı kanun layihası):**
+> "Ahvâl ve hadisât-ı fevkalâde-i ahirenin gösterdiği lüzum ve memleket dâhilinde emniyet ve asayişi, huzur ve sükûnu ve nizam-ı ictimaiyi ihlâl edecek irticakarâne ve ihtilalkarâne harekât ve teşebbüsata ve ifsadata karşı icap eden tedabiri ittihaz ile Türkiye Cumhuriyeti'nin nüfuz ve kudretini takviye ve inkılabın esasatını tarsin ve masum halkı ızrar ve idlâl eden mütecasirlerin süratle takip ve tenkili maksadıyla…"
+
+**Oylama:** 144 milletvekili katıldı, **122 kabul, 22 ret**. (okudum: Çetinoğlu PDF; aktarım: TDV İslâm Ansiklopedisi "Şeyh Said" maddesi özeti aynı sayıları veriyor — sayfa 403 döndü, açamadım)
+
+**Kanunun maddeleri (3 madde):** Kanun metnini iki bağımsız aktarımdan karşılaştırdım; **Resmî Gazete'nin özgün nüshasını bu turda açamadım** (arşiv PDF'i taranmış görüntü, metin çıkmıyor).
+> Madde 1: İrticaa, isyana ve memleketin nizam-ı içtimaisini, huzur ve sükûnunu, emniyet ve asayişini ihlale sebebiyet verecek her nevi teşkilat ve tahrikat, teşvikat ve teşebbüsat ve neşriyatı, Hükümet, Reis-i Cumhurun tasdikiyle re'sen ve idareten men' ve ilgaya mezundur. İşbu fiilleri işleyenleri Hükümet İstiklal Mahkemesine verebilir.
+> Madde 2: İşbu kanun neşri tarihinden itibaren iki yıl müddetle yürürlükte kalacaktır.
+> Madde 3: İşbu kanunun tatbikine İcra Vekilleri Heyeti memurdur.
+(aktarım: Çetinoğlu → H. R. Soyak, *Atatürk'ten Hatıralar*, YKY 2005, s. 316)
+
+**Meclisteki muhalefet (aktarım: Çetinoğlu → İsmail Göldaş, *Takrir-i Sükûn Görüşmeleri*, Belge Yay. 1997, s. 447-452):**
+- **Feridun Fikri (Dersim):** "Dünyada huzur ve sükûn tabiri kadar hududu geniş bir tabir yoktur… Nereden başlayıp nerede bittiği malûm olmayan başka bir mefhum var mıdır?" · "Bu kanunu… Cumhuriyetin, hâkimiyeti milliyenin ruhuna tamamen muhalif görüyorum."
+- **Refik Bey (Konya):** "Erbabı namus için değildir bu kanun!"
+- **Zeki Bey (Gümüşhane, Zeki Kadirbeyoğlu)** ve **Kâzım Karabekir Paşa (İstanbul)** kanunun Anayasa'ya aykırı olduğunu söyleyip reddini istedi; **Rauf Bey (Orbay)**: "Genç hadisesi oldu diye biz Cumhuriyetin esası olan Anayasayı ihmal edemeyiz."
+- Karşı görüş: **Süreyya Bey (Balıkesir)** ve **Refik Bey (Konya, Koraltan)** iddiaların yersiz olduğunu savundu. **Hamdullah Suphi (Maarif Vekili)**, Feridun Fikri'nin "Bu kanun hangi memlekette vardır?" sorusuna "Hangi memleket bizim memleket gibidir?" diye karşılık verdi. Zabıtta sert müdahaleler var: **Tunalı Hilmi (Zonguldak)**: "Sen de uslu otur çocuğum!", **Talat Bey (Ardahan)**: "Fakat Dersim Mebusu olduğunuzu unutmayın."
+
+---
+
+## 3) Kapatılan gazeteler (kaynaklı tablo)
+
+| Gazete / dergi | Kapatılma | Gerekçe / not | Kaynak |
+|---|---|---|---|
+| **Tevhid-i Efkâr** (Velid Ebüzziya) | 6 Mart 1925 | Takrir-i Sükûn'a dayanan Bakanlar Kurulu kararı | okudum: TCF makalesi; Vatan makalesi; sıkıyönetim makalesi |
+| **Son Telgraf** (Fevzi Lütfi, Sadri Ethem) | 6 Mart 1925 | aynı | okudum (üç makale) |
+| **İstiklal** (İsmail Müştak Mayokan) | 6 Mart 1925 | aynı; gazete 2 Aralık 1924'te çıkmaya başlamıştı | okudum (TCF, Vatan); ek: Marmara tez künyesi (arama kaydı) |
+| **Sebilürreşad** (Eşref Edip) | 6 Mart 1925 | aynı | okudum (üç makale) |
+| **Aydınlık** | 6 Mart 1925 | aynı | okudum (TCF, Vatan) |
+| **Orak Çekiç** | 6 Mart 1925 | aynı | okudum (TCF, Vatan) |
+| **Presse du Soir** (Fransızca) | 1925 | yayınına son verildi | okudum (sıkıyönetim makalesi; Girgin 2009: 196 aktarımıyla) |
+| Adana, İstanbul, İzmir'de "birçok gazete ve dergi" | 6 Mart 1925 | toplu kapatma | okudum (TCF makalesi) — **tek tek liste yok** |
+| **Tanin** (Hüseyin Cahit Yalçın) | 14 Nisan 1925 (bazı kaynaklar 16 Nisan) | süresiz kapatma | okudum (sıkıyönetim makalesi; Tanin makalesi) |
+| **Vatan** (Ahmet Emin Yalman) | 11 Ağustos 1925 | Elazığ'daki ilk oturumda savcı talebiyle | okudum (Demirel) |
+| **Vakit** | 1925 içinde | Vatan'dan sonra kapatıldı | okudum (sıkıyönetim makalesi) — tarih net değil |
+
+**Önemli:** "Toplam kaç gazete kapatıldı" sorusunun **doğrulanmış tek bir cevabı yok**; okuduğum kaynaklar toplu ifadeler kullanıyor ("birçok gazete ve dergi"). Bu yüzden videoda sayı vermemenizi öneririm.
+
+---
+
+## 4) Yargılanan gazeteciler ve kararlar
+
+### Şark İstiklal Mahkemesi — "Gazeteciler Davası" (Elazığ)
+- **7 Haziran 1925:** Mahkeme oy birliğiyle, "hükümetin manevi nüfuzunu kırarak isyana kışkırtmak" suçundan tutuklama kararı verdi: **Eşref Edip** (Sebilürreşad), **Velid Ebüzziya** (Tevhid-i Efkâr), **Abdülkadir Kemali Öğütçü** (Toksöz), **Fevzi Lütfi Karaosmanoğlu** (Son Telgraf), **Sadri Ethem Ertem** (Son Telgraf). (okudum: Demirel, ATAM Sempozyumu 2015, s. 336)
+- **11 Ağustos 1925, Elazığ (Elazığ Erkek Öğretmen Okulu salonu):** Savcı **Avni Doğan**'ın talebiyle **Vatan gazetesi kapatıldı**; **Ahmet Emin Yalman**, **Ahmet Şükrü Esmer**, **Suphi Nuri İleri** (İleri), **İsmail Müştak Mayokan** (İstiklal), **Gündüz Nadir** (Adana, Sayha) tutuklandı. (okudum: aynı yer)
+- **16 Eylül 1925'te sonuçlandı.** Karar: **Velid Ebüzziya, Suphi Nuri, İsmail Müştak, Sadri Ethem ve Gündüz Nadir**'in isyanla ilgisine dair belge/kanıt bulunamadı, vicdani kanaat oluşmadı; **Ahmet Emin, Ahmet Şükrü, Eşref Edip ve Fevzi Lütfi**'nin yazılarının isyanın çıkmasında etkili olduğu görüldü **ama kasıt bulunmadığı için sorumlu sayılmadılar**; ileride yeni kanıt çıkarsa dava açılabileceği belirtildi. (okudum: Demirel, s. 337)
+- **Az bilinen ayrıntı:** Gazeteciler hapishanede değil, **konaklarda** tutuldu; şehirde gezdiler, akşamları mahkeme heyetiyle sohbet ettiler. (okudum: Demirel, s. 337-338). Yolculukları dönem basınına yansıdı: **"Mevkûf Gazeteciler Elaziz'e Giderken", Vakit, 18 Temmuz 1925** (Demirel'in dipnotu).
+
+### Ankara İstiklal Mahkemesi
+- **Hüseyin Cahit Yalçın (Tanin):** Nisan-Mayıs 1925'te yargılandı; mahkemede tarihe geçen cümleyi söyledi: **"Böyle bir mahkemede hâkim olmaktansa mahkûm olmayı tercih ederim."** Matbuat Kanunu'nun 17. maddesi uyarınca **sürgün** cezası aldı ve cezasını **Çorum'da** çekti. (okudum: Tanin makalesi — Nahit Yüksel, ATAM Dergisi XXXIII/95, 2017; okudum: Demirel, s. 384 dipnotları, *Siyasal Anılar* s. 285)
+- **Cevat Şakir Kabaağaçlı (Halikarnas Balıkçısı):** *Resimli Hafta*'daki 13 Nisan 1925 tarihli yazısı nedeniyle "memlekette isyan bulunduğu sırada askerî isyana teşvik edici yazı yazmak" suçundan **3 yıl kalebentlik** cezası alıp **Bodrum'a** sürüldü. (aktarım: Bodrum Deniz Müzesi sayfası — arama özetinden; okudum: Demirel, Ankara İM'nin Nisan 1925'te Cevat Şakir'i yargıladığı bilgisi)
+- **Zekeriya Sertel** ve **Ata Çelebi** de Nisan 1925'te Ankara İstiklal Mahkemesinde yargılandı (okudum: Demirel) — **kararları bu turda doğrulanamadı**.
+
+### Sonrası ne oldu
+- **Hüseyin Cahit Yalçın:** Çorum sürgününden sonra gazeteciliğe ara verdi, bir süre gümrük komisyonculuğu yaptı; 1926 İzmir Suikastı davasında yargılandı ve idamdan kurtuldu; **Tanin'i 1943-1947 arasında yeniden çıkardı**; 1957'de öldü. (okudum: Demirel; Tanin makalesi)
+- **Cevat Şakir:** Bodrum'da geçirdiği sürgün yıllarından sonra oraya yerleşti, "Halikarnas Balıkçısı" adıyla anıldı.
+- **Eşref Edip:** Sebilürreşad'ın kapatılmasından sonra uzun bir sessizlik dönemi yaşadı; hatıratını *İstiklâl Mahkemelerinde — Sebilürreşad'ın Romanı* adıyla yayımladı (haz. Fahrettin Gün, Beyan Yay. 2005; Demirel s. 80 dipnotu). Dergiyi 1948'de yeniden çıkardığı yaygın olarak söylenir — **bu turda birincil kaynakla doğrulayamadım**.
+- **Kapatılan gazetelerin sonu:** Tanin 1943-47'de üçüncü kez çıktı ve kapandı; Vatan ve Vakit 1925'te kapandı, sonraki yıllarda farklı dönemlerde yeniden yayımlandı; **Cumhuriyet (1924) hiç kapatılmadı ve bugün hâlâ yayında**; Hâkimiyet-i Milliye sonradan **Ulus** adını aldı.
+
+---
+
+## 5) Kanunun süresi ve sonu
+
+- Kanun **iki yıl** için çıkarıldı (madde 2).
+- **1927'de 979 sayılı Kanunla 4 Mart 1929'a kadar uzatıldı** — yani **bir kez** uzatıldı. (okudum: TBMM, *İstiklal Mahkemeleri*, C.1, s. 5: "Takrir-i Sükûn Kanunu ise 979 numaralı Kanun ile 4 Mart 1929 tarihine kadar yürürlükte kalmış ancak bu süre içerisinde kullanılmamıştır.")
+- **4 Mart 1929'da yürürlükten kaldırıldı.** (aynı kaynak + aktarım: Atatürk Ansiklopedisi özeti)
+- Kanunu uygulayan **İstiklal Mahkemeleri ise 7 Mart 1927'de kapandı**; yani kanun, son iki yılında fiilen "boş" kaldı. (okudum: TBMM, C.1)
+- Dönemin basın tablosu: 1925'te muhalif basın tasfiye edildi; 1925-1927 arası gazeteciler sürgün ve tutuklamalarla sindirildi; 1927'den sonra kapatılan gazetelerin bir kısmı yeniden çıktı, ama muhalefet kanalı büyük ölçüde kapalı kaldı.
+
+---
+
+## 6) Az bilinen önemli ayrıntılar
+
+**Açılış için en şaşırtıcı 3 doğrulanmış bilgi:**
+1. **Kanun 22 ret oyuyla geçti** — yani "oybirliğiyle susturuldu" anlatısı yanlış; Meclis'in yaklaşık altıda biri karşı oy verdi (144 katılım, 122 kabul, 22 ret). (okudum: Çetinoğlu)
+2. **Gazeteciler cezaevinde değil konaklarda tutuldu.** Elazığ'da yargılanan gazeteciler şehirde geziyor, akşamları mahkeme heyetiyle sohbet ediyordu; dava fiilen bir **uyarı** işlevi gördü. (okudum: Demirel, s. 337-338)
+3. **Hüseyin Cahit'e verilen ceza "ömür boyu sürgün"dü** ve cezasını Çorum'da çekti; yıllar sonra aynı isim Tanin'i 1943'te yeniden çıkarabildi. (okudum: Tanin makalesi; Demirel)
+
+**Diğer ayrıntılar:**
+- Kanunun adı "Takrir-i Sükûn" (sükûnetin sağlanması) olsa da metin "sükûnet" değil, **"men ve ilga"** (yasaklama ve kapatma) yetkisi veriyor.
+- Yetki zinciri önemli: yasak kararı **Bakanlar Kurulu + Cumhurbaşkanı tasdiki** ile alınıyor, yargılama **İstiklal Mahkemesi**ne gidiyor — yani olağan mahkeme devre dışı.
+- Şark İstiklal Mahkemesi yaklaşık iki yılda **5 binden fazla kişiyi** yargıladı. (okudum: Demirel, s. 336)
+- Dönemin **Amerikan diplomatları** (Mark L. Bristol, Jefferson Patterson, Sheldon L. Crosby) gazeteciler davasını raporlarına taşıdı; değerlendirmeleri eleştirel: hukuki yön kabul edilse de "**yeterli delil yok, bunlar siyasi davalar**" görüşündeler. (okudum: Ayşe Bedir, AKÜ Sosyal Bilimler Dergisi 24/2, 2022 — makalenin özeti ve kaynakçası)
+- İngiliz yıllık raporlarında 1925-1926 dönemi ayrı bir cilt olarak yayımlanmış (*İngiliz Yıllık Raporlarında Türkiye 1925-1926*, der. Ali Satan) — **bu cildi açamadım**, içeriğini aktarmıyorum.
+
+---
+
+## 7) Tartışma noktaları (iki taraflı)
+
+**Tartışma 1: Kanun zorunlu muydu, muhalefeti susturmak için mi kullanıldı?**
+- *Savunma tarafı:* İsyan sürüyordu, Diyarbakır hedefteydi; olağanüstü tedbir ihtiyacı vardı; gerekçe metni doğrudan "isyan ve irtica" tehdidine dayanıyor. (okudum: TBMM gerekçe metni; aktarım: TDV "Şeyh Said")
+- *Eleştirel taraf:* Kanunun kapsamı isyanla sınırlı değildi; "nizam-ı içtimai" ve "neşriyat" gibi geniş kavramlarla her muhalefet susturulabildi. Mete Tunçay ve İsmail Göldaş, kanunu rejimin tek-parti düzenini kurma aracı olarak okur; Göldaş'a göre kanun "Kürt muhalefeti, İttihatçı muhalefeti, İstanbul basını, TpCF ve İslami unsurlar" dahil her türlü muhalefeti ortadan kaldırma yetkisi tanıdı. (aktarım: Çetinoğlu → Tunçay 1981; Göldaş 1997, s. 423)
+
+**Tartışma 2: Gazetelerin kapatılması haklı mıydı?**
+- *Resmî/defansif çizgi:* Kapatmalar isyan bölgesindeki yayınların etkisiyle açıklanır; Şeyh Said'in sorgusunda "bazı gazete neşriyatının kendilerini isyana tahrik ettiğini" söylemesi gerekçe gösterilir. (okudum: Demirel, s. 336)
+- *Eleştirel çizgi:* Şeyh Said'in bu ifadesi mahkeme önünde verilmiş bir savunma; bağımsız kanıt değil. Amerikan diplomatları da delil yetersizliğine dikkat çekti. (okudum: Bedir özeti; Demirel)
+
+**Tartışma 3: Bugünkü basın özgürlüğü tartışmalarıyla bağı**
+- Takrir-i Sükûn, bugün Türkiye'de **"olağanüstü yetki / muhalefeti susturma"** tartışmalarında referans olarak anılır; "Takrir-i Sükûn zihniyeti" deyimi, basına yönelik idari yasaklar eleştirisinde kullanılır. Bu, akademik bir tespitten çok **kamusal bir benzetme** — videoda "tarihçiler şöyle diyor" diye sunulmamalı, "bugün bu dönem şu tartışmalarda anılıyor" denmeli.
+
+---
+
+## 8) Görsel listesi (lisansı doğrulanmış, ticari kullanıma uygun)
+
+| # | Dosya (Wikimedia Commons) | Ne gösteriyor | Tarih | Lisans |
+|---|---|---|---|---|
+| 1 | `File:1925 04 12 Servet-i Fünun 57. Cilt Sayı 1494.jpg` | 12 Nisan 1925 tarihli Servet-i Fünun kapağı (dönemin muharrir/edip/hâkim-mebus kadrosu) — **en yüksek çözünürlüklü dönem görseli (5280×7609)** | 12 Nisan 1925 | Kamu malı |
+| 2 | `File:Tevhîd-i Efkâr 1. sayı 1. sayfa.png` | Tevhid-i Efkâr'ın **1. sayı 1. sayfası** (kapatılan gazetenin künyesi/manşet örneği) | 15 Haziran 1921 | Kamu malı |
+| 3 | `File:1924 01 13 Tanin Borsa.jpg` | Tanin gazetesi sayfası (borsa haberi) — 1924, kapatmadan önce | 13 Ocak 1924 | Kamu malı |
+| 4 | `File:Sebilürreşad.jpg` | Sebilürreşad kapak | 1925 öncesi | Kamu malı |
+| 5 | `File:Hüseyin Cahit Bey Yalçın.jpg` | Hüseyin Cahit portre | 1930'lar (dönem değil, portre) | Kamu malı |
+| 6 | `File:Ahmet Emin Yalman.png` | Ahmet Emin Yalman portre | 1918 | Kamu malı |
+| 7 | `File:Velid Ebüzziya.jpg` | Velid Ebüzziya portre (yüksek çözünürlük 2500×1916) | tarih belirsiz | Commons'ta "No restrictions" |
+| 8 | `File:Ankara Istiklal Mahkemeleri Üyeleri.jpg` | Ankara İstiklal Mahkemesi üyeleri | 1925 | Kamu malı (düşük çözünürlük 294×180) |
+| 9 | `File:Şeyh Said Vakit.jpg` | Vakit gazetesinde Şeyh Said küpürü | tarih belirsiz (gazete küpürü) | Kamu malı |
+| 10 | `File:00741 01543 1925M1004 142699.pdf` | Hâkimiyet-i Milliye nüshası | 4 Ekim 1925 | Kamu malı |
+| 11 | `File:1925 05 16 Cumhuriyet Turk Milli Takimi.jpg` | Cumhuriyet gazetesi sayfası (Milli Takım haberi) — dönem gazetesi örneği | 16 Mayıs 1925 | Kamu malı |
+
+**Listeye almadıklarım:** Getty, Alamy, SALT, Instagram/Facebook, müzayede siteleri ve lisansı doğrulanmamış portreler (ör. `1923 11 17 Resimli Gazete` serisi, `Three members of the Independence Tribunal.jpg`) — lisanslarını bu turda teyit edemedim, o yüzden önermiyorum.
+
+---
+
+## 9) Doğrulanamayanlar (videoya girmemeli)
+
+1. **Kapatılan gazete/dergi toplam sayısı** — kaynaklarda tek bir doğrulanmış sayı yok.
+2. **Tanin'in kapatılma günü** — 14 Nisan 1925 (sıkıyönetim makalesi) ile 16 Nisan 1925 (Atatürk Ansiklopedisi/İnönü Vakfı özetleri) çelişiyor; ikisini de yazmak gerekir.
+3. **22 ret oyunu veren milletvekillerinin tam listesi** — isim isim liste bulunamadı; yalnızca öne çıkan muhalifler (Feridun Fikri, Zeki Kadirbeyoğlu, Kâzım Karabekir, Rauf Bey) belgeli.
+4. **Zekeriya Sertel ve Ata Çelebi'nin kararları** — yargılandıkları doğrulandı, sonuç doğrulanamadı.
+5. **Nazım Hikmet'in 1925'te bu davada yargılanıp yargılanmadığı** — sempozyum metni onu İstiklal Mahkemelerinde yargılananlar arasında anıyor, ancak 1925 gazeteciler davasıyla ilişkisi net değil.
+6. **Sebilürreşad'ın 1948'de yeniden çıkarıldığı** ve bugün yayında olduğu — bu turda birincil kaynakla doğrulanamadı.
+7. **Resmî Gazete'nin 578 sayılı kanuna ait özgün sayfası** — arşiv görüntüsü taranmış olduğu için metin okunamadı; künye yalnızca ikincil atıfla (5 Mart 1925) veriliyor.
+8. **"İlk / en büyük / tek" iddiaları** — bu raporda hiçbiri kullanılmadı.
+
+---
+
+## 10) Kontrol özeti
+
+- **Açıp okuduğum kaynak sayısı:** 8 (TBMM *İstiklal Mahkemeleri* C.1 PDF; Çetinoğlu PDF; Demirel/ATAM sempozyum bildirisi; Nahit Yüksel "Tanin (1922-1925)"; "Sıkıyönetim Dönemlerinde Türk Basını"; "Vatan gazetesi" makalesi; "Basın-İktidar İlişkileri/TCF" makalesi; Bedir/AKÜ makalesi) + Wikimedia Commons API sorguları.
+- **Yalnızca arama özetinden kullandığım (sayfayı açamadığım) kaynaklar:** TDV İslâm Ansiklopedisi "Şeyh Said" ve "İstiklâl Mahkemeleri", Atatürk Ansiklopedisi "Takrir-i Sükûn Kanunu" ve "Hüseyin Cahit Yalçın", Bodrum Deniz Müzesi Cevat Şakir sayfası.
+- **Kontrol edilen bilgi sayısı:** 34 · **"Doğrulanamadı"ya taşınan:** 8 · **Tek kaynaklı kalan:** 4 (Presse du Soir; 5 Mart 1925 RG künyesi; Hüseyin Cahit'in 7 Mayıs 1925 tarihli cezası; Cevat Şakir'in 3 yıl kalebentlik cezası).
+- **Açılmayan bağlantılar:** islamansiklopedisi.org.tr (403), ataturkansiklopedisi.gov.tr (JavaScript), resmigazete.gov.tr 1925 arşivi (taranmış görüntü).
+
+---
+
+## 11) Kaynakça
+
+**Birincil / kurumsal**
+- TBMM Kütüphane ve Arşiv Hizmetleri Başkanlığı, *İstiklal Mahkemeleri*, C. 1, Ankara 2015. https://cdn.tbmm.gov.tr/TbmmWeb/Yayinlar/Dosya/48c13cef-de28-4a24-ae5a-01866e7c77c7.pdf (okudum)
+- 578 sayılı Takrir-i Sükûn Kanunu gerekçesi (1/638 layiha) — aynı yayın içinde (okudum)
+- 117 sayılı Meclis Kararı (4.3.1925) ve 136 sayılı Meclis Kararı (20.4.1925) — aynı yayın (okudum)
+
+**Akademik**
+- Yurdal Demirel, "Şark İstiklâl Mahkemesinde Görülen Bir Dava: 'Gazeteciler Davası'", *İstiklâl Mahkemeleri Sempozyumu (10-11 Aralık 2015)*, ATAM Yay., Ankara, s. 299-343. https://atam.gov.tr/wp-content/uploads/2023/06/ISTIKLAL-MAHKEMELERI-SEMPOZYUMU1.pdf (okudum)
+- Nahit Yüksel, "Tanin (1922-1925)", *Atatürk Araştırma Merkezi Dergisi*, XXXIII/95, 2017. https://dergipark.org.tr/tr/download/article-file/674961 (okudum)
+- Ayşe Bedir, "Amerikan Diplomatlarının Raporlarına Göre İstanbul ve Şark İstiklâl Mahkemesinde Gazeteciler Davası", *AKÜ Sosyal Bilimler Dergisi* 24/2, 2022. https://dergipark.org.tr/en/pub/akusosbil/article/910117 (okudum — özet ve kaynakça)
+- "Sıkıyönetim Dönemlerinde Türk Basını". https://dergipark.org.tr/tr/download/article-file/637361 (okudum)
+- "Türkiye'de İç Politikanın Vatan Gazetesine Yansımaları". https://dergipark.org.tr/tr/download/article-file/5510582 (okudum)
+- "Çok Partili Hayata Geçiş Deneyiminde Basın ve Terakkiperver Cumhuriyet Fırkası". https://dergipark.org.tr/tr/download/article-file/2146140 (okudum)
+- Sait Çetinoğlu, "Takrir-i Sükûn Kanunu". https://psi203.cankaya.edu.tr/uploads/files/Cetinoglu%2C%20Takrir-i%20Sukun%20Kanunu.pdf (okudum; içindeki tutanak alıntıları İsmail Göldaş, *Takrir-i Sükûn Görüşmeleri*, Belge Yay. 1997, s. 423, 447-452'den aktarım)
+
+**Ansiklopedi (yalnız özet)**
+- TDV İslâm Ansiklopedisi, "Şeyh Said" ve "İstiklâl Mahkemeleri" maddeleri (403 — açılmadı, özet kullanıldı)
+- Atatürk Ansiklopedisi, "Takrir-i Sükûn Kanunu" ve "Hüseyin Cahit Yalçın (1875-1957)" (JavaScript — açılmadı, özet kullanıldı)
+
+**Görseller**
+- Wikimedia Commons API sorguları; lisans/tarih bilgileri dosya bazında doğrulandı (yukarıdaki tablo).
+
+---
+
+**Base44 Superagent — derin araştırma raporu sonu**
+
+Kısa not: Video için en sağlam omurga şu üçlü: **(a)** 144 kişi oy kullandı, 22'si hayır dedi; **(b)** 6 Mart 1925'te altı gazete aynı gün kapatıldı; **(c)** gazeteciler yargılandı ama mahkûm olmadı — asıl etki cezada değil, sürgün ve yayın yasağındaydı. "Cezalar verildi, gazeteciler hapse atıldı" demek yanıltıcı olur; "sindirildiler" demek kanıta uygun.

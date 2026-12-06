@@ -1,3 +1,4 @@
+- 07.12.2026 01:43 (Hesap 3): #149 Takrir-i Sükûn: 5 rapor kaydedildi (arastirma/149_raporlar), doğrulandı (Demirel ATAM, Yüksel Tanin, TDV okundu), not arastirma/149_takrir_sukun.md, puanlar RAPOR_PUANLARI.md. Senaryo TEK1 "senaryoya geç" bekliyor.
 - 07.12.2026 01:17 (Hesap 3): TEK1 kuralı: AÇIK İTİRAZ (ağır yanlış/önemli kural çelişkisinde uygulamadan önce söyle, karar TEK1in). CLAUDE.md 2 + HAFIZA.md.
 - 07.12.2026 01:13 (Hesap 3): TEK1: muhalif gazeteler (Takrir-i Sükûn 1925, fikir #134) 14 Ocak ÖNCESİ yapılabilir ("sorun yok"). Araştırma promptu TEK1e verildi (148 şablonu); raporlar bekleniyor.
 - 06.12.2026 23:58 (Hesap 3): hafiza_hesap2_kanal.md HAFIZA.md ile karşılaştırıldı: 13 yeni madde eklendi, 1 çelişen madde alınmadı (TEK1'e raporlandı).
