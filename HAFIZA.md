@@ -151,3 +151,18 @@
 
 - [06.12.2026, TEK1, kesin] Araştırma promptu şablonu: okuma satırlarına ek olarak "EK İSTEKLER" (Türkçe, açılış için en şaşırtıcı 3 bilgi + somut an, sonuç, bugünle bağ, kişi portreleri + görsel tarihi, ilk/en uyarısı) ve "GÖNDERMEDEN ÖNCE KENDİ KONTROLÜN" bölümleri her promptta. Örnek arastirma/148_prompt.txt; CLAUDE.md bölüm 2.
 - [TEK1 06.12.2026] "Hafta tatili" (cuma→pazar) konusu yapılmaz, önerilmez.
+
+## Hesap 2 hafızasından eklenenler (06.12.2026 23:58, Hesap 3; kaynak: hafiza_hesap2_kanal.md, sadece depoda olmayanlar)
+- Hesaplar: 06.12.2026'dan beri Hesap 1 kapalı; yerine Hesap 3 (Claude Code bulut oturumu). Hesap 2 sohbette. TEK1 kısa onay verir.
+- "Git bak" denince sosyal medya verisi her seferinde YENİDEN çekilir (eski veriyle cevap verilmez).
+- TEK1'e gönderilen dosyalar depodaki gerçek adıyla gider (057_renk.mp4; v.mp4 gibi kısa ad değil).
+- Araştırma ekibine Genspark ve Gemini de dahil; ağır araştırmayı onlar yapar, Claude karşılaştırır ve sadece senaryoya girecek bilgiyi kaynağından doğrular.
+- Araç gerekirse tek dosyalık HTML tercih edilir: koyu tema, mobil öncelikli, hepsi bir arada.
+- Kasım 2026'dan beri her yayın saatinde iki video birlikte çıkıyor: biri tarih, biri futbol.
+- YouTube artık öncelik değil (Kasım 2026); odak Facebook ve Instagram. Yine de 4 platforma (TikTok, FB, IG, YouTube) yükleniyor. TEK1 videoları Zernio'daki başka platformlara da yükleyip kitleyi büyütmek istiyor.
+- Altyazı dosyası (srt) gerekmez; yazı videoya gömülü kalır.
+- FB para kazanma: 1 milyon görüntüleme 18.11.2026'da geçildi (depoda 01.12 ekran görüntüsüyle kayıtlı); Meta incelemesi 14.01.2027'ye kadar.
+- 19.11.2026: Instagram'da "otomatik davranış" uyarısı ve kısa işlem engeli geldi (27.11 kısıtlamasından önce). TEK1, Zernio'nun FB/IG hesaplarını kilitletmesinden çekiniyor.
+- Konu fikri kaynakları: Ekşi Sözlük gibi sözlük/forum ve tartışmalı başlıklar, yabancı siteler dahil. TEK1 site bağlantısı verirse ağ iznine kendisi ekliyor.
+- "MİT AVI" formatı (TEK1'in): herkesin duyduğu bir iddianın belgesini aramak; belge yoksa video "aslında böyle bir yasak yokmuş" olur.
+- Kanal kuralları depodaki md dosyalarına anında yazılır; TEK1 bunların haftalık olarak iki hesabın hafızasına da aktarılmasını istiyor (hesaplar birbirinin hafızasını göremez). Hesap 3'ün ayrı hafızası yok, depoyu okur.
