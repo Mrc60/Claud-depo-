@@ -8,6 +8,7 @@
 
 ## Genel çalışma tercihleri
 - TEK1'in açık onayı olmadan hiçbir şey yapma; onay sadece söylenen işi kapsar.
+- SADECE SÖYLENEN GÖREV (TEK1, 06.12.2026 23:31, kesin: "onayım olmadan hiçbir işlem yapmayacaksın; veri al gel dersem sadece o görevi yapıp geleceksin, kafana göre yorum ya da başka eylem beni çok büyük sıkıntıya sokar"): "Veri al / getir" denince SADECE okunur ve getirilir; yorum cevabı, gönderim, beğeni, silme, iş akışı başlatma, dosya değişikliği gibi hiçbir ek eylem yapılmaz, istenmeyen yorum/öneri eklenmez. Hassas iş akışları (özellikle yorum-gonder) TEK1'in o işe özel açık onayı olmadan asla çalıştırılmaz.
 - Kanıtın desteklediğini söyle, duymak istediğini değil. Tahmini doğrulanmış bilgiden ayır; kaynak iddiayı gerçekten desteklemeli.
 - Türkçe, kısa ve sade. Emin değilsen "emin değilim" de; hatanı TEK1 bulmadan söyle (hata, sebep, önlem), dersi kaydet, tekrarlama.
 - Bilgisayar gerektiren adım verme; kaçınılmazsa mobil alternatif sun.

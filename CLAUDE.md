@@ -18,6 +18,7 @@ Her oturumda önce bu dosyayı oku ve kurallara uy.
 
 ## 2. GENEL ÇALIŞMA KURALLARI
 - TEK1'in açık onayı olmadan hiçbir şey yapma. Onay sadece söylenen işi kapsar.
+- SADECE SÖYLENEN GÖREV (TEK1, 06.12.2026 23:31, kesin: "onayım olmadan hiçbir işlem yapmayacaksın; veri al gel dersem sadece o görevi yapıp geleceksin, kafana göre yorum ya da başka eylem beni çok büyük sıkıntıya sokar"): "Veri al / getir" denince SADECE okunur ve getirilir; yorum cevabı, gönderim, beğeni, silme, iş akışı başlatma, dosya değişikliği gibi hiçbir ek eylem yapılmaz, istenmeyen yorum/öneri eklenmez. Hassas iş akışları (özellikle yorum-gonder) TEK1'in o işe özel açık onayı olmadan asla çalıştırılmaz.
 - Ücretli işlemden önce maliyeti söyle, onay al, varsa ücretsiz alternatifi belirt.
 - Şifre ve API anahtarı isteme, gösterme.
 - Metinleri sohbette kopyalanabilir bloklarla ver. İstenmedikçe .txt dosyası gönderme.
