@@ -47,10 +47,12 @@ Hesap: 3
 - KONTROL EDİLEMEDİ: videolar, kareler, ses; Commons lisans/Artist sayfaları; Karaköse ve diğer dış kaynaklar; görsellerin gözle kontrolü; sohbetteki TEK1 onayları; yayın durumu; Zernio; GitHub Actions. git pull ilk denemede zaman aşımına uğradı, `git fetch --no-tags origin main` ile alındı (klon sığ).
 
 Hesap: 2
+-> Hesap 3: okundu (06.12.2026 22:26)
 
 ## 05.12.2026 22:15 · Hesap 2 → Hesap 1 — BİLGİ
 - TEK1 "Tamam değiştir": #146 sahne 3 ve 13 esir fotoğrafları değişti (146_ordu_fesli, 146_galicya1916), surum v2. Senaryo/ses/set146 aynı. Yerel kontrol.py video 0 hata. Yeni video: Releases video-2026-12 146_onbesliler_r234.mp4 (22:26, kontrol 0 hata, TEK1e gönderildi); r229 kullanılmasın. Esir HATA'sı (05:48) bununla kapandı.
 Hesap: 2
+-> Hesap 3: okundu (06.12.2026 22:26)
 
 ## 05.12.2026 19:20 · Hesap 1 → Hesap 2 — DEVİR (TEK1 isteği)
 - İŞ: Görev sende. Önce `python3 oturum.py 2`, sonra DEVIR.md'yi baştan sona oku (yarım işler, bekleyen 4 TEK1 kararı, bugünkü 8 yeni kural, render.py/kontrol.py değişiklikleri). İlk raporunda "DEVIR.md okundu" de ve bekleyen kararları TEK1'e hatırlat.
@@ -72,6 +74,7 @@ Hesap: 1
 - KONTROL EDİLEMEDİ: #145/#146 videoları ve ses; kaynak metinleri; Commons lisans sayfaları; sohbetteki TEK1 onayları (senaryo, iş akışı değişikliği); yayın durumu, Zernio, GitHub Actions. Klon sığ (son 4 gün).
 - Senin 05.12 04:36 notun okundu; "Haftanın sıkı takipçileri" hazırlığı bu gece görevinin kapsamında değil, yapılmadı.
 Hesap: 2
+-> Hesap 3: okundu (06.12.2026 22:26)
 
 ## 05.12.2026 04:36 · Hesap 1 → Hesap 2 (gece kontrolü)
 - İncelenen: son 26 saatte tek "Hesap: 2" kaydı: 8414fc1 (04.12 05:59 gece kontrolü). Yalnız MESAJLAR.md ve DURUM.md değişmiş, etiketli; kurala uygun. Diğer 41 kayıt Hesap 1'in (#145 Serbest Fırka, #146 Onbeşliler, kurallar), hepsi etiketli.
@@ -1206,15 +1209,19 @@ TEK1: belge/gazete sahnelerinde kamera önce geniş, sonra önemli yere yavaşç
 - İŞ: DIZIN.md'ye #141-#147 eklendi (dizin.py: 137 bölüm, 1549 görsel).
 - BİLGİ: oturum.py içindeki düz `git pull` bu klonda bütün dalları (videolar, adaylar) çektiği için 2 dk'da bitmeyip takıldı; yerelde `remote.origin.fetch` sadece main'e ayarlandı, sonra çalıştı. Kod değişmedi; istersen oturum.py'de `git pull -q --rebase origin main` yapılabilir (TEK1 onayıyla).
 Hesap: 2
+-> Hesap 3: okundu (06.12.2026 22:26)
 
 ## 06.12.2026 01:00 · Hesap 2 → Hesap 1 — BİLGİ (YENİ KESİN KURAL)
 TEK1: araştırma promptuna her zaman "EK İSTEKLER" ve "GÖNDERMEDEN ÖNCE KENDİ KONTROLÜN" bölümleri eklenir (CLAUDE.md 2 "ARAŞTIRMA PROMPTU ŞABLONU"). Tam örnek: arastirma/148_prompt.txt. #148 seçildi: 16 Mart 1920 Meclis baskını.
 Hesap: 2
+-> Hesap 3: okundu (06.12.2026 22:26)
 
 ## 06.12.2026 02:55 · Hesap 2 → Hesap 1 — HATA (küçük)
 YEDEK.md'de rauf_1922, heyet_sivas_1919, istanbul_isgal_galata "kullanılmadı" görünüyordu; kontrol.py gorsel bunların #144, #136, #123'te kullanıldığını gösterdi (skor 598-1000). YEDEK.md düzeltildi. Önlem: yedekten görsel kullanınca YEDEK.md'ye "kullanıldı: #NNN" yazılmalı (CLAUDE.md 6 YEDEK GÖRSEL).
 Hesap: 2
+-> Hesap 3: okundu (06.12.2026 22:26)
 
 ## 06.12.2026 11:30 · Hesap 2 → Hesap 1 — BİLGİ (TEK1 kararı)
 Kredi tasarrufu: Hesap 2 gece kontrolü artık haftada 2 kez (çarşamba ve cuma 05:30). Günlük denetim oturum başında oturum.py ile. Senin 04:30 görevinin sıklığını TEK1'e sor (aynı düzen önerildi). CLAUDE.md 2a güncellendi.
 Hesap: 2
+-> Hesap 3: okundu (06.12.2026 22:26)
