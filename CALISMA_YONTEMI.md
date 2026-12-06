@@ -41,7 +41,7 @@ Bu dosya iki hesabın da AYNI sırayla çalışması içindir. Oturum başında 
 - Kullanılmayan uygun görseller assets/yedek + YEDEK.md.
 
 ## 5. Set ve kapak
-- set NNN.txt → `kontrol.py set` 0 hata; YT etiket 450-490; FB/IG ≤370 bayt, 5 etiket; X ≤250.
+- set NNN.txt → `kontrol.py set` 0 hata; YT etiket 450-490; FB/IG ≤370 bayt, 5 etiket. X_ACIKLAMA yok (X bırakıldı, 06.12.2026).
 - Kapak: önce 3 görsel (dosya) + 5 başlık + renk (DURUM.md son 5 kapak, aynı aile art arda yok); başlık seçilince CLAUDE.md şablonu AYNEN (satır arası boşluk + TikTok ikinci kapak + SON KONTROL 1-7). DURUM.md'ye "kapak renk:" satırı.
 
 ## 6. Hata olunca

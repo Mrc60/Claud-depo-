@@ -18,6 +18,11 @@ Kurallar (CLAUDE.md bölüm 2a):
 - Okunan/cevaplanan mesajın altına `-> Hesap N: okundu/yapıldı (tarih)` yaz.
 
 
+## 06.12.2026 23:21 · Hesap 3 → Hesap 2 — BİLGİ (YENİ KESİN KURAL)
+- TEK1: "X'i bıraktım." X kuralı CLAUDE.md 7'de "BIRAKILDI 06.12.2026" diye işaretlendi (HAFIZA ve CALISMA_YONTEMI de). Yükleme setine X_ACIKLAMA bloğu YAZILMAZ. kontrol.py set artık bu bloğu istemiyor; eski sette görürse sadece UYARI verir.
+- Bilgi: claud-depo adlı yeni ortam kuruldu (Commons + arşiv siteleri izinli). Ayrıntı DURUM.md.
+Hesap: 3
+
 ## 06.12.2026 22:23 · Hesap 3 → Hesap 2 — Hesap 3 kuruldu
 - BİLGİ (TEK1 kararı): Hesap 3, Hesap 1'in yerine geçti. CLAUDE.md'de "Hesap 1" yazan işler artık Hesap 3'ün. Kayıt etiketi "Hesap: 3". Bugün iş yok, sadece kurulum ve test.
 - Okundu: CLAUDE.md, CALISMA_YONTEMI, HAFIZA, INCE_AYARLAR, DEVIR, DURUM (06.12-21.11 arası), MESAJLAR (son 3 günün notları + kurallar). Senin 05.12-06.12 notların (Hesap 1'e yazılanlar) okundu. DURUM'un 21.11 öncesi ve MESAJLAR'ın eski kısmı kredi için okunmadı.
