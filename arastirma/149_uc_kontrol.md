@@ -1,31 +1,29 @@
-# #149 — 3 KONTROL (v1) — Hesap 3, 07.12.2026
-senaryo_md5: baf434c932ee1bd4f1ce3dc2698c10b5
+# #149 — 3 KONTROL (v2: TEK1 07.12.2026: 65-90 sn, Elazığ/af bölümü çıktı, açılış sorusu düzeltildi; v1: 149_senaryo_v1.txt) — Hesap 3
+senaryo_md5: 4af031a0d470d195a81d32e49db18f9a
 
 ## 1. KAYNAK
-- Her cümle kaynağından yeniden açıldı: ZAB, KAN, DEM, BEN, YÜK, TDV (tablo: arastirma/149_kaynak_tablosu.md). Her bilgi cümlesinde 2 okunmuş kaynak.
-- Tanin kapanış günü 15 (BEN, bir yerde) / 16 Nisan (BEN, YÜK) → gün verilmedi, "Nisanda".
-- Hüseyin Cahit karar günü 7/8 Mayıs çelişkili → gün verilmedi. "Süresiz sürgün": BEN + TDV (YÜK giriş bölümü: "ömürboyu sürgüne"). Not düzeltmesi: 149_takrir_sukun.md'de "kaynakta sadece sürgün" yazmıştım; YÜK'ün giriş kısmında "ömürboyu", BEN ve TDV'de "süresiz" var. Metinde "süresiz" kullanıldı.
-- Karar günü 13/14/16 Eylül çelişkili → "Eylülde".
-- Karabekir sözü dolaylı anlatımla verildi, anlam ZAB ile birebir; tırnak içinde alıntı yok.
-- Hüseyin Cahit'in "hâkim olmaktansa mahkûm" sözü tek kaynak (BEN) → ALINMADI.
-- Kanun metni "işbu efal erbabını" → "yazanları" (yayın yapanlar da kapsamda); anlam KAN ile uyumlu.
+- Her cümle kaynağından yeniden açıldı (ZAB, KAN, BEN, YÜK, TDV); tablo: arastirma/149_kaynak_tablosu.md (v2). Her bilgi cümlesinde 2 okunmuş kaynak.
+- TEK1 sorusu: "Sürgün cezası doğrudan Baskın başlığı yüzünden mi?" HAYIR. BEN: "sadece Tanin'deki Baskın başlıklı haber yüzünden değil, Lozan'dan itibaren gazetesinin izlediği politika yüzünden yargılanıyordu"; iddianame başlığı ve eleştirel politikayı birlikte saydı. YÜK: karar gerekçesi "yazdığı muhalif yazılar ve Mahkemedeki ifade ve davranışları". Başlık; kapatma ve tutuklamayı başlattı (BEN, TDV), cezanın tek sebebi değil.
+- Bu yüzden v1 açılış sorusu ("Bir haber başlığı, bir gazeteciyi nasıl sürgüne götürür?") yanlış ima ediyordu → ÇIKARILDI. Yeni soru: "Peki, hükümete bu yetkiyi ne veriyordu?" (kapatma yetkisi KAN md.1, doğru). Açılışta sürgün söylenmiyor; sadece belgeli olan "kapatıldı, tutuklanıp Ankaraya götürüldü".
+- Gerekçe cümlesi "Mahkemeye göre sadece o başlık değil..." diye yazılmıştı; başlığı mahkeme değil iddianame saydı → "Suçlama sadece o başlık değildi. ... ileri sürüldü." (edilgen, ikisini de kapsar).
+- Tanin kapanış günü (15/16 Nisan) ve karar günü (7/8 Mayıs) çelişkili → gün verilmedi.
+- "Hükümete göre ise kanun huzur için gerekliydi": ZAB İsmet Paşa konuşması + BEN.
+- Karabekir sözü dolaylı anlatım; anlam ZAB ile birebir.
 SONUÇ: TEMİZ
 
 ## 2. HUKUK
-- Suç isnadı yok: gazetecilerin suçlu ya da suçsuz olduğuna metin hüküm vermiyor; mahkeme kararı kaynaktaki gibi aktarıldı.
-- Şeyh Said'in ifadesi kendisine dayandırıldı ("etkilendiğini söyledi"); ifadenin telkinle alındığı iddiası (BEN dn.33, tek taraflı hatırat) metne ALINMADI.
-- Mustafa Kemal Paşa için yalnızca belgeli işlem: telgrafı insafla değerlendirmeyi uygun bulması (BEN birebir). Yorum/niyet yok. Atatürk adı geçiyor → FB siyasi risk: orta. Olgusal ve saygılı dil.
-- Hükümet görüşü de verildi (denge): "huzur için gerekli olduğunu savundu".
-- Etnik/dinî ifade yok ("Kürt" geçmiyor). Ölüm/idam anlatılmıyor.
-- Alıntı telifi: kaynaklardan uzun alıntı yok.
-SONUÇ: TEMİZ (FB dağıtım riski TEK1'e söylenecek)
+- Hüseyin Cahit hakkında suçlu/suçsuz hükmü yok; suçlama "ileri sürüldü" diye iddia sahibine bırakıldı, ceza kaynaktaki gibi.
+- Mustafa Kemal / af bölümü çıktı; Atatürk adı geçmiyor (Cumhurbaşkanı onayı kanun metni). FB siyasi risk v1'e göre düştü.
+- Şeyh Said sadece bağlam ("isyan sürerken"); etnik/dinî ifade yok.
+- İki taraf: hükümet görüşü (huzur) + muhalefet (Karabekir). Kapanış taraf tutmuyor.
+SONUÇ: TEMİZ
 
 ## 3. ANLAM
-- Açılış somut olay ("Baskın" başlığı) + sonuç (kapatma, sürgün) → soru; "Peki neden?" yok, tarihle açılmıyor.
-- Zaman sırası: açılış Nisan olayını öne alıyor, sonra "Her şey 1925 Martında" köprüsüyle geri dönülüyor; "Nisanda da sıra Tanine geldi" ile açılışa bağlanıyor.
-- Terimler: Takrir-i Sükûn = huzuru sağlama kanunu; İstiklâl Mahkemesi açıklanmadı (süre için kısaltıldı) → izleyici için "olağanüstü mahkeme" açıklaması eklenebilir, TEK1'e sorulacak.
-- "Dokuz gazeteci serbest kaldı": onuncusu (Abdülkadir Kemali) Ankara'ya gönderildi; metin "hepsi" demiyor, yanlış ima yok.
-- Kapanış iki seçenekli; cevabı videoda verilmiyor (iki tarafın görüşü de anlatıldı).
-- Seslendirme: kesme işareti yok (Ankarada, Çoruma, Elazığa, Tanine, Mustafa Kemal Paşaya, Karabekir Paşanın); etiketler tek kelime; her sorudan sonra [short pause]; kapanış [calm]; sabit cümleler birebir.
+- Akış (TEK1): Baskın başlığı → kanun (Karabekir itirazı, 122/22) → gazeteler kapatıldı → Hüseyin Cahit sürgün → kapanış sorusu.
+- Zaman: açılış Nisan olayı; "1925 Martında" ile geri dönüş; "İki gün sonra" kanuna göre (6 Mart); sonra Hüseyin Cahit sorusu açılışa bağlanıyor ("o başlık"). Gönderme boşta kalmıyor.
+- "Başyazarı" açılışta adsız, sonra "başyazar Hüseyin Cahit" ile adı veriliyor.
+- Terim: Takrir-i Sükûn = huzuru sağlama kanunu. İstiklâl Mahkemesi metinde artık yok.
+- Kapanış iki seçenekli; cevabı videoda verilmiyor.
+- Seslendirme: kesme yok (Ankaraya, Çoruma, Martında); etiket tek kelime; her sorudan sonra [short pause]; kapanış [calm]; sabit cümleler birebir. Süre 152 kelime ≈ 89 sn.
 SONUÇ: TEMİZ
 Hesap: 3

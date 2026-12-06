@@ -1,3 +1,4 @@
+- 07.12.2026 01:55 (Hesap 3): #149 senaryo v2 (TEK1 düzeltmesi): Elazığ/af çıktı, 152 kelime ~89 sn; açılış sorusu değişti (ceza sadece Baskın başlığından değil: BEN, YÜK). Tablo + 3 kontrol yenilendi, kontrol.py metin/kaynak 0 hata. Ders CLAUDE.md+HAFIZA. TEK1 onayı bekleniyor.
 - 07.12.2026 01:40 (Hesap 3): #149 senaryo v1 yazıldı (arastirma/149_senaryo.txt, 260 kelime ~153 sn), kaynak tablosu + 3 kontrol temiz; TEK1 onayı bekleniyor. Görsel: yeni gerçek aday ~14, gereken ~30 sahne (eksik).
 - 07.12.2026 01:32 (Hesap 3): TEK1 onayıyla ortama www5/cdn.tbmm.gov.tr eklendi. #149 TBMM zabtı 4.3.1341 okundu: 122/22, Karabekir sözü, 22 ret ismi doğrulandı (arastirma/149_takrir_sukun.md).
 - 07.12.2026 01:28 (Hesap 3): #149 Takrir-i Sükûn: 5 rapor kaydedildi (arastirma/149_raporlar), doğrulandı (Demirel ATAM, Yüksel Tanin, TDV okundu), not arastirma/149_takrir_sukun.md, puanlar RAPOR_PUANLARI.md. Senaryo TEK1 "senaryoya geç" bekliyor.
