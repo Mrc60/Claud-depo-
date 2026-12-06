@@ -1,5 +1,5 @@
-# #148 — 3 KONTROL (v2: TEK1 metni, Claude düzeltmesi; v1: 148_senaryo_v1_claude.txt) — Hesap 2, 06.12.2026
-senaryo_md5: f2ee107663c82c17a1fc7438eaacfbf5
+# #148 — 3 KONTROL (v3: TEK1 önerisiyle güçlü giriş; v2: 148_senaryo_v2.txt) — Hesap 2, 06.12.2026
+senaryo_md5: 51fa0236e3c455979a41caa7c82eb824
 
 ## 1. KAYNAK
 - Her cümle kaynağından yeniden açıldı (ZAB, SAY, SUR, ERD, MUT, SAN, OZD, SON, BAL, GUR); tablo: arastirma/148_kaynak_tablosu.md.
@@ -30,3 +30,9 @@ SONUÇ: TEMİZ
 - v2 seslendirme düzeltmeleri: kesme işaretleri kaldırıldı (Ankarada, 1920de, İstanbuldaki, Şehzadebaşında, Rauf Beyi, Maltaya, Nisanda, Sivastaki, Maltadan); [dramatic] etiketi izinli değil → [serious]; soru sonrası eksik [short pause] eklendi (Meclis ne yaptı?, Sizce hangisi?); sabit kapanış birebir geri alındı ("Yorumlarda düşüncelerinizi paylaşın ... unutmayın" → kanal cümlesi), kapanış [calm] ile başlıyor. Açılış "Peki ya size ... söylesem?" #146 kalıbı (TEK1 seçimi, uyarı).
 SONUÇ: TEMİZ
 Hesap: 2
+
+## v3 (06.12.2026 11:45, TEK1: girişte Mustafa Kemal uyarısı + iki ay sonra baskın)
+- KAYNAK: yeni cümleler tabloda (ERD, SAY, ZAB, MUT); "karşı çıkmıştı" SON + ERD + MUT; "iki ay" 12 Ocak → 16 Mart.
+- HUKUK: fail isnadı yalnızca belgeli baskında (İngilizler); yeni suç isnadı yok.
+- ANLAM: açılış bilineni değil en çarpıcı karşıtlığı veriyor; tekrar eden 70-86. sn paragrafı çıkarıldı, yerine neden sorusu + Sivas kararı + Ankara; kapanış sorusu aynı.
+SONUÇ: TEMİZ
