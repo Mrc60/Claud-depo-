@@ -23,7 +23,7 @@
 - Karar tarihi: 13 Eylül (ChatGPT, Genspark) / 16 Eylül (Base44, DEM'de yargılamanın bittiği gün) / 9 Eylül (Gemini, tek kaynak). DEM'de 13 Eylül telgraf tarihi. Güvenli: "Eylül 1925'te".
 - Tanin: 16 Nisan (YÜK, Manus, Genspark) / 15 Nisan (Gemini, ChatGPT kısmen) / 14 Nisan (Base44). Senaryo: 16 Nisan.
 - Hüseyin Cahit kararı: 8 Mayıs (YÜK, ChatGPT, Genspark) / 7 Mayıs (Base44, blog). Senaryo: 8 Mayıs.
-- "Ömür boyu / müebbet" sürgün (Manus, ChatGPT, Gemini): YÜK sadece "sürgün cezası" diyor. Senaryoda "Çorum'a sürgün" de, süre verme.
+- "Ömür boyu / müebbet" sürgün (Manus, ChatGPT, Gemini): DÜZELTME 07.12: YÜK giriş bölümünde "ömürboyu sürgüne", BEN ve TDV "süresiz sürgün" diyor. Önceki notum ("YÜK sadece sürgün diyor") eksikti. Senaryoda "süresiz sürgün".
 - Vatan: 11 Ağustos (DEM karar günü) / 12 Ağustos (gazete haberi). Senaryo: 11 Ağustos.
 
 ## TBMM tutanağından doğrulananlar (ZAB, 07.12.2026)
