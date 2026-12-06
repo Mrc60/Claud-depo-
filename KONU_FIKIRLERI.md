@@ -151,7 +151,7 @@ Hiçbir fikrin bilgisi doğrulanmadı; görsel taraması yapılmadı. Sıra TEK1
 | 131 | Serbest Cumhuriyet Fırkası 1930 | 14 OCAK SONRASI (GPT listesi 01.12) |
 | 132 | İstiklâl Mahkemelerinde temyiz hakkı | 14 OCAK SONRASI (GPT listesi 01.12) |
 | 133 | 1926 İzmir suikastı davası ve tasfiye | 14 OCAK SONRASI (GPT listesi 01.12) |
-| 134 | Muhalif gazeteler kapatıldı / sansür | 14 OCAK SONRASI (GPT listesi 01.12) |
+| 134 | Muhalif gazeteler kapatıldı / sansür | 14 OCAK ÖNCESİ OLABİLİR (TEK1 07.12.2026: "14 ocak öncesi olsun sorun yok"); araştırma promptu verildi (Takrir-i Sükûn 1925) |
 | 135 | Mezarı açılan Osmanlı şehzadeleri | 14 OCAK SONRASI (GPT listesi 01.12) |
 | 136 | Osmanlı'da ölüm kararı nasıl verilirdi | 14 OCAK SONRASI (GPT listesi 01.12) |
 | 137 | Dersim 1937-38 | YÜKSEK RİSK; karar TEK1'in (GPT listesi 01.12) |

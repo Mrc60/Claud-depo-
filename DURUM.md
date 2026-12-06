@@ -1,3 +1,4 @@
+- 07.12.2026 01:13 (Hesap 3): TEK1: muhalif gazeteler (Takrir-i Sükûn 1925, fikir #134) 14 Ocak ÖNCESİ yapılabilir ("sorun yok"). Araştırma promptu TEK1e verildi (148 şablonu); raporlar bekleniyor.
 - 06.12.2026 23:58 (Hesap 3): hafiza_hesap2_kanal.md HAFIZA.md ile karşılaştırıldı: 13 yeni madde eklendi, 1 çelişen madde alınmadı (TEK1'e raporlandı).
 - 06.12.2026 23:38 (Hesap 3): TEK1: SÜREKLİ GELİŞ kuralı kaydedildi (CLAUDE.md 2, HAFIZA, CALISMA 0: hata ön kontrolü). Haftalık gelişim raporu zamanlanmış görevi kuruldu: her pazartesi 08:33 İstanbul, ilki 07.12.2026; çıktı arastirma/gelisim/.
 - 06.12.2026 23:27 (Hesap 3): claud-depo ortamına başlangıç ayarı eklendi (TEK1 onayı): her yeni oturumda OpenCV otomatik kurulur. İlk yeni oturumda doğrulanacak.
