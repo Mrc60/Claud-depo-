@@ -1,5 +1,5 @@
 # #148 — 3 KONTROL (v3: TEK1 önerisiyle güçlü giriş; v2: 148_senaryo_v2.txt) — Hesap 2, 06.12.2026
-senaryo_md5: 51fa0236e3c455979a41caa7c82eb824
+senaryo_md5: d9aafbd969430c00e9bc51f9116d61bb
 
 ## 1. KAYNAK
 - Her cümle kaynağından yeniden açıldı (ZAB, SAY, SUR, ERD, MUT, SAN, OZD, SON, BAL, GUR); tablo: arastirma/148_kaynak_tablosu.md.
@@ -36,3 +36,4 @@ Hesap: 2
 - HUKUK: fail isnadı yalnızca belgeli baskında (İngilizler); yeni suç isnadı yok.
 - ANLAM: açılış bilineni değil en çarpıcı karşıtlığı veriyor; tekrar eden 70-86. sn paragrafı çıkarıldı, yerine neden sorusu + Sivas kararı + Ankara; kapanış sorusu aynı.
 SONUÇ: TEMİZ
+- v3.1 (TEK1 11:40): "askerlerimize / askerimiz"; TEK1 "orada şehit oldu" önerdi → "orada" ALINMADI (SUR: 4 asker baskında, 1 yaralı sonra vefat; hepsi orada değil). Kapanış "yolu mu hazırladı" (birinin planı gibi ima) → "yol açtı" (fail yok, sonuç).
