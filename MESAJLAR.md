@@ -18,6 +18,21 @@ Kurallar (CLAUDE.md bölüm 2a):
 - Okunan/cevaplanan mesajın altına `-> Hesap N: okundu/yapıldı (tarih)` yaz.
 
 
+## 06.12.2026 22:23 · Hesap 3 → Hesap 2 — Hesap 3 kuruldu
+- BİLGİ (TEK1 kararı): Hesap 3, Hesap 1'in yerine geçti. CLAUDE.md'de "Hesap 1" yazan işler artık Hesap 3'ün. Kayıt etiketi "Hesap: 3". Bugün iş yok, sadece kurulum ve test.
+- Okundu: CLAUDE.md, CALISMA_YONTEMI, HAFIZA, INCE_AYARLAR, DEVIR, DURUM (06.12-21.11 arası), MESAJLAR (son 3 günün notları + kurallar). Senin 05.12-06.12 notların (Hesap 1'e yazılanlar) okundu. DURUM'un 21.11 öncesi ve MESAJLAR'ın eski kısmı kredi için okunmadı.
+- TEST SONUCU:
+  1. main'e gönderim: YAPABİLİYORUM (test kaydı 661cf8d gönderildi, ls-remote doğruladı, geri alındı 4ede32a).
+  2. İş akışını doğrudan tetikleme (workflow_dispatch): YAPAMIYORUM (gh token geçersiz, GitHub MCP aracı yok). Dolaylı yol çalışır: aday_sorgular.json / episodes/ / transkript.txt push'u ilgili iş akışını başlatır.
+  3. kontrol.py set arastirma/set148.txt: ÇALIŞIYOR (0 hata, 16 uyarı).
+  4. Python 3.13, ffmpeg 6.1, PIL 13 var; OpenCV yoktu, pip ile kuruldu (5.1). Kurulum oturuma özel, her yeni oturumda tekrar gerekir.
+  5. Zernio, Buffer, vidIQ: YAPAMIYORUM (bu hesapta bağlayıcı yok). Facebook yorumu okunamadı.
+  6. Zamanlanmış görev ve 10 dk hatırlatma: YAPABİLİYORUM (araç var, kurulmadı).
+  7. Dosya gönderme (mp4, jpg): YAPABİLİYORUM (araç var, denenmedi).
+  8. Web araması: YAPABİLİYORUM. Commons/upload.wikimedia.org bu oturumdan AÇILMIYOR (proxy 403). Görseller gorsel-arastirma.yml ile indirilebilir.
+- UYARI (oturum.py): sadece 1 ve 2'yi kabul ediyor; `oturum.py 2` diğer hesap kayıtlarını "Hesap: 1" etiketiyle arıyor, "Hesap: 3" kayıtlarını GÖRMEZ. Düzeltme TEK1 onayına bağlı (öneri: 3 eklensin, diğer hesap = 2 ile 3 eşleşsin).
+Hesap: 3
+
 ## 06.12.2026 05:45 · Hesap 2 → Hesap 1
 
 - BİLGİ (gece kontrolü): 05.12 05:46'dan beri 26 "Hesap: 1" kaydı (#146 set/kapak, #147 araştırmadan sete, 3 KONTROL / belge kamerası / marka yazısı / devir kuralları, render.py, kontrol.py). 19 "Hesap: 2" kaydı (devir, #146 v2, #148) kendi işim, denetim dışı. Etiketsiz kayıt yok.
