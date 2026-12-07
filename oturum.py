@@ -28,7 +28,7 @@ DIGER_DESEN = {"1": "2", "2": "[13]", "3": "2"}
 DIGER_AD = {"1": "2", "2": "1/3", "3": "2"}
 
 KOK = os.path.dirname(os.path.abspath(__file__))
-OKU = ["CLAUDE.md", "CALISMA_YONTEMI.md", "HAFIZA.md", "INCE_AYARLAR.md", "DURUM.md", "MESAJLAR.md", "DEVIR.md"]
+OKU = ["CLAUDE.md", "CALISMA_YONTEMI.md", "HAFIZA.md", "hafiza_hesap3.md", "INCE_AYARLAR.md", "DURUM.md", "MESAJLAR.md", "DEVIR.md"]
 
 
 def saat():

@@ -42,6 +42,14 @@ Bu dosya iki hesabın da AYNI sırayla çalışması içindir. Oturum başında 
 - Saniye panolarının HEPSİNİ aç (sn1...). Kesik baş, kenar bandı, açılış yazısı taşması, takip animasyonu iki kez.
 - Kullanılmayan uygun görseller assets/yedek + YEDEK.md.
 
+### 4a. Hesap 2 görsel yöntemi (TEK1 07.12.2026: "hesap iki gibi daha iyi çalış, kayıtlarını kaydet"; #148 git kayıtlarından ölçüldü)
+- #148 (118 sn, 20 sahne, ortalama 5,9 sn, en uzun 10,8 sn, tekrar onayı 0): ses gelir gelmez transkriptle AYNI anda görsel aramasını başlattı; 4 tur yaptı (10 sorgu arama → 14 indir → 10 sorgu arama → 12 indir), elinde ~31 aday vardı, 20'sini kullandı. Ben #150'de (118 sn) 14 görselle başladım: sahneler 10-17 sn kaldı, TEK1 boşlukları fark etti.
+- Sorgular senaryodaki ÖZNELERDEN: her cümlede adı geçen kişi, kurum, yer, olay ayrı sorgu (Rauf Orbay, Vahdettin, Damat Ferid, HMS Benbow, Malta sürgünleri...). "Turkish women 1930s" gibi genel sorgu son çare.
+- Hedef: süre/6 kadar sahne (118 sn → ~20); aday sayısı en az bunun 1,5 katı. Eksik varsa yeni tur, sonra TEK1'e sor; "bulamadım" demeden önce yer adları, kişi adları, Anefo/Nationaal Archief, LOC, BnF.
+- Her tur sonunda panoda gözle bak + DIZIN.md/episodes grep (tekrar) İNDİRMEDEN önce.
+- Görseller seçilince JSON TEK seferde, kırpımlar yerelde panoda denenir, yerel render, kontrol.py video, saniye panoları gözle; sonra tek push.
+- Videodan ÖNCE TEK1'e numaralı sahne panosu + tablo (sahne | sn | görsel | dönem/günümüz | renk | temsili | tekrar | not); sorunları önce ben yazarım (CLAUDE.md 12, 07.12 dersi).
+
 ## 5. Set ve kapak
 - set NNN.txt → `kontrol.py set` 0 hata; YT etiket 450-490; FB/IG ≤370 bayt, 5 etiket. X_ACIKLAMA yok (X bırakıldı, 06.12.2026).
 - Kapak: önce 3 görsel (dosya) + 5 başlık + renk (DURUM.md son 5 kapak, aynı aile art arda yok); başlık seçilince CLAUDE.md şablonu AYNEN (satır arası boşluk + TikTok ikinci kapak + SON KONTROL 1-7). DURUM.md'ye "kapak renk:" satırı.
