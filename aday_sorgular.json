@@ -1,37 +1,18 @@
 {
  "bolum": "149",
  "min_w": 300,
- "sorgular": [],
- "incele": [],
- "indir": [
-  {
-   "file": "File:Karabekir and his staff at Istanbul in 1924.jpg",
-   "ad": "149_karabekir_ist1924.jpg"
-  },
-  {
-   "file": "File:Karabekir at Chanakkale in 1924.jpg",
-   "ad": "149_karabekir_cnk1924.jpg"
-  },
-  {
-   "file": "File:Karabekir visited Chanakkale in 1924.jpg",
-   "ad": "149_karabekir_cnk1924b.jpg"
-  },
-  {
-   "file": "File:D768-058 (40382477784).jpg",
-   "ad": "149_cahit1949.jpg"
-  },
-  {
-   "file": "File:Huseyincihatbey.jpg",
-   "ad": "149_cahit1920.jpg"
-  },
-  {
-   "file": "File:TGNA circa 1920.jpg",
-   "ad": "149_tgna1920.jpg"
-  },
-  {
-   "file": "File:Karabekir and his staff at Aidin in 1924.jpg",
-   "ad": "149_karabekir_aydin1924.jpg"
-  }
+ "sorgular": [
+  "İsmet İnönü 1925",
+  "İsmet İnönü 1924",
+  "İsmet Pasha 1925",
+  "İsmet Pasha 1924",
+  "İsmet İnönü 1920s",
+  "Ismet Inonu prime minister",
+  "İsmet Paşa Başvekil",
+  "İsmet İnönü 1923",
+  "Ismet Pasha Lausanne",
+  "İsmet İnönü 1926"
  ],
- "not": "149 indir 2"
+ "incele": [],
+ "indir": []
 }
