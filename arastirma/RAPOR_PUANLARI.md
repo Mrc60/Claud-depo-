@@ -116,3 +116,13 @@ Benim kontrolüm: top kazasıyla ölüm (Eyicil 2020 s.~75 + Atatürk Ansikloped
 | 4 | Gemini | 7 | 12 Commons görsel (en çok), çelişkileri işaretledi. Eksi: 9 Eylül tek kaynak, Tanin 15 Nisan, "müebbet" |
 | 5 | Base44 Superagent | 6,5 | 16 Eylül ve Vatan 11 Ağustos doğru (DEM). Eksi: Tanin 14 Nisan, Cahit 7 Mayıs, 0 görsel |
 Benim kontrolüm: Demirel (ATAM 2016), Yüksel (Tanin), TDV okundu. 07.12: TBMM zabtı (4.3.1341) okundu: 122/22, Karabekir sözü (ChatGPT) ve Genspark'ın 22 isimlik ret listesi birebir doğru; Gemini'nin 154/24/2 güvenoyu aktarımı yanlış (tutanak 153/23/1). Puanlar değişmedi. Ayrıntı arastirma/149_takrir_sukun.md
+
+## #150 (aday) Zina suçunun tarihsel dönüşümü (07.12.2026, Hesap 3)
+| Sıra | Araç | Puan | Not |
+|---|---|---|---|
+| 1 | Genspark | 9 | Birincil RG sayfalarını açtı; 1968 kararını doğru yorumladı (440 itiraz dışı); Divriği Yargıtay örneği; çelişkileri (1995 tarihi, Temiz madde no, 1999/24) işaretledi |
+| 2 | Base44 Superagent | 8,5 | RG 23638/22860/13243 ve TBMM 1998 alıntıları birebir doğru (ben okudum); 1990 Kalkan teklifi, 1967 kararı (tek kaynak) ekledi |
+| 3 | ChatGPT GPT-6 | 7 | 442-444 kararı ve 2004 tutanağı; Eksi: Buharkent sanık adlarını verdi (hukuk riski), Scribd bağlantısı |
+| 4 | Adını yazmayan araç (sentez, dosya) | 7 | Tarih-yayım-yürürlük ayrımı doğru, dikkatli. Eksi: araç adı yok, 1999/24 kararını atladı |
+| 5 | Adını yazmayan araç (dizin) | 5 | Kaynakların çoğunu açmadığını kendisi yazdı; 440 yürürlüğünü "çelişkili" bıraktı (RG metni çözüyor). Araç adı yok |
+Benim kontrolüm: RG 23638, 22860, 13243 ve TBMM 7.1.1998 tutanağı okundu; ayrıntı arastirma/150_zina.md
