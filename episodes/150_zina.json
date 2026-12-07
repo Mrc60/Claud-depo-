@@ -94,12 +94,18 @@
    [
     [
      94.42,
-     105.02
+     101.56
     ]
    ],
    [
     [
-     105.02,
+     101.56,
+     111.7
+    ]
+   ],
+   [
+    [
+     111.7,
      118.6
     ]
    ]
@@ -579,7 +585,7 @@
    "caption": "Böylece zina ceza kanununda suç olmaktan çıktı. Ama hikâye burada bitmedi.",
    "key": [],
    "scene": "photo",
-   "gorunen": "Takım elbiseli erkekler arasında kadınlar, ortada Atatürk",
+   "gorunen": "Takım elbiseli erkekler arasında Atatürk ve Afet İnan",
    "bolumler": [
     {
      "start": 82.34,
@@ -602,9 +608,9 @@
     "fit": "doldur",
     "hiz": 1.0,
     "kirp": [
-     0.293,
+     0.263,
      0,
-     0.607,
+     0.577,
      1
     ],
     "baslik": "Afet İnan'ın kadın hakları konferansından sonra, Atatürk ile · kamu malı",
@@ -654,8 +660,8 @@
    }
   },
   {
-   "say": "Muhalefet sert tepki gösterdi. Avrupa Birliği de karşı çıktı. Sonunda zina yeni kanunda yer almadı. Bugün ise Medeni Kanuna göre bir boşanma sebebi.",
-   "caption": "Muhalefet sert tepki gösterdi. Avrupa Birliği de karşı çıktı. Sonunda zina yeni kanunda yer almadı. Bugün ise Medeni Kanun'a göre bir boşanma sebebi.",
+   "say": "Muhalefet sert tepki gösterdi. Avrupa Birliği de karşı çıktı. Sonunda zina yeni kanunda yer almadı.",
+   "caption": "Muhalefet sert tepki gösterdi. Avrupa Birliği de karşı çıktı. Sonunda zina yeni kanunda yer almadı.",
    "key": [],
    "scene": "photo",
    "gorunen": "Bugünkü Meclis Genel Kurul salonu, geniş açı",
@@ -677,18 +683,8 @@
     },
     {
      "start": 99.9,
-     "end": 102.24,
-     "n": 4
-    },
-    {
-     "start": 102.24,
-     "end": 103.58,
-     "n": 4
-    },
-    {
-     "start": 103.58,
-     "end": 105.02,
-     "n": 2
+     "end": 101.56,
+     "n": 3
     }
    ],
    "image": {
@@ -710,46 +706,83 @@
    }
   },
   {
-   "say": "Peki sizce evlilikte aldatma sadece boşanma sebebi olarak mı kalmalı yoksa yeniden suç sayılmalı mı? Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
-   "caption": "Peki sizce evlilikte aldatma sadece boşanma sebebi olarak mı kalmalı yoksa yeniden suç sayılmalı mı? Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "say": "Bugün ise Medeni Kanuna göre bir boşanma sebebi. Peki sizce evlilikte aldatma sadece boşanma sebebi olarak mı kalmalı yoksa yeniden suç sayılmalı mı?",
+   "caption": "Bugün ise Medeni Kanun'a göre bir boşanma sebebi. Peki sizce evlilikte aldatma sadece boşanma sebebi olarak mı kalmalı yoksa yeniden suç sayılmalı mı?",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Gelinlikli gelin ve davetli kadınlar",
+   "bolumler": [
+    {
+     "start": 101.56,
+     "end": 103.32,
+     "n": 4
+    },
+    {
+     "start": 103.32,
+     "end": 105.3,
+     "n": 4
+    },
+    {
+     "start": 105.3,
+     "end": 107.5,
+     "n": 4
+    },
+    {
+     "start": 107.5,
+     "end": 108.86,
+     "n": 4
+    },
+    {
+     "start": 108.86,
+     "end": 110.72,
+     "n": 4
+    },
+    {
+     "start": 110.72,
+     "end": 111.7,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/150_fevzi_cakmak_kizi_dugun.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.178,
+     0,
+     0.582,
+     1
+    ],
+    "odak_y": 0.3,
+    "baslik": "Fevzi Çakmak'ın kızının düğünü · kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 07.12 (Fevzi Çakmak düğün fotoğrafını kullan, onaylıyorum)"
+    }
+   }
+  },
+  {
+   "say": "Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "caption": "Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
    "key": [],
    "scene": "photo",
    "gorunen": "Ellerinde Atatürk portresi tutan kadınlar ve askerler",
    "bolumler": [
     {
-     "start": 105.02,
-     "end": 107.04,
+     "start": 111.7,
+     "end": 114.68,
      "n": 4
     },
     {
-     "start": 107.04,
-     "end": 108.64,
+     "start": 114.68,
+     "end": 116.84,
      "n": 4
     },
     {
-     "start": 108.64,
-     "end": 110.44,
-     "n": 4
-    },
-    {
-     "start": 110.44,
-     "end": 112.66,
-     "n": 4
-    },
-    {
-     "start": 112.66,
-     "end": 114.96,
-     "n": 4
-    },
-    {
-     "start": 114.96,
-     "end": 117.22,
-     "n": 4
-    },
-    {
-     "start": 117.22,
+     "start": 116.84,
      "end": 118.6,
-     "n": 3
+     "n": 4
     }
    ],
    "image": {
