@@ -693,3 +693,5 @@ TEK1: "hemen senle video yapmayacağım, eksiksiz kaydet". Video YAPILMADI; plan
 - 08.12.2026 01:07 Hesap 3: #150 v4 VİDEO: Releases video-2026-12 150_zina_r236.mp4 (TEK1 08.12 00:24/00:34 düzeltmeleri: Atatürklü Hukuk Mektebi, Pütürge arazisi, cezaevi koridoru, Torbalı bahçesi, TBMM bina dışı çıktı; nikâh tablosu #126 tekrarı eklendi; günümüz görselleri renkli). kontrol.py video 0 hata, sn1-sn4 gözle. TEK1 onayı bekleniyor.
 
 - 08.12.2026 02:0x Hesap 3: #150 v5 VİDEO: Releases video-2026-12 150_zina_r237.mp4 (TEK1 yeni ses 126,5 sn, "girebilirdi"; görsel planı v4). kontrol.py video 0 hata; sn1, sn4, sn5 gözle. TEK1 onayı bekleniyor, sonra set + kapak.
+
+- 08.12.2026 02:3x Hesap 3: #150 v6 VİDEO: Releases video-2026-12 150_zina_r238.mp4 (TEK1 net sesi %7,2 hızlandırıldı, 118,0 sn; görsel planı v4). kontrol.py video 0 hata; sn1+sn4 gözle. TEK1 onayı bekleniyor, sonra set + kapak. Not: ElevenLabs v4 Stability 81 netti ama uzundu; düşük stability "-yordu"yu "-yodu" okudu; çözüm: net sesi ffmpeg atempo ile hızlandırmak.
