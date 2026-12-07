@@ -4,7 +4,7 @@
 - Rapor: 5 (arastirma/150_raporlar/). Senaryo YOK (TEK1 "senaryoya geç" demedi).
 - Ben okudum (birincil): RG 23638 (13.3.1999, AYM E.1998/3 K.1998/28), RG 22860 (27.12.1996, AYM E.1996/15 K.1996/34), RG 13243 (8.7.1969, AYM K.1968/56), TBMM Tutanak 7.1.1998 (D20 C42 B39).
 - Açılamadı (bu oturum ağı): mevzuat.gov.tr (765, 4721), hurriyet.com.tr. Bunlar "okunmadı".
-- Görsel: TARANMADI. Risk: konu hukuk/belge ağırlıklı, konuya ait gerçek fotoğraf az olabilir (belge sahnesi az olmalı kuralı). Senaryodan önce sayılmalı.
+- Görsel: TARANDI (07.12, aşağıda "GÖRSEL PLANI"). 9 görsel assets/belgeler/150_*; 6 yedek assets/yedek (YEDEK.md).
 
 ## Ben okudum, doğrulandı
 1. 1998: Başvuran Torbalı Asliye Ceza Mahkemesi; karar 23.6.1998; 440 iptal OYÇOKLUĞUYLA (karşı: Sacit Adalı, Ali Hüner); yürürlük ayrıca belirlenmedi (karşı: Akbulut, Kılıç, Adalı, Hüner, Tuncel); RG 13.3.1999/23638. Metin: "koca için zinanın suç olmaktan çıkmasına karşın, karı için suç sayılmaya devam etmesi ... 'eşitlik' ilkesine aykırılık oluşturmaktadır." Yerel mahkeme gerekçesinde "Sanıklara isnat edilen TCK.nun 440. maddesi" (çoğul). 440 metni: "Zina eden karı hakkında altı aydan üç seneye kadar hapis cezası".
@@ -38,3 +38,22 @@
 - GPT raporundaki Buharkent dosyası sanık/müşteki adları (özel kişiler) KULLANILMAZ: mahremiyet, yaşayan kişiler.
 - Torbalı sanığına dair ayrıntı (koca cezaevinde vb.) tek gazete; kullanılırsa kaynağa dayandırılmalı, kişi tanınır olmamalı.
 - Platform riski: "zina" kelimesi FB/IG'de hassas içerik sayılabilir (emin değilim).
+
+## 07.12 17:34 ek doğrulama
+11. Mahmut Esat (Bozkurt) 3 Mart 1925 - 1 Kasım 1927 arası Adliye Vekili (III. İnönü Hükümeti listesi, "Hükümetler ve Programları" TBMM 1988, TBMM Tutanak D2 C15 s127; acikerisim.tbmm.gov.tr). 765 kabul tarihi 1/3/1926 (mevzuat PDF) bu döneme düşer. "Kanunu Bozkurt hazırladı/İtalyan kanunundan aldı" bilgisi 5 raporda YOK, doğrulanmadı: senaryoda yalnız "o dönemin Adliye Vekili" denebilir.
+
+## GÖRSEL PLANI (TEK1 07.12: temsili kullanılabilir, öncelik yeni bulunanlar, kalite/hatasızlık)
+Hepsi `kontrol.py gorsel` 0 hata (2 uyarı gözle bakıldı: alakasız). Depoda adla grep: tekrar yok.
+| Dosya | Ne | Gerçek/Temsili | Künye | Konu yeri |
+|---|---|---|---|---|
+| 150_bozkurt_portre.jpg | Mahmut Esat (Bozkurt), Servet-i Fünun 10.3.1927 | gerçek | Servet-i Fünun, kamu malı | 1926 kanun, Adliye Vekili |
+| 150_kadinlar_ataturk.jpg | Atatürk portresi taşıyan kadınlar (tarihsiz) | gerçek, dönem | Nationaal Archief, kısıtsız | 1926 kadın-erkek farkı |
+| 150_afet_inan_konferans.jpg | Afet İnan'ın kadın hakları konferansı sonrası, Atatürk ile | gerçek, dönem | kamu malı | 1930'lar kadın hakları |
+| 150_mahkeme_salonu_1902.jpg | Boş mahkeme salonu 1902 (Avustralya) | TEMSİLİ | State Library Queensland, kamu malı | Pütürge/Şabanözü/Torbalı mahkemeleri |
+| 150_ulucanlar_koridor.jpg | Ulucanlar Cezaevi Müzesi dar geçit, Ankara | temsili (Türkiye) | Furkan Akkurt, CC BY-SA 4.0 | hapis cezası |
+| 150_eski_kelepce.jpg | 19-20. yy kelepçe, Moskova Müzesi | TEMSİLİ | CC0 | Torbalı gıyabi tutuklama |
+| 150_yuzuk_eller.jpg | Yüzük takan eller (siyah-beyaz) | TEMSİLİ | CC0 | evlilik, TMK 161 boşanma |
+| 150_adalet_heykeli_istanbul_barosu.jpg | İstanbul Barosu binası adalet heykeli | temsili (Türkiye) | Yair Haklai, CC BY-SA 4.0 | AYM eşitlik kararları |
+| 150_terazi_cizim.jpg | Adalet terazisi çizimi | TEMSİLİ | Pearson Scott Foresman, kamu malı | eşit ceza (1997 tasarı) |
+Belgeler (scratchpad'den sayfa görüntüsü alınacak): 765 m.440-441, RG 13243 (1969), RG 22860 (1996), TBMM 7.1.1998, RG 23638 (1999), 5237 (2005). Belgeler arka arkaya konmaz.
+Kullanılmadı: 1928 TBMM salonu (#53'te var), çarşaflı kadınlar (#66'da var), tokmaklar (Türk mahkemesinde yok, yanıltır), İncil üstünde yüzük (dinî metin).
