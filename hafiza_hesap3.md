@@ -37,3 +37,5 @@ Her sahnede kendime sorarım: "Ses şu an ne diyor, ekranda O mu görünüyor?" 
 TEK1'e "#149 video onayı bekliyor" ve "#150 senaryoyu GPT'de kısaltacaksın" dedim; ikisi de eskiydi (set149 verilmiş, #150 sesi gelmiş). Sebep: DURUM.md'de en yeni kayıtlar dosyanın SONUNA da ekleniyor, ben sadece ilk 45 satırı okudum. ÖNLEM: oturum başında DURUM.md'nin hem üstünü hem son 40 satırını oku, en son tarihli kaydı esas al.
 ## 07.12 23:4x hata: videoyu yerelde ürettim, ön planda bekledim
 Video GitHub'da (video-uret.yml, episodes/ push → Releases) üretilir; ben #150 v3'ü oturumda 2 kez yerelde ürettim ve 10'ar dk ön planda bekledim, kredi boşa gitti (TEK1 yakaladı). ÖNLEM: bölüm JSON'unu [skip ci] OLMADAN main'e gönder, send_later 10 dk, tek kontrol; yerel render sadece tek kare/kırpım denemesi için.
+
+## 08.12 00:24 #150 v3 TEK1 reddetti: görseller sesle alakasız (4. kez). Kural CLAUDE.md 12 sonunda: günümüz görseli s-b YOK; yer fotoğrafı kurum/olay yerine geçmez; tanınan kişi kontrolü büyük karede.
