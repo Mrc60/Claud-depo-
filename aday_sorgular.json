@@ -1,56 +1,88 @@
 {
- "bolum": "148",
+ "bolum": "149",
  "min_w": 300,
  "sorgular": [],
  "incele": [],
  "indir": [
   {
-   "file": "File:Mehmed VI praying.jpg",
-   "ad": "148_vh_dua.jpg"
+   "file": "File:Huseyin cahid.jpg",
+   "ad": "149_cahit1.jpg"
   },
   {
-   "file": "File:Mehmed VI leaving Yıldız Mosque.JPG",
-   "ad": "148_vh_yildiz.jpg"
+   "file": "File:Serveti funun-1914-04-16-1 Huseyin Cahit.jpg",
+   "ad": "149_cahit_servet.jpg"
   },
   {
-   "file": "File:Sultan Mehmed VI of the Ottoman Empire.jpg",
-   "ad": "148_vh_portre1.jpg"
+   "file": "File:1923 11 17 Resimli Gazete Huseyin Cahid.jpg",
+   "ad": "149_cahit_resimli.jpg"
   },
   {
-   "file": "File:Sébah & Joaillier - Sultan Mehmed VI.jpg",
-   "ad": "148_vh_sebah.jpg"
+   "file": "File:1924 01 13 Tanin Borsa.jpg",
+   "ad": "149_tanin1924.jpg"
   },
   {
-   "file": "File:Sultan Mehmed VI LCCN2014708082.jpg",
-   "ad": "148_vh_lcc2.jpg"
+   "file": "File:Terakkiperver Cumhuriyet Fırkası.jpg",
+   "ad": "149_tcf_kurucular.jpg"
   },
   {
-   "file": "File:Sultan Mehmed VI Vahideddin.jpg",
-   "ad": "148_vh_portre2.jpg"
+   "file": "File:Progressive Republican Party.jpg",
+   "ad": "149_tcf2.jpg"
   },
   {
-   "file": "File:Rauf Orbay, Kemal Atatürk and Rüstem Bilinski at the Sivas Congress (1919).png",
-   "ad": "148_rauf_sivas.png"
+   "file": "File:1923 09 15 Resimli Gazete Kazim Karabekir.jpg",
+   "ad": "149_karabekir_resimli.jpg"
   },
   {
-   "file": "File:The Angora Government and its Claims.jpg",
-   "ad": "148_angora.jpg"
+   "file": "File:Karabekir Pasha.jpg",
+   "ad": "149_karabekir1922.jpg"
   },
   {
-   "file": "File:HMS Benbow (1913).jpg",
-   "ad": "148_benbow1913.jpg"
+   "file": "File:Kazım Karabekir.jpg",
+   "ad": "149_karabekir1939.jpg"
   },
   {
-   "file": "File:HMS 'Benbow' at Christmas, 1918 RMG PV2761.jpg",
-   "ad": "148_benbow1918.jpg"
+   "file": "File:Sheikh Said.jpg",
+   "ad": "149_seyhsaid.jpg"
   },
   {
-   "file": "File:St. Clement's camp for prisoners of war, Fort Verdala, Cospicua, Malta (1).jpg",
-   "ad": "148_malta_kamp.jpg"
+   "file": "File:Sheikh Sherif, Sheikh Said, Kasim, Sheikh Abdullah.jpg",
+   "ad": "149_seyhsaid_grup.jpg"
   },
   {
-   "file": "File:Imam of the Muslim prisoners of war at Polverista, Malta.jpg",
-   "ad": "148_malta_polverista.jpg"
+   "file": "File:Lausanne 2.jpg",
+   "ad": "149_ismet_lozan.jpg"
+  },
+  {
+   "file": "File:İsmet İnönü portresi.jpg",
+   "ad": "149_ismet_portre.jpg"
+  },
+  {
+   "file": "File:Three members of the Independence Tribunal.jpg",
+   "ad": "149_istiklal_uc.jpg"
+  },
+  {
+   "file": "File:Court of Independence - 1926.png",
+   "ad": "149_istiklal_1926.png"
+  },
+  {
+   "file": "File:Çorum - btv1b10100950d.jpg",
+   "ad": "149_corum1925.jpg"
+  },
+  {
+   "file": "File:Tevhîd-i Efkâr 1. sayı 1. sayfa.png",
+   "ad": "149_tevhid.png"
+  },
+  {
+   "file": "File:Sebîlürreşâd, 17 Şubat 1921.png",
+   "ad": "149_sebil.png"
+  },
+  {
+   "file": "File:Kiazim Karabekir Pasha with Djemaliye.jpg",
+   "ad": "149_karabekir_cemaliye.jpg"
+  },
+  {
+   "file": "File:Inonu Ismet (cropped).jpg",
+   "ad": "149_ismet1938.jpg"
   }
  ]
 }
