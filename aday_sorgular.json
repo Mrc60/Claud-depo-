@@ -1,27 +1,42 @@
 {
  "bolum": "150",
  "min_w": 600,
+ "tur": 2,
  "sorgular": [
-  "Turkish couple 1930s",
-  "Turkish family 1930s photograph",
-  "Turkish man portrait 1930",
-  "Turkish woman portrait 1930s",
-  "Ankara 1930s women men street",
-  "Turkije echtpaar",
-  "Turkse vrouwen 1950",
-  "Turkish courtroom",
-  "Ankara Adliye",
-  "Anayasa Mahkemesi 1962",
-  "Constitutional Court of Turkey",
-  "Torbalı",
-  "Şabanözü",
-  "Çankırı",
-  "Grand National Assembly of Turkey building",
-  "Turkish village house interior",
-  "Istanbul wedding 1950s",
-  "Anatolian village couple"
+  "Turkish women 1930s",
+  "Turkish bride groom 1930s",
+  "Turkish wedding photograph 1920s",
+  "Ankara family 1930s",
+  "Turkey in Photographs family",
+  "Turkish men 1930s",
+  "Anefo Turkije",
+  "Turkije vrouw 1950",
+  "Istanbul 1950s street people",
+  "Turkish judges",
+  "Yargıtay",
+  "Torbalı Belediyesi",
+  "Torbalı adliye",
+  "Istanbul family portrait 1920s",
+  "Turkish married couple portrait",
+  "European Parliament 2004"
  ],
  "incele": [],
- "indir": [],
- "tur": 1
+ "indir": [
+  {
+   "file": "File:Açılış günü Ankara Adliye Hukuk Mektebi.png",
+   "ad": "150_hukuk_mektebi_acilis.png"
+  },
+  {
+   "file": "File:Gumerdigin 2007.jpg",
+   "ad": "150_sabanozu_gumerdigin.jpg"
+  },
+  {
+   "file": "File:Building of the Grand National Assembly of Turkey.jpg",
+   "ad": "150_tbmm_bina.jpg"
+  },
+  {
+   "file": "File:Bahar (2599760344).jpg",
+   "ad": "150_koylu_kadin.jpg"
+  }
+ ]
 }
