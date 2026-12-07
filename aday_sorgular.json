@@ -1,28 +1,15 @@
 {
  "bolum": "150",
  "min_w": 600,
- "sorgular": [],
+ "sorgular": [
+  "Turkish couple 1930s",
+  "Turkse bruiloft",
+  "bride and groom Turkey 1950s",
+  "Turkish wedding photograph 1940s",
+  "Türk düğün fotoğrafı 1930",
+  "Turkish married couple portrait 1920s",
+  "Turkije echtpaar"
+ ],
  "incele": [],
- "indir": [
-  {
-   "file": "File:Torbalı railway station 01.jpg",
-   "ad": "150_torbali_istasyon.jpg"
-  },
-  {
-   "file": "File:Pötürge.jpeg",
-   "ad": "150_puturge.jpg"
-  },
-  {
-   "file": "File:Grand National Assembly of Turkey.jpg",
-   "ad": "150_tbmm_genelkurul.jpg"
-  },
-  {
-   "file": "File:Grand National Assembly of Turkey MPs in June 2015.jpg",
-   "ad": "150_tbmm_genelkurul2.jpg"
-  },
-  {
-   "file": "File:Ankara Adliye Hukuk Mektebi Hocaları.jpg",
-   "ad": "150_hukuk_mektebi_hocalari.jpg"
-  }
- ]
+ "indir": []
 }
