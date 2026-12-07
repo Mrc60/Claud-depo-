@@ -6,7 +6,7 @@ Sorunu TEK1 bulmadan ben bulmalıyım. Her teslimden önce kendime şu soruyu so
 
 ## Her işten önce kontrol listem
 1. Görsel/sahne: numaralı pano + tablo (sahne | sn | görsel | dönem/günümüz | renk | temsili | tekrar | not). Kendim işaretlerim: modern görünüyor mu, dönemle uyuşuyor mu, stok/clipart gibi mi, tekrar mı, 9 sn üstü mü, küçük/bulanık mı, yüz yarım mı, Atatürk hangi cümleye denk geliyor.
-2. Günümüz fotoğrafı renkli kalır, "(günümüz)" yazar (TEK1 07.12). Siyah-beyaza çevirmem.
+2. Günümüz fotoğrafı: bugünkü Meclis gibi modern salon renkli kalır; cezaevi, arazi, istasyon, heykel gibi diğerleri siyah-beyaz (TEK1 07.12). Altyazıda "(günümüz)". Emin değilsem sorarım.
 3. Tekrar grep'i (DIZIN.md + episodes/) adayları İNDİRMEDEN önce; kontrol.py gorsel indirdikten sonra.
 4. Görsel sayısı: süre/6 sahne hedefi, aday 1,5 katı; Hesap 2 gibi 3-4 tur (CALISMA_YONTEMI 4a). Sorgular cümlelerdeki öznelerden.
 5. Stok/clipart görünümlü temsili görsel (kelepçe, terazi çizimi, yüzük) ÖNERMEM.

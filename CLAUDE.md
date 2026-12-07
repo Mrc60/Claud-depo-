@@ -132,7 +132,7 @@ Kalite ve doğrulama kurallarından ödün verme; sadece boşuna harcamayı kes.
 
 ## 6. GÖRSEL KURALLARI
 - Eski siyah-beyaz gerçek fotoğraflar kullan, ne kadar eski o kadar iyi. Renkli görsel ciddi durmaz.
-- GÜNÜMÜZ GÖRSELİ RENKLİ (TEK1 kararı, 07.12.2026, #150: "günümüz meclisi renkli olabilir, siyah-beyaz yaparsak hoş olmaz"): Bugünü gösteren fotoğraf (bugünkü Meclis, bina, istasyon) siyah-beyaza ÇEVRİLMEZ, renkli kalır, altyazıda "(günümüz)" yazar; kontrol.py için image.onay.renkli TEK1 onayıyla. Eski dönemi anlatan cümleye modern görüntü konacaksa önce TEK1'e "modern görünüyor" diye söyle.
+- GÜNÜMÜZ GÖRSELİ RENKLİ (TEK1 kararı, 07.12.2026, #150: "günümüz meclisi renkli olabilir, siyah-beyaz yaparsak hoş olmaz"): Bugünkü MECLİS gibi modern görünen salon fotoğrafı siyah-beyaza ÇEVRİLMEZ, renkli kalır (TEK1 07.12 20:50 ayrıca: cezaevi, arazi, istasyon, heykel gibi diğer günümüz fotoğrafları SİYAH-BEYAZ kalır; emin değilsen sor), altyazıda "(günümüz)" yazar; kontrol.py için image.onay.renkli TEK1 onayıyla. Eski dönemi anlatan cümleye modern görüntü konacaksa önce TEK1'e "modern görünüyor" diye söyle.
 - Yapay zekâ ile yeniden çizim yapma. Tablo, gravür ve harita varsa altyazıda öyle belirt.
 - Belge taraması az olsun, izleyici belge okumaz.
 - Görsel konuşulan konuyu göstermeli.

@@ -14,7 +14,7 @@ K={
 'm8':k('053_meclis1928.jpg',"TBMM Genel Kurulu, 1928 · Wikimedia Commons, kamu malı","Kamu malı","Eski Meclis salonunda Genel Kurul oturumu",.5,on={"tekrar":"TEK1 07.12 (TBMM 1928 fotoğrafı tekrar kullanılsın, onayladım)"}),
 'tb':k('150_torbali_istasyon.jpg',"Torbalı tren istasyonu (günümüz) · BSRF, CC BY-SA 4.0","CC BY-SA 4.0","Torbalı tren istasyonu binası ve raylar",.5),
 'rg':k('150_rg23638_torbali_karar.jpg',"Resmî Gazete, 13 Mart 1999, sayı 23638: Anayasa Mahkemesi kararı (Torbalı)","Kamu malı","Resmî Gazete sayfası: Anayasa Mahkemesi kararı, itiraz yoluna başvuran Torbalı Asliye Ceza Mahkemesi",.5,hz=0.5,kay="Resmî Gazete",yk={"hedef":[0.45,0.30],"son":0.45}),
-'af':k('150_afet_inan_konferans.jpg',"Afet İnan'ın kadın hakları konferansından sonra, Atatürk ile · kamu malı","Kamu malı","Takım elbiseli erkekler arasında Atatürk ve Afet İnan",.42),
+'af':k('150_afet_inan_konferans.jpg',"Afet İnan, kadın hakları konferansından sonra · kamu malı","Kamu malı","Afet İnan ve takım elbiseli erkekler (Atatürk kadraj dışında)",.6),
 't1':k('150_tbmm_genelkurul.jpg',"TBMM Genel Kurulu (günümüz) · VOA, kamu malı","Kamu malı","Bugünkü Meclis Genel Kurul salonu, sıralarda milletvekilleri",.5,on=R),
 't2':k('150_tbmm_genelkurul2.jpg',"TBMM Genel Kurulu (günümüz) · Yıldız Yazıcıoğlu (VOA), kamu malı","Kamu malı","Bugünkü Meclis Genel Kurul salonu, geniş açı",.5,on=R),
 'fd':k('150_fevzi_cakmak_kizi_dugun.jpg',"Fevzi Çakmak'ın kızının düğünü · kamu malı","Kamu malı","Gelinlikli gelin ve davetli kadınlar",.38,oy=.3,on={"tekrar":"TEK1 07.12 (Fevzi Çakmak düğün fotoğrafını kullan, onaylıyorum)"}),

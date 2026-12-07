@@ -585,7 +585,7 @@
    "caption": "Böylece zina ceza kanununda suç olmaktan çıktı. Ama hikâye burada bitmedi.",
    "key": [],
    "scene": "photo",
-   "gorunen": "Takım elbiseli erkekler arasında Atatürk ve Afet İnan",
+   "gorunen": "Afet İnan ve takım elbiseli erkekler (Atatürk kadraj dışında)",
    "bolumler": [
     {
      "start": 82.34,
@@ -608,12 +608,12 @@
     "fit": "doldur",
     "hiz": 1.0,
     "kirp": [
-     0.263,
+     0.443,
      0,
-     0.577,
+     0.757,
      1
     ],
-    "baslik": "Afet İnan'ın kadın hakları konferansından sonra, Atatürk ile · kamu malı",
+    "baslik": "Afet İnan, kadın hakları konferansından sonra · kamu malı",
     "kaynak": "Commons",
     "lisans": "Kamu malı"
    }
