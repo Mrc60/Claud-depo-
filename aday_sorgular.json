@@ -1,28 +1,22 @@
 {
  "bolum": "150",
- "min_w": 600,
- "sorgular": [],
+ "min_w": 800,
+ "sorgular": [
+  "courtroom 1930s",
+  "courtroom interior black and white",
+  "old law books",
+  "prison cell door black and white",
+  "prison corridor",
+  "wedding rings",
+  "gavel",
+  "Lady Justice statue",
+  "scales of justice",
+  "vintage typewriter",
+  "handcuffs",
+  "old newspaper reading",
+  "divorce court",
+  "court hearing 1920s"
+ ],
  "incele": [],
- "indir": [
-  {
-   "file": "File:Grand National Assembly of Turkey (1928).jpg",
-   "ad": "150_tbmm_1928.jpg"
-  },
-  {
-   "file": "File:Turkish women with a picture of Atatürk.jpg",
-   "ad": "150_kadinlar_ataturk.jpg"
-  },
-  {
-   "file": "File:Turkish women, Constantinople, Turkey LCCN2010650578.jpg",
-   "ad": "150_carsafli_kadinlar.jpg"
-  },
-  {
-   "file": "File:Crivellari, Giulio – Codice penale, 1890 – BEIC 15685042.jpg",
-   "ad": "150_codice_penale.jpg"
-  },
-  {
-   "file": "File:Portrait of Giuseppe Zanardelli (c.1900), by Emilio Pasini.jpg",
-   "ad": "150_zanardelli.jpg"
-  }
- ]
+ "indir": []
 }
