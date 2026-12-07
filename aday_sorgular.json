@@ -1,24 +1,20 @@
 {
  "bolum": "150",
  "min_w": 600,
- "sorgular": [
-  "Şabanözü Adliyesi",
-  "Şabanözü adliye",
-  "Çankırı Adliyesi",
-  "Çankırı adliye binası",
-  "Çankırı courthouse",
-  "Şabanözü hükümet konağı",
-  "Asliye Ceza Mahkemesi",
-  "Turkish courtroom",
-  "Adliye binası Türkiye",
-  "Berlaymont 1970",
-  "Berlaymont 1980s",
-  "Berlaymont 1990",
-  "Berlaymont construction",
-  "Berlaymont 1967",
-  "European Commission building 1970s",
-  "Berlaymont asbestos 1991"
- ],
+ "sorgular": [],
  "incele": [],
- "indir": []
+ "indir": [
+  {
+   "file": "File:Courtroom in Turkey.JPG",
+   "ad": "150_mahkeme_turkiye.jpg"
+  },
+  {
+   "file": "File:Mahkeme.jpg",
+   "ad": "150_mahkeme_salon2.jpg"
+  },
+  {
+   "file": "File:Berlaymont building 2024.jpg",
+   "ad": "150_berlaymont.jpg"
+  }
+ ]
 }
