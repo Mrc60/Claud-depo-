@@ -1,42 +1,25 @@
 {
  "bolum": "150",
  "min_w": 600,
- "tur": 2,
- "sorgular": [
-  "Turkish women 1930s",
-  "Turkish bride groom 1930s",
-  "Turkish wedding photograph 1920s",
-  "Ankara family 1930s",
-  "Turkey in Photographs family",
-  "Turkish men 1930s",
-  "Anefo Turkije",
-  "Turkije vrouw 1950",
-  "Istanbul 1950s street people",
-  "Turkish judges",
-  "Yargıtay",
-  "Torbalı Belediyesi",
-  "Torbalı adliye",
-  "Istanbul family portrait 1920s",
-  "Turkish married couple portrait",
-  "European Parliament 2004"
- ],
+ "tur": 3,
+ "sorgular": [],
  "incele": [],
  "indir": [
   {
-   "file": "File:Açılış günü Ankara Adliye Hukuk Mektebi.png",
-   "ad": "150_hukuk_mektebi_acilis.png"
+   "file": "File:Turkish holiday.jpg",
+   "ad": "150_kadinlar_yuruyus.jpg"
   },
   {
-   "file": "File:Gumerdigin 2007.jpg",
-   "ad": "150_sabanozu_gumerdigin.jpg"
+   "file": "File:Torbalı in Spring, İzmir - panoramio.jpg",
+   "ad": "150_torbali_bahar.jpg"
   },
   {
-   "file": "File:Building of the Grand National Assembly of Turkey.jpg",
-   "ad": "150_tbmm_bina.jpg"
+   "file": "File:European Parliament hemicycle Brussels 200406.jpg",
+   "ad": "150_avrupa_parlamentosu_2004.jpg"
   },
   {
-   "file": "File:Bahar (2599760344).jpg",
-   "ad": "150_koylu_kadin.jpg"
+   "file": "File:Berlaymont building 2024.jpg",
+   "ad": "150_berlaymont_renkli.jpg"
   }
  ]
 }
