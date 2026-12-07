@@ -5,8 +5,8 @@ EK=[x[2] for x in w]
 for i in range(len(EK)):
     if (EK[i].startswith("'") or EK[i].startswith("-")) and i>0: EK[i-1]=EK[i-1]+EK[i]; EK[i]=""
 CAPFIX=[("Kanunu 'na","Kanunu'na"),("Kanunu'na göre zina","Kanunu'na göre, zina"),("Pütürge'deki","Pütürge'deki"),("Şabanözü 'ndeki","Şabanözü'ndeki"),("Mahkemesi 'ne","Mahkemesi'ne"),("Mart 'ında","Mart'ında"),("oy birliğiyle","oybirliğiyle"),("meclise","Meclis'e"),("hikaye","hikâye"),("Türk ceza kanunu","Türk Ceza Kanunu"),("medeni kanuna","Medeni Kanun'a"),("Gerekçe kanun","Gerekçe: Kanun"),("Aynı suç.","Aynı suç…"),("süre doldu.","süre doldu…"),("Anayasa Mahkemesi 1968","Anayasa Mahkemesi, 1968"),("Anayasa Mahkemesi erkeğe","Anayasa Mahkemesi, erkeğe"),("ceza kanununda","ceza kanununda"),("Bugünse","Bugün ise")]
-D=126.51
-S=[(0, 'ms'), (5.73, 'tk'), (11.55, 'nk'), (23.17, 'm1c'), (29.59, 'm2c'), (40.25, 'ayc'), (52.29, 't2'), (66.0, 'mt'), (76.33, 'ahc'), (83.13, 'rg'), (91.45, 't1'), (102.69, 'ap'), (107.71, 'bd'), (112.97, 'brr')]
+D=118.00
+S=[(0.0, 'ms'), (5.34, 'tk'), (10.77, 'nk'), (21.61, 'm1c'), (27.6, 'm2c'), (37.54, 'ayc'), (48.77, 't2'), (61.56, 'mt'), (71.2, 'ahc'), (77.54, 'rg'), (85.3, 't1'), (95.78, 'ap'), (100.47, 'bd'), (105.37, 'brr')]
 segs=[];kes=[]
 for j,(bas,f) in enumerate(S):
     bit=S[j+1][0] if j+1<len(S) else D
