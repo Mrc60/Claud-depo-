@@ -1,5 +1,5 @@
 # #150 — 3 KONTROL (Claude ilk taslak, 192 kelime) — Hesap 3, 07.12.2026
-senaryo_md5: 4b9275a4db88f3ed717b2d332a80797a
+senaryo_md5: 1711603abea11140fdffc9b5034ee392
 
 ## SES DÖNÜŞÜ (07.12 19:4x, TEK1 sesi Seçenek 1 ile okuttu)
 - Kaynak: "evli olmadığı bir kadınla kendi evinde ya da herkesin bileceği bir yerde karı koca gibi yaşaması" = MEV m.441 "Karısiyle birlikte ikamet etmekte olduğu hanede yahut herkesçe bilinecek surette başka yerde karı koca gibi geçinmek için nikahsız kadın tutmakta olan koca"; MİL aynı tanım. Anlam aynı. SONUÇ: TEMİZ
@@ -37,3 +37,8 @@ SONUÇ: TEMİZ (platform riski TEK1'e söylendi)
 - Seslendirme: kesme işareti yok (Pütürgedeki, Şabanözündeki, Torbalıda, Kanununa, Martında); her soruda [short pause]; kapanış [calm] + sabit cümle birebir; "Peki neden?" yok.
 SONUÇ: TEMİZ
 Hesap: 3
+
+## 08.12.2026 01:3x değişiklik (Hesap 3, TEK1: ElevenLabs "girebiliyodu" okudu)
+- "hapse girebiliyordu" → "hapse girebilirdi". Kaynak: MEV m.440 "Zina eden zevce ... hapis cezası" (olasılık anlamı aynı). SONUÇ: TEMİZ
+- Hukuk: değişiklik yok. SONUÇ: TEMİZ
+- Anlam: "girebilirdi" de kanunun öngördüğü cezayı anlatır, her kadının girdiği ima edilmez. SONUÇ: TEMİZ
