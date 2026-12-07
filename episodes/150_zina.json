@@ -76,24 +76,18 @@
    [
     [
      71.9,
-     82.34
-    ]
-   ],
-   [
-    [
-     82.34,
      88.18
     ]
    ],
    [
     [
      88.18,
-     94.42
+     96.7
     ]
    ],
    [
     [
-     94.42,
+     96.7,
      101.56
     ]
    ],
@@ -203,7 +197,7 @@
    "caption": "Peki ya evli bir erkek? Onun cezalandırılabilmesi için evli olmadığı bir kadınla kendi evinde ya da herkesin bileceği bir yerde karı koca gibi yaşaması gerekiyordu.",
    "key": [],
    "scene": "photo",
-   "gorunen": "Eski cezaevinin dar, karanlık geçidi ve merdiveni",
+   "gorunen": "Gelinlikli gelin ve davetli kadınlar",
    "bolumler": [
     {
      "start": 11.06,
@@ -237,20 +231,21 @@
     }
    ],
    "image": {
-    "local": "assets/belgeler/150_ulucanlar_koridor.jpg",
+    "local": "assets/belgeler/150_fevzi_cakmak_kizi_dugun.jpg",
     "fit": "doldur",
     "hiz": 1.0,
     "kirp": [
-     0.125,
+     0.178,
      0,
-     0.875,
+     0.582,
      1
     ],
-    "baslik": "Ulucanlar Cezaevi Müzesi, Ankara (günümüz) · Furkan Akkurt, CC BY-SA 4.0",
+    "odak_y": 0.3,
+    "baslik": "Fevzi Çakmak'ın kızının düğünü · kamu malı",
     "kaynak": "Commons",
-    "lisans": "CC BY-SA 4.0",
+    "lisans": "Kamu malı",
     "onay": {
-     "temsili": "TEK1 07.12 (mahkeme salonu kullanılsın; temsili görsel izni)"
+     "tekrar": "TEK1 07.12 (Fevzi Çakmak düğün fotoğrafını kullan, onaylıyorum)"
     }
    }
   },
@@ -259,7 +254,7 @@
    "caption": "Yani kadın için tek bir ilişki yeterliydi. Erkek içinse bunun süreklilik kazanması gerekiyordu.",
    "key": [],
    "scene": "photo",
-   "gorunen": "Yüksek taş duvarlı eski cezaevi geçidi",
+   "gorunen": "Hâkim kürsüsü, Türk bayrağı ve Atatürk büstü",
    "bolumler": [
     {
      "start": 21.94,
@@ -278,20 +273,20 @@
     }
    ],
    "image": {
-    "local": "assets/belgeler/150_sinop_koridor.jpg",
+    "local": "assets/belgeler/150_mahkeme_salon2.jpg",
     "fit": "doldur",
     "hiz": 1.0,
     "kirp": [
-     0.077,
+     0.239,
      0,
-     0.923,
+     0.661,
      1
     ],
-    "baslik": "Sinop Cezaevi (günümüz) · Dosseman, CC BY-SA 4.0",
+    "baslik": "Türkiye'de bir mahkeme salonu (temsili, günümüz) · Vikiçizer, CC BY-SA 3.0",
     "kaynak": "Commons",
-    "lisans": "CC BY-SA 4.0",
+    "lisans": "CC BY-SA 3.0",
     "onay": {
-     "temsili": "TEK1 07.12 (mahkeme salonu kullanılsın; temsili görsel izni)"
+     "temsili": "TEK1 07.12 (33 için mahkeme görseli bul, siyah beyaz ekle; 3 sahne için hangisi uygunsa koy)"
     }
    }
   },
@@ -343,7 +338,7 @@
    "caption": "Yıllar geçti. Bu kez Şabanözü'ndeki bir mahkeme başvurdu. 1996 yılında",
    "key": [],
    "scene": "photo",
-   "gorunen": "Duvarında yargıç portreleri olan eski mahkeme salonu",
+   "gorunen": "Boş mahkeme salonu, duvarda \"Adalet mülkün temelidir\" yazısı",
    "bolumler": [
     {
      "start": 36.88,
@@ -362,20 +357,20 @@
     }
    ],
    "image": {
-    "local": "assets/belgeler/150_mahkeme_toronto.jpg",
+    "local": "assets/belgeler/150_mahkeme_turkiye.jpg",
     "fit": "doldur",
     "hiz": 1.0,
     "kirp": [
-     0.3,
+     0.125,
      0,
-     0.7,
+     0.875,
      1
     ],
-    "baslik": "Mahkeme salonu (temsili; Toronto) · kamu malı",
+    "baslik": "Türkiye'de bir mahkeme salonu (temsili, günümüz) · Vikiçizer, CC BY-SA 3.0",
     "kaynak": "Commons",
-    "lisans": "Kamu malı",
+    "lisans": "CC BY-SA 3.0",
     "onay": {
-     "temsili": "TEK1 07.12 (mahkeme salonu kullanılsın; temsili görsel izni)"
+     "temsili": "TEK1 07.12 (33 için mahkeme görseli bul, siyah beyaz ekle; 3 sahne için hangisi uygunsa koy)"
     }
    }
   },
@@ -431,7 +426,7 @@
    "caption": "Fakat süre doldu… Yeni kanun çıkmadı. Böylece 1997 sonunda erkeğin zinası suç olmaktan çıktı. Kadınınki ise hâlâ suçtu. Peki bu kez eşitsizliği kim fark etti?",
    "key": [],
    "scene": "photo",
-   "gorunen": "Eski Meclis salonunda Genel Kurul oturumu",
+   "gorunen": "Bugünkü Meclis Genel Kurul salonu, geniş açı",
    "bolumler": [
     {
      "start": 49.16,
@@ -465,20 +460,20 @@
     }
    ],
    "image": {
-    "local": "assets/belgeler/053_meclis1928.jpg",
+    "local": "assets/belgeler/150_tbmm_genelkurul2.jpg",
     "fit": "doldur",
     "hiz": 1.0,
     "kirp": [
-     0.33,
+     0.361,
      0,
-     0.67,
+     0.639,
      1
     ],
-    "baslik": "TBMM Genel Kurulu, 1928 · Wikimedia Commons, kamu malı",
+    "baslik": "TBMM Genel Kurulu (günümüz) · Yıldız Yazıcıoğlu (VOA), kamu malı",
     "kaynak": "Commons",
     "lisans": "Kamu malı",
     "onay": {
-     "tekrar": "TEK1 07.12 (TBMM 1928 fotoğrafı tekrar kullanılsın, onayladım)"
+     "renkli": "TEK1 07.12 (günümüz Meclisi renkli olsun, siyah-beyaz hoş olmaz)"
     }
    }
   },
@@ -531,8 +526,8 @@
    }
   },
   {
-   "say": "1998 yılında kadına ilişkin madde de iptal edildi. Gerekçe: Kanun önünde eşitlik. Karar 1999 Martında yürürlüğe girdi.",
-   "caption": "1998 yılında kadına ilişkin madde de iptal edildi. Gerekçe: Kanun önünde eşitlik. Karar 1999 Mart'ında yürürlüğe girdi.",
+   "say": "1998 yılında kadına ilişkin madde de iptal edildi. Gerekçe: Kanun önünde eşitlik. Karar 1999 Martında yürürlüğe girdi. Böylece zina ceza kanununda suç olmaktan çıktı. Ama hikâye burada bitmedi.",
+   "caption": "1998 yılında kadına ilişkin madde de iptal edildi. Gerekçe: Kanun önünde eşitlik. Karar 1999 Mart'ında yürürlüğe girdi. Böylece zina ceza kanununda suç olmaktan çıktı. Ama hikâye burada bitmedi.",
    "key": [],
    "scene": "photo",
    "gorunen": "Resmî Gazete sayfası: Anayasa Mahkemesi kararı, itiraz yoluna başvuran Torbalı Asliye Ceza Mahkemesi",
@@ -554,8 +549,23 @@
     },
     {
      "start": 78.9,
-     "end": 82.34,
-     "n": 5
+     "end": 81.54,
+     "n": 4
+    },
+    {
+     "start": 81.54,
+     "end": 83.88,
+     "n": 4
+    },
+    {
+     "start": 83.88,
+     "end": 85.5,
+     "n": 4
+    },
+    {
+     "start": 85.5,
+     "end": 88.04,
+     "n": 4
     }
    ],
    "image": {
@@ -581,46 +591,8 @@
    }
   },
   {
-   "say": "Böylece zina ceza kanununda suç olmaktan çıktı. Ama hikâye burada bitmedi.",
-   "caption": "Böylece zina ceza kanununda suç olmaktan çıktı. Ama hikâye burada bitmedi.",
-   "key": [],
-   "scene": "photo",
-   "gorunen": "Afet İnan ve takım elbiseli erkekler (Atatürk kadraj dışında)",
-   "bolumler": [
-    {
-     "start": 82.34,
-     "end": 84.42,
-     "n": 4
-    },
-    {
-     "start": 84.42,
-     "end": 86.24,
-     "n": 4
-    },
-    {
-     "start": 86.24,
-     "end": 88.04,
-     "n": 3
-    }
-   ],
-   "image": {
-    "local": "assets/belgeler/150_afet_inan_konferans.jpg",
-    "fit": "doldur",
-    "hiz": 1.0,
-    "kirp": [
-     0.443,
-     0,
-     0.757,
-     1
-    ],
-    "baslik": "Afet İnan, kadın hakları konferansından sonra · kamu malı",
-    "kaynak": "Commons",
-    "lisans": "Kamu malı"
-   }
-  },
-  {
-   "say": "2004 yılında yeni Türk Ceza Kanunu hazırlanırken zinanın yeniden suç sayılması gündeme geldi.",
-   "caption": "2004 yılında yeni Türk Ceza Kanunu hazırlanırken zinanın yeniden suç sayılması gündeme geldi.",
+   "say": "2004 yılında yeni Türk Ceza Kanunu hazırlanırken zinanın yeniden suç sayılması gündeme geldi. Muhalefet sert tepki gösterdi.",
+   "caption": "2004 yılında yeni Türk Ceza Kanunu hazırlanırken zinanın yeniden suç sayılması gündeme geldi. Muhalefet sert tepki gösterdi.",
    "key": [],
    "scene": "photo",
    "gorunen": "Bugünkü Meclis Genel Kurul salonu, sıralarda milletvekilleri",
@@ -637,7 +609,12 @@
     },
     {
      "start": 91.9,
-     "end": 94.42,
+     "end": 93.5,
+     "n": 4
+    },
+    {
+     "start": 93.5,
+     "end": 96.7,
      "n": 5
     }
    ],
@@ -660,19 +637,14 @@
    }
   },
   {
-   "say": "Muhalefet sert tepki gösterdi. Avrupa Birliği de karşı çıktı. Sonunda zina yeni kanunda yer almadı.",
-   "caption": "Muhalefet sert tepki gösterdi. Avrupa Birliği de karşı çıktı. Sonunda zina yeni kanunda yer almadı.",
+   "say": "Avrupa Birliği de karşı çıktı. Sonunda zina yeni kanunda yer almadı.",
+   "caption": "Avrupa Birliği de karşı çıktı. Sonunda zina yeni kanunda yer almadı.",
    "key": [],
    "scene": "photo",
-   "gorunen": "Bugünkü Meclis Genel Kurul salonu, geniş açı",
+   "gorunen": "Brüksel'de Avrupa Komisyonu binası",
    "bolumler": [
     {
-     "start": 94.42,
-     "end": 96.68,
-     "n": 4
-    },
-    {
-     "start": 96.68,
+     "start": 96.7,
      "end": 97.68,
      "n": 4
     },
@@ -688,21 +660,18 @@
     }
    ],
    "image": {
-    "local": "assets/belgeler/150_tbmm_genelkurul2.jpg",
+    "local": "assets/belgeler/150_berlaymont.jpg",
     "fit": "doldur",
     "hiz": 1.0,
     "kirp": [
-     0.361,
+     0.549,
      0,
-     0.639,
+     0.971,
      1
     ],
-    "baslik": "TBMM Genel Kurulu (günümüz) · Yıldız Yazıcıoğlu (VOA), kamu malı",
+    "baslik": "Avrupa Komisyonu binası (Berlaymont), Brüksel (günümüz) · Cbliu, CC BY-SA 4.0",
     "kaynak": "Commons",
-    "lisans": "Kamu malı",
-    "onay": {
-     "renkli": "TEK1 07.12 (günümüz Meclisi renkli olsun, siyah-beyaz hoş olmaz)"
-    }
+    "lisans": "CC BY-SA 4.0"
    }
   },
   {
@@ -710,7 +679,7 @@
    "caption": "Bugün ise Medeni Kanun'a göre bir boşanma sebebi. Peki sizce evlilikte aldatma sadece boşanma sebebi olarak mı kalmalı yoksa yeniden suç sayılmalı mı?",
    "key": [],
    "scene": "photo",
-   "gorunen": "Gelinlikli gelin ve davetli kadınlar",
+   "gorunen": "Masa başında oturan yargıçlar ve ayakta konuşan avukat",
    "bolumler": [
     {
      "start": 101.56,
@@ -744,22 +713,18 @@
     }
    ],
    "image": {
-    "local": "assets/belgeler/150_fevzi_cakmak_kizi_dugun.jpg",
+    "local": "assets/belgeler/150_bosanma_davasi.jpg",
     "fit": "doldur",
     "hiz": 1.0,
     "kirp": [
-     0.178,
+     0.287,
      0,
-     0.582,
+     0.713,
      1
     ],
-    "odak_y": 0.3,
-    "baslik": "Fevzi Çakmak'ın kızının düğünü · kamu malı",
+    "baslik": "İstanbul'da bir boşanma davası (ABD Konsolosluk Mahkemesi) · kamu malı",
     "kaynak": "Commons",
-    "lisans": "Kamu malı",
-    "onay": {
-     "tekrar": "TEK1 07.12 (Fevzi Çakmak düğün fotoğrafını kullan, onaylıyorum)"
-    }
+    "lisans": "Kamu malı"
    }
   },
   {

@@ -3,6 +3,7 @@ C="Commons"
 def k(p,bs,lis,gor,cx,hz=1.0,on=None,box=(0,1,0,1),kay=C,oy=None,yk=None): return (p,bs,kay,lis,gor,box,cx,on,hz,oy,yk)
 R={"renkli":"TEK1 07.12 (günümüz Meclisi renkli olsun, siyah-beyaz hoş olmaz)"}
 T={"temsili":"TEK1 07.12 (mahkeme salonu kullanılsın; temsili görsel izni)"}
+T2={"temsili":"TEK1 07.12 (33 için mahkeme görseli bul, siyah beyaz ekle; 3 sahne için hangisi uygunsa koy)"}
 K={
 'ms':k('150_mahkeme_salonu_1902.jpg',"Mahkeme salonu, 1902 (temsili; State Library Queensland) · kamu malı","Kamu malı","Boş, eski bir mahkeme salonu: kürsü, sıralar, parmaklık",.5,on=T),
 'tk':k('150_tck765_m440.jpg',"765 sayılı Türk Ceza Kanunu, m.440-441 (1926 metni) · mevzuat.gov.tr","Kamu malı","Kanun metni: Madde 440 ve Madde 441",.45,hz=0.5,kay="mevzuat.gov.tr",yk={"hedef":[0.45,0.42],"son":0.4}),
@@ -19,6 +20,10 @@ K={
 't2':k('150_tbmm_genelkurul2.jpg',"TBMM Genel Kurulu (günümüz) · Yıldız Yazıcıoğlu (VOA), kamu malı","Kamu malı","Bugünkü Meclis Genel Kurul salonu, geniş açı",.5,on=R),
 'fd':k('150_fevzi_cakmak_kizi_dugun.jpg',"Fevzi Çakmak'ın kızının düğünü · kamu malı","Kamu malı","Gelinlikli gelin ve davetli kadınlar",.38,oy=.3,on={"tekrar":"TEK1 07.12 (Fevzi Çakmak düğün fotoğrafını kullan, onaylıyorum)"}),
 'ka':k('150_kadinlar_ataturk.jpg',"Atatürk portresi taşıyan kadınlar (Nationaal Archief) · kısıtsız","Kamu malı","Ellerinde Atatürk portresi tutan kadınlar ve askerler",.6,oy=.3),
+'m1':k('150_mahkeme_turkiye.jpg',"Türkiye'de bir mahkeme salonu (temsili, günümüz) · Vikiçizer, CC BY-SA 3.0","CC BY-SA 3.0","Boş mahkeme salonu, duvarda \"Adalet mülkün temelidir\" yazısı",.5,on=T2),
+'m2':k('150_mahkeme_salon2.jpg',"Türkiye'de bir mahkeme salonu (temsili, günümüz) · Vikiçizer, CC BY-SA 3.0","CC BY-SA 3.0","Hâkim kürsüsü, Türk bayrağı ve Atatürk büstü",.45,on=T2),
+'ab':k('150_berlaymont.jpg',"Avrupa Komisyonu binası (Berlaymont), Brüksel (günümüz) · Cbliu, CC BY-SA 4.0","CC BY-SA 4.0","Brüksel'de Avrupa Komisyonu binası",.76),
+'bd':k('150_bosanma_davasi.jpg',"İstanbul'da bir boşanma davası (ABD Konsolosluk Mahkemesi) · kamu malı","Kamu malı","Masa başında oturan yargıçlar ve ayakta konuşan avukat",.5),
 }
 from PIL import Image
 def kirp(f):
