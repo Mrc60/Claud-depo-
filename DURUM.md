@@ -689,3 +689,5 @@ TEK1: "hemen senle video yapmayacağım, eksiksiz kaydet". Video YAPILMADI; plan
 - DİĞER AÇIK İŞLER: #149 kapağı TEK1 ChatGPT'de yapıyor (başlık 7 GAZETE / 2 GÜNDE KAPANDI; set arastirma/set149.txt verildi). Millet Partisi önerisi (Kapatılan Partiler serisi) bekliyor. Filigran fikri beklemede.
 
 - 08.12.2026 00:07 Hesap 3: #150 v3 VİDEO HAZIR: Releases video-2026-12 150_zina_r235.mp4 (118,6 sn, 19 sahne; sese göre yeni görsel planı, TEK1 23:09 kararları: Fevzi Çakmak düğünü çıktı, #126 boşanma tekrarı kaldı, AP 2004 + Berlaymont renkli). Atatürk büstlü salon zina cümlesinden 33-38 sn (AYM 1968) sahnesine alındı. kontrol.py video 0 hata; sn1-sn2 panoları gözle. TEK1 onayı bekleniyor, sonra set + kapak.
+
+- 08.12.2026 01:07 Hesap 3: #150 v4 VİDEO: Releases video-2026-12 150_zina_r236.mp4 (TEK1 08.12 00:24/00:34 düzeltmeleri: Atatürklü Hukuk Mektebi, Pütürge arazisi, cezaevi koridoru, Torbalı bahçesi, TBMM bina dışı çıktı; nikâh tablosu #126 tekrarı eklendi; günümüz görselleri renkli). kontrol.py video 0 hata, sn1-sn4 gözle. TEK1 onayı bekleniyor.
