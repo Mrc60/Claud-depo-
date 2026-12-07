@@ -1,29 +1,23 @@
 {
- "bolum": "149",
- "min_w": 300,
- "sorgular": [],
- "incele": [
-  "File:Ismet Pacha, délégué du gouvernement d'Angora (gros plan) - btv1b9053944w.jpg",
-  "File:La Conférence de Lausanne - Ismet Pacha (gros plan magnesium) - btv1b9053943g.jpg",
-  "File:Pietro Canonica, 1927 - Museo Pietro Canonica - Villa Borghese - Rome, Italy - DSC05054.jpg",
-  "File:PM Ismet Inonu.jpg"
+ "bolum": "150",
+ "min_w": 600,
+ "sorgular": [
+  "Mahmut Esat Bozkurt",
+  "Türk Ceza Kanunu 1926",
+  "Türk Ceza Kanunu",
+  "Anayasa Mahkemesi Türkiye",
+  "Constitutional Court of Turkey",
+  "Torbalı",
+  "Şabanözü",
+  "Pütürge",
+  "Turkish courtroom 1930s",
+  "Ankara Adliye 1930",
+  "Turkish Grand National Assembly 1990s",
+  "Işılay Saygın",
+  "Turkish women 1930s",
+  "Turkish wedding 1930s",
+  "Ankara 1926"
  ],
- "indir": [
-  {
-   "file": "File:Ismet Pacha, délégué du gouvernement d'Angora (gros plan) - btv1b9053944w.jpg",
-   "ad": "149_ismet_lozan_portre.jpg"
-  },
-  {
-   "file": "File:La Conférence de Lausanne - Ismet Pacha (gros plan magnesium) - btv1b9053943g.jpg",
-   "ad": "149_ismet_lozan_yakin.jpg"
-  },
-  {
-   "file": "File:Pietro Canonica, 1927 - Museo Pietro Canonica - Villa Borghese - Rome, Italy - DSC05054.jpg",
-   "ad": "149_ismet_1927.jpg"
-  },
-  {
-   "file": "File:PM Ismet Inonu.jpg",
-   "ad": "149_ismet_ayakta.jpg"
-  }
- ]
+ "incele": [],
+ "indir": []
 }

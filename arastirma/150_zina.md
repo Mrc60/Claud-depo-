@@ -12,6 +12,14 @@
 3. 1968: K.1968/56, başvuran Pütürge Asliye Ceza Mahkemesi, konu 441 (dava 441/2 ve 80); itiraz reddedildi (raporlar: oyçokluğu, Ecemiş ve Seçkin karşı — sonuç satırını ayrıca okumadım).
 4. TBMM 7.1.1998: Hatay mv. Ali Günay; 441 kararı 23.9.1996, RG 27.12.1996, süre 27.12.1997'de doldu; (1/653) esas tasarı 18.12.1997'de Adalet Komisyonunda kabul.
 
+## 07.12 16:05 ek kontrol (ağ izni sonrası, ben okudum)
+5. mevzuat.gov.tr 765 PDF: 1926 m.440 "Zina eden zevce hakkında üç aydan otuz aya kadar hapis"; m.441 "Karısiyle birlikte ikamet etmekte olduğu hanede yahut herkesçe bilinecek surette başka yerde karı koca gibi geçinmek için nikahsız kadın tutmakta olan koca ... üç aydan otuz aya". 1933 (2275): 441'e "başkasiyle evli olmıyan bir kadını" + şerik kadın. 1953 (6123): ikisi de "altı aydan üç seneye". İptal şerhleri: 440 → AYM 23/6/1998 E.1998/3; 441 → 23/9/1996 E.1996/15; 442-444 → AYM 13/7/1999 E.1999/24, K.1999/30 (esas no çelişkisi çözüldü: 1999/24).
+6. 4721 TMK m.161: "Eşlerden biri zina ederse, diğer eş boşanma davası açabilir." 6 ay / 5 yıl, affeden tarafın dava hakkı yok.
+7. 5237 TCK PDF'de "zina" kelimesi 0 kez; diğer hükümler 1 Haziran 2005'te yürürlük (5328 ile değişen ibare).
+8. Hürriyet 14.3.1999: davanın sanığı Torbalı'da oturan, adı gizli tutulan bir kadın; Muğla Cezaevi'ndeki kocası şikâyet etti; gıyabi tutuklama kararını Hâkim Beyazıt Boran kaldırdı; "beraat edecek" (beklenti, sonuç değil). TEK KAYNAK (Cumhuriyet 21.2.1998 açılmadı).
+9. Hürriyet 12.10.1998: Adalet Komisyonu tasarısı kadın ve erkeğe "6 aydan 2 yıla kadar hapis"; Genel Kurul 14 Ekim'de görüşecek (sonuç: TBMM 21.10.1998'de ertelendi — Genspark, ben okumadım).
+10. Milliyet 13.9.1997: Bakan Işılay Saygın eşit ceza (6 ay-3 yıl) tasarısı; Av. Nuran Ataman "zina ceza kanununda yer almamalı"; Norveç 1927, İsveç 1937, Almanya 1969, Hollanda 1971, İtalya 1980.
+
 ## Raporlarda var, ben doğrulamadım
 - 1926 ilk metin 3-30 ay; 1933 (2275) ve 1953 (6123) değişiklikleri (Base44, Genspark: mevzuat/TBMM nüshası).
 - 13.7.1999 AYM E.1999/24 K.1999/30: 442-444 iptal; RG 5.7.2000/24100 (GPT; Genspark esas no çelişkisi işaretledi).
