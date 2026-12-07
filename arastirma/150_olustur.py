@@ -1,6 +1,6 @@
 import json
 exec(open('arastirma/150_k.py').read())
-w=json.load(open('/tmp/claude-0/s/870215546705/scratchpad/w150.json'))
+w=json.load(open('arastirma/150_words.json'))
 EK=[x[2] for x in w]
 for i in range(len(EK)):
     if (EK[i].startswith("'") or EK[i].startswith("-")) and i>0: EK[i-1]=EK[i-1]+EK[i]; EK[i]=""

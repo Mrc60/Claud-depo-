@@ -661,3 +661,29 @@ TEK1 ilk olarak "bugün ne içerik yapalım" diye soracak. Yapılacak: KONU_FIKI
 - 07.12 19:4x (Hesap 3) #149 kapak başlığı TEK1 onaylı: 7 GAZETE / 2 GÜNDE KAPANDI; kapak renk: sansür mührü kırmızısı #A8322D / kurşun dizgi grisi #4A4D50; ton soğuk matbaa kurşun grisi. ChatGPT promptu verildi.
 - 07.12 20:47 (Hesap 3): TEK1 isteğiyle hafiza_hesap3.md (Hesap 3 kalıcı hafızası, oturum.py okuma listesine eklendi) + CALISMA_YONTEMI 4a (Hesap 2 görsel yöntemi, #148 ölçümü). #150 sahne panosu verildi; TEK1'in 3 kararı bekleniyor (günümüz görselleri renkli mi, 11 Atatürk kırpımı, 6 Toronto).
 - 07.12 21:0x (Hesap 3): #150 video yerelde üretildi (out/150_zina.mp4, 118,6 sn, 15 sahne); kontrol.py bolum 0 hata, video 0 hata 0 uyarı; sn1-sn4 gözle bakıldı. TEK1 onayı bekleniyor; sonra set/kapak.
+
+## 07.12.2026 21:28 DEVİR (Hesap 3 → sıradaki hesap): #150 Zina (kadın/erkek iki kural) — KALAN İŞLER
+TEK1: "hemen senle video yapmayacağım, eksiksiz kaydet". Video YAPILMADI; plan hazır, iki onay bekliyor.
+- DURUM: v1 video (15 sahne) TEK1 reddetti: "görseller seslendirme ile alakalı ilerlemiyor". v2 sahne planı kuruldu, episodes/150_zina.json güncel (commit e1e12f0 + bu commit).
+- Dosyalar: ses assets/ses/150_zina.mp3 (118,6 sn, TEK1 sesi); metin arastirma/150_senaryo.txt (md5 4b9275a4…); kelime zamanları arastirma/150_words.json (artık depoda); katalog arastirma/150_k.py; kurucu arastirma/150_olustur.py (çalıştır: python3 arastirma/150_olustur.py → episodes/150_zina.json; video: python3 run.py episodes/150_zina.json → out/150_zina.mp4).
+- v2 SAHNE PLANI (sn | ses | görsel | uyum):
+  1 0-5,5 "Aynı suç, iki kural" | 150_mahkeme_salonu_1902 (temsili, onaylı) | zayıf
+  2 5,5-11 1926 TCK | 150_tck765_m440 (belge 1) | evet
+  3 11-22 evli erkek karı koca gibi | 150_fevzi_cakmak_kizi_dugun (tekrar onaylı; #126 aynı kare) | kısmen
+  4 22-28 kadına tek ilişki / erkeğe süreklilik | 150_mahkeme_salon2 (günümüz, s-b, temsili; TEK1 "hangisi uygunsa koy") | kısmen
+  5 28-37 Pütürge, AYM 1968 ret | 150_puturge (s-b) | kısmen
+  6 37-42 Şabanözü mahkemesi 1996 | 150_mahkeme_turkiye (günümüz, s-b, temsili; TEK1 "mahkeme görseli bul, siyah beyaz") | evet
+  7 42-49 AYM iptal, Meclis'e 1 yıl | 115_anayasa_mah (günümüz, s-b; TEK1 "günümüz için uygunsa kullan"; #58/#60/#115 tekrar) | evet
+  8 49-62 süre doldu, 1997 | 150_tbmm_genelkurul2 (günümüz renkli, onaylı) | evet
+  9 62-72 Torbalı mahkemesi | 150_torbali_istasyon (s-b) | kısmen
+  10 72-88 1998 iptal, 1999 yürürlük, suç olmaktan çıktı | 150_rg23638_torbali_karar (belge 2) | evet
+  11 88-97 2004 yeni TCK, muhalefet | 150_tbmm_genelkurul (renkli, onaylı) | evet
+  12 97-102 AB karşı çıktı | 150_berlaymont (2024, s-b; eski Berlaymont fotoğrafı bulunamadı, TEK1 "yoksa bunu kullan") | evet
+  13 102-112 boşanma sebebi + soru | 150_bosanma_davasi (ABD Konsolosluk Mahkemesi İstanbul; TEK1 90 numarayı onayladı) | evet
+  14 112-119 kapanış | 150_kadinlar_ataturk | —
+- kontrol.py bolum: 1 HATA = sahne 13 #126'da kullanılmış (126_konsolosluk_bosanma_davasi.jpg). TEK1 bunu BİLMEDEN onay verdi; tekrar onayı SORULDU, cevap yok.
+- BEKLEYEN TEK1 KARARLARI: (1) sahne 13 tekrar onayı (onaylarsa 150_k.py 'bd' satırına on={"tekrar":...}; reddederse başka boşanma/aile görseli); (2) "bu planla video yap" onayı. Sonra: kontrol.py video + pano gözle, TEK1'e tam kalite gönder; onaydan sonra set + kapak ("seti ver" deyince).
+- Açık not: sahne 8'deki günümüz Meclis salonunun 1997'de de aynı salon olduğu doğrulanmadı (emin değilim). Sahne 13 görseli küçük (815 px), biraz bulanık.
+- Kullanılmayan indirilmiş görseller (assets/belgeler, v2'de yok): 150_ulucanlar_koridor, 150_sinop_koridor, 150_mahkeme_toronto, 150_adalet_heykeli_istanbul_barosu, 150_afet_inan_konferans, 150_bozkurt_portre, 150_yuzuk_eller. Yayından sonra DIZIN.md'ye #150 satırı eklenecek (sadece kullanılanlar).
+- Arama sonuçları (geçici, scratchpad, kaybolabilir): 5. tur 90 aday (çoğu çöp); yararlı Commons adları: "File:Çankırı location Şabanözü.png", "File:Rural Çankırı 2.jpg", "File:Gesluierde Turkse vrouw met parasol, SFA002002810.jpg" (Osmanlı dönemi, önerilmedi), "File:Torbali station.jpg", "File:Anavatan 1927.jpg". 6. tur: eski Berlaymont yok; "File:Courtroom in Turkey.JPG", "File:Mahkeme.jpg" indirildi.
+- DİĞER AÇIK İŞLER: #149 kapağı TEK1 ChatGPT'de yapıyor (başlık 7 GAZETE / 2 GÜNDE KAPANDI; set arastirma/set149.txt verildi). Millet Partisi önerisi (Kapatılan Partiler serisi) bekliyor. Filigran fikri beklemede.

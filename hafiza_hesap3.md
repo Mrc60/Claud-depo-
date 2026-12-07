@@ -28,5 +28,8 @@ Her sahnede kendime sorarım: "Ses şu an ne diyor, ekranda O mu görünüyor?" 
 - #150 v1: görseller sesle alakasız (TEK1: saçma). Eldekini dizdim, cümleye göre aramadım.
 - #150: modern Meclis'i siyah-beyaz yapıp söylemedim; Hukuk Mektebi tekrarını indirdikten sonra gördüm; kapanış görsel eksiğini sonda söyledim.
 
+## 07.12 21:2x yeni hata: tekrar kontrolü dosya adıyla kaçtı
+90 numaralı boşanma davası görselini DIZIN.md'de Commons adıyla aradım, yok dedim; ama #126'da yerel adla (126_konsolosluk_bosanma_davasi.jpg) kullanılmış. TEK1 tekrar olduğunu bilmeden onay verdi. ÖNLEM: grep'te Commons adı + konu kelimeleri (ör. "konsolosluk", "bosanma") ile ara; indirdikten hemen sonra kontrol.py gorsel/bolum çalıştır, ONAY İSTEMEDEN ÖNCE.
+
 ## Oturum kaydı (07.12.2026 20:5x kontrolü)
 - ~/.claude içinde ayrı bir Claude hafıza klasörü YOK; sadece bu oturumun konuşma kaydı var (06.12 19:19'dan beri, TEK1'in 113 mesajı). Tarandı; depoda eksik olan 3 TEK1 kuralı (görselde numara, en fazla 2 belge, tam kalite video) CLAUDE.md 6'ya yazıldı. Hesap 2'nin GİZLİ (kanal dışı) hafıza notu sadece konuşma kaydında; herkese açık depoya konmadı (kural).
