@@ -1,3 +1,4 @@
+- 07.12.2026 16:01 (Hesap 3): TEK1 onayıyla ortama 15 araştırma sitesi eklendi; test sonucu CLAUDE.md "AĞ İZNİ EK" satırında (9 açılıyor, 6 site tarafında kapalı, web.archive.org eklenemedi).
 - 07.12.2026 15:50 (Hesap 3): #150 aday zina: 5 rapor kaydedildi (arastirma/150_raporlar), RG 23638/22860/13243 + TBMM 7.1.1998 okundu, not arastirma/150_zina.md, puanlar RAPOR_PUANLARI.md. Senaryo TEK1 "senaryoya geç" bekliyor; görsel taranmadı.
 - 07.12.2026 14:41 (Hesap 3): #149 v2 (TEK1: İsmet Paşa görseli yok, kanun uzun): 24-30 sn yeni 149_ismet_lozan_portre (Meurisse 1922, BnF, kamu malı), kanun 30-37 sn (7,4 sn), 52-59 sn 144_ismet_portre (TEK1 depodan izni). kontrol video 0/0. TEK1 onayı bekleniyor.
 - 07.12.2026 11:28 (Hesap 3): #149 video yerelde üretildi (out/149_takrir_sukun.mp4, 99,8 sn, 14 sahne; Hesap 2 yöntemi). kontrol.py video 0 hata 0 uyarı; sn1-sn4 + pano gözle bakıldı. TEK1 video onayı bekleniyor; set/kapak onaydan sonra.
