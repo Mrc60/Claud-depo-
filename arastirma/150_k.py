@@ -35,3 +35,14 @@ def kirp(f):
     if rw/rh>9/16:
         cw=rh*9/16/W; a=min(max(x0+cx*(x1-x0)-cw/2,x0),x1-cw); return [round(a,3),y0,round(a+cw,3),y1]
     ch=rw*16/9/H; c=(y0+y1)/2; b=min(max(c-ch/2,y0),y1-ch); return [x0,round(b,3),x1,round(b+ch,3)]
+
+R2={"renkli":"TEK1 07.12 23:09 (renkli kalsın)"}
+K.update({
+'hm':k('150_hukuk_mektebi_acilis.jpg',"Ankara Adliye Hukuk Mektebi'nin açılış günü, 1925 · Cemal Işıksel, CC BY-SA 4.0","CC BY-SA 4.0","Hukuk Mektebi açılışında takım elbiseli kalabalık topluluk",.5),
+'sb':k('150_sabanozu_gumerdigin.jpg',"Gümerdiğin, Şabanözü, Çankırı (2007, günümüz) · Mulazimoglu, kamu malı","Kamu malı","Şabanözü'ne bağlı köyde evler, ağaçlar ve minare",.5),
+'tbb':k('150_tbmm_bina.jpg',"TBMM binası, Ankara (günümüz) · Makril, CC BY-SA 3.0","CC BY-SA 3.0","Meclis binası ve önündeki kabartmalı duvar",.5),
+'trb':k('150_torbali_bahar.jpg',"Torbalı, İzmir (günümüz) · Halit Edip Özcan, CC BY-SA 3.0","CC BY-SA 3.0","Torbalı'da zeytin ağaçları altında papatya tarlası",.5),
+'ap':k('150_avrupa_parlamentosu_2004.jpg',"Avrupa Parlamentosu genel kurul salonu, Brüksel, Haziran 2004 · CC BY 2.5","CC BY 2.5","Avrupa Parlamentosu'nun yarım daire genel kurul salonu",.5,on=R2),
+'brr':k('150_berlaymont_renkli.jpg',"Avrupa Komisyonu binası (Berlaymont), Brüksel (günümüz) · Cbliu, CC BY-SA 4.0","CC BY-SA 4.0","Brüksel'de Avrupa Komisyonu binası",.76,on=R2),
+})
+K['bd']=K['bd'][:7]+({"tekrar":"TEK1 07.12 23:09 (19 numara kalsın; #126 tekrarı)"},)+K['bd'][8:]
