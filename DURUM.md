@@ -695,3 +695,5 @@ TEK1: "hemen senle video yapmayacağım, eksiksiz kaydet". Video YAPILMADI; plan
 - 08.12.2026 02:0x Hesap 3: #150 v5 VİDEO: Releases video-2026-12 150_zina_r237.mp4 (TEK1 yeni ses 126,5 sn, "girebilirdi"; görsel planı v4). kontrol.py video 0 hata; sn1, sn4, sn5 gözle. TEK1 onayı bekleniyor, sonra set + kapak.
 
 - 08.12.2026 02:3x Hesap 3: #150 v6 VİDEO: Releases video-2026-12 150_zina_r238.mp4 (TEK1 net sesi %7,2 hızlandırıldı, 118,0 sn; görsel planı v4). kontrol.py video 0 hata; sn1+sn4 gözle. TEK1 onayı bekleniyor, sonra set + kapak. Not: ElevenLabs v4 Stability 81 netti ama uzundu; düşük stability "-yordu"yu "-yodu" okudu; çözüm: net sesi ffmpeg atempo ile hızlandırmak.
+
+- 08.12.2026 02:5x Hesap 3: #150 set verildi (arastirma/set150.txt, kontrol.py set 0 hata). Kapak görselleri: 150_mahkeme_salonu_1902, 150_tck765_m440, 126_noter_nikah_rorbye; kapak renk önerisi: terazi pirinci #B8913F / mahkeme cevizi #5A3B2A, ton soğuk taş grisi (TEK1 başlık seçimi bekleniyor).
