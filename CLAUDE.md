@@ -44,6 +44,7 @@ Her oturumda önce bu dosyayı oku ve kurallara uy.
 
 ## 2a. İKİ HESAP, TEK BEYİN (TEK1 kararı, 31.10.2026)
 TEK1 iki Claude hesabıyla çalışır; ikisi de AYNI dosyalarla, AYNI kurallarla, eşit yetkiyle çalışır (ayrıcalık yok, tek beyin). Ortak hafıza GitHub'dadır. Karar her zaman TEK1'in.
+- HESAPLAR (TEK1, 07.12.2026): Hesap 2 = claude.ai SOHBET (uygulamanın hafıza özelliği var, bu hafıza sadece Hesap 2'yi etkiler). Hesap 3 = Claude Code BULUT oturumu (uygulama hafızasını göremez/yazamaz; kalıcı hafızası depo: CLAUDE.md, HAFIZA.md, hafiza_hesap3.md). Hesap 1 06.12.2026'da kapatıldı, yerine Hesap 3 geldi. Ortak beyin depodur.
 - Oturum başında İLK komut `python3 oturum.py N` (03.12.2026, TEK1 onayı); sonra oku: CLAUDE.md, CALISMA_YONTEMI.md (adım adım iş sırası ve kontrol listeleri; TEK1 02.12.2026), HAFIZA.md (kalıcı tercihler), INCE_AYARLAR.md (TEK1'in hassas olduğu ince ayrıntılar, yorum tonu örnekleri; MUTLAKA), DURUM.md (şu anki işler), MESAJLAR.md, DEVIR.md (son görev devri; 05.12.2026). Yorum işi için beceriler/yorum-cevapla/SKILL.md + INCE_AYARLAR.md bölüm E.
 - Her iş başında `git pull`; yorum cevaplamadan hemen önce yorumlar/defter.json'u yeniden çek ve oku (iki hesap aynı yoruma yazmasın).
 - Aynı anda iki hesap çalışmaz. İş bitince DURUM.md'yi güncelle ve (TEK1 onayıyla) GitHub'a gönder ki diğer hesap görsün.
