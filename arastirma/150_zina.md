@@ -57,3 +57,9 @@ Hepsi `kontrol.py gorsel` 0 hata (2 uyarı gözle bakıldı: alakasız). Depoda 
 | 150_terazi_cizim.jpg | Adalet terazisi çizimi | TEMSİLİ | Pearson Scott Foresman, kamu malı | eşit ceza (1997 tasarı) |
 Belgeler (scratchpad'den sayfa görüntüsü alınacak): 765 m.440-441, RG 13243 (1969), RG 22860 (1996), TBMM 7.1.1998, RG 23638 (1999), 5237 (2005). Belgeler arka arkaya konmaz.
 Kullanılmadı: 1928 TBMM salonu (#53'te var), çarşaflı kadınlar (#66'da var), tokmaklar (Türk mahkemesinde yok, yanıltır), İncil üstünde yüzük (dinî metin).
+
+## TEK1 KARARLARI (07.12 17:44-17:54)
+- Kelepçe ve terazi KULLANILMAZ ("saçma, uydurma gibi duruyor, kanal kalitesini düşürür"). Ders: hazır stok/clipart görünümlü temsili görsel önerme. Yüzük (stok fotoğraf) de aynı türden, TEK1 kararı bekliyor.
+- Mahkeme salonu 1902 kullanılır.
+- Videoda yalnız 2 belge: assets/belgeler/150_tck765_m440.jpg (1926 m.440, mevzuat sitesinin yeni dizilmiş metni, orijinal RG değil) ve 150_rg23638_torbali_karar.jpg (RG 13.3.1999 s.7). Gerisi senaryoya göre görsel.
+- TEK1'e görsel gönderirken her görselin üstünde NUMARA olur.
