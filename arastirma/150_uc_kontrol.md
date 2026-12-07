@@ -1,5 +1,9 @@
 # #150 — 3 KONTROL (Claude ilk taslak, 192 kelime) — Hesap 3, 07.12.2026
-senaryo_md5: 2f1405947df879688bb7fe298e86103e
+senaryo_md5: 6c82a9d62f46c62d1dcd85daa9825c4d
+
+## EK (07.12 18:3x, TEK1: 2004'ü ekle)
+- 2004 satırı: HÜ4 + SEL + YTK okundu. Parti/kişi adı metne konmadı (FB siyasi risk); 'Muhalefet' ve 'Avrupa Birliği' kurum olarak. 2018 Erdoğan sözü tek kaynak, eklenmedi.
+- Hukuk: AB 'karşı çıktı' SEL'deki 'müzakere tarihi vermemekle tehdit' ifadesinin yumuşatılmışı; abartı yok. SONUÇ: TEMİZ
 
 ## 1. KAYNAK
 - Her cümle kaynağından yeniden açıldı; tablo arastirma/150_kaynak_tablosu.md (15 satır), bilgi satırlarında en az 2 okunmuş kaynak.

@@ -9,6 +9,9 @@ TBM = TBMM Tutanak Dergisi 7.1.1998 (D20 C42 B39), Ali Günay konuşması — be
 HÜ8 = Hürriyet 12.10.1998, "Meclis işe zina yasasıyla başlıyor" — ben okudum
 HÜ9 = Hürriyet 14.3.1999, Anayasa Mahkemesi 440 iptali haberi — ben okudum
 MİL = Milliyet 13.9.1997, Işılay Saygın eşit ceza tasarısı haberi — ben okudum
+HÜ4 = Hürriyet 13.9.2004, "Zina tartışması" (basın özeti) — ben okudum
+SEL = Hürriyet, Abdulkadir Selvi, "Zinadaki hassas kriterler" (2018) — ben okudum
+YTK = 5237 sayılı Türk Ceza Kanunu, mevzuat.gov.tr PDF (kabul 26/9/2004; metinde 'zina' 0 kez) — ben okudum
 TMK = 4721 sayılı Türk Medeni Kanunu m.161, mevzuat.gov.tr PDF — ben okudum
 
 | Cümle | Kaynak | Kaynaktaki birebir ifade |
@@ -26,5 +29,7 @@ TMK = 4721 sayılı Türk Medeni Kanunu m.161, mevzuat.gov.tr PDF — ben okudum
 | Torbalıda bir mahkeme. Bir kadının zina davasında, bunun eşitliğe aykırı olduğunu söyleyerek Anayasa Mahkemesine başvurdu. | R99, HÜ9 | R99: "İTİRAZ YOLUNA BAŞVURAN : Torbalı Asliye Ceza Mahkemesi", "Zina suçundan açılan kamu davasında", "TCK.nun 441. maddesinin yürürlükten kalkması nedeni ile davamızın konusu evli kadının zinasını öngören TCK.nun 440. maddenin yürürlükte kaldığı ve böylece ... evli kadına göre ayrıcalıklı durumda bulunduğu bunun da Anayasa'nın 10. maddesinde yer alan eşitlik ilkesine aykırı düştüğü"; HÜ9: "hakkında zina davası açılan ... ismi ise suçun niteliği nedeniyle gizli tutulan Torbalı'da oturan bir kadın" |
 | 1998 yılında kadına ilişkin madde de iptal edildi. Gerekçe: kanun önünde eşitlik. | R99, MEV, AYM | R99: "Karar Günü : 23/6/1998", "karının zinasının eşitlik ilkesine aykırılık oluşturduğu gerekçesiyle iptaline"; MEV: "Madde 440 – (İptal: Ana. Mah'nin 23/6/1998 tarih ve E.1998/3, K.1998/28 Sayılı Kararı ile)"; AYM 1998/28: karar tarihi 1998-06-23, konu "440. maddesinin Anayasa'nın 10. maddesine aykırılığı" (Anayasa m.10 = kanun önünde eşitlik; R99: "kanunlar önünde eşitlik ilkesi") |
 | Karar 1999 Martında yürürlüğe girdi ve zina, ceza kanununda suç olmaktan çıktı. | R99, HÜ9, AYM | R99: Resmî Gazete 13 Mart 1999 sayı 23638 (yürürlük için ayrı gün belirlenmedi); AYM 1998/28: resmiGazeteTarihi 1999-03-13; HÜ9: "gerekçeli iptal kararı, dünkü Resmi Gazete'de yayımlanarak yürürlüğe girdi", "Türk Ceza Kanunu'ndan zina suçu kalktı" |
+| Peki hikâye burada bitti mi? | anlatım | soru; cevabı sonraki satır |
+| 2004 yılında yeni Türk Ceza Kanunu hazırlanırken zinanın yeniden suç sayılması gündeme geldi. Muhalefet sert tepki gösterdi, Avrupa Birliği de karşı çıktı. Sonunda yeni kanunda zina yer almadı. | HÜ4, SEL, YTK | HÜ4 (13.9.2004): "AKP hükümetinin zinayı Türk Ceza Kanunu'nda yeniden suç olarak tanımlama girişimi Türk basınında en çok tartışılan konu oldu"; SEL: "2004 yılında gündeme geldiğinde kıyamet kopmuştu. Muhalefet sert tepki göstermiş, Avrupa Birliği müzakere tarihi vermemekle tehdit etmişti", "AK Parti, 2004 yılında CHP ile anlaşarak yeni TCK'yı Meclis'e sunuyor. Ancak zina ile ilgili düzenleme yer almıyor"; YTK: Kabul Tarihi 26/9/2004, metinde 'zina' geçmiyor |
 | Bugün ise Medeni Kanuna göre bir boşanma sebebi. | TMK, HÜ9 | TMK m.161: "Eşlerden biri zina ederse, diğer eş boşanma davası açabilir."; HÜ9: "zina sadece Medeni Kanun çerçevesinde boşanma gerekçesi olarak ele alınabilecek" |
 | Peki asıl soru şu: Bu eşitliği Meclis mi sağlamalıydı… yoksa mahkemeler mi? Sizce? | anlatım | kapanış sorusu; iki taraf belgeli: mahkemeler iptal etti (R96, R99), Meclis süreyi doldurdu (TBM, HÜ8) |
