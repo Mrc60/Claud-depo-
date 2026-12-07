@@ -1,56 +1,14 @@
 {
  "bolum": "150",
  "min_w": 600,
- "sorgular": [],
+ "sorgular": [
+  "Torbalı", "Pütürge", "Şabanözü", "Malatya Pütürge",
+  "Anayasa Mahkemesi Ankara", "Constitutional Court of Turkey",
+  "Grand National Assembly of Turkey 1990s", "TBMM Genel Kurul Salonu", "Grand National Assembly of Turkey building Ankara",
+  "Turkish women 1930s", "Türk kadınları 1930", "Turkish family 1930s",
+  "Turkish wedding 1930s", "Ankara Adliye", "Turkish court 1930s",
+  "Turkey Nationaal Archief 1960s women", "Istanbul women 1950s"
+ ],
  "incele": [],
- "indir": [
-  {
-   "file": "File:Court room in old city hall, Toronto.jpg",
-   "ad": "150_mahkeme_salonu_toronto.jpg"
-  },
-  {
-   "file": "File:StateLibQld 2 125323 Gympie Courthouse, interior view, 1902.jpg",
-   "ad": "150_mahkeme_salonu_1902.jpg"
-  },
-  {
-   "file": "File:Prison corridor Ulucanlar Prison Museum Ankara 2025.jpg",
-   "ad": "150_ulucanlar_koridor.jpg"
-  },
-  {
-   "file": "File:Sinop Prison corridor 9328.jpg",
-   "ad": "150_sinop_cezaevi.jpg"
-  },
-  {
-   "file": "File:Groom touching wedding band (Unsplash).jpg",
-   "ad": "150_yuzuk_eller.jpg"
-  },
-  {
-   "file": "File:Lady Justice statue-Istanbul Bar Association (İstanbul Barosu).jpg",
-   "ad": "150_adalet_heykeli_istanbul_barosu.jpg"
-  },
-  {
-   "file": "File:Balance - Scales of Justice (PSF).png",
-   "ad": "150_terazi_cizim.jpg"
-  },
-  {
-   "file": "File:Handcuffs - 19-20c - Museum of Moscow.jpg",
-   "ad": "150_eski_kelepce.jpg"
-  },
-  {
-   "file": "File:Əhməd bəy Ağaoğlu Şükrü Saracoğlu və Mahmud Əsəd Bozqurd.jpg",
-   "ad": "150_agaoglu_saracoglu_bozkurt.jpg"
-  },
-  {
-   "file": "File:1927 03 10 Serveti Funun Mahmut Esat Bey.jpg",
-   "ad": "150_bozkurt_servetifunun_1927a.jpg"
-  },
-  {
-   "file": "File:Serveti funun-1927-03-10-1 Mahmut Esat Bozkurt.jpg",
-   "ad": "150_bozkurt_servetifunun_1927b.jpg"
-  },
-  {
-   "file": "File:Afet İnan'ın kadın haklarına dair verdiği konferanstan sonra (2).jpg",
-   "ad": "150_afet_inan_konferans.jpg"
-  }
- ]
+ "indir": []
 }
