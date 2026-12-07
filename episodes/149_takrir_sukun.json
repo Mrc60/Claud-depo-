@@ -45,6 +45,12 @@
    [
     [
      23.84,
+     30.0
+    ]
+   ],
+   [
+    [
+     30.0,
      37.36
     ]
    ],
@@ -104,7 +110,7 @@
    ]
   ]
  },
- "surum": 1,
+ "surum": 2,
  "segments": [
   {
    "say": "Bir gazete, tek bir kelime yüzünden kapatılabilir mi?",
@@ -264,11 +270,11 @@
    }
   },
   {
-   "say": "Şeyh Said isyanı sürerken, Başbakan İsmet Paşa, Meclise Takrir-i Sükûn Kanununu getirdi. Yani, huzuru sağlama kanununu. Bu kanunla hükümet, düzeni bozduğunu düşündüğü yayınları yasaklayabilecek,",
-   "caption": "Şeyh Said isyanı sürerken, Başbakan İsmet Paşa, Meclise Takrir-i Sükûn Kanunu'nu getirdi. Yani, huzuru sağlama kanununu. Bu kanunla hükümet, düzeni bozduğunu düşündüğü yayınları yasaklayabilecek,",
+   "say": "Şeyh Said isyanı sürerken, Başbakan İsmet Paşa, Meclise Takrir-i Sükûn Kanununu getirdi.",
+   "caption": "Şeyh Said isyanı sürerken, Başbakan İsmet Paşa, Meclise Takrir-i Sükûn Kanunu'nu getirdi.",
    "key": [],
    "scene": "photo",
-   "gorunen": "Takrir-i Sükûn Kanunu metni: birinci madde",
+   "gorunen": "Takım elbiseli, bıyıklı İsmet Paşa yakın portre",
    "bolumler": [
     {
      "start": 23.84,
@@ -284,7 +290,31 @@
      "start": 27.74,
      "end": 30.0,
      "n": 4
-    },
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/149_ismet_lozan_portre.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.073,
+     0.07,
+     0.776,
+     0.97
+    ],
+    "odak_y": 0.3,
+    "baslik": "İsmet Paşa, Lozan 1922 (Agence Meurisse, BnF) · kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Yani, huzuru sağlama kanununu. Bu kanunla hükümet, düzeni bozduğunu düşündüğü yayınları yasaklayabilecek,",
+   "caption": "Yani, huzuru sağlama kanununu. Bu kanunla hükümet, düzeni bozduğunu düşündüğü yayınları yasaklayabilecek,",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Takrir-i Sükûn Kanunu metni: birinci madde",
+   "bolumler": [
     {
      "start": 30.0,
      "end": 32.96,
@@ -438,7 +468,7 @@
    "caption": "İsmet Paşa ise kanunu gerekli gördü. Kanun, 22 ret oyuna karşı 122 oyla kabul edildi.",
    "key": [],
    "scene": "photo",
-   "gorunen": "Ağaçların önünde ayakta duran Kâzım Karabekir Paşa ve yanındakiler",
+   "gorunen": "Takım elbiseli, bıyıklı İsmet Paşa portresi",
    "bolumler": [
     {
      "start": 52.24,
@@ -462,19 +492,22 @@
     }
    ],
    "image": {
-    "local": "assets/belgeler/149_karabekir_cnk1924b.jpg",
+    "local": "assets/belgeler/144_ismet_portre.jpg",
     "fit": "doldur",
     "hiz": 1.0,
     "kirp": [
-     0.269,
+     0.112,
      0,
-     0.631,
+     0.888,
      1
     ],
     "odak_y": 0.3,
-    "baslik": "Kâzım Karabekir Paşa ve heyeti, Çanakkale 1924 · kamu malı",
+    "baslik": "İsmet Paşa portresi · kamu malı",
     "kaynak": "Commons",
-    "lisans": "Kamu malı"
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 07.12 (yeni görsel bulunamazsa depodan kullan; Commons'ta tek yeni İsmet Paşa portresi çıktı)"
+    }
    }
   },
   {

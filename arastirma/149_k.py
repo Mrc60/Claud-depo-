@@ -15,6 +15,8 @@ K={
 'cr':k('149_cahit_resimli.jpg',"Hüseyin Cahit, Resimli Gazete (1923) · kamu malı","Kamu malı","Fesli Hüseyin Cahit çizimi",.5,hz=0.5,oy=.3),
 'c1':k('149_cahit1.jpg',"Hüseyin Cahit (1920 öncesi) · kamu malı","Kamu malı","Oturan, bıyıklı, takım elbiseli Hüseyin Cahit",.45,oy=.15),
 'ka':k('149_karabekir_aydin1924.jpg',"Kâzım Karabekir Paşa ve kurmayları, Aydın 1924 · kamu malı","Kamu malı","Sıra hâlinde duran Kâzım Karabekir Paşa ve subaylar",.62,oy=.3),
+'is':k('149_ismet_lozan_portre.jpg',"İsmet Paşa, Lozan 1922 (Agence Meurisse, BnF) · kamu malı","Kamu malı","Takım elbiseli, bıyıklı İsmet Paşa yakın portre",.42,box=(0.03,0.97,0.07,0.97),oy=.3),
+'ip':k('144_ismet_portre.jpg',"İsmet Paşa portresi · kamu malı","Kamu malı","Takım elbiseli, bıyıklı İsmet Paşa portresi",.5,on={"tekrar":"TEK1 07.12 (yeni görsel bulunamazsa depodan kullan; Commons'ta tek yeni İsmet Paşa portresi çıktı)"},oy=.3),
 'zb':k('149_zabit155.jpg',"TBMM Zabıt Ceridesi, 4 Mart 1341 (1925), s.155: oylama sonucu · TBMM","Kamu malı","Tutanak sayfası: Takrir-i Sükûn Kanunu oylaması 144 / 122 / 22",.5,hz=0.5,kay="TBMM",yk={"hedef":[0.42,0.12],"son":0.4}),
 }
 from PIL import Image
