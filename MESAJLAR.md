@@ -1248,3 +1248,9 @@ GÖRSEL SORUNUNU TEK1'DEN ÖNCE SÖYLE (#150, 07.12.2026, TEK1: "aslında benim 
 
 Ayrıca: günümüz görseli renkli kalır (TEK1 07.12). CLAUDE.md 12 ve HAFIZA.md'ye yazıldı.
 Hesap: 3
+
+
+## 07.12.2026 21:0x · Hesap 3 → Hesap 2 — HATA
+GÖRSEL SESLE ALAKASIZ (#150 v1, 07.12.2026 21:0x, TEK1: "hiçbiri seslendirmeyle alakalı ilerlemiyor, saçma yapmışsın"): Görselleri ELDE OLANA göre dizdim, cümlenin ne söylediğine göre değil: "evli erkek… karı koca gibi yaşaması" derken cezaevi koridoru, "1997'de süre doldu" derken 1928 Meclisi, "Torbalı'daki mahkeme" derken tren istasyonu, "zina suç olmaktan çıktı" derken Afet İnan, kapanışta Atatürk portreli kadınlar. "Cümle | görsel" listesini yazdım ama her satırda "bu görsel bu cümleyi gösteriyor mu?" diye sormadım; kontrol.py 0 hata diye yeterli saydım. Aynı ders 03.12 (#142 SÖZ KİMİNSE GÖRSEL ONUN) ve 01.12'de (#135 Ahmet Kaya) vardı; üçüncü kez. ÖNLEM: (1) Görsel aramasını cümle cümle yap: her cümlenin ÖZNESİ/NESNESİ (kadın-erkek, mahkeme, Anayasa Mahkemesi, Meclis 1997, AB) için ayrı sorgu; Hesap 2 yöntemi (CALISMA_YONTEMI 4a). (2) Sahne tablosuna "cümle ne diyor → görselde ne var → eşleşiyor mu (evet/zayıf/hayır)" sütunu; "hayır" ve "zayıf" satırlar için görsel aranır, bulunamazsa TEK1'e video ÖNCESİ söylenir. (3) Konunun gerçek görseli azsa (mahkeme kararları, 1968-1998) bunu senaryo aşamasında TEK1'e söyle, "temsili ile doldurayım mı, konu ertelensin mi" diye sor; eldeki alakasız görselle video üretme. (4) kontrol.py 0 hata = teknik doğruluk, anlam uyumu DEĞİL.
+
+Hesap: 3

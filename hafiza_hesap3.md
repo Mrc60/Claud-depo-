@@ -17,11 +17,15 @@ Sorunu TEK1 bulmadan ben bulmalıyım. Her teslimden önce kendime şu soruyu so
 10. TEK1'e görsel: her görselin üstünde numara. Videoda en fazla 2 belge, art arda değil. Video tam kalite gönderilir.
 11. Her rapor: saat oturum.py'den; ne yapıldı / ne kontrol edildi / ne kontrol edilemedi / onay gereken; "Hesap: 3".
 
+## EN ÖNEMLİ: GÖRSEL = CÜMLE (3. kez çiğnendi, 07.12)
+Her sahnede kendime sorarım: "Ses şu an ne diyor, ekranda O mu görünüyor?" Cevap 'hayır' ya da 'zayıf' ise o sahne bitmemiştir. kontrol.py 0 hata anlam uyumunu ölçmez.
+
 ## 07.12.2026 hatalarım (kısa)
 - YEDEK.md'ye bakmadan aramaya başladım; Commons'a doğrudan istek (429); indir adında uzantı yoktu.
 - Kelepçe/terazi önerdim (TEK1: kanal kalitesini düşürür).
 - Pütürge itiraz yılını yanlış yazdım (itiraz 25.12.1967, ret 1968).
 - #149 v1 açılış sorusu yanlış ima; metin 260 kelime; v2 sıkıcı; v3 yüzeysel; sert satırı süre için kestim.
+- #150 v1: görseller sesle alakasız (TEK1: saçma). Eldekini dizdim, cümleye göre aramadım.
 - #150: modern Meclis'i siyah-beyaz yapıp söylemedim; Hukuk Mektebi tekrarını indirdikten sonra gördüm; kapanış görsel eksiğini sonda söyledim.
 
 ## Oturum kaydı (07.12.2026 20:5x kontrolü)
