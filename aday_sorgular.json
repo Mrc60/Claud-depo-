@@ -1,25 +1,25 @@
 {
  "bolum": "150",
  "min_w": 600,
- "tur": 3,
+ "tur": 4,
  "sorgular": [],
  "incele": [],
  "indir": [
   {
-   "file": "File:Turkish holiday.jpg",
-   "ad": "150_kadinlar_yuruyus.jpg"
+   "file": "File:Courtroom in Turkey.JPG",
+   "ad": "150_mahkeme_turkiye_renkli.jpg"
   },
   {
-   "file": "File:Torbalı in Spring, İzmir - panoramio.jpg",
-   "ad": "150_torbali_bahar.jpg"
+   "file": "File:Mahkeme.jpg",
+   "ad": "150_mahkeme_salon2_renkli.jpg"
   },
   {
-   "file": "File:European Parliament hemicycle Brussels 200406.jpg",
-   "ad": "150_avrupa_parlamentosu_2004.jpg"
+   "file": "File:Lady Justice statue-Istanbul Bar Association (İstanbul Barosu).jpg",
+   "ad": "150_adalet_heykeli_renkli.jpg"
   },
   {
-   "file": "File:Berlaymont building 2024.jpg",
-   "ad": "150_berlaymont_renkli.jpg"
+   "file": "File:Constitutional Court of Turkey.jpg",
+   "ad": "150_aym_renkli.jpg"
   }
  ]
 }
