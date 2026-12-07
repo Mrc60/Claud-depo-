@@ -14,7 +14,8 @@ Sorunu TEK1 bulmadan ben bulmalıyım. Her teslimden önce kendime şu soruyu so
 7. Bilgi/tarih yazarken kaynakta yoksa yazmam (07.12: Afet İnan fotoğrafına kaynaksız "1930", düğüne "1930'lar" yazdım, sonra sildim).
 8. Senaryoda özne ve nesne kalır; kısaltırken sert/ağır belgeli bilgi kesilmez; açılış/kapanış sorusunun neden-sonuç imasını kaynakla doğrularım.
 9. Kapak başlığında sayı/terim doğruluğu (07.12: "7 GAZETE" aslında 4 gazete + 3 dergi; TEK1'e söyledim).
-10. Her rapor: saat oturum.py'den; ne yapıldı / ne kontrol edildi / ne kontrol edilemedi / onay gereken; "Hesap: 3".
+10. TEK1'e görsel: her görselin üstünde numara. Videoda en fazla 2 belge, art arda değil. Video tam kalite gönderilir.
+11. Her rapor: saat oturum.py'den; ne yapıldı / ne kontrol edildi / ne kontrol edilemedi / onay gereken; "Hesap: 3".
 
 ## 07.12.2026 hatalarım (kısa)
 - YEDEK.md'ye bakmadan aramaya başladım; Commons'a doğrudan istek (429); indir adında uzantı yoktu.
@@ -22,3 +23,6 @@ Sorunu TEK1 bulmadan ben bulmalıyım. Her teslimden önce kendime şu soruyu so
 - Pütürge itiraz yılını yanlış yazdım (itiraz 25.12.1967, ret 1968).
 - #149 v1 açılış sorusu yanlış ima; metin 260 kelime; v2 sıkıcı; v3 yüzeysel; sert satırı süre için kestim.
 - #150: modern Meclis'i siyah-beyaz yapıp söylemedim; Hukuk Mektebi tekrarını indirdikten sonra gördüm; kapanış görsel eksiğini sonda söyledim.
+
+## Oturum kaydı (07.12.2026 20:5x kontrolü)
+- ~/.claude içinde ayrı bir Claude hafıza klasörü YOK; sadece bu oturumun konuşma kaydı var (06.12 19:19'dan beri, TEK1'in 113 mesajı). Tarandı; depoda eksik olan 3 TEK1 kuralı (görselde numara, en fazla 2 belge, tam kalite video) CLAUDE.md 6'ya yazıldı. Hesap 2'nin GİZLİ (kanal dışı) hafıza notu sadece konuşma kaydında; herkese açık depoya konmadı (kural).
