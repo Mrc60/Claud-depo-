@@ -1,5 +1,10 @@
 # #150 — 3 KONTROL (Claude ilk taslak, 192 kelime) — Hesap 3, 07.12.2026
-senaryo_md5: 6c82a9d62f46c62d1dcd85daa9825c4d
+senaryo_md5: 52704239f441baf3b185518a57b555b4
+
+## GPT DÖNÜŞÜ (07.12, TEK1 metni GPT'de yazdırdı; ham: 150_senaryo_gpt_ham.txt, Claude v2: 150_senaryo_v2_claude.txt)
+- Kaynak: her cümle tablodaki birebir ifadeyle yeniden karşılaştırıldı. Yeni ifadeler: "süreklilik kazanması" (R96 "bir arada bulunmayı şart koştuğu", SEL "erkeğe devamlılık gibi bir ayrıcalık"); "Bu eşitsizliğe ... itiraz etti" (AYM 1968/56 konu: Anayasa m.12 eşitlik); "kadına ilişkin düzenlemenin de eşitliğe aykırı" (R99 başvuru gerekçesi). GPT yeni tarih/sayı/isim eklemedi. "Gerekçe açıktı" çıkarıldı -> "Gerekçe:" (1998 kararı oyçokluğu; "açıktı" tartışmasız gibi ima ediyor). SONUÇ: TEMİZ
+- Hukuk: kişi adı yok; yeni kapanış sorusu (aldatma yeniden suç sayılmalı mı) bugünkü siyasi tartışmaya dokunuyor (2018 hükümet çalışması, SEL); taraf tutmuyor, iki seçenek eşit. FB siyasi dağıtım riski TEK1'e söylenecek. SONUÇ: TEMİZ (risk bildirildi)
+- Anlam: soru videoda cevaplanmıyor, izleyici görüşüne açık (kural uygun). 1997/1998/1999 sırası net. SONUÇ: TEMİZ
 
 ## EK (07.12 18:3x, TEK1: 2004'ü ekle)
 - 2004 satırı: HÜ4 + SEL + YTK okundu. Parti/kişi adı metne konmadı (FB siyasi risk); 'Muhalefet' ve 'Avrupa Birliği' kurum olarak. 2018 Erdoğan sözü tek kaynak, eklenmedi.
