@@ -1,18 +1,29 @@
 {
  "bolum": "149",
  "min_w": 300,
- "sorgular": [
-  "İsmet İnönü 1925",
-  "İsmet İnönü 1924",
-  "İsmet Pasha 1925",
-  "İsmet Pasha 1924",
-  "İsmet İnönü 1920s",
-  "Ismet Inonu prime minister",
-  "İsmet Paşa Başvekil",
-  "İsmet İnönü 1923",
-  "Ismet Pasha Lausanne",
-  "İsmet İnönü 1926"
+ "sorgular": [],
+ "incele": [
+  "File:Ismet Pacha, délégué du gouvernement d'Angora (gros plan) - btv1b9053944w.jpg",
+  "File:La Conférence de Lausanne - Ismet Pacha (gros plan magnesium) - btv1b9053943g.jpg",
+  "File:Pietro Canonica, 1927 - Museo Pietro Canonica - Villa Borghese - Rome, Italy - DSC05054.jpg",
+  "File:PM Ismet Inonu.jpg"
  ],
- "incele": [],
- "indir": []
+ "indir": [
+  {
+   "file": "File:Ismet Pacha, délégué du gouvernement d'Angora (gros plan) - btv1b9053944w.jpg",
+   "ad": "149_ismet_lozan_portre.jpg"
+  },
+  {
+   "file": "File:La Conférence de Lausanne - Ismet Pacha (gros plan magnesium) - btv1b9053943g.jpg",
+   "ad": "149_ismet_lozan_yakin.jpg"
+  },
+  {
+   "file": "File:Pietro Canonica, 1927 - Museo Pietro Canonica - Villa Borghese - Rome, Italy - DSC05054.jpg",
+   "ad": "149_ismet_1927.jpg"
+  },
+  {
+   "file": "File:PM Ismet Inonu.jpg",
+   "ad": "149_ismet_ayakta.jpg"
+  }
+ ]
 }
