@@ -1,14 +1,28 @@
 {
  "bolum": "150",
  "min_w": 600,
- "sorgular": [
-  "Torbalı", "Pütürge", "Şabanözü", "Malatya Pütürge",
-  "Anayasa Mahkemesi Ankara", "Constitutional Court of Turkey",
-  "Grand National Assembly of Turkey 1990s", "TBMM Genel Kurul Salonu", "Grand National Assembly of Turkey building Ankara",
-  "Turkish women 1930s", "Türk kadınları 1930", "Turkish family 1930s",
-  "Turkish wedding 1930s", "Ankara Adliye", "Turkish court 1930s",
-  "Turkey Nationaal Archief 1960s women", "Istanbul women 1950s"
- ],
+ "sorgular": [],
  "incele": [],
- "indir": []
+ "indir": [
+  {
+   "file": "File:Torbalı railway station 01.jpg",
+   "ad": "150_torbali_istasyon.jpg"
+  },
+  {
+   "file": "File:Pötürge.jpeg",
+   "ad": "150_puturge.jpg"
+  },
+  {
+   "file": "File:Grand National Assembly of Turkey.jpg",
+   "ad": "150_tbmm_genelkurul.jpg"
+  },
+  {
+   "file": "File:Grand National Assembly of Turkey MPs in June 2015.jpg",
+   "ad": "150_tbmm_genelkurul2.jpg"
+  },
+  {
+   "file": "File:Ankara Adliye Hukuk Mektebi Hocaları.jpg",
+   "ad": "150_hukuk_mektebi_hocalari.jpg"
+  }
+ ]
 }
