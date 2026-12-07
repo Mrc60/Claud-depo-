@@ -23,6 +23,7 @@ K={
 'm1':k('150_mahkeme_turkiye.jpg',"Türkiye'de bir mahkeme salonu (temsili, günümüz) · Vikiçizer, CC BY-SA 3.0","CC BY-SA 3.0","Boş mahkeme salonu, duvarda \"Adalet mülkün temelidir\" yazısı",.5,on=T2),
 'm2':k('150_mahkeme_salon2.jpg',"Türkiye'de bir mahkeme salonu (temsili, günümüz) · Vikiçizer, CC BY-SA 3.0","CC BY-SA 3.0","Hâkim kürsüsü, Türk bayrağı ve Atatürk büstü",.45,on=T2),
 'ab':k('150_berlaymont.jpg',"Avrupa Komisyonu binası (Berlaymont), Brüksel (günümüz) · Cbliu, CC BY-SA 4.0","CC BY-SA 4.0","Brüksel'de Avrupa Komisyonu binası",.76),
+'ay':k('115_anayasa_mah.jpg',"Anayasa Mahkemesi binası, Ankara (günümüz) · Murat Karabulut (VOA), kamu malı","Kamu malı","Anayasa Mahkemesi binasının önü, tabelası ve bayrak",.75,on={"tekrar":"TEK1 07.12 (AYM binası günümüz için uygunsa kullan)"}),
 'bd':k('150_bosanma_davasi.jpg',"İstanbul'da bir boşanma davası (ABD Konsolosluk Mahkemesi) · kamu malı","Kamu malı","Masa başında oturan yargıçlar ve ayakta konuşan avukat",.5),
 }
 from PIL import Image

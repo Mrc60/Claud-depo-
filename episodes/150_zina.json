@@ -379,7 +379,7 @@
    "caption": "Anayasa Mahkemesi, erkeğe ilişkin maddeyi oybirliğiyle iptal etti ve Meclis'e bir yıl süre verdi.",
    "key": [],
    "scene": "photo",
-   "gorunen": "Elinde terazi ve kılıç tutan adalet heykeli",
+   "gorunen": "Anayasa Mahkemesi binasının önü, tabelası ve bayrak",
    "bolumler": [
     {
      "start": 42.4,
@@ -403,21 +403,20 @@
     }
    ],
    "image": {
-    "local": "assets/belgeler/150_adalet_heykeli_istanbul_barosu.jpg",
+    "local": "assets/belgeler/115_anayasa_mah.jpg",
     "fit": "doldur",
     "hiz": 1.0,
     "kirp": [
+     0.592,
      0,
-     0.079,
-     1,
-     0.921
+     0.908,
+     1
     ],
-    "odak_y": 0.3,
-    "baslik": "Adalet heykeli, İstanbul Barosu binası (günümüz) · Yair Haklai, CC BY-SA 4.0",
+    "baslik": "Anayasa Mahkemesi binası, Ankara (günümüz) · Murat Karabulut (VOA), kamu malı",
     "kaynak": "Commons",
-    "lisans": "CC BY-SA 4.0",
+    "lisans": "Kamu malı",
     "onay": {
-     "temsili": "TEK1 07.12 (mahkeme salonu kullanılsın; temsili görsel izni)"
+     "tekrar": "TEK1 07.12 (AYM binası günümüz için uygunsa kullan)"
     }
    }
   },
