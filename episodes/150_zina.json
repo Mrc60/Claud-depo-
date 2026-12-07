@@ -1,0 +1,766 @@
+{
+ "series": "Sıradan Değil",
+ "voice": "ana",
+ "takip_cagrisi": false,
+ "episode": 150,
+ "slug": "zina",
+ "title": "Zina suçu: kadına ayrı, erkeğe ayrı kural",
+ "youtube_title": "",
+ "youtube_description": "",
+ "sources": [
+  "765 sayılı TCK m.440-441 (mevzuat.gov.tr)",
+  "AYM E.1968/13 K.1968/56 (RG 8.7.1969)",
+  "AYM E.1996/15 K.1996/34 (RG 27.12.1996)",
+  "AYM E.1998/3 K.1998/28 (RG 13.3.1999)",
+  "TBMM Tutanak Dergisi 7.1.1998",
+  "4721 sayılı TMK m.161"
+ ],
+ "acilis": "Aynı suç…\nİki ayrı kural",
+ "dis_ses": {
+  "file": "assets/ses/150_zina.mp3",
+  "kesimler": [
+   [
+    [
+     0,
+     5.5
+    ]
+   ],
+   [
+    [
+     5.5,
+     11.06
+    ]
+   ],
+   [
+    [
+     11.06,
+     21.94
+    ]
+   ],
+   [
+    [
+     21.94,
+     27.94
+    ]
+   ],
+   [
+    [
+     27.94,
+     36.88
+    ]
+   ],
+   [
+    [
+     36.88,
+     42.4
+    ]
+   ],
+   [
+    [
+     42.4,
+     49.16
+    ]
+   ],
+   [
+    [
+     49.16,
+     62.46
+    ]
+   ],
+   [
+    [
+     62.46,
+     71.9
+    ]
+   ],
+   [
+    [
+     71.9,
+     82.34
+    ]
+   ],
+   [
+    [
+     82.34,
+     88.18
+    ]
+   ],
+   [
+    [
+     88.18,
+     94.42
+    ]
+   ],
+   [
+    [
+     94.42,
+     105.02
+    ]
+   ],
+   [
+    [
+     105.02,
+     118.6
+    ]
+   ]
+  ]
+ },
+ "segments": [
+  {
+   "say": "Aynı suç… Ama kadın için başka, erkek için başka bir kural vardı.",
+   "caption": "Aynı suç… Ama kadın için başka, erkek için başka bir kural vardı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Boş, eski bir mahkeme salonu: kürsü, sıralar, parmaklık",
+   "bolumler": [
+    {
+     "start": 0,
+     "end": 1.74,
+     "n": 4
+    },
+    {
+     "start": 1.74,
+     "end": 3.46,
+     "n": 4
+    },
+    {
+     "start": 3.46,
+     "end": 5.2,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/150_mahkeme_salonu_1902.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.304,
+     0,
+     0.696,
+     1
+    ],
+    "baslik": "Mahkeme salonu, 1902 (temsili; State Library Queensland) · kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı",
+    "onay": {
+     "temsili": "TEK1 07.12 (mahkeme salonu kullanılsın; temsili görsel izni)"
+    }
+   }
+  },
+  {
+   "say": "1926 Türk Ceza Kanununa göre, zina eden evli bir kadın hapse girebiliyordu.",
+   "caption": "1926 Türk Ceza Kanunu'na göre, zina eden evli bir kadın hapse girebiliyordu.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kanun metni: Madde 440 ve Madde 441",
+   "bolumler": [
+    {
+     "start": 5.5,
+     "end": 7.44,
+     "n": 4
+    },
+    {
+     "start": 7.44,
+     "end": 9.08,
+     "n": 4
+    },
+    {
+     "start": 9.08,
+     "end": 11.06,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/150_tck765_m440.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "765 sayılı Türk Ceza Kanunu, m.440-441 (1926 metni) · mevzuat.gov.tr",
+    "kaynak": "mevzuat.gov.tr",
+    "lisans": "Kamu malı",
+    "yaklas": {
+     "hedef": [
+      0.45,
+      0.42
+     ],
+     "son": 0.4
+    }
+   }
+  },
+  {
+   "say": "Peki ya evli bir erkek? Onun cezalandırılabilmesi için evli olmadığı bir kadınla kendi evinde ya da herkesin bileceği bir yerde karı koca gibi yaşaması gerekiyordu.",
+   "caption": "Peki ya evli bir erkek? Onun cezalandırılabilmesi için evli olmadığı bir kadınla kendi evinde ya da herkesin bileceği bir yerde karı koca gibi yaşaması gerekiyordu.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Eski cezaevinin dar, karanlık geçidi ve merdiveni",
+   "bolumler": [
+    {
+     "start": 11.06,
+     "end": 12.14,
+     "n": 4
+    },
+    {
+     "start": 12.14,
+     "end": 14.84,
+     "n": 4
+    },
+    {
+     "start": 14.84,
+     "end": 16.58,
+     "n": 4
+    },
+    {
+     "start": 16.58,
+     "end": 18.02,
+     "n": 4
+    },
+    {
+     "start": 18.02,
+     "end": 19.32,
+     "n": 4
+    },
+    {
+     "start": 19.32,
+     "end": 21.92,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/150_ulucanlar_koridor.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.125,
+     0,
+     0.875,
+     1
+    ],
+    "baslik": "Ulucanlar Cezaevi Müzesi, Ankara (günümüz) · Furkan Akkurt, CC BY-SA 4.0",
+    "kaynak": "Commons",
+    "lisans": "CC BY-SA 4.0",
+    "onay": {
+     "temsili": "TEK1 07.12 (mahkeme salonu kullanılsın; temsili görsel izni)"
+    }
+   }
+  },
+  {
+   "say": "Yani kadın için tek bir ilişki yeterliydi. Erkek içinse bunun süreklilik kazanması gerekiyordu.",
+   "caption": "Yani kadın için tek bir ilişki yeterliydi. Erkek içinse bunun süreklilik kazanması gerekiyordu.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Yüksek taş duvarlı eski cezaevi geçidi",
+   "bolumler": [
+    {
+     "start": 21.94,
+     "end": 23.14,
+     "n": 4
+    },
+    {
+     "start": 23.14,
+     "end": 25.2,
+     "n": 4
+    },
+    {
+     "start": 25.2,
+     "end": 27.94,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/150_sinop_koridor.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.077,
+     0,
+     0.923,
+     1
+    ],
+    "baslik": "Sinop Cezaevi (günümüz) · Dosseman, CC BY-SA 4.0",
+    "kaynak": "Commons",
+    "lisans": "CC BY-SA 4.0",
+    "onay": {
+     "temsili": "TEK1 07.12 (mahkeme salonu kullanılsın; temsili görsel izni)"
+    }
+   }
+  },
+  {
+   "say": "Bu eşitsizliğe Pütürgedeki bir mahkeme itiraz etti. Ancak Anayasa Mahkemesi, 1968 yılında itirazı reddetti.",
+   "caption": "Bu eşitsizliğe Pütürge'deki bir mahkeme itiraz etti. Ancak Anayasa Mahkemesi, 1968 yılında itirazı reddetti.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Pütürge'de dağlık arazi ve tepeler",
+   "bolumler": [
+    {
+     "start": 27.94,
+     "end": 30.26,
+     "n": 4
+    },
+    {
+     "start": 30.26,
+     "end": 32.16,
+     "n": 4
+    },
+    {
+     "start": 32.16,
+     "end": 34.96,
+     "n": 4
+    },
+    {
+     "start": 34.96,
+     "end": 36.88,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/150_puturge.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.289,
+     0,
+     0.711,
+     1
+    ],
+    "baslik": "Pütürge, Malatya (günümüz) · Azrail4456, CC BY-SA 4.0",
+    "kaynak": "Commons",
+    "lisans": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "say": "Yıllar geçti. Bu kez Şabanözündeki bir mahkeme başvurdu. 1996 yılında",
+   "caption": "Yıllar geçti. Bu kez Şabanözü'ndeki bir mahkeme başvurdu. 1996 yılında",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Duvarında yargıç portreleri olan eski mahkeme salonu",
+   "bolumler": [
+    {
+     "start": 36.88,
+     "end": 38.5,
+     "n": 4
+    },
+    {
+     "start": 38.5,
+     "end": 40.94,
+     "n": 4
+    },
+    {
+     "start": 40.94,
+     "end": 42.4,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/150_mahkeme_toronto.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.3,
+     0,
+     0.7,
+     1
+    ],
+    "baslik": "Mahkeme salonu (temsili; Toronto) · kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı",
+    "onay": {
+     "temsili": "TEK1 07.12 (mahkeme salonu kullanılsın; temsili görsel izni)"
+    }
+   }
+  },
+  {
+   "say": "Anayasa Mahkemesi, erkeğe ilişkin maddeyi oybirliğiyle iptal etti ve Meclise bir yıl süre verdi.",
+   "caption": "Anayasa Mahkemesi, erkeğe ilişkin maddeyi oybirliğiyle iptal etti ve Meclis'e bir yıl süre verdi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Elinde terazi ve kılıç tutan adalet heykeli",
+   "bolumler": [
+    {
+     "start": 42.4,
+     "end": 44.6,
+     "n": 4
+    },
+    {
+     "start": 44.6,
+     "end": 46.3,
+     "n": 4
+    },
+    {
+     "start": 46.3,
+     "end": 47.86,
+     "n": 4
+    },
+    {
+     "start": 47.86,
+     "end": 49.16,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/150_adalet_heykeli_istanbul_barosu.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0.079,
+     1,
+     0.921
+    ],
+    "odak_y": 0.3,
+    "baslik": "Adalet heykeli, İstanbul Barosu binası (günümüz) · Yair Haklai, CC BY-SA 4.0",
+    "kaynak": "Commons",
+    "lisans": "CC BY-SA 4.0",
+    "onay": {
+     "temsili": "TEK1 07.12 (mahkeme salonu kullanılsın; temsili görsel izni)"
+    }
+   }
+  },
+  {
+   "say": "Fakat süre doldu… Yeni kanun çıkmadı. Böylece 1997 sonunda erkeğin zinası suç olmaktan çıktı. Kadınınki ise hâlâ suçtu. Peki bu kez eşitsizliği kim fark etti?",
+   "caption": "Fakat süre doldu… Yeni kanun çıkmadı. Böylece 1997 sonunda erkeğin zinası suç olmaktan çıktı. Kadınınki ise hâlâ suçtu. Peki bu kez eşitsizliği kim fark etti?",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Eski Meclis salonunda Genel Kurul oturumu",
+   "bolumler": [
+    {
+     "start": 49.16,
+     "end": 50.8,
+     "n": 4
+    },
+    {
+     "start": 50.8,
+     "end": 53.56,
+     "n": 4
+    },
+    {
+     "start": 53.56,
+     "end": 55.78,
+     "n": 4
+    },
+    {
+     "start": 55.78,
+     "end": 58.04,
+     "n": 4
+    },
+    {
+     "start": 58.04,
+     "end": 60.1,
+     "n": 4
+    },
+    {
+     "start": 60.1,
+     "end": 62.36,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/053_meclis1928.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.33,
+     0,
+     0.67,
+     1
+    ],
+    "baslik": "TBMM Genel Kurulu, 1928 · Wikimedia Commons, kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 07.12 (TBMM 1928 fotoğrafı tekrar kullanılsın, onayladım)"
+    }
+   }
+  },
+  {
+   "say": "Torbalıdaki bir mahkeme. Bir kadının zina davasında kadına ilişkin düzenlemenin de eşitliğe aykırı olduğunu belirterek Anayasa Mahkemesine başvurdu.",
+   "caption": "Torbalı'daki bir mahkeme. Bir kadının zina davasında kadına ilişkin düzenlemenin de eşitliğe aykırı olduğunu belirterek Anayasa Mahkemesi'ne başvurdu.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Torbalı tren istasyonu binası ve raylar",
+   "bolumler": [
+    {
+     "start": 62.46,
+     "end": 64.38,
+     "n": 4
+    },
+    {
+     "start": 64.38,
+     "end": 66.5,
+     "n": 4
+    },
+    {
+     "start": 66.5,
+     "end": 68.36,
+     "n": 4
+    },
+    {
+     "start": 68.36,
+     "end": 70.22,
+     "n": 4
+    },
+    {
+     "start": 70.22,
+     "end": 71.9,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/150_torbali_istasyon.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.289,
+     0,
+     0.711,
+     1
+    ],
+    "baslik": "Torbalı tren istasyonu (günümüz) · BSRF, CC BY-SA 4.0",
+    "kaynak": "Commons",
+    "lisans": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "say": "1998 yılında kadına ilişkin madde de iptal edildi. Gerekçe: Kanun önünde eşitlik. Karar 1999 Martında yürürlüğe girdi.",
+   "caption": "1998 yılında kadına ilişkin madde de iptal edildi. Gerekçe: Kanun önünde eşitlik. Karar 1999 Mart'ında yürürlüğe girdi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Resmî Gazete sayfası: Anayasa Mahkemesi kararı, itiraz yoluna başvuran Torbalı Asliye Ceza Mahkemesi",
+   "bolumler": [
+    {
+     "start": 71.9,
+     "end": 74.46,
+     "n": 4
+    },
+    {
+     "start": 74.46,
+     "end": 76.16,
+     "n": 4
+    },
+    {
+     "start": 76.16,
+     "end": 78.9,
+     "n": 4
+    },
+    {
+     "start": 78.9,
+     "end": 82.34,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/150_rg23638_torbali_karar.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Resmî Gazete, 13 Mart 1999, sayı 23638: Anayasa Mahkemesi kararı (Torbalı)",
+    "kaynak": "Resmî Gazete",
+    "lisans": "Kamu malı",
+    "yaklas": {
+     "hedef": [
+      0.45,
+      0.3
+     ],
+     "son": 0.45
+    }
+   }
+  },
+  {
+   "say": "Böylece zina ceza kanununda suç olmaktan çıktı. Ama hikâye burada bitmedi.",
+   "caption": "Böylece zina ceza kanununda suç olmaktan çıktı. Ama hikâye burada bitmedi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Takım elbiseli erkekler arasında kadınlar, ortada Atatürk",
+   "bolumler": [
+    {
+     "start": 82.34,
+     "end": 84.42,
+     "n": 4
+    },
+    {
+     "start": 84.42,
+     "end": 86.24,
+     "n": 4
+    },
+    {
+     "start": 86.24,
+     "end": 88.04,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/150_afet_inan_konferans.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.293,
+     0,
+     0.607,
+     1
+    ],
+    "baslik": "Afet İnan'ın kadın hakları konferansından sonra, Atatürk ile · kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "2004 yılında yeni Türk Ceza Kanunu hazırlanırken zinanın yeniden suç sayılması gündeme geldi.",
+   "caption": "2004 yılında yeni Türk Ceza Kanunu hazırlanırken zinanın yeniden suç sayılması gündeme geldi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Bugünkü Meclis Genel Kurul salonu, sıralarda milletvekilleri",
+   "bolumler": [
+    {
+     "start": 88.18,
+     "end": 89.64,
+     "n": 4
+    },
+    {
+     "start": 89.64,
+     "end": 91.9,
+     "n": 4
+    },
+    {
+     "start": 91.9,
+     "end": 94.42,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/150_tbmm_genelkurul.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.332,
+     0,
+     0.668,
+     1
+    ],
+    "baslik": "TBMM Genel Kurulu (günümüz) · VOA, kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Muhalefet sert tepki gösterdi. Avrupa Birliği de karşı çıktı. Sonunda zina yeni kanunda yer almadı. Bugün ise Medeni Kanuna göre bir boşanma sebebi.",
+   "caption": "Muhalefet sert tepki gösterdi. Avrupa Birliği de karşı çıktı. Sonunda zina yeni kanunda yer almadı. Bugün ise Medeni Kanun'a göre bir boşanma sebebi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Bugünkü Meclis Genel Kurul salonu, geniş açı",
+   "bolumler": [
+    {
+     "start": 94.42,
+     "end": 96.68,
+     "n": 4
+    },
+    {
+     "start": 96.68,
+     "end": 97.68,
+     "n": 4
+    },
+    {
+     "start": 97.68,
+     "end": 99.9,
+     "n": 4
+    },
+    {
+     "start": 99.9,
+     "end": 102.24,
+     "n": 4
+    },
+    {
+     "start": 102.24,
+     "end": 103.58,
+     "n": 4
+    },
+    {
+     "start": 103.58,
+     "end": 105.02,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/150_tbmm_genelkurul2.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.361,
+     0,
+     0.639,
+     1
+    ],
+    "baslik": "TBMM Genel Kurulu (günümüz) · Yıldız Yazıcıoğlu (VOA), kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Peki sizce evlilikte aldatma sadece boşanma sebebi olarak mı kalmalı yoksa yeniden suç sayılmalı mı? Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "caption": "Peki sizce evlilikte aldatma sadece boşanma sebebi olarak mı kalmalı yoksa yeniden suç sayılmalı mı? Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Ellerinde Atatürk portresi tutan kadınlar ve askerler",
+   "bolumler": [
+    {
+     "start": 105.02,
+     "end": 107.04,
+     "n": 4
+    },
+    {
+     "start": 107.04,
+     "end": 108.64,
+     "n": 4
+    },
+    {
+     "start": 108.64,
+     "end": 110.44,
+     "n": 4
+    },
+    {
+     "start": 110.44,
+     "end": 112.66,
+     "n": 4
+    },
+    {
+     "start": 112.66,
+     "end": 114.96,
+     "n": 4
+    },
+    {
+     "start": 114.96,
+     "end": 117.22,
+     "n": 4
+    },
+    {
+     "start": 117.22,
+     "end": 118.6,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/150_kadinlar_ataturk.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.394,
+     0,
+     0.806,
+     1
+    ],
+    "odak_y": 0.3,
+    "baslik": "Atatürk portresi taşıyan kadınlar (Nationaal Archief) · kısıtsız",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  }
+ ]
+}

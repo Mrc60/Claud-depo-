@@ -1,0 +1,29 @@
+B='assets/belgeler/'
+C="Commons"
+def k(p,bs,lis,gor,cx,hz=1.0,on=None,box=(0,1,0,1),kay=C,oy=None,yk=None): return (p,bs,kay,lis,gor,box,cx,on,hz,oy,yk)
+T={"temsili":"TEK1 07.12 (mahkeme salonu kullanılsın; temsili görsel izni)"}
+K={
+'ms':k('150_mahkeme_salonu_1902.jpg',"Mahkeme salonu, 1902 (temsili; State Library Queensland) · kamu malı","Kamu malı","Boş, eski bir mahkeme salonu: kürsü, sıralar, parmaklık",.5,on=T),
+'tk':k('150_tck765_m440.jpg',"765 sayılı Türk Ceza Kanunu, m.440-441 (1926 metni) · mevzuat.gov.tr","Kamu malı","Kanun metni: Madde 440 ve Madde 441",.45,hz=0.5,kay="mevzuat.gov.tr",yk={"hedef":[0.45,0.42],"son":0.4}),
+'uk':k('150_ulucanlar_koridor.jpg',"Ulucanlar Cezaevi Müzesi, Ankara (günümüz) · Furkan Akkurt, CC BY-SA 4.0","CC BY-SA 4.0","Eski cezaevinin dar, karanlık geçidi ve merdiveni",.5,on=T),
+'sk':k('150_sinop_koridor.jpg',"Sinop Cezaevi (günümüz) · Dosseman, CC BY-SA 4.0","CC BY-SA 4.0","Yüksek taş duvarlı eski cezaevi geçidi",.5,on=T),
+'pu':k('150_puturge.jpg',"Pütürge, Malatya (günümüz) · Azrail4456, CC BY-SA 4.0","CC BY-SA 4.0","Pütürge'de dağlık arazi ve tepeler",.5),
+'mt':k('150_mahkeme_toronto.jpg',"Mahkeme salonu (temsili; Toronto) · kamu malı","Kamu malı","Duvarında yargıç portreleri olan eski mahkeme salonu",.5,on=T),
+'ah':k('150_adalet_heykeli_istanbul_barosu.jpg',"Adalet heykeli, İstanbul Barosu binası (günümüz) · Yair Haklai, CC BY-SA 4.0","CC BY-SA 4.0","Elinde terazi ve kılıç tutan adalet heykeli",.5,oy=.3,on=T),
+'m8':k('053_meclis1928.jpg',"TBMM Genel Kurulu, 1928 · Wikimedia Commons, kamu malı","Kamu malı","Eski Meclis salonunda Genel Kurul oturumu",.5,on={"tekrar":"TEK1 07.12 (TBMM 1928 fotoğrafı tekrar kullanılsın, onayladım)"}),
+'tb':k('150_torbali_istasyon.jpg',"Torbalı tren istasyonu (günümüz) · BSRF, CC BY-SA 4.0","CC BY-SA 4.0","Torbalı tren istasyonu binası ve raylar",.5),
+'rg':k('150_rg23638_torbali_karar.jpg',"Resmî Gazete, 13 Mart 1999, sayı 23638: Anayasa Mahkemesi kararı (Torbalı)","Kamu malı","Resmî Gazete sayfası: Anayasa Mahkemesi kararı, itiraz yoluna başvuran Torbalı Asliye Ceza Mahkemesi",.5,hz=0.5,kay="Resmî Gazete",yk={"hedef":[0.45,0.30],"son":0.45}),
+'af':k('150_afet_inan_konferans.jpg',"Afet İnan'ın kadın hakları konferansından sonra, Atatürk ile · kamu malı","Kamu malı","Takım elbiseli erkekler arasında kadınlar, ortada Atatürk",.45),
+'t1':k('150_tbmm_genelkurul.jpg',"TBMM Genel Kurulu (günümüz) · VOA, kamu malı","Kamu malı","Bugünkü Meclis Genel Kurul salonu, sıralarda milletvekilleri",.5),
+'t2':k('150_tbmm_genelkurul2.jpg',"TBMM Genel Kurulu (günümüz) · Yıldız Yazıcıoğlu (VOA), kamu malı","Kamu malı","Bugünkü Meclis Genel Kurul salonu, geniş açı",.5),
+'ka':k('150_kadinlar_ataturk.jpg',"Atatürk portresi taşıyan kadınlar (Nationaal Archief) · kısıtsız","Kamu malı","Ellerinde Atatürk portresi tutan kadınlar ve askerler",.6,oy=.3),
+}
+from PIL import Image
+def kirp(f):
+    p,_,_,_,_,(x0,x1,y0,y1),cx,_,_,_,yk=K[f]
+    if yk: return [0,0,1,1]
+    W,H=Image.open(B+p).size
+    rw,rh=(x1-x0)*W,(y1-y0)*H
+    if rw/rh>9/16:
+        cw=rh*9/16/W; a=min(max(x0+cx*(x1-x0)-cw/2,x0),x1-cw); return [round(a,3),y0,round(a+cw,3),y1]
+    ch=rw*16/9/H; c=(y0+y1)/2; b=min(max(c-ch/2,y0),y1-ch); return [x0,round(b,3),x1,round(b+ch,3)]
