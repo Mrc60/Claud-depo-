@@ -3,7 +3,7 @@
 ## ÖZET (en üstte)
 - Rapor: 5 (arastirma/150_raporlar/). Senaryo YOK (TEK1 "senaryoya geç" demedi).
 - Ben okudum (birincil): RG 23638 (13.3.1999, AYM E.1998/3 K.1998/28), RG 22860 (27.12.1996, AYM E.1996/15 K.1996/34), RG 13243 (8.7.1969, AYM K.1968/56), TBMM Tutanak 7.1.1998 (D20 C42 B39).
-- Açılamadı (bu oturum ağı): mevzuat.gov.tr (765, 4721), hurriyet.com.tr. Bunlar "okunmadı".
+- (Düzeltildi 07.12 16:05) mevzuat.gov.tr (765, 4721, 5237) ve hurriyet.com.tr ağ izniyle açıldı ve okundu (aşağıda 5-10).
 - Görsel: TARANDI (07.12, aşağıda "GÖRSEL PLANI"). 9 görsel assets/belgeler/150_*; 6 yedek assets/yedek (YEDEK.md).
 
 ## Ben okudum, doğrulandı

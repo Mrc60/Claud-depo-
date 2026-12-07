@@ -1,0 +1,25 @@
+# #150 — 3 KONTROL (Claude ilk taslak, 192 kelime) — Hesap 3, 07.12.2026
+senaryo_md5: 2f1405947df879688bb7fe298e86103e
+
+## 1. KAYNAK
+- Her cümle kaynağından yeniden açıldı; tablo arastirma/150_kaynak_tablosu.md (15 satır), bilgi satırlarında en az 2 okunmuş kaynak.
+- Düzeltilen: Pütürge itirazı 1968 değil 25.12.1967 (R69); "1968" yalnız ret kararına bağlandı. Şabanözü başvuru yılı yazılmadı, 1996 karar yılına bağlandı.
+- Çıkarılan (tek kaynak/doğrulanmadı): Torbalı sanığının kocasının cezaevinde olması ve gıyabi tutuklama (yalnız HÜ9); hâkim adı; Bozkurt'un kanunu hazırladığı, İtalyan kanunu; 2004-2005 yeni TCK tartışması (rapor aktarımı); 1953 ceza eşitlemesi süre için çıkarıldı (MEV'de doğrulandı, istenirse eklenir).
+- Yürürlük: R99'da erteleme yok, RG 13.3.1999 (AYM kaydı + HÜ9 aynı). "1 yıl sonra" diyen ikincil yazılar yanlış.
+SONUÇ: TEMİZ
+
+## 2. HUKUK
+- Özel kişi adı yok (Torbalı sanığı, Buharkent dosyası adları KULLANILMADI). Hâkim, savcı adı yok.
+- Suç isnadı yok; kurumların işlemleri belgeyle (mahkeme başvurdu, AYM iptal etti, süre doldu).
+- Kapanış sorusu iki seçenekli, taraf tutmuyor. Siyasi parti/lider adı yok.
+- Risk: "zina" kelimesi 5 kez geçiyor; FB/IG hassas içerik sayabilir (emin değilim). Görsellerde müstehcenlik yok.
+SONUÇ: TEMİZ (platform riski TEK1'e söylendi)
+
+## 3. ANLAM
+- Açılış "aynı suç, ayrı kural" doğru: 1926-1953 ceza süresi aynı (3-30 ay), fark suçun tanımında; 1953 sonrası da süre aynı (6 ay-3 yıl), fark yine tanımda. Metin "ceza farklıydı" demiyor, "kural" diyor.
+- "Kadın için tek bir ilişki yeterliydi" R96 gerekçesindeki "bir kez ... yeterli görüp" ifadesine dayanıyor.
+- "Yeni eşitsizlik" doğru: 27.12.1997-13.3.1999 arası yalnız kadının zinası suçtu (R99).
+- Kapanış sorusunun cevabı videoda verilmiyor (ne olması gerektiğini soruyor).
+- Seslendirme: kesme işareti yok (Pütürgedeki, Şabanözündeki, Torbalıda, Kanununa, Martında); her soruda [short pause]; kapanış [calm] + sabit cümle birebir; "Peki neden?" yok.
+SONUÇ: TEMİZ
+Hesap: 3

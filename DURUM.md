@@ -1,3 +1,4 @@
+- 07.12 18:01 Hesap 3: #150 senaryo v1 (192 kelime, ~113 sn) + kaynak tablosu + 3 kontrol yazıldı, TEK1 onayı bekliyor. Kelepçe/terazi silindi, yüzük kullanılmayacak.
 - 07.12 17:54 Hesap 3: #150 TEK1: kelepçe+terazi yok, mahkeme 1902 var, videoda 2 belge (150_tck765_m440, 150_rg23638_torbali_karar). Senaryo YOK.
 - 07.12 17:34 Hesap 3: #150 görsel planı: 9 görsel assets/belgeler/150_* (3 gerçek + 6 temsili, TEK1 1. seçenek), 6 yedek assets/yedek + YEDEK.md. Bozkurt Adliye Vekili 1925-27 doğrulandı (TBMM). Senaryo YOK. HATA: YEDEK.md'ye aramadan önce bakılmadı; Anefo için Wikimedia'ya doğrudan istek atıldı (429).
 - 07.12.2026 16:01 (Hesap 3): TEK1 onayıyla ortama 15 araştırma sitesi eklendi; test sonucu CLAUDE.md "AĞ İZNİ EK" satırında (9 açılıyor, 6 site tarafında kapalı, web.archive.org eklenemedi).
