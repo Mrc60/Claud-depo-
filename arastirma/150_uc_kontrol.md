@@ -1,5 +1,10 @@
 # #150 — 3 KONTROL (Claude ilk taslak, 192 kelime) — Hesap 3, 07.12.2026
-senaryo_md5: 52704239f441baf3b185518a57b555b4
+senaryo_md5: 4b9275a4db88f3ed717b2d332a80797a
+
+## SES DÖNÜŞÜ (07.12 19:4x, TEK1 sesi Seçenek 1 ile okuttu)
+- Kaynak: "evli olmadığı bir kadınla kendi evinde ya da herkesin bileceği bir yerde karı koca gibi yaşaması" = MEV m.441 "Karısiyle birlikte ikamet etmekte olduğu hanede yahut herkesçe bilinecek surette başka yerde karı koca gibi geçinmek için nikahsız kadın tutmakta olan koca"; MİL aynı tanım. Anlam aynı. SONUÇ: TEMİZ
+- Hukuk: değişiklik yok. SONUÇ: TEMİZ
+- Anlam: "karısı gibi tutmak" eski dil kaldırıldı, izleyici için daha açık. SONUÇ: TEMİZ
 
 ## GPT DÖNÜŞÜ (07.12, TEK1 metni GPT'de yazdırdı; ham: 150_senaryo_gpt_ham.txt, Claude v2: 150_senaryo_v2_claude.txt)
 - Kaynak: her cümle tablodaki birebir ifadeyle yeniden karşılaştırıldı. Yeni ifadeler: "süreklilik kazanması" (R96 "bir arada bulunmayı şart koştuğu", SEL "erkeğe devamlılık gibi bir ayrıcalık"); "Bu eşitsizliğe ... itiraz etti" (AYM 1968/56 konu: Anayasa m.12 eşitlik); "kadına ilişkin düzenlemenin de eşitliğe aykırı" (R99 başvuru gerekçesi). GPT yeni tarih/sayı/isim eklemedi. "Gerekçe açıktı" çıkarıldı -> "Gerekçe:" (1998 kararı oyçokluğu; "açıktı" tartışmasız gibi ima ediyor). SONUÇ: TEMİZ
