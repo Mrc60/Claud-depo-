@@ -1,0 +1,708 @@
+{
+ "series": "Sıradan Değil",
+ "voice": "ana",
+ "takip_cagrisi": false,
+ "episode": 149,
+ "slug": "takrir_sukun",
+ "title": "Takrir-i Sükûn ve kapatılan gazeteler",
+ "youtube_title": "",
+ "youtube_description": "",
+ "sources": [
+  "TBMM Zabıt Ceridesi D.II C.15, 4.3.1341",
+  "578 sayılı Takrir-i Sükûn Kanunu",
+  "Bengi, İstiklâl Mahkemelerinde Yargılanan Gazeteciler (ATAM)",
+  "Yüksel, Tanin (1922-1925)",
+  "Küçük, İstiklâl Mahkemeleri (TDV İA)"
+ ],
+ "acilis": "Tek kelime yüzünden\nkapatılır mı?",
+ "dis_ses": {
+  "file": "assets/ses/149_takrir_sukun.mp3",
+  "kesimler": [
+   [
+    [
+     0,
+     4.76
+    ]
+   ],
+   [
+    [
+     4.76,
+     11.94
+    ]
+   ],
+   [
+    [
+     11.94,
+     17.58
+    ]
+   ],
+   [
+    [
+     17.58,
+     23.84
+    ]
+   ],
+   [
+    [
+     23.84,
+     37.36
+    ]
+   ],
+   [
+    [
+     37.36,
+     42.48
+    ]
+   ],
+   [
+    [
+     42.48,
+     47.38
+    ]
+   ],
+   [
+    [
+     47.38,
+     52.24
+    ]
+   ],
+   [
+    [
+     52.24,
+     59.18
+    ]
+   ],
+   [
+    [
+     59.18,
+     64.58
+    ]
+   ],
+   [
+    [
+     64.58,
+     70.08
+    ]
+   ],
+   [
+    [
+     70.08,
+     81.36
+    ]
+   ],
+   [
+    [
+     81.36,
+     92.4
+    ]
+   ],
+   [
+    [
+     92.4,
+     99.0
+    ]
+   ]
+  ]
+ },
+ "surum": 1,
+ "segments": [
+  {
+   "say": "Bir gazete, tek bir kelime yüzünden kapatılabilir mi?",
+   "caption": "Bir gazete, tek bir kelime yüzünden kapatılabilir mi?",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Tevhid-i Efkâr gazetesinin birinci sayfası",
+   "bolumler": [
+    {
+     "start": 0,
+     "end": 1.74,
+     "n": 4
+    },
+    {
+     "start": 1.74,
+     "end": 3.9,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/149_tevhid.png",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Tevhid-i Efkâr gazetesi, ilk sayı (1921) · kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı",
+    "yaklas": {
+     "hedef": [
+      0.5,
+      0.1
+     ],
+     "son": 0.45
+    }
+   }
+  },
+  {
+   "say": "1925… Nisan… Polis, muhalefetteki Terakkiperver Cumhuriyet Fırkasının İstanbul merkezini aradı.",
+   "caption": "1925… Nisan… Polis, muhalefetteki Terakkiperver Cumhuriyet Fırkası'nın İstanbul merkezini aradı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Ortada kemerli üniformalı Kâzım Karabekir Paşa, yanında sivil ve askerî heyet",
+   "bolumler": [
+    {
+     "start": 4.76,
+     "end": 7.94,
+     "n": 4
+    },
+    {
+     "start": 7.94,
+     "end": 9.94,
+     "n": 4
+    },
+    {
+     "start": 9.94,
+     "end": 11.94,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/149_karabekir_ist1924.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.256,
+     0,
+     0.644,
+     1
+    ],
+    "baslik": "Kâzım Karabekir Paşa (ortada) ve heyeti, İstanbul 1924 · kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Tanin gazetesi bunu tek kelimeyle duyurdu: \"Baskın.\" Tanin kapatıldı.",
+   "caption": "Tanin gazetesi bunu tek kelimeyle duyurdu: \"Baskın.\" Tanin kapatıldı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Tanin gazetesinin bir sayfası (borsa sütunu)",
+   "bolumler": [
+    {
+     "start": 11.94,
+     "end": 13.54,
+     "n": 4
+    },
+    {
+     "start": 13.54,
+     "end": 17.58,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/149_tanin1924.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Tanin gazetesi, 13 Ocak 1924 · kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı",
+    "yaklas": {
+     "hedef": [
+      0.5,
+      0.1
+     ],
+     "son": 0.45
+    }
+   }
+  },
+  {
+   "say": "Yöneticileri ve başyazarı Hüseyin Cahit tutuklandı. Ama asıl süreç daha önce başlamıştı.",
+   "caption": "Yöneticileri ve başyazarı Hüseyin Cahit tutuklandı. Ama asıl süreç daha önce başlamıştı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Yuvarlak çerçevede bıyıklı, takım elbiseli Hüseyin Cahit",
+   "bolumler": [
+    {
+     "start": 17.58,
+     "end": 18.94,
+     "n": 4
+    },
+    {
+     "start": 18.94,
+     "end": 21.22,
+     "n": 4
+    },
+    {
+     "start": 21.22,
+     "end": 23.84,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/149_cahit_servet.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.224,
+     0,
+     0.776,
+     1
+    ],
+    "odak_y": 0.3,
+    "baslik": "Hüseyin Cahit (Servet-i Fünun, 1914) · kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Şeyh Said isyanı sürerken, Başbakan İsmet Paşa, Meclise Takrir-i Sükûn Kanununu getirdi. Yani, huzuru sağlama kanununu. Bu kanunla hükümet, düzeni bozduğunu düşündüğü yayınları yasaklayabilecek,",
+   "caption": "Şeyh Said isyanı sürerken, Başbakan İsmet Paşa, Meclise Takrir-i Sükûn Kanunu'nu getirdi. Yani, huzuru sağlama kanununu. Bu kanunla hükümet, düzeni bozduğunu düşündüğü yayınları yasaklayabilecek,",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Takrir-i Sükûn Kanunu metni: birinci madde",
+   "bolumler": [
+    {
+     "start": 23.84,
+     "end": 25.86,
+     "n": 4
+    },
+    {
+     "start": 25.86,
+     "end": 27.74,
+     "n": 4
+    },
+    {
+     "start": 27.74,
+     "end": 30.0,
+     "n": 4
+    },
+    {
+     "start": 30.0,
+     "end": 32.96,
+     "n": 4
+    },
+    {
+     "start": 32.96,
+     "end": 34.62,
+     "n": 4
+    },
+    {
+     "start": 34.62,
+     "end": 37.36,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/149_kanun578.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "578 sayılı Takrir-i Sükûn Kanunu, 4 Mart 1341 (1925) · TBMM",
+    "kaynak": "TBMM",
+    "lisans": "Kamu malı",
+    "yaklas": {
+     "hedef": [
+      0.45,
+      0.2
+     ],
+     "son": 0.42
+    }
+   }
+  },
+  {
+   "say": "sorumlularını idam kararı bile verebilen İstiklâl Mahkemelerinde yargılatabilecekti.",
+   "caption": "sorumlularını idam kararı bile verebilen İstiklâl Mahkemelerinde yargılatabilecekti.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "İstiklâl Mahkemesinin üç üyesi otomobilde",
+   "bolumler": [
+    {
+     "start": 37.36,
+     "end": 39.08,
+     "n": 4
+    },
+    {
+     "start": 39.08,
+     "end": 42.48,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/144_istiklal_heyet.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.511,
+     0,
+     0.889,
+     1
+    ],
+    "odak_y": 0.4,
+    "baslik": "İstiklâl Mahkemesinin üç üyesi, 1926 · kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 07.12 (seçenek 1: #144 İstiklâl Mahkemesi heyet fotoğrafı tekrar kullanılsın)"
+    }
+   }
+  },
+  {
+   "say": "Muhalefet lideri Kâzım Karabekir Paşa, kürsüden uyardı. Basın baskı altına",
+   "caption": "Muhalefet lideri Kâzım Karabekir Paşa, kürsüden uyardı. Basın baskı altına",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Resimli Gazete kapağında üniformalı Kâzım Karabekir Paşa portresi",
+   "bolumler": [
+    {
+     "start": 42.48,
+     "end": 44.26,
+     "n": 4
+    },
+    {
+     "start": 44.26,
+     "end": 46.68,
+     "n": 4
+    },
+    {
+     "start": 46.68,
+     "end": 47.38,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/149_karabekir_resimli.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0.061,
+     0,
+     0.939,
+     1
+    ],
+    "odak_y": 0.3,
+    "baslik": "Kâzım Karabekir Paşa, Resimli Gazete kapağı (1924) · kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "alınırsa, milletvekillerinin sesi bile bu kubbenin altından çıkamayacaktı.",
+   "caption": "alınırsa, milletvekillerinin sesi bile bu kubbenin altından çıkamayacaktı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Elini şapkasına götürüp selam veren Kâzım Karabekir Paşa, yanında fesli siviller",
+   "bolumler": [
+    {
+     "start": 47.38,
+     "end": 49.78,
+     "n": 4
+    },
+    {
+     "start": 49.78,
+     "end": 52.24,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/149_karabekir_cnk1924.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.369,
+     0,
+     0.751,
+     1
+    ],
+    "odak_y": 0.25,
+    "baslik": "Kâzım Karabekir Paşa selam verirken, Çanakkale 1924 · kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "İsmet Paşa ise kanunu gerekli gördü. Kanun, 22 ret oyuna karşı 122 oyla kabul edildi.",
+   "caption": "İsmet Paşa ise kanunu gerekli gördü. Kanun, 22 ret oyuna karşı 122 oyla kabul edildi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Ağaçların önünde ayakta duran Kâzım Karabekir Paşa ve yanındakiler",
+   "bolumler": [
+    {
+     "start": 52.24,
+     "end": 53.72,
+     "n": 4
+    },
+    {
+     "start": 53.72,
+     "end": 56.2,
+     "n": 4
+    },
+    {
+     "start": 56.2,
+     "end": 58.2,
+     "n": 4
+    },
+    {
+     "start": 58.2,
+     "end": 59.18,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/149_karabekir_cnk1924b.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.269,
+     0,
+     0.631,
+     1
+    ],
+    "odak_y": 0.3,
+    "baslik": "Kâzım Karabekir Paşa ve heyeti, Çanakkale 1924 · kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Sadece iki gün sonra, yedi gazete ve dergi kapatıldı. Hüseyin Cahit,",
+   "caption": "Sadece iki gün sonra, yedi gazete ve dergi kapatıldı. Hüseyin Cahit,",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Sebilürreşad dergisinin kapak sayfası",
+   "bolumler": [
+    {
+     "start": 59.18,
+     "end": 61.44,
+     "n": 4
+    },
+    {
+     "start": 61.44,
+     "end": 62.4,
+     "n": 4
+    },
+    {
+     "start": 62.4,
+     "end": 64.58,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/149_sebil.png",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Sebilürreşad dergisi (1921) · kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı",
+    "yaklas": {
+     "hedef": [
+      0.5,
+      0.1
+     ],
+     "son": 0.45
+    }
+   }
+  },
+  {
+   "say": "okurlarına siyasi yazı yazmayacağına dair veda etti. Ama bu onu kurtarabildi mi?",
+   "caption": "okurlarına siyasi yazı yazmayacağına dair veda etti. Ama bu onu kurtarabildi mi?",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Fesli Hüseyin Cahit çizimi",
+   "bolumler": [
+    {
+     "start": 64.58,
+     "end": 66.66,
+     "n": 4
+    },
+    {
+     "start": 66.66,
+     "end": 68.36,
+     "n": 4
+    },
+    {
+     "start": 68.36,
+     "end": 70.08,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/149_cahit_resimli.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0.21,
+     0,
+     0.79,
+     1
+    ],
+    "odak_y": 0.3,
+    "baslik": "Hüseyin Cahit, Resimli Gazete (1923) · kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Hayır. Ankara İstiklâl Mahkemesinde yargılandı. Muhalif yazılarının da kamuoyunu kışkırttığı ileri sürüldü. Karar: Süresiz sürgün. Hüseyin Cahit, Çoruma gönderildi.",
+   "caption": "Hayır. Ankara İstiklâl Mahkemesi'nde yargılandı. Muhalif yazılarının da kamuoyunu kışkırttığı ileri sürüldü. Karar: Süresiz sürgün. Hüseyin Cahit, Çorum'a gönderildi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Oturan, bıyıklı, takım elbiseli Hüseyin Cahit",
+   "bolumler": [
+    {
+     "start": 70.08,
+     "end": 72.44,
+     "n": 4
+    },
+    {
+     "start": 72.44,
+     "end": 74.7,
+     "n": 4
+    },
+    {
+     "start": 74.7,
+     "end": 76.98,
+     "n": 4
+    },
+    {
+     "start": 76.98,
+     "end": 79.44,
+     "n": 4
+    },
+    {
+     "start": 79.44,
+     "end": 81.36,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/149_cahit1.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.078,
+     0,
+     0.822,
+     1
+    ],
+    "odak_y": 0.15,
+    "baslik": "Hüseyin Cahit (1920 öncesi) · kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Ve haziranda, Karabekir Paşanın partisi de hükümet kararıyla kapatıldı. Peki, bu gerçekten huzuru sağlamak mıydı, yoksa muhalefetin sesini kısmak mı?",
+   "caption": "Ve haziranda, Karabekir Paşa'nın partisi de hükümet kararıyla kapatıldı. Peki, bu gerçekten huzuru sağlamak mıydı, yoksa muhalefetin sesini kısmak mı?",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Sıra hâlinde duran Kâzım Karabekir Paşa ve subaylar",
+   "bolumler": [
+    {
+     "start": 81.36,
+     "end": 83.34,
+     "n": 4
+    },
+    {
+     "start": 83.34,
+     "end": 85.16,
+     "n": 4
+    },
+    {
+     "start": 85.16,
+     "end": 87.9,
+     "n": 4
+    },
+    {
+     "start": 87.9,
+     "end": 90.24,
+     "n": 4
+    },
+    {
+     "start": 90.24,
+     "end": 92.4,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/149_karabekir_aydin1924.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.433,
+     0,
+     0.807,
+     1
+    ],
+    "odak_y": 0.3,
+    "baslik": "Kâzım Karabekir Paşa ve kurmayları, Aydın 1924 · kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "caption": "Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Tutanak sayfası: Takrir-i Sükûn Kanunu oylaması 144 / 122 / 22",
+   "bolumler": [
+    {
+     "start": 92.4,
+     "end": 95.06,
+     "n": 4
+    },
+    {
+     "start": 95.06,
+     "end": 97.24,
+     "n": 4
+    },
+    {
+     "start": 97.24,
+     "end": 99.0,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/149_zabit155.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "TBMM Zabıt Ceridesi, 4 Mart 1341 (1925), s.155: oylama sonucu · TBMM",
+    "kaynak": "TBMM",
+    "lisans": "Kamu malı",
+    "yaklas": {
+     "hedef": [
+      0.42,
+      0.12
+     ],
+     "son": 0.4
+    }
+   }
+  }
+ ]
+}
