@@ -1,15 +1,12 @@
 {
  "bolum": "150",
  "min_w": 600,
- "sorgular": [
-  "Turkish couple 1930s",
-  "Turkse bruiloft",
-  "bride and groom Turkey 1950s",
-  "Turkish wedding photograph 1940s",
-  "Türk düğün fotoğrafı 1930",
-  "Turkish married couple portrait 1920s",
-  "Turkije echtpaar"
- ],
+ "sorgular": [],
  "incele": [],
- "indir": []
+ "indir": [
+  {
+   "file": "File:The wedding of the daughter of Fevzi Çakmak.jpg",
+   "ad": "150_fevzi_cakmak_kizi_dugun.jpg"
+  }
+ ]
 }
