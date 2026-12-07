@@ -46,3 +46,12 @@ K.update({
 'brr':k('150_berlaymont_renkli.jpg',"Avrupa Komisyonu binası (Berlaymont), Brüksel (günümüz) · Cbliu, CC BY-SA 4.0","CC BY-SA 4.0","Brüksel'de Avrupa Komisyonu binası",.76,on=R2),
 })
 K['bd']=K['bd'][:7]+({"tekrar":"TEK1 07.12 23:09 (19 numara kalsın; #126 tekrarı)"},)+K['bd'][8:]
+
+R3={"renkli":"TEK1 08.12 00:24 (günümüz görseli siyah-beyaz yapılmaz, renkli + günümüz)"}
+K.update({
+'nk':k('126_noter_nikah_rorbye.jpg',"Osmanlı'da bir nikâh, tablo (Martinus Rørbye, 19. yy) · kamu malı","Kamu malı","Tablo: nikâh kıyılırken oturan erkekler ve peçeli kadınlar",.5,on={"tekrar":"TEK1 08.12 00:34 (9 numarayı kullan; #126 tekrarı)"}),
+'m1c':k('150_mahkeme_turkiye_renkli.jpg',"Türkiye'de bir mahkeme salonu (günümüz) · Vikiçizer, CC BY-SA 3.0","CC BY-SA 3.0","Boş mahkeme salonu, duvarda \"Adalet mülkün temelidir\" yazısı",.5,on=R3),
+'m2c':k('150_mahkeme_salon2_renkli.jpg',"Türkiye'de bir mahkeme salonu (günümüz) · Vikiçizer, CC BY-SA 3.0","CC BY-SA 3.0","Hâkim kürsüsü, Türk bayrağı ve Atatürk büstü",.45,on=R3),
+'ahc':k('150_adalet_heykeli_renkli.jpg',"Adalet heykeli, İstanbul Barosu binası (günümüz) · Yair Haklai, CC BY-SA 4.0","CC BY-SA 4.0","Elinde terazi ve kılıç tutan adalet heykeli",.5,oy=.3,on=R3),
+'ayc':k('150_aym_renkli.jpg',"Anayasa Mahkemesi binası, Ankara (günümüz) · Murat Karabulut (VOA), kamu malı","Kamu malı","Anayasa Mahkemesi binasının önü, tabelası ve bayrak",.75,on={**R3,"tekrar":"TEK1 07.12 (AYM binası günümüz için uygunsa kullan)"}),
+})
