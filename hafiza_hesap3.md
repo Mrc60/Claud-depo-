@@ -33,3 +33,5 @@ Her sahnede kendime sorarım: "Ses şu an ne diyor, ekranda O mu görünüyor?" 
 
 ## Oturum kaydı (07.12.2026 20:5x kontrolü)
 - ~/.claude içinde ayrı bir Claude hafıza klasörü YOK; sadece bu oturumun konuşma kaydı var (06.12 19:19'dan beri, TEK1'in 113 mesajı). Tarandı; depoda eksik olan 3 TEK1 kuralı (görselde numara, en fazla 2 belge, tam kalite video) CLAUDE.md 6'ya yazıldı. Hesap 2'nin GİZLİ (kanal dışı) hafıza notu sadece konuşma kaydında; herkese açık depoya konmadı (kural).
+## 07.12 22:34 hata: DURUM.md'nin sadece üstünü okudum
+TEK1'e "#149 video onayı bekliyor" ve "#150 senaryoyu GPT'de kısaltacaksın" dedim; ikisi de eskiydi (set149 verilmiş, #150 sesi gelmiş). Sebep: DURUM.md'de en yeni kayıtlar dosyanın SONUNA da ekleniyor, ben sadece ilk 45 satırı okudum. ÖNLEM: oturum başında DURUM.md'nin hem üstünü hem son 40 satırını oku, en son tarihli kaydı esas al.
