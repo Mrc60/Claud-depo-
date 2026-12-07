@@ -1,39 +1,28 @@
 {
  "bolum": "150",
  "min_w": 600,
- "sorgular": [
-  "Turkse vrouwen Bestanddeelnr",
-  "Turkse familie Bestanddeelnr",
-  "Turks gezin Bestanddeelnr",
-  "Turkse bruiloft Bestanddeelnr",
-  "Ankara Bestanddeelnr",
-  "Istanbul Bestanddeelnr",
-  "Turkse gastarbeiders vrouwen Bestanddeelnr",
-  "Turkse vrouw rechten Bestanddeelnr",
-  "Turkse rechtbank",
-  "Turkey women 1950s"
- ],
+ "sorgular": [],
  "incele": [],
  "indir": [
   {
    "file": "File:Grand National Assembly of Turkey (1928).jpg",
-   "ad": "150_tbmm_1928"
+   "ad": "150_tbmm_1928.jpg"
   },
   {
    "file": "File:Turkish women with a picture of Atatürk.jpg",
-   "ad": "150_kadinlar_ataturk"
+   "ad": "150_kadinlar_ataturk.jpg"
   },
   {
    "file": "File:Turkish women, Constantinople, Turkey LCCN2010650578.jpg",
-   "ad": "150_carsafli_kadinlar"
+   "ad": "150_carsafli_kadinlar.jpg"
   },
   {
    "file": "File:Crivellari, Giulio – Codice penale, 1890 – BEIC 15685042.jpg",
-   "ad": "150_codice_penale"
+   "ad": "150_codice_penale.jpg"
   },
   {
    "file": "File:Portrait of Giuseppe Zanardelli (c.1900), by Emilio Pasini.jpg",
-   "ad": "150_zanardelli"
+   "ad": "150_zanardelli.jpg"
   }
  ]
 }
