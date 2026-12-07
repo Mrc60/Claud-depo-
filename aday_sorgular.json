@@ -2,25 +2,38 @@
  "bolum": "150",
  "min_w": 600,
  "sorgular": [
-  "Grand National Assembly of Turkey 1990s",
-  "TBMM Genel Kurul",
-  "Turkish parliament session",
-  "Turkije parlement",
-  "Turkish court trial 1950s",
-  "Turkish judge",
-  "Ankara Adliye Sarayı",
-  "Türk Kanunu Medenisi 1926",
-  "Medeni Kanun 1926",
-  "Turkish family 1930s",
-  "Turkish couple 1920s",
-  "Turkish family portrait",
-  "Turkse vrouwen",
-  "Turkish women rights",
-  "Resimli Ay kadın",
-  "Zanardelli code",
-  "Turkish marriage registration",
-  "evlendirme dairesi"
+  "Turkse vrouwen Bestanddeelnr",
+  "Turkse familie Bestanddeelnr",
+  "Turks gezin Bestanddeelnr",
+  "Turkse bruiloft Bestanddeelnr",
+  "Ankara Bestanddeelnr",
+  "Istanbul Bestanddeelnr",
+  "Turkse gastarbeiders vrouwen Bestanddeelnr",
+  "Turkse vrouw rechten Bestanddeelnr",
+  "Turkse rechtbank",
+  "Turkey women 1950s"
  ],
  "incele": [],
- "indir": []
+ "indir": [
+  {
+   "file": "File:Grand National Assembly of Turkey (1928).jpg",
+   "ad": "150_tbmm_1928"
+  },
+  {
+   "file": "File:Turkish women with a picture of Atatürk.jpg",
+   "ad": "150_kadinlar_ataturk"
+  },
+  {
+   "file": "File:Turkish women, Constantinople, Turkey LCCN2010650578.jpg",
+   "ad": "150_carsafli_kadinlar"
+  },
+  {
+   "file": "File:Crivellari, Giulio – Codice penale, 1890 – BEIC 15685042.jpg",
+   "ad": "150_codice_penale"
+  },
+  {
+   "file": "File:Portrait of Giuseppe Zanardelli (c.1900), by Emilio Pasini.jpg",
+   "ad": "150_zanardelli"
+  }
+ ]
 }
