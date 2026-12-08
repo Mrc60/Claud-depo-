@@ -103,6 +103,8 @@ Ton:
 
 - ⚠️ YORUMU YANLIŞ OKUDUM (TEK1, 08.12.2026 23:20, #152 IG): aysel.yazgan.988 "kadınlar nikahlı iken gidip imam nikahı kıyıyor ne 300 günü ya onlar ana yasada kaldı" yazdı; anlamı: kural sadece Medeni Kanunda ("ana yasa" dediği) kâğıtta kaldı, insanlar imam nikâhıyla aşıyor. REDDEDİLEN: "Kâğıttaki kuralla hayattaki uygulamanın her zaman örtüşmediğini söylüyorsunuz..." (yorumu geri yazdı, asıl noktaya değmedi). ONAYA SUNULAN: Medeni Kanundaki süre sadece resmî nikâhı bağlar, imam nikâhı kanun önünde evlilik sayılmaz. Önlem: her taslaktan önce yorumcunun kastettiği kanunu/kurumu ve iddiasını tek cümleyle yaz.
 
+- ⚠️ YORUMCUNUN KONUSUNU CEVAPTAN ATTIM (TEK1, 08.12.2026 23:56, #152 FB, kesin: 'yorumları ezbere okuma, insanlar 300 günden bahsediyor, sen o 300 günü cevaplarda yazmıyorsun'): Yorumcular '300 gün saçma, İslam 4 ay der' yazdı; taslaklarım sadece iddet sürelerini sıraladı, 300 günden hiç söz etmedi, yani yorumcunun asıl konusuna değmedi. Önlem: her taslakta yorumcunun andığı ana kavram (burada 300 gün) cevapta açıkça geçer ve ona karşılık verilir; ezber/kalıp cevap yok, her yorum kendi cümlesiyle okunur.
+
 Gönderim:
 - Gönderimden hemen önce `git pull` + yorumlar/defter.json kontrolü (diğer hesap cevaplamış mı).
 - Cevapları TEK TEK gönder; her dönüşte isReply: true kontrol; en fazla 5'lik parti, aralarında 2-3 dk; Instagram'a 11.12.2026'ya kadar araçla cevap yok (CLAUDE.md 8).
