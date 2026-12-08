@@ -1,25 +1,29 @@
 {
  "bolum": "152",
  "min_w": 600,
- "tur": 6,
+ "tur": 7,
  "sorgular": [],
  "incele": [],
  "indir": [
   {
-   "file": "File:Courtroom in Turkey.JPG",
-   "ad": "152_mahkeme_salonu.jpg"
+   "file": "File:Anadolu Adliyesi duruşma salonu.jpg",
+   "ad": "152_adliye_salon.jpg"
   },
   {
-   "file": "File:Mahkeme.jpg",
-   "ad": "152_mahkeme_salonu2.jpg"
+   "file": "File:Piece of Berlin Wall in front of the European Court of Human Rights, Strasbourg.jpg",
+   "ad": "152_aihm_onu.jpg"
   },
   {
-   "file": "File:Cour européenne des droits de l'homme (Strasbourg) (2).jpg",
-   "ad": "152_aihm_bina.jpg"
+   "file": "File:Courtroom European Court of Human Rights 02.JPG",
+   "ad": "152_aihm_salon2.jpg"
   },
   {
-   "file": "File:Grande salle d'audience de la Cour européenne des droits de l'Homme de Strasbourg - 07.jpg",
-   "ad": "152_aihm_salon.jpg"
+   "file": "File:European Court of Human Rights, courtroom, 2014 (cropped).JPG",
+   "ad": "152_aihm_salon3.jpg"
+  },
+  {
+   "file": "File:Courtroom European Court of Human Rights 01.JPG",
+   "ad": "152_aihm_salon4.jpg"
   }
  ]
 }
