@@ -1,13 +1,52 @@
 {
- "bolum": "152",
- "min_w": 600,
- "tur": 8,
- "sorgular": [],
+ "bolum": "153",
+ "min_w": 450,
+ "tur": 2,
+ "sorgular": [
+  "Victor Albert Grigas Ankara 1970",
+  "Victor Albert Grigas Istanbul 1970",
+  "Bergen singer 1987",
+  "Hakkı Bulut",
+  "Kibariye",
+  "Neşe Karaböcek",
+  "Ferdi Tayfur",
+  "İbrahim Tatlıses 1980s",
+  "Turkish singer 1970s",
+  "Turkish musicians Germany 1970s",
+  "Türkische Gastarbeiter Musik",
+  "Turkse gastarbeiders muziek Nationaal Archief",
+  "dolmuş Istanbul",
+  "Istanbul shared taxi 1960s",
+  "gecekondu Ankara",
+  "squatter settlement Istanbul 1960s",
+  "record shop Turkey",
+  "cassette tape seller Istanbul",
+  "Turkish Radio Television 1970s",
+  "TRT television Ankara 1970",
+  "bağlama player 1960s",
+  "Turkish wedding music 1970s"
+ ],
  "incele": [],
  "indir": [
   {
-   "file": "File:Constitutional Court of Turkey.jpg",
-   "ad": "152_aym_bina.jpg"
+   "file": "File:Photography by Victor Albert Grigas (1919-2017) Ankara Turkey 3-70 March 1970 bus police 00148 (46752192584).jpg",
+   "ad": "153_grigas_otobus.jpg"
+  },
+  {
+   "file": "File:Photography by Victor Albert Grigas (1919-2017) Ankara Turkey 3-70 March 1970 bus people 00113 (46752263844).jpg",
+   "ad": "153_grigas_yolcular.jpg"
+  },
+  {
+   "file": "File:Photography by Victor Albert Grigas (1919-2017) Ankara Turkey 3-70 March 1970 bus woman and girl 00144 (32533603397).jpg",
+   "ad": "153_grigas_durak.jpg"
+  },
+  {
+   "file": "File:Photography by Victor Albert Grigas (1919-2017) Ankara Turkey 3-70 March 1970 family 00127 (46560109255).jpg",
+   "ad": "153_grigas_aile.jpg"
+  },
+  {
+   "file": "File:Bergen1987.jpg",
+   "ad": "153_bergen1987.jpg"
   }
  ]
 }
