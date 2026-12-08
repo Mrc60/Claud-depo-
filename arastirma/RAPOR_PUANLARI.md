@@ -145,3 +145,12 @@ Benim kontrolüm: belge indirme çalışması gönderildi (b3f7362), sonuç bekl
 | 3 | ChatGPT GPT-6 | 8 | Yargıtay 2021/8858, İstanbul Barosu Türkçe AİHM çevirisi, CEDAW 2022'de tavsiye yok. Eksi: TBMM teklif no 2/1039 (diğerleri 2/976), Almanya tarihi yok |
 | 4 | Manus | 7,5 | Temkinli; CEDAW paragrafı 42 (redaksiyon öncesi), Yargıtay 2008 kararı (tek ikincil). Eksi: AYM karşı oy sayısını bulamadı |
 Çelişkiler: CEDAW tavsiye §41 (nihai) / §42 (taslak); 2016 teklifi 2/976 (3 rapor) / 2/1039 (GPT); Almanya 1977 (Durak) / 1998 (Genspark, Bundestag belgesi).
+
+## #153 Arabesk TRT'de yasak mıydı (08.12.2026, Hesap 3; 3 rapor)
+| Sıra | Araç | Puan | Not |
+|---|---|---|---|
+| 1 | Genspark | 8,5 | Birincil belge: Milliyet 31.12.1978 s.10 yılbaşı akışında Gencebay 00.25; 2954 sayılı Kanun m.5(i) 'karamsarlık, umutsuzluk' birebir (RG 14.11.1983); TRT Arşiv 1979 Yeditepe'den kaydı; 1993 TRT belgeseli; RTYK 1989 haberi. Eksi: görsel 0 |
+| 2 | ChatGPT Derin Araştırma | 8,5 | Altunsu 2023 tezi (1970 denetim kurulu, 1974-75 TRT yöneticileri, Kibariye, 1985 davet), Pak 1985 tezi (1971 'dolmuş müziği' raporu), Aktaş-Tayfundağı 1987 kaset satışları, Gencebay TRT'de 10 ay (KTB + Habertürk), TRT 2018 açıklaması; tek rapor görsel buldu (Grigas 1970 Ankara CC BY-SA 2.0, Bergen1987 CC BY 4.0). Eksi: Özal 1985 açıklaması tek akademik aktarım |
+| 3 | Manus | 7,5 | Karşıcı: 1968-72'de 2.394 eserin 1.444'ü yayınlanamaz; Milliyet Sanat 1.10.1980 aydın görüşleri; Ferdi Tayfur 2008 'TRT'nin bizi yasaklaması doğruydu' röportajı; Özbek 1997 tam metin. Eksi: şarkı ret örnekleri (Tatlıses, Bergen) tek zincir |
+Ortak sonuç: 3 rapor da arabeski adıyla yasaklayan yazılı belge BULAMADI; doğru ifade 'yayın denetimi ve fiilî dışlama'.
+Çelişkiler: Gencebay ilk TRT ekranı 24.12.1978 (Canural/Kahraman) / 31.12.1978 gecesi 00.25 (Milliyet) / 1979-1980 (Manus kaynakları); Kibariye yılbaşı 1980 / 1981; denetim başlangıcı 1965 (RTÜK tezi) / 1966 (Baykal) / 1970'ler başı (Karşıcı).
