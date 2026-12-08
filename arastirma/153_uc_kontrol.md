@@ -1,5 +1,5 @@
 # #153 — 3 KONTROL (Claude ilk taslak, 161 kelime) — Hesap 3, 09.12.2026
-senaryo_md5: 26823d9398db9f6025251bde705bfba6
+senaryo_md5: b01459bfecaef05be9315f182fdad25e
 
 ## 1. KAYNAK
 - KTB, HBT, SOZ, HUR, STK yeniden açıldı (web aracı özeti/arama alıntısı); 1966, on ay, kendi isteğiyle ayrılma, alıntılar birebir.
@@ -25,3 +25,4 @@ SONUÇ: TEMİZ
 - ANLAM: "Peki, neden?" yasak kalıbı videoya özel soruya çevrildi; boş kanca "hikâyenin asıl ilginç tarafı bundan sonra başladı" çıkarıldı.
 - Seslendirme: birleşik etiketler tek kelimeye, kesme işaretleri bitişik, sorulardan sonra [short pause], kapanış [calm] + "unutmayalım", sondaki fazla tırnak silindi.
 SONUÇ: TEMİZ
+- 09.12 00:38 TEK1: seste TRT → Terete (sadece okunuş; anlam değişmedi).
