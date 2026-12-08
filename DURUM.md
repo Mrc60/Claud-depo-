@@ -1,4 +1,5 @@
 - 07.12 18:29 Hesap 3: #150 senaryo v2: 2004 TCK tartışması eklendi (225 kelime, ~132 sn); TEK1 GPT'de kısaltacak, dönüşte ElevenLabs ayarı + 3 kontrol.
+- #153 arabesk: 3 rapor geldi (puanlar RAPOR_PUANLARI). TEK1 08.12 20:30: renkli görsel kullanılabilir ("renkli olsun bişey olmaz"); JSON'da image.onay.renkli = "TEK1 08.12 20:30". Görseller indiriliyor (tur 3). Senaryo için TEK1 "senaryoya geç" bekleniyor. Hesap: 3
 - #152 v3 video r241 TEK1e gönderildi (08.12 19:47; kontrol.py video 0 hata; 118 sn, ses #150 hızında; mahkeme/AİHM/AYM görselleri, kesik baş düzeltildi). Kapak başlığı 1 seçildi, ChatGPT talimatı verildi. Hesap: 3
 - #152 set verildi (arastirma/set152.txt, kontrol.py set 0 hata). Kapak renk: gül kurusu #C8707E / koyu erik moru #4A2A45; ton soğuk gri-pembe kâğıt. Başlık TEK1 onayı bekleniyor. Hesap: 3
 - #152 video r239 hazır (08.12 17:2x, kontrol.py video 0 hata), TEK1e gönderildi; zayıflar: 109-119 sn kesik baş, 94-108 sn önde koyu leke, 79/93 sn koyu geçiş. #153 arabesk: konu seçildi, prompt arastirma/153_prompt.txt, görsel taraması adaylar dalında. Hesap: 3

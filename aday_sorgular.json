@@ -1,33 +1,50 @@
 {
  "bolum": "153",
  "min_w": 450,
- "tur": 2,
- "sorgular": [
-  "Victor Albert Grigas Ankara 1970",
-  "Victor Albert Grigas Istanbul 1970",
-  "Bergen singer 1987",
-  "Hakkı Bulut",
-  "Kibariye",
-  "Neşe Karaböcek",
-  "Ferdi Tayfur",
-  "İbrahim Tatlıses 1980s",
-  "Turkish singer 1970s",
-  "Turkish musicians Germany 1970s",
-  "Türkische Gastarbeiter Musik",
-  "Turkse gastarbeiders muziek Nationaal Archief",
-  "dolmuş Istanbul",
-  "Istanbul shared taxi 1960s",
-  "gecekondu Ankara",
-  "squatter settlement Istanbul 1960s",
-  "record shop Turkey",
-  "cassette tape seller Istanbul",
-  "Turkish Radio Television 1970s",
-  "TRT television Ankara 1970",
-  "bağlama player 1960s",
-  "Turkish wedding music 1970s"
- ],
+ "tur": 3,
+ "sorgular": [],
  "incele": [],
  "indir": [
+  {
+   "file": "File:Photography by Victor Albert Grigas (1919-2017) Ankara Turkey 3-70 March 1970 family kids 00118 (47422514332).jpg",
+   "ad": "153_grigas_aile_oda.jpg"
+  },
+  {
+   "file": "File:Photography by Victor Albert Grigas (1919-2017) Ankara-Ataturk 3-70 March 1970 00323 (47693822961) corr.jpg",
+   "ad": "153_grigas_cadde.jpg"
+  },
+  {
+   "file": "File:Photography by Victor Albert Grigas (1919-2017) Ankara Barikan otel 3-70 March 1970 00338 (40734420203).jpg",
+   "ad": "153_grigas_barikan.jpg"
+  },
+  {
+   "file": "File:Hakkı Bulut Portre.jpg",
+   "ad": "153_hakki_bulut.jpg"
+  },
+  {
+   "file": "File:Istanbul minibus 02.JPG",
+   "ad": "153_minibus.jpg"
+  },
+  {
+   "file": "File:Dolmuş de Beşiktaş a Taksim (8432166240).jpg",
+   "ad": "153_dolmus_gece.jpg"
+  },
+  {
+   "file": "File:Gecekondu.JPG",
+   "ad": "153_gecekondu.jpg"
+  },
+  {
+   "file": "File:Can plak, Istanbul.jpg",
+   "ad": "153_can_plak.jpg"
+  },
+  {
+   "file": "File:Ali Rıza Binboga Plak İmza Günü Ankara.jpg",
+   "ad": "153_plak_imza.jpg"
+  },
+  {
+   "file": "File:1973 - Presidential Symphony Orchestra, Tunç Ünver playing.jpg",
+   "ad": "153_orkestra_1973.jpg"
+  },
   {
    "file": "File:Photography by Victor Albert Grigas (1919-2017) Ankara Turkey 3-70 March 1970 bus police 00148 (46752192584).jpg",
    "ad": "153_grigas_otobus.jpg"
