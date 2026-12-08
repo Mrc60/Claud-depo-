@@ -1,18 +1,29 @@
 {
  "bolum": "153",
- "min_w": 500,
- "tur": 4,
+ "min_w": 600,
+ "tur": 5,
  "sorgular": [
-  "Orhan Gencebay",
-  "Ferdi Tayfur",
-  "TRT building Ankara",
-  "Turkish Radio Television Corporation"
+  "Ferdi Tayfur 1970",
+  "Orhan Gencebay 1970s",
+  "Ferdi Tayfur portrait"
  ],
  "incele": [],
  "indir": [
   {
-   "file": "File:Orhan Gencebay 2023.jpg",
-   "ad": "153_gencebay_2023.jpg"
+   "file": "File:Tanzer Kozan TRT TV.jpg",
+   "ad": "153_trt_haber_1970ler.jpg"
+  },
+  {
+   "file": "File:Agop Dilaçar TRT 1979.jpg",
+   "ad": "153_trt_ekran_1979.jpg"
+  },
+  {
+   "file": "File:TRT Merkez Binası ORAN Ankara.jpg",
+   "ad": "153_trt_merkez.jpg"
+  },
+  {
+   "file": "File:Ankara Radyosu.JPG",
+   "ad": "153_ankara_radyosu.jpg"
   }
  ]
 }
