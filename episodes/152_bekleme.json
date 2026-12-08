@@ -58,24 +58,48 @@
    [
     [
      58.87,
-     67.42
+     63.56
     ]
    ],
    [
     [
-     67.42,
+     63.56,
+     68.36
+    ]
+   ],
+   [
+    [
+     68.36,
+     73.05
+    ]
+   ],
+   [
+    [
+     73.05,
      78.41
     ]
    ],
    [
     [
      78.41,
+     82.96
+    ]
+   ],
+   [
+    [
+     82.96,
      92.17
     ]
    ],
    [
     [
      92.17,
+     98.52
+    ]
+   ],
+   [
+    [
+     98.52,
      107.34
     ]
    ],
@@ -396,8 +420,8 @@
    }
   },
   {
-   "say": "İşte tartışma da tam burada başlıyor. Bir kadın bunu kanıtlamak için muayeneye girmek istemedi. Mahkeme talebini reddetti.",
-   "caption": "İşte tartışma da tam burada başlıyor. Bir kadın bunu kanıtlamak için muayeneye girmek istemedi. Mahkeme talebini reddetti.",
+   "say": "İşte tartışma da tam burada başlıyor. Bir kadın bunu kanıtlamak için",
+   "caption": "İşte tartışma da tam burada başlıyor. Bir kadın bunu kanıtlamak için",
    "key": [],
    "scene": "photo",
    "gorunen": "Taş duvar önünde oturan peçeli kadınlar",
@@ -414,13 +438,8 @@
     },
     {
      "start": 62.38,
-     "end": 64.15,
-     "n": 4
-    },
-    {
-     "start": 64.15,
-     "end": 67.42,
-     "n": 5
+     "end": 63.56,
+     "n": 3
     }
    ],
    "image": {
@@ -439,56 +458,121 @@
    }
   },
   {
-   "say": "Kadın, sonunda Avrupa İnsan Hakları Mahkemesine başvurdu. 2023 yılında mahkeme bu uygulamayı özel hayatın ihlali ve kadına karşı ayrımcılık olarak değerlendirdi.",
-   "caption": "Kadın, sonunda Avrupa İnsan Hakları Mahkemesi'ne başvurdu. 2023 yılında mahkeme bu uygulamayı özel hayatın ihlali ve kadına karşı ayrımcılık olarak değerlendirdi.",
+   "say": "muayeneye girmek istemedi. Mahkeme talebini reddetti. Kadın, sonunda",
+   "caption": "muayeneye girmek istemedi. Mahkeme talebini reddetti. Kadın, sonunda",
    "key": [],
    "scene": "photo",
-   "gorunen": "Sokakta yürüyen çarşaflı kadınlar",
+   "gorunen": "Boş duruşma salonu, sıralar ve hâkim kürsüsü",
    "bolumler": [
     {
-     "start": 67.42,
-     "end": 69.23,
+     "start": 63.56,
+     "end": 65.98,
      "n": 4
     },
     {
-     "start": 69.23,
-     "end": 71.77,
+     "start": 65.98,
+     "end": 68.36,
      "n": 4
-    },
-    {
-     "start": 71.77,
-     "end": 74.02,
-     "n": 4
-    },
-    {
-     "start": 74.02,
-     "end": 75.95,
-     "n": 4
-    },
-    {
-     "start": 75.95,
-     "end": 78.41,
-     "n": 5
     }
    ],
    "image": {
-    "local": "assets/belgeler/152_peceli_kadinlar_ba2.jpg",
+    "local": "assets/belgeler/152_adliye_salon.jpg",
     "fit": "doldur",
     "hiz": 1.0,
     "kirp": [
-     0.427,
      0,
-     0.773,
-     1
+     0.0,
+     1,
+     1.0
     ],
-    "baslik": "Türk kadınları · Bundesarchiv Bild 137-012603, Klinghardt, CC BY-SA 3.0 de",
+    "baslik": "İstanbul Anadolu Adliyesi'nde bir duruşma salonu (günümüz) · Prætor, Commons, CC0",
     "kaynak": "Commons",
-    "lisans": "CC BY-SA 3.0"
+    "lisans": "CC0",
+    "onay": {
+     "renkli": "TEK1 08.12 17:49 (1:06 mahkeme, 1:10 Avrupa İnsan Hakları Mahkemesi görseli varsa koy)"
+    }
    }
   },
   {
-   "say": "Peki, Türkiyede durum değişti mi? 2025 yılında Anayasa Mahkemesi eski eşiyle yeniden evlenmek isteyen bir kadının davasında iptal talebini reddetti. Üstelik dört üye bu karara karşı çıktı.",
-   "caption": "Peki, Türkiye'de durum değişti mi? 2025 yılında Anayasa Mahkemesi eski eşiyle yeniden evlenmek isteyen bir kadının davasında iptal talebini reddetti. Üstelik dört üye bu karara karşı çıktı.",
+   "say": "Avrupa İnsan Hakları Mahkemesine başvurdu. 2023 yılında mahkeme",
+   "caption": "Avrupa İnsan Hakları Mahkemesi'ne başvurdu. 2023 yılında mahkeme",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Mahkeme kürsüsü üstünde 'European Court of Human Rights' yazısı, mavi halı",
+   "bolumler": [
+    {
+     "start": 68.36,
+     "end": 70.14,
+     "n": 4
+    },
+    {
+     "start": 70.14,
+     "end": 73.05,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/152_aihm_salon3.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.301,
+     0,
+     0.699,
+     1
+    ],
+    "baslik": "Avrupa İnsan Hakları Mahkemesi duruşma salonu, Strazburg (günümüz) · Adrian Grycuk, Commons, CC BY-SA 3.0 pl",
+    "kaynak": "Commons",
+    "lisans": "CC BY-SA 3.0",
+    "onay": {
+     "renkli": "TEK1 08.12 17:49 (1:06 mahkeme, 1:10 Avrupa İnsan Hakları Mahkemesi görseli varsa koy)"
+    }
+   }
+  },
+  {
+   "say": "bu uygulamayı özel hayatın ihlali ve kadına karşı ayrımcılık olarak değerlendirdi.",
+   "caption": "bu uygulamayı özel hayatın ihlali ve kadına karşı ayrımcılık olarak değerlendirdi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Geniş duruşma salonu, avukat masaları ve hâkim kürsüsü",
+   "bolumler": [
+    {
+     "start": 73.05,
+     "end": 75.0,
+     "n": 4
+    },
+    {
+     "start": 75.0,
+     "end": 76.71,
+     "n": 4
+    },
+    {
+     "start": 76.71,
+     "end": 78.41,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/152_aihm_salon2.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.264,
+     0,
+     0.636,
+     1
+    ],
+    "baslik": "Avrupa İnsan Hakları Mahkemesi duruşma salonu, Strazburg (günümüz) · Adrian Grycuk, Commons, CC BY-SA 3.0 pl",
+    "kaynak": "Commons",
+    "lisans": "CC BY-SA 3.0",
+    "onay": {
+     "renkli": "TEK1 08.12 17:49 (1:06 mahkeme, 1:10 Avrupa İnsan Hakları Mahkemesi görseli varsa koy)"
+    }
+   }
+  },
+  {
+   "say": "Peki, Türkiyede durum değişti mi? 2025 yılında Anayasa",
+   "caption": "Peki, Türkiye'de durum değişti mi? 2025 yılında Anayasa",
    "key": [],
    "scene": "photo",
    "gorunen": "Ankara'da cadde, yürüyen insanlar ve camiler",
@@ -502,7 +586,30 @@
      "start": 80.53,
      "end": 82.96,
      "n": 4
-    },
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/152_ankara_sokak_1935.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.109,
+     0.05,
+     0.477,
+     0.94
+    ],
+    "baslik": "Ankara'da bir cadde, 1935 · Matson Photo Service, Library of Congress, kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Mahkemesi eski eşiyle yeniden evlenmek isteyen bir kadının davasında iptal talebini reddetti. Üstelik dört üye bu karara karşı çıktı.",
+   "caption": "Mahkemesi eski eşiyle yeniden evlenmek isteyen bir kadının davasında iptal talebini reddetti. Üstelik dört üye bu karara karşı çıktı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Anayasa Mahkemesi'nin modern binası ve önündeki alan",
+   "bolumler": [
     {
      "start": 82.96,
      "end": 85.08,
@@ -530,26 +637,30 @@
     }
    ],
    "image": {
-    "local": "assets/belgeler/152_ankara_sokak_1935.jpg",
+    "local": "assets/belgeler/152_aym_bina.jpg",
     "fit": "doldur",
     "hiz": 1.0,
     "kirp": [
-     0.093,
+     0.342,
      0,
-     0.507,
+     0.658,
      1
     ],
-    "baslik": "Ankara'da bir cadde, 1935 · Matson Photo Service, Library of Congress, kamu malı",
+    "baslik": "Anayasa Mahkemesi binası, Ankara (günümüz) · Commons, kamu malı",
     "kaynak": "Commons",
-    "lisans": "Kamu malı"
+    "lisans": "Kamu malı",
+    "onay": {
+     "renkli": "TEK1 08.12 19:15 (A: AYM binası, günümüz renkli)",
+     "tekrar": "TEK1 08.12 19:15 (A: #36'daki AYM binası kullanılsın)"
+    }
    }
   },
   {
-   "say": "Bir ayrıntı daha var, 300 gün dolmadan yapılan evlilik sırf bu nedenle geçersiz sayılmıyor. Peki, asıl soru şu, bu kural gerçekten doğacak çocuğu korumak için mi var yoksa kadınla erkek arasında bir eşitsizliğe mi dönüştü?",
-   "caption": "Bir ayrıntı daha var, 300 gün dolmadan yapılan evlilik sırf bu nedenle geçersiz sayılmıyor. Peki, asıl soru şu, bu kural gerçekten doğacak çocuğu korumak için mi var yoksa kadınla erkek arasında bir eşitsizliğe mi dönüştü?",
+   "say": "Bir ayrıntı daha var, 300 gün dolmadan yapılan evlilik sırf bu nedenle geçersiz sayılmıyor.",
+   "caption": "Bir ayrıntı daha var, 300 gün dolmadan yapılan evlilik sırf bu nedenle geçersiz sayılmıyor.",
    "key": [],
    "scene": "photo",
-   "gorunen": "Fabrikada iş tulumlu genç kadınlar sıra hâlinde",
+   "gorunen": "Sokakta yürüyen çarşaflı kadınlar",
    "bolumler": [
     {
      "start": 92.17,
@@ -568,33 +679,56 @@
     },
     {
      "start": 96.84,
-     "end": 99.48,
+     "end": 98.52,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/152_peceli_kadinlar_ba2.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.427,
+     0,
+     0.773,
+     1
+    ],
+    "baslik": "Türk kadınları · Bundesarchiv Bild 137-012603, Klinghardt, CC BY-SA 3.0 de",
+    "kaynak": "Commons",
+    "lisans": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "say": "Peki, asıl soru şu, bu kural gerçekten doğacak çocuğu korumak için mi var yoksa kadınla erkek arasında bir eşitsizliğe mi dönüştü?",
+   "caption": "Peki, asıl soru şu, bu kural gerçekten doğacak çocuğu korumak için mi var yoksa kadınla erkek arasında bir eşitsizliğe mi dönüştü?",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Laboratuvarda çalışan genç kadın",
+   "bolumler": [
+    {
+     "start": 98.52,
+     "end": 100.43,
      "n": 4
     },
     {
-     "start": 99.48,
-     "end": 100.9,
+     "start": 100.43,
+     "end": 102.0,
      "n": 4
     },
     {
-     "start": 100.9,
-     "end": 102.87,
+     "start": 102.0,
+     "end": 103.16,
      "n": 4
     },
     {
-     "start": 102.87,
-     "end": 104.21,
+     "start": 103.16,
+     "end": 105.04,
      "n": 4
     },
     {
-     "start": 104.21,
-     "end": 105.86,
-     "n": 4
-    },
-    {
-     "start": 105.86,
+     "start": 105.04,
      "end": 107.34,
-     "n": 3
+     "n": 5
     }
    ],
    "image": {
@@ -602,10 +736,10 @@
     "fit": "doldur",
     "hiz": 1.0,
     "kirp": [
-     0.31,
-     0.07,
-     0.69,
-     0.45
+     0.405,
+     0.27,
+     0.755,
+     0.62
     ],
     "baslik": "Sümerbank fabrikalarında kadın işçiler, 1937 · kamu malı",
     "kaynak": "Commons",
@@ -653,9 +787,9 @@
     "fit": "doldur",
     "hiz": 1.0,
     "kirp": [
-     0.435,
-     0.6,
-     0.805,
+     0.42,
+     0.57,
+     0.82,
      0.97
     ],
     "baslik": "Sümerbank fabrikalarında kadın işçiler, 1937 · kamu malı",
