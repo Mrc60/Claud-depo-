@@ -1,0 +1,670 @@
+{
+ "series": "Sıradan Değil",
+ "voice": "ana",
+ "takip_cagrisi": false,
+ "episode": 152,
+ "slug": "bekleme",
+ "title": "Kadına 300 gün evlenme yasağı",
+ "youtube_title": "",
+ "youtube_description": "",
+ "sources": [
+  "743 sayılı Türk Kanunu Medenisi m.95 (TBMM)",
+  "4721 sayılı TMK m.132 ve m.154 (mevzuat.gov.tr)",
+  "AYM E.2024/233 K.2025/181 (RG 31.12.2025-33124)",
+  "AİHM Nurcan Bayraktar/Türkiye, 27094/20, 27.6.2023",
+  "Gayretli Aydın, TBB Dergisi 136 (2018)",
+  "Özkan Duvan, İstanbul Hukuk Mecmuası 83(2) (2025)"
+ ],
+ "acilis": "Erkek hemen evlenir\nKadın 300 gün bekler",
+ "dis_ses": {
+  "file": "assets/ses/152_bekleme.mp3",
+  "kesimler": [
+   [
+    [
+     0.0,
+     7.56
+    ]
+   ],
+   [
+    [
+     7.56,
+     17.0
+    ]
+   ],
+   [
+    [
+     17.0,
+     27.8
+    ]
+   ],
+   [
+    [
+     27.8,
+     37.28
+    ]
+   ],
+   [
+    [
+     37.28,
+     48.22
+    ]
+   ],
+   [
+    [
+     48.22,
+     59.78
+    ]
+   ],
+   [
+    [
+     59.78,
+     68.46
+    ]
+   ],
+   [
+    [
+     68.46,
+     79.62
+    ]
+   ],
+   [
+    [
+     79.62,
+     93.6
+    ]
+   ],
+   [
+    [
+     93.6,
+     109.0
+    ]
+   ],
+   [
+    [
+     109.0,
+     120.03
+    ]
+   ]
+  ]
+ },
+ "segments": [
+  {
+   "say": "Boşanan bir erkek hemen yeniden evlenebilir. Ama boşanan bir kadın tam 300 gün beklemek zorunda.",
+   "caption": "Boşanan bir erkek hemen yeniden evlenebilir. Ama boşanan bir kadın tam 300 gün beklemek zorunda.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Gelinlikli gelin ve takım elbiseli damat yan yana",
+   "bolumler": [
+    {
+     "start": 0.0,
+     "end": 1.86,
+     "n": 4
+    },
+    {
+     "start": 1.86,
+     "end": 4.18,
+     "n": 4
+    },
+    {
+     "start": 4.18,
+     "end": 5.98,
+     "n": 4
+    },
+    {
+     "start": 5.98,
+     "end": 7.56,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/152_dugun_1930lar_kibris.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.028,
+     0,
+     0.972,
+     1
+    ],
+    "odak_y": 0.25,
+    "baslik": "1930'larda bir düğün fotoğrafı (Lefkoşa) · Commons, kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Üstelik bu kural 2026 yılında bile hâlâ yürürlükte. Peki, bir kadının yeniden evlenmesi neden 300 gün geciktiriliyor?",
+   "caption": "Üstelik bu kural 2026 yılında bile hâlâ yürürlükte. Peki, bir kadının yeniden evlenmesi neden 300 gün geciktiriliyor?",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Başörtülü köylü kadın, arkada peri bacası",
+   "bolumler": [
+    {
+     "start": 7.56,
+     "end": 9.52,
+     "n": 4
+    },
+    {
+     "start": 9.52,
+     "end": 12.4,
+     "n": 4
+    },
+    {
+     "start": 12.4,
+     "end": 13.68,
+     "n": 4
+    },
+    {
+     "start": 13.68,
+     "end": 16.94,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/079_kadin1935.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0.0,
+     1,
+     1.0
+    ],
+    "baslik": "Kapadokya'da köylü bir kadın, 1935 · Matson Photo Service, Library of Congress, kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 08.12 16:16 (depo panosu 3, 4, 6, 7, 8 kullanılsın)"
+    }
+   }
+  },
+  {
+   "say": "Hikâye 1926ya uzanıyor. 1926 Medeni Kanununa göre kocası ölen ya da boşanan bir kadın 300 gün geçmeden yeniden evlenemiyordu.",
+   "caption": "Hikâye 1926'ya uzanıyor. 1926 Medeni Kanunu'na göre kocası ölen ya da boşanan bir kadın 300 gün geçmeden yeniden evlenemiyordu.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kanun metni: Doksan beşinci madde, kadın için üç yüz gün",
+   "bolumler": [
+    {
+     "start": 17.0,
+     "end": 20.94,
+     "n": 4
+    },
+    {
+     "start": 20.94,
+     "end": 23.04,
+     "n": 4
+    },
+    {
+     "start": 23.04,
+     "end": 24.22,
+     "n": 4
+    },
+    {
+     "start": 24.22,
+     "end": 25.72,
+     "n": 4
+    },
+    {
+     "start": 25.72,
+     "end": 27.8,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/152_tkm1926_m95.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "743 sayılı Türk Kanunu Medenisi, m.95 (1926) · TBMM",
+    "kaynak": "TBMM",
+    "lisans": "Kamu malı",
+    "yaklas": {
+     "hedef": [
+      0.42,
+      0.23
+     ],
+     "son": 0.4
+    }
+   }
+  },
+  {
+   "say": "Türkiye bu kuralı İsviçreden almıştı. Gerekçe ise olası bir hamilelikte çocuğun babasının kim olduğu konusunda karışıklığı önlemekti.",
+   "caption": "Türkiye bu kuralı İsviçre'den almıştı. Gerekçe ise olası bir hamilelikte çocuğun babasının kim olduğu konusunda karışıklığı önlemekti.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Anne, baba ve çocuklardan oluşan aile",
+   "bolumler": [
+    {
+     "start": 27.8,
+     "end": 30.14,
+     "n": 4
+    },
+    {
+     "start": 30.14,
+     "end": 32.36,
+     "n": 4
+    },
+    {
+     "start": 32.36,
+     "end": 34.5,
+     "n": 4
+    },
+    {
+     "start": 34.5,
+     "end": 37.28,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/045_aile.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.291,
+     0,
+     0.709,
+     1
+    ],
+    "baslik": "Mübadil Gencer ailesi, 1923 · Lozan Mübadilleri Vakfı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 08.12 16:16 (depo panosu 3, 4, 6, 7, 8 kullanılsın)"
+    }
+   }
+  },
+  {
+   "say": "Ancak ilginç olan şu… İsviçre bu kuralı 2000 yılında kaldırdı. Türkiye ise 2001de kabul edilen yeni Medeni Kanunda 300 günlük süreyi korudu.",
+   "caption": "Ancak ilginç olan şu… İsviçre bu kuralı 2000 yılında kaldırdı. Türkiye ise 2001'de kabul edilen yeni Medeni Kanun'da 300 günlük süreyi korudu.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kanun metni: Madde 132, kadın için bekleme süresi",
+   "bolumler": [
+    {
+     "start": 37.28,
+     "end": 39.16,
+     "n": 4
+    },
+    {
+     "start": 39.16,
+     "end": 40.82,
+     "n": 4
+    },
+    {
+     "start": 40.82,
+     "end": 43.12,
+     "n": 4
+    },
+    {
+     "start": 43.12,
+     "end": 44.96,
+     "n": 4
+    },
+    {
+     "start": 44.96,
+     "end": 46.98,
+     "n": 4
+    },
+    {
+     "start": 46.98,
+     "end": 48.22,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/152_tmk2001_m132.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "4721 sayılı Türk Medeni Kanunu, m.132 (2001) · mevzuat.gov.tr",
+    "kaynak": "mevzuat.gov.tr",
+    "lisans": "Kamu malı",
+    "yaklas": {
+     "hedef": [
+      0.44,
+      0.31
+     ],
+     "son": 0.4
+    }
+   }
+  },
+  {
+   "say": "Peki, bir kadın bu 300 günü mutlaka beklemek zorunda mı? Hayır, ancak bunun için mahkemeye başvurması ve önceki evliliğinden hamile olmadığını göstermesi gerekiyor.",
+   "caption": "Peki, bir kadın bu 300 günü mutlaka beklemek zorunda mı? Hayır, ancak bunun için mahkemeye başvurması ve önceki evliliğinden hamile olmadığını göstermesi gerekiyor.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Başörtülü kadın arkadan, karşısında peri bacası",
+   "bolumler": [
+    {
+     "start": 48.22,
+     "end": 49.66,
+     "n": 4
+    },
+    {
+     "start": 49.66,
+     "end": 51.48,
+     "n": 4
+    },
+    {
+     "start": 51.48,
+     "end": 53.62,
+     "n": 4
+    },
+    {
+     "start": 53.62,
+     "end": 55.5,
+     "n": 4
+    },
+    {
+     "start": 55.5,
+     "end": 57.7,
+     "n": 4
+    },
+    {
+     "start": 57.7,
+     "end": 59.78,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/079_kadin1935b.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0.0,
+     1,
+     1.0
+    ],
+    "baslik": "Kapadokya'da köylü bir kadın, 1935 · Matson Photo Service, Library of Congress, kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 08.12 16:16 (depo panosu 3, 4, 6, 7, 8 kullanılsın)"
+    }
+   }
+  },
+  {
+   "say": "İşte tartışma da tam burada başlıyor. Bir kadın bunu kanıtlamak için muayeneye girmek istemedi. Mahkeme talebini reddetti.",
+   "caption": "İşte tartışma da tam burada başlıyor. Bir kadın bunu kanıtlamak için muayeneye girmek istemedi. Mahkeme talebini reddetti.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Taş duvar önünde oturan peçeli kadınlar",
+   "bolumler": [
+    {
+     "start": 59.78,
+     "end": 61.4,
+     "n": 4
+    },
+    {
+     "start": 61.4,
+     "end": 63.34,
+     "n": 4
+    },
+    {
+     "start": 63.34,
+     "end": 65.14,
+     "n": 4
+    },
+    {
+     "start": 65.14,
+     "end": 68.46,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/152_peceli_kadinlar_ba1.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.366,
+     0,
+     0.634,
+     1
+    ],
+    "baslik": "Peçeli Türk kadınları · Bundesarchiv Bild 137-012602, Klinghardt, CC BY-SA 3.0 de",
+    "kaynak": "Commons",
+    "lisans": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "say": "Kadın, sonunda Avrupa İnsan Hakları Mahkemesine başvurdu. 2023 yılında mahkeme bu uygulamayı özel hayatın ihlali ve kadına karşı ayrımcılık olarak değerlendirdi.",
+   "caption": "Kadın, sonunda Avrupa İnsan Hakları Mahkemesi'ne başvurdu. 2023 yılında mahkeme bu uygulamayı özel hayatın ihlali ve kadına karşı ayrımcılık olarak değerlendirdi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Sokakta yürüyen çarşaflı kadınlar",
+   "bolumler": [
+    {
+     "start": 68.46,
+     "end": 70.3,
+     "n": 4
+    },
+    {
+     "start": 70.3,
+     "end": 72.88,
+     "n": 4
+    },
+    {
+     "start": 72.88,
+     "end": 75.16,
+     "n": 4
+    },
+    {
+     "start": 75.16,
+     "end": 77.12,
+     "n": 4
+    },
+    {
+     "start": 77.12,
+     "end": 79.62,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/152_peceli_kadinlar_ba2.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.427,
+     0,
+     0.773,
+     1
+    ],
+    "baslik": "Türk kadınları · Bundesarchiv Bild 137-012603, Klinghardt, CC BY-SA 3.0 de",
+    "kaynak": "Commons",
+    "lisans": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "say": "Peki, Türkiyede durum değişti mi? 2025 yılında Anayasa Mahkemesi eski eşiyle yeniden evlenmek isteyen bir kadının davasında iptal talebini reddetti. Üstelik dört üye bu karara karşı çıktı.",
+   "caption": "Peki, Türkiye'de durum değişti mi? 2025 yılında Anayasa Mahkemesi eski eşiyle yeniden evlenmek isteyen bir kadının davasında iptal talebini reddetti. Üstelik dört üye bu karara karşı çıktı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Ankara'da cadde, yürüyen insanlar ve camiler",
+   "bolumler": [
+    {
+     "start": 79.62,
+     "end": 81.78,
+     "n": 4
+    },
+    {
+     "start": 81.78,
+     "end": 84.24,
+     "n": 4
+    },
+    {
+     "start": 84.24,
+     "end": 86.4,
+     "n": 4
+    },
+    {
+     "start": 86.4,
+     "end": 87.84,
+     "n": 4
+    },
+    {
+     "start": 87.84,
+     "end": 90.64,
+     "n": 4
+    },
+    {
+     "start": 90.64,
+     "end": 92.1,
+     "n": 4
+    },
+    {
+     "start": 92.1,
+     "end": 93.6,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/152_ankara_sokak_1935.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.093,
+     0,
+     0.507,
+     1
+    ],
+    "baslik": "Ankara'da bir cadde, 1935 · Matson Photo Service, Library of Congress, kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Bir ayrıntı daha var, 300 gün dolmadan yapılan evlilik sırf bu nedenle geçersiz sayılmıyor. Peki, asıl soru şu, bu kural gerçekten doğacak çocuğu korumak için mi var yoksa kadınla erkek arasında bir eşitsizliğe mi dönüştü?",
+   "caption": "Bir ayrıntı daha var, 300 gün dolmadan yapılan evlilik sırf bu nedenle geçersiz sayılmıyor. Peki, asıl soru şu, bu kural gerçekten doğacak çocuğu korumak için mi var yoksa kadınla erkek arasında bir eşitsizliğe mi dönüştü?",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Fabrikada iş tulumlu genç kadınlar sıra hâlinde",
+   "bolumler": [
+    {
+     "start": 93.6,
+     "end": 95.16,
+     "n": 4
+    },
+    {
+     "start": 95.16,
+     "end": 96.66,
+     "n": 4
+    },
+    {
+     "start": 96.66,
+     "end": 98.34,
+     "n": 4
+    },
+    {
+     "start": 98.34,
+     "end": 101.02,
+     "n": 4
+    },
+    {
+     "start": 101.02,
+     "end": 102.46,
+     "n": 4
+    },
+    {
+     "start": 102.46,
+     "end": 104.46,
+     "n": 4
+    },
+    {
+     "start": 104.46,
+     "end": 105.82,
+     "n": 4
+    },
+    {
+     "start": 105.82,
+     "end": 107.5,
+     "n": 4
+    },
+    {
+     "start": 107.5,
+     "end": 109.0,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/107_kadin_isciler.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.31,
+     0.07,
+     0.69,
+     0.45
+    ],
+    "baslik": "Sümerbank fabrikalarında kadın işçiler, 1937 · kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 08.12 16:16 (depo panosu 3, 4, 6, 7, 8 kullanılsın)"
+    }
+   }
+  },
+  {
+   "say": "Sizce 300 günlük bu süre bugün hâlâ gerekli mi? Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "caption": "Sizce 300 günlük bu süre bugün hâlâ gerekli mi? Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Masa başında kumaş üzerinde çalışan kadınlar",
+   "bolumler": [
+    {
+     "start": 109.0,
+     "end": 110.72,
+     "n": 4
+    },
+    {
+     "start": 110.72,
+     "end": 112.4,
+     "n": 4
+    },
+    {
+     "start": 112.4,
+     "end": 115.42,
+     "n": 4
+    },
+    {
+     "start": 115.42,
+     "end": 117.86,
+     "n": 4
+    },
+    {
+     "start": 117.86,
+     "end": 120.03,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/107_kadin_isciler.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.435,
+     0.6,
+     0.805,
+     0.97
+    ],
+    "baslik": "Sümerbank fabrikalarında kadın işçiler, 1937 · kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 08.12 16:16 (depo panosu 3, 4, 6, 7, 8 kullanılsın)"
+    }
+   }
+  }
+ ]
+}
