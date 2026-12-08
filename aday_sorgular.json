@@ -1,49 +1,21 @@
 {
  "bolum": "152",
  "min_w": 500,
- "tur": 3,
+ "tur": 4,
  "sorgular": [],
  "incele": [],
  "indir": [
   {
-   "file": "File:The wedding of Rukiye Erkin.jpg",
-   "ad": "152_rukiye_erkin_dugun_1930.jpg"
+   "file": "File:Turkish women, Constantinople, Turkey LCCN2010650578.jpg",
+   "ad": "152_carsafli_kadinlar_loc.jpg"
   },
   {
-   "file": "File:Wedding photograph, 1933 (15165347656).jpg",
-   "ad": "152_dugun_1933.jpg"
+   "file": "File:Bundesarchiv Bild 137-012602, Verschleierte Türkinnen.jpg",
+   "ad": "152_peceli_kadinlar_ba1.jpg"
   },
   {
-   "file": "File:Turkish women with a picture of Atatürk.jpg",
-   "ad": "152_kadinlar_ataturk_resmi.jpg"
-  },
-  {
-   "file": "File:Turkey. Ankara street. 1935.jpg",
-   "ad": "152_ankara_sokak_1935.jpg"
-  },
-  {
-   "file": "File:Fakihe Öymen.jpg",
-   "ad": "152_fakihe_oymen_1935.jpg"
-  },
-  {
-   "file": "File:Fatma Memik.jpg",
-   "ad": "152_fatma_memik_1935.jpg"
-  },
-  {
-   "file": "File:1931 Türkiye Güzeli Naşide Saffet Hanım.jpg",
-   "ad": "152_naside_saffet_1931.jpg"
-  },
-  {
-   "file": "File:Wedding of Kiazim and Idjlal in 1924.jpg",
-   "ad": "152_karabekir_dugun_1924.jpg"
-  },
-  {
-   "file": "File:Turkey's Foremost Women, photo by Underwood & Underwood.jpg",
-   "ad": "152_onde_gelen_kadinlar_1923.jpg"
-  },
-  {
-   "file": "File:1930’larda çekilmiş bir düğün fotoğrafı.jpg",
-   "ad": "152_dugun_1930lar_kibris.jpg"
+   "file": "File:Bundesarchiv Bild 137-012603, Türkische Frauen.jpg",
+   "ad": "152_peceli_kadinlar_ba2.jpg"
   }
  ]
 }
