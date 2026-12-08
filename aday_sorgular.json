@@ -1,23 +1,49 @@
 {
  "bolum": "152",
- "min_w": 600,
- "tur": 2,
- "sorgular": [
-  "Turkish Civil Code 1926",
-  "Türk Kanunu Medenisi",
-  "civil marriage Turkey",
-  "Turkish wedding 1940s",
-  "Turkish wedding 1950s",
-  "Ankara women 1930s",
-  "Turkish women 1950s",
-  "Nationaal Archief Turkije vrouwen",
-  "Bundesarchiv Türkei Frauen",
-  "Istanbul women 1920s",
-  "Turkish widow",
-  "divorce Turkey",
-  "Turkish court 1930s",
-  "Resmi Gazete 1926"
- ],
+ "min_w": 500,
+ "tur": 3,
+ "sorgular": [],
  "incele": [],
- "indir": []
+ "indir": [
+  {
+   "file": "File:The wedding of Rukiye Erkin.jpg",
+   "ad": "152_rukiye_erkin_dugun_1930.jpg"
+  },
+  {
+   "file": "File:Wedding photograph, 1933 (15165347656).jpg",
+   "ad": "152_dugun_1933.jpg"
+  },
+  {
+   "file": "File:Turkish women with a picture of Atatürk.jpg",
+   "ad": "152_kadinlar_ataturk_resmi.jpg"
+  },
+  {
+   "file": "File:Turkey. Ankara street. 1935.jpg",
+   "ad": "152_ankara_sokak_1935.jpg"
+  },
+  {
+   "file": "File:Fakihe Öymen.jpg",
+   "ad": "152_fakihe_oymen_1935.jpg"
+  },
+  {
+   "file": "File:Fatma Memik.jpg",
+   "ad": "152_fatma_memik_1935.jpg"
+  },
+  {
+   "file": "File:1931 Türkiye Güzeli Naşide Saffet Hanım.jpg",
+   "ad": "152_naside_saffet_1931.jpg"
+  },
+  {
+   "file": "File:Wedding of Kiazim and Idjlal in 1924.jpg",
+   "ad": "152_karabekir_dugun_1924.jpg"
+  },
+  {
+   "file": "File:Turkey's Foremost Women, photo by Underwood & Underwood.jpg",
+   "ad": "152_onde_gelen_kadinlar_1923.jpg"
+  },
+  {
+   "file": "File:1930’larda çekilmiş bir düğün fotoğrafı.jpg",
+   "ad": "152_dugun_1930lar_kibris.jpg"
+  }
+ ]
 }
