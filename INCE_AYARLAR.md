@@ -101,6 +101,8 @@ Ton:
 
 - KENDİ ÇALIŞMAMIZI ANLATMA (TEK1, 24.11.2026): Cevapta kanalın nasıl çalıştığını, nasıl kontrol ettiğini, nasıl hazırladığını anlatma ('akademik makalelerden kontrol ederek hazırlıyoruz', 'kaynakları açıklamaya yazdık' gibi). 'Yalan' diyen yorumcuya doğrudan konunun belgeli bilgisini ver.
 
+- ⚠️ YORUMU YANLIŞ OKUDUM (TEK1, 08.12.2026 23:20, #152 IG): aysel.yazgan.988 "kadınlar nikahlı iken gidip imam nikahı kıyıyor ne 300 günü ya onlar ana yasada kaldı" yazdı; anlamı: kural sadece Medeni Kanunda ("ana yasa" dediği) kâğıtta kaldı, insanlar imam nikâhıyla aşıyor. REDDEDİLEN: "Kâğıttaki kuralla hayattaki uygulamanın her zaman örtüşmediğini söylüyorsunuz..." (yorumu geri yazdı, asıl noktaya değmedi). ONAYA SUNULAN: Medeni Kanundaki süre sadece resmî nikâhı bağlar, imam nikâhı kanun önünde evlilik sayılmaz. Önlem: her taslaktan önce yorumcunun kastettiği kanunu/kurumu ve iddiasını tek cümleyle yaz.
+
 Gönderim:
 - Gönderimden hemen önce `git pull` + yorumlar/defter.json kontrolü (diğer hesap cevaplamış mı).
 - Cevapları TEK TEK gönder; her dönüşte isReply: true kontrol; en fazla 5'lik parti, aralarında 2-3 dk; Instagram'a 11.12.2026'ya kadar araçla cevap yok (CLAUDE.md 8).
