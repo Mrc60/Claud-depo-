@@ -1,69 +1,18 @@
 {
  "bolum": "153",
- "min_w": 450,
- "tur": 3,
- "sorgular": [],
+ "min_w": 500,
+ "tur": 4,
+ "sorgular": [
+  "Orhan Gencebay",
+  "Ferdi Tayfur",
+  "TRT building Ankara",
+  "Turkish Radio Television Corporation"
+ ],
  "incele": [],
  "indir": [
   {
-   "file": "File:Photography by Victor Albert Grigas (1919-2017) Ankara Turkey 3-70 March 1970 family kids 00118 (47422514332).jpg",
-   "ad": "153_grigas_aile_oda.jpg"
-  },
-  {
-   "file": "File:Photography by Victor Albert Grigas (1919-2017) Ankara-Ataturk 3-70 March 1970 00323 (47693822961) corr.jpg",
-   "ad": "153_grigas_cadde.jpg"
-  },
-  {
-   "file": "File:Photography by Victor Albert Grigas (1919-2017) Ankara Barikan otel 3-70 March 1970 00338 (40734420203).jpg",
-   "ad": "153_grigas_barikan.jpg"
-  },
-  {
-   "file": "File:Hakkı Bulut Portre.jpg",
-   "ad": "153_hakki_bulut.jpg"
-  },
-  {
-   "file": "File:Istanbul minibus 02.JPG",
-   "ad": "153_minibus.jpg"
-  },
-  {
-   "file": "File:Dolmuş de Beşiktaş a Taksim (8432166240).jpg",
-   "ad": "153_dolmus_gece.jpg"
-  },
-  {
-   "file": "File:Gecekondu.JPG",
-   "ad": "153_gecekondu.jpg"
-  },
-  {
-   "file": "File:Can plak, Istanbul.jpg",
-   "ad": "153_can_plak.jpg"
-  },
-  {
-   "file": "File:Ali Rıza Binboga Plak İmza Günü Ankara.jpg",
-   "ad": "153_plak_imza.jpg"
-  },
-  {
-   "file": "File:1973 - Presidential Symphony Orchestra, Tunç Ünver playing.jpg",
-   "ad": "153_orkestra_1973.jpg"
-  },
-  {
-   "file": "File:Photography by Victor Albert Grigas (1919-2017) Ankara Turkey 3-70 March 1970 bus police 00148 (46752192584).jpg",
-   "ad": "153_grigas_otobus.jpg"
-  },
-  {
-   "file": "File:Photography by Victor Albert Grigas (1919-2017) Ankara Turkey 3-70 March 1970 bus people 00113 (46752263844).jpg",
-   "ad": "153_grigas_yolcular.jpg"
-  },
-  {
-   "file": "File:Photography by Victor Albert Grigas (1919-2017) Ankara Turkey 3-70 March 1970 bus woman and girl 00144 (32533603397).jpg",
-   "ad": "153_grigas_durak.jpg"
-  },
-  {
-   "file": "File:Photography by Victor Albert Grigas (1919-2017) Ankara Turkey 3-70 March 1970 family 00127 (46560109255).jpg",
-   "ad": "153_grigas_aile.jpg"
-  },
-  {
-   "file": "File:Bergen1987.jpg",
-   "ad": "153_bergen1987.jpg"
+   "file": "File:Orhan Gencebay 2023.jpg",
+   "ad": "153_gencebay_2023.jpg"
   }
  ]
 }
