@@ -126,3 +126,13 @@ Benim kontrolüm: Demirel (ATAM 2016), Yüksel (Tanin), TDV okundu. 07.12: TBMM 
 | 4 | Adını yazmayan araç (sentez, dosya) | 7 | Tarih-yayım-yürürlük ayrımı doğru, dikkatli. Eksi: araç adı yok, 1999/24 kararını atladı |
 | 5 | Adını yazmayan araç (dizin) | 5 | Kaynakların çoğunu açmadığını kendisi yazdı; 440 yürürlüğünü "çelişkili" bıraktı (RG metni çözüyor). Araç adı yok |
 Benim kontrolüm: RG 23638, 22860, 13243 ve TBMM 7.1.1998 tutanağı okundu; ayrıntı arastirma/150_zina.md
+
+## #151 Solak çocuklar (08.12.2026, Hesap 3; 5 rapor)
+| Sıra | Araç | Puan | Not |
+|---|---|---|---|
+| 1 | Genspark (OpenAI ChatGPT) | 9 | İkdam s.6 alt başlığı, 1981 Tebliğler s.331 (kitap tutma bağlamı), 2019 s.11, 2026 s.9-10, Karagöz 1931, VI. George s.27; tek kaynakları dürüst işaretledi |
+| 2 | ChatGPT Derin Araştırma (GPT-6) | 8,5 | Ergün Toğrol tanıklığı (İTÜ Vakfı s.52), Erkunt 1986, Tele Magazin 1982, Hadow 1933, Kovarski 25/2500 tutarsızlığı. Eksi: senaryo önerisinde "Peki neden?" |
+| 3 | Manus | 7,5 | Temkinli, 2019 ifadesi, 2015 cetvel haberi (çelişkili), meta-analizler. Eksi: 1981 ifadesini bulamadı, Türkiye tanıklığı zayıf |
+| 4 | Superagent (Base44) | 6,5 | İkdam alıntıları, MEB Öğretmen Ansiklopedisi "Solaklık" maddesi (yıl belirsiz). Eksi: 2019 programında "solak" geçmiyor dedi; oysa ifade "sol elini kullanan" (yanlış arama, YANLIŞ SONUÇ) |
+| 5 | Gemini | 5,5 | İkdam metnini okuyamadı; 1981'i bulamadı; popüler blog/köşe yazısı kaynakları; [span] artıkları |
+Benim kontrolüm: belge indirme çalışması gönderildi (b3f7362), sonuç bekleniyor.
