@@ -698,3 +698,4 @@ TEK1: "hemen senle video yapmayacağım, eksiksiz kaydet". Video YAPILMADI; plan
 
 - 08.12.2026 02:5x Hesap 3: #150 set verildi (arastirma/set150.txt, kontrol.py set 0 hata). Kapak görselleri: 150_mahkeme_salonu_1902, 150_tck765_m440, 126_noter_nikah_rorbye; kapak renk önerisi: terazi pirinci #B8913F / mahkeme cevizi #5A3B2A, ton soğuk taş grisi (TEK1 başlık seçimi bekleniyor).
 - 08.12.2026 02:5x (Hesap 3) #150 kapak başlığı TEK1 onaylı: ZİNA SUÇU / NEDEN KALKTI?; kapak renk: terazi pirinci #B8913F / mahkeme cevizi #5A3B2A; ton soğuk taş grisi. ChatGPT promptu verildi.
+- 08.12.2026 14:1x Hesap 3: #151 SOLAK seçildi (TEK1 14:02). Görsel taraması 1. tur gönderildi (d576ca8). Araştırma promptu arastirma/151_prompt.txt. GPT bilgileri doğrulanmadı: Kushner 2012 doğrulandı (JHU Press); İkdam 25.07.1939 açılamadı; program ifadesi 1981 (1968 değil) kontrol edilecek.
