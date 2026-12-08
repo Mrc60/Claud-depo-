@@ -1,29 +1,21 @@
 {
  "bolum": "153",
- "min_w": 600,
- "tur": 5,
+ "min_w": 300,
+ "tur": 6,
  "sorgular": [
-  "Ferdi Tayfur 1970",
-  "Orhan Gencebay 1970s",
-  "Ferdi Tayfur portrait"
+  "Ferdi Tayfur",
+  "Tayfur singer",
+  "Orhan Gencebay",
+  "Gencebay",
+  "Müslüm Gürses",
+  "İbrahim Tatlıses",
+  "arabesk",
+  "Bergen singer Turkey",
+  "Hakkı Bulut",
+  "Türkiye televizyon 1980",
+  "television Turkey 1970s",
+  "TRT studio"
  ],
  "incele": [],
- "indir": [
-  {
-   "file": "File:Tanzer Kozan TRT TV.jpg",
-   "ad": "153_trt_haber_1970ler.jpg"
-  },
-  {
-   "file": "File:Agop Dilaçar TRT 1979.jpg",
-   "ad": "153_trt_ekran_1979.jpg"
-  },
-  {
-   "file": "File:TRT Merkez Binası ORAN Ankara.jpg",
-   "ad": "153_trt_merkez.jpg"
-  },
-  {
-   "file": "File:Ankara Radyosu.JPG",
-   "ad": "153_ankara_radyosu.jpg"
-  }
- ]
+ "indir": []
 }
