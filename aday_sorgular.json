@@ -1,21 +1,17 @@
 {
  "bolum": "153",
  "min_w": 300,
- "tur": 6,
- "sorgular": [
-  "Ferdi Tayfur",
-  "Tayfur singer",
-  "Orhan Gencebay",
-  "Gencebay",
-  "Müslüm Gürses",
-  "İbrahim Tatlıses",
-  "arabesk",
-  "Bergen singer Turkey",
-  "Hakkı Bulut",
-  "Türkiye televizyon 1980",
-  "television Turkey 1970s",
-  "TRT studio"
- ],
+ "tur": 7,
+ "sorgular": [],
  "incele": [],
- "indir": []
+ "indir": [
+  {
+   "file": "File:Ferdi Tayfur.jpg",
+   "ad": "153_ferdi_tayfur_2019.jpg"
+  },
+  {
+   "file": "File:TRT Tepebaşı.JPG",
+   "ad": "153_trt_tepebasi.jpg"
+  }
+ ]
 }
