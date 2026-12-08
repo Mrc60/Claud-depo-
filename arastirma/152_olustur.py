@@ -5,8 +5,8 @@ EK=[x[2] for x in w]
 for i in range(len(EK)):
     if (EK[i].startswith("'") or EK[i].startswith("-")) and i>0: EK[i-1]=EK[i-1]+EK[i]; EK[i]=""
 CAPFIX=[("Hikaye","Hikâye"),("hala","hâlâ"),("Peki bir","Peki, bir"),("Peki Türkiye","Peki, Türkiye"),("Peki asıl","Peki, asıl"),("evlenebilir ama","evlenebilir. Ama"),("şu, İsviçre","şu… İsviçre"),("Kadın sonunda","Kadın, sonunda")]
-D=120.03
-S=[(0.0,'dg'),(7.56,'k1'),(17.0,'tkm'),(27.8,'a45'),(37.28,'tmk'),(48.22,'k2'),(59.78,'b1'),(68.46,'b2'),(79.62,'an'),(93.6,'is1'),(109.0,'is2')]
+D=118.20
+S=[(0.00,'dg'),(7.44,'k1'),(16.74,'tkm'),(27.38,'a45'),(36.71,'tmk'),(47.49,'k2'),(58.87,'b1'),(67.42,'b2'),(78.41,'an'),(92.17,'is1'),(107.34,'is2')]
 segs=[];kes=[]
 for j,(bas,f) in enumerate(S):
     bit=S[j+1][0] if j+1<len(S) else D
