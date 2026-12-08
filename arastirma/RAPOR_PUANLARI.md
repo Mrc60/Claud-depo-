@@ -136,3 +136,12 @@ Benim kontrolüm: RG 23638, 22860, 13243 ve TBMM 7.1.1998 tutanağı okundu; ayr
 | 4 | Superagent (Base44) | 6,5 | İkdam alıntıları, MEB Öğretmen Ansiklopedisi "Solaklık" maddesi (yıl belirsiz). Eksi: 2019 programında "solak" geçmiyor dedi; oysa ifade "sol elini kullanan" (yanlış arama, YANLIŞ SONUÇ) |
 | 5 | Gemini | 5,5 | İkdam metnini okuyamadı; 1981'i bulamadı; popüler blog/köşe yazısı kaynakları; [span] artıkları |
 Benim kontrolüm: belge indirme çalışması gönderildi (b3f7362), sonuç bekleniyor.
+
+## #152 300 gün bekleme süresi (08.12.2026, Hesap 3; 4 rapor)
+| Sıra | Araç | Puan | Not |
+|---|---|---|---|
+| 1 | Genspark | 9 | 743 m.95 TBMM taraması s.133, tarih üçlüsü (kabul/yayım/yürürlük), AYM 4 karşı oy özetleri, TBMM teklif kayıtları ve tarih farkı notu, Almanya 1998/Fransa 2005/Japonya 2024, m.154 (süre dolmadan evlilik geçersiz değil) |
+| 2 | Superagent (Base44) | 8,5 | AYM kararının dar kapsamı, m.96 (1988'de kaldırıldı), eski m.142 'evlenmeme cezası' erkek için de vardı, CEDAW §40-41, somut olay tarihleri |
+| 3 | ChatGPT GPT-6 | 8 | Yargıtay 2021/8858, İstanbul Barosu Türkçe AİHM çevirisi, CEDAW 2022'de tavsiye yok. Eksi: TBMM teklif no 2/1039 (diğerleri 2/976), Almanya tarihi yok |
+| 4 | Manus | 7,5 | Temkinli; CEDAW paragrafı 42 (redaksiyon öncesi), Yargıtay 2008 kararı (tek ikincil). Eksi: AYM karşı oy sayısını bulamadı |
+Çelişkiler: CEDAW tavsiye §41 (nihai) / §42 (taslak); 2016 teklifi 2/976 (3 rapor) / 2/1039 (GPT); Almanya 1977 (Durak) / 1998 (Genspark, Bundestag belgesi).
