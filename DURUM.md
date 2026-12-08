@@ -1,4 +1,5 @@
 - 07.12 18:29 Hesap 3: #150 senaryo v2: 2004 TCK tartışması eklendi (225 kelime, ~132 sn); TEK1 GPT'de kısaltacak, dönüşte ElevenLabs ayarı + 3 kontrol.
+- #152 set verildi (arastirma/set152.txt, kontrol.py set 0 hata). Kapak renk: gül kurusu #C8707E / koyu erik moru #4A2A45; ton soğuk gri-pembe kâğıt. Başlık TEK1 onayı bekleniyor. Hesap: 3
 - #152 video r239 hazır (08.12 17:2x, kontrol.py video 0 hata), TEK1e gönderildi; zayıflar: 109-119 sn kesik baş, 94-108 sn önde koyu leke, 79/93 sn koyu geçiş. #153 arabesk: konu seçildi, prompt arastirma/153_prompt.txt, görsel taraması adaylar dalında. Hesap: 3
 - 07.12 18:01 Hesap 3: #150 senaryo v1 (192 kelime, ~113 sn) + kaynak tablosu + 3 kontrol yazıldı, TEK1 onayı bekliyor. Kelepçe/terazi silindi, yüzük kullanılmayacak.
 - 07.12 17:54 Hesap 3: #150 TEK1: kelepçe+terazi yok, mahkeme 1902 var, videoda 2 belge (150_tck765_m440, 150_rg23638_torbali_karar). Senaryo YOK.
