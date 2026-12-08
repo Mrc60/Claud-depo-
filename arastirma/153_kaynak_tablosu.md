@@ -18,5 +18,7 @@ SBH = Sabah, "Orhan Gencebay" haber sayfası ("TRT denetleme kurulunca arabesk d
 | Gencebay'ın anlattığına göre onu ilk kez çıkardıklarında bir TRT müdürü istifa etti. | HBT, SOZ | HBT birebir: "Beni ilk çıkardıklarında TRT Türkiye Radyoları müdürü istifa etti" (tanıklık, Gencebay'a dayandırıldı); SOZ: ilk çıkışın özel izinle olması |
 | Ferdi Tayfur yıllar sonra: "TRT'nin o dönem bizi yasaklamasına hak veriyordum." | HUR, HBT | HUR birebir (11.1.2008); HBT: dönemin dışlamasının bağlamı (tanıklık, Tayfur'a dayandırıldı) |
 | Seksenlerin sonunda Kültür Bakanlığı "acısız arabesk" denemesiyle Hakkı Bulut'un yeni şarkısını destekledi. | STK, SNM | STK: Bakan Tınaz Titiz'in Birinci Müzik Kongresi "acisiz Arabesk"; devlet Hakkı Bulut-Esin Engin işbirliğini destekledi; SNM: Bakanlık kongresinde Bulut'tan örnek parça istendi, şarkısını bakanlığa sundu |
+| Bir zamanlar kapısı kapatılan arabesk, bu kez acısı alınmış hâliyle devletin desteğini görüyordu. | STK, SNM | STK: "The state sponsored a collaboration between ... Hakkı Bulut and ... Esin Engin", "acisiz Arabesk"; SNM: Bakanlık kongresinde Bulut'tan parça istendi, TRT kapıları resmi olarak açıldı |
+| Arabesk müziğin kralı olarak tanıdığımız Orhan Gencebay | anlatım | — |
 | Kapanış sorusu | anlatım | — |
 | Sabit kapanış | anlatım | — |

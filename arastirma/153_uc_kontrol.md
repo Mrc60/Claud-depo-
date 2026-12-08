@@ -1,5 +1,5 @@
 # #153 — 3 KONTROL (Claude ilk taslak, 161 kelime) — Hesap 3, 09.12.2026
-senaryo_md5: 448893f242450e21c7b1cbb0d57ae4c1
+senaryo_md5: 26823d9398db9f6025251bde705bfba6
 
 ## 1. KAYNAK
 - KTB, HBT, SOZ, HUR, STK yeniden açıldı (web aracı özeti/arama alıntısı); 1966, on ay, kendi isteğiyle ayrılma, alıntılar birebir.
@@ -17,4 +17,11 @@ SONUÇ: TEMİZ
 - "Yıllarca yayınlanmadı" ile "yılbaşı ve bayramda çıktılar" çelişmiyor; ikinci cümle istisnayı açıkça söylüyor.
 - Açılıştaki "TRT'nin kendi sanatçısıydı" 1966-67 için; zaman belli.
 - Kapanış sorusu videoda cevaplanmıyor, iki taraf da (Tayfur'un hak vermesi / dışlama) metinde var.
+SONUÇ: TEMİZ
+
+## GPT DÖNÜŞÜ (TEK1 09.12.2026 00:32) — 3 kontrol yeniden
+- KAYNAK: GPT yeni bilgi eklemedi; eklenen "arabesk müziğin kralı olarak tanıdığımız" anlatım (yaygın sıfat, iddia değil); "kapısı kapatılan arabesk ... devletin desteğini görüyordu" STK'ye dayalı ("state sponsored collaboration", "acisiz Arabesk"), "acısı alınmış hâliyle" ile daraltıldı.
+- HUKUK: GPT'nin "bu yasakla ilgili" anlatımı "o dönemle ilgili" yapıldı (yazılı yasak belgesi yok; "yasak" kelimesi sadece Tayfur'un kendi sözünde kalıyor).
+- ANLAM: "Peki, neden?" yasak kalıbı videoya özel soruya çevrildi; boş kanca "hikâyenin asıl ilginç tarafı bundan sonra başladı" çıkarıldı.
+- Seslendirme: birleşik etiketler tek kelimeye, kesme işaretleri bitişik, sorulardan sonra [short pause], kapanış [calm] + "unutmayalım", sondaki fazla tırnak silindi.
 SONUÇ: TEMİZ
