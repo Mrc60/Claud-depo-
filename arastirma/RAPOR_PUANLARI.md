@@ -154,3 +154,10 @@ Benim kontrolüm: belge indirme çalışması gönderildi (b3f7362), sonuç bekl
 | 3 | Manus | 7,5 | Karşıcı: 1968-72'de 2.394 eserin 1.444'ü yayınlanamaz; Milliyet Sanat 1.10.1980 aydın görüşleri; Ferdi Tayfur 2008 'TRT'nin bizi yasaklaması doğruydu' röportajı; Özbek 1997 tam metin. Eksi: şarkı ret örnekleri (Tatlıses, Bergen) tek zincir |
 Ortak sonuç: 3 rapor da arabeski adıyla yasaklayan yazılı belge BULAMADI; doğru ifade 'yayın denetimi ve fiilî dışlama'.
 Çelişkiler: Gencebay ilk TRT ekranı 24.12.1978 (Canural/Kahraman) / 31.12.1978 gecesi 00.25 (Milliyet) / 1979-1980 (Manus kaynakları); Kibariye yılbaşı 1980 / 1981; denetim başlangıcı 1965 (RTÜK tezi) / 1966 (Baykal) / 1970'ler başı (Karşıcı).
+
+## #153 görsel lisans turu (09.12.2026 01:13, eksik sahne görselleri)
+Sonuç: 4 raporun hiçbiri lisansı tam doğrulanmış dönem görseli bulamadı.
+1. ChatGPT GPT-6 Derin Araştırma: 8 — sayfaları açtı; TRT Haber 1975 TV izleyen aile fotoğrafını buldu (lisans yok, kullanılmaz); Ferdi Tayfur 2019 YouTube karesi "lisans şüpheli".
+2. Genspark: 8 — okudum ayrımı net; TRT arşivinden yazılı izin yolunu önerdi.
+3. Gemini: 7 — önemli bulgu: Commons'taki "TRT rapport annuel 1980/1984" dosyaları Philips TRT (Fransız şirketi), TRT ile ilgisiz; ama çoğu sayfayı açmadı.
+4. Manus: 6 — kısa, az dosya açtı; Gencebay 2007 Flickr NC tespiti doğru.
