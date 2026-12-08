@@ -1,25 +1,25 @@
 {
  "bolum": "152",
  "min_w": 600,
- "tur": 5,
- "sorgular": [
-  "European Court of Human Rights building",
-  "Human Rights Building Strasbourg",
-  "European Court of Human Rights courtroom",
-  "European Court of Human Rights Grand Chamber",
-  "Constitutional Court of Turkey",
-  "Anayasa Mahkemesi Ankara",
-  "Turkish courtroom",
-  "Ankara Adliye",
-  "Sultanahmet Adliyesi",
-  "İstanbul Adliyesi",
-  "Turkish judges",
-  "Turkish court 1930s",
-  "Gerichtssaal Türkei",
-  "Türkische Frauen Bundesarchiv",
-  "Turkish women 1950s",
-  "Turkish wedding 1950s"
- ],
+ "tur": 6,
+ "sorgular": [],
  "incele": [],
- "indir": []
+ "indir": [
+  {
+   "file": "File:Courtroom in Turkey.JPG",
+   "ad": "152_mahkeme_salonu.jpg"
+  },
+  {
+   "file": "File:Mahkeme.jpg",
+   "ad": "152_mahkeme_salonu2.jpg"
+  },
+  {
+   "file": "File:Cour européenne des droits de l'homme (Strasbourg) (2).jpg",
+   "ad": "152_aihm_bina.jpg"
+  },
+  {
+   "file": "File:Grande salle d'audience de la Cour européenne des droits de l'Homme de Strasbourg - 07.jpg",
+   "ad": "152_aihm_salon.jpg"
+  }
+ ]
 }
