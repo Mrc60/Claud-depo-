@@ -17,6 +17,13 @@
 - YUR = N. Yurtoğlu, "Türkiye Cumhuriyeti'nde Tütün Tekeli ve Sigara Fabrikalarının Tarihsel Gelişimi (1923-1950)", Akademik Tarih ve Düşünce Dergisi 5(17), 2018 — ben okudum (WebFetch, s.86-90)
 - okunmadı: Borlat 2013 tezi (Academia, açılmadı), Milliyet 23.10.1930 ve Akşam 11.4.1930 (nek/gastearsivi siteyi reddediyor), 1701 sayılı kanun metni
 
+## Vurucu bilgiler
+- Sigara kâğıdı Mart 1925'ten Haziran 1986'ya, 61 yıl devlet tekelinde kaldı (K558 m.1 + YUR; K3291 m.17) | anahtar: altmış bir
+- 1938'de sigara kâğıdı yapmak, kullanmak, satmak, saklamak bile yasaktı (K3437 m.8 + K1177 m.43) | anahtar: saklamak
+- Kaçak kâğıdın her yaprağı için 1 kuruş ceza (K3437 m.105 + ADL) | anahtar: bir kuruş
+- 1961: bir evde 172 defter; Tekel yazısı 50, gerçek 85 yaprak; Yargıtay gerçek sayıyı esas aldı; 5 ay hapis (ADL, TEK1 onaylı tek kaynak) | anahtar: yüz yetmiş iki
+- 1934 İslahiye: jandarma-kaçakçı çatışması, 10 torba kaçak kâğıt (BOR, TEK1 onaylı tek kaynak) | anahtar: on torba
+
 ## Doğrulama
 | iddia | kaynak 1 | kaynak 2 | durum |
 |---|---|---|---|

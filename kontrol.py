@@ -234,7 +234,21 @@ def kaynak_kontrol(yol):
             hata(f"satır {n}: tanımsız kısaltma {', '.join(sorted(bilinmeyen))}")
         iyi = kis & okunan
         if len(iyi) < 2:
-            hata(f"satır {n}: okunmuş kaynak {len(iyi)} ({', '.join(sorted(iyi)) or '-'}), 2 gerekli: {h[0][:60]}")
+            # TEK1 onaylı tek kaynak istisnası (TEK1 10.12.2026 00:32): hücrede "tek kaynak" + onay saati yazmalı
+            # VE DURUM.md'de aynı bölüm için o saatle "ONAY NNN ... tek kaynak" satırı bulunmalı; yoksa HATA kalır.
+            _no = re.match(r"(\d{3})", os.path.basename(yol))
+            _saat = re.search(r"\b(\d{2}:\d{2})\b", h[1])
+            _ok = False
+            if len(iyi) == 1 and _no and _saat and re.search(r"tek kaynak", h[1], re.I):
+                try:
+                    _d = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "DURUM.md"), encoding="utf-8").read()
+                    _ok = any(f"ONAY {_no.group(1)}" in L and _saat.group(1) in L and re.search(r"tek kaynak", L, re.I) for L in _d.splitlines())
+                except OSError:
+                    _ok = False
+            if _ok:
+                uyari(f"satır {n}: TEK1 onaylı tek kaynak ({', '.join(sorted(iyi))}, onay {_saat.group(1)}): {h[0][:60]}")
+            else:
+                hata(f"satır {n}: okunmuş kaynak {len(iyi)} ({', '.join(sorted(iyi)) or '-'}), 2 gerekli: {h[0][:60]}")
     print(f"tablo satırı: {say}")
     # Araştırma notunda hâlâ "okunamadı" yazan satır kalmış mı (#141 yanlış alarmı, 03.12.2026)
     no = re.match(r"(\d{3})", os.path.basename(yol))

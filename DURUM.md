@@ -756,3 +756,4 @@ TEK1: "hemen senle video yapmayacağım, eksiksiz kaydet". Video YAPILMADI; plan
 - ONAY 159 görsel seçimi: TEK1 00:20 "4. belge kesin kalsın, yanına içeriğe uygun diğer belgeyi sen ekle, toplam 2 belge; diğer gazeteler kalsın; 18 10 13 12 görseli koyma; girişe fabrika işçileri" -> 16 görsel (159_secim16_*), belgeler: Yargıtay 172 defter + 3437 m.8
 - ONAY 159: TEK1 00:23 "4 ü çıkar uygun bir görsel koy" -> 4 = Son Posta 16.07.1931 İnhisar ilanı (gazete)
 - ONAY 159 senaryo: TEK1 00:24 "Geç ama tahmini yazma kaliteli yaz anlayarak"
+- ONAY 159 kontrol.py istisnası: TEK1 00:32 "kontrol.py ye istisna ekle (Önerilen)" — tek kaynak satırı DURUM.md onay saatiyle eşleşirse UYARI
