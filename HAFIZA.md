@@ -181,3 +181,4 @@
 - [08.12.2026, TEK1, kesin] TikTok kapağı 941 x 1672 piksel (yaklaşık 9:16); eski 580-1340 px bant talimatı iptal. CLAUDE.md 6 şablonu güncellendi.
 - [09.12.2026, TEK1] TikTok kapağı 941x1672: üst 280 px ve alt 280 px boş, her şey 280-1392 px arasında (CLAUDE.md şablonu).
 - [09.12.2026, TEK1] Kapak talimatında görsel sayısı yazılmaz; 'verdiğim görsel ya da görseller' denir.
+- [09.12.2026, TEK1] FB/IG açıklaması ~330 bayt (en az 200 karakter, en fazla 370 bayt).
