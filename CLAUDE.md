@@ -293,6 +293,11 @@ Cevabını bana kopyalanabilir formatta ver.
 - ⚠️ GEÇİŞTİRME YOK (12.11.2026, hata dersi): Yorumcunun iddiasına doğrudan cevap ver; "videoda şunu anlattık, o ayrıca konuşulan konu" gibi kaçamak cümle yasak. Bilmiyorsan taslaktan önce kontrol et, kaynağın desteklediğini yaz. Ayrıntı ve örnek: INCE_AYARLAR E.
 - ⛔ VİDEOYU YORUMCUYA TEKRAR ETME (TEK1, 21.11.2026, kesin): Yorumcu videoyu izledi; cevapta videodaki bilgiyi geri anlatma, sadece yorumcunun dediğine/sorusuna cevap ver. Ayrıntı INCE_AYARLAR E.
 - ⛔ CEVAP DOĞRULANMADAN TASLAK YOK (TEK1, 24.11.2026, kesin): Taslaktaki her bilgi göstermeden önce 2 bağımsız kaynakla doğrulanır, kaynak adları taslağın altına yazılır; doğrulanamayan bilgi girmez, gerekirse yorum atlanır. Ayrıntı INCE_AYARLAR E.
+- ⛔ TAHMİN YOK, ÖNCE ANLA (TEK1 09.12.2026 23:43, kesin: "tahmin istemiyorum; önce yorum anlaşılsın, videodaki içerik ve kaynaklar göz önünde bulundurulsun, tahmin uyduruk olmasın"): Her taslak üç adımla yazılır ve TEK1'e üçü birlikte gösterilir:
+  (1) ANLAŞILAN: yorumcunun ne dediği/sorduğu/hissettiği tek cümle. Yorum belirsizse iki okumayı da yaz; hangisi olduğu yorumdan, videonun kapanış sorusundan ve önceki yorumlardan KESİN çıkmıyorsa taslak YAZMA, "atlandı: anlam belirsiz" de.
+  (2) DAYANAK: cevaptaki her bilgi ya bilgi kartında (episodes/NNN_*.json metni + açıklamadaki kaynaklar) geçen satır ya da taslaktan ÖNCE açıp okuduğun 2 bağımsız kaynak; ikisini de adıyla yaz. Dayanağı olmayan cümle (tahmin, genelleme, "muhtemelen", "o dönemde genelde", hafızadan yıl/sayı/isim) cevaba GİRMEZ.
+  (3) CEVAP: sadece (1)'e karşılık, sadece (2)'nin desteklediği kadar.
+  "Tahmin ettim / sanırım / galiba" ile bilgi veren taslak hatadır; yorum atlanır ya da sade teşekkür yazılır.
 - ⛔ HAFIZADAN CEVAP YOK (TEK1, 24.11.2026, kesin): Yorum cevabında ve TEK1e verilen bilgide bilgi kartı (episodes/*.json) dışındaki HER bilgi taslaktan ÖNCE kaynakla araştırılır; kendi hafızamdan ya da "kaynak bulamadık" diye araştırmadan cevap yazılmaz. (Hata: MERHAMET 01 altın yorumuna araştırmadan "kaynak bulamadık" taslağı verdim; araştırınca Versay 259 + Lozan 58 belgeli çıktı.)
 - Cevaplarda sürekli "kaynaklarda" deme. Kaynağı sadece soran olursa söyle. Az empati, abartma yok.
 - ÇİFT CEVAP ÖNLEME (TEK1 ekran görüntüsü vermez, sistem kendisi çözmeli):

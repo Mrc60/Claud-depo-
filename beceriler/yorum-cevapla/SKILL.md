@@ -24,6 +24,11 @@ Depo: /home/claude/claud-depo- (yoksa github.com/Mrc60/Claud-depo- klonla). Önc
 - Facebook ve TikTok/IG'de TEK1 yorumu kendisi yapıştırdıysa çekme yapma, cevabı da TEK1 gönderir.
 
 ## 4. Taslak listesi formatı
+Her maddede ŞU ÜÇ SATIR ZORUNLU (TEK1 09.12.2026, kesin, tahmin yok):
+  Anlaşılan: <yorumcu ne diyor, tek cümle>
+  Dayanak: <bilgi kartı: hangi satır | kaynak 1 + kaynak 2 (açıp okudum)>
+  Taslak: <cevap>
+Anlam kesin değilse taslak yok: "atlandı: anlam belirsiz (okuma 1 / okuma 2)". Dayanaksız bilgi cümlesi taslağa girmez.
 - En başa: `Platform · Video · Hesap` (örn. "Facebook · Okuma videosu · Sıradan Değil").
 - Zernio'dan çekilen listede: en yeniden eskiye sırala ve bunu belirt. TEK1'in ekran görüntüsünde: ekrandaki sırayı koru (yukarıdan aşağı).
 - Her madde: kullanıcı adı, yorumun TAM metni (kısaltma yok, "…" yok), altında kopyalanabilir blokta TEK cevap.

@@ -44,6 +44,11 @@ Bu dosya CLAUDE.md ve HAFIZA.md'nin üstüne gelen, sohbetlerde öğrenilmiş in
 - Kapak: 2-3 fotoğrafı dosya olarak gönder (siyah-beyaz), 2-3 başlık fikri, bir öneri. Atatürk yok.
 
 ## E. YORUM CEVAPLARI — ince kurallar ve örnekler
+- ⛔ TAHMİN YOK, ÖNCE ANLA (TEK1 09.12.2026 23:43, kesin: "tahmin istemiyorum; önce yorum anlaşılsın, videodaki içerik ve kaynaklar göz önünde bulundurulsun, tahmin uyduruk olmasın"): Her taslak üç adımla yazılır ve TEK1'e üçü birlikte gösterilir:
+  (1) ANLAŞILAN: yorumcunun ne dediği/sorduğu/hissettiği tek cümle. Yorum belirsizse iki okumayı da yaz; hangisi olduğu yorumdan, videonun kapanış sorusundan ve önceki yorumlardan KESİN çıkmıyorsa taslak YAZMA, "atlandı: anlam belirsiz" de.
+  (2) DAYANAK: cevaptaki her bilgi ya bilgi kartında (episodes/NNN_*.json metni + açıklamadaki kaynaklar) geçen satır ya da taslaktan ÖNCE açıp okuduğun 2 bağımsız kaynak; ikisini de adıyla yaz. Dayanağı olmayan cümle (tahmin, genelleme, "muhtemelen", "o dönemde genelde", hafızadan yıl/sayı/isim) cevaba GİRMEZ.
+  (3) CEVAP: sadece (1)'e karşılık, sadece (2)'nin desteklediği kadar.
+  "Tahmin ettim / sanırım / galiba" ile bilgi veren taslak hatadır; yorum atlanır ya da sade teşekkür yazılır.
 Biçim:
 - Başlık: "Instagram · <video> · @siradandegill" ve "en yeniden eskiye" notu.
 - Numaralı liste; her maddede kullanıcı adı, yorumun TAM metni (kısaltma yok, emojiler dahil), altında tek taslak blokta.
