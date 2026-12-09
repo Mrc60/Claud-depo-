@@ -839,7 +839,7 @@ def denetim_kontrol(saat):
         satir = [x for x in blok.strip().splitlines() if x.strip()]
         if not satir or "|" not in satir[0]: continue
         h, t, msg = satir[0].split("|", 2)
-        for no in set(re.findall(r"#(\d{3})\b", msg)):
+        for no in re.findall(r"^#(\d{3})\b", msg.strip())[:1]:  # sadece mesajın başındaki bölüm no (içte geçen eski bölüm sayılmaz)
             isler.setdefault(no, []).append((h, t, msg[:70], satir[1:]))
     # GİZLİ BİLGİ (TEK1 10.12.2026; depo herkese açık): eklenen satırlarda IBAN, telefon, TC no, e-posta
     fark = subprocess.run(["git", "log", "--since=" + bas.strftime("%Y-%m-%d %H:%M"), "-p", "--format=@@%h", "--no-color", "--", ".", ":!*.json", ":!*.jpg", ":!*.png", ":!*.mp3", ":!*.pdf"],
