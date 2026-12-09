@@ -813,13 +813,13 @@ def damga_kontrol():
         if os.path.exists(p): h.update(open(p, "rb").read())
     if len(x) < 2 or x[1] != h.hexdigest()[:10]:
         hata("KURALLAR DEĞİŞTİ, son hâli okunmadı: `python3 oturum.py N` çalıştır (yeni kuralları basar)")
-    # 3 SAAT (TEK1 10.12.2026): uzun sohbette eski kısımlar özetlenip kurallar unutulabilir -> en geç 3 saatte bir tazele
+    # 1,5 SAAT (TEK1 10.12.2026 01:02): uzun sohbette eski kısımlar özetlenip kurallar unutulabilir -> en geç 1,5 saatte bir tazele
     elif len(x) >= 4:
         try:
             t = datetime.datetime.strptime(x[3], "%d.%m.%Y_%H:%M")
             simdi = datetime.datetime.utcnow() + datetime.timedelta(hours=3)
-            if simdi - t > datetime.timedelta(hours=3):
-                hata(f"KURAL OKUMASI 3 SAATTEN ESKİ ({x[3]}): `python3 oturum.py N` çalıştır (kapıları ve değişen kuralları yeniden basar)")
+            if simdi - t > datetime.timedelta(minutes=90):
+                hata(f"KURAL OKUMASI 1,5 SAATTEN ESKİ ({x[3]}): `python3 oturum.py N` çalıştır (kapıları ve değişen kuralları yeniden basar)")
         except ValueError:
             pass
 
