@@ -6,6 +6,14 @@
 - Doğrulama (2. tur, 09.12): 15 iddia "okundu" (8 iddia iki okunmuş kaynakla, 1 iddia aynı yayındaki iki belgeyle, 6 iddia tek kaynakla; tek kaynaklılar senaryoya girmez), 7 iddia çıkarıldı. Yeni ikinci kaynaklar: TDT, TDY, SEV.
 - Görsel özeti (09.12, 2 tur gorsel-arastirma): bulunan 128 aday (52+76), elemeden geçen 41 (pano: 158_aday_pano_tum.jpg, numara eşlemesi a=1.tur, b=2.tur: 1=a1 2=a8 3=a9 4=a15 5=a16 6=a17 7=a19 8=a21 9=a22 10=a23 11=a25 12=a28 13=a31 14=a35 15=a41 16=a42 17=a43 18=a44 19=a48 20=a49 21=a50 22=a52 23=b3 24=b11 25=b13 26=b14 27=b19 28=b23 29=b24 30=b25 31=b27 32=b33 33=b42 34=b44 35=b47 36=b59 37=b60 38=b61 39=b63 40=b64 41=b65). Elenen 87: günümüz fotoğrafı/grafik, konu dışı (Yunanistan, Polonya, İrlanda, Cenova sarayı, İstanbul sokakları), aynı görselin kopyası/kesiti, tekrar (a32=#102, a33=#53, a34 ve a36=#21-24; b16=b14 kopyası). TEK1 20:59: eski renkli haritalar uygunsa kullanılır; Meclis 1920 için a32/a33 tekrar onaylı. Gereken ~20 görsel; eksik: Lozan heyeti fotoğrafı, 1923 Ankara. Not: Marco Polo, Katalan 'Turquia' ve 1929 pul iddiaları Doğrulama tablosunda iki kaynaklı değil; görselleri ancak iddia doğrulanırsa kullanılır.
 
+## Vurucu bilgiler
+(Hesap 3, 10.12.2026; hepsi Doğrulama tablosunda iki okunmuş kaynaklı satırlardan)
+- Cumhuriyeti ilan eden 364 sayılı kanunda "Türkiye Cumhuriyeti" ifadesi yok; metin "Türkiye Devletinin şekli Hükümeti, Cumhuriyettir" der | kaynak: K364 + TBK | anahtar: Türkiye Devletinin şekli
+- Devlet "Türkiye" adını 1921 anayasasıyla aldı; 3. madde "Türkiye Devleti Büyük Millet Meclisi tarafından idare olunur" | kaynak: 21M + JAS s.122 | anahtar: üçüncü maddesi
+- Sevr'de Osmanlı temsilcileri padişahın adıyla değil "Türkiye" (Turkey) başlığı altında yazıldı | kaynak: JAS s.123 + SEV | anahtar: Sevr
+- Anadolu'ya "Türkiye" diyenler önce Batılılardı: II. Haçlı Seferi sonrası, 12. yüzyıl | kaynak: OZC s.68 + TDY | anahtar: Haçlı
+- Bu adı ilk kullananlar Bizanslı yazarlardı ve Anadolu için değil, Türklerin yaşadığı başka bölgeler için | kaynak: OZC s.67 + TDT | anahtar: Bizanslı
+
 ## Kısaltmalar
 - JAS = Jäschke, çev. A. Ülker, Tarih Okulu IV (2009) s.119-126 — ben okudum
 - TBK = TBMM, Kabulünün 100. Yılında 1921 Teşkîlât-ı Esâsîye Kanunu: Belgeler (2021) — ben okudum
