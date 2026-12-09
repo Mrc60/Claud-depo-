@@ -682,8 +682,8 @@ def set_kontrol(yol):
         b, k = len(fb.encode()), len(fb)
         ne = len(re.findall(r"#\w+", fb))
         print(f"{ad}: {b} bayt, {k} karakter, {ne} etiket")
-        if b > 370:
-            hata(f"{ad} {b} bayt (en fazla 370)")
+        if b > 330:
+            hata(f"{ad} {b} bayt (en fazla ~330; TEK1 09.12.2026 20:04)")
         if k >= 400:
             hata(f"{ad} {k} karakter (400 altı olmalı)")
         if not (hedef[0] <= ne <= hedef[1]):
@@ -841,6 +841,22 @@ def denetim_kontrol(saat):
         h, t, msg = satir[0].split("|", 2)
         for no in set(re.findall(r"#(\d{3})\b", msg)):
             isler.setdefault(no, []).append((h, t, msg[:70], satir[1:]))
+    # GİZLİ BİLGİ (TEK1 10.12.2026; depo herkese açık): eklenen satırlarda IBAN, telefon, TC no, e-posta
+    fark = subprocess.run(["git", "log", "--since=" + bas.strftime("%Y-%m-%d %H:%M"), "-p", "--format=@@%h", "--no-color", "--", ".", ":!*.json", ":!*.jpg", ":!*.png", ":!*.mp3", ":!*.pdf"],
+                          capture_output=True, text=True, cwd=KOK).stdout
+    izinli = ("noreply@anthropic.com",)
+    kayit = "?"
+    for l in fark.splitlines():
+        if l.startswith("@@") and not l.startswith("@@ "): kayit = l[2:]; continue
+        if not l.startswith("+") or l.startswith("+++"): continue
+        l = re.sub(r"https?://\S+|File:\S+|\b[\w-]+\.(jpe?g|png|tif|pdf|mp4)\b", " ", l)
+        bul = []
+        if re.search(r"\bTR\s?\d{2}(\s?\d{4}){5}\s?\d{2}\b", l): bul.append("IBAN")
+        if re.search(r"(?<!\d)(\+90\s?)?0?5\d{2}[\s-]?\d{3}[\s-]?\d{2}[\s-]?\d{2}(?!\d)", l): bul.append("telefon")
+        if re.search(r"(?<![\d.])[1-9]\d{10}(?![\d.])", l) and "pause" not in l: bul.append("TC no olabilir (11 hane)")
+        for e in re.findall(r"[\w.+-]+@[\w-]+\.[\w.]+", l):
+            if e not in izinli and not e.endswith("users.noreply.github.com"): bul.append("e-posta " + e)
+        if bul: hata(f"GİZLİ BİLGİ? kayıt {kayit}: {', '.join(bul)} -> {l[1:90]}")
     if not isler: print("denetim: bu aralıkta bölüm işi yok")
     for no, kay in sorted(isler.items()):
         if not re.search(rf"ONAY {no}\b", durum):
@@ -849,6 +865,31 @@ def denetim_kontrol(saat):
         if any(f.endswith(f"{no}_senaryo.txt") for f in dosyalar):
             onceki = list(hatalar); arastirma_kontrol(no)
             if len(hatalar) > len(onceki): hata(f"#{no}: senaryo yazılmış ama araştırma kapısı geçmiyor (yukarıdaki hatalar)")
+
+
+# ---------------- KAPAK PROMPTU (TEK1 10.12.2026) ----------------
+# Prompt arastirma/NNN_kapak_prompt.txt'ye yazılır; CLAUDE.md'deki şablonun sabit satırlarının hepsi aynen olmalı.
+def kapak_kontrol(yol):
+    p = open(yol, encoding="utf-8").read()
+    c = open(os.path.join(KOK, "CLAUDE.md"), encoding="utf-8").read()
+    i = c.find("KAPAK TALİMAT ŞABLONU"); a = c.find("```", i); b = c.find("```", a + 3)
+    if i < 0 or a < 0 or b < 0:
+        hata("CLAUDE.md'de KAPAK TALİMAT ŞABLONU bulunamadı"); return
+    sablon = c[a + 3:b]
+    eksik = 0
+    for l in sablon.splitlines():
+        l = l.strip()
+        if len(l) < 20 or "[" in l: continue
+        if l not in p:
+            eksik += 1
+            if eksik <= 8: hata("şablon satırı eksik/değişmiş: " + l[:110])
+    if eksik > 8: hata(f"... toplam {eksik} şablon satırı eksik")
+    for k in re.findall(r"\[[A-ZÇĞİÖŞÜ][^\]]{2,60}\]", p):
+        hata(f"doldurulmamış yer: {k}")
+    if re.search(r"\b(\d+|iki|üç|dört|beş)\s+(gerçek\s+)?(fotoğraf|görsel)", p, re.I):
+        hata("talimatta görsel sayısı yazılmış (TEK1 09.12.2026 19:29: görsel sayısı yazılmaz)")
+    if not re.search(r"#[0-9A-Fa-f]{6}", p): hata("renk kodu (#RRGGBB) yok")
+    if "kopyalanabilir formatta" not in p: hata("son satır 'Cevabını bana kopyalanabilir formatta ver.' yok")
 
 
 # ---------------- TESLİM KAPISI (TEK1 09.12.2026: "hatalar kesin tekrarlanmasın") ----------------
@@ -874,6 +915,8 @@ def teslim_kontrol(no, mp4=None):
     st = os.path.join(A, "set" + no.lstrip("0") + ".txt")
     if not os.path.exists(st): st = os.path.join(A, "set" + no + ".txt")
     if os.path.exists(st): adimlar.append(("set", [st]))
+    kp = os.path.join(A, no + "_kapak_prompt.txt")
+    if os.path.exists(kp): adimlar.append(("kapak", [kp]))
     if not adimlar: hata(f"{no}: kontrol edilecek dosya bulunamadı")
     imza = hashlib.md5()
     for kom, arg in adimlar:
@@ -908,12 +951,12 @@ def main():
         gorsel_kontrol(sys.argv[2:])
     elif len(sys.argv) == 4 and sys.argv[1] == "video":
         video_kontrol(sys.argv[2], sys.argv[3])
-    elif len(sys.argv) != 3 or sys.argv[1] not in ("metin", "bolum", "set", "kaynak", "fikir", "arastirma", "denetim"):
+    elif len(sys.argv) != 3 or sys.argv[1] not in ("metin", "bolum", "set", "kaynak", "fikir", "arastirma", "denetim", "kapak"):
         print(__doc__)
         sys.exit(2)
     else:
         {"metin": metin_kontrol, "bolum": bolum_kontrol, "set": set_kontrol,
-         "kaynak": kaynak_kontrol, "fikir": fikir_kontrol, "arastirma": arastirma_kontrol, "denetim": denetim_kontrol}[sys.argv[1]](sys.argv[2])
+         "kaynak": kaynak_kontrol, "fikir": fikir_kontrol, "arastirma": arastirma_kontrol, "denetim": denetim_kontrol, "kapak": kapak_kontrol}[sys.argv[1]](sys.argv[2])
     for m in hatalar:
         print("HATA  :", m)
     for m in uyarilar:
