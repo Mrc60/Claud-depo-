@@ -800,6 +800,21 @@ def video_kontrol(json_yol, mp4):
             uyari(f"{float(s_):.1f}. sn: 1,5 sn'den uzun sessizlik")
 
 
+# ---------------- OKUMA DAMGASI (TEK1 10.12.2026: kuralları okuma zorunluluğu) ----------------
+def damga_kontrol():
+    import hashlib
+    d = os.path.join(KOK, ".oturum_damga")
+    if not os.path.exists(d):
+        hata("KURALLAR OKUNMADI: önce `python3 oturum.py N` çalıştır (kuralları basar, damga yazar)"); return
+    x = open(d).read().split()
+    h = hashlib.md5()
+    for f in ["CLAUDE.md", "HAFIZA.md", "INCE_AYARLAR.md", "beceriler/yorum-cevapla/SKILL.md"]:
+        p = os.path.join(KOK, f)
+        if os.path.exists(p): h.update(open(p, "rb").read())
+    if len(x) < 2 or x[1] != h.hexdigest()[:10]:
+        hata("KURALLAR DEĞİŞTİ, son hâli okunmadı: `python3 oturum.py N` çalıştır (yeni kuralları basar)")
+
+
 # ---------------- ARAŞTIRMA KAPISI (TEK1 09.12.2026: Hesap 3 kaynakları açmadan "senaryoya geçeyim mi" dedi) ----------------
 # "Senaryoya geçeyim mi?" ancak bu kapı OK ise sorulur. Senaryo dosyası da kapı OK olmadan yazılmaz (teslim bunu denetler).
 def arastirma_kontrol(no):
@@ -940,6 +955,8 @@ def teslim_kontrol(no, mp4=None):
 
 
 def main():
+    if len(sys.argv) >= 3 and sys.argv[1] in ("teslim", "arastirma", "fikir", "kapak", "metin", "set", "bolum"):
+        damga_kontrol()
     if len(sys.argv) in (3, 4) and sys.argv[1] == "teslim":
         im = teslim_kontrol(sys.argv[2], sys.argv[3] if len(sys.argv) == 4 else None)
         for m in hatalar: print("HATA  :", m)

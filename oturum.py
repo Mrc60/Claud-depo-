@@ -125,6 +125,46 @@ def main():
     print("   3. 'Senaryoya geçeyim mi' / senaryo yazmadan: python3 kontrol.py arastirma NNN  -> 0 HATA")
     print("   4. TEK1'e her teslimde: python3 kontrol.py teslim NNN [mp4]  -> son satır AYNEN mesaja")
     print("   5. Görsel/tekrar kararı dosya adıyla verilmez; panoda göz + kontrol.py sonucu")
+    okuma(ben)
+
+
+# ---------------- OKUMA ZORUNLULUĞU (TEK1 10.12.2026) ----------------
+# Kurallar ekrana basılır (hesabın önüne gelir = okunur), sonra damga yazılır. kontrol.py'nin
+# kapıları (teslim, arastirma, fikir, kapak, metin) damga yoksa ya da kurallar damgadan sonra
+# değiştiyse HATA verir: "önce python3 oturum.py N".
+KURAL_DOSYALARI = ["CLAUDE.md", "HAFIZA.md", "INCE_AYARLAR.md", "beceriler/yorum-cevapla/SKILL.md"]
+DAMGA = os.path.join(KOK, ".oturum_damga")
+
+
+def kural_ozeti():
+    import hashlib
+    h = hashlib.md5()
+    for f in KURAL_DOSYALARI:
+        p = os.path.join(KOK, f)
+        if os.path.exists(p): h.update(open(p, "rb").read())
+    return h.hexdigest()[:10]
+
+
+def okuma(ben):
+    eski = open(DAMGA).read().split() if os.path.exists(DAMGA) else []
+    if eski and len(eski) >= 3:
+        aralik = [eski[2] + "..HEAD"]
+        print("\n== SON OKUMADAN BU YANA DEĞİŞEN KURALLAR (hepsini oku ve uygula):")
+    else:
+        aralik = ["--since=2 days ago"]
+        print("\n== SON 2 GÜNDE EKLENEN/DEĞİŞEN KURALLAR (ilk okuma; dosyaların tamamını da oku):")
+    r = subprocess.run(["git", "log", *aralik, "-p", "--format=@@ %h %ad %s", "--date=format:%d.%m %H:%M", "--no-color", "--"] + KURAL_DOSYALARI,
+                       capture_output=True, text=True, cwd=KOK).stdout
+    yeni = [l[1:].strip() for l in r.splitlines() if l.startswith("+") and not l.startswith("+++") and len(l.strip()) > 3]
+    gor = set(); n = 0
+    for l in yeni:
+        if l in gor: continue
+        gor.add(l); n += 1
+        print("   +", l[:900])
+    if not n: print("   (değişiklik yok)")
+    bas = subprocess.run(["git", "rev-parse", "--short", "HEAD"], capture_output=True, text=True, cwd=KOK).stdout.strip()
+    open(DAMGA, "w").write(f"{ben} {kural_ozeti()} {bas} {datetime.datetime.now(ZoneInfo('Europe/Istanbul')).strftime('%d.%m.%Y_%H:%M')}\n")
+    print(f"== Okuma damgası yazıldı (Hesap {ben}). Kurallar değişirse kapılar seni yeniden buraya gönderir.")
 
 
 if __name__ == "__main__":
