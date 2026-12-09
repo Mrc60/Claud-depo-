@@ -1,0 +1,30 @@
+name: Soru videosu sesi (ikinci kanal)
+
+on:
+  push:
+    branches: [main]
+    paths: ["ikinci_kanal/quiz_metin.json", "ikinci_kanal/quiz_ses.py", ".github/workflows/quiz-ses.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  ses:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - name: Araçlar
+        run: pip install -q requests
+      - name: Seslendir
+        env:
+          GOOGLE_TTS_API_KEY: ${{ secrets.GOOGLE_TTS_API_KEY }}
+        run: python3 ikinci_kanal/quiz_ses.py
+      - name: quiz-ses dalına kaydet
+        run: |
+          export GIT_AUTHOR_NAME="github-actions[bot]" GIT_COMMITTER_NAME="github-actions[bot]"
+          export GIT_AUTHOR_EMAIL="41898282+github-actions[bot]@users.noreply.github.com" GIT_COMMITTER_EMAIL="41898282+github-actions[bot]@users.noreply.github.com"
+          cp -r out_quiz /tmp/q && cd "$(mktemp -d)" && git init -q -b quiz-ses
+          cp /tmp/q/* . && git add -A && git commit -qm "soru videosu sesi"
+          git push -fq "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" quiz-ses
