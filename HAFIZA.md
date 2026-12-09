@@ -191,3 +191,6 @@
 - [09.12.2026 23:52] Yorum cevabını kalıp "Yorumunuz için teşekkür ederiz" ile bitirme; teşekkür mantığa göre (TEK1).
 - [10.12.2026 00:10] Görsel seçiminde araştırmada okunan kanun/karar sayfaları da aday; belge sahnesi önce bunlardan (TEK1).
 - YARIM OKUNAN KARAR (#159, 10.12.2026 01:03, TEK1 "doğrusu kaç yaprak" diye sorunca kararı yeniden açtım): Yargıtay kararında "50 yaprak" sadece kâğıdın sif (gümrük) DEĞERİ hesabındaydı; Tekel de 14.620 yaprağı kabul ediyordu. Ben "Tekel defter başına elli yaprak hesaplıyordu / elli yaprak var diye hesaplamıştı" yazdım; 3 kontrolde kararın ÖZÜ satırını okumadım. Önlem: mahkeme kararı kullanılırken önce ÖZÜ/hüküm satırı ve her sayının NE İÇİN kullanıldığı okunur; sayının bağlamı (değer mi, ceza mı, adet mi) kaynak tablosuna yazılır.
+- [10.12.2026 01:33 TEK1, kesin] Yayın saati TÜM platformlarda 07:00 ve 20:00 (eski 06:50/17:45 ve TikTok 20:45 geçersiz).
+- [10.12.2026 01:33 TEK1, kesin] TikTok kapağında görsellerin üst/alt kenarı keskin çizgi/çerçeve gibi olmaz; ~80-120 px hafif gölge ya da tona uygun sisle kâğıda karışır (CLAUDE.md TikTok şablonu).
+- [10.12.2026 01:33 TEK1, kesin] "Yeni kural → her hesabın kendi belleği" HER YENİ KURALDA uygulanır, bir kerelik değil.
