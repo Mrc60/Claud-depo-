@@ -169,3 +169,10 @@ Sonuç: 4 raporun hiçbiri lisansı tam doğrulanmış dönem görseli bulamadı
 4. Gemini: 7 — çoğu aktarım, RG metnini açamadı; ekmek 65 TL tek kaynak.
 5. Manus: 6,5 — %2'yi 2008'e bağladı (HATALI: 2003/5201 ile 2003); Tunçağ anısı (ev ev ruhsat denetimi) iyi buluş.
 Çelişkiler: 2019 elektrik payı 1,128 / 1,045 milyar; 2015-16 TBMM ile TRT raporu farkı (ceza dahil/hariç); 100 TL'de 2,36 / 1,65 / 3,2 TL (matrah farkı); 1988-1999 oranlar (%1? %2?).
+
+## #158 Türkiye adı (09.12.2026 20:15, 4 rapor; Gemini gelmedi)
+1. Genspark: 9 — birincil tutanakları açtı: 17 Şubat 1920 Meclis-i Mebusan s.144 Misak m.3 "Türkiye sulhune"; 29 Ekim 1923 zabıt s.99 "Türkiye Cumhuriyeti için yapılan intihapta"; Odo de Deuil Latince "Turciam"; Lozan Fransızca/İngilizce s.12-15; 364'ü "Devletin adı Türkiye Cumhuriyeti" diye alıntılamanın yanlış olduğunu yazdı.
+2. Base44 Superagent: 8,5 — TBMM 2021 belge kitabı s.35: 1921 lâyihasında "Türkiye Halk Hükümeti"; Jäschke (13 Eylül 1920 tasarı, Sevr imzacısı "Türkiye", 1911 Kélékian sözlüğünde "Türkiya" yok, 1929-30 pullar); Gümrü madde çelişkisini açık yazdı.
+3. ChatGPT GPT-6: 7,5 — Altay Özcan 2012 (Bizans kullanımı, Odo, 1190 Acıgöl-Larende); Gümrü yürürlüğe girmedi notu; 1794 PD haritalar. Misak'ta "Türkiye" yok dedi (Genspark tutanakla çürütüyor).
+4. Manus: 6,5 — Jäschke ve Özcan'ı okudu ama yeni buluş az; 1686 Turcomania haritası; iki araştırma birimi boş döndü.
+Çelişkiler: Misak-ı Millî'de "Türkiye" geçiyor mu (Genspark: m.3 evet; ChatGPT/Base44: hayır/okunmadı); "ilk uluslararası belge" Gümrü (TDV) mü Sevr (Jäschke) mi; Gümrü'de ifadenin yeri; BM tarihi 26 Mayıs / 1 Haziran 2022; "-iye" eki (Arapça -iyye mi Latince -ia mı) doğrulanmadı.
