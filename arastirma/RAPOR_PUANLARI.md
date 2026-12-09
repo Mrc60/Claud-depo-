@@ -176,3 +176,11 @@ Sonuç: 4 raporun hiçbiri lisansı tam doğrulanmış dönem görseli bulamadı
 3. ChatGPT GPT-6: 7,5 — Altay Özcan 2012 (Bizans kullanımı, Odo, 1190 Acıgöl-Larende); Gümrü yürürlüğe girmedi notu; 1794 PD haritalar. Misak'ta "Türkiye" yok dedi (Genspark tutanakla çürütüyor).
 4. Manus: 6,5 — Jäschke ve Özcan'ı okudu ama yeni buluş az; 1686 Turcomania haritası; iki araştırma birimi boş döndü.
 Çelişkiler: Misak-ı Millî'de "Türkiye" geçiyor mu (Genspark: m.3 evet; ChatGPT/Base44: hayır/okunmadı); "ilk uluslararası belge" Gümrü (TDV) mü Sevr (Jäschke) mi; Gümrü'de ifadenin yeri; BM tarihi 26 Mayıs / 1 Haziran 2022; "-iye" eki (Arapça -iyye mi Latince -ia mı) doğrulanmadı.
+
+## #159 Sigara kâğıdı tekeli (09.12.2026, Hesap 3; ilk bakış, kaynaklar açılmadan)
+| Sıra | Araç | Puan | Not |
+|---|---|---|---|
+| 1 | Genspark | 9 | 3437 m.1, 8, 105, 106 birebir (TBMM s.795-814); 1 kuruş = 9x5 cm'ye kadar yaprak; 172 defter davası ayrıntılı (Erbaa, 14.620 yaprak, 5 ay, 73,10 TL, onama; 1961/1962 tarih çelişkisi); 1921 tasarı ile 1925 kanunu ayrımı; 120 milyon ve lastik torba DOĞRULANAMADI |
+| 2 | Gemini | 7,5 | 172 defter + Sabri Kış + E.5/64 K.65 doğru; ceza sonucu okunamadı; 1931 BCA 10 torba (Genspark 1934 İslahiye diyor, ÇELİŞKİ) |
+| 3 | Grok | 5 | 3437 m.1/8 ve 1177 m.43 metni var; 172 defter ve 1 kuruş bulunamadı |
+| 4 | Deep Research | 3 | 120.146.765 yaprağı "iki kaynakla doğrulandı" diye verdi (diğer üçü doğrulayamadı); görsel tablosu "örnek" uydurma; senaryosunda doğrulanmamış bilgi |
