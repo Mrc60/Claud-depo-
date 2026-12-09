@@ -739,3 +739,4 @@ TEK1: "hemen senle video yapmayacağım, eksiksiz kaydet". Video YAPILMADI; plan
 - ONAY 158 senaryo: TEK1 21:13 "Geç" (soru: #158 için senaryoya geçeyim mi; kontrol.py arastirma 158 = 0 hata)
 - ONAY 158 ses hızlandırma: TEK1 21:29 "Sana sesi vereceğim ama biraz hızını artır yani yüzde 4 artırabilirsin" (mp3 gelince atempo 1.04; ses TEK1e geri gönderilmez)
 - ONAY 158 ses + transkript: TEK1 21:30 mp3 gönderdi (21:29 "Sana sesi vereceğim ..."; ses 101,6 → 97,7 sn, atempo 1.04)
+- ONAY 158 görsel indirme: TEK1 21:30 mp3 gönderdi = video yapımına geç (21:12 senaryoya geç, 21:29 ses); 22 görsel + 1921/1923 belge araması
