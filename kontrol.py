@@ -793,6 +793,31 @@ def arastirma_kontrol(no):
     if not re.search(r"görsel", t[:1500], re.I): uyari(f"{no}: notun en üstünde görsel özeti yok (ARAŞTIRMA ÖZETİ EN ÜSTTE kuralı)")
 
 
+# ---------------- GECE DENETİMİ (TEK1 09.12.2026: "başka zamanlarda yine yaparsanız") ----------------
+# Son N saatin kayıtlarında bölüm işi var mı, DURUM'da TEK1 onay satırı var mı, senaryo kapısı geçmiş mi bakar.
+def denetim_kontrol(saat):
+    import subprocess
+    bas = max(datetime.datetime.now() - datetime.timedelta(hours=int(saat)), datetime.datetime(2026, 12, 9, 20, 30))  # kural 09.12 20:30'da başladı
+    log = subprocess.run(["git", "log", "--since=" + bas.strftime("%Y-%m-%d %H:%M"), "--format=@@%h|%ad|%s", "--date=format:%d.%m %H:%M", "--name-only"],
+                         capture_output=True, text=True, cwd=KOK).stdout
+    durum = open(os.path.join(KOK, "DURUM.md"), encoding="utf-8").read()
+    isler = {}
+    for blok in log.split("@@")[1:]:
+        satir = [x for x in blok.strip().splitlines() if x.strip()]
+        if not satir or "|" not in satir[0]: continue
+        h, t, msg = satir[0].split("|", 2)
+        for no in set(re.findall(r"#(\d{3})\b", msg)):
+            isler.setdefault(no, []).append((h, t, msg[:70], satir[1:]))
+    if not isler: print("denetim: bu aralıkta bölüm işi yok")
+    for no, kay in sorted(isler.items()):
+        if not re.search(rf"ONAY {no}\b", durum):
+            hata(f"#{no}: {len(kay)} kayıt var ({kay[-1][1]} '{kay[-1][2]}') ama DURUM.md'de 'ONAY {no}' satırı yok -> TEK1 onayı olmadan iş başlatılmış olabilir; TEK1'e sor")
+        dosyalar = [f for k in kay for f in k[3]]
+        if any(f.endswith(f"{no}_senaryo.txt") for f in dosyalar):
+            onceki = list(hatalar); arastirma_kontrol(no)
+            if len(hatalar) > len(onceki): hata(f"#{no}: senaryo yazılmış ama araştırma kapısı geçmiyor (yukarıdaki hatalar)")
+
+
 # ---------------- TESLİM KAPISI (TEK1 09.12.2026: "hatalar kesin tekrarlanmasın") ----------------
 # Tek komut, o bölümün bütün kontrollerini çalıştırır. Teslim mesajında son satır (TESLİM-NNN-...) AYNEN yazılır.
 # Satır yoksa ya da HATA diyorsa TEK1 işi kabul etmez. Hesabın sözüne değil, aracın sonucuna güvenilir.
@@ -850,12 +875,12 @@ def main():
         gorsel_kontrol(sys.argv[2:])
     elif len(sys.argv) == 4 and sys.argv[1] == "video":
         video_kontrol(sys.argv[2], sys.argv[3])
-    elif len(sys.argv) != 3 or sys.argv[1] not in ("metin", "bolum", "set", "kaynak", "fikir", "arastirma"):
+    elif len(sys.argv) != 3 or sys.argv[1] not in ("metin", "bolum", "set", "kaynak", "fikir", "arastirma", "denetim"):
         print(__doc__)
         sys.exit(2)
     else:
         {"metin": metin_kontrol, "bolum": bolum_kontrol, "set": set_kontrol,
-         "kaynak": kaynak_kontrol, "fikir": fikir_kontrol, "arastirma": arastirma_kontrol}[sys.argv[1]](sys.argv[2])
+         "kaynak": kaynak_kontrol, "fikir": fikir_kontrol, "arastirma": arastirma_kontrol, "denetim": denetim_kontrol}[sys.argv[1]](sys.argv[2])
     for m in hatalar:
         print("HATA  :", m)
     for m in uyarilar:

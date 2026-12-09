@@ -119,6 +119,12 @@ def main():
         n = sum(1 for _ in open(p, encoding="utf-8")) if os.path.exists(p) else 0
         print(f"   [ ] {f} ({n} satır)" if n else f"   [ ] {f} (YOK)")
     print("   [ ] yorum işi varsa: beceriler/yorum-cevapla/SKILL.md + INCE_AYARLAR.md bölüm E")
+    print("\n== KAPILAR (TEK1 09.12.2026, her oturumda; atlanırsa gece denetimi yakalar):")
+    print("   1. İş başlatmadan önce DURUM.md'ye: ONAY NNN <iş>: TEK1 HH:MM \"<TEK1'in sözü>\"  (söz yoksa iş YOK)")
+    print("   2. Konu önermeden: python3 kontrol.py fikir fikirler.txt")
+    print("   3. 'Senaryoya geçeyim mi' / senaryo yazmadan: python3 kontrol.py arastirma NNN  -> 0 HATA")
+    print("   4. TEK1'e her teslimde: python3 kontrol.py teslim NNN [mp4]  -> son satır AYNEN mesaja")
+    print("   5. Görsel/tekrar kararı dosya adıyla verilmez; panoda göz + kontrol.py sonucu")
 
 
 if __name__ == "__main__":
