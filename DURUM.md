@@ -741,3 +741,4 @@ TEK1: "hemen senle video yapmayacağım, eksiksiz kaydet". Video YAPILMADI; plan
 - ONAY 158 ses + transkript: TEK1 21:30 mp3 gönderdi (21:29 "Sana sesi vereceğim ..."; ses 101,6 → 97,7 sn, atempo 1.04)
 - ONAY 158 görsel indirme: TEK1 21:30 mp3 gönderdi = video yapımına geç (21:12 senaryoya geç, 21:29 ses); 22 görsel + 1921/1923 belge araması
 - ONAY 158 kararlar 2 + eski manzara araması: TEK1 21:53 "15 teki görseli de kullan dua / 4ve5 göreeli kullan / Birde eski Türkiye görseli yokmu havadan yada başka şekilde görünen ama çok eski" (sahne 15 = 102_tbmm_dua tekrar onay; sahne 4-5 minyatür renkli onay; havadan/eski manzara araması)
+- ONAY 158 sahne 9: TEK1 21:56 "Dursun" (soru: Sevr imza fotoğrafı, Venizelos, kalsın mı → kalıyor)
