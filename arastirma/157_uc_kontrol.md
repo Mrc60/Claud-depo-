@@ -1,5 +1,5 @@
 # #157 — 3 KONTROL (Claude ilk taslak v2, Meclis cümleleri 2 kaynağa uyduruldu) — Hesap 3, 09.12.2026
-senaryo_md5: c1c70d4343b4fc811d8d05f4d5b6f839
+senaryo_md5: fb1c3f65c6780024acc945a5483dd335
 
 ## 1. KAYNAK
 - RG 18606 (s.5-6), TBMM 4.12.1984 tutanağı ve Sıra Sayısı 222 gerekçesi, 7033 ve 7346 Resmî Gazete metinleri, KİR 2020 kendim açıp okudum; Cumhuriyet 4.1.1984, Tunçağ anısı, 2954, Doğan, 5784, AA araç özetiyle okundu.
@@ -27,3 +27,4 @@ SONUÇ: TEMİZ
 - ANLAM: açılış "Evinizde televizyon yoktu" herkesin TV'si yokmuş gibi ima ediyordu → "olmasa bile". "Peki, neden?" yasak kalıp çıkarıldı.
 - Seslendirme: [serious, measured] ve [short pause, more emphasis] tek kelimeye; TRT → Terete (seste); kesme işaretleri bitişik; rakamlar okunuşla (yüzde üç buçuk); sorulardan sonra [short pause]; kapanış [calm] + "unutmayalım".
 SONUÇ: TEMİZ
+- 09.12 16:04 TEK1 kapanış sorusunu seçti (iki seçenekli, videoda cevaplanmıyor); anlam değişmedi.
