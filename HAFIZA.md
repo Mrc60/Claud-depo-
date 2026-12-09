@@ -184,3 +184,4 @@
 - [09.12.2026, TEK1] FB/IG açıklaması ~330 bayt (en az 200 karakter, en fazla 370 bayt).
 
 - 09.12.2026 23:07 TEK1: 'tahmini verme kaydet' → kanıtsız başarı/izlenme tahmini yok; veriyle konuş, veri yoksa söyle (CLAUDE.md bölüm 2).
+- 09.12.2026 23:10 TEK1: TikTok kapak boşluğu 270/270 (941x1672; içerik 270-1402 px), 280 kuralının yerine.
