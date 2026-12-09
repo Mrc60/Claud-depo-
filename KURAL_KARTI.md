@@ -1,0 +1,60 @@
+# KURAL KARTI — Sıradan Değil (her oturumda oku; TEK1 10.12.2026 02:50: "kur, hiçbir kuralı atlama")
+
+Bu kart KISA ÖZETTİR. Hiçbir kural kaldırılmadı: ayrıntı, örnek ve istisnalar CLAUDE.md, HAFIZA.md, INCE_AYARLAR.md ve
+beceriler/yorum-cevapla/SKILL.md'de AYNEN duruyor ve geçerli. Kartla ayrıntı çelişirse ayrıntıdaki en yeni TEK1 kararı geçerlidir.
+Yeni kural gelince: ayrıntı dosyasına + bu karta (tek satır) + MESAJLAR.md "BELLEĞE GEÇİR" notu + kendi belleğin.
+
+## 1. Çalışma (CLAUDE.md 1, 2, 2a, 2b)
+- Oturum başı: `python3 oturum.py N` → bu kart → değişen kurallar → bekleyen BELLEĞE GEÇİR notları → CLAUDE.md, HAFIZA.md, INCE_AYARLAR.md, DURUM.md, MESAJLAR.md, DEVIR.md, git log. Okuma damgası 1,5 saatte eskir; özet/aradan sonra yeniden `oturum.py`.
+- TEK1'in o iş için açık sözü yoksa iş YOK; başlamadan DURUM.md'ye `ONAY NNN <iş>: TEK1 HH:MM "<söz>"`. Onay sadece söylenen işi kapsar.
+- Rapor: başta "[SS:DD] Claude raporu", sonda "Hesap: N"; ne yapıldı / ne kontrol edildi / ne edilemedi / onay gerekiyor mu.
+- Karar sorusu: soru kartı ya da mesajın başında VE sonunda "🟥 KARARIN GEREKİYOR: …". Karar yoksa işaret yok.
+- Kısa, sade Türkçe; metinler kopyalanabilir blokta; sadece telefon/tablet adımı; şifre/anahtar isteme-gösterme; ücretli işte maliyet + ücretsiz alternatif.
+- Tahmin yok, uydurma yok; emin değilsen "emin değilim". Hatanı TEK1 bulmadan söyle (hata, sebep, önlem) ve kalıcı yere yaz. TEK1'in bir videoda söylediği düzeltme o an KURAL olur.
+- Soru sorulunca sadece soruyu cevapla, ek işi kendiliğinden başlatma. Proaktif öneri serbest, uygulamak onaya bağlı.
+- Her iş bitince main'e gönder (push öncesi `git log origin/main..HEAD`, sonra `git ls-remote`); kayıt mesajına "Hesap: N". Aynı anda iki hesap çalışmaz.
+- Hesaplar: Hesap 2 ve Hesap 3 sohbet; Hesap 1 bazen kullanılıyor, aynı kurallar. Gece kontrolü: Hesap 2 çarşamba/cuma 03:30, Hesap 3 cumartesi/pazar 04:12, Hesap 1 05:00 (günü TEK1). Diğer hesapları denetler, sadece MESAJLAR.md + DURUM.md gönderir.
+- Depo herkese açık: kişisel ve cari bilgisi yazılmaz (cari = özel huzur-cari deposu, kendi CLAUDE.md'si).
+- Yayın saati tüm platformlarda 07:00 ve 20:00. Instagram'a araçla cevap 11.12.2026'ya kadar yok; sonra en fazla 5, aralarında 2-3 dk.
+
+## 2. Konu (CLAUDE.md 3)
+- Konuyu TEK1 seçer: önce fikir listesi, seçim bekle; `python3 kontrol.py fikir` ile tekrar + FB riski; ilk ölçüt "yorumda iki taraf çıkar mı".
+- Görsel bulunabilir mi önce bak; görsel yoksa video olmaz. 15-yaşlı herkese, çocukça değil. Türban/başörtüsü ve "hafta tatili" yok.
+
+## 3. Doğrulama (CLAUDE.md 4)
+- Her önemli iddia ≥2 bağımsız güvenilir kaynak (akademik/resmî/birincil), KENDİN açıp okuyarak. Okunmamış kaynak okunmuş gösterilmez.
+- Çelişen ayrıntı çıkar; "ilk/en/icat" güçlü kanıt ister; "çıktı" ≠ "yürürlüğe girdi"; diğer yapay zekânın sözü kaynak değil.
+- Senaryodan önce `python3 kontrol.py arastirma NNN` 0 HATA ("## Doğrulama" tablosu + "## Vurucu bilgiler").
+
+## 4. Senaryo (CLAUDE.md 5)
+- En güçlü giriş: en şaşırtıcı doğrulanmış bilgi, bilineni boz, videoya özel somut soru ("Peki neden?" YASAK); tarihle açma; açılış yazısı ≤~20 harf.
+- Akış: bilinen → "Peki ya size … söylesem?" → soru-cevap bölümleri → "Demek ki" → denge cümlesi → "Peki, asıl soru şu:" + görüşe açık soru.
+- Tahmin dili yok; vurucu bilgiler atlanmaz (çıkarmak TEK1 onayıyla). Bağlaçlarla akan tam cümle, terim cümle içinde açıklanır, sonuç açık.
+- Cümle–kaynak tablosu (her cümleye 2 kaynak) TEK1'e göndermeden ÖNCE; tek kaynaklı cümle sese girmez. 3 KONTROL (kaynak, hukuk, anlam) → arastirma/NNN_uc_kontrol.md.
+- Ses metni: ekler kesmesiz bitişik, okunduğu gibi; etiketler tek kelime ([serious] [thoughtful] [calm] [sad] [laughs] [short pause] [long pause]); sorudan sonra [short pause]; "öldü" değil "hayatını kaybetti"; şehide "ölü" denmez.
+- Kapanış: konuya özel soru + "[calm] Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım."
+- Süre ~60-65 sn hedef; uzunsa bir cümleyle söyle, karar TEK1'in. TEK1 onaylamadan ses yok; gelen ses hızlandırılmaz.
+
+## 5. Görsel ve video (CLAUDE.md 6, 9, 12)
+- Eski siyah-beyaz gerçek fotoğraf; renkli için TEK1'e sor; yapay zekâ çizimi yok; temsili/ilgisiz görsel yok; söz kiminse görsel onun.
+- Lisans: kamu malı/CC; NC/ND, SALT, blog/forum yok (künyede Artist/Credit oku). Önce YEDEK.md.
+- Tekrar: Commons adı/LCCN grep + `kontrol.py gorsel` + panoda GÖZ; dosya adıyla karar yok.
+- Her görsel ~5 sn (4,5 altı HATA, 8 üstü HATA); kenarlık/bant/letterbox yok, 9:16 doldur; kamera hep yavaş, hiz 0 YASAK; belge geniş açıdan yaklas.
+- JSON'dan önce "cümle | görselde ne görünüyor" listesi. Video sonrası `kontrol.py video` + bütün saniye panoları gözle.
+
+## 6. Yükleme seti (CLAUDE.md 7)
+- Video onaylanınca tek seferde tam set; X yok. Sabit yorum TEK blok = kapanış sorusu (👇 olabilir), kaynak/link yok.
+- FB/IG açıklaması ≤350 BAYT, 5'er etiket; sabit yorum dışında emoji yok, · yok, link/"beğen/paylaş"/AI satırı yok; her platformda kendi kısa kaynak listesi + CC atfı.
+- YouTube başlığı "<merak cümlesi> #SıradanDeğil <N>", etiket ~450-490 karakter.
+- Teslimde `python3 kontrol.py teslim NNN [mp4]`, son satır mesaja AYNEN.
+
+## 7. Kapak (CLAUDE.md 6)
+- Önce 2-3 görsel + 5 başlık; TEK1 seçince prompt. Normal kapak CLAUDE.md şablonuyla (1080x1920 piksel haritası); TikTok ayrı promptla (941x1672, üst/alt 270 px boş, kenarlar yumuşak gölge/sis).
+- Renk hikâyeden, son 5 kapakla aynı aile değil, ad + #RRGGBB + gerekçe; fotoğraflar çerçevesiz, siyah-beyaz, kişiler değişmez; görsel sayısı yazılmaz.
+- Her prompt `python3 kontrol.py kapak <dosya>` 0 HATA.
+
+## 8. Yorum (CLAUDE.md 8, INCE_AYARLAR E, SKILL.md)
+- İşe başlarken SKILL.md + INCE_AYARLAR E oku. Liste: tek video, en yeniden eskiye, yorumun TAM metni, Anlaşılan / Dayanak / Taslak, atlanan sebebiyle.
+- Önce yorumu anla; sadece yorumcunun dediğine cevap; videoyu tekrar etme; geçiştirme yok; cevapta soru yok; taraf tutma; kanalı hatalı gösterme.
+- Bilgi kartı dışındaki her bilgi 2 kaynakla doğrulanır, hafızadan yazılmaz. Siyasi/hakaret/kavga atlanır; sadece ana yorumlar.
+- Göndermeden önce git pull + defter.json; onaydan sonra tek tek; her dönüşte isReply; beğeni/takip yok.

@@ -125,6 +125,13 @@ def main():
     print("   3. 'Senaryoya geçeyim mi' / senaryo yazmadan: python3 kontrol.py arastirma NNN  -> 0 HATA")
     print("   4. TEK1'e her teslimde: python3 kontrol.py teslim NNN [mp4]  -> son satır AYNEN mesaja")
     print("   5. Görsel/tekrar kararı dosya adıyla verilmez; panoda göz + kontrol.py sonucu")
+    kart = os.path.join(KOK, "KURAL_KARTI.md")
+    if os.path.exists(kart):
+        print("\n== KURAL KARTI (TEK1 10.12.2026: her oturumda okunur; ayrıntı CLAUDE.md'de):")
+        for x in open(kart, encoding="utf-8").read().split("\n"):
+            if x.strip(): print("   " + x)
+    else:
+        print("\n== KURAL KARTI YOK! (KURAL_KARTI.md bulunamadı, TEK1'e söyle)")
     okuma(ben)
     bellek_notlari(ben)
 
@@ -133,7 +140,7 @@ def main():
 # Kurallar ekrana basılır (hesabın önüne gelir = okunur), sonra damga yazılır. kontrol.py'nin
 # kapıları (teslim, arastirma, fikir, kapak, metin) damga yoksa ya da kurallar damgadan sonra
 # değiştiyse HATA verir: "önce python3 oturum.py N".
-KURAL_DOSYALARI = ["CLAUDE.md", "HAFIZA.md", "INCE_AYARLAR.md", "beceriler/yorum-cevapla/SKILL.md"]
+KURAL_DOSYALARI = ["KURAL_KARTI.md", "CLAUDE.md", "HAFIZA.md", "INCE_AYARLAR.md", "beceriler/yorum-cevapla/SKILL.md"]
 DAMGA = os.path.join(KOK, ".oturum_damga")
 
 
