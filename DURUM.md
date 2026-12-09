@@ -753,3 +753,4 @@ TEK1: "hemen senle video yapmayacağım, eksiksiz kaydet". Video YAPILMADI; plan
 - ONAY 159 görsel arama: TEK1 23:40 "Önce görsel ara (Önerilen)" (soru kartı); tek kaynaklı iki olay: "Girsin, kaynağı söylensin"
 - ONAY 159 görsel arama 3. tur: TEK1 23:57 "Bir tur daha ara" (soru kartı)
 - ONAY 159 temsili görsel: TEK1 00:04 "Temsili de girsin" (soru kartı; Fransız kâğıt defterleri/afişleri + ABD Türk tütünü fabrikası, altyazıda yeri yazılır; JSON image.onay.temsili)
+- ONAY 159 görsel seçimi: TEK1 00:20 "4. belge kesin kalsın, yanına içeriğe uygun diğer belgeyi sen ekle, toplam 2 belge; diğer gazeteler kalsın; 18 10 13 12 görseli koyma; girişe fabrika işçileri" -> 16 görsel (159_secim16_*), belgeler: Yargıtay 172 defter + 3437 m.8
