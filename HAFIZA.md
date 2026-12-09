@@ -190,3 +190,4 @@
 - [09.12.2026 23:49] Yorum cevabında her zaman emoji koyma; sadece yerinde (TEK1).
 - [09.12.2026 23:52] Yorum cevabını kalıp "Yorumunuz için teşekkür ederiz" ile bitirme; teşekkür mantığa göre (TEK1).
 - [10.12.2026 00:10] Görsel seçiminde araştırmada okunan kanun/karar sayfaları da aday; belge sahnesi önce bunlardan (TEK1).
+- YARIM OKUNAN KARAR (#159, 10.12.2026 01:03, TEK1 "doğrusu kaç yaprak" diye sorunca kararı yeniden açtım): Yargıtay kararında "50 yaprak" sadece kâğıdın sif (gümrük) DEĞERİ hesabındaydı; Tekel de 14.620 yaprağı kabul ediyordu. Ben "Tekel defter başına elli yaprak hesaplıyordu / elli yaprak var diye hesaplamıştı" yazdım; 3 kontrolde kararın ÖZÜ satırını okumadım. Önlem: mahkeme kararı kullanılırken önce ÖZÜ/hüküm satırı ve her sayının NE İÇİN kullanıldığı okunur; sayının bağlamı (değer mi, ceza mı, adet mi) kaynak tablosuna yazılır.
