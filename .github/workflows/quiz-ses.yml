@@ -3,7 +3,7 @@ name: Soru videosu sesi (ikinci kanal)
 on:
   push:
     branches: [main]
-    paths: ["ikinci_kanal/quiz_metin.json", "ikinci_kanal/quiz_ses.py", ".github/workflows/quiz-ses.yml"]
+    paths: ["ikinci_kanal/quiz_metin.json", "ikinci_kanal/quiz_ses.py", "ikinci_kanal/ses_sec.py", ".github/workflows/quiz-ses.yml"]
   workflow_dispatch:
 
 permissions:
@@ -20,7 +20,7 @@ jobs:
       - name: Seslendir
         env:
           GOOGLE_TTS_API_KEY: ${{ secrets.GOOGLE_TTS_API_KEY }}
-        run: python3 ikinci_kanal/quiz_ses.py
+        run: python3 ikinci_kanal/quiz_ses.py && python3 ikinci_kanal/ses_sec.py
       - name: quiz-ses dalına kaydet
         run: |
           export GIT_AUTHOR_NAME="github-actions[bot]" GIT_COMMITTER_NAME="github-actions[bot]"
