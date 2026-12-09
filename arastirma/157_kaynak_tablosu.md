@@ -30,5 +30,6 @@ MV = 3093 sayılı Kanun güncel metni, mevzuat.gov.tr PDF — ben okudum (PDF m
 | 2017'de sanayi işletmeleri muaf | R17, SOZ | "(sanayi sicil belgesine sahip sanayi işletmelerine yapılan elektrik enerjisi satışı hariç)" / "TRT Payının 1 Temmuz 2017 tarihinden bu yana sanayi abone gruplarından alınmıyor" |
 | 2020'de ~1,2 milyar lira | KIR, AA | "1,2 milyar TL enerji payı geliri" / "TRT, geçen yıl 1,2 milyar lira enerji payı geliri elde etmişti" |
 | 1 Ocak 2022'de kaldırıldı | R21, SOZ | "4 üncü ilâ 11 inci maddeleri 1/1/2022 tarihinde" / "1 OCAK'TAN İTİBAREN ... TRT payının ilgili tüm kanunlardan kaldırılması" |
+| Televizyonu olmayan vatandaş da ödeyecekti (GPT dönüşü) | RG, TBM | md.4/c pay "tüketilen enerji miktarının birim bedel ile çarpımından" (TV sahipliği şartı yok) / Kuşhan: "televizyonu olmayan o insanın, kullanmış olduğu o mütevazi elektrikten televizyon için bir vergi alacaksınız" |
 | Bandrol bugün sürüyor | MV, R21 | güncel md.3 "bandrol veya etiket almaya mecburdur" / 7346 sadece 4/c'yi kaldırdı |
 | Açılış ve kapanış soruları, "Peki televizyonu olmayan ne yapacaktı?" | anlatım | — |

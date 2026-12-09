@@ -1,5 +1,5 @@
 # #157 — 3 KONTROL (Claude ilk taslak v2, Meclis cümleleri 2 kaynağa uyduruldu) — Hesap 3, 09.12.2026
-senaryo_md5: 5073317ada958ebf00bdf6c9ca64d83c
+senaryo_md5: c1c70d4343b4fc811d8d05f4d5b6f839
 
 ## 1. KAYNAK
 - RG 18606 (s.5-6), TBMM 4.12.1984 tutanağı ve Sıra Sayısı 222 gerekçesi, 7033 ve 7346 Resmî Gazete metinleri, KİR 2020 kendim açıp okudum; Cumhuriyet 4.1.1984, Tunçağ anısı, 2954, Doğan, 5784, AA araç özetiyle okundu.
@@ -19,4 +19,11 @@ SONUÇ: TEMİZ
 - "Ruhsat parası her yıl": TV için yıllık (2954 md.40); radyo ve video bir defalık; metinde "televizyon için" dendi, doğru.
 - Kapanış sorusu videoda cevaplanmıyor; iki taraf (milletvekili itirazı / hükümet gerekçesi) metinde var.
 - Açılış sorusu "Peki bu para..." son 3 açılıştan farklı (kontrol.py metin).
+SONUÇ: TEMİZ
+
+## GPT DÖNÜŞÜ (TEK1 09.12.2026 15:55) — 3 kontrol yeniden
+- KAYNAK: GPT yeni bilgi eklemedi. "Elektrik faturalarına TRT payı eklendi" çıkarıldı (1984'te pay hasılattan aktarılıyordu; faturada ayrı satır 2008'de, 5784; DOG). "para toplamak bir türlü mümkün olmuyordu" abartı (tutanakta ruhsat gelirleri ~8 milyar lira) → "düzgün toplanamıyordu". "kontrol ediyordu" → "soruyordu" (CUM birebir: kapı çalıp sorma). "Televizyonu olmayan vatandaş da ödeyecekti": RG md.4/c (tüketime bağlı) + TBM (Kuşhan).
+- HUKUK: değişiklik yok, isim/parti yok.
+- ANLAM: açılış "Evinizde televizyon yoktu" herkesin TV'si yokmuş gibi ima ediyordu → "olmasa bile". "Peki, neden?" yasak kalıp çıkarıldı.
+- Seslendirme: [serious, measured] ve [short pause, more emphasis] tek kelimeye; TRT → Terete (seste); kesme işaretleri bitişik; rakamlar okunuşla (yüzde üç buçuk); sorulardan sonra [short pause]; kapanış [calm] + "unutmayalım".
 SONUÇ: TEMİZ
