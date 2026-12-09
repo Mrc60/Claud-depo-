@@ -770,6 +770,29 @@ def video_kontrol(json_yol, mp4):
             uyari(f"{float(s_):.1f}. sn: 1,5 sn'den uzun sessizlik")
 
 
+# ---------------- ARAŞTIRMA KAPISI (TEK1 09.12.2026: Hesap 3 kaynakları açmadan "senaryoya geçeyim mi" dedi) ----------------
+# "Senaryoya geçeyim mi?" ancak bu kapı OK ise sorulur. Senaryo dosyası da kapı OK olmadan yazılmaz (teslim bunu denetler).
+def arastirma_kontrol(no):
+    no = str(no).zfill(3); A = os.path.join(KOK, "arastirma")
+    notlar = [f for f in glob.glob(os.path.join(A, no + "_*.md"))
+              if not re.search(r"_(kaynak_tablosu|uc_kontrol|gorsel_plan)\.md$", f)]
+    if not notlar:
+        hata(f"{no}: araştırma notu yok (arastirma/{no}_<konu>.md: en üstte özet + '## Doğrulama' tablosu)"); return
+    t = open(notlar[0], encoding="utf-8").read()
+    rd = os.path.join(A, no + "_raporlar")
+    n_rapor = len(os.listdir(rd)) if os.path.isdir(rd) else 0
+    if n_rapor < 2: hata(f"{no}: {no}_raporlar/ içinde {n_rapor} rapor var; TEK1'in verdiği raporlar kaydedilmeden doğrulama başlamaz")
+    m = re.search(r"^##+ *Doğrulama.*?(?=^##? |\Z)", t, flags=re.S | re.M | re.I)
+    if not m:
+        hata(f"{no}: notta '## Doğrulama' bölümü yok (iddia | kaynak 1 | kaynak 2 | durum)"); return
+    sat = [l for l in m.group(0).splitlines() if l.startswith("|") and not re.match(r"^\|[\s:-]+\|", l)][1:]
+    tamam = [l for l in sat if re.search(r"okundu|okudum|doğrulandı|✓", l, re.I)]
+    acik = [l for l in sat if re.search(r"okunmadı|bekliyor|doğrulanamadı|açılmadı|\?\s*\|", l, re.I) and not re.search(r"çıkar|alınmadı|girmez", l, re.I)]
+    if len(tamam) < 5: hata(f"{no}: doğrulama tablosunda kendin okuduğun ('okundu') iddia {len(tamam)}; en az 5 gerekli")
+    for l in acik[:8]: hata(f"{no}: açık iddia (okunmadı/bekliyor; ya doğrula ya 'çıkarıldı' yaz): {l[:110]}")
+    if not re.search(r"görsel", t[:1500], re.I): uyari(f"{no}: notun en üstünde görsel özeti yok (ARAŞTIRMA ÖZETİ EN ÜSTTE kuralı)")
+
+
 # ---------------- TESLİM KAPISI (TEK1 09.12.2026: "hatalar kesin tekrarlanmasın") ----------------
 # Tek komut, o bölümün bütün kontrollerini çalıştırır. Teslim mesajında son satır (TESLİM-NNN-...) AYNEN yazılır.
 # Satır yoksa ya da HATA diyorsa TEK1 işi kabul etmez. Hesabın sözüne değil, aracın sonucuna güvenilir.
@@ -779,7 +802,9 @@ def teslim_kontrol(no, mp4=None):
     ep = sorted(glob.glob(os.path.join(KOK, "episodes", no + "_*.json")))
     adimlar = []
     sen = os.path.join(A, no + "_senaryo.txt")
-    if os.path.exists(sen): adimlar.append(("metin", [sen]))
+    if os.path.exists(sen):
+        adimlar.append(("arastirma", [no]))
+        adimlar.append(("metin", [sen]))
     kt = os.path.join(A, no + "_kaynak_tablosu.md")
     if os.path.exists(kt): adimlar.append(("kaynak", [kt]))
     elif os.path.exists(sen): hata(f"{no}: senaryo var ama kaynak tablosu yok (arastirma/{no}_kaynak_tablosu.md)")
@@ -807,7 +832,7 @@ def teslim_kontrol(no, mp4=None):
             if m and float(m.group(1)) > 8.0 and "TEK1 onaylı" not in l:
                 hata(f"[{kom}] " + l[7:].strip() + " (teslimde 8 sn üstü görsel yasak)")
         for f in arg:
-            if os.path.isfile(f) and not f.endswith(".mp4"): imza.update(open(f, "rb").read())
+            if os.path.isfile(str(f)) and not str(f).endswith(".mp4"): imza.update(open(f, "rb").read())
     if os.path.exists(st) and "=== X_ACIKLAMA ===" in open(st, encoding="utf-8").read():
         hata(f"{no}: sette X_ACIKLAMA var; X 06.12.2026'da bırakıldı")
     return imza.hexdigest()[:6]
@@ -825,12 +850,12 @@ def main():
         gorsel_kontrol(sys.argv[2:])
     elif len(sys.argv) == 4 and sys.argv[1] == "video":
         video_kontrol(sys.argv[2], sys.argv[3])
-    elif len(sys.argv) != 3 or sys.argv[1] not in ("metin", "bolum", "set", "kaynak", "fikir"):
+    elif len(sys.argv) != 3 or sys.argv[1] not in ("metin", "bolum", "set", "kaynak", "fikir", "arastirma"):
         print(__doc__)
         sys.exit(2)
     else:
         {"metin": metin_kontrol, "bolum": bolum_kontrol, "set": set_kontrol,
-         "kaynak": kaynak_kontrol, "fikir": fikir_kontrol}[sys.argv[1]](sys.argv[2])
+         "kaynak": kaynak_kontrol, "fikir": fikir_kontrol, "arastirma": arastirma_kontrol}[sys.argv[1]](sys.argv[2])
     for m in hatalar:
         print("HATA  :", m)
     for m in uyarilar:

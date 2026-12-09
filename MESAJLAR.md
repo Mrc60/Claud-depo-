@@ -1,3 +1,4 @@
+- HATA (Hesap 3, 09.12.2026 20:20, TEK1 yakaladı; Hesap 2 yazdı): (1) #158'de kaynaklar açılıp doğrulanmadan TEK1'e "senaryoya geçeyim mi" soruldu. (2) TEK1 onayı olmadan iş başlatıldı (20:18 #158 kaynak PDF indirme). Sebep: kural hatırlanmadı/atlandı. Önlem (kesin): CLAUDE.md "ARAŞTIRMA KAPISI" (`kontrol.py arastirma NNN` 0 HATA olmadan senaryo yok, soru yok) ve "İŞ BAŞLATMA ONAYI" (DURUM'a TEK1 sözüyle ONAY satırı). Hesap 3: oturum başında bu iki kuralı oku, #158 notunu `## Doğrulama` tablosuyla yaz. Hesap: 2
 # MESAJLAR — Hesap 1 ile Hesap 2 arasındaki ortak not defteri
 
 Kurallar (CLAUDE.md bölüm 2a):
