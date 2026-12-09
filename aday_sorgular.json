@@ -1,38 +1,29 @@
 {
  "bolum": "157",
  "min_w": 600,
- "tur": 3,
- "sorgular": [
-  "television antennas rooftops Istanbul",
-  "TV antenna roofs Turkey",
-  "Ankara 1984",
-  "Istanbul 1980s street",
-  "Grand National Assembly of Turkey building",
-  "electricity pole Turkey village",
-  "TV aerials Turkey",
-  "old television set Turkey"
- ],
+ "tur": 4,
+ "sorgular": [],
  "incele": [],
  "indir": [
   {
-   "file": "File:Turgut ÖZAL.jpg",
-   "ad": "157_ozal.jpg"
+   "file": "File:Tarlabaşı, İstanbul (12984456025).jpg",
+   "ad": "157_tarlabasi_cocuk.jpg"
   },
   {
-   "file": "File:Visit of Turgut Özal, Turkish Prime Minister, to the CEC.jpg",
-   "ad": "157_ozal_cec.jpg"
+   "file": "File:Tarlabaşı, İstanbul (12984576033).jpg",
+   "ad": "157_tarlabasi_cadde.jpg"
   },
   {
-   "file": "File:Yenimahalle power line.jpg",
-   "ad": "157_elektrik_hatti.jpg"
+   "file": "File:Tarlabaşı, İstanbul (12984854044).jpg",
+   "ad": "157_tarlabasi_sokak.jpg"
   },
   {
-   "file": "File:380 kV Bosphorous crossings.jpg",
-   "ad": "157_bogaz_hat.jpg"
+   "file": "File:Grand National Assembly of Turkey.jpg",
+   "ad": "157_meclis_ic.jpg"
   },
   {
-   "file": "File:TRT Ankara Radyosu, 2022.jpg",
-   "ad": "157_trt_radyo_2022.jpg"
+   "file": "File:Building of the Grand National Assembly of Turkey.jpg",
+   "ad": "157_meclis_bina.jpg"
   }
  ]
 }
