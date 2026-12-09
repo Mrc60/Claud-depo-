@@ -806,6 +806,9 @@ def arastirma_kontrol(no):
     acik = [l for l in sat if re.search(r"okunmadı|bekliyor|doğrulanamadı|açılmadı|\?\s*\|", l, re.I) and not re.search(r"çıkar|alınmadı|girmez", l, re.I)]
     if len(tamam) < 5: hata(f"{no}: doğrulama tablosunda kendin okuduğun ('okundu') iddia {len(tamam)}; en az 5 gerekli")
     for l in acik[:8]: hata(f"{no}: açık iddia (okunmadı/bekliyor; ya doğrula ya 'çıkarıldı' yaz): {l[:110]}")
+    v = re.search(r"^##+ *Vurucu.*?(?=^##? |\Z)", t, flags=re.S | re.M | re.I)
+    if not v or len(re.findall(r"anahtar:", v.group(0), flags=re.I)) < 3:
+        hata(f"{no}: notta '## Vurucu bilgiler' yok ya da 3'ten az (her satır: bilgi | anahtar: <senaryoda geçecek kelime>) (TEK1 10.12)")
     if not re.search(r"görsel", t[:1500], re.I): uyari(f"{no}: notun en üstünde görsel özeti yok (ARAŞTIRMA ÖZETİ EN ÜSTTE kuralı)")
 
 
