@@ -446,7 +446,7 @@
    "caption": "Kanun Mecliste görüşülürken bir milletvekili tam da bu soruyu gündeme getirdi.",
    "key": [],
    "scene": "photo",
-   "gorunen": "Meclis binası",
+   "gorunen": "Meclis binası, önünde İstiklal Marşı kabartması",
    "bolumler": [
     {
      "start": 48.4,
@@ -469,10 +469,10 @@
     "fit": "doldur",
     "hiz": 1.0,
     "kirp": [
-     0.478,
+     0.329,
      0,
-     0.622,
-     0.55
+     0.591,
+     1
     ],
     "baslik": "TBMM binası, Ankara (günümüz) · Makril, Commons, CC BY-SA 3.0",
     "kaynak": "Commons",

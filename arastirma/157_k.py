@@ -11,7 +11,7 @@ K={
 'oz':k('157_ozal.jpg',"Başbakan Turgut Özal; 3093 sayılı kanunun tasarısı onun imzasıyla Meclis'e gitti (1984) · Commons, kamu malı","Kamu malı","Turgut Özal masa başında, arkasında iki adam",.5,hz=0.5,on=R,box=(0,1,0.42,1)),
 'rg':k('157_rg_3093_s6.jpg',"3093 sayılı TRT Gelirleri Kanunu, madde 4/c, Resmî Gazete 15 Aralık 1984, sayı 18606","Resmî metin","Kanun metni: elektrik bedelinin yüzde 3,5'i TRT'ye",.5,hz=0.5,kay="Resmî Gazete",yk={"hedef":[0.5,0.37],"son":0.4}),
 'bh':k('157_bogaz_hat.jpg',"Boğaz'dan geçen elektrik hattı, İstanbul (günümüz) · One Homo Sapiens, Commons, CC BY 3.0","CC BY 3.0","Boğaz kıyısında yüksek gerilim direkleri ve hatlar",.07,on=R),
-'mb':k('150_tbmm_bina.jpg',"TBMM binası, Ankara (günümüz) · Makril, Commons, CC BY-SA 3.0","CC BY-SA 3.0","Meclis binası",.5,on=R,box=(0.25,0.85,0,0.55)),
+'mb':k('150_tbmm_bina.jpg',"TBMM binası, Ankara (günümüz) · Makril, Commons, CC BY-SA 3.0","CC BY-SA 3.0","Meclis binası, önünde İstiklal Marşı kabartması",.46,on=R),
 'mi':k('157_meclis_ic.jpg',"TBMM Genel Kurul salonu (günümüz) · VOA, Commons, kamu malı","Kamu malı","Genel Kurul salonunda oturan milletvekilleri",.5,on={**R,"tekrar":"TEK1 09.12 17:01 (bulamazsan Meclisi kullan sorun yok; yeni aday 1024x576, bulanık olurdu)"}),
 'oc':k('157_ozal_cec.jpg',"Başbakan Turgut Özal, Brüksel, 1980'ler · Avrupa Toplulukları / C. Lambiotte, Commons, CC BY 4.0","CC BY 4.0","Turgut Özal takım elbiseyle",.6,on=R),
 'f17':k('157_fatura_2017.jpg',"Bir elektrik faturası, 2017: TRT PAYI satırı","—","Fatura kalemleri: Enerji Fonu, TRT PAYI 3,06",.3,hz=0.5,kay="internet (kaynak belirsiz)",on=F,yk={"hedef":[0.3,0.25],"son":0.45}),
