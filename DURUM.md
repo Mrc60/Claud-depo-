@@ -734,3 +734,4 @@ TEK1: "hemen senle video yapmayacağım, eksiksiz kaydet". Video YAPILMADI; plan
 - 09.12.2026 20:2x (Hesap 3) #158 Türkiye adı: 4 rapor geldi (Genspark 9, Base44 8,5, ChatGPT 7,5, Manus 6,5; Gemini yok), RAPOR_PUANLARI.md'ye yazıldı. Senaryo için TEK1 'senaryoya geç' bekleniyor.
 - ONAY 158 araştırma notu + kontrol.py arastirma: TEK1 20:36 "#158 için: önce arastirma/158_<konu>.md notunu Doğrulama tablosuyla yaz, kontrol.py arastirma 158 0 hata verince sonucu bana yaz"
 - ONAY 158 ikinci kaynak araması: TEK1 20:38 "Başlar arama" (soru: tek kaynaklı bilgiler için ikinci kaynak aramaya başlayayım mı)
+- ONAY 158 görsel araması: TEK1 20:46 "Başlat" (soru: #158 için görsel aramasını başlatayım mı)
