@@ -745,3 +745,4 @@ TEK1: "hemen senle video yapmayacağım, eksiksiz kaydet". Video YAPILMADI; plan
 - ONAY 158 manzara: TEK1 22:12 "Harita kullanmak yerine bu görseli kullansak daha iyi türkşye görseli / Bu arada burdayım kullanma" (haritalar yerine eski manzara; "burdayım" = Bursayı kullanma diye okundu; harita sadece "Avrupa haritaları" cümlesinde)
 - ONAY 158 alternatif araması: TEK1 22:24 "Meclis dua görseli dursun / Diyer 4 zayıf görsel için başka alternatif varmı" (sahne 8, 12, 14 için 1920-24 Ankara/Cumhuriyet araması)
 - ONAY 158 alternatifler + video: TEK1 22:36 "Onayladım" (sahne 8 = Meclis balkonu 1922, 12 = Resimli Gazete 3.11.1923 (3. belge istisnası), 14 = Manisa 1923 renkli; sonra video üretimi)
+- #158 video r245 teslim edildi (09.12 23:03): Releases video-2026-12/158_turkiye_adi_r245.mp4, 97,7 sn, TESLİM-158-OK-64f58e; TEK1 onayı bekleniyor, sonra set + kapak
