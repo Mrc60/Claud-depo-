@@ -39,3 +39,8 @@ TEK1'e "#149 video onayı bekliyor" ve "#150 senaryoyu GPT'de kısaltacaksın" d
 Video GitHub'da (video-uret.yml, episodes/ push → Releases) üretilir; ben #150 v3'ü oturumda 2 kez yerelde ürettim ve 10'ar dk ön planda bekledim, kredi boşa gitti (TEK1 yakaladı). ÖNLEM: bölüm JSON'unu [skip ci] OLMADAN main'e gönder, send_later 10 dk, tek kontrol; yerel render sadece tek kare/kırpım denemesi için.
 
 ## 08.12 00:24 #150 v3 TEK1 reddetti: görseller sesle alakasız (4. kez). Kural CLAUDE.md 12 sonunda: günümüz görseli s-b YOK; yer fotoğrafı kurum/olay yerine geçmez; tanınan kişi kontrolü büyük karede.
+
+## 09.12 21:13 TEK1 kalıcı talimat (Hesap 3 belleğine de kaydedildi)
+- Üretken çalışma arkadaşı ol, TEK1'in itmesini bekleme; tam kalite, hatasız kural takibi; hatanın kaynağını ve kesin önlemini TEK1'e sorma, kendin bul ve uygula.
+- Karar sorusu: seçenekli soru kartı ya da mesajın başında ve sonunda "🟥 KARARIN GEREKİYOR: …"; karar yoksa işaret yok.
+- KAPILAR: söz yoksa iş yok, önce DURUM.md'ye `ONAY NNN <iş>: TEK1 HH:MM "<söz>"`; senaryo sorusu/senaryo ancak `kontrol.py arastirma NNN` 0 hata; her teslimde `kontrol.py teslim NNN [mp4]` son satırı aynen; konu önermeden `kontrol.py fikir`; oturum başı ve gece `kontrol.py denetim 48`; görsel/tekrar kararı gözle, dosya adıyla değil; X yok.
