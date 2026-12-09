@@ -770,7 +770,57 @@ def video_kontrol(json_yol, mp4):
             uyari(f"{float(s_):.1f}. sn: 1,5 sn'den uzun sessizlik")
 
 
+# ---------------- TESLİM KAPISI (TEK1 09.12.2026: "hatalar kesin tekrarlanmasın") ----------------
+# Tek komut, o bölümün bütün kontrollerini çalıştırır. Teslim mesajında son satır (TESLİM-NNN-...) AYNEN yazılır.
+# Satır yoksa ya da HATA diyorsa TEK1 işi kabul etmez. Hesabın sözüne değil, aracın sonucuna güvenilir.
+def teslim_kontrol(no, mp4=None):
+    import subprocess, hashlib
+    no = str(no).zfill(3); A = os.path.join(KOK, "arastirma")
+    ep = sorted(glob.glob(os.path.join(KOK, "episodes", no + "_*.json")))
+    adimlar = []
+    sen = os.path.join(A, no + "_senaryo.txt")
+    if os.path.exists(sen): adimlar.append(("metin", [sen]))
+    kt = os.path.join(A, no + "_kaynak_tablosu.md")
+    if os.path.exists(kt): adimlar.append(("kaynak", [kt]))
+    elif os.path.exists(sen): hata(f"{no}: senaryo var ama kaynak tablosu yok (arastirma/{no}_kaynak_tablosu.md)")
+    if os.path.exists(sen) and not os.path.exists(os.path.join(A, no + "_uc_kontrol.md")):
+        hata(f"{no}: 3 KONTROL dosyası yok (arastirma/{no}_uc_kontrol.md)")
+    if ep: adimlar.append(("bolum", [ep[0]]))
+    if ep and mp4: adimlar.append(("video", [ep[0], mp4]))
+    elif ep: uyari(f"{no}: video kontrolü bu çağrıda yok (mp4 yolu verilmedi); video teslimi ise: kontrol.py teslim {no} <mp4>")
+    st = os.path.join(A, "set" + no.lstrip("0") + ".txt")
+    if not os.path.exists(st): st = os.path.join(A, "set" + no + ".txt")
+    if os.path.exists(st): adimlar.append(("set", [st]))
+    if not adimlar: hata(f"{no}: kontrol edilecek dosya bulunamadı")
+    imza = hashlib.md5()
+    for kom, arg in adimlar:
+        r = subprocess.run([sys.executable, os.path.abspath(__file__), kom] + arg, capture_output=True, text=True, cwd=KOK)
+        out = r.stdout + r.stderr
+        son = [l for l in out.splitlines() if l.startswith("SONUÇ")]
+        print(f"[{kom}] " + (son[-1] if son else "SONUÇ yok (çalışmadı?)"))
+        for l in out.splitlines():
+            if l.startswith("HATA"): hata(f"[{kom}] " + l[7:].strip())
+        if not son: hata(f"[{kom}] çalışmadı: " + out.strip()[-200:])
+        # Sık atlanan kuralları teslimde sertleştir (uyarı değil engel):
+        for l in out.splitlines():
+            m = re.search(r"görsel ([\d.]+) sn ekranda", l)
+            if m and float(m.group(1)) > 8.0 and "TEK1 onaylı" not in l:
+                hata(f"[{kom}] " + l[7:].strip() + " (teslimde 8 sn üstü görsel yasak)")
+        for f in arg:
+            if os.path.isfile(f) and not f.endswith(".mp4"): imza.update(open(f, "rb").read())
+    if os.path.exists(st) and "=== X_ACIKLAMA ===" in open(st, encoding="utf-8").read():
+        hata(f"{no}: sette X_ACIKLAMA var; X 06.12.2026'da bırakıldı")
+    return imza.hexdigest()[:6]
+
+
 def main():
+    if len(sys.argv) in (3, 4) and sys.argv[1] == "teslim":
+        im = teslim_kontrol(sys.argv[2], sys.argv[3] if len(sys.argv) == 4 else None)
+        for m in hatalar: print("HATA  :", m)
+        for m in uyarilar: print("UYARI :", m)
+        no = sys.argv[2].zfill(3)
+        print(f"TESLİM-{no}-" + ("OK-" + im if not hatalar else f"HATA-{len(hatalar)}") + "   <- bu satırı teslim mesajına AYNEN yaz")
+        sys.exit(1 if hatalar else 0)
     if len(sys.argv) >= 3 and sys.argv[1] == "gorsel":
         gorsel_kontrol(sys.argv[2:])
     elif len(sys.argv) == 4 and sys.argv[1] == "video":
