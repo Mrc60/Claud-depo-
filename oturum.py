@@ -157,9 +157,11 @@ def okuma(ben):
     r = subprocess.run(["git", "log", *aralik, "-p", "--format=@@ %h %ad %s", "--date=format:%d.%m %H:%M", "--no-color", "--"] + KURAL_DOSYALARI,
                        capture_output=True, text=True, cwd=KOK).stdout
     yeni = [l[1:].strip() for l in r.splitlines() if l.startswith("+") and not l.startswith("+++") and len(l.strip()) > 3]
+    # Sadece dosyalarda HÂLÂ duran satırlar basılır (aynı kuralın eski sürümleri tekrar basılmaz)
+    simdi = "\n".join(open(os.path.join(KOK, f), encoding="utf-8").read() for f in KURAL_DOSYALARI if os.path.exists(os.path.join(KOK, f)))
     gor = set(); n = 0
     for l in yeni:
-        if l in gor: continue
+        if l in gor or l not in simdi: continue
         gor.add(l); n += 1
         print("   +", l[:900])
     if not n: print("   (değişiklik yok)")
