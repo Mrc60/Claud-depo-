@@ -1,0 +1,851 @@
+{
+ "series": "Sıradan Değil",
+ "voice": "ana",
+ "takip_cagrisi": false,
+ "episode": 157,
+ "slug": "trt_payi",
+ "title": "Elektrik faturasındaki TRT payı (1984-2021)",
+ "youtube_title": "",
+ "youtube_description": "",
+ "sources": [
+  "3093 sayılı TRT Gelirleri Kanunu, RG 15.12.1984/18606",
+  "2954 sayılı TRT Kanunu (1983) md.40, 63",
+  "TBMM Tutanak Dergisi 17. Dönem c.8 B.33, 4.12.1984 ve Sıra Sayısı 222 gerekçe",
+  "Cumhuriyet, 4.1.1984, s.6",
+  "5784 sayılı Kanun md.11 (2008); 7033 sayılı Kanun md.27 (RG 1.7.2017)",
+  "7346 sayılı Kanun (RG 25.12.2021/31700)",
+  "Hazine ve Maliye Bakanlığı, 2020 Kamu İşletmeleri Raporu",
+  "B. F. Doğan, İnönü Ü. Hukuk Fak. Derg. 4(1) 2013"
+ ],
+ "acilis": "Televizyon yoktu\nAma TRT parası vardı",
+ "dis_ses": {
+  "file": "assets/ses/157_trt_payi.mp3",
+  "kesimler": [
+   [
+    [
+     0.0,
+     7.06
+    ]
+   ],
+   [
+    [
+     7.06,
+     13.38
+    ]
+   ],
+   [
+    [
+     13.38,
+     22.98
+    ]
+   ],
+   [
+    [
+     22.98,
+     29.46
+    ]
+   ],
+   [
+    [
+     29.46,
+     37.16
+    ]
+   ],
+   [
+    [
+     37.16,
+     41.8
+    ]
+   ],
+   [
+    [
+     41.8,
+     48.4
+    ]
+   ],
+   [
+    [
+     48.4,
+     53.0
+    ]
+   ],
+   [
+    [
+     53.0,
+     57.7
+    ]
+   ],
+   [
+    [
+     57.7,
+     62.78
+    ]
+   ],
+   [
+    [
+     62.78,
+     70.66
+    ]
+   ],
+   [
+    [
+     70.66,
+     78.88
+    ]
+   ],
+   [
+    [
+     78.88,
+     84.1
+    ]
+   ],
+   [
+    [
+     84.1,
+     90.56
+    ]
+   ],
+   [
+    [
+     90.56,
+     97.24
+    ]
+   ],
+   [
+    [
+     97.24,
+     103.44
+    ]
+   ]
+  ]
+ },
+ "segments": [
+  {
+   "say": "Evinizde televizyon olmasa bile, tam 37 yıl boyunca her ay elektrik faturanızla TRTye para ödediniz.",
+   "caption": "Evinizde televizyon olmasa bile, tam 37 yıl boyunca her ay elektrik faturanızla TRT'ye para ödediniz.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Elektrik direkleri ve gökyüzüne uzanan hatlar",
+   "bolumler": [
+    {
+     "start": 0.0,
+     "end": 2.28,
+     "n": 4
+    },
+    {
+     "start": 2.28,
+     "end": 3.84,
+     "n": 4
+    },
+    {
+     "start": 3.84,
+     "end": 5.34,
+     "n": 4
+    },
+    {
+     "start": 5.34,
+     "end": 7.06,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/157_elektrik_hatti.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.289,
+     0,
+     0.711,
+     1
+    ],
+    "baslik": "Ankara Yenimahalle'de elektrik hattı (günümüz) · LoudHmen, Commons, CC BY-SA 3.0",
+    "kaynak": "Commons",
+    "lisans": "CC BY-SA 3.0",
+    "onay": {
+     "renkli": "TEK1 09.12 16:33 (renkli kullan sorun yok)"
+    }
+   }
+  },
+  {
+   "say": "Televizyonunuz bile yokken bu para sizden nasıl alındı? Hikâye 1984ten önceye uzanıyor.",
+   "caption": "Televizyonunuz bile yokken bu para sizden nasıl alındı? Hikâye 1984'ten önceye uzanıyor.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Evde yerde oturan çocuklar",
+   "bolumler": [
+    {
+     "start": 7.06,
+     "end": 8.58,
+     "n": 4
+    },
+    {
+     "start": 8.58,
+     "end": 10.48,
+     "n": 4
+    },
+    {
+     "start": 10.48,
+     "end": 13.38,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/153_grigas_aile_oda.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.157,
+     0,
+     0.543,
+     1
+    ],
+    "baslik": "Ankara'da bir ev, 1970 · Victor Grigas, Commons, CC BY-SA 2.0",
+    "kaynak": "Commons",
+    "lisans": "CC BY-SA 2.0",
+    "onay": {
+     "renkli": "TEK1 09.12 16:33 (renkli kullan sorun yok)"
+    }
+   }
+  },
+  {
+   "say": "O yıllarda evdeki televizyon için her yıl ruhsat parası ödeniyordu. Üstelik ruhsatsız televizyon kullananları 10.000 liradan 100.000 liraya kadar ceza bekliyordu.",
+   "caption": "O yıllarda evdeki televizyon için her yıl ruhsat parası ödeniyordu. Üstelik ruhsatsız televizyon kullananları 10.000 liradan 100.000 liraya kadar ceza bekliyordu.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Odada oturan aile, kadın ve erkekler",
+   "bolumler": [
+    {
+     "start": 13.38,
+     "end": 15.02,
+     "n": 4
+    },
+    {
+     "start": 15.02,
+     "end": 16.18,
+     "n": 4
+    },
+    {
+     "start": 16.18,
+     "end": 18.38,
+     "n": 4
+    },
+    {
+     "start": 18.38,
+     "end": 20.1,
+     "n": 4
+    },
+    {
+     "start": 20.1,
+     "end": 21.36,
+     "n": 4
+    },
+    {
+     "start": 21.36,
+     "end": 22.98,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/153_grigas_aile.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.254,
+     0,
+     0.646,
+     1
+    ],
+    "baslik": "Ankara'da bir aile, 1970 · Victor Grigas, Commons, CC BY-SA 2.0",
+    "kaynak": "Commons",
+    "lisans": "CC BY-SA 2.0",
+    "onay": {
+     "renkli": "TEK1 09.12 16:33 (renkli kullan sorun yok)"
+    }
+   }
+  },
+  {
+   "say": "Dönemin TRT Genel Müdürünün anlattığına göre görevliler kapı kapı dolaşıyor, evlerde televizyon olup olmadığını soruyordu.",
+   "caption": "Dönemin TRT Genel Müdürünün anlattığına göre görevliler kapı kapı dolaşıyor, evlerde televizyon olup olmadığını soruyordu.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Ankara caddesinde arabalar ve binalar",
+   "bolumler": [
+    {
+     "start": 22.98,
+     "end": 24.5,
+     "n": 4
+    },
+    {
+     "start": 24.5,
+     "end": 26.4,
+     "n": 4
+    },
+    {
+     "start": 26.4,
+     "end": 28.26,
+     "n": 4
+    },
+    {
+     "start": 28.26,
+     "end": 29.46,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/153_grigas_cadde.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.311,
+     0,
+     0.689,
+     1
+    ],
+    "baslik": "Ankara'da bir cadde, 1970 · Victor Grigas (düzenleme Kaganer), Commons, CC BY-SA 2.0",
+    "kaynak": "Commons",
+    "lisans": "CC BY-SA 2.0",
+    "onay": {
+     "renkli": "TEK1 09.12 16:33 (renkli kullan sorun yok)"
+    }
+   }
+  },
+  {
+   "say": "Ancak bu sistemle ruhsat parası bir türlü düzgün toplanamıyordu. Ve Aralık 1984te yeni bir çözüm bulundu.",
+   "caption": "Ancak bu sistemle ruhsat parası bir türlü düzgün toplanamıyordu. Ve Aralık 1984'te yeni bir çözüm bulundu.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Turgut Özal masa başında, arkasında iki adam",
+   "bolumler": [
+    {
+     "start": 29.46,
+     "end": 31.4,
+     "n": 4
+    },
+    {
+     "start": 31.4,
+     "end": 32.52,
+     "n": 4
+    },
+    {
+     "start": 32.52,
+     "end": 35.74,
+     "n": 4
+    },
+    {
+     "start": 35.74,
+     "end": 37.16,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/157_ozal.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0.243,
+     0.42,
+     0.757,
+     1
+    ],
+    "baslik": "Başbakan Turgut Özal; 3093 sayılı kanunun tasarısı onun imzasıyla Meclis'e gitti (1984) · Commons, kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı",
+    "onay": {
+     "renkli": "TEK1 09.12 16:33 (renkli kullan sorun yok)"
+    }
+   }
+  },
+  {
+   "say": "Tüketilen elektriğin bedelinin yüzde 3,5 artık TRTye aktarılacaktı.",
+   "caption": "Tüketilen elektriğin bedelinin yüzde 3,5 artık TRT'ye aktarılacaktı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kanun metni: elektrik bedelinin yüzde 3,5'i TRT'ye",
+   "bolumler": [
+    {
+     "start": 37.16,
+     "end": 39.22,
+     "n": 4
+    },
+    {
+     "start": 39.22,
+     "end": 41.8,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/157_rg_3093_s6.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "3093 sayılı TRT Gelirleri Kanunu, madde 4/c, Resmî Gazete 15 Aralık 1984, sayı 18606",
+    "kaynak": "Resmî Gazete",
+    "lisans": "Resmî metin",
+    "yaklas": {
+     "hedef": [
+      0.5,
+      0.37
+     ],
+     "son": 0.4
+    }
+   }
+  },
+  {
+   "say": "Ama burada önemli bir sorun vardı. Televizyonu olmayan vatandaş da bu parayı ödeyecekti. Peki, bu adil miydi?",
+   "caption": "Ama burada önemli bir sorun vardı. Televizyonu olmayan vatandaş da bu parayı ödeyecekti. Peki, bu adil miydi?",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Boğaz kıyısında yüksek gerilim direkleri ve hatlar",
+   "bolumler": [
+    {
+     "start": 41.8,
+     "end": 42.98,
+     "n": 4
+    },
+    {
+     "start": 42.98,
+     "end": 44.88,
+     "n": 4
+    },
+    {
+     "start": 44.88,
+     "end": 45.84,
+     "n": 4
+    },
+    {
+     "start": 45.84,
+     "end": 48.4,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/157_bogaz_hat.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.002,
+     0,
+     0.138,
+     1
+    ],
+    "baslik": "Boğaz'dan geçen elektrik hattı, İstanbul (günümüz) · One Homo Sapiens, Commons, CC BY 3.0",
+    "kaynak": "Commons",
+    "lisans": "CC BY 3.0",
+    "onay": {
+     "renkli": "TEK1 09.12 16:33 (renkli kullan sorun yok)"
+    }
+   }
+  },
+  {
+   "say": "Kanun Mecliste görüşülürken bir milletvekili tam da bu soruyu gündeme getirdi.",
+   "caption": "Kanun Mecliste görüşülürken bir milletvekili tam da bu soruyu gündeme getirdi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Meclis binası",
+   "bolumler": [
+    {
+     "start": 48.4,
+     "end": 50.62,
+     "n": 4
+    },
+    {
+     "start": 50.62,
+     "end": 51.88,
+     "n": 4
+    },
+    {
+     "start": 51.88,
+     "end": 53.0,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/150_tbmm_bina.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.478,
+     0,
+     0.622,
+     0.55
+    ],
+    "baslik": "TBMM binası, Ankara (günümüz) · Makril, Commons, CC BY-SA 3.0",
+    "kaynak": "Commons",
+    "lisans": "CC BY-SA 3.0",
+    "onay": {
+     "renkli": "TEK1 09.12 16:33 (renkli kullan sorun yok)"
+    }
+   }
+  },
+  {
+   "say": "Televizyonu olmayan bir insandan elektriği üzerinden TRT parası alınmasını sorguladı.",
+   "caption": "Televizyonu olmayan bir insandan elektriği üzerinden TRT parası alınmasını sorguladı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Genel Kurul salonunda oturan milletvekilleri",
+   "bolumler": [
+    {
+     "start": 53.0,
+     "end": 54.84,
+     "n": 4
+    },
+    {
+     "start": 54.84,
+     "end": 56.6,
+     "n": 4
+    },
+    {
+     "start": 56.6,
+     "end": 57.7,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/157_meclis_ic.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.332,
+     0,
+     0.668,
+     1
+    ],
+    "baslik": "TBMM Genel Kurul salonu (günümüz) · VOA, Commons, kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı",
+    "onay": {
+     "renkli": "TEK1 09.12 16:33 (renkli kullan sorun yok)",
+     "tekrar": "TEK1 09.12 17:01 (bulamazsan Meclisi kullan sorun yok; yeni aday 1024x576, bulanık olurdu)"
+    }
+   }
+  },
+  {
+   "say": "Hükümetin savunması ise farklıydı. Daha çok elektrik harcayan daha çok ödeyecekti.",
+   "caption": "Hükümetin savunması ise farklıydı. Daha çok elektrik harcayan daha çok ödeyecekti.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Turgut Özal takım elbiseyle",
+   "bolumler": [
+    {
+     "start": 57.7,
+     "end": 59.96,
+     "n": 4
+    },
+    {
+     "start": 59.96,
+     "end": 61.18,
+     "n": 4
+    },
+    {
+     "start": 61.18,
+     "end": 62.78,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/157_ozal_cec.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.411,
+     0,
+     0.789,
+     1
+    ],
+    "baslik": "Başbakan Turgut Özal, Brüksel, 1980'ler · Avrupa Toplulukları / C. Lambiotte, Commons, CC BY 4.0",
+    "kaynak": "Commons",
+    "lisans": "CC BY 4.0",
+    "onay": {
+     "renkli": "TEK1 09.12 16:33 (renkli kullan sorun yok)"
+    }
+   }
+  },
+  {
+   "say": "Sonraki yıllarda oran yüzde 2ye indirildi. 2017de sanayi işletmeleri muaf tutuldu. Ancak konutlar ödemeye devam etti.",
+   "caption": "Sonraki yıllarda oran yüzde 2'ye indirildi. 2017'de sanayi işletmeleri muaf tutuldu. Ancak konutlar ödemeye devam etti.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Fatura kalemleri: Enerji Fonu, TRT PAYI 3,06",
+   "bolumler": [
+    {
+     "start": 62.78,
+     "end": 64.62,
+     "n": 4
+    },
+    {
+     "start": 64.62,
+     "end": 67.32,
+     "n": 4
+    },
+    {
+     "start": 67.32,
+     "end": 69.2,
+     "n": 4
+    },
+    {
+     "start": 69.2,
+     "end": 70.66,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/157_fatura_2017.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Bir elektrik faturası, 2017: TRT PAYI satırı",
+    "kaynak": "internet (kaynak belirsiz)",
+    "lisans": "—",
+    "onay": {
+     "renkli": "TEK1 09.12 16:33",
+     "lisans": "TEK1 09.12 16:42-16:47 (internet faturası, telif belirsiz; Claude itiraz etti, TEK1 kullanılmasını istedi)"
+    },
+    "yaklas": {
+     "hedef": [
+      0.3,
+      0.25
+     ],
+     "son": 0.45
+    }
+   }
+  },
+  {
+   "say": "Rakamlar da dikkat çekiciydi. Sadece 2020 yılında elektrik faturalarından TRTye yaklaşık 1 milyar 200 milyon lira aktarıldı.",
+   "caption": "Rakamlar da dikkat çekiciydi. Sadece 2020 yılında elektrik faturalarından TRT'ye yaklaşık 1 milyar 200 milyon lira aktarıldı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "TRT merkez binası ve kulesi",
+   "bolumler": [
+    {
+     "start": 70.66,
+     "end": 72.36,
+     "n": 4
+    },
+    {
+     "start": 72.36,
+     "end": 74.54,
+     "n": 4
+    },
+    {
+     "start": 74.54,
+     "end": 76.78,
+     "n": 4
+    },
+    {
+     "start": 76.78,
+     "end": 78.88,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/153_trt_merkez.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.289,
+     0,
+     0.711,
+     1
+    ],
+    "baslik": "TRT Genel Müdürlüğü binası, Ankara (günümüz) · Vikiçizer, Commons, CC BY-SA 3.0",
+    "kaynak": "Commons",
+    "lisans": "CC BY-SA 3.0",
+    "onay": {
+     "renkli": "TEK1 09.12 16:33 (renkli kullan sorun yok)"
+    }
+   }
+  },
+  {
+   "say": "Ve sonunda 1 Ocak 2022de elektrik faturalarındaki TRT payı kaldırıldı.",
+   "caption": "Ve sonunda 1 Ocak 2022'de elektrik faturalarındaki TRT payı kaldırıldı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Fatura: Enerji Fonu ve TRT Payı satırları",
+   "bolumler": [
+    {
+     "start": 78.88,
+     "end": 80.3,
+     "n": 4
+    },
+    {
+     "start": 80.3,
+     "end": 82.98,
+     "n": 4
+    },
+    {
+     "start": 82.98,
+     "end": 84.1,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/157_fatura_2021.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Bir elektrik faturası, Ağustos 2021: Vergi ve Fonlar, TRT Payı",
+    "kaynak": "internet (kaynak belirsiz)",
+    "lisans": "—",
+    "onay": {
+     "renkli": "TEK1 09.12 16:33",
+     "lisans": "TEK1 09.12 16:42-16:47 (internet faturası, telif belirsiz; Claude itiraz etti, TEK1 kullanılmasını istedi)"
+    },
+    "yaklas": {
+     "hedef": [
+      0.45,
+      0.8
+     ],
+     "son": 0.45
+    }
+   }
+  },
+  {
+   "say": "Ancak hikâye burada bitmedi. Çünkü televizyon ve telefon alırken ödenen TRT bandrolü bugün de devam ediyor.",
+   "caption": "Ancak hikâye burada bitmedi. Çünkü televizyon ve telefon alırken ödenen TRT bandrolü bugün de devam ediyor.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "TRT Ankara Radyosu binası girişi",
+   "bolumler": [
+    {
+     "start": 84.1,
+     "end": 85.54,
+     "n": 4
+    },
+    {
+     "start": 85.54,
+     "end": 87.28,
+     "n": 4
+    },
+    {
+     "start": 87.28,
+     "end": 89.0,
+     "n": 4
+    },
+    {
+     "start": 89.0,
+     "end": 90.56,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/157_trt_radyo_2022.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.289,
+     0,
+     0.711,
+     1
+    ],
+    "baslik": "TRT Ankara Radyosu, 2022 · Modern primat, Commons, CC BY-SA 4.0",
+    "kaynak": "Commons",
+    "lisans": "CC BY-SA 4.0",
+    "onay": {
+     "renkli": "TEK1 09.12 16:33 (renkli kullan sorun yok)"
+    }
+   }
+  },
+  {
+   "say": "Peki, asıl soru şu. Bu parayı kim ödemeliydi? Televizyonu olan mı? Yoksa elektrik kullanan herkes mi?",
+   "caption": "Peki, asıl soru şu. Bu parayı kim ödemeliydi? Televizyonu olan mı? Yoksa elektrik kullanan herkes mi?",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Otobüste oturan yolcular",
+   "bolumler": [
+    {
+     "start": 90.56,
+     "end": 92.18,
+     "n": 4
+    },
+    {
+     "start": 92.18,
+     "end": 93.7,
+     "n": 4
+    },
+    {
+     "start": 93.7,
+     "end": 95.4,
+     "n": 4
+    },
+    {
+     "start": 95.4,
+     "end": 97.24,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/153_grigas_yolcular.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.303,
+     0,
+     0.697,
+     1
+    ],
+    "baslik": "Ankara'da otobüs yolcuları, 1970 · Victor Grigas, Commons, CC BY-SA 2.0",
+    "kaynak": "Commons",
+    "lisans": "CC BY-SA 2.0",
+    "onay": {
+     "renkli": "TEK1 09.12 16:33 (renkli kullan sorun yok)"
+    }
+   }
+  },
+  {
+   "say": "Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "caption": "Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "TRT Tepebaşı binası",
+   "bolumler": [
+    {
+     "start": 97.24,
+     "end": 99.68,
+     "n": 4
+    },
+    {
+     "start": 99.68,
+     "end": 101.68,
+     "n": 4
+    },
+    {
+     "start": 101.68,
+     "end": 103.44,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/153_trt_tepebasi.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.264,
+     0,
+     0.636,
+     1
+    ],
+    "baslik": "TRT İstanbul, Tepebaşı (günümüz) · CeeGee, Commons, CC BY-SA 4.0",
+    "kaynak": "Commons",
+    "lisans": "CC BY-SA 4.0",
+    "onay": {
+     "renkli": "TEK1 09.12 16:33 (renkli kullan sorun yok)"
+    }
+   }
+  }
+ ]
+}
