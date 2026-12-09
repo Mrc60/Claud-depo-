@@ -8,18 +8,20 @@ import requests
 
 KEY = os.environ["GOOGLE_TTS_API_KEY"]
 OUT = "out_sesler"
-SAMPLE = ("Bunu her gün görüyorsun ama hikâyesini bilmiyorsun. "
-          "On dokuzuncu yüzyılda Osmanlıya ulaşan bu koku, evlerimizde gül suyunun yerini aldı.")
+# 09.12.2026 TEK1: ikinci kanal (soru videosu) için ses seçimi; sadece ERKEK sesler, akış denemesi
+SAMPLE = ("Birinci soru. Atasözünü tamamla: Ağaç ne zaman eğilir? Yaşken, kuruyken, büyükken. "
+          "Doğru cevap: yaşken! Ağaç yaşken eğilir, insan da küçükken eğitilir.")
+HIZ = 1.15
 os.makedirs(OUT, exist_ok=True)
 
 r = requests.get("https://texttospeech.googleapis.com/v1/voices", params={"key": KEY, "languageCode": "tr-TR"}, timeout=30)
 if r.status_code != 200: sys.exit(f"ses listesi hatası {r.status_code}: {r.text[:300]}")
-voices = sorted(v["name"] for v in r.json().get("voices", []) if "Chirp3-HD" in v["name"])
-print(f"{len(voices)} Chirp 3 HD Türkçe ses bulundu")
+voices = sorted(v["name"] for v in r.json().get("voices", []) if "Chirp3-HD" in v["name"] and v.get("ssmlGender") == "MALE")
+print(f"{len(voices)} Chirp 3 HD Türkçe ERKEK ses bulundu")
 
 def synth(text, voice, path):
     body = {"input": {"text": text}, "voice": {"languageCode": "tr-TR", "name": voice},
-            "audioConfig": {"audioEncoding": "LINEAR16", "sampleRateHertz": 24000, "speakingRate": 1.05}}
+            "audioConfig": {"audioEncoding": "LINEAR16", "sampleRateHertz": 24000, "speakingRate": HIZ}}
     rr = requests.post("https://texttospeech.googleapis.com/v1/text:synthesize", params={"key": KEY}, json=body, timeout=60)
     if rr.status_code != 200:
         print("  atlandı", voice, rr.status_code); return False
