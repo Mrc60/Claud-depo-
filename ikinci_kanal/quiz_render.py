@@ -43,24 +43,63 @@ for i, q in enumerate(SORULAR, 1):
     t = son
 k = sure["kapanis"] + 1.8; ses_yer.append(("kapanis", t + 0.2)); plan.append(("kapanis", t, t + k, None)); T = t + k
 
-# --- ses izi ---
+# --- ses izleri: konuşma, efekt, müzik ayrı; sonra ffmpeg ile işlenip karıştırılır ---
 SR = 24000
-iz = np.zeros(int((T + 0.5) * SR), dtype=np.float32)
-def ekle(d, bas, kazanc=1.0):
+N = int((T + 0.5) * SR)
+konusma = np.zeros(N, dtype=np.float32); efekt = np.zeros(N, dtype=np.float32)
+def ekle(iz, d, bas, kazanc=1.0):
     i = int(bas * SR); iz[i:i + len(d)] += d[:len(iz) - i] * kazanc
 for ad, bas in ses_yer:
-    sr, d = wav(ad); assert sr == SR; ekle(d, bas)
-def ton(f, sure_, kazanc, sonum=30):
-    x = np.arange(int(sure_ * SR)) / SR
+    sr, d = wav(ad); assert sr == SR; ekle(konusma, d, bas)
+def ton(f, sure_, kazanc, sonum=30, sr=SR):
+    x = np.arange(int(sure_ * sr)) / sr
     return np.sin(2 * np.pi * f * x) * np.exp(-x * sonum) * kazanc
 for _, bas, _, v in [p for p in plan if p[0] == "soru"]:
     for s in range(int(SAY)):
-        ekle(ton(1400 if s < 3 else 1800, 0.08, 0.25, 40), v["okuma_son"] + s)
-    ekle(ton(880, 0.6, 0.25, 6) + ton(1320, 0.6, 0.18, 6), v["cevap"])
-iz = np.clip(iz, -1, 1)
+        ekle(efekt, ton(1400 if s < 3 else 1800, 0.08, 0.25, 40), v["okuma_son"] + s)
+    ekle(efekt, ton(880, 0.6, 0.25, 6) + ton(1320, 0.6, 0.18, 6), v["cevap"])
+
+def muzik(dur, sr=44100):
+    """Hafif, neşeli fon (kodla üretilir, telifsiz): C-G-Am-F, yumuşak pad + pluck arpej + hafif vuruş, ~108 bpm."""
+    n = int(dur * sr); t = np.arange(n) / sr; m = np.zeros(n)
+    akor = [[48, 60, 64, 67], [43, 59, 62, 67], [45, 57, 60, 64], [41, 57, 60, 65]]
+    vurus = 60 / 108; bar = vurus * 4
+    for b in range(int(dur / bar) + 1):
+        s0 = int(b * bar * sr)
+        if s0 >= n: break
+        s1 = int(min(dur, (b + 1) * bar + 0.4) * sr); tt = t[s0:s1] - b * bar
+        env = np.minimum(1, tt / 0.5) * np.exp(-np.maximum(0, tt - bar) * 4)
+        for nota in akor[b % 4]:
+            fq = 440 * 2 ** ((nota - 69) / 12)
+            m[s0:s1] += env * (np.sin(2 * np.pi * fq * tt) + 0.2 * np.sin(4 * np.pi * fq * tt)) * 0.03
+        for k in range(8):  # sekizlik arpej
+            nota = akor[b % 4][1 + k % 3] + 12
+            p0 = s0 + int(k * vurus / 2 * sr); ln = int(0.35 * sr)
+            if p0 + ln > n: continue
+            pt = np.arange(ln) / sr; fq = 440 * 2 ** ((nota - 69) / 12)
+            m[p0:p0 + ln] += np.sin(2 * np.pi * fq * pt) * np.exp(-pt * 9) * 0.045
+        for k in range(4):  # yumuşak vuruş
+            p0 = s0 + int(k * vurus * sr); ln = int(0.18 * sr)
+            if p0 + ln > n: continue
+            pt = np.arange(ln) / sr
+            m[p0:p0 + ln] += np.sin(2 * np.pi * (55 + 60 * np.exp(-pt * 30)) * pt) * np.exp(-pt * 18) * 0.12
+    fade = np.minimum(1, np.minimum(t / 1.0, (dur - t) / 2.0))
+    return np.clip(m * fade, -1, 1)
+
 os.makedirs("/tmp/quiz", exist_ok=True)
-with wave.open("/tmp/quiz/iz.wav", "wb") as w:
-    w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((iz * 32767).astype(np.int16).tobytes())
+def yaz(ad, d, sr):
+    with wave.open(f"/tmp/quiz/{ad}.wav", "wb") as w:
+        w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr); w.writeframes((np.clip(d, -1, 1) * 32767).astype(np.int16).tobytes())
+yaz("konusma", konusma, SR); yaz("efekt", efekt, SR); yaz("muzik", muzik(T + 0.5), 44100)
+# Konuşma: alt uğultu temizliği, hafif netlik (3 kHz), sıkıştırma; müzik konuşma varken kısılır; sonuç -14 LUFS
+subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", "/tmp/quiz/konusma.wav", "-i", "/tmp/quiz/muzik.wav", "-i", "/tmp/quiz/efekt.wav",
+    "-filter_complex",
+    "[0:a]aresample=48000,highpass=f=80,equalizer=f=200:t=q:w=1:g=-2,equalizer=f=3200:t=q:w=1.2:g=3,"
+    "acompressor=threshold=-20dB:ratio=3:attack=5:release=120,volume=1.5,asplit=2[v][vsc];"
+    "[1:a]aresample=48000,volume=0.5[m];[m][vsc]sidechaincompress=threshold=0.03:ratio=6:release=350[md];"
+    "[2:a]aresample=48000,volume=0.9[e];"
+    "[v][md][e]amix=inputs=3:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=9[a]",
+    "-map", "[a]", "-ar", "48000", "/tmp/quiz/iz.wav"], check=True)
 
 # --- görsel ---
 LAC = (14, 20, 48); SARI = (255, 200, 60); YESIL = (46, 204, 113); KIR = (231, 76, 60); BEYAZ = (245, 245, 250)
