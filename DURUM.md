@@ -751,3 +751,4 @@ TEK1: "hemen senle video yapmayacağım, eksiksiz kaydet". Video YAPILMADI; plan
 - 09.12.2026 23:1x (Hesap 3) #158 kapak başlığı TEK1 onaylı (23:09 "2"): TÜRKİYE ADI / NEREDEN GELDİ?; kapak renk: Bizans moru #5B3A6B / harita sınır kırmızısı #B03A2E; ton soğuk parşömen. ChatGPT promptu verildi (TikTok 270/270).
 - ONAY 159 araştırma notu: TEK1 23:23 "Sigara kağıdı olsun" — not yazıldı, kapı 0 hata (09.12 23:38), senaryo için TEK1 sözü bekleniyor
 - ONAY 159 görsel arama: TEK1 23:40 "Önce görsel ara (Önerilen)" (soru kartı); tek kaynaklı iki olay: "Girsin, kaynağı söylensin"
+- ONAY 159 görsel arama 3. tur: TEK1 23:57 "Bir tur daha ara" (soru kartı)
