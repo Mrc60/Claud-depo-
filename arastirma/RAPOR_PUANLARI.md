@@ -161,3 +161,11 @@ Sonuç: 4 raporun hiçbiri lisansı tam doğrulanmış dönem görseli bulamadı
 2. Genspark: 8 — okudum ayrımı net; TRT arşivinden yazılı izin yolunu önerdi.
 3. Gemini: 7 — önemli bulgu: Commons'taki "TRT rapport annuel 1980/1984" dosyaları Philips TRT (Fransız şirketi), TRT ile ilgisiz; ama çoğu sayfayı açmadı.
 4. Manus: 6 — kısa, az dosya açtı; Gencebay 2007 Flickr NC tespiti doğru.
+
+## #157 TRT payı (09.12.2026 15:09, 5 rapor)
+1. Genspark: 9 — birincil kaynakları açtı (2954, 7/2417 1971 tarifesi, TBMM 4.12.1984 tutanağı, TRT faaliyet raporları); 2016 "ana pay / geniş toplam" farkını açıkladı; oran geçmişindeki 1988-99 belirsizliğini dürüstçe yazdı.
+2. ChatGPT GPT-6: 8,5 — Cumhuriyet 4.1.1984 s.6 ev denetimi haberini buldu (Macit Akman, ~1,2 milyon alıcı; tek kaynak), TBMM Sıra Sayısı 287'de 2010-2020 tablosu, Mahmut Akkılıç alıntısı (kontrol edilecek).
+3. Base44 Superagent: 8,5 — RG 18606'yı okudu, 2954 ruhsat ücretlerini kanundan verdi, KİR rakamları; 1984-2003 "%3,5" basitleştirmesi 1988-99 için kontrol edilmeli.
+4. Gemini: 7 — çoğu aktarım, RG metnini açamadı; ekmek 65 TL tek kaynak.
+5. Manus: 6,5 — %2'yi 2008'e bağladı (HATALI: 2003/5201 ile 2003); Tunçağ anısı (ev ev ruhsat denetimi) iyi buluş.
+Çelişkiler: 2019 elektrik payı 1,128 / 1,045 milyar; 2015-16 TBMM ile TRT raporu farkı (ceza dahil/hariç); 100 TL'de 2,36 / 1,65 / 3,2 TL (matrah farkı); 1988-1999 oranlar (%1? %2?).
