@@ -194,3 +194,5 @@
 - [10.12.2026 01:33 TEK1, kesin] Yayın saati TÜM platformlarda 07:00 ve 20:00 (eski 06:50/17:45 ve TikTok 20:45 geçersiz).
 - [10.12.2026 01:33 TEK1, kesin] TikTok kapağında görsellerin üst/alt kenarı keskin çizgi/çerçeve gibi olmaz; ~80-120 px hafif gölge ya da tona uygun sisle kâğıda karışır (CLAUDE.md TikTok şablonu).
 - [10.12.2026 01:33 TEK1, kesin] "Yeni kural → her hesabın kendi belleği" HER YENİ KURALDA uygulanır, bir kerelik değil.
+
+- [10.12.2026, TEK1] Ses hızı: #159'da "sesleri normal haline getir"; gelen ElevenLabs sesi hızlandırılmaz (TEK1 isterse hızlandırılır). Hesap 3 gece kontrolü ayrıca cumartesi ve pazar 04:12.
