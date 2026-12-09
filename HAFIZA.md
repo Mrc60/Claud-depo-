@@ -68,7 +68,7 @@
 - Sadece video yapılıp TEK1 onayladıktan sonra; eksiksiz ve tek seferde.
 - Her alan ayrı kopyalanabilir blok: YouTube başlık, açıklama, etiketler, sabit yorum, diğer alanlar; TikTok açıklama + sabit yorum; Instagram açıklama + sabit yorum; Facebook metin + sabit yorum.
 - Her platformun açıklamasında kendi kaynak listesi.
-- FB+IG tek ortak açıklama (~350 karakter + etiketler, 400 altı; FB bayt sayar, ≤370 bayt). Instagram'ı TEK1 IG uygulamasından ayrı paylaşır.
+- FB+IG tek ortak açıklama (~350 karakter + etiketler, 400 altı; FB bayt sayar, ≤350 bayt (10.12.2026 son karar)). Instagram'ı TEK1 IG uygulamasından ayrı paylaşır.
 - Sabit yorum hariç hiçbir alanda emoji yok (FB ve TikTok'ta sorun çıkarıyor). Sabit yorum her platformda SADECE tek kısa soru; kaynak ve link yok (kaynaklar açıklamada).
 
 ## Yorum cevapları
@@ -181,7 +181,7 @@
 - [08.12.2026, TEK1, kesin] TikTok kapağı 941 x 1672 piksel (yaklaşık 9:16); eski 580-1340 px bant talimatı iptal. CLAUDE.md 6 şablonu güncellendi.
 - [09.12.2026, TEK1] TikTok kapağı 941x1672: üst 280 px ve alt 280 px boş, her şey 280-1392 px arasında (CLAUDE.md şablonu).
 - [09.12.2026, TEK1] Kapak talimatında görsel sayısı yazılmaz; 'verdiğim görsel ya da görseller' denir.
-- [09.12.2026, TEK1] FB/IG açıklaması ~330 bayt (en az 200 karakter, en fazla 370 bayt).
+- [10.12.2026, TEK1, son karar] FB/IG açıklaması en fazla 350 bayt (en az ~200 karakter).
 
 - 09.12.2026 23:07 TEK1: 'tahmini verme kaydet' → kanıtsız başarı/izlenme tahmini yok; veriyle konuş, veri yoksa söyle (CLAUDE.md bölüm 2).
 - 09.12.2026 23:10 TEK1: TikTok kapak boşluğu 270/270 (941x1672; içerik 270-1402 px), 280 kuralının yerine.

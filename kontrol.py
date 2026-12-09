@@ -682,8 +682,10 @@ def set_kontrol(yol):
         b, k = len(fb.encode()), len(fb)
         ne = len(re.findall(r"#\w+", fb))
         print(f"{ad}: {b} bayt, {k} karakter, {ne} etiket")
-        if b > 330:
-            hata(f"{ad} {b} bayt (en fazla ~330; TEK1 09.12.2026 20:04)")
+        if b > 350:
+            hata(f"{ad} {b} bayt (en fazla 350; TEK1 10.12.2026 son karar)")
+        if k < 200:
+            uyari(f"{ad} {k} karakter (en az ~200 hedef)")
         if k >= 400:
             hata(f"{ad} {k} karakter (400 altı olmalı)")
         if not (hedef[0] <= ne <= hedef[1]):
