@@ -8,7 +8,7 @@ tk=[i for i,x in enumerate(EK) if x in ("Turkey,","Turkeya.")]
 if len(tk)==3: EK[tk[1]]="Turquie,"; EK[tk[2]]="Turchia."
 CAPFIX=[("bir at sanırız","bir ad sanırız"),("Peki bu","Peki, bu"),("Peki Anadolu","Peki, Anadolu"),("Peki devlet","Peki, devlet"),("Peki asıl","Peki, asıl"),("Peki ya","Peki ya"),("haçlı seferinden","Haçlı Seferinden"),("batılı","Batılı"),("Turkey, Turkey, Turkeya.","Turkey, Turquie, Turchia."),("Sevr anlaşmasında","Sevr Antlaşmasında"),("meclisin","Meclisin"),("şuydu.","şuydu:"),("şöyle der.","şöyle der:"),("şekli, hükümeti cumhuriyettir","şekli Hükümeti, Cumhuriyettir"),("yazıldı. Türkiye.","yazıldı: Türkiye."),("asıl soru şu.","asıl soru şu:")]
 D=97.70
-S=[(0.00,'izg'),(7.04,'izp'),(12.90,'the'),(19.30,'hk'),(24.00,'ha'),(28.80,'dun'),(33.40,'pit'),(38.90,'har'),(43.90,'sim'),(49.90,'mec'),(54.80,'k21'),(61.90,'mk'),(68.80,'k364'),(74.30,'kon'),(79.30,'dua'),(83.80,'ssa'),(88.60,'trd'),(93.20,'trk')]
+S=[(0.00,'izg'),(7.04,'izp'),(12.90,'the'),(19.30,'hk'),(24.00,'ha'),(28.80,'dun'),(33.40,'pit'),(38.90,'bal'),(43.90,'sim'),(49.90,'mec'),(54.80,'k21'),(61.90,'rg23'),(68.80,'k364'),(74.30,'man'),(79.30,'dua'),(83.80,'ssa'),(88.60,'trd'),(93.20,'trk')]
 segs=[];kes=[]
 for j,(bas,f) in enumerate(S):
     bit=S[j+1][0] if j+1<len(S) else D

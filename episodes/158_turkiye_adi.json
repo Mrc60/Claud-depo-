@@ -1,0 +1,838 @@
+{
+ "series": "Sıradan Değil",
+ "voice": "ana",
+ "takip_cagrisi": false,
+ "episode": 158,
+ "slug": "turkiye_adi",
+ "title": "Türkiye adı nereden geliyor?",
+ "youtube_title": "",
+ "youtube_description": "",
+ "sources": [
+  "G. Jäschke, çev. A. Ülker, Tarih Okulu IV (2009) s.119-126",
+  "TBMM, 1921 Teşkîlât-ı Esâsîye Kanunu: Belgeler (2021)",
+  "Teşkilât-ı Esasiye Kanunu (1921) m.3; 364 sayılı Kanun (29.10.1923)",
+  "A. T. Özcan, Türkiyat Mecmuası 22 (2012)",
+  "TDV İslâm Ansiklopedisi, Türk ve Türkiye maddeleri",
+  "Sevr Antlaşması metni (Carnegie 1924)"
+ ],
+ "acilis": "Türkiye adını\nbiz mi koyduk?",
+ "dis_ses": {
+  "file": "assets/ses/158_turkiye_adi.mp3",
+  "kesimler": [
+   [
+    [
+     0.0,
+     7.04
+    ]
+   ],
+   [
+    [
+     7.04,
+     12.9
+    ]
+   ],
+   [
+    [
+     12.9,
+     19.3
+    ]
+   ],
+   [
+    [
+     19.3,
+     24.0
+    ]
+   ],
+   [
+    [
+     24.0,
+     28.8
+    ]
+   ],
+   [
+    [
+     28.8,
+     33.4
+    ]
+   ],
+   [
+    [
+     33.4,
+     38.9
+    ]
+   ],
+   [
+    [
+     38.9,
+     43.9
+    ]
+   ],
+   [
+    [
+     43.9,
+     49.9
+    ]
+   ],
+   [
+    [
+     49.9,
+     54.8
+    ]
+   ],
+   [
+    [
+     54.8,
+     61.9
+    ]
+   ],
+   [
+    [
+     61.9,
+     68.8
+    ]
+   ],
+   [
+    [
+     68.8,
+     74.3
+    ]
+   ],
+   [
+    [
+     74.3,
+     79.3
+    ]
+   ],
+   [
+    [
+     79.3,
+     83.8
+    ]
+   ],
+   [
+    [
+     83.8,
+     88.6
+    ]
+   ],
+   [
+    [
+     88.6,
+     93.2
+    ]
+   ],
+   [
+    [
+     93.2,
+     97.7
+    ]
+   ]
+  ]
+ },
+ "segments": [
+  {
+   "say": "Türkiye adını, bu toprakların hep taşıdığı bir ad sanırız. Oysa bu adı ilk kullananlar biz değildik.",
+   "caption": "Türkiye adını, bu toprakların hep taşıdığı bir ad sanırız. Oysa bu adı ilk kullananlar biz değildik.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Selviler, koy ve gemilerle İzmir kıyısı",
+   "bolumler": [
+    {
+     "start": 0.0,
+     "end": 2.1,
+     "n": 4
+    },
+    {
+     "start": 2.1,
+     "end": 3.1,
+     "n": 4
+    },
+    {
+     "start": 3.1,
+     "end": 4.98,
+     "n": 4
+    },
+    {
+     "start": 4.98,
+     "end": 7.04,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/158_izmir_genel.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.293,
+     0,
+     0.707,
+     1
+    ],
+    "baslik": "İzmir, genel görünüm ve Lazaretto, eski fotoğraf · Library of Congress, Commons, kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Üstelik o zaman Anadolunun adı bile değildi. Peki, bu ad bize nereden geldi?",
+   "caption": "Üstelik o zaman Anadolu'nun adı bile değildi. Peki, bu ad bize nereden geldi?",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Damlı evler ve camilerle eski İzmir şehri",
+   "bolumler": [
+    {
+     "start": 7.04,
+     "end": 8.88,
+     "n": 4
+    },
+    {
+     "start": 8.88,
+     "end": 10.7,
+     "n": 4
+    },
+    {
+     "start": 10.7,
+     "end": 12.9,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/158_izmir_panorama.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.277,
+     0,
+     0.723,
+     1
+    ],
+    "baslik": "İzmir'in genel görünümü, eski fotoğraf · N. Catsimpoolas koleksiyonu (DPLA), Commons, kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "6. yüzyılda Bizanslı yazarlar bu adı Türklerin yaşadığı Orta Asya için kullandı.",
+   "caption": "6. yüzyılda Bizanslı yazarlar bu adı Türklerin yaşadığı Orta Asya için kullandı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Açık el yazması kitabın iki sayfası, Yunanca yazı",
+   "bolumler": [
+    {
+     "start": 12.9,
+     "end": 15.72,
+     "n": 4
+    },
+    {
+     "start": 15.72,
+     "end": 17.44,
+     "n": 4
+    },
+    {
+     "start": 17.44,
+     "end": 19.3,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/158_theophanes_yazma.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.296,
+     0,
+     0.704,
+     1
+    ],
+    "baslik": "Synkellos ve Theophanes kroniği, Yunanca el yazması · BnF Supplément grec 327, Commons, kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Peki, Anadolu ne zaman Türkiye oldu? 12. yüzyılda.",
+   "caption": "Peki, Anadolu ne zaman Türkiye oldu? 12. yüzyılda.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Atlı Haçlı şövalyeleri ve surlu şehir, minyatür",
+   "bolumler": [
+    {
+     "start": 19.3,
+     "end": 20.96,
+     "n": 4
+    },
+    {
+     "start": 20.96,
+     "end": 24.0,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/158_hacli_konstantinopolis.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.272,
+     0,
+     0.728,
+     1
+    ],
+    "baslik": "II. Haçlı Seferi: VII. Louis ve III. Konrad Konstantinopolis'te, Jean Fouquet minyatürü, 15. yüzyıl · Commons, kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı",
+    "onay": {
+     "renkli": "TEK1 09.12 21:53 (4ve5 görseli kullan: Haçlı minyatürleri)"
+    }
+   }
+  },
+  {
+   "say": "2. Haçlı Seferinden sonra Batılı kaynaklar Anadoluya Türkiye demeye başladı.",
+   "caption": "2. Haçlı Seferinden sonra Batılı kaynaklar Anadolu'ya Türkiye demeye başladı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Saray önünde karşılanan kral ve kalabalık, minyatür",
+   "bolumler": [
+    {
+     "start": 24.0,
+     "end": 25.68,
+     "n": 4
+    },
+    {
+     "start": 25.68,
+     "end": 27.96,
+     "n": 4
+    },
+    {
+     "start": 27.96,
+     "end": 28.8,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/158_hacli_antakya.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0.249,
+     0,
+     0.751,
+     1
+    ],
+    "baslik": "II. Haçlı Seferi: Kral VII. Louis Antakya'da karşılanıyor, J. Colombe minyatürü, 15. yüzyıl · Commons, kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı",
+    "onay": {
+     "renkli": "TEK1 09.12 21:53 (4ve5 görseli kullan: Haçlı minyatürleri)"
+    }
+   }
+  },
+  {
+   "say": "Sonraki yüzyıllarda Avrupa haritaları da aynısını yazdı. Turkey,",
+   "caption": "Sonraki yüzyıllarda Avrupa haritaları da aynısını yazdı. Turkey,",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Anadolu haritası, sol üstte 'Turkey in Asia' başlığı",
+   "bolumler": [
+    {
+     "start": 28.8,
+     "end": 31.4,
+     "n": 4
+    },
+    {
+     "start": 31.4,
+     "end": 33.4,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/158_dunn_1794.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     0.406,
+     1
+    ],
+    "baslik": "\"A Map of Turkey in Asia\", Samuel Dunn, 1794 · Commons, kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı",
+    "onay": {
+     "renkli": "TEK1 09.12 20:59 (1 nasıl uygunsa ona göre kullan: eski renkli haritalar)"
+    }
+   }
+  },
+  {
+   "say": "Turquie, Turchia. Demek ki bu ad önce başkalarının dilinde doğdu.",
+   "caption": "Turquie, Turchia. Demek ki bu ad önce başkalarının dilinde doğdu.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Anadolu haritası, sol üstte 'Turchia d'Asia' kartuşu",
+   "bolumler": [
+    {
+     "start": 33.4,
+     "end": 36.08,
+     "n": 4
+    },
+    {
+     "start": 36.08,
+     "end": 37.7,
+     "n": 4
+    },
+    {
+     "start": 37.7,
+     "end": 38.9,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/158_pitteri_turchia.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     0.43,
+     1
+    ],
+    "baslik": "\"La Turchia d'Asia\", G. M. Pitteri, 18. yüzyıl · Commons, kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı",
+    "onay": {
+     "renkli": "TEK1 09.12 20:59 (1 nasıl uygunsa ona göre kullan: eski renkli haritalar)"
+    }
+   }
+  },
+  {
+   "say": "Peki, devlet bu adı ne zaman kendisi yazdı? Sevr Antlaşmasında Osmanlı",
+   "caption": "Peki, devlet bu adı ne zaman kendisi yazdı? Sevr Antlaşmasında Osmanlı",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Meclis balkonunda Mustafa Kemal ve milletvekilleri",
+   "bolumler": [
+    {
+     "start": 38.9,
+     "end": 40.5,
+     "n": 4
+    },
+    {
+     "start": 40.5,
+     "end": 42.4,
+     "n": 4
+    },
+    {
+     "start": 42.4,
+     "end": 43.9,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/158_meclis_balkon_1922.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.285,
+     0,
+     0.715,
+     1
+    ],
+    "baslik": "Mustafa Kemal Meclis'in balkonundan halkı selamlıyor, Ankara, 28 Mayıs 1922 · Commons, kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "temsilcileri, padişahın adıyla değil tek bir kelimenin altında yazıldı: Türkiye.",
+   "caption": "temsilcileri, padişahın adıyla değil tek bir kelimenin altında yazıldı: Türkiye.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Uzun masada imza töreni, delegeler",
+   "bolumler": [
+    {
+     "start": 43.9,
+     "end": 46.42,
+     "n": 4
+    },
+    {
+     "start": 46.42,
+     "end": 47.92,
+     "n": 4
+    },
+    {
+     "start": 47.92,
+     "end": 49.9,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/158_sevr_imza.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.296,
+     0,
+     0.704,
+     1
+    ],
+    "baslik": "Sevr Antlaşmasının imzası, 10 Ağustos 1920 · Agence Meurisse, Commons, kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Birkaç ay sonra Ankaradaki Meclisin kabul ettiği anayasanın 3. maddesi şuydu:",
+   "caption": "Birkaç ay sonra Ankara'daki Meclisin kabul ettiği anayasanın 3. maddesi şuydu:",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Meclis binası önünde toplanan kalabalık",
+   "bolumler": [
+    {
+     "start": 49.9,
+     "end": 51.6,
+     "n": 4
+    },
+    {
+     "start": 51.6,
+     "end": 53.4,
+     "n": 4
+    },
+    {
+     "start": 53.4,
+     "end": 54.8,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/158_meclis_1920.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.367,
+     0,
+     0.733,
+     1
+    ],
+    "baslik": "Birinci Türkiye Büyük Millet Meclisi binası, Ankara, 1920 · Commons, kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 09.12 20:59 (2 kullan: Meclis 1920 tekrarı)"
+    }
+   }
+  },
+  {
+   "say": "Türkiye Devleti Büyük Millet Meclisi tarafından idare olunur. Devlet adını bu kanunla aldı.",
+   "caption": "Türkiye Devleti Büyük Millet Meclisi tarafından idare olunur. Devlet adını bu kanunla aldı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kanun sayfası: ÜÇÜNCÜ MADDE — Türkiye Devleti",
+   "bolumler": [
+    {
+     "start": 54.8,
+     "end": 57.24,
+     "n": 4
+    },
+    {
+     "start": 57.24,
+     "end": 59.84,
+     "n": 4
+    },
+    {
+     "start": 59.84,
+     "end": 61.9,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/158_kanun1921_madde3.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Teşkilât-ı Esasiye Kanunu (1921), 3. madde · TBMM, Düstur baskısı",
+    "kaynak": "TBMM",
+    "lisans": "Kanun metni (5846 m.31)",
+    "yaklas": {
+     "hedef": [
+      0.45,
+      0.345
+     ],
+     "son": 0.4
+    }
+   }
+  },
+  {
+   "say": "Peki ya Cumhuriyet? Cumhuriyeti ilan eden kanunda Türkiye Cumhuriyeti ifadesi bile geçmez.",
+   "caption": "Peki ya Cumhuriyet? Cumhuriyeti ilan eden kanunda Türkiye Cumhuriyeti ifadesi bile geçmez.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Gazete kapağı: Mustafa Kemal portresi ve milletvekilleri",
+   "bolumler": [
+    {
+     "start": 61.9,
+     "end": 64.56,
+     "n": 4
+    },
+    {
+     "start": 64.56,
+     "end": 66.38,
+     "n": 4
+    },
+    {
+     "start": 66.38,
+     "end": 68.8,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/158_resimli_gazete_1923.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Resimli Gazete, 3 Kasım 1923: Cumhuriyetin ilanı · Commons, kamu malı",
+    "kaynak": "Resimli Gazete",
+    "lisans": "Kamu malı",
+    "onay": {
+     "belge3": "TEK1 09.12 22:36 (Onayladım: 3. belge istisnası, gazete kapağı)"
+    },
+    "yaklas": {
+     "hedef": [
+      0.5,
+      0.5
+     ],
+     "son": 0.45
+    }
+   }
+  },
+  {
+   "say": "Kanun şöyle der: Türkiye Devletinin şekli Hükümeti, Cumhuriyettir.",
+   "caption": "Kanun şöyle der: Türkiye Devletinin şekli Hükümeti, Cumhuriyettir.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kanun sayfası: Türkiye Devletinin şekli Hükümeti, Cumhuriyettir",
+   "bolumler": [
+    {
+     "start": 68.8,
+     "end": 70.6,
+     "n": 4
+    },
+    {
+     "start": 70.6,
+     "end": 74.3,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/158_kanun364.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "364 sayılı Kanun, 29 Ekim 1923: Cumhuriyetin ilanı · TBMM, Düstur baskısı",
+    "kaynak": "TBMM",
+    "lisans": "Kanun metni (5846 m.31)",
+    "yaklas": {
+     "hedef": [
+      0.5,
+      0.215
+     ],
+     "son": 0.4
+    }
+   }
+  },
+  {
+   "say": "Yani ad zaten vardı, değişen yönetimdi. Yine de bu adı kanuna",
+   "caption": "Yani ad zaten vardı, değişen yönetimdi. Yine de bu adı kanuna",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Manisa'da bir araya gelmiş kadın ve erkekler",
+   "bolumler": [
+    {
+     "start": 74.3,
+     "end": 76.36,
+     "n": 4
+    },
+    {
+     "start": 76.36,
+     "end": 78.48,
+     "n": 4
+    },
+    {
+     "start": 78.48,
+     "end": 79.3,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/158_manisa_1923.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.301,
+     0,
+     0.699,
+     1
+    ],
+    "baslik": "Manisa halkı, 1923 (dönemin renkli fotoğrafı) · Frédéric Gadmer, Albert Kahn arşivi, Commons, kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı",
+    "onay": {
+     "renkli": "TEK1 09.12 22:36 (Onayladım: Manisa 1923 renkli)"
+    }
+   }
+  },
+  {
+   "say": "yazan Ankaradaki Meclisin kendisiydi. Peki, asıl soru şu:",
+   "caption": "yazan Ankara'daki Meclisin kendisiydi. Peki, asıl soru şu:",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Meclis binası önünde dua eden kalabalık",
+   "bolumler": [
+    {
+     "start": 79.3,
+     "end": 82.26,
+     "n": 4
+    },
+    {
+     "start": 82.26,
+     "end": 83.8,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/102_tbmm_dua.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.347,
+     0,
+     0.653,
+     1
+    ],
+    "baslik": "Meclisin açılış günü dua, Ankara, 23 Nisan 1920 · Kâzım Karabekir Vakfı, kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 09.12 21:53 (15 teki görseli de kullan dua; #102 tekrarı)"
+    }
+   }
+  },
+  {
+   "say": "Türkiye bize başkalarının verdiği bir ad mı yoksa kanuna yazarak",
+   "caption": "Türkiye bize başkalarının verdiği bir ad mı yoksa kanuna yazarak",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "İmza için hazırlanmış salon, masa ve sandalyeler",
+   "bolumler": [
+    {
+     "start": 83.8,
+     "end": 86.5,
+     "n": 4
+    },
+    {
+     "start": 86.5,
+     "end": 87.86,
+     "n": 4
+    },
+    {
+     "start": 87.86,
+     "end": 88.6,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/158_sevr_salon.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.296,
+     0,
+     0.704,
+     1
+    ],
+    "baslik": "Sevr'de antlaşmanın imzalanacağı salon, 1920 · Agence Meurisse, Commons, kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "sahiplendiğimiz bir ad mı? Düşüncelerinizi yorumlarda paylaşın. Kaynaklar",
+   "caption": "sahiplendiğimiz bir ad mı? Düşüncelerinizi yorumlarda paylaşın. Kaynaklar",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Denizde yelkenliler, kıyıda Trabzon",
+   "bolumler": [
+    {
+     "start": 88.6,
+     "end": 90.84,
+     "n": 4
+    },
+    {
+     "start": 90.84,
+     "end": 93.2,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/158_trabzon_deniz.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.403,
+     0,
+     0.597,
+     1
+    ],
+    "baslik": "Trabzon'un denizden görünümü, eski fotoğraf · Cacouli Kardeşler, Commons, kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "caption": "video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Taş köprü ve evlerle Trabzon",
+   "bolumler": [
+    {
+     "start": 93.2,
+     "end": 95.74,
+     "n": 4
+    },
+    {
+     "start": 95.74,
+     "end": 97.7,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/158_trabzon_kartpostal.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.323,
+     0,
+     0.677,
+     1
+    ],
+    "baslik": "Trabzon, Tabakhane köprüsü, eski kartpostal · Th. Stylianidis, Commons, kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  }
+ ]
+}
