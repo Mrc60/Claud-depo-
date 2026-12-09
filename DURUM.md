@@ -1,4 +1,5 @@
 - 09.12.2026 05:40 (Hesap 2, gece kontrolü): 06.12 05:45'ten beri 149 Hesap 3 kaydı denetlendi; HATA yok, 3 UYARI + 1 SORU (YEDEK toronto işareti, #152 kapanış görseli, DURUM düzeni/#153 eksik satırlar, #153 ses hızlandırma onayı). Ayrıntı MESAJLAR.md.
+- 09.12.2026 12:57 #156 Ali Kemal linci (1922) SEÇİLDİ (TEK1 12:55). #155 Gümüş Motor BIRAKILDI (görsel yok: ~3/18). Baca/ağaç vergisi önerisi orta bulundu. Görsel tur 1 başlatıldı. Hesap: 3
 - 09.12.2026 12:10 #155 Gümüş Motor SEÇİLDİ (TEK1 12:08). #154 Karun hazinesi YEDEK (prompt hazır, TEK1 "etkili içerik lazım" dedi). Görsel tur 1 başlatıldı. Hesap: 3
 - 09.12.2026 11:30 #154 Karun hazinesi SEÇİLDİ (TEK1 11:19). Görsel tur 1: hazine eserleri ~30 (Uşak Müzesi, renkli müze fotoğrafı), İkiztepe ~10, Kroisos tablo/sikke ~8, denizatı broşu 1 (CC0). Eksik: Metropolitan binası, dava/iade dönemi. Araştırma promptu arastirma/154_prompt.txt verildi. Hesap: 3
 - 09.12.2026 11:10 #153 arabesk TRT BEKLEMEDE (TEK1: "bu kalsın başka içeriğe geçelim"). Ses, transkript, görseller hazır; bölüm JSON yazılmadı. 8-9. sahne zayıf, lisansı belirsiz 2 TRT görseli kullanılmadı. Hesap: 3
