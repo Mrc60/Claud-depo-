@@ -184,3 +184,4 @@ Sonuç: 4 raporun hiçbiri lisansı tam doğrulanmış dönem görseli bulamadı
 | 2 | Gemini | 7,5 | 172 defter + Sabri Kış + E.5/64 K.65 doğru; ceza sonucu okunamadı; 1931 BCA 10 torba (Genspark 1934 İslahiye diyor, ÇELİŞKİ) |
 | 3 | Grok | 5 | 3437 m.1/8 ve 1177 m.43 metni var; 172 defter ve 1 kuruş bulunamadı |
 | 4 | Deep Research | 3 | 120.146.765 yaprağı "iki kaynakla doğrulandı" diye verdi (diğer üçü doğrulayamadı); görsel tablosu "örnek" uydurma; senaryosunda doğrulanmamış bilgi |
+- #159 Manus: 8/10 — kanun maddelerini birebir verdi (558 m.6-7, 3437 m.1/5/6/8/95/105/106, 1177 m.38/43/117, 3291 m.17); 120.146.765'in "27 aylık toplam varak" olduğunu düzeltti; 1930 Milliyet (26 defter) ve Akşam (Kasımpaşa) gazete kayıtları verdi. Eksi: görseller Türkiye dışı (Camel, ABD depoları), senaryo kanal tarzına uymuyor.
