@@ -1,4 +1,5 @@
 - 09.12.2026 05:40 (Hesap 2, gece kontrolü): 06.12 05:45'ten beri 149 Hesap 3 kaydı denetlendi; HATA yok, 3 UYARI + 1 SORU (YEDEK toronto işareti, #152 kapanış görseli, DURUM düzeni/#153 eksik satırlar, #153 ses hızlandırma onayı). Ayrıntı MESAJLAR.md.
+- 09.12.2026 16:44 #157: TEK1 renkli görsellere onay verdi (16:33). 2017 ve 2021 internet faturaları TEK1 kararıyla kullanılacak (2021: ChatGPT düzenlemeli; Claude telif + AI hatası itirazını yaptı; Tarfe/Bedali kırpımla dışarıda). Hesap: 3
 - 09.12.2026 16:16 #157 TRT payı ses geldi, atempo 1.072 -> assets/ses/157_trt_payi.mp3; transkript başlatıldı. Hesap: 3
 - 09.12.2026 15:45 #157 TRT payı senaryo v1 yazıldı (arastirma/157_senaryo.txt, 3 kontrol + kaynak tablosu, kontrol.py metin/kaynak 0 hata). TEK1 onayı bekleniyor. Hesap: 3
 - 09.12.2026 15:12 #157 TRT payı: 5 araştırma raporu geldi (Genspark 9, ChatGPT 8,5, Base44 8,5, Gemini 7, Manus 6,5; RAPOR_PUANLARI). Senaryo için TEK1 "geç" bekleniyor. Hesap: 3
