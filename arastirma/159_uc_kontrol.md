@@ -1,5 +1,5 @@
 # #159 — 3 KONTROL (Claude ilk taslak) — Hesap 3, 10.12.2026
-senaryo_md5: e77320cf73563f977001f64ff1cd850b
+senaryo_md5: bbb3e70a37086e187cf1ff53e4ef942e
 
 ## 1. KAYNAK
 - Her cümle kanun/karar metninden yeniden açıldı (belgeler dalı 159_*.txt; YUR web). Sayılar birebir: 172 defter, 85 yaprak, Tekel yazısı 50 yaprak, beş ay hapis, 1 kuruş, 10 torba, 1934, 1938, 1986.
@@ -25,3 +25,9 @@ SONUÇ: TEMİZ
 ## Değişiklik 10.12 00:36 (TEK1 "1 v 4 ekle")
 - Eklenen 1: "Dikkat edin: Sadece satmak değil, kullanmak da yasaktı." KAYNAK: K3437 m.8 ve K1177 m.43 b ("kullanmak ... Yasaktır") yeniden açıldı, birebir. HUKUK: kişi/kurum isnadı yok, kanun metni. ANLAM: m.6 istisnası (İdarenin kâğıdıyla sarmak serbest) bir sonraki cümlede var, yanlış ima yok.
 - Eklenen 4: "1969da kanun değişti, ama yasak aynen kaldı." KAYNAK: K1177 m.117 (3437 kaldırıldı) + K1177 m.43 b (aynı yasak) yeniden açıldı; K3291 m.17 1986'da m.43'ü kaldırıyor. HUKUK: temiz. ANLAM: "tekel 1986da sona erdi" cümlesiyle çelişmez, köprü.
+
+## Değişiklik 10.12 00:44 (TEK1'in getirdiği yeni metin) — 3 kontrol yeniden
+KAYNAK: her cümle eski tablodaki okunmuş satırına bağlandı (K558, K3437 m.6/8/105, K1177 m.43/117, K3291 m.17, ADL, BOR). Düzeltilen: "dört yıl sonra yürürlüğe giren düzenleme" → "dört yıl sonra çıkan kanun" (3437'nin yürürlük tarihini okumadım; kabul 10.6.1938 okundu). Yeni sayı/isim eklenmedi.
+HUKUK: TEK1 metninde İslahiye olayının kaynak ifadesi düşmüştü; 23:40 tek kaynak onayı "kaynağı söylensin" şartlıydı, "Arşiv belgelerine dayanan bir araştırmaya göre" geri kondu. Kişi adı yok.
+ANLAM: (1) "Bir deste sigara kâğıdı… beş ay hapse" açılışı ve kapanıştaki "bir deste kâğıt için" yanlış ima: ceza 172 defter (14.620 yaprak) içindi; "bir deste" çıkarıldı. (2) "yaprakların tek tek hesaplandığı ve bunun sonucunda hapis cezası verilen" yanlış nedensellik: yaprak sayısı para cezasını belirledi (146 lira), hapis ayrı; cümle "yaprak yaprak sayıldığı bir dönem vardı" yapıldı. (3) "sigara kâğıdının kaçak sayıldığı" → "kaçak sigara kâğıdının" (idarenin kâğıdı serbestti).
+SESLENDİRME: kesme işaretleri kaldırıldı (İslahiyede, 1938de, Yargıtaya, 1969da); sayılar yazıyla (yüz yetmiş iki, elli, seksen beş); her sorudan sonra [short pause]; kapanış sabit cümleye çevrildi. Vurucu "altmış bir" metinden düşmüştü, 1986 cümlesine geri kondu.
