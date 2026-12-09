@@ -76,6 +76,22 @@ def metin_kontrol(yol):
         if et.strip().lower() not in ETIKETLER:
             hata(f"izinsiz ElevenLabs etiketi: [{et}]")
     kesme_isareti(t, "metin")
+    # TAHMİN YOK (TEK1 10.12.2026): belgesiz tahmin dili senaryoya girmez
+    for k in re.findall(r"\b(muhtemelen|galiba|sanırım|tahminen|herhalde|büyük ihtimalle|belki de|söylenir ki|denir ki|rivayete göre)\b", t, flags=re.I):
+        hata(f"tahmin dili: '{k}' -> ya kaynakla kesinleştir ya cümleyi çıkar (ya da 'X kaynağına göre' diye iddia sahibine dayandır)")
+    # VURUCU BİLGİLER (TEK1 10.12.2026: "en önemli yerleri, vurucu yerleri atlamayın")
+    no = os.path.basename(yol)[:3]
+    for not_ in glob.glob(os.path.join(os.path.dirname(os.path.abspath(yol)), no + "_*.md")):
+        nt = open(not_, encoding="utf-8").read()
+        m = re.search(r"^##+ *Vurucu.*?(?=^##? |\Z)", nt, flags=re.S | re.M | re.I)
+        if not m: continue
+        tl = _kucuk(t)
+        for l in m.group(0).splitlines():
+            a = re.search(r"anahtar:\s*([^|\n]+)", l, flags=re.I)
+            if not a or re.search(r"çıkarıldı|TEK1 onay", l, re.I): continue
+            kel = [x.strip() for x in a.group(1).split(",") if x.strip()]
+            if kel and not any(_kucuk(x) in tl for x in kel):
+                hata(f"vurucu bilgi senaryoda yok ({not_[-30:]}): {l.strip()[:120]}")
     for m in re.finditer(r"\?(?!\s*\[short pause\])", t):
         hata(f"sorudan sonra [short pause] yok: ...{t[max(0, m.start()-40):m.start()+1]}")
     duz = re.sub(r"\[[^\]]+\]", " ", t)
