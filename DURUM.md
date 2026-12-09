@@ -752,3 +752,4 @@ TEK1: "hemen senle video yapmayacağım, eksiksiz kaydet". Video YAPILMADI; plan
 - ONAY 159 araştırma notu: TEK1 23:23 "Sigara kağıdı olsun" — not yazıldı, kapı 0 hata (09.12 23:38), senaryo için TEK1 sözü bekleniyor
 - ONAY 159 görsel arama: TEK1 23:40 "Önce görsel ara (Önerilen)" (soru kartı); tek kaynaklı iki olay: "Girsin, kaynağı söylensin"
 - ONAY 159 görsel arama 3. tur: TEK1 23:57 "Bir tur daha ara" (soru kartı)
+- ONAY 159 temsili görsel: TEK1 00:04 "Temsili de girsin" (soru kartı; Fransız kâğıt defterleri/afişleri + ABD Türk tütünü fabrikası, altyazıda yeri yazılır; JSON image.onay.temsili)
