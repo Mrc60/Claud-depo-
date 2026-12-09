@@ -167,9 +167,7 @@ Kalite ve doğrulama kurallarından ödün verme; sadece boşuna harcamayı kes.
 - KAPAK ÜST VE ALT BOŞLUK (TEK1 kararı, 12.11.2026; alt boşluk 16.11.2026: %10; 28.11.2026: alt %15, üst %7 (135 px), kesin): ChatGPT kapak talimatına HER ZAMAN şunu yaz: "Kapağın üst kısmında yüksekliğin %7'si, alt kısmında %15'i kadar boş alan bırak; bu alanlara yazı, logo ya da önemli görsel öğe (yüz, başlık) koyma." Sebep: platformlar kapağın üstünü ve altını kesiyor.
 - KAPAK TALİMAT ŞABLONU (TEK1, 16.11.2026; 28.11.2026 00:22 yeniden yazıldı: ChatGPT yüzdeli boşluklara uymadı (#127 üstte siluet/ay, altta yazı taştı); şablon artık 1080x1920 PİKSEL yerleşim haritası ve SON KONTROL listesiyle, kesin): ChatGPT kapak talimatı HER ZAMAN bu şablonla yazılır; köşeli parantezli yerler bölüme göre doldurulur:
 ```
-İKİ KAPAK İSTİYORUM: 1. KAPAK = NORMAL KAPAK (9:16, YouTube, Instagram, Facebook için). 2. KAPAK = TİKTOK KAPAĞI. İkisini ayrı ayrı, bu sırayla gönder ve her birinin başına adını yaz ("1. KAPAK: NORMAL 9:16", "2. KAPAK: TİKTOK").
-
-1. KAPAK: NORMAL 9:16
+1. KAPAK: NORMAL 9:16 (YouTube, Instagram, Facebook için)
 Bu kapağı KENDİ GÖRSEL ÜRETİM ARACINLA tasarla. Python, kod ya da basit kolaj kullanma. Dikkat çekici, sinematik, profesyonel bir YouTube Shorts kapağı istiyorum.
 
 ÖLÇÜ: Dikey, 1080 x 1920 piksel (9:16).
@@ -201,9 +199,26 @@ ALT YAZI: Küçük ve kalın: "Sıradan Değil". Bu yazının ALT KENARI kapağ�
 
 DOĞALLIK: Kapak yapay zekâ ile yapılmış gibi görünmesin: gerçek eski fotoğraf ve eski matbaa baskısı gibi doğal dursun; plastik, aşırı pürüzsüz, parlak, fazla keskin ya da yapay ışıklı görüntü olmasın.
 
-2. KAPAK: TİKTOK KAPAĞI. Aynı tasarımın ikinci bir sürümünü de üret. ÖLÇÜ: 941 x 1672 piksel (yaklaşık 9:16). YERLEŞİM: 0-270 px BOŞ BÖLGE (sadece düz kâğıt dokusu; yazı, fotoğraf, yüz, logo yok); 270-1402 px arası başlık, fotoğraflar ve "Sıradan Değil" yazısı; 1402-1672 px BOŞ BÖLGE (sadece düz kâğıt dokusu). Başlık bu orta alanın dikeyde tam ortasında, yazılar ve yüzler kenarlara değmesin. Birinci kapaktaki renk, yazı tipi ve eskilik AYNI. Önce 1. KAPAK: NORMAL 9:16, sonra 2. KAPAK: TİKTOK (941 x 1672) olarak ayrı ayrı gönder.
+SON KONTROL (göndermeden önce kendin bak): (1) En üstteki 135 pikselde hiçbir şey yok mu? (2) En alttaki 290 pikselde hiçbir şey yok mu? (3) Başlık tam ortada mı? (4) Verdiğim görsel ya da görsellerin hepsi var mı? (5) Hiçbir fotoğrafın etrafında çerçeve ya da kart kenarı yok mu? (6) Başlığın iki satırı arasında boşluk var mı, iç içe girmiyor mu? Biri tutmuyorsa düzelt, sonra gönder.
 
-SON KONTROL (göndermeden önce kendin bak): (1) En üstteki 135 pikselde hiçbir şey yok mu? (2) En alttaki 290 pikselde hiçbir şey yok mu? (3) Başlık tam ortada mı? (4) Verdiğim görsel ya da görsellerin hepsi var mı? (5) Hiçbir fotoğrafın etrafında çerçeve ya da kart kenarı yok mu? (6) Başlığın iki satırı arasında boşluk var mı, iç içe girmiyor mu? (7) TikTok kapağı 941 x 1672 piksel mi, üstteki 270 ve alttaki 270 pikselde hiçbir şey yok mu, yazılar ve yüzler tam görünüyor mu? Biri tutmuyorsa düzelt, sonra gönder.
+Cevabını bana kopyalanabilir formatta ver.
+```
+- TİKTOK KAPAK ŞABLONU (TEK1, 09.12.2026 23:15, kesin: "Tamam ayrı olsun"): TikTok kapağı ana promptta İSTENMEZ (ChatGPT uyduruyordu). TEK1 1. kapağı aldıktan sonra aynı sohbette o kapağı ekler ve bu ayrı promptu yapıştırır; köşeli parantez bölüme göre doldurulur:
+```
+Ekte gönderdiğim kapağı YENİDEN TASARLAMA. Bu kapağın TİKTOK sürümünü istiyorum.
+
+Ekteki kapağın görsellerini, başlığını ("[SATIR 1] / [SATIR 2]"), renklerini, yazı tipini, dokusunu ve yerleşim sırasını AYNEN koru. Yeni görsel, yeni kişi, yeni dekor ya da yeni yazı EKLEME; hiçbir öğeyi değiştirme, çıkarma ya da yeniden çizme. Sadece aynı kapağı yeni ölçüye uyarla.
+
+ÖLÇÜ: 941 x 1672 piksel.
+
+YERLEŞİM:
+- 0-270 px: BOŞ BÖLGE. Sadece düz kâğıt dokusu. Yazı, fotoğraf, yüz ya da süs YOK.
+- 270-1402 px: kapağın bütün içeriği (görseller, başlık, "Sıradan Değil" yazısı). Öğeleri bu alana sığacak şekilde orantılı küçült; başlık bu alanın dikeyde tam ortasında olsun.
+- 1402-1672 px: BOŞ BÖLGE. Sadece düz kâğıt dokusu. Yazı, fotoğraf ya da fotoğraf kenarı YOK.
+
+Yazılar ve yüzler kenarlara değmesin, hiçbiri kesilmesin. Başlığın iki satırı yine aynı büyüklükte, kalın ve okunur kalsın.
+
+SON KONTROL (göndermeden önce kendin bak): (1) Kapak 941 x 1672 piksel mi? (2) Üstteki 270 ve alttaki 270 pikselde hiçbir şey yok mu? (3) Ekteki kapakla aynı görseller, aynı başlık, aynı renkler mi; yeni bir şey eklenmedi mi? (4) Yazılar ve yüzler tam görünüyor mu? Biri tutmuyorsa düzelt, sonra gönder.
 
 Cevabını bana kopyalanabilir formatta ver.
 ```
