@@ -743,3 +743,4 @@ TEK1: "hemen senle video yapmayacağım, eksiksiz kaydet". Video YAPILMADI; plan
 - ONAY 158 kararlar 2 + eski manzara araması: TEK1 21:53 "15 teki görseli de kullan dua / 4ve5 göreeli kullan / Birde eski Türkiye görseli yokmu havadan yada başka şekilde görünen ama çok eski" (sahne 15 = 102_tbmm_dua tekrar onay; sahne 4-5 minyatür renkli onay; havadan/eski manzara araması)
 - ONAY 158 sahne 9: TEK1 21:56 "Dursun" (soru: Sevr imza fotoğrafı, Venizelos, kalsın mı → kalıyor)
 - ONAY 158 manzara: TEK1 22:12 "Harita kullanmak yerine bu görseli kullansak daha iyi türkşye görseli / Bu arada burdayım kullanma" (haritalar yerine eski manzara; "burdayım" = Bursayı kullanma diye okundu; harita sadece "Avrupa haritaları" cümlesinde)
+- ONAY 158 alternatif araması: TEK1 22:24 "Meclis dua görseli dursun / Diyer 4 zayıf görsel için başka alternatif varmı" (sahne 8, 12, 14 için 1920-24 Ankara/Cumhuriyet araması)
