@@ -187,3 +187,4 @@
 - 09.12.2026 23:10 TEK1: TikTok kapak boşluğu 270/270 (941x1672; içerik 270-1402 px), 280 kuralının yerine.
 - 09.12.2026 23:14 TEK1: ChatGPT TikTok kapağını uyduruyor → TikTok kapağı ayrı promptla, 1. kapak görseli eklenerek 'yeniden tasarlama, uyarla' diye istenir (CLAUDE.md 12).
 - 09.12.2026 23:15 TEK1 'Tamam ayrı olsun': ana kapak şablonu sadece normal kapak; TikTok kapağı ayrı şablonla (CLAUDE.md 6).
+- [09.12.2026 23:49] Yorum cevabında her zaman emoji koyma; sadece yerinde (TEK1).

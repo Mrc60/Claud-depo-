@@ -285,6 +285,7 @@ Cevabını bana kopyalanabilir formatta ver.
   - Yanlış bilgi verene: tartışma, karttaki doğru bilgiyi yumuşakça söyle.
   - Başka yöre/topluluk anlatana ("bizde de vardı"): onaylama ya da reddetme, teşekkür et. Kaynakta olmayan yeri doğrulama.
   - Konu dışı, siyasi, hakaret: cevap yok, listede "atlandı" diye işaretle.
+- EMOJİ HER CEVAPTA YOK (TEK1, 09.12.2026 23:49, kesin: "Her zaman emoji koyma"): Emoji sadece yerinde (sıcak hikâye, vefat 🙏); kısa görüş/tercih yorumlarına emojisiz cevap. Art arda taslaklarda emoji tekrar etmesin.
 - Teşekkürü her cevaba koyma. Yorumcu nazik ise teşekkür et, değilse sadece yoruma karşılık ver. Cevaplar birbirine benzemesin.
 - INSTAGRAM KISITLAMA (TEK1, 27.11.2026, kesin): IG hesabına 'geçici işlem kısıtlaması' geldi (muhtemel sebep: Zernio ile kısa sürede toplu cevap). 11.12.2026'ya kadar Instagram'a Zernio/araçla cevap GÖNDERİLMEZ; taslak hazırlanır, TEK1 uygulamadan elle cevaplar. Sonra ve FB/YT/TT'de: bir seferde en fazla 5 cevap, aralarında 2-3 dk. Tekrar kısıtlama gelirse IG'de araçla cevap tamamen biter. IG'ye bağlı kullanılmayan araçlar (Buffer, Metricool, eski Zernio) kaldırılsın (TEK1 yapar).
 - Listeyi en yeniden eskiye ver ve bunu listenin başında belirt (Instagram ekran sırası herkese aynı değil).
