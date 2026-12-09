@@ -70,6 +70,6 @@ PDF'ler belge-indir.yml ile 'belgeler' dalına indirildi (158_*.txt).
 ### OKUNAMADI
 - Misak-ı Millî m.3 "Türkiye sulhune" (Meclis-i Mebusan zabtı, 17 Şubat 1920, s.144): TBMM yayını indirildi ama metin içinde madde bulunamadı; TTK sayfasında metin görsel. OKUNMADI, Genspark aktarımı.
 - 29 Ekim 1923 zabtı s.99 "Türkiye Cumhuriyeti için yapılan intihapta": bağlantı yok, OKUNMADI.
-- TDV "Türk"/"Türkiye" maddeleri: bu ortamdan erişilemiyor, OKUNMADI.
-- BM 2022 açıklaması, 2021/24 genelge: OKUNMADI (WebFetch ile açılabilir).
+- TDV "Türk"/"Türkiye"/"Misak-ı Millî" maddeleri: 2. turda web üzerinden ben okudum (TDT, TDY, TDM), yukarıdaki kısaltmalara bakın.
+- BM 2022 açıklaması: 2. turda BM Türkiye sayfasından ben okudum (BMT, tek kaynak). 2021/24 genelge: OKUNMADI.
 - 1924 Anayasası Sayıştay taraması: OCR boş, OKUNMADI.

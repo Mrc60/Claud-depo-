@@ -736,3 +736,4 @@ TEK1: "hemen senle video yapmayacağım, eksiksiz kaydet". Video YAPILMADI; plan
 - ONAY 158 ikinci kaynak araması: TEK1 20:38 "Başlar arama" (soru: tek kaynaklı bilgiler için ikinci kaynak aramaya başlayayım mı)
 - ONAY 158 görsel araması: TEK1 20:46 "Başlat" (soru: #158 için görsel aramasını başlatayım mı)
 - ONAY 158 kararlar: TEK1 20:59 "1 nasıl uygunsa ona göre kullan 2 kullan 3 arama yap" (1: elle boyanmış eski haritalar uygunsa renkli kullanılabilir → image.onay.renkli; 2: 1920 Meclis tekrar görseli 32/33 kullanılabilir → image.onay.tekrar; 3: ikinci tur görsel araması)
+- ONAY 158 senaryo: TEK1 21:13 "Geç" (soru: #158 için senaryoya geçeyim mi; kontrol.py arastirma 158 = 0 hata)
