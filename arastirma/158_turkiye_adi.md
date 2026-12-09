@@ -2,8 +2,8 @@
 
 ## Özet (en üstte)
 - Raporlar: 4 (Genspark 9, Base44 8,5, ChatGPT 7,5, Manus 6,5; Gemini gelmedi) → arastirma/158_raporlar/
-- Kendi açıp okuduğum kaynak: 7 (JAS, TBK, 21M, K364, LOZ, OZC, OKU); ayrıntı aşağıda "Okuma ayrıntısı"
-- Doğrulama: 13 iddia "okundu" (5'i iki okunmuş kaynakla, 8'i tek okunmuş kaynakla; tek kaynaklılar senaryoya ikinci kaynak bulunmadan girmez), 7 iddia çıkarıldı.
+- Kendi açıp okuduğum kaynak: 12 (JAS, TBK, 21M, K364, LOZ, OZC, OKU, TDT, TDY, SEV, BMT, TDM); ayrıntı aşağıda "Okuma ayrıntısı"
+- Doğrulama (2. tur, 09.12): 15 iddia "okundu" (8 iddia iki okunmuş kaynakla, 1 iddia aynı yayındaki iki belgeyle, 6 iddia tek kaynakla; tek kaynaklılar senaryoya girmez), 7 iddia çıkarıldı. Yeni ikinci kaynaklar: TDT, TDY, SEV.
 - Görsel özeti: henüz görsel araması YAPILMADI (TEK1 onayı yok). Raporların önerdiği adaylar: 1375 Katalan Atlası (PD), Hondius c1606 "Turcici Imperii" (PD), 1686 "Armenia seu Turcomania" (PD), 1794 "Turkey in Asia" haritaları (PD), Berlinghieri 1482 "turchia" (CC BY 3.0, doğrulanmadı). Kül Tigin anıtı fotoğrafları (Betta27, Vezirtonyukuk) #027'de kullanılmış = TEKRAR, elenir. Konunun insan fotoğrafı az; sahnelerin çoğu harita/belge olur, belge en fazla 2 sahne. Gereken görsel ~20 (90-100 sn / 5 sn); eksik: 1920'ler Meclis, Lozan, 1923 Ankara (tekrar riski yüksek).
 
 ## Kısaltmalar
@@ -14,6 +14,11 @@
 - LOZ = Lozan Antlaşması, Düstur 3/5 TTK tıpkıbasımı — ben okudum
 - OZC = A. T. Özcan, Türkiyat Mecmuası 22 (2012) — ben okudum
 - OKU = M. Okur, Kafkas Ü. SBE Dergisi 8 (2011) — ben okudum
+- TDT = TDV İslâm Ans. "Türk" maddesi (A. Taşağıl) — ben okudum (web)
+- TDY = TDV İslâm Ans. "Türkiye" maddesi — ben okudum (web)
+- SEV = Sevr Antlaşması İngilizce metni, Carnegie 1924, BYU WWI Document Archive — ben okudum (web)
+- BMT = BM Türkiye sayfası, 03.06.2022 haberi — ben okudum (web)
+- TDM = TDV İslâm Ans. "Misak-ı Millî" maddesi — ben okudum (web)
 
 ## Doğrulama
 | iddia | kaynak 1 | kaynak 2 | durum |
@@ -26,19 +31,20 @@
 | Lozan'da taraf adı Türkçe "Türkiye", Fransızca "la Turquie" | LOZ | — | okundu (tek okunan kaynak; Genspark LoN nüshası aktarım) |
 | Avrupa diplomasisinde 1739 Belgrat'tan beri "la Turquie"; Türkçede "Türkiya" pek bilinmiyor, 1911 Kélékian sözlüğünde yok | JAS s.121 dn.20 | — | okundu (tek kaynak) |
 | Ankara hükümetinde "Türkiye" ifadesi ilk kez 13 Eylül 1920 yasa tasarısı hazırlıklarında | JAS s.122 | — | okundu (tek kaynak; "ilk" iddiası senaryoya girmez) |
-| Sevr'de yetkili temsilciler listesinde Sultan yerine "Türkiye" (La Turquie, Turkey, Turchia) | JAS s.123 | — | okundu (tek kaynak) |
-| Mustafa Kemal Eylül 1923 sonunda "Ankara, Türkiya Cumhuriyeti'nin payitahtıdır" dedi | JAS s.125 | — | okundu (tek kaynak) |
+| Sevr'de yetkili temsilciler listesinde Sultan yerine "Türkiye" (La Turquie, Turkey, Turchia) | JAS s.123 | SEV (Osmanlı delegeleri "TURKEY:" başlığı altında, diğerleri hükümdar adıyla) | okundu (iki kaynak) |
+| Mustafa Kemal Eylül 1923 sonunda "Ankara, Türkiya Cumhuriyeti'nin payitahtıdır" dedi | JAS s.125 (dn.17: Neue Freie Presse, 23 Eylül 1923, Hans Lazar) | — | okundu (tek kaynak; Belleten 1292 aynı Jäschke çevirisi, ayrı kaynak sayılmaz) |
 | Kasım 1929 pulları "Türkiye Cumhuriyeti", Nisan 1930 pulları "T. Cümhuriyeti" | JAS s.125 | — | okundu (tek kaynak) |
-| Yurt adı "Türkiye" önce Bizans kaynaklarında Anadolu dışı bölgeler için (Simocatta, Theophanes) | OZC s.67 | — | okundu (tek kaynak) |
-| Anadolu için "Türkiye" Batı'da, Özcan'ın tespit edebildiği kadarıyla ilk Odo de Deuil'de (1150'ler) | OZC s.68 | — | okundu (tek kaynak; "ilk" denmez) |
+| Yurt adı "Türkiye" önce Bizans kaynaklarında Anadolu dışı bölgeler için (Simocatta, Theophanes) | OZC s.67 | TDT ("VI. yüzyılda Bizanslılar tarafından Orta Asya için") | okundu (iki kaynak; yazar adları yalnız OZC'de) |
+| Anadolu XII. yüzyıldan itibaren "Türkiye" diye anılmaya başladı | OZC s.68-69 | TDT | okundu (iki kaynak) |
+| Anadolu için "Türkiye" Batı kaynaklarında II. Haçlı Seferi sonrası görülür (Odo de Deuil, 1150'ler) | OZC s.68 | TDY ("II. Haçlı Seferi'nden sonra") | okundu (iki kaynak; Odo adı yalnız OZC'de, "ilk" denmez) |
 | 1190 kayıtlarında "Türkiye" Denizli (Acıgöl, yazarın tahmini) ile Larende arası | OZC s.69 | — | okundu (tek kaynak) |
-| Misak-ı Millî m.3'te "Türkiye sulhune" | Genspark aktarımı | — | çıkarıldı (kendim açamadım) |
+| Misak-ı Millî m.3'te "Türkiye sulhune" | Genspark aktarımı | TDM sadeleştirilmiş metinde "Türkiye" yok | çıkarıldı (çelişki; aslı açılamadı) |
 | 29 Ekim 1923 zabtında "Türkiye Cumhuriyeti için yapılan intihapta" | Genspark aktarımı | — | çıkarıldı (kendim açamadım) |
-| Gümrü Antlaşması "Türkiye" adının girdiği ilk uluslararası belge | TDV (aktarım) | OKU | çıkarıldı (Sevr ile çelişiyor, madde yeri tartışmalı) |
+| Gümrü Antlaşması "Türkiye" adının girdiği ilk uluslararası belge | TDY | OKU | çıkarıldı (Sevr ile çelişiyor; "ilk" iddiası) |
 | "-iye" eki Arapça -iyye / Latince -ia kökenli | raporlar | — | çıkarıldı (dilbilim kaynağı okunmadı) |
-| BM 2022'de "Türkiye" adını kaydetti (26 Mayıs / 1 Haziran) | raporlar | — | çıkarıldı (BM sayfası henüz açılmadı) |
+| BM 2022'de "Türkiye" adını kaydetti (Çavuşoğlu mektubu 1 Haziran'da alındı, alındığı an geçerli) | BMT | — | çıkarıldı (tek okunan kaynak; un.org üye sayfası açılmadı) |
 | 2021/24 genelgesi "Made in Türkiye" | raporlar | — | çıkarıldı (genelge metni okunmadı) |
-| Türk adı 542 Çin kaynağı / Orhon "Türük" | raporlar (TDV) | — | çıkarıldı (kendim açmadım) |
+| Türk adı 542 Çin kaynağı / Orhon "Türük" | TDT | — | çıkarıldı (tek okunan kaynak) |
 
 ## Okuma ayrıntısı (eski 158_kaynak_notu.md)
 PDF'ler belge-indir.yml ile 'belgeler' dalına indirildi (158_*.txt).
