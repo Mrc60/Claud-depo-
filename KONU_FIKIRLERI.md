@@ -139,7 +139,7 @@ Hiçbir fikrin bilgisi doğrulanmadı; görsel taraması yapılmadı. Sıra TEK1
 | 119 | Karma eğitim (1927): kız ve erkek aynı sınıfta | ÖNERİLDİ 01.12 |
 | 120 | 1934 olaylı derbi, kulüpler yıllarca karşılaşmadı | ÖNERİLDİ 01.12; doğrulanmadı |
 | 121 | Sarıkamış Harekâtı | bkz. 61; 22 Aralık için öncelik (Hesap 2 önerisi) (GPT listesi 01.12) |
-| 122 | Türkiye adı nereden geliyor | ÖNERİLDİ (GPT, TEK1 ❤️); risk düşük (GPT listesi 01.12) |
+| 122 | Türkiye adı nereden geliyor | SEÇİLDİ #158 (TEK1 09.12 18:04); ÖNERİLDİ (GPT, TEK1 ❤️); risk düşük (GPT listesi 01.12) |
 | 123 | Devşirme: zulüm mü fırsat mı | ÖNERİLDİ (GPT); tartışma yüksek, risk düşük-orta (GPT listesi 01.12) |
 | 124 | Harem dizilerdeki gibi miydi | ÖNERİLDİ (GPT) (GPT listesi 01.12) |
 | 125 | Fatih zehirlenerek mi öldü (1481) | ÖNERİLDİ (GPT); Fatih portresi #89'da kullanıldı (GPT listesi 01.12) |
