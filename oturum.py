@@ -126,6 +126,7 @@ def main():
     print("   4. TEK1'e her teslimde: python3 kontrol.py teslim NNN [mp4]  -> son satır AYNEN mesaja")
     print("   5. Görsel/tekrar kararı dosya adıyla verilmez; panoda göz + kontrol.py sonucu")
     okuma(ben)
+    bellek_notlari(ben)
 
 
 # ---------------- OKUMA ZORUNLULUĞU (TEK1 10.12.2026) ----------------
@@ -165,6 +166,31 @@ def okuma(ben):
     bas = subprocess.run(["git", "rev-parse", "--short", "HEAD"], capture_output=True, text=True, cwd=KOK).stdout.strip()
     open(DAMGA, "w").write(f"{ben} {kural_ozeti()} {bas} {datetime.datetime.now(ZoneInfo('Europe/Istanbul')).strftime('%d.%m.%Y_%H:%M')}\n")
     print(f"== Okuma damgası yazıldı (Hesap {ben}). Kurallar değişirse kapılar seni yeniden buraya gönderir.")
+
+
+def bellek_notlari(ben):
+    """TEK1 10.12.2026: yeni kural her hesabın kendi belleğine geçer. Bu hesabın henüz geçirmediği
+    'BELLEĞE GEÇİR' notlarını basar; geçirince notun altına '-> Hesap N belleğe geçirdi' yazılır."""
+    yol = os.path.join(KOK, "MESAJLAR.md")
+    if not os.path.exists(yol): return
+    sat = open(yol, encoding="utf-8").read().splitlines()
+    acik = []
+    for i, l in enumerate(sat):
+        if "BELLEĞE GEÇİR" not in l or not l.lstrip().startswith("- "): continue
+        if f"(Hesap {ben} →" in l: continue  # notu bu hesap yazdı
+        blok = [l]
+        for m in sat[i + 1:]:
+            if m.lstrip().startswith("- ") and not m.lstrip().startswith("- ->"): break
+            blok.append(m)
+        if not any(f"Hesap {ben} belleğe geçirdi" in b for b in blok):
+            acik.append(l.strip())
+    print("\n== BELLEĞE GEÇİRİLMEMİŞ NOTLAR (Hesap %s):" % ben)
+    if not acik:
+        print("   (yok)"); return
+    for l in acik:
+        print("   🟥", l[:900])
+    print("   → Her maddeyi kendi belleğine geçir (eski satırı yan yana göstererek sil), notun altına "
+          f"'-> Hesap {ben} belleğe geçirdi' yaz, main'e gönder.")
 
 
 if __name__ == "__main__":

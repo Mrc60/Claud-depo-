@@ -898,9 +898,17 @@ def denetim_kontrol(saat):
 def kapak_kontrol(yol):
     p = open(yol, encoding="utf-8").read()
     c = open(os.path.join(KOK, "CLAUDE.md"), encoding="utf-8").read()
-    i = c.find("KAPAK TALİMAT ŞABLONU"); a = c.find("```", i); b = c.find("```", a + 3)
+    # TikTok promptu (941x1672) ayrı şablonla denetlenir (TEK1 10.12.2026: yumuşak kenar dahil)
+    tiktok = "941 x 1672" in p or "TİKTOK sürümünü" in p
+    ad = "TİKTOK KAPAK ŞABLONU" if tiktok else "KAPAK TALİMAT ŞABLONU"
+    i = c.find(ad); a = c.find("```", i); b = c.find("```", a + 3)
     if i < 0 or a < 0 or b < 0:
-        hata("CLAUDE.md'de KAPAK TALİMAT ŞABLONU bulunamadı"); return
+        hata(f"CLAUDE.md'de {ad} bulunamadı"); return
+    if tiktok:
+        print("   (TikTok kapak promptu: TİKTOK KAPAK ŞABLONU ile denetleniyor)")
+        if "KENARLAR YUMUŞAK" not in p: hata("TikTok promptunda 'KENARLAR YUMUŞAK' paragrafı yok (TEK1 10.12.2026)")
+        for s in ("0-270 px", "1402-1672 px"):
+            if s not in p: hata(f"TikTok boşluğu eksik: {s}")
     sablon = c[a + 3:b]
     eksik = 0
     for l in sablon.splitlines():
@@ -914,7 +922,7 @@ def kapak_kontrol(yol):
         hata(f"doldurulmamış yer: {k}")
     if re.search(r"\b(\d+|iki|üç|dört|beş)\s+(gerçek\s+)?(fotoğraf|görsel)", p, re.I):
         hata("talimatta görsel sayısı yazılmış (TEK1 09.12.2026 19:29: görsel sayısı yazılmaz)")
-    if not re.search(r"#[0-9A-Fa-f]{6}", p): hata("renk kodu (#RRGGBB) yok")
+    if not tiktok and not re.search(r"#[0-9A-Fa-f]{6}", p): hata("renk kodu (#RRGGBB) yok")
     if "kopyalanabilir formatta" not in p: hata("son satır 'Cevabını bana kopyalanabilir formatta ver.' yok")
 
 

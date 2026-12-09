@@ -1,3 +1,5 @@
+- 24.12.2026 YAYIN SAATİ KARŞILAŞTIRMASI (TEK1 10.12.2026 01:43): istatistik dalından 10.12 öncesi 2 hafta (06:50/17:45) ile 10.12-24.12 (07:00/20:00) görüntüleme medyanı platform platform karşılaştırılıp TEK1e raporlanır. Hesap: 2
+- 11.12.2026 IG kısıtlaması bitiyor: araçla cevap açılır ama bir seferde en fazla 5, aralarında 2-3 dk; tekrar kısıtlama gelirse IG araçla cevap tamamen biter. Hesap: 2
 - 09.12.2026 05:40 (Hesap 2, gece kontrolü): 06.12 05:45'ten beri 149 Hesap 3 kaydı denetlendi; HATA yok, 3 UYARI + 1 SORU (YEDEK toronto işareti, #152 kapanış görseli, DURUM düzeni/#153 eksik satırlar, #153 ses hızlandırma onayı). Ayrıntı MESAJLAR.md.
 - 09.12.2026 16:44 #157: TEK1 renkli görsellere onay verdi (16:33). 2017 ve 2021 internet faturaları TEK1 kararıyla kullanılacak (2021: ChatGPT düzenlemeli; Claude telif + AI hatası itirazını yaptı; Tarfe/Bedali kırpımla dışarıda). Hesap: 3
 - 09.12.2026 16:16 #157 TRT payı ses geldi, atempo 1.072 -> assets/ses/157_trt_payi.mp3; transkript başlatıldı. Hesap: 3
