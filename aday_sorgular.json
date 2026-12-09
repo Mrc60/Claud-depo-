@@ -1,21 +1,38 @@
 {
  "bolum": "157",
- "min_w": 300,
- "tur": 2,
+ "min_w": 600,
+ "tur": 3,
  "sorgular": [
-  "fatura",
-  "elektrik",
-  "TEDAŞ",
-  "TEDAS",
-  "Enerjisa",
-  "electricity bill Turkey",
-  "Turkish invoice",
-  "TRT payı",
-  "elektrik direği",
-  "sayaç",
-  "Turkish electricity meter",
-  "TEK Türkiye Elektrik"
+  "television antennas rooftops Istanbul",
+  "TV antenna roofs Turkey",
+  "Ankara 1984",
+  "Istanbul 1980s street",
+  "Grand National Assembly of Turkey building",
+  "electricity pole Turkey village",
+  "TV aerials Turkey",
+  "old television set Turkey"
  ],
  "incele": [],
- "indir": []
+ "indir": [
+  {
+   "file": "File:Turgut ÖZAL.jpg",
+   "ad": "157_ozal.jpg"
+  },
+  {
+   "file": "File:Visit of Turgut Özal, Turkish Prime Minister, to the CEC.jpg",
+   "ad": "157_ozal_cec.jpg"
+  },
+  {
+   "file": "File:Yenimahalle power line.jpg",
+   "ad": "157_elektrik_hatti.jpg"
+  },
+  {
+   "file": "File:380 kV Bosphorous crossings.jpg",
+   "ad": "157_bogaz_hat.jpg"
+  },
+  {
+   "file": "File:TRT Ankara Radyosu, 2022.jpg",
+   "ad": "157_trt_radyo_2022.jpg"
+  }
+ ]
 }
