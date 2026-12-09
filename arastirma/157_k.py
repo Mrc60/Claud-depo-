@@ -4,6 +4,12 @@ def k(p,bs,lis,gor,cx,hz=1.0,on=None,box=(0,1,0,1),kay=C,oy=None,yk=None): retur
 R={"renkli":"TEK1 09.12 16:33 (renkli kullan sorun yok)"}
 F={"renkli":"TEK1 09.12 16:33","lisans":"TEK1 09.12 16:42-16:47 (internet faturası, telif belirsiz; Claude itiraz etti, TEK1 kullanılmasını istedi)"}
 K={
+'t3':k('157_tv_philips3.jpg',"Eski bir Philips televizyon, 1950'ler · Alf van Beem, Commons, CC0","CC0","Ahşap kasalı eski televizyon, önden",.5,on=R),
+'t6':k('157_tv_philips6.jpg',"Eski bir Philips televizyon, 1950'ler · Alf van Beem, Commons, CC0","CC0","Ahşap kasalı eski televizyon, yandan",.55,on=R),
+'ri':k('157_trt_istanbul_radyoevi.jpg',"TRT İstanbul Radyoevi, Harbiye (günümüz) · Stambouliote, Commons, kamu malı","Kamu malı","TRT İstanbul Radyoevi binası",.5,on=R),
+'t10':k('157_tv_philips10.jpg',"Eski bir Philips televizyon, 1950'ler · Alf van Beem, Commons, CC0","CC0","Ahşap kasalı eski televizyon",.55,on=R),
+'cu':k('157_trt_cukurova.jpg',"TRT Çukurova Radyosu binası, Mersin (günümüz) · Nedim Ardoğa, Commons, CC BY-SA 3.0","CC BY-SA 3.0","TRT Çukurova binası, girişte TRT logosu",.5,on=R),
+
 'eh':k('157_elektrik_hatti.jpg',"Ankara Yenimahalle'de elektrik hattı (günümüz) · LoudHmen, Commons, CC BY-SA 3.0","CC BY-SA 3.0","Elektrik direkleri ve gökyüzüne uzanan hatlar",.5,on=R),
 'ao':k('153_grigas_aile_oda.jpg',"Ankara'da bir ev, 1970 · Victor Grigas, Commons, CC BY-SA 2.0","CC BY-SA 2.0","Evde yerde oturan çocuklar",.35,on=R),
 'ag':k('153_grigas_aile.jpg',"Ankara'da bir aile, 1970 · Victor Grigas, Commons, CC BY-SA 2.0","CC BY-SA 2.0","Odada oturan aile, kadın ve erkekler",.45,on=R),

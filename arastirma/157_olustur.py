@@ -6,7 +6,7 @@ for i in range(len(EK)):
     if (EK[i].startswith("'") or EK[i].startswith("-")) and i>0: EK[i-1]=EK[i-1]+EK[i]; EK[i]=""
 CAPFIX=[("Hikaye","Hikâye"),("hikaye","hikâye"),("Televizyona olmayan","Televizyonu olmayan"),("bandrolu","bandrolü"),("10 .000","10.000"),("100 .000","100.000"),("%3 .5","yüzde 3,5"),("%2'ye","yüzde 2'ye"),("TRT 'ye","TRT'ye"),("TRT 'nin","TRT'nin"),("1984'den","1984'ten"),("Peki bu","Peki, bu"),("Peki asıl","Peki, asıl"),("mecliste","Mecliste")]
 D=103.44
-S=[(0.00,'eh'),(7.06,'ao'),(13.38,'ag'),(22.98,'gc'),(29.46,'oz'),(37.16,'rg'),(41.80,'bh'),(48.40,'mb'),(53.00,'mi'),(57.70,'oc'),(62.78,'f17'),(70.66,'tm'),(78.88,'f21'),(84.10,'tr'),(90.56,'gy'),(97.24,'tt')]
+S=[(0.00,'eh'),(7.06,'ao'),(13.38,'t3'),(18.38,'t6'),(22.98,'ri'),(29.46,'oz'),(37.16,'rg'),(41.80,'bh'),(48.40,'mb'),(53.00,'mi'),(57.70,'oc'),(62.78,'f17'),(70.66,'tm'),(78.88,'f21'),(84.10,'tr'),(90.56,'t10'),(97.24,'cu')]
 segs=[];kes=[]
 for j,(bas,f) in enumerate(S):
     bit=S[j+1][0] if j+1<len(S) else D
