@@ -12,6 +12,10 @@ Yeni kural gelince: ayrıntı dosyasına + bu karta (tek satır) + MESAJLAR.md "
 - Kısa, sade Türkçe; metinler kopyalanabilir blokta; sadece telefon/tablet adımı; şifre/anahtar isteme-gösterme; ücretli işte maliyet + ücretsiz alternatif.
 - Tahmin yok, uydurma yok; emin değilsen "emin değilim". Hatanı TEK1 bulmadan söyle (hata, sebep, önlem) ve kalıcı yere yaz. TEK1'in bir videoda söylediği düzeltme o an KURAL olur.
 - Soru sorulunca sadece soruyu cevapla, ek işi kendiliğinden başlatma. Proaktif öneri serbest, uygulamak onaya bağlı.
+- "Veri al / getir" denince SADECE okunur ve getirilir; yorum, gönderim, beğeni yok. "Tutar mı / kaç izlenir" sorusunda kanıtsız tahmin yok, veri yoksa "verim yok".
+- Ağır yanlış ya da önemli kurala aykırı talimatta açıkça itiraz et, gerekçe söyle; karar TEK1'in. Her işten önce o işin geçmiş derslerine bak (SÜREKLİ GELİŞ).
+- TEK1'e gönderilen her görsel/pano/kapak adayında büyük NUMARA, dosya adı numarayla başlar. Video tam kalite gönderilir.
+- Bekleme: iş akışı beklerken sorgu/sleep yok; send_later (görsel 5 dk, video 10 dk), sonra tek kontrol. Görev devri istenince DEVIR.md baştan yazılır.
 - Her iş bitince main'e gönder (push öncesi `git log origin/main..HEAD`, sonra `git ls-remote`); kayıt mesajına "Hesap: N". Aynı anda iki hesap çalışmaz.
 - Hesaplar: Hesap 2 ve Hesap 3 sohbet; Hesap 1 bazen kullanılıyor, aynı kurallar. Gece kontrolü: Hesap 2 çarşamba/cuma 03:30, Hesap 3 cumartesi/pazar 04:12, Hesap 1 05:00 (günü TEK1). Diğer hesapları denetler, sadece MESAJLAR.md + DURUM.md gönderir.
 - Depo herkese açık: kişisel ve cari bilgisi yazılmaz (cari = özel huzur-cari deposu, kendi CLAUDE.md'si).
@@ -19,6 +23,8 @@ Yeni kural gelince: ayrıntı dosyasına + bu karta (tek satır) + MESAJLAR.md "
 
 ## 2. Konu (CLAUDE.md 3)
 - Konuyu TEK1 seçer: önce fikir listesi, seçim bekle; `python3 kontrol.py fikir` ile tekrar + FB riski; ilk ölçüt "yorumda iki taraf çıkar mı".
+- Araştırma raporunun EN ÜSTÜNDE özet (aday/kullanılabilir/elenen görsel, eksik sahne, iddia ve kaynak sayısı); tek aramada kaynak çıkmadı diye konu elenmez; tekrar için DIZIN.md + grep. TEK1 "kaydet" derse fikirler KONU_FIKIRLERI.md.
+- Araştırma promptu: okuma satırları (kendin aç-oku, okudum/aktarım, uydurma yok) + EK İSTEKLER + tartışma noktaları + GÖNDERMEDEN ÖNCE KENDİ KONTROLÜN + sonda "en başta ve sonda kendi uygulama adın ve modelin" + "kopyalanabilir formatta". Raporlar puanlanır (RAPOR_PUANLARI.md).
 - Görsel bulunabilir mi önce bak; görsel yoksa video olmaz. 15-yaşlı herkese, çocukça değil. Türban/başörtüsü ve "hafta tatili" yok.
 
 ## 3. Doğrulama (CLAUDE.md 4)
@@ -29,6 +35,7 @@ Yeni kural gelince: ayrıntı dosyasına + bu karta (tek satır) + MESAJLAR.md "
 ## 4. Senaryo (CLAUDE.md 5)
 - En güçlü giriş: en şaşırtıcı doğrulanmış bilgi, bilineni boz, videoya özel somut soru ("Peki neden?" YASAK); tarihle açma; açılış yazısı ≤~20 harf.
 - Akış: bilinen → "Peki ya size … söylesem?" → soru-cevap bölümleri → "Demek ki" → denge cümlesi → "Peki, asıl soru şu:" + görüşe açık soru.
+- Mağdurlu hikâyede giriş mağdurla açılır, kapanış sorusu mağdurun yaşadığını sorar; ağır konuda hafif soru yok; kapanış sorusu akıştan çıkar, taraf tutmaz; öfke kurgusunda söz/hak bozulması belgeyle.
 - Tahmin dili yok; vurucu bilgiler atlanmaz (çıkarmak TEK1 onayıyla). Bağlaçlarla akan tam cümle, terim cümle içinde açıklanır, sonuç açık.
 - Cümle–kaynak tablosu (her cümleye 2 kaynak) TEK1'e göndermeden ÖNCE; tek kaynaklı cümle sese girmez. 3 KONTROL (kaynak, hukuk, anlam) → arastirma/NNN_uc_kontrol.md.
 - Ses metni: ekler kesmesiz bitişik, okunduğu gibi; etiketler tek kelime ([serious] [thoughtful] [calm] [sad] [laughs] [short pause] [long pause]); sorudan sonra [short pause]; "öldü" değil "hayatını kaybetti"; şehide "ölü" denmez.
@@ -37,6 +44,8 @@ Yeni kural gelince: ayrıntı dosyasına + bu karta (tek satır) + MESAJLAR.md "
 
 ## 5. Görsel ve video (CLAUDE.md 6, 9, 12)
 - Eski siyah-beyaz gerçek fotoğraf; renkli için TEK1'e sor; yapay zekâ çizimi yok; temsili/ilgisiz görsel yok; söz kiminse görsel onun.
+- İSTİSNA: günümüz fotoğrafı (bugünkü meclis, cezaevi, istasyon, heykel vb.) siyah-beyaza ÇEVRİLMEZ, renkli kalır, altyazıda "(günümüz)".
+- Bir videoda en fazla 2 belge sahnesi, art arda değil, 15 sn üstü belge yok; gazetede pus yok. Marka yazısı (dikey + yatay) render.py varsayılanı. "Takip et" animasyonu 2 kez.
 - Lisans: kamu malı/CC; NC/ND, SALT, blog/forum yok (künyede Artist/Credit oku). Önce YEDEK.md.
 - Tekrar: Commons adı/LCCN grep + `kontrol.py gorsel` + panoda GÖZ; dosya adıyla karar yok.
 - Her görsel ~5 sn (4,5 altı HATA, 8 üstü HATA); kenarlık/bant/letterbox yok, 9:16 doldur; kamera hep yavaş, hiz 0 YASAK; belge geniş açıdan yaklas.
@@ -46,6 +55,7 @@ Yeni kural gelince: ayrıntı dosyasına + bu karta (tek satır) + MESAJLAR.md "
 - Video onaylanınca tek seferde tam set; X yok. Sabit yorum TEK blok = kapanış sorusu (👇 olabilir), kaynak/link yok.
 - FB/IG açıklaması ≤350 BAYT, 5'er etiket; sabit yorum dışında emoji yok, · yok, link/"beğen/paylaş"/AI satırı yok; her platformda kendi kısa kaynak listesi + CC atfı.
 - YouTube başlığı "<merak cümlesi> #SıradanDeğil <N>", etiket ~450-490 karakter.
+- Facebook için en fazla 3 konu adı ayrı blokta (=== FB_KONU ===), FB listesinden birebir ad. FB Yıldız satırı yok.
 - Teslimde `python3 kontrol.py teslim NNN [mp4]`, son satır mesaja AYNEN.
 
 ## 7. Kapak (CLAUDE.md 6)
@@ -58,3 +68,10 @@ Yeni kural gelince: ayrıntı dosyasına + bu karta (tek satır) + MESAJLAR.md "
 - Önce yorumu anla; sadece yorumcunun dediğine cevap; videoyu tekrar etme; geçiştirme yok; cevapta soru yok; taraf tutma; kanalı hatalı gösterme.
 - Bilgi kartı dışındaki her bilgi 2 kaynakla doğrulanır, hafızadan yazılmaz. Siyasi/hakaret/kavga atlanır; sadece ana yorumlar.
 - Göndermeden önce git pull + defter.json; onaydan sonra tek tek; her dönüşte isReply; beğeni/takip yok.
+- Emoji her cevapta yok, sadece yerinde; "Yorumunuz için teşekkür ederiz" kalıbı her cevaba yazılmaz. Çift cevap önleme: defter.json + "@kullanıcı" kanal cevabı + zaman sınırı.
+
+## 9. Diğer düzenli işler (CLAUDE.md 8b, 8c, 9)
+- "Dünün yorumları": iki videodan 3 güzel yorum, önce göster, onaydan sonra eski kâğıt hikâye görseli.
+- Pazar hikâyesi "Haftanın sıkı takipçileri" (5 saygılı kullanıcı adı, profile girilmez) + konu isteği sorusu; hazırlık cumartesi akşamı. Konu istekleri ISTEKLER.md.
+- Pazartesi 10:37 haftalık araç kontrolü; iş akışı uyarılarında "deprecated" görülürse o gün TEK1'e söyle.
+- 24.12.2026 yeni yayın saati karşılaştırması (DURUM.md).
