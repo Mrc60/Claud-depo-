@@ -1,14 +1,38 @@
 {
  "ses": "tr-TR-Chirp3-HD-Sadachbia",
- "hiz": 1.0,
+ "hiz": 1.2,
  "parcalar": [
-  ["giris", "Üç soru. Bakalım kaçını bileceksin?"],
-  ["s1", "Birinci soru. Atasözünü tamamla: Ağaç ne zaman eğilir? Yaşken mi, kuruyken mi, büyükken mi?"],
-  ["c1", "Doğru cevap: yaşken! Ağaç yaşken eğilir. İnsan da küçükken eğitilir."],
-  ["s2", "İkinci soru. Bal arısının kaç kanadı var? İki mi, dört mü, altı mı?"],
-  ["c2", "Doğru cevap: dört! Ön ve arka kanatlar uçarken minik çengellerle kenetlenir. Bu yüzden iki kanat gibi görünür."],
-  ["s3", "Üçüncü soru, herkesin yanlış bildiği bilgi. Japon balığının hafızası ne kadar sürer? Üç saniye mi, birkaç dakika mı, aylarca mı?"],
-  ["c3", "Doğru cevap: aylarca! Üç saniye efsanesi doğru değil. Deneylerde Japon balıkları öğrendiklerini aylarca hatırladı."],
-  ["kapanis", "Kaç doğru yaptın? Puanını yorumlara yaz!"]
+  [
+   "giris",
+   "Üç soru. Bakalım kaçını bileceksin?"
+  ],
+  [
+   "s1",
+   "Birinci soru. Atasözünü tamamla: Ağaç ne zaman eğilir? Yaşken, kuruyken, büyükken."
+  ],
+  [
+   "c1",
+   "Doğru cevap: yaşken! Ağaç yaşken eğilir. İnsan da küçükken eğitilir."
+  ],
+  [
+   "s2",
+   "İkinci soru. Bal arısının kaç kanadı var? İki, dört, altı."
+  ],
+  [
+   "c2",
+   "Doğru cevap: dört! Ön ve arka kanatlar uçarken minik çengellerle kenetlenir. Bu yüzden iki kanat gibi görünür."
+  ],
+  [
+   "s3",
+   "Üçüncü soru, herkesin yanlış bildiği bilgi. Japon balığının hafızası ne kadar sürer? Üç saniye, birkaç dakika, aylarca."
+  ],
+  [
+   "c3",
+   "Doğru cevap: aylarca! Üç saniye efsanesi doğru değil. Deneylerde Japon balıkları öğrendiklerini aylarca hatırladı."
+  ],
+  [
+   "kapanis",
+   "Kaç doğru yaptın? Puanını yorumlara yaz!"
+  ]
  ]
 }
