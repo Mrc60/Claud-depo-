@@ -17,6 +17,7 @@ Yükleme seti dosya biçimi: her alan "=== AD ===" satırıyla başlar. Adlar:
 HATA = teslim etme, düzelt. UYARI = TEK1'e bir cümleyle bildir.
 Süre 75 sn'yi geçerse sadece UYARI (TEK1 bazen bilerek uzun istiyor).
 """
+import datetime
 import glob
 import hashlib
 import json
@@ -240,6 +241,9 @@ def _kok(w):
     return w[:5] if len(w) > 5 else w
 
 
+FB_RISK = ["istiklal mahkeme", "takrir", "idam", "ceset", "şeriat", "hilafet", "halife", "tarikat", "din-devlet", "laiklik", "isyan", "suikast"]
+
+
 def fikir_kontrol(yol):
     fikirler = [x.strip(" -*\t\n0123456789.)") for x in open(yol, encoding="utf-8") if x.strip()]
     kaynaklar = {}
@@ -271,6 +275,11 @@ def fikir_kontrol(yol):
             elif len(ortak) >= max(3, len(kokler)):
                 bulgu.append((len(ortak), ad, sorted(ortak)))
         bulgu.sort(reverse=True)
+        # FB para kazanma incelemesi (DURUM 01.12.2026): 14.01.2027'ye kadar riskli konu (06.12 Hesap 2 hatası: Takrir-i Sükûn önerisi)
+        if datetime.date.today() <= datetime.date(2027, 1, 14):
+            riskli = [k for k in FB_RISK if k in _kucuk(fk)]
+            if riskli:
+                uyari(f"'{fk}': FB İNCELEME RİSKİ ({', '.join(riskli)}) -> 14.01.2027'ye kadar yayınlanmaz; TEK1 açıkça onaylamadıkça önerme (DURUM 'FB PARA KAZANMA')")
         if any(b[1].startswith("#") and b[0] >= 5 for b in bulgu):
             hata(f"'{fk}': yapılmış bölüm olabilir -> " + "; ".join(f"{a} ({', '.join(o)})" for _, a, o in bulgu[:3]))
         elif bulgu:
