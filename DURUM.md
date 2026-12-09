@@ -733,3 +733,4 @@ TEK1: "hemen senle video yapmayacağım, eksiksiz kaydet". Video YAPILMADI; plan
 - 09.12.2026 19:18 (Hesap 3) #157 kapak başlığı TEK1 onaylı: FATURADA / TRT PAYI; kapak renk: tüp ekran fosfor yeşili #8CC49F / fatura laciverti #1F3A5F; ton soğuk mavi-gri. Görseller 1 TV, 2 TRT Çukurova, 3 fatura 2017, 5 fatura 2021 (4 elektrik yedek). ChatGPT promptu verildi. Ders: kapak görsellerinde numara sadece dosya adında (görsele yazılırsa kapakta çıkabilir).
 - 09.12.2026 20:2x (Hesap 3) #158 Türkiye adı: 4 rapor geldi (Genspark 9, Base44 8,5, ChatGPT 7,5, Manus 6,5; Gemini yok), RAPOR_PUANLARI.md'ye yazıldı. Senaryo için TEK1 'senaryoya geç' bekleniyor.
 - ONAY 158 araştırma notu + kontrol.py arastirma: TEK1 20:36 "#158 için: önce arastirma/158_<konu>.md notunu Doğrulama tablosuyla yaz, kontrol.py arastirma 158 0 hata verince sonucu bana yaz"
+- ONAY 158 ikinci kaynak araması: TEK1 20:38 "Başlar arama" (soru: tek kaynaklı bilgiler için ikinci kaynak aramaya başlayayım mı)
