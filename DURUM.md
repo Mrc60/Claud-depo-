@@ -763,3 +763,4 @@ TEK1: "hemen senle video yapmayacağım, eksiksiz kaydet". Video YAPILMADI; plan
 - ONAY 159 senaryo ekleme: TEK1 00:35 "1 v 4 ekle" (kullanmak yasağı vurgusu + 1969 kanunu yasağı sürdürdü)
 - ONAY 159 senaryo yeni metin: TEK1 00:44 kendi metnini getirdi (3 kontrol + seslendirme denetimi yapıldı)
 - ONAY 159 senaryo kısa sürüm: TEK1 01:04 "Tamam bana şimdi yeniden yaz senaryoyu"
+- ONAY 159 ses + video: TEK1 01:16 "sana sesi vereceğim başlarsın videoya saat 02 de başlarsın, bana birşey verme zaten görselleri seçtik" + 01:18 "sen videoyu üret". Ses 01:17 (106,7 sn) atempo 1.04 -> assets/ses/159_sigara_kagidi.mp3 (102,6 sn; #158'deki TEK1 %4 tercihi). 02:01 başladı. Not: secim16'daki 15 numara (LOC "Court de Coute" = büyük olasılıkla Sayıştay, Yargıtay değil) kullanılmıyor.

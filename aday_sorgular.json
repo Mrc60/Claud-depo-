@@ -1,1 +1,69 @@
-{"bolum": "159", "min_w": 600, "tur": 3, "sorgular": ["Turkey in Photographs tobacco", "Turkey in Photographs coffeehouse", "Turkey in Photographs village", "Basın Yayın tütün", "Izmir tobacco 1930", "tobacco harvest Turkey", "tobacco packing Izmir", "Turkish tobacco warehouse women", "Turkish villagers 1930s", "Anatolian peasants 1920s", "Turkish soldiers smoking", "Ottoman soldiers smoking", "matpc Turkey", "Ankara 1930s street", "Istanbul coffeehouse 1930s", "Bundesarchiv Türkei 1930", "Nationaal Archief Turkije", "Anefo Turkije"], "incele": [], "indir": []}
+{
+ "bolum": "159",
+ "min_w": 300,
+ "tur": 4,
+ "sorgular": [],
+ "incele": [],
+ "indir": [
+  {
+   "file": "File:1927 03 17 Serveti Funun Cibali Tutun Fabrikasi Kadinlar.jpg",
+   "ad": "159_cibali_isciler"
+  },
+  {
+   "file": "File:Pakje sigarettenpapier “Zig Zag”, 100 vel, van “Braunstein Frères”, objectnr 88175.JPG",
+   "ad": "159_braunstein_defter"
+  },
+  {
+   "file": "File:Pavilion of Turkish Tobacco, Paris Exposition, 1889 LCCN91722260.jpg",
+   "ad": "159_paris1889_tutun"
+  },
+  {
+   "file": "File:1931 07 16 Son Posta.jpg",
+   "ad": "159_sonposta_inhisar"
+  },
+  {
+   "file": "File:Samsun Tekel sigara fabrikaları.jpg",
+   "ad": "159_samsun_fabrikalar"
+  },
+  {
+   "file": "File:Samsun Tütün Fabrikası içi.jpg",
+   "ad": "159_samsun_fabrika_ici"
+  },
+  {
+   "file": "File:Pakje sigarettenpapier “Zig Zag”, 120 vel, van “Braunstein Frères”, objectnr 88196.JPG",
+   "ad": "159_braunstein_kirmizi"
+  },
+  {
+   "file": "File:Gendarme turc \"en nouvelle tenue\" - A36395S.jpg",
+   "ad": "159_jandarma_a"
+  },
+  {
+   "file": "File:Gendarme turc \"en nouvelle tenue\" - A36394S.jpg",
+   "ad": "159_jandarma_b"
+  },
+  {
+   "file": "File:Zig-Zag papier a cigarettes (Cigarette rolling papers) (front).JPG",
+   "ad": "159_zigzag_sari"
+  },
+  {
+   "file": "File:Smokers in a Turkish coffee house listen eagerly to news bro Wellcome V0019283.jpg",
+   "ad": "159_kahvehane_a"
+  },
+  {
+   "file": "File:A Turkish coffee house on the Bosphorus. Edmund Spencer (capt.). Travels in the western Causasus.1838. cover.jpg",
+   "ad": "159_kahvehane_b"
+  },
+  {
+   "file": "File:Inhisarların Malatyadati yeni sigara fabrikası.jpg",
+   "ad": "159_malatya_fabrika"
+  },
+  {
+   "file": "File:Bloc Zig-Zag automatique vloeitjes cigarettenpapier (Cigarette rolling papers) pic1.JPG",
+   "ad": "159_bloc_zigzag"
+  },
+  {
+   "file": "File:Industries of War - Smoking Material - Bales of Turkish tobacco - NARA - 45489649.jpg",
+   "ad": "159_tutun_balya"
+  }
+ ]
+}
