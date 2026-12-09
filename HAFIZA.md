@@ -189,3 +189,4 @@
 - 09.12.2026 23:15 TEK1 'Tamam ayrı olsun': ana kapak şablonu sadece normal kapak; TikTok kapağı ayrı şablonla (CLAUDE.md 6).
 - [09.12.2026 23:49] Yorum cevabında her zaman emoji koyma; sadece yerinde (TEK1).
 - [09.12.2026 23:52] Yorum cevabını kalıp "Yorumunuz için teşekkür ederiz" ile bitirme; teşekkür mantığa göre (TEK1).
+- [10.12.2026 00:10] Görsel seçiminde araştırmada okunan kanun/karar sayfaları da aday; belge sahnesi önce bunlardan (TEK1).
