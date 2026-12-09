@@ -759,3 +759,4 @@ TEK1: "hemen senle video yapmayacağım, eksiksiz kaydet". Video YAPILMADI; plan
 - ONAY 159 kontrol.py istisnası: TEK1 00:32 "kontrol.py ye istisna ekle (Önerilen)" — tek kaynak satırı DURUM.md onay saatiyle eşleşirse UYARI
 - ONAY 159 senaryo ekleme: TEK1 00:35 "1 v 4 ekle" (kullanmak yasağı vurgusu + 1969 kanunu yasağı sürdürdü)
 - ONAY 159 senaryo yeni metin: TEK1 00:44 kendi metnini getirdi (3 kontrol + seslendirme denetimi yapıldı)
+- ONAY 159 senaryo kısa sürüm: TEK1 01:04 "Tamam bana şimdi yeniden yaz senaryoyu"

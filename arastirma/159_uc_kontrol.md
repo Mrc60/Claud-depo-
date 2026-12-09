@@ -1,5 +1,5 @@
 # #159 — 3 KONTROL (Claude ilk taslak) — Hesap 3, 10.12.2026
-senaryo_md5: bbb3e70a37086e187cf1ff53e4ef942e
+senaryo_md5: 9fc9702789bc298f4590ef1e665137d4
 
 ## 1. KAYNAK
 - Her cümle kanun/karar metninden yeniden açıldı (belgeler dalı 159_*.txt; YUR web). Sayılar birebir: 172 defter, 85 yaprak, Tekel yazısı 50 yaprak, beş ay hapis, 1 kuruş, 10 torba, 1934, 1938, 1986.
@@ -31,3 +31,8 @@ KAYNAK: her cümle eski tablodaki okunmuş satırına bağlandı (K558, K3437 m.
 HUKUK: TEK1 metninde İslahiye olayının kaynak ifadesi düşmüştü; 23:40 tek kaynak onayı "kaynağı söylensin" şartlıydı, "Arşiv belgelerine dayanan bir araştırmaya göre" geri kondu. Kişi adı yok.
 ANLAM: (1) "Bir deste sigara kâğıdı… beş ay hapse" açılışı ve kapanıştaki "bir deste kâğıt için" yanlış ima: ceza 172 defter (14.620 yaprak) içindi; "bir deste" çıkarıldı. (2) "yaprakların tek tek hesaplandığı ve bunun sonucunda hapis cezası verilen" yanlış nedensellik: yaprak sayısı para cezasını belirledi (146 lira), hapis ayrı; cümle "yaprak yaprak sayıldığı bir dönem vardı" yapıldı. (3) "sigara kâğıdının kaçak sayıldığı" → "kaçak sigara kâğıdının" (idarenin kâğıdı serbestti).
 SESLENDİRME: kesme işaretleri kaldırıldı (İslahiyede, 1938de, Yargıtaya, 1969da); sayılar yazıyla (yüz yetmiş iki, elli, seksen beş); her sorudan sonra [short pause]; kapanış sabit cümleye çevrildi. Vurucu "altmış bir" metinden düşmüştü, 1986 cümlesine geri kondu.
+
+## Değişiklik 10.12 01:05 (kısa sürüm, TEK1 01:04 "yeniden yaz") — 3 kontrol yeniden
+KAYNAK: ADL yeniden açıldı (s.381-382): 172 defter, defter başı 85 yaprak, 14620 yaprak, yaprak başı 1 kuruş, 5 ay hapis. ÖZÜ: 50 yaprak yalnızca sif değer hesabında; para cezasında gerçek sayı. Önceki "Tekel elli yaprak hesaplıyordu" bağlamsız olduğu için çıkarıldı. Diğer cümleler önceki okunmuş satırlarla aynı.
+HUKUK: sanık adı (kararda geçiyor) yazılmadı; İslahiye kaynak ifadesi duruyor.
+ANLAM: "Kanunun adında şu ifade vardı" (tam ad daha uzun, yanlış ima yok); "Tekel 1986da sona erdi" yerine "Sigara kâğıdı tekeli" (kurum Tekel 1986'dan sonra da vardı). Kapanış sorusu tek soru.
