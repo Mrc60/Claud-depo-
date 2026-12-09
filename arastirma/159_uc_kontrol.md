@@ -1,5 +1,5 @@
 # #159 — 3 KONTROL (Claude ilk taslak) — Hesap 3, 10.12.2026
-senaryo_md5: 3c05a4b7b04404a5040666b379d8135d
+senaryo_md5: e77320cf73563f977001f64ff1cd850b
 
 ## 1. KAYNAK
 - Her cümle kanun/karar metninden yeniden açıldı (belgeler dalı 159_*.txt; YUR web). Sayılar birebir: 172 defter, 85 yaprak, Tekel yazısı 50 yaprak, beş ay hapis, 1 kuruş, 10 torba, 1934, 1938, 1986.
@@ -21,3 +21,7 @@ SONUÇ: TEMİZ
 - Kapanış sorusu videoda cevaplanmıyor; mağdurun cezasını soruyor (MAĞDURLU KAPANIŞ). "Peki neden?" yok; son 3 açılıştan farklı.
 - Süre: 192 kelime (#158: 188 kelime = 98 sn gerçek).
 SONUÇ: TEMİZ
+
+## Değişiklik 10.12 00:36 (TEK1 "1 v 4 ekle")
+- Eklenen 1: "Dikkat edin: Sadece satmak değil, kullanmak da yasaktı." KAYNAK: K3437 m.8 ve K1177 m.43 b ("kullanmak ... Yasaktır") yeniden açıldı, birebir. HUKUK: kişi/kurum isnadı yok, kanun metni. ANLAM: m.6 istisnası (İdarenin kâğıdıyla sarmak serbest) bir sonraki cümlede var, yanlış ima yok.
+- Eklenen 4: "1969da kanun değişti, ama yasak aynen kaldı." KAYNAK: K1177 m.117 (3437 kaldırıldı) + K1177 m.43 b (aynı yasak) yeniden açıldı; K3291 m.17 1986'da m.43'ü kaldırıyor. HUKUK: temiz. ANLAM: "tekel 1986da sona erdi" cümlesiyle çelişmez, köprü.

@@ -757,3 +757,4 @@ TEK1: "hemen senle video yapmayacağım, eksiksiz kaydet". Video YAPILMADI; plan
 - ONAY 159: TEK1 00:23 "4 ü çıkar uygun bir görsel koy" -> 4 = Son Posta 16.07.1931 İnhisar ilanı (gazete)
 - ONAY 159 senaryo: TEK1 00:24 "Geç ama tahmini yazma kaliteli yaz anlayarak"
 - ONAY 159 kontrol.py istisnası: TEK1 00:32 "kontrol.py ye istisna ekle (Önerilen)" — tek kaynak satırı DURUM.md onay saatiyle eşleşirse UYARI
+- ONAY 159 senaryo ekleme: TEK1 00:35 "1 v 4 ekle" (kullanmak yasağı vurgusu + 1969 kanunu yasağı sürdürdü)
