@@ -1,17 +1,21 @@
 {
- "bolum": "153",
- "min_w": 300,
- "tur": 7,
- "sorgular": [],
+ "bolum": "154",
+ "min_w": 500,
+ "tur": 1,
+ "sorgular": [
+  "Lydian Hoard",
+  "Karun Hazinesi",
+  "Uşak Archaeology Museum",
+  "Usak museum Lydian",
+  "hippocamp brooch Lydian",
+  "İkiztepe tumulus",
+  "Sardis excavation 1910",
+  "Croesus",
+  "Kroisos",
+  "Lydian treasure",
+  "Lydia gold",
+  "Metropolitan Museum of Art 1960s"
+ ],
  "incele": [],
- "indir": [
-  {
-   "file": "File:Ferdi Tayfur.jpg",
-   "ad": "153_ferdi_tayfur_2019.jpg"
-  },
-  {
-   "file": "File:TRT Tepebaşı.JPG",
-   "ad": "153_trt_tepebasi.jpg"
-  }
- ]
+ "indir": []
 }
