@@ -1,19 +1,12 @@
 {
  "bolum": "160",
- "min_w": 600,
- "tur": 4,
- "sorgular": [
-  "Turkish refugee children 1912",
-  "Balkan war refugees children Constantinople",
-  "Anatolia peasant family 1920s photograph",
-  "Turkey village women children 1930s",
-  "Istanbul poor children 1920s",
-  "Ottoman household servants photograph",
-  "Konya children 1920s",
-  "Turkish girl 1920s photograph"
- ],
+ "min_w": 300,
+ "tur": 5,
+ "sorgular": [],
  "incele": [],
  "indir": [
-  {"file": "File:Mehmet emin y.jpg", "ad": "160_yurdakul.jpg"}
+  {"file": "File:A Turkish mother who managed to save her children from the Bulgarian bayonets (1912).JPG", "ad": "160_anne1912.jpg"},
+  {"file": "File:Mehmet emin y.jpg", "ad": "160_yurdakul.jpg"},
+  {"file": "File:Constantinople(1878)-girl.png", "ad": "160_kiz_1878.png"}
  ]
 }
