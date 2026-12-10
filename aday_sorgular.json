@@ -1,17 +1,12 @@
 {
  "bolum": "160",
- "min_w": 500,
- "tur": 6,
- "sorgular": [
-  "Ottoman bride photograph",
-  "Turkish bride 1900s",
-  "Ottoman wedding photograph",
-  "Turkish father and daughter old photograph",
-  "Ottoman girl portrait photograph",
-  "Turkish young woman 1920s portrait",
-  "Anatolian girl portrait",
-  "Sébah Joaillier girl"
- ],
+ "min_w": 300,
+ "tur": 7,
+ "sorgular": [],
  "incele": [],
- "indir": []
+ "indir": [
+  {"file": "File:Turkish bride.jpg", "ad": "160_gelin.jpg"},
+  {"file": "File:Studio portrait of models wearing clothing from İstanbul, Ottoman Empire LCCN2004666974.jpg", "ad": "160_istanbul_gelin.jpg"},
+  {"file": "File:Serveti_funun-1893-07-27-1_Darulaceze.jpg", "ad": "160_darulaceze_1893.jpg"}
+ ]
 }

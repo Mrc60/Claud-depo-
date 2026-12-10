@@ -778,3 +778,4 @@ TEK1: "hemen senle video yapmayacağım, eksiksiz kaydet". Video YAPILMADI; plan
 - ONAY 160 ses işleme: TEK1 17:38 "Sana sesi vereceğim verdiğim sesi yüzde 2 hızlandır" (sadece %2 hız; başka değişiklik yok). Senaryo son hâli TEK1 17:29 "baştan ver" sonrası, 230 kelime; TEK1 sesi bu metinle alıyor (şiir dizesi metinde). Hesap: 3
 - ONAY 160 1912 göçmen anne görseli (altyazı kırpılarak): TEK1 18:03 "Kırp" ("Bulgar süngüleri" yazısı kadraj dışı). Hesap: 3
 - ONAY 160 görsel tur 6 + giriş sırası: TEK1 18:07 "Yap ama girişe 14 ve 4 ü koy" (giriş: 14 = 091_cocuklar köy çocukları, 4 = 079_kadincocuk1935). Hesap: 3
+- ONAY 160 renkli/görsel kararı: TEK1 18:14 "8 girmesin 2 kim bilmiyorum 3 girsin" (068_hamam Liotard çıktı; Yurdakul portresi kullanılmaz; 126_iki_kadin_litografi renkli kalır, image.onay.renkli). Hesap: 3
