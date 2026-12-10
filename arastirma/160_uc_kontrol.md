@@ -1,0 +1,28 @@
+# #160 — 3 KONTROL (Claude ilk taslak) — Hesap 3, 10.12.2026
+senaryo_md5: 9ea3e72451b138feaa6964c05036d3a9
+
+## 1. KAYNAK
+- Her cümle kaynağından yeniden açıldı (belgeler dalı 160_*.txt; ŞEK tez PDF s.51-52; AYD PDF; K361 RG 11599 PDF). Tarihler birebir: 12 Eylül 1920 (BAY + ŞEK, ikisi de BOA MV 220/85), 1914 Türk Sazı (AYD), 27.12.1963 kabul (K361).
+- Çelişen ayrıntı çıkarıldı: BAY "kız yetimhanesi masrafı yarıya insin", ŞEK "darüleytamların ilgası (kapatılması)". "Yarıya" sese girmedi; iki kaynağın ortak noktası (masraf karşılanamadı, kızlar evlatlık, erkekler çırak) yazıldı.
+- 1920 kararı Damat Ferit Paşa'nın İstanbul hükümeti (Meclis-i Vükela); "Ankara hükümeti" denmedi, "İstanbul hükümeti" yazıldı.
+- Şiir dizesi şiirin kendi metni (KIL, Tansel neşri); şiirin varlığı/konusu AYD ile ikinci kaynaklı. Şiir kurgu: metinde "şiirinde ... konuşturur" diye verildi, gerçek bir kızın sözü gibi sunulmadı.
+- Sese girmeyen tek kaynaklılar: 1944 Yargıtay vakası, Cumhuriyet 1955 haberleri, 1885-1907 sayım, 1601 Ankara ücreti, 1907 Darülaceze yazısı, 1963 sonrası uygulamanın sürdüğü (KAR içi Gürkan/Yörükoğlu).
+- Çıkarılan: "evlatlık mirasçı olamazdı" (Osmanlı/İslam hukuku için doğru, 1926 sonrası için yanlış ima; dönem ayrımı süreye sığmadı).
+SONUÇ: TEMİZ
+
+## 2. HUKUK
+- Kişi adı yok (şair dışında; şiir kamu malı: Yurdakul 1944'te hayatını kaybetti, +70 yıl doldu). Belgesiz suç/fail isnadı yok; "sömürü" yargısı "Araştırmacılara göre" diye iki akademik kaynağa dayandırıldı.
+- Etnik/dinî ifade yok: kaynaklardaki 1915 sonrası Ermeni/Süryani çocuk bölümleri ve o yetimhane görselleri kullanılmadı.
+- Devlete isnat: 1920 kararı arşiv belgesi (BOA MV 220/85) iki kaynakta; "devlet sahip çıkmadı" denmiyor, soru + belgeli karar.
+- Denge cümlesi var (evlendirildi, çeyiz, yuva); "besleme = kölelik" genellemesi yapılmadı.
+- FB siyasi risk: düşük (güncel siyaset, lider adı yok).
+SONUÇ: TEMİZ
+
+## 3. ANLAM
+- Açılış: bilinen "evlatlık = evlat gibi büyütmek" bozuluyor; soru "boğaz tokluğuna" vurucu bilgiyle. Son 3 açılıştan farklı (#157 Türkiye adı, #158 televizyon, #159 sigara kâğıdı); "Peki neden?" yok.
+- "Boğaz tokluğuna": bazı beslemelere ücret de veriliyordu (BAY: ücretin bir kısmını aile alırdı); bu yüzden "hiç para almazdı" denmedi, "yemek ve giyecek alırdı" ve "çoğu zaman" dendi.
+- Şiirde parayı baba alıyor ("babam öküz alacak"); açılıştaki "boğaz tokluğuna" kızın kendisi içindir, çelişmez.
+- "1963te yasaklandı": kanun Ek Sözleşmeyi onaylama kanunu; metinde "sözleşmeyi onayladı" diye doğru verildi. 1963 öncesi hiçbir hüküm yoktu denmedi.
+- Kapanış sorusu videoda cevaplanmıyor (iki yön de gösterildi), mağdurun (kızın) yaşadığını soruyor.
+- Süre: 185 kelime, tahmini ~109 sn (#159 ile benzer).
+SONUÇ: TEMİZ

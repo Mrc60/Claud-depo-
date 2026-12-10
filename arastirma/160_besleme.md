@@ -17,10 +17,13 @@
 - KIL = Derya Kılıçkaya, "Ahretlik'ten Küçük Besleme'ye...", Edebî Eleştiri Dergisi (2021) — ben okudum
 - KES = Kübra Betül Kesler, "Osmanlı Devleti'nde Muhacir Çocuklar", OMÜ İnsan Bilimleri Dergisi 4/1 (2023) — ben okudum
 - TDV = M. Âkif Aydın, "Evlât Edinme", TDV İslâm Ansiklopedisi c.11 — ben okudum
+- ŞEK = Kevser Şeker, "Osmanlı'dan Cumhuriyet'e Çocukların Korunması ve Çocuk Esirgeme Kurumu (1917-1981)", İÜ Atatürk İlkeleri ve İnkılap Tarihi Enst. YL tezi, 2015 — ben okudum (nek.istanbul.edu.tr, s.51-52)
+- AYD = Bedri Aydoğan, "Mehmet Emin Yurdakul'un 1897 Türk-Yunan Savaşından Adana'nın Kurtuluşuna Yolculuğu", ÇÜ SBE Dergisi 30/3 (2021) — ben okudum
+- K361 = 361 sayılı Kanun, RG 6.1.1964 sayı 11599 (kabul 27.12.1963, Ek Sözleşme m.1/d) — ben okudum (resmigazete.gov.tr)
 - K864 = 864 sayılı Kanunu Medeninin Sureti Mer'iyet ve Şekli Tatbiki Hakkında Kanun (1926) — ben okudum
 
 ## Vurucu bilgiler
-- 12 Eylül 1920'de Meclis-i Vükela, kız yetimhanesinin "ağır masrafını yarıya indirmek" için yetimhanedeki kızların ailelere evlatlık olarak hızla dağıtılmasını emretti | anahtar: yarıya
+- 12 Eylül 1920'de Meclis-i Vükela, masraf karşılanamadığı için yetimhanedeki kızların ailelere evlatlık, erkeklerin esnafa çırak verilmesine karar verdi (BAY + ŞEK; "yarıya" ayrıntısı sadece BAY'da, ŞEK "darüleytamların ilgası" diyor: çelişen ayrıntı çıkarıldı, 10.12 16:40) | anahtar: çırak
 - Kız çocukları darüleytamlara değil daha çok evlatlık olarak ailelere verildi; bu zamanla kızların ev içi köle olarak çalıştırılması geleneğine dönüştü | anahtar: evlatlık
 - Beslemelik ancak 1963'te kabul edilen kanunla (köleliğe benzer uygulamaları yasaklayan BM Ek Sözleşmesi) hukuk dışı oldu, ama uygulanamadı | anahtar: 1963
 - 1914'te Mehmed Emin Yurdakul'un "Ahretlik" şiirinde besleme kız: "Benim birkaç yıllığımla babam öküz alacak!" | anahtar: öküz
@@ -31,6 +34,12 @@
 |---|---|---|---|
 | 1920 Meclis-i Vükela: kız yetimhanesi masrafı yarıya insin diye kızlar ailelere evlatlık dağıtılsın (BOA MV 220/85) | BAY s.42 (birebir İngilizce alıntı) | KAR s.400 (kızlar darüleytam yerine evlatlık verildi; genel olgu) | okundu (tarih ve "yarıya" ayrıntısı BAY'da, genel olgu iki kaynakta) |
 | Darüleytamlar esas olarak erkekleri kapsadı, kızlar evlatlık olarak ailelere verildi, bu ev içi kölelik geleneğine dönüştü | KAR s.400 | BAY s.42 (1920 emri) | okundu |
+| 1920 kararı: kızlar ailelere evlatlık, erkekler esnafa çırak; sebep masraf (BOA MV 220/85) | BAY s.42 | ŞEK s.51-52 (Damat Ferit yazısı + MV mazbatası) | okundu |
+| Besleme/ahretlik boğaz tokluğuna hizmet eden kız | KIL giriş bölümü | KAR s.401, 403 | okundu |
+| 1914 Türk Sazı: geçim zorluğuyla İstanbul'a ahretlik verilen kız şiiri | AYD s.2 | KIL s.69 (dize birebir) | okundu (dizenin metni KIL'de) |
+| Zamanla koruma işlevi kayboldu, kızların emeği sömürüldü | BAY s.43 Sonuç | KAR s.400 (Özbay) | okundu |
+| Denge: bazıları evlendirildi, çeyiz/yuva sağlandı | BAY s.43 (Koçu: çeyiz, sermaye, yuva) | KAR s.390 (Ortaylı: bazıları evlendirildi) | okundu |
+| 1963: 361 sayılı kanun, Ek Sözleşme 1(d) çocuğun istismar için devri | K361 (RG 11599) | KAR s.399 dn.17 | okundu |
 | Besleme: hem koruma/eğitim hem ev içi hizmet; ücret yerine yiyecek-giyecek (nafaka) | BAY s.21, 39 | KAR s.391 | okundu |
 | İslam hukukunda evlatlık nesep ve miras doğurmaz, vasiyetle mal bırakılabilir | TDV s.527-529 | BAY s.23-24 | okundu |
 | 1926 Medeni Kanun 4 Ekim 1926'da yürürlüğe girdi (evlat edinme resmî kuruma bağlandı) | K864 m.48 | KAR (Medeni Kanun 1926) | okundu |

@@ -11,6 +11,7 @@
 Hesap: 3
 
 - BELLEĞE GEÇİR (Hesap 2 → Hesap 1 ve Hesap 3, 10.12.2026 02:55): KURAL_KARTI.md kuruldu (bütün kuralların kısa özeti, oturum.py her oturumda basar; hiçbir kural kaldırılmadı). Yeni kural gelince: ayrıntı dosyası + karta tek satır + BELLEĞE GEÇİR notu + kendi belleğin. Hesap: 2
+  -> Hesap 3 belleğe geçirdi (10.12.2026 16:45)
 - BELLEĞE GEÇİR (Hesap 3 → Hesap 1 ve Hesap 2, 10.12.2026 02:20): Hesap 3'ün bir gece kontrolü de cumartesi ve pazar 04:12 (TEK1 02:11); Hesap 1 ve Hesap 2 kayıtlarını denetler. Ses hızı: TEK1 #159'da "sesleri normal haline getir" dedi; gelen ElevenLabs sesi hızlandırılmaz, TEK1 isterse hızlandırılır. Hesap: 3
 - -> Hesap 2 belleğe geçirdi (10.12.2026 02:45; gece kontrolü görevi çarşamba/cuma 03:30'a alındı, 05:30 satırı bellekten silindi; ses hızı kuralı eklendi). Hesap: 2
 - BELLEĞE GEÇİR (Hesap 3 → Hesap 1 ve Hesap 2, 10.12.2026 02:05): Gece kontrolü saatleri hesaba göre farklı (TEK1 02:03, kesin): Hesap 2 03:30, Hesap 3 04:12, Hesap 1 05:00 (İstanbul). Hesap 2 kendi zamanlanmış görevini ~05:30'dan 03:30'a alsın; Hesap 1 05:00 görevi kursun (günü TEK1'e sorsun). Hesap 3 görevi salı ve perşembe 04:12 olarak güncellendi. CLAUDE.md 2a GECE KONTROLÜ satırı güncellendi. Hesap: 3
