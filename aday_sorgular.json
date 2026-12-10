@@ -1,12 +1,17 @@
 {
  "bolum": "160",
- "min_w": 300,
- "tur": 5,
- "sorgular": [],
+ "min_w": 500,
+ "tur": 6,
+ "sorgular": [
+  "Ottoman bride photograph",
+  "Turkish bride 1900s",
+  "Ottoman wedding photograph",
+  "Turkish father and daughter old photograph",
+  "Ottoman girl portrait photograph",
+  "Turkish young woman 1920s portrait",
+  "Anatolian girl portrait",
+  "Sébah Joaillier girl"
+ ],
  "incele": [],
- "indir": [
-  {"file": "File:A Turkish mother who managed to save her children from the Bulgarian bayonets (1912).JPG", "ad": "160_anne1912.jpg"},
-  {"file": "File:Mehmet emin y.jpg", "ad": "160_yurdakul.jpg"},
-  {"file": "File:Constantinople(1878)-girl.png", "ad": "160_kiz_1878.png"}
- ]
+ "indir": []
 }

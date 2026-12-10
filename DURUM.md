@@ -777,3 +777,4 @@ TEK1: "hemen senle video yapmayacağım, eksiksiz kaydet". Video YAPILMADI; plan
 - ONAY 160 senaryo + tekrar görsel seçimi: TEK1 16:24 "Tamam koy" (16:22 "hangileri senaryoya uygunsa hepsini seç"; 16:23 mesajım "Bu seçimle #160 senaryosuna geçeyim mi?"). Seçilen tekrarlar: depo panosu 2,4-14,17 (11 koşullu). Senaryo v1 16:45: arastirma/160_senaryo.txt, 185 kelime ~109 sn. Hesap: 3
 - ONAY 160 ses işleme: TEK1 17:38 "Sana sesi vereceğim verdiğim sesi yüzde 2 hızlandır" (sadece %2 hız; başka değişiklik yok). Senaryo son hâli TEK1 17:29 "baştan ver" sonrası, 230 kelime; TEK1 sesi bu metinle alıyor (şiir dizesi metinde). Hesap: 3
 - ONAY 160 1912 göçmen anne görseli (altyazı kırpılarak): TEK1 18:03 "Kırp" ("Bulgar süngüleri" yazısı kadraj dışı). Hesap: 3
+- ONAY 160 görsel tur 6 + giriş sırası: TEK1 18:07 "Yap ama girişe 14 ve 4 ü koy" (giriş: 14 = 091_cocuklar köy çocukları, 4 = 079_kadincocuk1935). Hesap: 3
