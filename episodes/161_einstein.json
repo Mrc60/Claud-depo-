@@ -1,0 +1,729 @@
+{
+ "series": "Sıradan Değil",
+ "voice": "ana",
+ "takip_cagrisi": false,
+ "episode": 161,
+ "slug": "einstein",
+ "title": "Einstein'ın mektubu",
+ "youtube_title": "",
+ "youtube_description": "",
+ "sources": [
+  "Cumhuriyet Arşivi, BCA 030.10.116.810.3 (Einstein mektubu, 17.9.1933; İnönü cevabı, 14.11.1933)",
+  "A. Reisman, Jewish Magazine (2010) ve History News Network (2006)",
+  "Yad Vashem belge kaydı 13866458",
+  "JTA Daily Bulletin, 14 Kasım 1933",
+  "Physics Today, The unlikely haven for 1930s German scientists",
+  "R. N. Bali aktarımı (Evrim Ağacı)"
+ ],
+ "acilis": "EINSTEIN'IN MEKTUBU\nREDDEDİLDİ",
+ "alinti": [
+  {
+   "t0": 20.1,
+   "metin": "Bir yıl ücret almadan çalışmaya hazırız.",
+   "etiket": "Einstein'ın mektubundan, 1933"
+  },
+  {
+   "t0": 31.7,
+   "metin": "Kanunlarımızla bağdaştırma imkânı görmüyorum.",
+   "etiket": "İnönü'nün cevabından, 14 Kasım 1933"
+  }
+ ],
+ "dis_ses": {
+  "file": "assets/ses/161_einstein.mp3",
+  "kesimler": [
+   [
+    [
+     0.0,
+     4.6
+    ]
+   ],
+   [
+    [
+     4.6,
+     9.84
+    ]
+   ],
+   [
+    [
+     9.84,
+     15.0
+    ]
+   ],
+   [
+    [
+     15.0,
+     19.9
+    ]
+   ],
+   [
+    [
+     19.9,
+     24.84
+    ]
+   ],
+   [
+    [
+     24.84,
+     29.6
+    ]
+   ],
+   [
+    [
+     29.6,
+     36.62
+    ]
+   ],
+   [
+    [
+     36.62,
+     42.5
+    ]
+   ],
+   [
+    [
+     42.5,
+     47.0
+    ]
+   ],
+   [
+    [
+     47.0,
+     54.24
+    ]
+   ],
+   [
+    [
+     54.24,
+     60.84
+    ]
+   ],
+   [
+    [
+     60.84,
+     66.24
+    ]
+   ],
+   [
+    [
+     66.24,
+     71.0
+    ]
+   ],
+   [
+    [
+     71.0,
+     76.0
+    ]
+   ],
+   [
+    [
+     76.0,
+     82.72
+    ]
+   ],
+   [
+    [
+     82.72,
+     90.83
+    ]
+   ]
+  ]
+ },
+ "segments": [
+  {
+   "say": "Einsteinın Atatürke yazdığı o meşhur mektubu duymuşsunuzdur. Kırk",
+   "caption": "Einstein'ın Atatürk'e yazdığı o meşhur mektubu duymuşsunuzdur. Kırk",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Pipolu Albert Einstein portresi",
+   "bolumler": [
+    {
+     "start": 0.0,
+     "end": 2.18,
+     "n": 4
+    },
+    {
+     "start": 2.18,
+     "end": 4.6,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/161_einstein_1933.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.116,
+     0,
+     0.884,
+     1
+    ],
+    "baslik": "Albert Einstein, 1933 · ACME Newspictures, Commons, kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Alman bilim insanı için yazılmıştı. Türkiyenin kapılarını onlara açtığı anlatılır.",
+   "caption": "Alman bilim insanı için yazılmıştı. Türkiye'nin kapılarını onlara açtığı anlatılır.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Ortada Einstein, yanında takım elbiseli adamlar",
+   "bolumler": [
+    {
+     "start": 4.6,
+     "end": 5.96,
+     "n": 4
+    },
+    {
+     "start": 5.96,
+     "end": 8.6,
+     "n": 4
+    },
+    {
+     "start": 8.6,
+     "end": 9.84,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/161_einstein_grup_1931.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.282,
+     0,
+     0.718,
+     1
+    ],
+    "baslik": "Albert Einstein ve bilim insanları, 1931 · Smithsonian Institution, Commons, kısıtlama yok",
+    "kaynak": "Commons",
+    "lisans": "Kısıtlama yok"
+   }
+  },
+  {
+   "say": "Ama Türkiye bu teklifi kabul etmedi. 1933... Mektupta",
+   "caption": "Ama Türkiye bu teklifi kabul etmedi. 1933... Mektupta",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Yağmurlu meydanda yürüyen heyet ve denizciler",
+   "bolumler": [
+    {
+     "start": 9.84,
+     "end": 11.58,
+     "n": 4
+    },
+    {
+     "start": 11.58,
+     "end": 15.0,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/161_inonu_leningrad_1932.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.296,
+     0,
+     0.704,
+     1
+    ],
+    "baslik": "İsmet Paşa'nın Leningrad ziyareti, 1932 · Commons, kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Nazi Almanyasında işlerini kaybeden kırk profesör ve doktorun Türkiyede",
+   "caption": "Nazi Almanyası'nda işlerini kaybeden kırk profesör ve doktorun Türkiye'de",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Gece meydanda yanan kitap yığını ve kalabalık",
+   "bolumler": [
+    {
+     "start": 15.0,
+     "end": 17.92,
+     "n": 4
+    },
+    {
+     "start": 17.92,
+     "end": 19.9,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/161_kitap_yakma_1933.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.286,
+     0,
+     0.714,
+     1
+    ],
+    "baslik": "Berlin, Opernplatz: kitap yakma, 10 Mayıs 1933 · Georg Pahl, Bundesarchiv Bild 102-14597, CC BY-SA 3.0 de",
+    "kaynak": "Bundesarchiv",
+    "lisans": "CC BY-SA 3.0 de"
+   }
+  },
+  {
+   "say": "bir yıl boyunca ücret almadan çalışmaya hazır olduğu yazıyordu.",
+   "caption": "bir yıl boyunca ücret almadan çalışmaya hazır olduğu yazıyordu.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kapı önünde oturan Einstein ve ailesiyle bir grup",
+   "bolumler": [
+    {
+     "start": 19.9,
+     "end": 21.94,
+     "n": 4
+    },
+    {
+     "start": 21.94,
+     "end": 24.84,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/161_einstein_belcika_1933.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.205,
+     0,
+     0.635,
+     1
+    ],
+    "baslik": "Einstein eşiyle Belçika'da, 1933 · Commons, kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Mektup Ankarada Başbakanlığa ulaştı. Başbakan İsmet İnönü teklifin",
+   "caption": "Mektup Ankara'da Başbakanlığa ulaştı. Başbakan İsmet İnönü teklifin",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Atlı heykel ve uzanan ağaçlı bulvar, Ankara",
+   "bolumler": [
+    {
+     "start": 24.84,
+     "end": 27.38,
+     "n": 4
+    },
+    {
+     "start": 27.38,
+     "end": 29.6,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/161_ankara_bulvar_1937.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.008,
+     0,
+     0.833,
+     1
+    ],
+    "baslik": "Ankara, Ulus'tan Cumhuriyet Bulvarı, 1937 · Basın Yayın Genel Müdürlüğü, Commons, kısıtlama yok",
+    "kaynak": "BYEGM",
+    "lisans": "Kısıtlama yok",
+    "onay": {
+     "tekrar": "TEK1 10.12 23:39 (Görsel yetmezse depodan kullanırız uygun olanı)"
+    }
+   }
+  },
+  {
+   "say": "çok cazip olduğunu yazdı. Ancak bu teklifi mevcut kanunlarla bağdaştırmanın mümkün olmadığını belirtti.",
+   "caption": "çok cazip olduğunu yazdı. Ancak bu teklifi mevcut kanunlarla bağdaştırmanın mümkün olmadığını belirtti.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Takım elbiseli İsmet İnönü portresi",
+   "bolumler": [
+    {
+     "start": 29.6,
+     "end": 31.54,
+     "n": 4
+    },
+    {
+     "start": 31.54,
+     "end": 33.24,
+     "n": 4
+    },
+    {
+     "start": 33.24,
+     "end": 36.62,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/161_inonu_portre.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.112,
+     0,
+     0.888,
+     1
+    ],
+    "baslik": "İsmet İnönü, 1930'lar · Commons, kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 10.12 23:39 (Görsel yetmezse depodan kullanırız uygun olanı)"
+    }
+   }
+  },
+  {
+   "say": "Aynı gün Amerikadaki bir haber ajansı Türkiyenin bu teklife olumlu baktığını duyuruyordu.",
+   "caption": "Aynı gün Amerika'daki bir haber ajansı Türkiye'nin bu teklife olumlu baktığını duyuruyordu.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Yukarıdan New York gökdelenleri, ortada Chrysler binası",
+   "bolumler": [
+    {
+     "start": 36.62,
+     "end": 38.32,
+     "n": 4
+    },
+    {
+     "start": 38.32,
+     "end": 40.26,
+     "n": 4
+    },
+    {
+     "start": 40.26,
+     "end": 42.5,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/161_newyork_1932.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.313,
+     0,
+     0.687,
+     1
+    ],
+    "baslik": "New York, 1932 dolayları · Samuel H. Gottscho, Commons, kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Peki, Türkiyeye gelen o ünlü Alman profesörler kimdi?",
+   "caption": "Peki, Türkiye'ye gelen o ünlü Alman profesörler kimdi?",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kucaklarında kitap ve kâğıt taşıyan gençler",
+   "bolumler": [
+    {
+     "start": 42.5,
+     "end": 44.52,
+     "n": 4
+    },
+    {
+     "start": 44.52,
+     "end": 46.88,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/161_kitap_yakma_ogrenciler.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.306,
+     0,
+     0.694,
+     1
+    ],
+    "baslik": "Berlin, Opernplatz: yakılacak kitapları taşıyan öğrenciler ve SA'lar, 10 Mayıs 1933 · Bundesarchiv Bild 102-14598, CC BY-SA 3.0 de",
+    "kaynak": "Bundesarchiv",
+    "lisans": "CC BY-SA 3.0 de"
+   }
+  },
+  {
+   "say": "Türkiye ilk Alman profesörleri Einsteinın mektubundan önce 1933 yazında zaten çağırmıştı.",
+   "caption": "Türkiye ilk Alman profesörleri Einstein'ın mektubundan önce 1933 yazında zaten çağırmıştı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Öğrencilerin arasında Atatürk",
+   "bolumler": [
+    {
+     "start": 47.0,
+     "end": 49.28,
+     "n": 4
+    },
+    {
+     "start": 49.28,
+     "end": 52.22,
+     "n": 4
+    },
+    {
+     "start": 52.22,
+     "end": 54.24,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/161_ataturk_iu_1933.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.516,
+     0,
+     0.884,
+     1
+    ],
+    "baslik": "Atatürk İstanbul Üniversitesi'nde, 1933 · Commons, kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Yıl bitmeden 42 Alman akademisyen İstanbulda maaş karşılığında ders vermeye başlamıştı.",
+   "caption": "Yıl bitmeden 42 Alman akademisyen İstanbul'da maaş karşılığında ders vermeye başlamıştı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kitaplık önünde masada çalışan gözlüklü adam",
+   "bolumler": [
+    {
+     "start": 54.24,
+     "end": 56.36,
+     "n": 4
+    },
+    {
+     "start": 56.36,
+     "end": 59.06,
+     "n": 4
+    },
+    {
+     "start": 59.06,
+     "end": 60.84,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/161_rustow_calisma.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.073,
+     0,
+     0.827,
+     1
+    ],
+    "baslik": "Alexander Rüstow, 1933'te İstanbul Üniversitesi'ne gelen Alman iktisatçı · Hellmut Rüstow, CC BY-SA 3.0",
+    "kaynak": "Commons",
+    "lisans": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "say": "Sonraki yıllarda Türkiyeye sığınan bilim insanlarının sayısı ise yüzleri buldu.",
+   "caption": "Sonraki yıllarda Türkiye'ye sığınan bilim insanlarının sayısı ise yüzleri buldu.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Takım elbiseli Erich Auerbach, yandan portre",
+   "bolumler": [
+    {
+     "start": 60.84,
+     "end": 62.98,
+     "n": 4
+    },
+    {
+     "start": 62.98,
+     "end": 64.9,
+     "n": 4
+    },
+    {
+     "start": 64.9,
+     "end": 66.24,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/161_auerbach_1930.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.201,
+     0,
+     0.899,
+     0.88
+    ],
+    "baslik": "Erich Auerbach, 1930 dolayları; 1936'da İstanbul'a geldi · Commons, CC BY-SA 4.0",
+    "kaynak": "Commons",
+    "lisans": "CC BY-SA 4.0",
+    "onay": {
+     "tekrar": "TEK1 10.12 23:39 (Görsel yetmezse depodan kullanırız uygun olanı)"
+    }
+   }
+  },
+  {
+   "say": "Demek ki Einsteinın mektubuna hayır denmişti... Ama bilim insanlarına kapı",
+   "caption": "Demek ki Einstein'ın mektubuna hayır denmişti... Ama bilim insanlarına kapı",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Masada oturan İsmet Paşa ve heyet",
+   "bolumler": [
+    {
+     "start": 66.24,
+     "end": 68.12,
+     "n": 4
+    },
+    {
+     "start": 68.12,
+     "end": 70.18,
+     "n": 4
+    },
+    {
+     "start": 70.18,
+     "end": 71.0,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/161_inonu_moskova_1932.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.352,
+     0,
+     0.748,
+     1
+    ],
+    "baslik": "İsmet Paşa Moskova'da, 1932 · Commons, kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "o mektuptan çok daha önce açılmıştı. Sizce Türkiye bu bilim",
+   "caption": "o mektuptan çok daha önce açılmıştı. Sizce Türkiye bu bilim",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Geniş meydanın sonunda büyük kapı ve kule",
+   "bolumler": [
+    {
+     "start": 71.0,
+     "end": 72.88,
+     "n": 4
+    },
+    {
+     "start": 72.88,
+     "end": 75.42,
+     "n": 4
+    },
+    {
+     "start": 75.42,
+     "end": 76.0,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/161_beyazit_kapi_1913.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.294,
+     0.04,
+     0.706,
+     0.9
+    ],
+    "baslik": "Beyazıt'ta Seraskerlik (bugün İstanbul Üniversitesi) kapısı, 1913 · Hermann Barth, Commons, kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 10.12 23:39 (Görsel yetmezse depodan kullanırız uygun olanı)"
+    }
+   }
+  },
+  {
+   "say": "insanlarını Nazi zulmünden kurtarmak için mi kabul etti yoksa yeni üniversitesine hoca bulmak için mi?",
+   "caption": "insanlarını Nazi zulmünden kurtarmak için mi kabul etti yoksa yeni üniversitesine hoca bulmak için mi?",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kitap dolu kamyon, pankart ve kalabalık",
+   "bolumler": [
+    {
+     "start": 76.0,
+     "end": 78.54,
+     "n": 4
+    },
+    {
+     "start": 78.54,
+     "end": 79.5,
+     "n": 4
+    },
+    {
+     "start": 79.5,
+     "end": 81.92,
+     "n": 4
+    },
+    {
+     "start": 81.92,
+     "end": 82.72,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/161_kitap_kamyon_1933.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.31,
+     0,
+     0.69,
+     0.9
+    ],
+    "baslik": "Berlin: yakılacak kitaplarla dolu kamyon, 'Alman ruhuna aykırı' yazılı pankart, Mayıs 1933 · Narodowe Archiwum Cyfrowe, CC BY-SA 4.0",
+    "kaynak": "Commons",
+    "lisans": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "say": "Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "caption": "Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Paltolu, şapkalı bir kadın ve adam kol kola",
+   "bolumler": [
+    {
+     "start": 82.72,
+     "end": 86.16,
+     "n": 4
+    },
+    {
+     "start": 86.16,
+     "end": 88.7,
+     "n": 4
+    },
+    {
+     "start": 88.7,
+     "end": 90.83,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/161_rustow_es.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.099,
+     0,
+     0.901,
+     1
+    ],
+    "baslik": "Alexander Rüstow ve eşi · Hellmut Rüstow, CC BY-SA 3.0",
+    "kaynak": "Commons",
+    "lisans": "CC BY-SA 3.0"
+   }
+  }
+ ]
+}

@@ -229,6 +229,47 @@ def draw_daktilo(frame, t):
         d.rectangle([cx, 250, cx + 52, 260], fill=with_alpha(AMBER, a))
     frame.alpha_composite(layer)
 
+# ---------- alıntı daktilosu (TEK1 10.12.2026 22:31, #161 "B yolu"): belgeden kısa cümle fotoğrafın üstünde harf harf ----------
+# Bölüm JSON'u: "alinti": [{"t0": sn, "metin": "...", "etiket": "Einstein'ın mektubundan", "kalis": 2.5}]
+# Koyu kutu yok (fotoğrafı kapatmasın), sadece kontur. Ekranın üst-orta bölümüne (y≈520-900) yazılır, altyazıya değmez.
+ALINTI_ARA = 0.055
+def _alinti_satirlar(txt, f, d, maxw):
+    out, cur = [], ""
+    for w in txt.split():
+        t = (cur + " " + w).strip()
+        if cur and d.textlength(t, font=f) > maxw: out.append(cur); cur = w
+        else: cur = t
+    if cur: out.append(cur)
+    return out
+def draw_alinti(frame, t):
+    for a in EP.get("alinti", []):
+        t0, txt = float(a["t0"]), a["metin"]
+        yaz = len(txt) * ALINTI_ARA
+        son = t0 + yaz + float(a.get("kalis", 2.5))
+        if not (t0 <= t < son): continue
+        lt = t - t0
+        n = min(len(txt), int(lt / ALINTI_ARA) + 1)
+        al = min(1.0, ease(lt / 0.2)) * min(1.0, ease((son - t) / 0.35))
+        f = _mono(64)
+        layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        d = ImageDraw.Draw(layer)
+        satir = _alinti_satirlar(txt, f, d, W - 180)
+        y0 = 640 - (len(satir) - 1) * 40
+        if a.get("etiket"):
+            fe = F_CAP(46)
+            d.text((W / 2, y0 - 95), a["etiket"], font=fe, fill=with_alpha(AMBER, al), anchor="mm",
+                   stroke_width=6, stroke_fill=(5, 10, 18, int(220 * al)))
+        kalan = n
+        for i, s in enumerate(satir):
+            g = s[:max(0, kalan)]; kalan -= len(s) + 1
+            x = W / 2 - d.textlength(s, font=f) / 2
+            d.text((x, y0 + i * 82), g, font=f, fill=with_alpha(CREAM, al), anchor="lm",
+                   stroke_width=7, stroke_fill=(5, 10, 18, int(230 * al)))
+            if 0 < len(g) < len(s) or (n == len(txt) and i == len(satir) - 1 and int(lt * 4) % 2 == 0 and lt < yaz + 1.2):
+                cx = x + d.textlength(g, font=f) + 8
+                d.rectangle([cx, y0 + i * 82 + 26, cx + 40, y0 + i * 82 + 34], fill=with_alpha(AMBER, al))
+        frame.alpha_composite(layer)
+
 def make_daktilo_sfx(path, dur, sr=44100):
     n = int(dur * sr); out = np.zeros(n)
     rng = np.random.default_rng(11)
@@ -240,6 +281,15 @@ def make_daktilo_sfx(path, dur, sr=44100):
             klik = rng.normal(0, 1, ln) * np.exp(-tt * 260)                      # metalik tık
             gum = np.sin(2 * np.pi * 140 * tt) * np.exp(-tt * 90) * 0.6           # tuşun alt vuruşu
             out[p0:p0 + ln] += (klik * 0.5 + gum) * (0.85 + 0.3 * rng.random())
+    for a in EP.get("alinti", []):
+        for k, ch in enumerate(a["metin"]):
+            if ch == " ": continue
+            p0 = int((float(a["t0"]) + k * ALINTI_ARA) * sr); ln = int(0.045 * sr)
+            if p0 + ln > n: continue
+            tt = np.arange(ln) / sr
+            klik = rng.normal(0, 1, ln) * np.exp(-tt * 260)
+            gum = np.sin(2 * np.pi * 140 * tt) * np.exp(-tt * 90) * 0.6
+            out[p0:p0 + ln] += (klik * 0.4 + gum * 0.8) * (0.8 + 0.3 * rng.random())
     out = np.clip(out * 0.5, -1, 1)
     import wave
     with wave.open(path, "w") as w:
@@ -839,6 +889,7 @@ def render_frame(t, idx):
             f.alpha_composite(layer)
     chrome(f, t)
     draw_daktilo(f, t)
+    draw_alinti(f, t)
     draw_acilis(f, t)
     if TAKIP_T is not None: draw_takip(f, t - TAKIP_T)
     if TAKIP_T2 is not None: draw_takip(f, t - TAKIP_T2)
