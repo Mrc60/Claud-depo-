@@ -6,7 +6,7 @@ for i in range(len(EK)):
     if (EK[i].startswith("'") or EK[i].startswith("-")) and i>0: EK[i-1]=EK[i-1]+EK[i]; EK[i]=""
 CAPFIX=[("1933 Mektupta","1933... Mektupta"),("Peki Türkiye","Peki, Türkiye"),("hayır denmişti.","hayır denmişti..."),("Nazi Almanya'sında","Nazi Almanyası'nda")]
 D=90.83
-S=[(0.00,'e33'),(4.60,'egr'),(9.84,'ile'),(15.00,'kyk'),(19.90,'ebe'),(24.84,'ank'),(29.60,'ipo'),(36.62,'ny'),(42.50,'kyo'),(47.00,'aiu'),(54.24,'rus'),(60.84,'aue'),(66.24,'imo'),(71.00,'bey'),(76.00,'kam'),(82.72,'res')]
+S=[(0.00,'e33'),(4.60,'egr'),(9.84,'ile'),(15.00,'kyk'),(19.90,'ebe'),(24.84,'ank'),(29.60,'ipo'),(36.62,'ny'),(42.50,'kyo'),(47.00,'aiu'),(54.24,'rus'),(60.84,'aue'),(66.24,'imo'),(71.00,'bey'),(76.00,'kam'),(81.20,'res'),(86.00,'onu')]
 segs=[];kes=[]
 for j,(bas,f) in enumerate(S):
     bit=S[j+1][0] if j+1<len(S) else D

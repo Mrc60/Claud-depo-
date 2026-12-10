@@ -118,12 +118,18 @@
    [
     [
      76.0,
-     82.72
+     81.2
     ]
    ],
    [
     [
-     82.72,
+     81.2,
+     86.0
+    ]
+   ],
+   [
+    [
+     86.0,
      90.83
     ]
    ]
@@ -645,8 +651,8 @@
    }
   },
   {
-   "say": "insanlarını Nazi zulmünden kurtarmak için mi kabul etti yoksa yeni üniversitesine hoca bulmak için mi?",
-   "caption": "insanlarını Nazi zulmünden kurtarmak için mi kabul etti yoksa yeni üniversitesine hoca bulmak için mi?",
+   "say": "insanlarını Nazi zulmünden kurtarmak için mi kabul etti yoksa yeni üniversitesine",
+   "caption": "insanlarını Nazi zulmünden kurtarmak için mi kabul etti yoksa yeni üniversitesine",
    "key": [],
    "scene": "photo",
    "gorunen": "Kitap dolu kamyon, pankart ve kalabalık",
@@ -663,12 +669,7 @@
     },
     {
      "start": 79.5,
-     "end": 81.92,
-     "n": 4
-    },
-    {
-     "start": 81.92,
-     "end": 82.72,
+     "end": 81.2,
      "n": 3
     }
    ],
@@ -688,25 +689,20 @@
    }
   },
   {
-   "say": "Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
-   "caption": "Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "say": "hoca bulmak için mi? Düşüncelerinizi yorumlarda paylaşın. Kaynaklar",
+   "caption": "hoca bulmak için mi? Düşüncelerinizi yorumlarda paylaşın. Kaynaklar",
    "key": [],
    "scene": "photo",
    "gorunen": "Paltolu, şapkalı bir kadın ve adam kol kola",
    "bolumler": [
     {
+     "start": 81.2,
+     "end": 82.72,
+     "n": 4
+    },
+    {
      "start": 82.72,
-     "end": 86.16,
-     "n": 4
-    },
-    {
-     "start": 86.16,
-     "end": 88.7,
-     "n": 4
-    },
-    {
-     "start": 88.7,
-     "end": 90.83,
+     "end": 86.0,
      "n": 4
     }
    ],
@@ -723,6 +719,42 @@
     "baslik": "Alexander Rüstow ve eşi · Hellmut Rüstow, CC BY-SA 3.0",
     "kaynak": "Commons",
     "lisans": "CC BY-SA 3.0"
+   }
+  },
+  {
+   "say": "video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "caption": "video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Bayraklı kürsüde Atatürk, İnönü ve devlet erkânı",
+   "bolumler": [
+    {
+     "start": 86.0,
+     "end": 88.7,
+     "n": 4
+    },
+    {
+     "start": 88.7,
+     "end": 90.83,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/161_onuncu_yil_1933.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.301,
+     0,
+     0.699,
+     1
+    ],
+    "baslik": "Cumhuriyetin 10. yılı töreni, Ankara, 29 Ekim 1933 · Commons, kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 10.12 23:39 (Görsel yetmezse depodan kullanırız uygun olanı)"
+    }
    }
   }
  ]

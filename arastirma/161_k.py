@@ -19,6 +19,7 @@ K={
 'bey':k('161_beyazit_kapi_1913.jpg',"Beyazıt'ta Seraskerlik (bugün İstanbul Üniversitesi) kapısı, 1913 · Hermann Barth, Commons, kamu malı","Kamu malı","Geniş meydanın sonunda büyük kapı ve kule",.5,on={"tekrar":T},box=(0,1,.04,.9)),
 'res':k('161_rustow_es.jpg',"Alexander Rüstow ve eşi · Hellmut Rüstow, CC BY-SA 3.0","CC BY-SA 3.0","Paltolu, şapkalı bir kadın ve adam kol kola",.5),
 'kam':k('161_kitap_kamyon_1933.jpg',"Berlin: yakılacak kitaplarla dolu kamyon, 'Alman ruhuna aykırı' yazılı pankart, Mayıs 1933 · Narodowe Archiwum Cyfrowe, CC BY-SA 4.0","CC BY-SA 4.0","Kitap dolu kamyon, pankart ve kalabalık",.5,box=(0,1,0,.9)),
+'onu':k('161_onuncu_yil_1933.jpg',"Cumhuriyetin 10. yılı töreni, Ankara, 29 Ekim 1933 · Commons, kamu malı","Kamu malı","Bayraklı kürsüde Atatürk, İnönü ve devlet erkânı",.5,on={"tekrar":T}),
 'iuo':k('161_iu_ogrenciler.jpg',"İstanbul Üniversitesi'nde hoca ve öğrencileri, 1930'lar · Commons, kamu malı","Kamu malı","Merdivenlerde toplu fotoğraf veren hoca ve öğrenciler",.5,on={"tekrar":T}),
 }
 from PIL import Image
