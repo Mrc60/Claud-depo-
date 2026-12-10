@@ -1316,3 +1316,6 @@ Hesap: 3
 
 - BELLEĞE GEÇİR (Hesap 3 → Hesap 1 ve Hesap 2, 10.12.2026 17:40): SESE DOKUNMA — TEK1 o ses için açıkça söylemeden seste hiçbir değişiklik yok (hız, kesim, seviye, sessizlik silme); söylediği kadar yapılır (CLAUDE.md 5). Hesap: 3
   -> Hesap 3 belleğe geçirdi (10.12.2026 17:40)
+
+- BELLEĞE GEÇİR (Hesap 3 → Hesap 1 ve Hesap 2, 10.12.2026 18:32): ATATÜRKSÜZ KOPYA — Atatürk'lü fotoğraf ilgisiz cümlede kullanılacaksa Atatürk kırpılıp assets/belgeler/<ad>_ataturksuz.jpg ayrı dosya yazılır, sonraki bölümler onu kullanır; aday sunarken Atatürk var mı bakılır (CLAUDE.md 6). İlk kopya: 126_dugun_gelin_ataturksuz.jpg. HATA (#160, Hesap 3): Atatürk'ü belirtmeden önerdim. Hesap: 3
+  -> Hesap 3 belleğe geçirdi (10.12.2026 18:32)

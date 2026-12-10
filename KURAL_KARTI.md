@@ -45,6 +45,7 @@ Yeni kural gelince: ayrıntı dosyasına + bu karta (tek satır) + MESAJLAR.md "
 - Süre ~60-65 sn hedef; uzunsa bir cümleyle söyle, karar TEK1'in. TEK1 onaylamadan ses yok; gelen ses hızlandırılmaz.
 
 ## 5. Görsel ve video (CLAUDE.md 6, 9, 12)
+- Atatürk'lü fotoğraf ilgisiz cümlede kullanılacaksa Atatürk kırpılıp ayrı dosya: <ad>_ataturksuz.jpg; aday sunarken Atatürk var mı bakılır (TEK1 10.12.2026 18:30).
 - Eski siyah-beyaz gerçek fotoğraf; renkli için TEK1'e sor; yapay zekâ çizimi yok; temsili/ilgisiz görsel yok; söz kiminse görsel onun.
 - İSTİSNA: günümüz fotoğrafı (bugünkü meclis, cezaevi, istasyon, heykel vb.) siyah-beyaza ÇEVRİLMEZ, renkli kalır, altyazıda "(günümüz)".
 - Bir videoda en fazla 2 belge sahnesi, art arda değil, 15 sn üstü belge yok; gazetede pus yok. Marka yazısı (dikey + yatay) render.py varsayılanı. "Takip et" animasyonu 2 kez.
