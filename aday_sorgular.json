@@ -1,24 +1,22 @@
 {
  "bolum": "160",
  "min_w": 300,
- "tur": 1,
+ "tur": 2,
  "sorgular": [
-  "Ottoman household servant girl",
-  "Turkish girl servant 1920s",
-  "Ottoman family photograph servant",
-  "Istanbul konak women 1900",
-  "Darüleytam orphanage",
-  "Ottoman orphans 1910s",
-  "Turkish orphans 1920s",
-  "Anatolian village girls 1930s",
-  "Turkish peasant girl photograph",
-  "Turkish women domestic work 1930s",
-  "Ottoman harem servants photograph",
-  "Turkish girls school 1930s",
-  "Sebah Joaillier Turkish women",
-  "Abdullah Freres Ottoman family",
-  "Turkey 1930s village women water"
+  "Darülaceze",
+  "Mehmed Emin Yurdakul",
+  "Reşat Nuri Güntekin",
+  "Hanımlara Mahsus Gazete",
+  "Ottoman servant woman photograph",
+  "Turkish maid 1900s",
+  "Ottoman girls 1900s photograph",
+  "Istanbul konak interior 1900"
  ],
  "incele": [],
- "indir": []
+ "indir": [
+  {"file": "File:Serveti_funun-1893-07-27-1_Darulaceze.jpg", "ad": "160_darulaceze_1893.jpg"},
+  {"file": "File:Darülaceze Building.jpg", "ad": "160_darulaceze_bina.jpg"},
+  {"file": "File:Constantinople(1878)-girl.png", "ad": "160_kiz_1878.png"},
+  {"file": "File:Daruleytam Adana.jpg", "ad": "160_daruleytam_adana.jpg"}
+ ]
 }
