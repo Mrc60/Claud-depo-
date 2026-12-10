@@ -1,3 +1,4 @@
+- ONAY 161 senaryo v2 (haber ajansı cümlesi dahil): TEK1 22:45 "Tamam ver bana şimdi toplu şekilde". Sıradaki: TEK1 ElevenLabs sesi; görsel tarama (#143 görselleri hariç). Hesap: 2
 - ONAY 161 senaryo + daktilo (B): TEK1 22:31 "Tamam dediğin gibi olsun" (soru: A mı B mi, senaryoya geçeyim mi). Senaryo v1 arastirma/161_senaryo.txt, kontrol.py metin 0 hata, ~105 sn; TEK1 onayı bekleniyor. Daktilo sadece 2 sahne (Einstein, İnönü alıntısı). Hesap: 2
 - ONAY 161 mektup görüntüsü: TEK1 22:28 "Metin koyarız ama kaynak yine orayı gösteririz" → görüntü yok, metin ekranda, kaynak BCA 030.10.116.810.3. Hesap: 2
 - ONAY 161 araştırma doğrulama: TEK1 22:19 4 raporu gönderdi (Genspark, Base44, ChatGPT, Manus). arastirma/161_einstein.md: kontrol.py arastirma 161 → 0 hata. Senaryo için TEK1 sözü bekleniyor. Hesap: 2
