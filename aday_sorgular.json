@@ -1,13 +1,24 @@
 {
- "bolum": "159",
+ "bolum": "160",
  "min_w": 300,
- "tur": 6,
- "sorgular": [],
+ "tur": 1,
+ "sorgular": [
+  "Ottoman household servant girl",
+  "Turkish girl servant 1920s",
+  "Ottoman family photograph servant",
+  "Istanbul konak women 1900",
+  "Darüleytam orphanage",
+  "Ottoman orphans 1910s",
+  "Turkish orphans 1920s",
+  "Anatolian village girls 1930s",
+  "Turkish peasant girl photograph",
+  "Turkish women domestic work 1930s",
+  "Ottoman harem servants photograph",
+  "Turkish girls school 1930s",
+  "Sebah Joaillier Turkish women",
+  "Abdullah Freres Ottoman family",
+  "Turkey 1930s village women water"
+ ],
  "incele": [],
- "indir": [
-  {
-   "file": "File:Industries of War - Smoking Material - Turkish leaf tobacco picking department - NARA - 45489653.jpg",
-   "ad": "159_tutun_ayiklama.jpg"
-  }
- ]
+ "indir": []
 }
