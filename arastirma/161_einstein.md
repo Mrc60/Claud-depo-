@@ -37,3 +37,7 @@
 ## Notlar
 - Hukuk/anlam riski: İnönü'yü "reddetti, kötü" diye, Atatürk'ü "efsane" diye sunmamak; belge ne diyorsa o. Asıl mesaj: Türkiye bilim insanlarını aldı, ama hikâye anlatıldığı gibi değil.
 - Raporlardaki hazır Shorts metinleri kullanılmaz (Claude yazar, 3 KONTROL).
+
+## Karar (TEK1 10.12.2026 22:25-22:28)
+- Mektup/cevap görüntüsü KULLANILMAZ (izin yok). Mektup ve cevap cümlesi ekranda yazı olarak verilir.
+- Kaynak gösterilir: Cumhuriyet Arşivi (Devlet Arşivleri Başkanlığı), BCA 030.10.116.810.3. Künye raporlardan (Bali, Erdoğan–Öz aktarımı); açıklamaya girmeden önce Hesap 2 iki yayında kendisi teyit eder.
