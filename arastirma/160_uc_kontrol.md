@@ -1,5 +1,5 @@
 # #160 — 3 KONTROL (Claude ilk taslak) — Hesap 3, 10.12.2026
-senaryo_md5: aec52574f31c7023ec75e72ee97346a0
+senaryo_md5: 293c8b2ddb7ee3dc3cfbbc070962487b
 
 ## 1. KAYNAK
 - Her cümle kaynağından yeniden açıldı (belgeler dalı 160_*.txt; ŞEK tez PDF s.51-52; AYD PDF; K361 RG 11599 PDF). Tarihler birebir: 12 Eylül 1920 (BAY + ŞEK, ikisi de BOA MV 220/85), 1914 Türk Sazı (AYD), 27.12.1963 kabul (K361).
@@ -51,3 +51,6 @@ HUKUK: değişiklik yok; baba genel, kişi adı yok.
 ANLAM: "Hikâyenin belki de en acı yanı" → "belki de" tahmin dili (kontrol.py yasak) çıkarıldı. Kapanış iki soruya bölünmüştü ("Siz ne düşünüyorsunuz?") → tek soru.
 SESLENDİRME: [serious, dramatic] ve [short pause, serious] birleşik etiket → [serious] / [short pause] + [serious]; iki soruya [short pause] eklendi; kapanış sabit cümleye çevrildi ("Yorumlarda buluşalım", "unutmayın" → sabit metin, [calm] ile).
 SÜRE: 260 kelime, ~153 sn.
+
+## Değişiklik 10.12 17:15 (TEK1 17:09 "1 çıkar, 3 de uygunsa çıkar") — kısaltma
+KAYNAK: "Şimdi yeniden düşünelim" bölümü (4 satır, tek kaynaklı şiir özeti) çıkarıldı. İki cümle birleşti: "Yurdakul, 1914'te yayımlanan bir şiirinde bu sözleri başka bir eve verilen küçük bir kıza söyletir" (AYD + KIL; bilgi aynı). HUKUK: değişiklik yok. ANLAM: kapanış sorusu ("kızını başka bir eve veren bir baba...") 1963 bölümünden sonra da açık; baba-kız bağı açılış ve "Birçoğunun vardı" bölümünde kurulu.
