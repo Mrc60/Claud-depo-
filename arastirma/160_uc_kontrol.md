@@ -1,5 +1,5 @@
 # #160 — 3 KONTROL (Claude ilk taslak) — Hesap 3, 10.12.2026
-senaryo_md5: cdf4733926bc71ab4a2c1fbbe9c8c016
+senaryo_md5: 9757b1123e6a2ffeabe61a0aef74c478
 
 ## 1. KAYNAK
 - Her cümle kaynağından yeniden açıldı (belgeler dalı 160_*.txt; ŞEK tez PDF s.51-52; AYD PDF; K361 RG 11599 PDF). Tarihler birebir: 12 Eylül 1920 (BAY + ŞEK, ikisi de BOA MV 220/85), 1914 Türk Sazı (AYD), 27.12.1963 kabul (K361).
@@ -32,3 +32,6 @@ KAYNAK: (1) "adı evlattı ama evlat sayılmazdı ... mirasçı olamazdı": TDV 
 Eklenmeyen (kontrol edildi): yetim sayıları (BAY 11.680 yetimhanedeki çocuk, ŞEK 11.680 toplam yetim: çelişki), "darüleytamlar esas olarak erkekler içindi" (sadece KAR), 1963 sonrası sürmesi (sadece KAR), şiirin "Bir çift öküz uğurunda bir kız kurban oluyor" dizesi (sadece KIL).
 HUKUK: kişi/kurum isnadı yok. ANLAM: "kız ise bir evin işini görecekti" evlatlık verilen her kızın hizmetçi olduğu iması taşıyabilir; ardından gelen "Araştırmacılara göre..." ve denge cümlesi bağlamı veriyor.
 SÜRE: 209 kelime, ~123 sn.
+
+## Değişiklik 10.12 17:00 (TEK1 16:40 "anlaşılır yazsana") — 1963 cümlesi
+KAYNAK: K361 Ek Sözleşme m.1(d) yeniden açıldı: çocuğun "şahsını veya işini istismar maksadiyle bedel mukabilinde veya bedelsiz diğer bir şahsa devrine müsait ... uygulama ve gelenek". "evde çalıştırılsın diye" sadeleştirme: madde "işini istismar" diyor, ev ile sınırlı değil; besleme bağlamında (ev hizmeti) yanlış ima yok. HUKUK: temiz. ANLAM: "yasaklandı" — sözleşme taraf devletleri bu uygulamayı kaldırmakla yükümlü kılıyor (KAR s.399: "1963 yılında çıkarılan bir kanunla yasaklanması"); KAR'ın ifadesiyle uyumlu.
