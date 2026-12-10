@@ -1,17 +1,29 @@
 {
- "bolum": "161",
+ "bolum": "162",
  "min_w": 500,
- "tur": 6,
+ "tur": 1,
  "sorgular": [
-  "Einstein Bundesarchiv",
-  "Einstein Oxford 1933",
-  "Einstein Cromer 1933",
-  "Einstein Nationaal Archief",
-  "Galata Bridge 1930s"
+  "Galata Tower Abdullah Frères",
+  "Galata Tower Sébah Joaillier",
+  "Galata Tower Robertson",
+  "Galata Tower 19th century photograph",
+  "Tour de Galata Constantinople",
+  "Galata Tower Bundesarchiv",
+  "Galata Tower Fortepan",
+  "Galata Tower 1870s",
+  "Panorama Constantinople from Galata tower",
+  "Bosphorus Scutari from Galata",
+  "Scutari Constantinople Abdullah",
+  "Scutari Sébah Joaillier",
+  "Üsküdar 19th century photograph",
+  "Doğancılar Üsküdar",
+  "Okmeydanı",
+  "Ok Meydani Constantinople",
+  "Evliya Çelebi Seyahatname manuscript",
+  "Seyahatname Topkapı",
+  "Hezarfen Ahmed Çelebi",
+  "Lagari Hasan Çelebi"
  ],
  "incele": [],
- "indir": [
-  {"file": "File:Ar05.jpg", "ad": "161_rustow_calisma.jpg"},
-  {"file": "File:Ar07.jpg", "ad": "161_rustow_es.jpg"}
- ]
+ "indir": []
 }
