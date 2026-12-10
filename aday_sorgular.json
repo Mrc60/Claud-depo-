@@ -1,12 +1,21 @@
 {
- "bolum": "160",
- "min_w": 300,
- "tur": 7,
- "sorgular": [],
+ "bolum": "161",
+ "min_w": 500,
+ "tur": 1,
+ "sorgular": [
+  "Albert Einstein 1933",
+  "Albert Einstein 1931 photograph",
+  "Einstein Princeton 1933",
+  "Ismet Inönü 1930s",
+  "İsmet İnönü Başbakan 1933",
+  "Istanbul University 1930s",
+  "German professors Istanbul 1930s",
+  "Ernst Reuter Ankara",
+  "Paris 1933 street",
+  "New York 1933 newspaper",
+  "Bundesarchiv 1933 Universität",
+  "Ankara 1933 Başvekalet"
+ ],
  "incele": [],
- "indir": [
-  {"file": "File:Turkish bride.jpg", "ad": "160_gelin.jpg"},
-  {"file": "File:Studio portrait of models wearing clothing from İstanbul, Ottoman Empire LCCN2004666974.jpg", "ad": "160_istanbul_gelin.jpg"},
-  {"file": "File:Serveti_funun-1893-07-27-1_Darulaceze.jpg", "ad": "160_darulaceze_1893.jpg"}
- ]
+ "indir": []
 }
