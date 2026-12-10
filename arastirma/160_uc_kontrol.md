@@ -1,5 +1,5 @@
 # #160 — 3 KONTROL (Claude ilk taslak) — Hesap 3, 10.12.2026
-senaryo_md5: 475bded9d531e465539f438f0e5d9838
+senaryo_md5: fc2562d38f7e66af7e28e4b1be470e2a
 
 ## 1. KAYNAK
 - Her cümle kaynağından yeniden açıldı (belgeler dalı 160_*.txt; ŞEK tez PDF s.51-52; AYD PDF; K361 RG 11599 PDF). Tarihler birebir: 12 Eylül 1920 (BAY + ŞEK, ikisi de BOA MV 220/85), 1914 Türk Sazı (AYD), 27.12.1963 kabul (K361).
@@ -58,3 +58,6 @@ ANLAM ek: "o baba" gönderimi, çıkarılan bölüm yüzünden boşta kaldı →
 
 ## Değişiklik 10.12 17:20 (TEK1 17:14 "kıza söyletir değil, kız anlatır")
 KAYNAK: bilgi aynı (AYD + KIL: şiirde ahretlik verilen kız konuşur). ANLAM: "şiirinde" ile kurgu olduğu korunuyor. SESLENDİRME: "Yurdakulun" kesmesiz.
+
+## Değişiklik 10.12 17:25 (TEK1 17:18 "denge cümlesinden direkt Peki geçişi saçma")
+Sıra değişti: denge cümlesi önce, "Ama araştırmacılara göre ... sömürü" sonra; soru sömürü cümlesinden sonra geliyor. Yeni bilgi yok. ANLAM: denge yine var, sonuç cümlesi yasak sorusuna doğal köprü.
