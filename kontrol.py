@@ -810,7 +810,7 @@ def damga_kontrol():
         hata("KURALLAR OKUNMADI: önce `python3 oturum.py N` çalıştır (kuralları basar, damga yazar)"); return
     x = open(d).read().split()
     h = hashlib.md5()
-    for f in ["CLAUDE.md", "HAFIZA.md", "INCE_AYARLAR.md", "beceriler/yorum-cevapla/SKILL.md"]:
+    for f in ["KURAL_KARTI.md", "CLAUDE.md", "HAFIZA.md", "INCE_AYARLAR.md", "beceriler/yorum-cevapla/SKILL.md"]:  # oturum.py KURAL_DOSYALARI ile aynı olmalı (10.12.2026)
         p = os.path.join(KOK, f)
         if os.path.exists(p): h.update(open(p, "rb").read())
     if len(x) < 2 or x[1] != h.hexdigest()[:10]:

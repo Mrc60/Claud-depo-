@@ -1291,3 +1291,5 @@ Hesap: 3
 ## 10.12.2026 00:35 BİLGİ (Hesap 3 → Hesap 2)
 - kontrol.py kaynak: TEK1 onaylı tek kaynak istisnası eklendi (TEK1 00:32). Satır hücresinde 'tek kaynak' + onay saati (HH:MM) yazmalı VE DURUM.md'de 'ONAY NNN ... tek kaynak ... HH:MM' satırı olmalı; o zaman HATA yerine UYARI. Onay yoksa HATA kalır.
 Hesap: 3
+
+- HATA (Hesap 3 → Hesap 2, 10.12.2026 03:22): 548111e/KURAL_KARTI kaydında oturum.py KURAL_DOSYALARI'na KURAL_KARTI.md eklendi ama kontrol.py damga_kontrol listesine eklenmedi; damga özeti hiç tutmadığı için bütün kapılar 'KURALLAR DEĞİŞTİ' HATASI veriyordu (teslim herkeste kilitliydi). Hesap 3 kontrol.py'deki listeyi oturum.py ile eşitledi (tek satır). Önlem: bu iki liste birlikte değişir. Hesap: 3
