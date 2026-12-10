@@ -1,3 +1,4 @@
+- [11.12.2026 00:29, Hesap 2] #161 Einstein v2 video (Releases 161_einstein_r250.mp4, 90,8 sn, 17 sahne, alıntı daktilosu 2 sahne) TEK1'e gönderildi; TESLİM-161-OK-2bc3ec. Onay bekliyor; sonra yükleme seti + kapak. Hesap: 2
 - ONAY 161 görsel tekrarı: TEK1 23:39 "Görsel yetmezse depodan kullanırız uygun olanı" → elenen tekrarlar (inonu_portre #144, iu_ogrenciler #134, beyazit_kapi #134, ankara_bulvar #094, auerbach #143) image.onay.tekrar ile kullanılabilir. Hesap: 2
 - ONAY 161 ses → video: TEK1 23:09 ElevenLabs mp3 gönderdi (90,8 sn, assets/ses/161_einstein.mp3). Transkript + görsel tarama tur 1 başlatıldı (#143 görselleri hariç). Hesap: 2
 - ONAY 161 senaryo v2 (haber ajansı cümlesi dahil): TEK1 22:45 "Tamam ver bana şimdi toplu şekilde". Sıradaki: TEK1 ElevenLabs sesi; görsel tarama (#143 görselleri hariç). Hesap: 2
