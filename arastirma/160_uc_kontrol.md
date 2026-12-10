@@ -1,5 +1,5 @@
 # #160 — 3 KONTROL (Claude ilk taslak) — Hesap 3, 10.12.2026
-senaryo_md5: 9ea3e72451b138feaa6964c05036d3a9
+senaryo_md5: cdf4733926bc71ab4a2c1fbbe9c8c016
 
 ## 1. KAYNAK
 - Her cümle kaynağından yeniden açıldı (belgeler dalı 160_*.txt; ŞEK tez PDF s.51-52; AYD PDF; K361 RG 11599 PDF). Tarihler birebir: 12 Eylül 1920 (BAY + ŞEK, ikisi de BOA MV 220/85), 1914 Türk Sazı (AYD), 27.12.1963 kabul (K361).
@@ -26,3 +26,9 @@ SONUÇ: TEMİZ
 - Kapanış sorusu videoda cevaplanmıyor (iki yön de gösterildi), mağdurun (kızın) yaşadığını soruyor.
 - Süre: 185 kelime, tahmini ~109 sn (#159 ile benzer).
 SONUÇ: TEMİZ
+
+## Değişiklik 10.12 16:55 (TEK1 16:30 "eklemediğin vurgu, derin anlam varsa ekle") — 3 kontrol yeniden
+KAYNAK: (1) "adı evlattı ama evlat sayılmazdı ... mirasçı olamazdı": TDV s.529 ve BAY s.23-24 yeniden açıldı; ikisi de mirasçılık yok, sadece vasiyet diyor. Dönem "Osmanlı hukukunda" diye sınırlandı (1926 Medeni Kanun sonrası evlat edinilen mirasçı olur; yanlış ima yok). (2) "oğlan meslek, kız ev işi": ŞEK s.52 (kızlar evlatlık, erkekler esnafa çırak) + KAR s.400; cümle kararın doğrudan sonucu, yeni bilgi yok.
+Eklenmeyen (kontrol edildi): yetim sayıları (BAY 11.680 yetimhanedeki çocuk, ŞEK 11.680 toplam yetim: çelişki), "darüleytamlar esas olarak erkekler içindi" (sadece KAR), 1963 sonrası sürmesi (sadece KAR), şiirin "Bir çift öküz uğurunda bir kız kurban oluyor" dizesi (sadece KIL).
+HUKUK: kişi/kurum isnadı yok. ANLAM: "kız ise bir evin işini görecekti" evlatlık verilen her kızın hizmetçi olduğu iması taşıyabilir; ardından gelen "Araştırmacılara göre..." ve denge cümlesi bağlamı veriyor.
+SÜRE: 209 kelime, ~123 sn.
