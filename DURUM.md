@@ -785,3 +785,5 @@ TEK1: "hemen senle video yapmayacağım, eksiksiz kaydet". Video YAPILMADI; plan
 - ONAY 160 RG belgesi benzerlik: TEK1 18:58 "Onaylıyorum, kullan". Hesap: 3
 - ONAY 160 sahne 14 uzatma: TEK1 19:04 "Uzat" (091_kadinlar çıktı, 126_koy_kadinlar 11,7 sn). Hesap: 3
 - ONAY 160 tek kaynak şiir dizesi ("Benim birkaç yıllığımla babam öküz alacak!", KIL): TEK1 19:45 "Onaylıyorum, kalsın". Hesap: 3
+- ONAY 160 yükleme seti + kapak: TEK1 20:05 "Setleri ver". Hesap: 3
+- 10.12.2026 20:1x (Hesap 3) #160 set verildi (arastirma/set160.txt, kontrol.py set 0 hata, FB/IG 269 bayt). Kapak görselleri: 1 kız gravürü 1878 (Biseo), 2 Bilecik kız, 3 Üsküdar Kız Sanayi Mektebi, 4 köylü anne-çocuk. Önerilen kapak renk: yemeni gülü #C9707D / ocak külü #4A4E52; ton soğuk kül grisi. Başlık TEK1 onayı bekleniyor. Hesap: 3
