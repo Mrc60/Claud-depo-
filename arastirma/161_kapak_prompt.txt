@@ -1,0 +1,35 @@
+1. KAPAK: NORMAL 9:16 (YouTube, Instagram, Facebook için)
+Bu kapağı KENDİ GÖRSEL ÜRETİM ARACINLA tasarla. Python, kod ya da basit kolaj kullanma. Dikkat çekici, sinematik, profesyonel bir YouTube Shorts kapağı istiyorum.
+
+ÖLÇÜ: Dikey, 1080 x 1920 piksel (9:16).
+
+YERLEŞİM HARİTASI (yukarıdan aşağıya, piksel olarak; buna AYNEN uy):
+- 0-135 px: BOŞ BÖLGE. Sadece düz kâğıt dokusu ya da düz gökyüzü. Burada yazı, fotoğraf, logo, ay, minare, kubbe ya da siluet OLMAYACAK.
+- 135-760 px: ÜST BÖLGE: ana fotoğraf (pipolu Albert Einstein portresi, 1933) ve dekor.
+- 770-1150 px: BAŞLIK (kapağın tam ortası).
+- 1160-1550 px: ALT BÖLGE: diğer fotoğraflar (İsmet İnönü portresi ve 1933 Berlin'de gece yanan kitap yığını).
+- 1560-1630 px: "Sıradan Değil" yazısı. Yazının alt kenarı 1630. pikselde bitsin.
+- 1630-1920 px: BOŞ BÖLGE. Sadece düz kâğıt dokusu. Burada yazı, fotoğraf ya da fotoğraf kenarı OLMAYACAK.
+
+STİL: 1900'lerin başından kalma eski bir gazete ya da afiş havası. Genel renk tonu: soğuk arşiv grisi; eski bir arşiv dosyasının haki kartonu ve sararmamış fildişi mektup kâğıdı gibi, ağırbaşlı ve gizemli bir hava. Bütün kapak sarı-kahverengi sepya OLMASIN. Kâğıt dokusu, kapağın dış kenarlarında hafif yıpranma izleri, hafif gren. Derinlik, ışık ve gölge olsun; düz ve boş görünmesin.
+
+FOTOĞRAFLAR: Verdiğim görsel ya da görsellerin HEPSİNİ kullan. Fotoğrafları çerçeve, kart, beyaz kenar, kutu ya da yırtık kâğıt parçası içine KOYMA. Fotoğraflar arka plana yumuşakça karışsın; kenarları sis, gölge ve kâğıt dokusu içinde eriyip kaybolsun. Kapak, ayrı ayrı yapıştırılmış fotoğraflar gibi değil, tek parça eski bir afiş gibi görünsün. Einstein portresi en büyük olsun ve üst bölgede dursun; İnönü portresi ve Berlin'deki kitap yakma fotoğrafı alt bölgede dursun. Fotoğraflardaki kişileri, yüzleri, kıyafetleri ve mekânları DEĞİŞTİRME; yeni kişi ÜRETME. Yüzler kesilmesin. Fotoğraflar siyah-beyaz kalsın (genel tona uyabilir), renklendirme yok.
+
+DEKOR: Soluk, eski bir mektup kâğıdı kenarı, silik daktilo harfleri (okunacak gerçek metin değil) ve bir arşiv dosyası köşesi eklenebilir, ama sadece 135-760 px arasında. Dekorda insan figürü üretme. Logo ya da arma koyma.
+
+BAŞLIK: 770-1150 px arasında, çok büyük, iki satır:
+1. satır: EINSTEIN'IN
+2. satır: "ATATÜRK'E" MEKTUBU
+- 1. satır (EINSTEIN'IN): mektup kâğıdı fildişi (#EFE6D2) renkli harfler (koyu mürekkep gölgesiyle okunur kalsın).
+- 2. satır ("ATATÜRK'E" MEKTUBU): kırık beyaz harfler, arkasında arşiv dosyası hakisi (#7A7351) fırça darbesi bant. Tırnak işaretleri de aynı yazı tipiyle, net görünsün.
+- Yazı tipi: 1930-40'lar Türk gazete manşeti gibi tırnaklı (serif), KALIN ve dolgun, matbaa baskısı harf, hafif mürekkep dokusu. İnce yazı YOK. Tek bir yazı ailesi. Süslü, el yazısı, dekoratif, modern, yuvarlak, sans-serif, parlak, neon, beyaz konturlu ya da üç boyutlu yazı YOK.
+- ÜST SATIR DA ALT SATIR DA AYNI ÖLÇÜDE ÇOK BÜYÜK VE ÇOK KALIN olsun; satırlardan biri küçük ya da ince kalmasın. Harfler ÇOK ESKİ görünsün: yüz yıllık gazete manşeti gibi, eski kurşun harf matbaa baskısı, mürekkebin kâğıda düzensiz işlediği kenarlar, yer yer silik ve aşınmış harf yüzeyleri, hafif mürekkep taşması. Yeni basılmış, temiz, dijital yazı gibi DURMASIN. Ama her harf net okunsun.
+- İki satır arasında belirgin boşluk olsun (en az bir harf yüksekliğinin yarısı kadar); satırlar, harfler ve fırça bandı birbirine değmesin, iç içe girmesin.
+
+ALT YAZI: Küçük ve kalın: "Sıradan Değil". Bu yazının ALT KENARI kapağın en altından yüksekliğin %15'i kadar yukarıda olsun (1630. piksel); yazının altında sadece kâğıt dokusu kalsın. Alttaki fotoğraflar da bu yazının üstünde bitsin.
+
+DOĞALLIK: Kapak yapay zekâ ile yapılmış gibi görünmesin: gerçek eski fotoğraf ve eski matbaa baskısı gibi doğal dursun; plastik, aşırı pürüzsüz, parlak, fazla keskin ya da yapay ışıklı görüntü olmasın.
+
+SON KONTROL (göndermeden önce kendin bak): (1) En üstteki 135 pikselde hiçbir şey yok mu? (2) En alttaki 290 pikselde hiçbir şey yok mu? (3) Başlık tam ortada mı? (4) Verdiğim görsel ya da görsellerin hepsi var mı? (5) Hiçbir fotoğrafın etrafında çerçeve ya da kart kenarı yok mu? (6) Başlığın iki satırı arasında boşluk var mı, iç içe girmiyor mu? Biri tutmuyorsa düzelt, sonra gönder.
+
+Cevabını bana kopyalanabilir formatta ver.
