@@ -175,4 +175,5 @@ Bilgiler henüz doğrulanmadı. Sıra TEK1'in kararı. Görsel: Commons taramas�
 | "Eti senin, kemiği benim" | YAPILDI: 084_okul_ceza açılışı bu söz (Hesap 2 tekrar önerdi, hata); ancak usta-çırak tarafı işlenmedi | - |
 | Solaklara zorla sağ el (okullar) | gündelik, aşağılama; akademik kaynak var mı bakılacak | taranmadı |
 | 145 | İstanbul Sözleşmesi: ilk onaylayan ülke (TBMM 2011, 246 kabul 1 çekimser), ilk çekilen ülke (20.03.2021 Cumhurbaşkanı kararı, 01.07.2021), Danıştay 3'e 2 | BEKLİYOR: TEK1 10.12.2026 20:24 "sonra yapalım unutturma"; FB para kazanma incelemesi bitince (14.01.2027 sonrası); taraf tutmayan belgeli kronoloji; yaşayan siyasetçi + cinsiyet/din tartışması, 3 KONTROL özellikle hukuk |
-| 146 | Hezarfen Ahmed Çelebi gerçekten uçtu mu (Mit Avı) | SEÇİLDİ #161 (TEK1 10.12 21:27) |
+| 146 | Hezarfen Ahmed Çelebi gerçekten uçtu mu (Mit Avı) | SEÇİLDİ #162 (TEK1 10.12 21:27; Einstein öne alındı) |
+| 147 | Einstein 1933 mektubu: Atatürk'e mi, İnönü'ye mi; cevap olumsuzdu (Mit Avı) | SEÇİLDİ #161 (TEK1 10.12 21:42) |
