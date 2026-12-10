@@ -21,7 +21,7 @@
   "kesimler": [
    [
     [
-     0.0,
+     0,
      4.94
     ]
    ],
@@ -46,18 +46,24 @@
    [
     [
      22.38,
+     28.9
+    ]
+   ],
+   [
+    [
+     28.9,
      33.52
     ]
    ],
    [
     [
      33.52,
-     38.44
+     41.2
     ]
    ],
    [
     [
-     38.44,
+     41.2,
      47.0
     ]
    ],
@@ -76,6 +82,12 @@
    [
     [
      61.5,
+     69.2
+    ]
+   ],
+   [
+    [
+     69.2,
      76.52
     ]
    ],
@@ -88,18 +100,18 @@
    [
     [
      84.04,
-     90.94
+     90.9
     ]
    ],
    [
     [
-     90.94,
-     99.08
+     90.9,
+     98.8
     ]
    ],
    [
     [
-     99.08,
+     98.8,
      106.68
     ]
    ]
@@ -114,7 +126,7 @@
    "gorunen": "Cibali Tütün Fabrikasının kadın işçileri",
    "bolumler": [
     {
-     "start": 0.0,
+     "start": 0,
      "end": 2.44,
      "n": 4
     },
@@ -278,11 +290,28 @@
    }
   },
   {
-   "say": "Peki bu yasağı çiğneyenleri ne bekliyordu? Arşiv belgelerine dayanan bir araştırmaya göre, 1934te İslahiyede jandarma kaçakçılarla çatıştı.",
-   "caption": "Peki bu yasağı çiğneyenleri ne bekliyordu? Arşiv belgelerine dayanan bir araştırmaya göre, 1934'te İslahiye'de jandarma kaçakçılarla çatıştı.",
+   "say": "Peki bu yasağı çiğneyenleri ne bekliyordu? Arşiv belgelerine dayanan bir araştırmaya göre,",
+   "caption": "Peki bu yasağı çiğneyenleri ne bekliyordu? Arşiv belgelerine dayanan bir araştırmaya göre,",
    "key": [],
    "scene": "photo",
-   "gorunen": "Osmanlı jandarması, tüfekli, kapı önünde",
+   "gorunen": "Gravür: kahvehanede uzun çubukla tütün içen adamlar",
+   "image": {
+    "local": "assets/belgeler/159_kahvehane_b.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.12,
+     0.02,
+     0.508,
+     0.9
+    ],
+    "baslik": "Boğaz'da bir Türk kahvehanesi, gravür, 1838 · Edmund Spencer, Commons, kamu malı",
+    "kaynak": "Edmund Spencer, Travels in the Western Caucasus",
+    "lisans": "Kamu malı",
+    "onay": {
+     "temsili": "TEK1 10.12 00:04 (\"temsili de girsin\")"
+    }
+   },
    "bolumler": [
     {
      "start": 22.38,
@@ -296,11 +325,20 @@
     },
     {
      "start": 26.94,
-     "end": 28.94,
+     "end": 28.9,
      "n": 4
-    },
+    }
+   ]
+  },
+  {
+   "say": "1934te İslahiyede jandarma kaçakçılarla çatıştı.",
+   "caption": "1934'te İslahiye'de jandarma kaçakçılarla çatıştı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Osmanlı jandarması, tüfekli, kapı önünde",
+   "bolumler": [
     {
-     "start": 28.94,
+     "start": 28.9,
      "end": 32.52,
      "n": 4
     },
@@ -330,8 +368,8 @@
    }
   },
   {
-   "say": "Ele geçirilenler arasında 10 torba kaçak sigara kâğıdı vardı.",
-   "caption": "Ele geçirilenler arasında 10 torba kaçak sigara kâğıdı vardı.",
+   "say": "Ele geçirilenler arasında 10 torba kaçak sigara kâğıdı vardı. 1938de yasak daha da ileri gitti.",
+   "caption": "Ele geçirilenler arasında 10 torba kaçak sigara kâğıdı vardı. 1938'de yasak daha da ileri gitti.",
    "key": [],
    "scene": "photo",
    "gorunen": "Sarı Zig-Zag sigara kâğıdı paketi",
@@ -348,8 +386,13 @@
     },
     {
      "start": 36.92,
-     "end": 38.44,
-     "n": 1
+     "end": 40.16,
+     "n": 4
+    },
+    {
+     "start": 40.16,
+     "end": 41.2,
+     "n": 3
     }
    ],
    "image": {
@@ -371,31 +414,26 @@
    }
   },
   {
-   "say": "1938de yasak daha da ileri gitti. Sigara kâğıdı yapmak, satmak, saklamak, hatta kullanmak bile yasaktı.",
-   "caption": "1938'de yasak daha da ileri gitti. Sigara kâğıdı yapmak, satmak, saklamak, hatta kullanmak bile yasaktı.",
+   "say": "Sigara kâğıdı yapmak, satmak, saklamak, hatta kullanmak bile yasaktı.",
+   "caption": "Sigara kâğıdı yapmak, satmak, saklamak, hatta kullanmak bile yasaktı.",
    "key": [],
    "scene": "photo",
    "gorunen": "3437 sayılı kanunun 8. maddesi",
    "bolumler": [
     {
-     "start": 38.44,
-     "end": 40.36,
+     "start": 41.2,
+     "end": 43.86,
      "n": 4
     },
     {
-     "start": 40.36,
-     "end": 42.22,
+     "start": 43.86,
+     "end": 45.92,
      "n": 4
     },
     {
-     "start": 42.22,
-     "end": 45.02,
-     "n": 4
-    },
-    {
-     "start": 45.02,
+     "start": 45.92,
      "end": 47.0,
-     "n": 3
+     "n": 1
     }
    ],
    "image": {
@@ -503,11 +541,11 @@
    }
   },
   {
-   "say": "Peki bu hesap gerçekte nasıl işledi? 1961de Yargıtaya kadar ulaşan bir davada bir evde 172 defter kaçak sigara kâğıdı bulundu. Toplam tam 14.620 yaprak.",
-   "caption": "Peki bu hesap gerçekte nasıl işledi? 1961'de Yargıtay'a kadar ulaşan bir davada bir evde 172 defter kaçak sigara kâğıdı bulundu. Toplam tam 14.620 yaprak.",
+   "say": "Peki bu hesap gerçekte nasıl işledi? 1961de Yargıtaya kadar ulaşan bir davada bir evde",
+   "caption": "Peki bu hesap gerçekte nasıl işledi? 1961'de Yargıtay'a kadar ulaşan bir davada bir evde",
    "key": [],
    "scene": "photo",
-   "gorunen": "Yargıtay kararı: 172 defter kaçak sigara kâğıdı",
+   "gorunen": "Yargıtay kararı (sanık adı kapatıldı): 172 defter kaçak sigara kâğıdı",
    "bolumler": [
     {
      "start": 61.5,
@@ -526,22 +564,12 @@
     },
     {
      "start": 68.44,
-     "end": 70.56,
-     "n": 4
-    },
-    {
-     "start": 70.56,
-     "end": 72.62,
-     "n": 4
-    },
-    {
-     "start": 72.62,
-     "end": 76.52,
-     "n": 4
+     "end": 69.2,
+     "n": 2
     }
    ],
    "image": {
-    "local": "assets/belgeler/159_belge_yargitay_172.jpg",
+    "local": "assets/belgeler/159_belge_yargitay_172_adsiz.jpg",
     "fit": "doldur",
     "hiz": 0.5,
     "kirp": [
@@ -559,6 +587,47 @@
       0.81
      ],
      "son": 0.3
+    }
+   }
+  },
+  {
+   "say": "172 defter kaçak sigara kâğıdı bulundu. Toplam tam 14.620 yaprak.",
+   "caption": "172 defter kaçak sigara kâğıdı bulundu. Toplam tam 14.620 yaprak.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Eski sigara kâğıdı defteri (Zig-Zag, Braunstein)",
+   "bolumler": [
+    {
+     "start": 69.2,
+     "end": 71.4,
+     "n": 4
+    },
+    {
+     "start": 71.4,
+     "end": 73.8,
+     "n": 4
+    },
+    {
+     "start": 73.8,
+     "end": 76.52,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/159_braunstein_kirmizi.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.08,
+     0,
+     0.92,
+     1
+    ],
+    "baslik": "Zig-Zag sigara kâğıdı defteri, Braunstein Frères · Commons, CC BY-SA 3.0",
+    "kaynak": "Commons",
+    "lisans": "CC BY-SA 3.0",
+    "onay": {
+     "renkli": "TEK1 10.12 00:20 (16 görsel seçimi, renkli ürün fotoğrafı)"
     }
    }
   },
@@ -624,7 +693,7 @@
     },
     {
      "start": 89.38,
-     "end": 90.94,
+     "end": 90.9,
      "n": 3
     }
    ],
@@ -658,10 +727,10 @@
    "caption": "Peki sizce 172 defter sigara kâğıdı için 5 ay hapis adil miydi, yoksa fazlasıyla ağır mı?",
    "key": [],
    "scene": "photo",
-   "gorunen": "Kırmızı Zig-Zag sigara kâğıdı defteri",
+   "gorunen": "Depoda üst üste dizilmiş tütün balyaları",
    "bolumler": [
     {
-     "start": 90.94,
+     "start": 90.9,
      "end": 93.34,
      "n": 4
     },
@@ -677,48 +746,7 @@
     },
     {
      "start": 96.68,
-     "end": 99.08,
-     "n": 4
-    }
-   ],
-   "image": {
-    "local": "assets/belgeler/159_braunstein_kirmizi.jpg",
-    "fit": "doldur",
-    "hiz": 1.0,
-    "kirp": [
-     0.08,
-     0,
-     0.92,
-     1
-    ],
-    "baslik": "Zig-Zag sigara kâğıdı defteri, Braunstein Frères · Commons, CC BY-SA 3.0",
-    "kaynak": "Commons",
-    "lisans": "CC BY-SA 3.0",
-    "onay": {
-     "renkli": "TEK1 10.12 00:20 (16 görsel seçimi, renkli ürün fotoğrafı)"
-    }
-   }
-  },
-  {
-   "say": "Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
-   "caption": "Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
-   "key": [],
-   "scene": "photo",
-   "gorunen": "Depoda üst üste dizilmiş tütün balyaları",
-   "bolumler": [
-    {
-     "start": 99.08,
-     "end": 102.2,
-     "n": 4
-    },
-    {
-     "start": 102.2,
-     "end": 104.62,
-     "n": 4
-    },
-    {
-     "start": 104.62,
-     "end": 106.68,
+     "end": 98.8,
      "n": 4
     }
    ],
@@ -739,6 +767,47 @@
      "temsili": "TEK1 10.12 00:04 (\"temsili de girsin\")"
     }
    }
+  },
+  {
+   "say": "Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "caption": "Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Tütün fabrikası içi, makineler ve bir işçi",
+   "image": {
+    "local": "assets/belgeler/159_tutun_ayiklama.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.335,
+     0.09,
+     0.588,
+     0.74
+    ],
+    "baslik": "Türk yaprak tütünü ayıklama bölümü, 1918 · NARA, Commons, kamu malı",
+    "kaynak": "NARA",
+    "lisans": "Kamu malı",
+    "onay": {
+     "temsili": "TEK1 10.12 00:04 (\"temsili de girsin\")"
+    }
+   },
+   "bolumler": [
+    {
+     "start": 98.8,
+     "end": 102.2,
+     "n": 4
+    },
+    {
+     "start": 102.2,
+     "end": 104.62,
+     "n": 4
+    },
+    {
+     "start": 104.62,
+     "end": 106.68,
+     "n": 4
+    }
+   ]
   }
  ]
 }
