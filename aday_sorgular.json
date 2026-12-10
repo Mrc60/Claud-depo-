@@ -1,22 +1,17 @@
 {
  "bolum": "160",
  "min_w": 300,
- "tur": 2,
+ "tur": 3,
  "sorgular": [
-  "Darülaceze",
-  "Mehmed Emin Yurdakul",
-  "Reşat Nuri Güntekin",
-  "Hanımlara Mahsus Gazete",
-  "Ottoman servant woman photograph",
-  "Turkish maid 1900s",
-  "Ottoman girls 1900s photograph",
-  "Istanbul konak interior 1900"
+  "Mehmet Emin Yurdakul",
+  "Darüleytam",
+  "orphans Constantinople 1919",
+  "Turkish village girl photograph",
+  "Anatolian girl 1920s",
+  "Ottoman girl carrying water",
+  "Turkish child labour 1930s",
+  "kız sanayi mektebi"
  ],
  "incele": [],
- "indir": [
-  {"file": "File:Serveti_funun-1893-07-27-1_Darulaceze.jpg", "ad": "160_darulaceze_1893.jpg"},
-  {"file": "File:Darülaceze Building.jpg", "ad": "160_darulaceze_bina.jpg"},
-  {"file": "File:Constantinople(1878)-girl.png", "ad": "160_kiz_1878.png"},
-  {"file": "File:Daruleytam Adana.jpg", "ad": "160_daruleytam_adana.jpg"}
- ]
+ "indir": []
 }
