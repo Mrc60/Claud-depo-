@@ -143,7 +143,7 @@
 
 - [04.12.2026, TEK1] Araştırma promptlarına 'kaynağı kendin oku, okumadığını okunmuş gösterme, alıntı uydurma' satırları her zaman eklenir (CLAUDE.md bölüm 2).
 
-- [05.12.2026, TEK1] Senaryolar #146 Onbeşliler akışıyla yazılır: bilineni söyleyen açılış + "size … söylesem?" hitabı, bölüm başında soru → cevap, "Demek ki" ara sonuç, denge cümlesi, kapanışta "Peki, asıl soru şu:" + iki yorum arasında seçim. Ayrıntı CLAUDE.md 5 SORU-CEVAP AKIŞI.
+- [05.12.2026, TEK1] Senaryolar #146 Onbeşliler akışıyla yazılır: bilineni söyleyen açılış (10.12.2026: "size … söylesem?" hitabı İPTAL, yazılmaz), bölüm başında soru → cevap, "Demek ki" ara sonuç, denge cümlesi, kapanışta "Peki, asıl soru şu:" + iki yorum arasında seçim. Ayrıntı CLAUDE.md 5 SORU-CEVAP AKIŞI.
 
 - [05.12.2026, TEK1, kesin] Senaryo TEK1'e gitmeden önce 3 KONTROL (1 KAYNAK, 2 HUKUK, 3 ANLAM) → arastirma/NNN_uc_kontrol.md (senaryo_md5 ile). Atlama yok; hassas konu, dava/uyarı riski. kontrol.py metin zorunlu tutar. Ayrıntı CLAUDE.md bölüm 5.
 - [05.12.2026, TEK1] Senaryo önce Claude (3 kontrol, güzel akış); TEK1 beğenmezse GPT'ye yazdırır, Claude GPT metnini 3 kontrol + seslendirme uygunluğu + kontrol.py ile denetler, değişiklikleri satır satır gösterir. Ayrıntı CLAUDE.md 5.
@@ -211,3 +211,4 @@
 - HATA (10.12.2026, Hesap 2): #161 raporunun başına saati tahminle yazdım ([22:52]; gerçek saat 22:2x'ten önceydi). Önlem: her rapordan hemen önce current_time ile saati al, tahmin yazma.
 - HATA (10.12.2026, Hesap 2): #161'de "arşiv izni yok, izin isteyelim" dedim ama kuralı açıp okumamıştım. Okununca: Arşivlerden Yararlanma Yönetmeliği (RG 02.10.2021) m.12/2 "örneklerini aldıkları belgeleri çoğaltıp ticari amaçla kullanamazlar". Önlem: arşiv/lisans hükmünü mevzuatı açmadan verme; Devlet Arşivleri belge görüntüsü para kazanan videoya ancak Başkanlığın yazılı izniyle girer.
 - HATA (10.12.2026, Hesap 2): #161 Einstein fikrini önerirken #143 (1933 üniversite, Schwartz, Alman bilim insanları) ile örtüşmeyi yakalamadım; TEK1 buldu. Sebep: kontrol.py fikir metin eşleşmesinde bütün kelimeleri istiyordu ve tek başlık kelimeli eşleşmeyi başka uyarı varken atıyordu. Önlem: kontrol.py fikir düzeltildi (metinde kelimelerin yarısı + 3 ortak kelime yeter, atılmaz); #161'den #143 tekrarı cümleler ve görseller çıkarıldı.
+- [10.12.2026 22:57, TEK1] "Peki ya size … söylesem?" gibi kalıp kanca/hitap cümlesi yazma ("Bu tür şeyler yazma"). CLAUDE.md 5 KALIP KANCA YOK.

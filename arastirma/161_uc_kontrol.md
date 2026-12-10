@@ -1,5 +1,5 @@
 # #161 — 3 KONTROL (Claude ilk taslak) — Hesap 2, 10.12.2026
-senaryo_md5: 5ef9221d95a12e084b059672fe102267
+senaryo_md5: d56eab1efc308e5c6fc07f398c7b96d2
 
 ## 1. KAYNAK
 - Her cümle kaynağından yeniden açıldı (RJM, CIT, YV, JTA, PT, PMC, FUB, EVR, HNN, FRA, RA; tablo: 161_kaynak_tablosu.md).
@@ -37,3 +37,6 @@ SONUÇ: TEMİZ
 - AKIŞ: "Peki ya size ... söylesem?" kancası ve "Peki, asıl soru şu:" geri eklendi (EN GÜÇLÜ GİRİŞ kuralı); TEK1'e bildirildi, istemezse çıkar.
 - HUKUK: "Nazi zulmünden" — tarihsel olgu, kişi isnadı yok. TEMİZ.
 SONUÇ: TEMİZ
+
+## Değişiklik 10.12 22:58 (TEK1 22:57 "Bu tür şeyler yazma")
+- "Peki ya size ... söylesem?" ve "Peki, asıl soru şu:" çıkarıldı. Bilgi değişmedi; KAYNAK/HUKUK/ANLAM aynı. SONUÇ: TEMİZ

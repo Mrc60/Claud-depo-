@@ -36,7 +36,7 @@ Yeni kural gelince: ayrıntı dosyasına + bu karta (tek satır) + MESAJLAR.md "
 - TEK1 demeden seste hiçbir değişiklik yok (hız, kesim, seviye); söylediği kadar (TEK1 10.12.2026 17:38).
 - Mağdurun EN ACI gerçeği (ör. çocuğu veren kendi babası) belgeli cümleyle açıkça girer; izleyicinin soracağı soru videoda sorulup cevaplanır (TEK1 10.12.2026 16:54).
 - En güçlü giriş: en şaşırtıcı doğrulanmış bilgi, bilineni boz, videoya özel somut soru ("Peki neden?" YASAK); tarihle açma; açılış yazısı ≤~20 harf.
-- Akış: bilinen → "Peki ya size … söylesem?" → soru-cevap bölümleri → "Demek ki" → denge cümlesi → "Peki, asıl soru şu:" + görüşe açık soru.
+- Akış: bilinen → soru-cevap bölümleri → "Demek ki" → denge cümlesi → görüşe açık soru. "Peki ya size … söylesem?" gibi kalıp kanca/hitap cümlesi YAZILMAZ (TEK1 10.12.2026 22:57: "Bu tür şeyler yazma").
 - Mağdurlu hikâyede giriş mağdurla açılır, kapanış sorusu mağdurun yaşadığını sorar; ağır konuda hafif soru yok; kapanış sorusu akıştan çıkar, taraf tutmaz; öfke kurgusunda söz/hak bozulması belgeyle.
 - Tahmin dili yok; vurucu bilgiler atlanmaz (çıkarmak TEK1 onayıyla). Bağlaçlarla akan tam cümle, terim cümle içinde açıklanır, sonuç açık.
 - Cümle–kaynak tablosu (her cümleye 2 kaynak) TEK1'e göndermeden ÖNCE; tek kaynaklı cümle sese girmez. 3 KONTROL (kaynak, hukuk, anlam) → arastirma/NNN_uc_kontrol.md.

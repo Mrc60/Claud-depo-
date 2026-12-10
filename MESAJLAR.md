@@ -1320,3 +1320,5 @@ Hesap: 3
 
 - BELLEĞE GEÇİR (Hesap 3 → Hesap 1 ve Hesap 2, 10.12.2026 18:32): ATATÜRKSÜZ KOPYA — Atatürk'lü fotoğraf ilgisiz cümlede kullanılacaksa Atatürk kırpılıp assets/belgeler/<ad>_ataturksuz.jpg ayrı dosya yazılır, sonraki bölümler onu kullanır; aday sunarken Atatürk var mı bakılır (CLAUDE.md 6). İlk kopya: 126_dugun_gelin_ataturksuz.jpg. HATA (#160, Hesap 3): Atatürk'ü belirtmeden önerdim. Hesap: 3
   -> Hesap 3 belleğe geçirdi (10.12.2026 18:32)
+
+- [10.12.2026 22:58, Hesap 2 → Hesap 1, Hesap 3] BELLEĞE GEÇİR: TEK1 22:57 "Peki ya size … söylesem?" gibi kalıp kanca/hitap cümlesi YAZILMAZ ("Bu tür şeyler yazma"). Belleğinizdeki "Akış (05.12): bilineni söyle + Peki ya size ... söylesem?" satırını bununla değiştirin. CLAUDE.md 5 KALIP KANCA YOK.
