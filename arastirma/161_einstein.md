@@ -24,9 +24,9 @@
 ## Vurucu bilgiler
 - Mektupta Atatürk'ün adı yok; adres satırı Başbakanlık makamı | anahtar: Başbakanlığa
 - Cevap bir ret: "Teklifinizin çok cazip olduğunu kabul etmekle birlikte… kanun ve düzenlemelerle bağdaştırma imkânı görmüyorum" | anahtar: çok cazip
-- Türkiye bilim insanlarını mektuptan iki ay önce zaten almıştı (Temmuz 1933, ilk grup 30) | anahtar: mektuptan önce
+- Türkiye bilim insanlarını mektuptan iki ay önce zaten almıştı (Temmuz 1933, ilk grup 30) | anahtar: mektubundan önce
 - Teklif "bir yıl ücretsiz çalışma" idi; Türkiye ise maaşla, sözleşmeyle aldı | anahtar: ücret almadan
-- Ret yazısının tarihi 14 Kasım 1933; aynı gün yabancı basın "hükümet olumlu bakıyor" diye yazdı | anahtar: verildiği gün
+- Ret yazısının tarihi 14 Kasım 1933; aynı gün yabancı basın "hükümet olumlu bakıyor" diye yazdı | anahtar: Aynı gün
 - Sonunda Türkiye'ye gelen bilim insanı ve aydın sayısı yüzleri buldu (Reisman 190+, Frankfurt Üniv. ~300; sayı kaynağa göre değiştiği için rakam verilmez) | anahtar: yüzleri
 
 ## Tartışma (kapanış sorusu için, iki taraf)

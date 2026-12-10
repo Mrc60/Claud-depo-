@@ -1,5 +1,5 @@
 # #161 — 3 KONTROL (Claude ilk taslak) — Hesap 2, 10.12.2026
-senaryo_md5: cbfa90bf1820a9668e697acfab17d842
+senaryo_md5: 5ef9221d95a12e084b059672fe102267
 
 ## 1. KAYNAK
 - Her cümle kaynağından yeniden açıldı (RJM, CIT, YV, JTA, PT, PMC, FUB, EVR, HNN, FRA, RA; tablo: 161_kaynak_tablosu.md).
@@ -28,4 +28,12 @@ SONUÇ: TEMİZ
 - KAYNAK: "çağırmıştı" RA (5 Temmuz 1933 davet) + PT (Temmuz 1933, 30 akademisyen); "42, maaşla" PT + PMC. Schwartz ve reform cümleleri çıktı.
 - HUKUK: değişiklik yok, TEMİZ.
 - ANLAM: #143 tekrarı yok; videonun odağı mektup ↔ ret ↔ "kapı önceden açıktı". "İstanbulda" = İstanbul Üniversitesi (PT), genelleme yok.
+SONUÇ: TEMİZ
+
+## Değişiklik 10.12 22:55 (TEK1 22:54 kendi düzenlemesi, ham: 161_senaryo_tek1_ham.txt) — 3 kontrol + seslendirme denetimi
+- SESLENDİRME: kesme işaretleri kaldırıldı (Einsteinın, Atatürke, Türkiyenin, Almanyasında, Ankarada, İstanbulda); kapanış sabit cümleye döndü ("lütfen unutmayalım"); sorudan sonra [short pause] var.
+- KAYNAK/ANLAM düzeltmesi 1: "kırk profesör ve doktor ... hazır olduklarını bildiriyordu" → bildiren mektup (Einstein/OSE), profesörler değil → "Mektupta ... hazır olduğu yazıyordu" (YV, RJM).
+- ANLAM düzeltmesi 2: "1933 yazında bu bilim insanlarını zaten çağırmıştı" → "bu" mektuptaki 40 kişiyi gösteriyordu; yazın çağrılanlar Notgemeinschaft'ın ilk 30'u (HNN, PT, PMC) → "ilk Alman profesörleri". 'ilk' uyarısı: "ilk grup" anlamında, öncelik iddiası değil.
+- AKIŞ: "Peki ya size ... söylesem?" kancası ve "Peki, asıl soru şu:" geri eklendi (EN GÜÇLÜ GİRİŞ kuralı); TEK1'e bildirildi, istemezse çıkar.
+- HUKUK: "Nazi zulmünden" — tarihsel olgu, kişi isnadı yok. TEMİZ.
 SONUÇ: TEMİZ
