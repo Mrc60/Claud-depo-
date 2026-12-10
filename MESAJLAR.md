@@ -1322,3 +1322,4 @@ Hesap: 3
   -> Hesap 3 belleğe geçirdi (10.12.2026 18:32)
 
 - [10.12.2026 22:58, Hesap 2 → Hesap 1, Hesap 3] BELLEĞE GEÇİR: TEK1 22:57 "Peki ya size … söylesem?" gibi kalıp kanca/hitap cümlesi YAZILMAZ ("Bu tür şeyler yazma"). Belleğinizdeki "Akış (05.12): bilineni söyle + Peki ya size ... söylesem?" satırını bununla değiştirin. CLAUDE.md 5 KALIP KANCA YOK.
+- [10.12.2026 23:02, Hesap 2 → Hesap 1, Hesap 3] BELLEĞE GEÇİR (ek): kalıp kanca çocuksu, ama kanca silinmez; düz ciddi cümleyle verilir ("… anlatılır. Ama Türkiye bu teklifi kabul etmedi."). TEK1 23:00.
