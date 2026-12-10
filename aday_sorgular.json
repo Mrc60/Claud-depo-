@@ -1,29 +1,106 @@
 {
  "bolum": "162",
  "min_w": 500,
- "tur": 1,
- "sorgular": [
-  "Galata Tower Abdullah Frères",
-  "Galata Tower Sébah Joaillier",
-  "Galata Tower Robertson",
-  "Galata Tower 19th century photograph",
-  "Tour de Galata Constantinople",
-  "Galata Tower Bundesarchiv",
-  "Galata Tower Fortepan",
-  "Galata Tower 1870s",
-  "Panorama Constantinople from Galata tower",
-  "Bosphorus Scutari from Galata",
-  "Scutari Constantinople Abdullah",
-  "Scutari Sébah Joaillier",
-  "Üsküdar 19th century photograph",
-  "Doğancılar Üsküdar",
-  "Okmeydanı",
-  "Ok Meydani Constantinople",
-  "Evliya Çelebi Seyahatname manuscript",
-  "Seyahatname Topkapı",
-  "Hezarfen Ahmed Çelebi",
-  "Lagari Hasan Çelebi"
+ "tur": 2,
+ "sorgular": [],
+ "incele": [
+  "File:Tour de Galata LCCN2003677083.jpg",
+  "File:GalataTowerOld.png",
+  "File:Tour de Galata - DPLA - 4bb09cf261ef4e72ba4d845081787b3f.jpg",
+  "File:Le Pont de Galata - DPLA - d1e802957db4e8ddcb17297f9c9b2e17.jpg",
+  "File:La tour de Galata et les bateliers du Bosphore - De Amicis Edmondo - 1883.jpg",
+  "File:Tour de la Jeune Fille, prise de Scutari Au fond, Pera et Galata - Barth Hermann - 1913.jpg",
+  "File:Pascal Sébah - Kız Kulesi, Galata and Fındıklı Residential Areas - Google Art Project.jpg",
+  "File:Constantinople late 19th century.jpg",
+  "File:Panorama de Constantinople pris de la tour de Galata - M. Iranian, photographe - btv1b84430500 (03 of 14).jpg",
+  "File:Panorama de Constantinople pris de la tour de Galata - M. Iranian, photographe - btv1b84430500 (04 of 14).jpg",
+  "File:Constantinople 1870s 4029d.jpg",
+  "File:Tophane, Bosphorus, and Scutari from the Galata Tower.jpg",
+  "File:Üsküdar'dan Boğaz'ın görünümü 1880-1893 yılları (LOC).jpg",
+  "File:Üsküdar'ın Kadıköy'den görünümü (1880-1893 yılları arası bir zaman).jpg",
+  "File:Mosquée Ayazma à Scutari - Sébah & Joaillier. LCCN2003688205.jpg",
+  "File:Okmeydanı, Şişli'den Haliç görünümü 1809-1838 yılları.jpg",
+  "File:Okmeydanı Archery Stones, İstanbul (13080315644).jpg",
+  "File:Okmeydanı Archery Stones, İstanbul (13080316214).jpg",
+  "File:Panoramic View of Pera and Galata, Constantinople (3673280088).jpg"
  ],
- "incele": [],
- "indir": []
+ "indir": [
+  {
+   "file": "File:Tour de Galata LCCN2003677083.jpg",
+   "ad": "04_aday.jpg"
+  },
+  {
+   "file": "File:GalataTowerOld.png",
+   "ad": "05_aday.jpg"
+  },
+  {
+   "file": "File:Tour de Galata - DPLA - 4bb09cf261ef4e72ba4d845081787b3f.jpg",
+   "ad": "08_aday.jpg"
+  },
+  {
+   "file": "File:Le Pont de Galata - DPLA - d1e802957db4e8ddcb17297f9c9b2e17.jpg",
+   "ad": "07_aday.jpg"
+  },
+  {
+   "file": "File:La tour de Galata et les bateliers du Bosphore - De Amicis Edmondo - 1883.jpg",
+   "ad": "12_aday.jpg"
+  },
+  {
+   "file": "File:Tour de la Jeune Fille, prise de Scutari Au fond, Pera et Galata - Barth Hermann - 1913.jpg",
+   "ad": "13_aday.jpg"
+  },
+  {
+   "file": "File:Pascal Sébah - Kız Kulesi, Galata and Fındıklı Residential Areas - Google Art Project.jpg",
+   "ad": "09_aday.jpg"
+  },
+  {
+   "file": "File:Constantinople late 19th century.jpg",
+   "ad": "10_aday.jpg"
+  },
+  {
+   "file": "File:Panorama de Constantinople pris de la tour de Galata - M. Iranian, photographe - btv1b84430500 (03 of 14).jpg",
+   "ad": "18_aday.jpg"
+  },
+  {
+   "file": "File:Panorama de Constantinople pris de la tour de Galata - M. Iranian, photographe - btv1b84430500 (04 of 14).jpg",
+   "ad": "19_aday.jpg"
+  },
+  {
+   "file": "File:Constantinople 1870s 4029d.jpg",
+   "ad": "33_aday.jpg"
+  },
+  {
+   "file": "File:Tophane, Bosphorus, and Scutari from the Galata Tower.jpg",
+   "ad": "43_aday.jpg"
+  },
+  {
+   "file": "File:Üsküdar'dan Boğaz'ın görünümü 1880-1893 yılları (LOC).jpg",
+   "ad": "52_aday.jpg"
+  },
+  {
+   "file": "File:Üsküdar'ın Kadıköy'den görünümü (1880-1893 yılları arası bir zaman).jpg",
+   "ad": "51_aday.jpg"
+  },
+  {
+   "file": "File:Mosquée Ayazma à Scutari - Sébah & Joaillier. LCCN2003688205.jpg",
+   "ad": "49_aday.jpg"
+  },
+  {
+   "file": "File:Okmeydanı, Şişli'den Haliç görünümü 1809-1838 yılları.jpg",
+   "ad": "73_aday.jpg"
+  },
+  {
+   "file": "File:Okmeydanı Archery Stones, İstanbul (13080315644).jpg",
+   "ad": "74_aday.jpg"
+  },
+  {
+   "file": "File:Okmeydanı Archery Stones, İstanbul (13080316214).jpg",
+   "ad": "78_aday.jpg"
+  },
+  {
+   "file": "File:Panoramic View of Pera and Galata, Constantinople (3673280088).jpg",
+   "ad": "14_aday.jpg"
+  }
+ ],
+ "indir_genislik": 1000
 }
