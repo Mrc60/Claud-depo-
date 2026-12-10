@@ -43,3 +43,6 @@ RA = Reisman–Andic, forhistiur.net 2007 — ben okudum
 ## #143 ile örtüşme (TEK1 22:43)
 - #143 Bir gecede kapanan üniversite: Darülfünun'un kapatılması, Reşit Galip kadrosu, Schwartz aracılığıyla gelen bilim insanları anlatıldı. #161'den Schwartz cümlesi ve 'üniversite reformu' cümlesi ÇIKARILDI; sadece mektupla karşılaştırma için gereken 'mektuptan önce çağırmıştı' + '42 akademisyen' kaldı.
 - Görsel: #143'te kullanılanlar (143_schwartz_1960, 143_resitgalip_toplanti_1933, Darülfünun, Malche, Milliyet kupürleri) #161'de KULLANILMAZ.
+
+## Ek 23:01 (TEK1 23:00)
+| Ama Türkiye bu teklifi kabul etmedi. | RJM, CIT | RJM/CIT: İnönü 14.11.1933 "I see no possibility of rendering it compatible with the laws and regulations of our country" (teklif = mektuptaki 40 kişinin bir yıl ücretsiz çalışması; sonradan gelenlerle karıştırılmadı) |

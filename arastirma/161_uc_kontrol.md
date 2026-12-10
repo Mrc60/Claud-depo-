@@ -1,5 +1,5 @@
 # #161 — 3 KONTROL (Claude ilk taslak) — Hesap 2, 10.12.2026
-senaryo_md5: d56eab1efc308e5c6fc07f398c7b96d2
+senaryo_md5: 93ff3be72402327c9276430a18aa4196
 
 ## 1. KAYNAK
 - Her cümle kaynağından yeniden açıldı (RJM, CIT, YV, JTA, PT, PMC, FUB, EVR, HNN, FRA, RA; tablo: 161_kaynak_tablosu.md).
@@ -40,3 +40,6 @@ SONUÇ: TEMİZ
 
 ## Değişiklik 10.12 22:58 (TEK1 22:57 "Bu tür şeyler yazma")
 - "Peki ya size ... söylesem?" ve "Peki, asıl soru şu:" çıkarıldı. Bilgi değişmedi; KAYNAK/HUKUK/ANLAM aynı. SONUÇ: TEMİZ
+
+## Değişiklik 10.12 23:01 (TEK1 23:00)
+- Eklendi: "Ama Türkiye bu teklifi kabul etmedi." KAYNAK: RJM+CIT ret. ANLAM: "bu teklifi" = mektuptaki öneri; "Türkiye hiç bilim insanı almadı" anlamı yok (devamı açıklıyor). HUKUK: TEMİZ. SONUÇ: TEMİZ
