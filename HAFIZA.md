@@ -196,3 +196,4 @@
 - [10.12.2026 01:33 TEK1, kesin] "Yeni kural → her hesabın kendi belleği" HER YENİ KURALDA uygulanır, bir kerelik değil.
 
 - [10.12.2026, TEK1] Ses hızı: #159'da "sesleri normal haline getir"; gelen ElevenLabs sesi hızlandırılmaz (TEK1 isterse hızlandırılır). Hesap 3 gece kontrolü ayrıca cumartesi ve pazar 04:12.
+- GÖNDERİM DOĞRULAMASI YANLIŞ (#159, 10.12.2026 00:50, kendim buldum): görsel indirme kaydını gönderdim sandım; push sessizce olmamıştı (uzakta Hesap 2'nin daceba4 kaydı vardı), ls-remote çıktısını yerel HEAD ile karşılaştırmadan 'doğrulandı' dedim. Ayrıca iki görsel çalışması aynı anda koşunca sonraki, öncekinin adaylar dalını ezdi. Önlem: her gönderimde `yerel $(git rev-parse --short HEAD) uzak $(git ls-remote origin refs/heads/main | cut -c1-7)` satırı yazılır, ikisi aynı değilse gönderim yok sayılır; görsel iş akışını elle tetiklemeden önce çalışan var mı bakılır.
