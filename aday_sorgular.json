@@ -1,17 +1,19 @@
 {
  "bolum": "160",
- "min_w": 300,
- "tur": 3, "deneme": 2,
+ "min_w": 600,
+ "tur": 4,
  "sorgular": [
-  "Mehmet Emin Yurdakul",
-  "Darüleytam",
-  "orphans Constantinople 1919",
-  "Turkish village girl photograph",
-  "Anatolian girl 1920s",
-  "Ottoman girl carrying water",
-  "Turkish child labour 1930s",
-  "kız sanayi mektebi"
+  "Turkish refugee children 1912",
+  "Balkan war refugees children Constantinople",
+  "Anatolia peasant family 1920s photograph",
+  "Turkey village women children 1930s",
+  "Istanbul poor children 1920s",
+  "Ottoman household servants photograph",
+  "Konya children 1920s",
+  "Turkish girl 1920s photograph"
  ],
  "incele": [],
- "indir": []
+ "indir": [
+  {"file": "File:Mehmet emin y.jpg", "ad": "160_yurdakul.jpg"}
+ ]
 }
