@@ -1,3 +1,4 @@
+- ONAY 161 konu + araştırma promptu (Hezarfen Ahmed Çelebi uçtu mu): TEK1 21:27 "1" (21:42 mesajımdaki 1. seçenek). Prompt: arastirma/161_prompt.txt. Hesap: 2
 - 15.01.2027 HATIRLAT: İstanbul Sözleşmesi konusu (KONU_FIKIRLERI, TEK1 10.12 20:24 "sonra yapalım unutturma") FB incelemesi bitince TEK1e önerilecek. Hesap: 2
 - 10.12.2026 18:05 (Hesap 3): Gece kontrolü günleri ayarlandı (TEK1): H2 çar+cum 03:30, H3 cmt+paz 04:12, H1 salı+perş 05:00 (yeni görev). Eski 2 Hesap 1 görevi silindi (TEK1 'Sil'). Hesap: 3
 - 10.12.2026 04:17 (Hesap 3, gece kontrolü): son 72 saat; 23 Hesap 2 + 0 Hesap 1 kaydı denetlendi; 1 HATA (5e2bde4: 18 adet 148_*.jpg habersiz eklendi), 0 UYARI, 2 SORU (DURUM.md eski e-posta satırı; Hesap 3 gece kontrolü günleri salı/perşembe mi cumartesi/pazar mı). denetim 48: 0 hata. Hesap: 3
