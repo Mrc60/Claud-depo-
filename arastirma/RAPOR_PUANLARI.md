@@ -193,3 +193,9 @@ Sonuç: 4 raporun hiçbiri lisansı tam doğrulanmış dönem görseli bulamadı
 - Genspark: 8/10 — 1944 Yargıtay vakası, 1930 Hıfzıssıhha 159, 2846/3678 değişiklikleri, Özbay görüşme 10 (s.28) tanık anı; tek kaynaklıları tek tek işaretledi. Eksi: görseller Near East Relief (Ermeni yetimleri), Lefkoşa 1714 dönem dışı.
 - Manus: 7/10 — Maksudyan'dan 12 vaka (aktarım diye işaretli), edebiyat listesi (Halide Edib Çingene Kızı, Ethem Veysi Besleme 1923). Eksi: Scribd ve Facebook kaynaklı görsel/kaynak, Volkan gazetesi ve Meclis 1908 gibi konu dışı görseller.
 - Consensus: 4/10 — sadece literatür özeti, kaynak açmadı, görsel yok; Nazareth 1918 vakası Osmanlı Filistini, konu dışı.
+
+## #161 Einstein mektubu (10.12.2026, Hesap 2)
+- Genspark (ChatGPT): 9/10 — mektubun İngilizce tıpkıbasımını ve İnönü'nün Fransızca 14 Kasım cevabını tam transkripsiyonla verdi; adres satırı ("President of the Cabinet of Ministers") ile Yad Vashem çelişkisini belgeyle çözdü; Reşit Galip kronoloji sorunu, Akşam 11.10.1933 kupürü; tek kaynaklıları işaretledi. Eksi: arşiv görüntüsü izni yok, uzun.
+- Manus: 8/10 — Bali, Ilgım, Andic-Reisman, IDCM; sayıların kapsamını ayırdı (144/188/190); "çoğu Almanya'ya döndü" genellemesini düzeltti. Eksi: Yad Vashem çelişkisini çözülmüş saymadı.
+- Base44 Superagent: 8/10 — kısa ve net; 2018 Koç Müzesi karışıklığını ve "1989'da bulundu" yanlışını yakaladı; Schwartz tarih çelişkisini (Haziran/Temmuz) yazdı. Eksi: adres satırını kendisi görmediğini açıkça yazdı; ayrıntılı rapor dış bağlantıda.
+- ChatGPT Derin Araştırma (GPT-6): 7/10 — doğru sonuç, iyi "doğrulanamayanlar" tablosu. Eksi: görsellerde sadece arama bağlantısı, kaynakların çoğu popüler site, sayım kontrolü vermedi.

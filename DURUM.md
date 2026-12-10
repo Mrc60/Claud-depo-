@@ -1,3 +1,4 @@
+- ONAY 161 araştırma doğrulama: TEK1 22:19 4 raporu gönderdi (Genspark, Base44, ChatGPT, Manus). arastirma/161_einstein.md: kontrol.py arastirma 161 → 0 hata. Senaryo için TEK1 sözü bekleniyor. Hesap: 2
 - ONAY 161 konu + araştırma promptu (Einstein 1933 mektubu, Mit Avı: kime yazıldı, cevap ne oldu): TEK1 21:42 "Bence önce Einstein mektubu yapalım". Prompt: arastirma/161_prompt.txt. Hesap: 2
 - ONAY 162 konu + araştırma promptu (Hezarfen Ahmed Çelebi uçtu mu): TEK1 21:27 "1". Prompt: arastirma/162_prompt.txt (önce 161 idi; TEK1 21:42 Einstein öne aldı, numara 162 oldu). Hesap: 2
 - 15.01.2027 HATIRLAT: İstanbul Sözleşmesi konusu (KONU_FIKIRLERI, TEK1 10.12 20:24 "sonra yapalım unutturma") FB incelemesi bitince TEK1e önerilecek. Hesap: 2
