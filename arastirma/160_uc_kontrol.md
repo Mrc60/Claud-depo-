@@ -1,5 +1,5 @@
 # #160 — 3 KONTROL (Claude ilk taslak) — Hesap 3, 10.12.2026
-senaryo_md5: 9757b1123e6a2ffeabe61a0aef74c478
+senaryo_md5: fadb79e25754ad5336a9af6f1f06823b
 
 ## 1. KAYNAK
 - Her cümle kaynağından yeniden açıldı (belgeler dalı 160_*.txt; ŞEK tez PDF s.51-52; AYD PDF; K361 RG 11599 PDF). Tarihler birebir: 12 Eylül 1920 (BAY + ŞEK, ikisi de BOA MV 220/85), 1914 Türk Sazı (AYD), 27.12.1963 kabul (K361).
@@ -35,3 +35,6 @@ SÜRE: 209 kelime, ~123 sn.
 
 ## Değişiklik 10.12 17:00 (TEK1 16:40 "anlaşılır yazsana") — 1963 cümlesi
 KAYNAK: K361 Ek Sözleşme m.1(d) yeniden açıldı: çocuğun "şahsını veya işini istismar maksadiyle bedel mukabilinde veya bedelsiz diğer bir şahsa devrine müsait ... uygulama ve gelenek". "evde çalıştırılsın diye" sadeleştirme: madde "işini istismar" diyor, ev ile sınırlı değil; besleme bağlamında (ev hizmeti) yanlış ima yok. HUKUK: temiz. ANLAM: "yasaklandı" — sözleşme taraf devletleri bu uygulamayı kaldırmakla yükümlü kılıyor (KAR s.399: "1963 yılında çıkarılan bir kanunla yasaklanması"); KAR'ın ifadesiyle uyumlu.
+
+## Değişiklik 10.12 17:05 (TEK1 16:44 "karın tokluğuna desek olmaz mı") — deyim
+KAYNAK: TDK Güncel Türkçe Sözlük (sozluk.gov.tr, 10.12.2026 açıldı): "boğaz tokluğuna" maddesi "► karın tokluğuna"ya gönderiyor; "karın tokluğuna": "Yapılan iş karşılığında yalnızca yiyecek ..." Anlam aynı; kaynaklardaki (KIL, KAR) ifade "boğaz tokluğuna". HUKUK/ANLAM: değişiklik yok.

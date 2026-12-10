@@ -11,7 +11,7 @@ TDV = M. Â. Aydın, "Evlât Edinme", TDV İA c.11 — ben okudum
 | Cümle | Kaynak | Kaynaktaki ifade |
 |---|---|---|
 | Evlatlık deyince aklımıza, bir ailenin bir çocuğu kendi evladı gibi büyütmesi gelir. | anlatım | — |
-| Peki ya size, bir zamanlar evlatlık diye eve alınan kızların, o evin işini boğaz tokluğuna gördüğünü söylesem? | KIL, KAR | KIL: "besleme veya ahretlik, boğaz tokluğuna hizmet eden kıza denir"; KAR s.401 (Gürkan): "boğaz tokluğuna ev hizmetlerinde besleme adı altında çalıştırılan küçüklerin"; KAR s.400: kız çocuklar "'evlatlık' olarak ailelere verilmektedir" |
+| Peki ya size, bir zamanlar evlatlık diye eve alınan kızların, o evin işini karın tokluğuna gördüğünü söylesem? | KIL, KAR | KIL: "besleme veya ahretlik, boğaz tokluğuna hizmet eden kıza denir"; KAR s.401 (Gürkan): "boğaz tokluğuna ev hizmetlerinde besleme adı altında çalıştırılan küçüklerin"; KAR s.400: kız çocuklar "'evlatlık' olarak ailelere verilmektedir" |
 | Bu kızlara besleme denirdi. | KIL, KAR | KIL: "besleme veya ahretlik ... kıza denir"; KAR s.399: "'evlatlık' kurumu 'besleme', 'ahretlik' gibi çeşitli sıfatlarla" |
 | Mehmet Emin Yurdakul, 1914te yayımlanan bir şiirinde böyle bir kızı konuşturur. | AYD, KIL | AYD: "ikinci kitabı Türk Sazı'nı ... 1914'te yayımlar ... geçim zorluğu nedeniyle İstanbul'a ahretlik verilen kız, bu şiirlerde yer alır"; KIL s.69: Yurdakul'un "Ahretlik" şiiri, kızla konuşma |
 | Kıza, İstanbula gelmesinin ne işe yarayacağı sorulur. Cevabı şudur: | KIL | KIL s.69: "Pekiy, senin İstanbul'a gelmen ile n'olacak?" (şiir metni) |

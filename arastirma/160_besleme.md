@@ -27,7 +27,7 @@
 - Kız çocukları darüleytamlara değil daha çok evlatlık olarak ailelere verildi; bu zamanla kızların ev içi köle olarak çalıştırılması geleneğine dönüştü | anahtar: evlatlık
 - Beslemelik ancak 1963'te kabul edilen kanunla (köleliğe benzer uygulamaları yasaklayan BM Ek Sözleşmesi) hukuk dışı oldu, ama uygulanamadı | anahtar: 1963
 - 1914'te Mehmed Emin Yurdakul'un "Ahretlik" şiirinde besleme kız: "Benim birkaç yıllığımla babam öküz alacak!" | anahtar: öküz
-- Besleme ücretsiz, "boğaz tokluğuna" çalıştırılan çocuktu; okula gönderilmemesi 1955'te basında da sorgulandı | anahtar: boğaz tokluğuna
+- Besleme ücretsiz, "boğaz tokluğuna" çalıştırılan çocuktu; okula gönderilmemesi 1955'te basında da sorgulandı (senaryoda TDK eşanlamlısı "karın tokluğuna", TEK1 16:44) | anahtar: tokluğuna
 
 ## Doğrulama
 | iddia | kaynak 1 | kaynak 2 | durum |
