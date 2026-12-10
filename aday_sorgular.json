@@ -1,22 +1,32 @@
 {
  "bolum": "161",
  "min_w": 500,
- "tur": 2,
+ "tur": 3,
  "sorgular": [
-  "Bücherverbrennung 1933 Berlin",
-  "Bundesarchiv Bild 102 1933 Berlin",
-  "Ernst Reuter 1930s",
-  "Fritz Neumark",
-  "Wilhelm Röpke",
-  "Beyazıt Istanbul 1930s",
-  "Istanbul University building Beyazit",
-  "New York skyline 1932",
-  "teletype newsroom 1930s",
-  "Ankara Bakanlıklar 1930s",
-  "Ismet Inonu portrait",
-  "Paris 1930s photograph Nationaal Archief"
+  "Atatürk Istanbul University 1933",
+  "Beyazıt gate Istanbul old photograph",
+  "Ulus Ankara 1930s",
+  "Ankara 1933 photograph",
+  "Ernst Reuter Bundesarchiv",
+  "Paul Hindemith Ankara",
+  "Erich Auerbach",
+  "German emigrants Turkey 1930s"
  ],
  "incele": [],
- "indir": [],
- "surum": 2
+ "indir": [
+  {"file": "File:Einstein 1933.jpg", "ad": "161_einstein_1933.jpg"},
+  {"file": "File:Einstein 1933 alt.jpg", "ad": "161_einstein_1933_alt.jpg"},
+  {"file": "File:Groepsportret Albert Einstein en zijn echtgenote met prof. A. De Groodt en zijn gezin 1933 barcode 910000272739.jpg", "ad": "161_einstein_belcika_1933.jpg"},
+  {"file": "File:Portrait of Albert Einstein and Others (1879-1955), Physicist - Original.jpg", "ad": "161_einstein_grup_1931.jpg"},
+  {"file": "File:Ismet's visit to Moscow.jpg", "ad": "161_inonu_moskova_1932.jpg"},
+  {"file": "File:Ismet's visit to Leningrad 1932.jpg", "ad": "161_inonu_leningrad_1932.jpg"},
+  {"file": "File:10th Anniversary Speech.jpg", "ad": "161_onuncu_yil_1933.jpg"},
+  {"file": "File:Caferoğlu with his students at Istanbul University.jpg", "ad": "161_iu_ogrenciler.jpg"},
+  {"file": "File:Bundesarchiv Bild 102-14597, Berlin, Opernplatz, Bücherverbrennung.jpg", "ad": "161_kitap_yakma_1933.jpg"},
+  {"file": "File:Bundesarchiv Bild 102-14598, Berlin, Opernplatz, Bücherverbrennung.jpg", "ad": "161_kitap_yakma_ogrenciler.jpg"},
+  {"file": "File:Nazi Germany 1933-05 Deutsche Studenten marschieren wider den undeutschen Geist Sturmabteilung Books on truck for burning New York Times Bild-Dienst Berlin Narodowe Archiwum Cyfrowe 3 1 0 17 12427 34428 Public domain.jpg", "ad": "161_kitap_kamyon_1933.jpg"},
+  {"file": "File:New York City, circa 1932.jpg", "ad": "161_newyork_1932.jpg"},
+  {"file": "File:New York city views. LOC gsc.5a18083.jpg", "ad": "161_newyork_liman.jpg"},
+  {"file": "File:Ismet Inonu portrait.jpg", "ad": "161_inonu_portre.jpg"}
+ ]
 }
