@@ -1,5 +1,5 @@
 # #160 — 3 KONTROL (Claude ilk taslak) — Hesap 3, 10.12.2026
-senaryo_md5: dbfca9c69e386cd894d7b2254af6db1c
+senaryo_md5: 475bded9d531e465539f438f0e5d9838
 
 ## 1. KAYNAK
 - Her cümle kaynağından yeniden açıldı (belgeler dalı 160_*.txt; ŞEK tez PDF s.51-52; AYD PDF; K361 RG 11599 PDF). Tarihler birebir: 12 Eylül 1920 (BAY + ŞEK, ikisi de BOA MV 220/85), 1914 Türk Sazı (AYD), 27.12.1963 kabul (K361).
@@ -55,3 +55,6 @@ SÜRE: 260 kelime, ~153 sn.
 ## Değişiklik 10.12 17:15 (TEK1 17:09 "1 çıkar, 3 de uygunsa çıkar") — kısaltma
 KAYNAK: "Şimdi yeniden düşünelim" bölümü (4 satır, tek kaynaklı şiir özeti) çıkarıldı. İki cümle birleşti: "Yurdakul, 1914'te yayımlanan bir şiirinde bu sözleri başka bir eve verilen küçük bir kıza söyletir" (AYD + KIL; bilgi aynı). HUKUK: değişiklik yok. ANLAM: kapanış sorusu ("kızını başka bir eve veren bir baba...") 1963 bölümünden sonra da açık; baba-kız bağı açılış ve "Birçoğunun vardı" bölümünde kurulu.
 ANLAM ek: "o baba" gönderimi, çıkarılan bölüm yüzünden boşta kaldı → "kızını başka bir eve veren bir baba" (BELİRSİZ GÖNDERME kuralı).
+
+## Değişiklik 10.12 17:20 (TEK1 17:14 "kıza söyletir değil, kız anlatır")
+KAYNAK: bilgi aynı (AYD + KIL: şiirde ahretlik verilen kız konuşur). ANLAM: "şiirinde" ile kurgu olduğu korunuyor. SESLENDİRME: "Yurdakulun" kesmesiz.

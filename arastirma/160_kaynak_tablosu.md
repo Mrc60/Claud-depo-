@@ -12,7 +12,7 @@ TDV = M. Â. Aydın, "Evlât Edinme", TDV İA c.11 — ben okudum
 |---|---|---|
 | Bir çocuğun acı sözleri… | anlatım | — |
 | Benim birkaç yıllığımla babam öküz alacak! | KIL (şiir metni, Tansel neşri) | KIL s.69: "Benim birkaç yıllığımla babam öküz alacak!.." — şiirin varlığı ve konusu AYD ile ikinci kaynaklı |
-| Mehmet Emin Yurdakul, 1914 yılında yayımlanan bir şiirinde bu sözleri başka bir eve verilen küçük bir kıza söyletir. | AYD, KIL | AYD: "Türk Sazı'nı ... 1914'te yayımlar ... geçim zorluğu nedeniyle İstanbul'a ahretlik verilen kız, bu şiirlerde yer alır"; KIL s.69: "Bu şiirdeki kız ... ahretlik olarak verilmiştir" |
+| Mehmet Emin Yurdakulun 1914 yılında yayımlanan bir şiirinde, başka bir eve verilen küçük bir kız böyle anlatır. | AYD, KIL | AYD: "Türk Sazı'nı ... 1914'te yayımlar ... geçim zorluğu nedeniyle İstanbul'a ahretlik verilen kız, bu şiirlerde yer alır"; KIL s.69: "Bu şiirdeki kız ... ahretlik olarak verilmiştir" |
 | Bu kızlara besleme denirdi. Evlatlık diye bir eve alınırlar, ama o evin işlerini karın tokluğuna yaparlardı. | KIL, KAR (+TDK) | KIL: "besleme veya ahretlik, boğaz tokluğuna hizmet eden kıza denir"; KAR s.389 dn.1: "besleme, evlatlık, ahretlik ... çocukların bakımına karşılık ailede çalıştırılması"; TDK: boğaz tokluğuna = karın tokluğuna |
 | Peki, bu kızların anne babaları yok muydu? | anlatım | — |
 | Birçoğunun vardı. Hikâyenin en acı yanı da buydu. | KAR, ŞEK | KAR s.389 dn.1: "esas olarak kız çocukları olmak üzere, yoksul aile çocuklarının erken yaşta başka ailelerin yanına verilmesi"; ŞEK s.2: "Fakir aile çocuklarının zengin aileler yanına besleme ... verildiği" ("en acı yanı" anlatım) |
