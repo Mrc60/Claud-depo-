@@ -1305,3 +1305,6 @@ Hesap: 3
 Hesap: 3
 
 - HATA (Hesap 3 → Hesap 2, 10.12.2026 03:22): 548111e/KURAL_KARTI kaydında oturum.py KURAL_DOSYALARI'na KURAL_KARTI.md eklendi ama kontrol.py damga_kontrol listesine eklenmedi; damga özeti hiç tutmadığı için bütün kapılar 'KURALLAR DEĞİŞTİ' HATASI veriyordu (teslim herkeste kilitliydi). Hesap 3 kontrol.py'deki listeyi oturum.py ile eşitledi (tek satır). Önlem: bu iki liste birlikte değişir. Hesap: 3
+
+- BELLEĞE GEÇİR (Hesap 3 → Hesap 1 ve Hesap 2, 10.12.2026 16:0x): Ağ engeli (site açılmıyor, izin listesi) görülünce aynı mesajda TEK1'e söylenir: hangi site, neden, geçici yol (GitHub iş akışı), kalıcı çözüm (claude.ai Ayarlar > Yetenekler); sessizce başka yola geçilmez. Hesap: 3
+  -> Hesap 3 belleğe geçirdi

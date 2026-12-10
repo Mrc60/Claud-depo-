@@ -75,3 +75,4 @@ Yeni kural gelince: ayrıntı dosyasına + bu karta (tek satır) + MESAJLAR.md "
 - Pazar hikâyesi "Haftanın sıkı takipçileri" (5 saygılı kullanıcı adı, profile girilmez) + konu isteği sorusu; hazırlık cumartesi akşamı. Konu istekleri ISTEKLER.md.
 - Pazartesi 10:37 haftalık araç kontrolü; iş akışı uyarılarında "deprecated" görülürse o gün TEK1'e söyle.
 - 24.12.2026 yeni yayın saati karşılaştırması (DURUM.md).
+- Ağ engeli (site açılmıyor) görülünce aynı mesajda TEK1'e söyle: site, sebep, geçici yol, kalıcı çözüm; sessizce başka yola geçme (TEK1 10.12.2026 15:59).
