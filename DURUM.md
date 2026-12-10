@@ -781,3 +781,6 @@ TEK1: "hemen senle video yapmayacağım, eksiksiz kaydet". Video YAPILMADI; plan
 - ONAY 160 renkli/görsel kararı: TEK1 18:14 "8 girmesin 2 kim bilmiyorum 3 girsin" (068_hamam Liotard çıktı; Yurdakul portresi kullanılmaz; 126_iki_kadin_litografi renkli kalır, image.onay.renkli). Hesap: 3
 - ONAY 160 ek tekrar görseller: TEK1 18:30 "Tamam" (B 126_dugun_gelin ATATÜRKSÜZ kırpılarak: 126_dugun_gelin_ataturksuz.jpg; C 126_koy_kadinlar; D 126_carsafli; E 091_kadinlar; G 160_darulaceze_1893 yeni). Hesap: 3
 - ONAY 160 F görseli: TEK1 18:32 "Kullan" (126_ankara_kadinlar_1873, tekrar). Hesap: 3
+- ONAY 160 video üretimi: TEK1 18:51 "Üret". Hesap: 3
+- ONAY 160 RG belgesi benzerlik: TEK1 18:58 "Onaylıyorum, kullan". Hesap: 3
+- ONAY 160 sahne 14 uzatma: TEK1 19:04 "Uzat" (091_kadinlar çıktı, 126_koy_kadinlar 11,7 sn). Hesap: 3

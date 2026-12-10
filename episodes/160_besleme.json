@@ -1,0 +1,998 @@
+{
+ "series": "Sıradan Değil",
+ "voice": "ana",
+ "takip_cagrisi": false,
+ "episode": 160,
+ "slug": "besleme",
+ "title": "Besleme kızlar",
+ "youtube_title": "",
+ "youtube_description": "",
+ "sources": [
+  "M. E. Yurdakul, Türk Sazı (1914)",
+  "Kanun 361, Resmî Gazete 6.1.1964, sayı 11599",
+  "K. Şeker, İÜ yüksek lisans tezi (2015)",
+  "Aydoğan, ÇÜ SBE Dergisi 30/3 (2021)",
+  "TDV İslâm Ansiklopedisi"
+ ],
+ "acilis": "Evlatlık mı,\nhizmetçi mi?",
+ "dis_ses": {
+  "file": "assets/ses/160_besleme.mp3",
+  "kesimler": [
+   [
+    [
+     0.0,
+     6.26
+    ]
+   ],
+   [
+    [
+     6.26,
+     14.1
+    ]
+   ],
+   [
+    [
+     14.1,
+     22.0
+    ]
+   ],
+   [
+    [
+     22.0,
+     29.94
+    ]
+   ],
+   [
+    [
+     29.94,
+     34.86
+    ]
+   ],
+   [
+    [
+     34.86,
+     40.7
+    ]
+   ],
+   [
+    [
+     40.7,
+     48.06
+    ]
+   ],
+   [
+    [
+     48.06,
+     52.68
+    ]
+   ],
+   [
+    [
+     52.68,
+     60.16
+    ]
+   ],
+   [
+    [
+     60.16,
+     67.84
+    ]
+   ],
+   [
+    [
+     67.84,
+     73.92
+    ]
+   ],
+   [
+    [
+     73.92,
+     79.24
+    ]
+   ],
+   [
+    [
+     79.24,
+     85.56
+    ]
+   ],
+   [
+    [
+     85.56,
+     97.3
+    ]
+   ],
+   [
+    [
+     97.3,
+     104.68
+    ]
+   ],
+   [
+    [
+     104.68,
+     112.5
+    ]
+   ],
+   [
+    [
+     112.5,
+     118.76
+    ]
+   ],
+   [
+    [
+     118.76,
+     124.02
+    ]
+   ],
+   [
+    [
+     124.02,
+     129.18
+    ]
+   ]
+  ]
+ },
+ "segments": [
+  {
+   "say": "Bir çocuğun acı sözleri… Benim birkaç yıllığımla babam öküz alacak!",
+   "caption": "Bir çocuğun acı sözleri… Benim birkaç yıllığımla babam öküz alacak!",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Sokakta köy çocukları",
+   "bolumler": [
+    {
+     "start": 0.0,
+     "end": 2.46,
+     "n": 4
+    },
+    {
+     "start": 2.46,
+     "end": 4.36,
+     "n": 4
+    },
+    {
+     "start": 4.36,
+     "end": 6.26,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/091_cocuklar.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Köy çocukları, Türkiye, 1960'lar · Etnografiska museet (SMVK), CC0",
+    "kaynak": "Etnografiska museet (SMVK), CC0",
+    "lisans": "CC0",
+    "onay": {
+     "tekrar": "TEK1 10.12 16:24 (\"Tamam koy\") / 18:07"
+    }
+   }
+  },
+  {
+   "say": "Mehmet Emin Yurdakulun 1914 yılında yayımlanan bir şiirinde, başka bir eve verilen küçük bir kız böyle anlatır.",
+   "caption": "Mehmet Emin Yurdakul'un 1914 yılında yayımlanan bir şiirinde, başka bir eve verilen küçük bir kız böyle anlatır.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Köyde kadınlar ve küçük kız çocukları",
+   "bolumler": [
+    {
+     "start": 6.26,
+     "end": 8.76,
+     "n": 4
+    },
+    {
+     "start": 8.76,
+     "end": 10.74,
+     "n": 4
+    },
+    {
+     "start": 10.74,
+     "end": 12.2,
+     "n": 4
+    },
+    {
+     "start": 12.2,
+     "end": 13.54,
+     "n": 4
+    },
+    {
+     "start": 13.54,
+     "end": 14.1,
+     "n": 1
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/079_kadincocuk1935.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Köyde kadınlar ve çocuklar, 1930'lar",
+    "kaynak": "Köyde kadınlar ve çocuklar, 1930'lar",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 10.12 16:24 (\"Tamam koy\") / 18:07"
+    }
+   }
+  },
+  {
+   "say": "Bu kızlara besleme denirdi. Evlatlık diye bir eve alınırlar, ama o evin işlerini karın tokluğuna yaparlardı.",
+   "caption": "Bu kızlara besleme denirdi. Evlatlık diye bir eve alınırlar, ama o evin işlerini karın tokluğuna yaparlardı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Bir evde iki kadın, biri hizmet ediyor (renkli taş baskı)",
+   "bolumler": [
+    {
+     "start": 14.1,
+     "end": 16.9,
+     "n": 4
+    },
+    {
+     "start": 16.9,
+     "end": 18.04,
+     "n": 4
+    },
+    {
+     "start": 18.04,
+     "end": 19.82,
+     "n": 4
+    },
+    {
+     "start": 19.82,
+     "end": 22.0,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/126_iki_kadin_litografi.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.479,
+     0.04,
+     0.881,
+     0.96
+    ],
+    "baslik": "Evde iki kadın, taş baskı, 19. yüzyıl",
+    "kaynak": "Evde iki kadın, taş baskı, 19. yüzyıl",
+    "lisans": "Kamu malı",
+    "onay": {
+     "renkli": "TEK1 10.12 18:14 (\"3 girsin\")",
+     "tekrar": "TEK1 10.12 16:24 (\"Tamam koy\")"
+    }
+   }
+  },
+  {
+   "say": "Peki, bu kızların anne babaları yok muydu? Birçoğunun vardı. Hikâyenin en acı yanı da buydu.",
+   "caption": "Peki, bu kızların anne babaları yok muydu? Birçoğunun vardı. Hikâyenin en acı yanı da buydu.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Köylü bir anne ve çocuğu",
+   "bolumler": [
+    {
+     "start": 22.0,
+     "end": 24.3,
+     "n": 4
+    },
+    {
+     "start": 24.3,
+     "end": 25.88,
+     "n": 3
+    },
+    {
+     "start": 25.88,
+     "end": 26.98,
+     "n": 2
+    },
+    {
+     "start": 26.98,
+     "end": 29.06,
+     "n": 4
+    },
+    {
+     "start": 29.06,
+     "end": 29.94,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/091_anne_cocuk.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Köylü anne ve çocuğu, Türkiye, 1960'lar · Etnografiska museet (SMVK), CC0",
+    "kaynak": "Etnografiska museet (SMVK), CC0",
+    "lisans": "CC0",
+    "onay": {
+     "tekrar": "TEK1 10.12 16:24 (\"Tamam koy\") / 18:07"
+    }
+   }
+  },
+  {
+   "say": "Yoksul bir baba, kızını doyuramayınca onu varlıklı bir eve verirdi.",
+   "caption": "Yoksul bir baba, kızını doyuramayınca onu varlıklı bir eve verirdi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Bilecikte küçük bir kız",
+   "bolumler": [
+    {
+     "start": 29.94,
+     "end": 31.56,
+     "n": 4
+    },
+    {
+     "start": 31.56,
+     "end": 33.66,
+     "n": 4
+    },
+    {
+     "start": 33.66,
+     "end": 34.86,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/102_bilecik_kiz.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.147,
+     0.07,
+     0.853,
+     1
+    ],
+    "baslik": "Küçük kız, Bilecik",
+    "kaynak": "Küçük kız, Bilecik",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 10.12 16:24 (\"Tamam koy\") / 18:07"
+    }
+   }
+  },
+  {
+   "say": "Bu iş, mahkeme kayıtlarına geçen bir sözleşmeyle yapılırdı. Kız henüz çocuktu.",
+   "caption": "Bu iş, mahkeme kayıtlarına geçen bir sözleşmeyle yapılırdı. Kız henüz çocuktu.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kadı önünde kayıt yapan adamlar (tablo)",
+   "bolumler": [
+    {
+     "start": 34.86,
+     "end": 36.46,
+     "n": 4
+    },
+    {
+     "start": 36.46,
+     "end": 38.84,
+     "n": 4
+    },
+    {
+     "start": 38.84,
+     "end": 40.7,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/126_noter_nikah_rorbye.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.296,
+     0,
+     0.704,
+     1
+    ],
+    "baslik": "Osmanlıda bir kadı huzurunda işlem, tablo (Martinus Rørbye, 19. yy)",
+    "kaynak": "Osmanlıda bir kadı huzurunda işlem, tablo (Martinus Rørbye, 19. yy)",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 10.12 16:24 (\"Tamam koy\") / 18:07"
+    }
+   }
+  },
+  {
+   "say": "Çoğu zaman evlenme çağına kadar o evde kalırdı. Üstelik adı evlattı… Ama evlat sayılmazdı.",
+   "caption": "Çoğu zaman evlenme çağına kadar o evde kalırdı. Üstelik adı evlattı… Ama evlat sayılmazdı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Yalınayak, şalvarlı küçük bir kız (gravür)",
+   "bolumler": [
+    {
+     "start": 40.7,
+     "end": 42.22,
+     "n": 4
+    },
+    {
+     "start": 42.22,
+     "end": 43.96,
+     "n": 4
+    },
+    {
+     "start": 43.96,
+     "end": 46.08,
+     "n": 3
+    },
+    {
+     "start": 46.08,
+     "end": 48.06,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/160_kiz_1878.png",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     0.47
+    ],
+    "baslik": "İstanbullu bir kız çocuğu, gravür, 1878 · Cesare Biseo, Commons, kamu malı",
+    "kaynak": "Cesare Biseo, Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "odak_y": 0.1
+   }
+  },
+  {
+   "say": "Osmanlı hukukunda evlatlık, büyüdüğü evden mirasçı olamazdı.",
+   "caption": "Osmanlı hukukunda evlatlık, büyüdüğü evden mirasçı olamazdı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Geleneksel kıyafetli kadınlar ve kız",
+   "bolumler": [
+    {
+     "start": 48.06,
+     "end": 50.54,
+     "n": 4
+    },
+    {
+     "start": 50.54,
+     "end": 52.68,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/126_ankara_kadinlar_1873.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.311,
+     0.2,
+     0.689,
+     0.74
+    ],
+    "baslik": "Ankara kıyafetli kadınlar, 1873",
+    "kaynak": "Ankara kıyafetli kadınlar, 1873",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 10.12 18:32 (\"Kullan\")"
+    }
+   }
+  },
+  {
+   "say": "Peki, anne babası olmayan çocukların başına ne geliyordu? Savaşlar binlerce çocuğu yetim bırakmıştı.",
+   "caption": "Peki, anne babası olmayan çocukların başına ne geliyordu? Savaşlar binlerce çocuğu yetim bırakmıştı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Bir camide barınan kadınlar ve çocuklar",
+   "bolumler": [
+    {
+     "start": 52.68,
+     "end": 54.42,
+     "n": 4
+    },
+    {
+     "start": 54.42,
+     "end": 56.04,
+     "n": 4
+    },
+    {
+     "start": 56.04,
+     "end": 58.9,
+     "n": 4
+    },
+    {
+     "start": 58.9,
+     "end": 60.16,
+     "n": 1
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/126_cami_aileler.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Bir camide barınan aileler, 1919",
+    "kaynak": "Bir camide barınan aileler, 1919",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 10.12 16:24 (\"Tamam koy\") / 18:07"
+    }
+   }
+  },
+  {
+   "say": "1920 yılında İstanbul hükümeti, yetimhanelerin masraflarını karşılayamıyordu. Ve bir karar verildi:",
+   "caption": "1920 yılında İstanbul hükümeti, yetimhanelerin masraflarını karşılayamıyordu. Ve bir karar verildi:",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Darülaceze binasının inşaatında işçiler (gravür)",
+   "bolumler": [
+    {
+     "start": 60.16,
+     "end": 63.0,
+     "n": 4
+    },
+    {
+     "start": 63.0,
+     "end": 65.68,
+     "n": 3
+    },
+    {
+     "start": 65.68,
+     "end": 67.84,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/160_darulaceze_1893.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.4,
+     0,
+     0.708,
+     1
+    ],
+    "baslik": "Darülaceze inşaatı, 1893 · Servet-i Fünun, Commons, kamu malı",
+    "kaynak": "Servet-i Fünun, Commons, kamu malı",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Oğlanlar esnafın yanına çırak, kızlar ise ailelerin yanına evlatlık verilecekti.",
+   "caption": "Oğlanlar esnafın yanına çırak, kızlar ise ailelerin yanına evlatlık verilecekti.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kız öğrencilerin toplu fotoğrafı",
+   "bolumler": [
+    {
+     "start": 67.84,
+     "end": 70.06,
+     "n": 4
+    },
+    {
+     "start": 70.06,
+     "end": 72.02,
+     "n": 4
+    },
+    {
+     "start": 72.02,
+     "end": 73.92,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/084_emirgan_916.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Emirgân Kız Rüşdiyesi öğrencileri, 1880-1893 · Abdullah Frères, Library of Congress",
+    "kaynak": "Abdullah Frères, Library of Congress",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 10.12 16:24 (\"Tamam koy\") / 18:07"
+    }
+   }
+  },
+  {
+   "say": "Yani oğlan bir meslek öğrenecek, kız ise bir evin işlerini görecekti.",
+   "caption": "Yani oğlan bir meslek öğrenecek, kız ise bir evin işlerini görecekti.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "El işi yapan kız öğrenciler",
+   "bolumler": [
+    {
+     "start": 73.92,
+     "end": 75.44,
+     "n": 4
+    },
+    {
+     "start": 75.44,
+     "end": 77.28,
+     "n": 4
+    },
+    {
+     "start": 77.28,
+     "end": 79.24,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/084_uskudar_kiz_916.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Üsküdar Kız Sanayi Mektebi öğrencileri, 1880-1893 · Abdullah Frères, Library of Congress",
+    "kaynak": "Abdullah Frères, Library of Congress",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 10.12 16:24 (\"Tamam koy\") / 18:07"
+    }
+   }
+  },
+  {
+   "say": "Elbette her beslemenin hikâyesi aynı değildi. Kimini aile evlendirdi, çeyizini hazırladı",
+   "caption": "Elbette her beslemenin hikâyesi aynı değildi. Kimini aile evlendirdi, çeyizini hazırladı",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Duvaklı gelin ve yanındaki kadınlar",
+   "bolumler": [
+    {
+     "start": 79.24,
+     "end": 81.44,
+     "n": 4
+    },
+    {
+     "start": 81.44,
+     "end": 82.5,
+     "n": 2
+    },
+    {
+     "start": 82.5,
+     "end": 85.02,
+     "n": 4
+    },
+    {
+     "start": 85.02,
+     "end": 85.56,
+     "n": 1
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/126_dugun_gelin_ataturksuz.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Bir düğünde gelin ve kadınlar, 1930'lar",
+    "kaynak": "Bir düğünde gelin ve kadınlar, 1930'lar",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 10.12 18:30 (Atatürk kırpıldı)"
+    }
+   }
+  },
+  {
+   "say": "ve ona yeni bir yuva kurdu. Ama araştırmacılara göre bu düzen zamanla koruma amacından uzaklaştı; kız çocuklarının emeğinin sömürüldüğü bir uygulamaya dönüştü.",
+   "caption": "ve ona yeni bir yuva kurdu. Ama araştırmacılara göre bu düzen zamanla koruma amacından uzaklaştı; kız çocuklarının emeğinin sömürüldüğü bir uygulamaya dönüştü.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Köylü kadınlar ve çocuklar",
+   "bolumler": [
+    {
+     "start": 85.56,
+     "end": 86.96,
+     "n": 4
+    },
+    {
+     "start": 86.96,
+     "end": 88.08,
+     "n": 2
+    },
+    {
+     "start": 88.08,
+     "end": 90.0,
+     "n": 4
+    },
+    {
+     "start": 90.0,
+     "end": 91.48,
+     "n": 3
+    },
+    {
+     "start": 91.48,
+     "end": 93.24,
+     "n": 2
+    },
+    {
+     "start": 93.24,
+     "end": 95.5,
+     "n": 4
+    },
+    {
+     "start": 95.5,
+     "end": 97.3,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/126_koy_kadinlar.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.169,
+     0,
+     0.731,
+     1
+    ],
+    "baslik": "Köylü kadınlar ve çocuklar",
+    "kaynak": "Köylü kadınlar ve çocuklar",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 10.12 18:30",
+     "sure": "TEK1 10.12 19:04 (\"Uzat\"; 11,7 sn)"
+    }
+   }
+  },
+  {
+   "say": "Peki, bu uygulama ne zaman yasaklandı? 1963 yılında. O yıl Türkiye, uluslararası bir",
+   "caption": "Peki, bu uygulama ne zaman yasaklandı? 1963 yılında. O yıl Türkiye, uluslararası bir",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Resmî Gazete sayfası, sözleşmenin evlatlık maddesi",
+   "bolumler": [
+    {
+     "start": 97.3,
+     "end": 98.78,
+     "n": 4
+    },
+    {
+     "start": 98.78,
+     "end": 100.44,
+     "n": 2
+    },
+    {
+     "start": 100.44,
+     "end": 102.48,
+     "n": 2
+    },
+    {
+     "start": 102.48,
+     "end": 104.42,
+     "n": 4
+    },
+    {
+     "start": 104.42,
+     "end": 104.68,
+     "n": 1
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/160_rg1964.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Resmî Gazete, 6 Ocak 1964, sayı 11599: 361 sayılı Kanun",
+    "kaynak": "Resmî Gazete, 6 Ocak 1964, sayı 11599: 361 sayılı Kanun",
+    "lisans": "Kamu malı (resmî belge)",
+    "yaklas": {
+     "hedef": [
+      0.75,
+      0.86
+     ],
+     "son": 0.4
+    },
+    "onay": {
+     "tekrar": "TEK1 10.12 18:58 (\"Onaylıyorum, kullan\"; sadece Resmî Gazete başlığı benziyor, 1945 sayı 6000 ile farklı sayfa)"
+    }
+   }
+  },
+  {
+   "say": "sözleşmeyi onayladı. Bu sözleşmeyle, bir çocuğun evde çalıştırılması amacıyla başka bir aileye verilmesi yasaklandı.",
+   "caption": "sözleşmeyi onayladı. Bu sözleşmeyle, bir çocuğun evde çalıştırılması amacıyla başka bir aileye verilmesi yasaklandı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Bilecikte çocuklar",
+   "bolumler": [
+    {
+     "start": 104.68,
+     "end": 106.34,
+     "n": 2
+    },
+    {
+     "start": 106.34,
+     "end": 108.28,
+     "n": 4
+    },
+    {
+     "start": 108.28,
+     "end": 110.5,
+     "n": 4
+    },
+    {
+     "start": 110.5,
+     "end": 112.5,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/102_bilecik_cocuk.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.12,
+     0.03,
+     0.88,
+     0.97
+    ],
+    "baslik": "Bilecikte çocuklar, 1920'ler · Frédéric Gadmer, Albert Kahn Müzesi, CC BY-SA 4.0",
+    "kaynak": "Frédéric Gadmer, Albert Kahn Müzesi, CC BY-SA 4.0",
+    "lisans": "CC BY-SA 4.0",
+    "onay": {
+     "tekrar": "TEK1 10.12 16:24 (\"Tamam koy\") / 18:07"
+    }
+   }
+  },
+  {
+   "say": "Peki sizce kızını başka bir eve veren bir baba, onu yoksulluktan mı kurtarıyordu,",
+   "caption": "Peki sizce kızını başka bir eve veren bir baba, onu yoksulluktan mı kurtarıyordu,",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kız öğrenciler",
+   "bolumler": [
+    {
+     "start": 112.5,
+     "end": 114.98,
+     "n": 4
+    },
+    {
+     "start": 114.98,
+     "end": 116.02,
+     "n": 4
+    },
+    {
+     "start": 116.02,
+     "end": 117.6,
+     "n": 4
+    },
+    {
+     "start": 117.6,
+     "end": 118.76,
+     "n": 1
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/087_ogrenciler.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "İstanbulda kız öğrenciler, 1920'ler · Library of Congress",
+    "kaynak": "Library of Congress",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 10.12 16:24 (\"Tamam koy\") / 18:07"
+    }
+   }
+  },
+  {
+   "say": "yoksa çocukluğunu mu elinden alıyordu? Düşüncelerinizi yorumlarda paylaşın.",
+   "caption": "yoksa çocukluğunu mu elinden alıyordu? Düşüncelerinizi yorumlarda paylaşın.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Çarşaflı kadınlar",
+   "bolumler": [
+    {
+     "start": 118.76,
+     "end": 120.42,
+     "n": 4
+    },
+    {
+     "start": 120.42,
+     "end": 121.58,
+     "n": 1
+    },
+    {
+     "start": 121.58,
+     "end": 124.02,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/126_carsafli.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "İstanbullu kadınlar, 20. yüzyıl başı",
+    "kaynak": "İstanbullu kadınlar, 20. yüzyıl başı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 10.12 18:30"
+    }
+   }
+  },
+  {
+   "say": "Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "caption": "Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Genç köylü kız",
+   "bolumler": [
+    {
+     "start": 124.02,
+     "end": 126.34,
+     "n": 3
+    },
+    {
+     "start": 126.34,
+     "end": 128.0,
+     "n": 4
+    },
+    {
+     "start": 128.0,
+     "end": 129.18,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/079_kiz1935.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0.001,
+     1,
+     0.999
+    ],
+    "baslik": "Genç köylü kız, 1930'lar",
+    "kaynak": "Genç köylü kız, 1930'lar",
+    "lisans": "Kamu malı",
+    "odak_y": 0.05,
+    "onay": {
+     "tekrar": "TEK1 10.12 16:24 (\"Tamam koy\") / 18:07"
+    }
+   }
+  }
+ ]
+}
