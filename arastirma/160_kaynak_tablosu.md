@@ -28,5 +28,5 @@ TDV = M. Â. Aydın, "Evlât Edinme", TDV İA c.11 — ben okudum
 | Elbette her beslemenin hikâyesi aynı değildi. Kimini aile evlendirdi, çeyizini hazırladı ve ona yeni bir yuva kurdu. | BAY, KAR | BAY s.43 (Koçu): "provided them with dowry, capital, jobs, and occupations; and created family homes for them"; KAR s.390 (Ortaylı): "evlatlık kızlardan bazıları vakti gelince evlendirildiği gibi" |
 | Peki, bu uygulama ne zaman yasaklandı? | anlatım | — |
 | 1963 yılında. O yıl Türkiye, uluslararası bir sözleşmeyi onayladı. Bu sözleşmeyle, bir çocuğun evde çalıştırılması amacıyla başka bir aileye verilmesi yasaklandı. | K361, KAR | K361: "Kabul tarihi: 27/12/1963", Ek Sözleşme m.1 d: "Bir çocuğun ... şahsını veya işini istismar maksadiyle bedel mukabilinde veya bedelsiz diğer bir şahsa devrine müsait olan herhangi bir uygulama ve gelenek"; KAR s.399: "bu olgunun yasaklanmasının çok geç bir tarihte ancak 1963 yılında çıkarılan bir kanunla" |
-| Peki sizce o baba kızını yoksulluktan mı kurtarıyordu, yoksa çocukluğunu mu elinden alıyordu? | anlatım | — |
+| Peki sizce kızını başka bir eve veren bir baba, onu yoksulluktan mı kurtarıyordu, yoksa çocukluğunu mu elinden alıyordu? | anlatım | — |
 | Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım. | anlatım | — |
