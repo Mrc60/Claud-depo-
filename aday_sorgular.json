@@ -1,16 +1,17 @@
 {
  "bolum": "161",
  "min_w": 500,
- "tur": 5,
+ "tur": 6,
  "sorgular": [
-  "Einstein De Haan 1933",
-  "Einstein Le Coq sur Mer 1933",
-  "Wilhelm Röpke portrait",
-  "Alexander Rüstow",
-  "Fritz Arndt chemist",
-  "Istanbul 1930s photograph Nationaal Archief",
-  "Istanbul University 1930s professors"
+  "Einstein Bundesarchiv",
+  "Einstein Oxford 1933",
+  "Einstein Cromer 1933",
+  "Einstein Nationaal Archief",
+  "Galata Bridge 1930s"
  ],
  "incele": [],
- "indir": []
+ "indir": [
+  {"file": "File:Ar05.jpg", "ad": "161_rustow_calisma.jpg"},
+  {"file": "File:Ar07.jpg", "ad": "161_rustow_es.jpg"}
+ ]
 }
