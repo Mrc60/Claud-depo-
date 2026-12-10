@@ -25,7 +25,7 @@ Yeni kural gelince: ayrıntı dosyasına + bu karta (tek satır) + MESAJLAR.md "
 - Konuyu TEK1 seçer: önce fikir listesi, seçim bekle; `python3 kontrol.py fikir` ile tekrar + FB riski; ilk ölçüt "yorumda iki taraf çıkar mı".
 - Araştırma raporunun EN ÜSTÜNDE özet (aday/kullanılabilir/elenen görsel, eksik sahne, iddia ve kaynak sayısı); tek aramada kaynak çıkmadı diye konu elenmez; tekrar için DIZIN.md + grep. TEK1 "kaydet" derse fikirler KONU_FIKIRLERI.md.
 - Araştırma promptu: okuma satırları (kendin aç-oku, okudum/aktarım, uydurma yok) + EK İSTEKLER + tartışma noktaları + GÖNDERMEDEN ÖNCE KENDİ KONTROLÜN + sonda "en başta ve sonda kendi uygulama adın ve modelin" + "kopyalanabilir formatta". Raporlar puanlanır (RAPOR_PUANLARI.md).
-- Görsel bulunabilir mi önce bak; görsel yoksa video olmaz. 15-yaşlı herkese, çocukça değil. Türban/başörtüsü ve "hafta tatili" yok.
+- Görsel bulunabilir mi önce bak; görsel yoksa video olmaz. 15-yaşlı herkese, çocukça değil. Türban/başörtüsü ve "hafta tatili" yok. Köpek konuları tutmuyor, önerilmez (TEK1 10.12).
 
 ## 3. Doğrulama (CLAUDE.md 4)
 - Her önemli iddia ≥2 bağımsız güvenilir kaynak (akademik/resmî/birincil), KENDİN açıp okuyarak. Okunmamış kaynak okunmuş gösterilmez.
