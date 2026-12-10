@@ -143,13 +143,22 @@ Yeni konu/görsel seçmeden önce buraya bak: konu tekrarı ve görsel tekrarı.
 | 145 | Serbest Cumhuriyet Fırkası | Atatürk'ün istediği / muhalefet partisi | 16 |
 | 146 | Onbeşliler | Onbeşliler / 15 yaşında mıydı? | 13 |
 | 147 | Sütlüce Faciası | Sabotaj mı, / ihmal mi? | 14 |
+| 148 | İstanbul Meclisi basıldı | Uyarıldı ama / Meclis basıldı | 20 |
+| 149 | Takrir-i Sükûn ve kapatılan gazeteler | Tek kelime yüzünden / kapatılır mı? | 15 |
+| 150 | Zina suçu: kadına ayrı, erkeğe ayrı kural | Aynı suç… / İki ayrı kural | 14 |
+| 152 | Kadına 300 gün evlenme yasağı | Erkek hemen evlenir / Kadın 300 gün bekler | 14 |
+| 157 | Elektrik faturasındaki TRT payı (1984-2021) | Televizyon yoktu / Ama TRT parası vardı | 17 |
+| 158 | Türkiye adı nereden geliyor? | Türkiye adını / biz mi koyduk? | 18 |
+| 159 | Sigara kâğıdı tekeli | Sigara kâğıdı / yüzünden hapis? | 16 |
+| 160 | Besleme kızlar | Evlatlık mı, / hizmetçi mi? | 19 |
+| 161 | Einstein'ın mektubu | EINSTEIN'IN MEKTUBU / REDDEDİLDİ | 17 |
 
 ## Birden fazla bölümde kullanılan görseller
 
 - 042_kadin2.jpg: 042, 044
 - 043_alfabe.jpg: 043, 044
 - 043_sinif.jpg: 043, 044
-- 045_aile.jpg: 045, 046
+- 045_aile.jpg: 045, 046, 152
 - 046_edirne.jpg: 046, 047
 - 046_heyet.jpg: 046, 047
 - 046_heyet_bank.jpg: 046, 047
@@ -164,23 +173,40 @@ Yeni konu/görsel seçmeden önce buraya bak: konu tekrarı ve görsel tekrarı.
 - 066_dukkan2.jpg: 066, 122
 - 067_pasaport.jpg: 067, 133
 - 075_tbmm_salon_1922.jpg: 075, 133
-- 079_kadincocuk1935.jpg: 079, 137
-- 079_kiz1935.jpg: 079, 137
+- 079_kadin1935.jpg: 079, 152
+- 079_kadin1935b.jpg: 079, 152
+- 079_kadincocuk1935.jpg: 079, 137, 160
+- 079_kiz1935.jpg: 079, 137, 160
 - 079_koy1935.jpg: 079, 137
+- 084_emirgan_916.jpg: 084, 160
+- 084_uskudar_kiz_916.jpg: 084, 160
 - 087_kadinlar1920.jpg: 087, 136
+- 087_ogrenciler.jpg: 087, 160
 - 087_pera_sokak1913.jpg: 087, 124
 - 087_uc_kadin1914.jpg: 087, 124
 - 090_gelin.jpg: 090, 137
+- 091_anne_cocuk.jpg: 091, 160
+- 091_cocuklar.jpg: 091, 160
 - 096_menderes2.jpg: 096, 105
 - 102_amasya_koylu.jpg: 102, 122
-- 102_bilecik_kiz.jpg: 102, 137
+- 102_bilecik_cocuk.jpg: 102, 160
+- 102_bilecik_kiz.jpg: 102, 137, 160
+- 102_tbmm_dua.jpg: 102, 158
+- 107_kadin_isciler.jpg: 107, 152
 - 110_galata_hamal.jpg: 110, 122
 - 113_karakol.jpg: 113, 122
 - 120_carsi_1880.jpg: 120, 122
 - 120_esnaf_dukkani_sebah.jpg: 120, 122
 - 123_meclis_1921.jpg: 123, 132
-- 126_koy_kadinlar.jpg: 126, 137
+- 126_ankara_kadinlar_1873.jpg: 126, 160
+- 126_cami_aileler.jpg: 126, 160
+- 126_carsafli.jpg: 126, 160
+- 126_iki_kadin_litografi.jpg: 126, 160
+- 126_koy_kadinlar.jpg: 126, 137, 160
+- 126_noter_nikah_rorbye.jpg: 126, 150, 160
 - 133_meclis2_1926.jpg: 133, 137
+- 144_ismet_portre.jpg: 144, 149
+- 144_istiklal_heyet.jpg: 144, 149
 - File:An early Republican family, 1920s. (15001811137).jpg: 026, 028
 - File:Atatürk'ün 993 814 seri numaralı nüfus cüzdanı.jpg: 021, 024
 - File:CH-NB - Türkei, Anatolien- Menschen - Annemarie Schwarzenbach - SLA-Schwarzenbach-A-5-02-189.jpg: 037, 039
@@ -342,5 +368,14 @@ Yeni konu/görsel seçmeden önce buraya bak: konu tekrarı ve görsel tekrarı.
 - **143 Bir gecede kapanan üniversite**: 143_darulfunun_heyet_1912.jpg, 143_babanzade_1912.jpg, 143_milliyet_malche_1932.jpg, 143_milliyet_kadro_1933.jpg, 143_resitgalip_toplanti_1933.jpg, 143_cumhuriyet_manset.jpg, 143_ahmedrefik.jpg, 143_agaoglu.jpg, 143_schwartz_1960.png, 143_agaoglu2.jpg, 143_mises_a.jpg
 - **144 Kapatılan ilk muhalefet partisi**: 144_tcf_grup.jpg, 144_canbolat_mahkeme.jpg, 144_abidin_mahkeme.jpg, 144_karabekir.jpg, 144_alifuat_cadir.jpg, 144_tcf_gazete.jpg, 144_seyhsaid.jpg, 144_seyhsaid_grup.jpg, 144_karabekir_album.jpg, 144_vakit_1926.png, 144_istiklal_heyet.jpg, 144_refet.jpg, 144_ismet_portre.jpg, 144_refet_mahkeme.jpg, 144_milliyet_1926.jpg, 144_rauf_1922.jpg, 144_rauf_mk_cebesoy.jpg, 144_karabekir_istiklal.png
 - **145 Serbest Cumhuriyet Fırkası**: 145_ataturk_makbule.jpg, 145_kurucular.jpg, 145_fethi_meclis_portre.jpg, 145_cum_5eylul_rihtim.jpg, 145_cum_7eylul_anadolu.jpg, 145_cum_6eylul_manset.jpg, 145_cum_6eylul_numayis.jpg, 145_samsun_ocak.jpg, 145_ataturk_tokat_1930.jpg, 145_ataturk_1930_portre.jpg, 145_cum_6ekim_secim.jpg, 145_tbmm_milletvekilleri.jpg, 145_fethi_masa.jpg, 145_nuri_gazi.jpg, 145_cum_11ekim_sandik.jpg, 145_fethi_masa2.jpg
-- **146 Onbeşliler**: 146_siper_sag_kanat.jpg, 146_assault.jpg, 146_esir_genc.jpg, 146_gecit_toreni.jpg, 146_asker_toplu.jpg, 146_alay_sancak.jpg, 146_yarali_tahliye.jpg, 146_siper_piyade.jpg, 146_maydos_subay.jpg, 146_kudus_talim.jpg, 146_silah_deneme.jpg, 146_sahra_mutfagi.jpg, 146_esir_yuruyus.jpg
+- **146 Onbeşliler**: 146_siper_sag_kanat.jpg, 146_assault.jpg, 146_ordu_fesli.jpg, 146_gecit_toreni.jpg, 146_asker_toplu.jpg, 146_alay_sancak.jpg, 146_yarali_tahliye.jpg, 146_siper_piyade.jpg, 146_maydos_subay.jpg, 146_kudus_talim.jpg, 146_silah_deneme.jpg, 146_sahra_mutfagi.jpg, 146_galicya1916.jpg
 - **147 Sütlüce Faciası**: 147_ys_kordon.jpg, 147_enver_ahmet_nuri_1909.jpg, 147_nuri_portre.jpg, 147_ys_sayfa_alt.jpg, 147_ys_kasiyer.jpg, 147_sehitlik_genis.jpg, 147_tbmm_77_sayfa.jpg, 147_ys_sayfa_ust.jpg, 147_tbmm_bina_1940lar.jpg, 147_tbmm_74_sayfa.jpg, 147_mezar_sehitlik.jpg, 147_tbmm_68_sayfa.jpg, 147_kafkas_kurmay.jpg, 147_baku_topcu.jpg
+- **148 İstanbul Meclisi basıldı**: 148_rauf_sivas.png, 148_meclis_salon1.jpg, 148_isgal_elcilik.jpg, 148_isgal_sb1.jpg, 148_isgal_beyoglu.jpg, 148_meclis_salon2.jpg, 148_mk_rauf_1919.jpg, 148_isgal_sb2.jpg, 148_kara_vasif2.jpg, 148_benbow1913.jpg, 148_zabit_497.jpg, 148_vh_lcc2.jpg, 148_isgal_1919.jpg, 148_kongre_heyet.jpg, 148_isgal_istiklal.jpg, 148_malta_grup1.jpg, 148_malta_polverista.jpg, 148_malta_grup3.jpg, 148_malta_grup2.jpg, 148_isgal_tophane.jpg
+- **149 Takrir-i Sükûn ve kapatılan gazeteler**: 149_tevhid.png, 149_karabekir_ist1924.jpg, 149_tanin1924.jpg, 149_cahit_servet.jpg, 149_ismet_lozan_portre.jpg, 149_kanun578.jpg, 144_istiklal_heyet.jpg, 149_karabekir_resimli.jpg, 149_karabekir_cnk1924.jpg, 144_ismet_portre.jpg, 149_sebil.png, 149_cahit_resimli.jpg, 149_cahit1.jpg, 149_karabekir_aydin1924.jpg, 149_zabit155.jpg
+- **150 Zina suçu: kadına ayrı, erkeğe ayrı kural**: 150_mahkeme_salonu_1902.jpg, 150_tck765_m440.jpg, 126_noter_nikah_rorbye.jpg, 150_mahkeme_turkiye_renkli.jpg, 150_mahkeme_salon2_renkli.jpg, 150_aym_renkli.jpg, 150_tbmm_genelkurul2.jpg, 150_mahkeme_toronto.jpg, 150_adalet_heykeli_renkli.jpg, 150_rg23638_torbali_karar.jpg, 150_tbmm_genelkurul.jpg, 150_avrupa_parlamentosu_2004.jpg, 150_bosanma_davasi.jpg, 150_berlaymont_renkli.jpg
+- **152 Kadına 300 gün evlenme yasağı**: 152_dugun_1930lar_kibris.jpg, 079_kadin1935.jpg, 152_tkm1926_m95.jpg, 045_aile.jpg, 152_tmk2001_m132.jpg, 079_kadin1935b.jpg, 152_peceli_kadinlar_ba1.jpg, 152_adliye_salon.jpg, 152_aihm_salon3.jpg, 152_aihm_salon2.jpg, 152_ankara_sokak_1935.jpg, 152_aym_bina.jpg, 152_peceli_kadinlar_ba2.jpg, 107_kadin_isciler.jpg
+- **157 Elektrik faturasındaki TRT payı (1984-2021)**: 157_elektrik_hatti.jpg, 153_grigas_aile_oda.jpg, 157_tv_philips3.jpg, 157_tv_philips6.jpg, 157_trt_istanbul_radyoevi.jpg, 157_ozal.jpg, 157_rg_3093_s6.jpg, 157_bogaz_hat.jpg, 150_tbmm_bina.jpg, 157_meclis_ic.jpg, 157_ozal_cec.jpg, 157_fatura_2017.jpg, 153_trt_merkez.jpg, 157_fatura_2021.jpg, 157_trt_radyo_2022.jpg, 157_tv_philips10.jpg, 157_trt_cukurova.jpg
+- **158 Türkiye adı nereden geliyor?**: 158_izmir_genel.jpg, 158_izmir_panorama.jpg, 158_theophanes_yazma.jpg, 158_hacli_konstantinopolis.jpg, 158_hacli_antakya.jpg, 158_dunn_1794.jpg, 158_pitteri_turchia.jpg, 158_meclis_balkon_1922.jpg, 158_sevr_imza.jpg, 158_meclis_1920.jpg, 158_kanun1921_madde3.jpg, 158_resimli_gazete_1923.jpg, 158_kanun364.jpg, 158_manisa_1923.jpg, 102_tbmm_dua.jpg, 158_sevr_salon.jpg, 158_trabzon_deniz.jpg, 158_trabzon_kartpostal.jpg
+- **159 Sigara kâğıdı tekeli**: 159_cibali_isciler.jpg, 159_braunstein_defter.jpg, 159_paris1889_tutun.jpg, 159_sonposta_inhisar.jpg, 159_kahvehane_b.jpg, 159_jandarma_a.jpg, 159_zigzag_sari.jpg, 159_belge_3437_m8.jpg, 159_kahvehane_a.jpg, 159_bloc_zigzag.jpg, 159_belge_yargitay_172_adsiz.jpg, 159_braunstein_kirmizi.jpg, 159_samsun_fabrika_ici.jpg, 159_malatya_fabrika.jpg, 159_tutun_balya.jpg, 159_tutun_ayiklama.jpg
+- **160 Besleme kızlar**: 091_cocuklar.jpg, 079_kadincocuk1935.jpg, 126_iki_kadin_litografi.jpg, 091_anne_cocuk.jpg, 102_bilecik_kiz.jpg, 126_noter_nikah_rorbye.jpg, 160_kiz_1878.png, 126_ankara_kadinlar_1873.jpg, 126_cami_aileler.jpg, 160_darulaceze_1893.jpg, 084_emirgan_916.jpg, 084_uskudar_kiz_916.jpg, 126_dugun_gelin_ataturksuz.jpg, 126_koy_kadinlar.jpg, 160_rg1964.jpg, 102_bilecik_cocuk.jpg, 087_ogrenciler.jpg, 126_carsafli.jpg, 079_kiz1935.jpg
+- **161 Einstein'ın mektubu**: 161_einstein_1933.jpg, 161_einstein_grup_1931.jpg, 161_inonu_leningrad_1932.jpg, 161_kitap_yakma_1933.jpg, 161_einstein_belcika_1933.jpg, 161_ankara_bulvar_1937.jpg, 161_inonu_portre.jpg, 161_newyork_1932.jpg, 161_kitap_yakma_ogrenciler.jpg, 161_ataturk_iu_1933.jpg, 161_rustow_calisma.jpg, 161_auerbach_1930.jpg, 161_inonu_moskova_1932.jpg, 161_beyazit_kapi_1913.jpg, 161_kitap_kamyon_1933.jpg, 161_rustow_es.jpg, 161_onuncu_yil_1933.jpg
