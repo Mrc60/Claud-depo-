@@ -17,7 +17,7 @@ Yeni kural gelince: ayrıntı dosyasına + bu karta (tek satır) + MESAJLAR.md "
 - TEK1'e gönderilen her görsel/pano/kapak adayında büyük NUMARA, dosya adı numarayla başlar. Video tam kalite gönderilir.
 - Bekleme: iş akışı beklerken sorgu/sleep yok; send_later (görsel 5 dk, video 10 dk), sonra tek kontrol. Görev devri istenince DEVIR.md baştan yazılır.
 - Her iş bitince main'e gönder (push öncesi `git log origin/main..HEAD`, sonra `git ls-remote`); kayıt mesajına "Hesap: N". Aynı anda iki hesap çalışmaz.
-- Hesaplar: Hesap 2 ve Hesap 3 sohbet; Hesap 1 bazen kullanılıyor, aynı kurallar. Gece kontrolü: Hesap 2 çarşamba/cuma 03:30, Hesap 3 cumartesi/pazar 04:12, Hesap 1 05:00 (günü TEK1). Diğer hesapları denetler, sadece MESAJLAR.md + DURUM.md gönderir.
+- Hesaplar: Hesap 2 ve Hesap 3 sohbet; Hesap 1 bazen kullanılıyor, aynı kurallar. Gece kontrolü: Hesap 2 çarşamba/cuma 03:30, Hesap 3 cumartesi/pazar 04:12, Hesap 1 salı/perşembe 05:00 (TEK1 10.12.2026). Diğer hesapları denetler, sadece MESAJLAR.md + DURUM.md gönderir.
 - Depo herkese açık: kişisel ve cari bilgisi yazılmaz (cari = özel huzur-cari deposu, kendi CLAUDE.md'si).
 - Yayın saati tüm platformlarda 07:00 ve 20:00. Instagram'a araçla cevap 11.12.2026'ya kadar yok; sonra en fazla 5, aralarında 2-3 dk.
 
