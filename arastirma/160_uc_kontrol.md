@@ -1,5 +1,5 @@
 # #160 — 3 KONTROL (Claude ilk taslak) — Hesap 3, 10.12.2026
-senaryo_md5: 7bba8e891d5f6bb798b2f8e8dbfd8fde
+senaryo_md5: aec52574f31c7023ec75e72ee97346a0
 
 ## 1. KAYNAK
 - Her cümle kaynağından yeniden açıldı (belgeler dalı 160_*.txt; ŞEK tez PDF s.51-52; AYD PDF; K361 RG 11599 PDF). Tarihler birebir: 12 Eylül 1920 (BAY + ŞEK, ikisi de BOA MV 220/85), 1914 Türk Sazı (AYD), 27.12.1963 kabul (K361).
@@ -44,3 +44,10 @@ KAYNAK: Yeni cümleler yeniden açıldı: KAR s.389 dn.1 (yoksul aile çocuklar�
 HUKUK: "baba" genel; belirli kişi yok. Kapanış sorusu babayı suçlamıyor, iki yönü soruyor.
 ANLAM: Açılış şiir dizesi (kurgu) "şiirinde onu böyle konuşturur" ile kurgu olduğu söyleniyor. "Mahkeme kaydına geçen sözleşme" her besleme için değil, belgelenen uygulama; "yapılırdı" genellemesi BAY/KAR'daki sicil kayıtlarına dayanıyor. Kapanış sorusu videoda cevaplanmıyor; mağdurun (kızın) yaşadığına bağlı.
 SÜRE: 223 kelime, ~131 sn.
+
+## Değişiklik 10.12 17:10 (TEK1 16:58 GPT/kendi metni getirdi) — 3 kontrol + seslendirme denetimi
+KAYNAK: Yeni bilgi yok; cümleler v3'teki okunmuş satırlara bağlandı. Yeni "Şimdi yeniden düşünelim… Bir baba ... öküz almayı umut ediyor" bölümü şiirin özeti (KIL; konu AYD ile iki kaynaklı). "Kızı orada yıllarca çalışıyor" → "birkaç yıl" (şiir: "birkaç yıllığım"; "yıllarca" kaynakta yok).
+HUKUK: değişiklik yok; baba genel, kişi adı yok.
+ANLAM: "Hikâyenin belki de en acı yanı" → "belki de" tahmin dili (kontrol.py yasak) çıkarıldı. Kapanış iki soruya bölünmüştü ("Siz ne düşünüyorsunuz?") → tek soru.
+SESLENDİRME: [serious, dramatic] ve [short pause, serious] birleşik etiket → [serious] / [short pause] + [serious]; iki soruya [short pause] eklendi; kapanış sabit cümleye çevrildi ("Yorumlarda buluşalım", "unutmayın" → sabit metin, [calm] ile).
+SÜRE: 260 kelime, ~153 sn.
