@@ -1,0 +1,25 @@
+# #161 — 3 KONTROL (Claude ilk taslak) — Hesap 2, 10.12.2026
+senaryo_md5: 702c35d23da2d9c8337fa191b788ae97
+
+## 1. KAYNAK
+- Her cümle kaynağından yeniden açıldı (RJM, CIT, YV, JTA, PT, PMC, FUB, EVR, HNN, FRA, RA; tablo: 161_kaynak_tablosu.md).
+- Çelişen ayrıntı çıkarıldı: muhatap (YV "Cumhurbaşkanı" / diğerleri Başbakanlık) → sadece "Başbakanlığa ulaştı" (arşiv + iletim, iki kaynak). Toplam sayı (190 / 300) → "yüzleri buldu".
+- Tek kaynaklı: İnönü cevabındaki "40'tan fazla zaten sözleşmeli" → sese girmedi. JTA cümlesi birincil belgenin kendisi; tarih eşleşmesi iki kaynaklı; TEK1'e bildirildi.
+- Tarihler: mektup 17.09.1933 (YV, HH), cevap 14.11.1933 (CIT, RJM), JTA bülteni 14.11.1933 (JTA sayfası), Schwartz Temmuz 1933 (RA, PT).
+SONUÇ: TEMİZ
+
+## 2. HUKUK
+- Kişiler: Einstein, İnönü, Schwartz — hepsi hayatını kaybetmiş tarihî kişiler; söylenen her şey belgeli (İnönü cevabı birebir özet).
+- Suç/fail isnadı yok. 'ajan' uyarısı: "haber ajansı" (JTA), casusluk anlamı yok.
+- İnönü olumsuz sunulmadı: "çok cazip" dediği ve gerekçesi (kanun) birlikte verildi; denge cümlesi (kapı önceden açıktı, reform) var.
+- Etnik/dinî ifade: "Yahudi" kelimesi sese konmadı ("işini kaybeden"); FB din-siyaset riski düşük.
+SONUÇ: TEMİZ
+
+## 3. ANLAM
+- Açılış bilineni bozuyor (meşhur mektup → cevap hayır); "Peki neden?" yok; son açılışlardan farklı (#160 şiir, #159 sigara kâğıdı).
+- "Atatürke yazdığı" cümlesi yaygın anlatı olarak veriliyor; ardından "Başbakanlığa ulaştı" ile düzeltiliyor — yanlış bilgi onaylanmıyor.
+- "Türkiye onları mektuptan önce almıştı": ilk 30 için doğru; sonra gelenlerin hepsi için değil → "onları" = ilk gelen profesörler (önceki soru "o ünlü Alman profesörler"), yıl sonu 42 ile sınırlı.
+- "maaşla": PT/PMC "çoğu beş yıllık sözleşmeyle" → "maaşla çalışıyordu" genel ifade, "hepsi" denmedi.
+- Kapanış sorusu videoda cevaplanmıyor, iki yön de makul (kurtarma / reform).
+- Süre: kontrol.py tahmini 105 sn (75 üstü, TEK1'e bildirilecek).
+SONUÇ: TEMİZ

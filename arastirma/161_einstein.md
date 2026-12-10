@@ -1,6 +1,6 @@
 # #161 Einstein'ın 1933 mektubu — Mit Avı: "Atatürk'e yazdı, kabul edildi, 40 kişi geldi" doğru mu?
 
-## ÖZET (en üstte, Hesap 2, 10.12.2026 22:40)
+## ÖZET (en üstte, Hesap 2, 10.12.2026)
 - Raporlar: 4 (Genspark/ChatGPT, Base44 Superagent, ChatGPT Derin Araştırma, Manus) → arastirma/161_raporlar/. Puanlar RAPOR_PUANLARI.md'de.
 - Doğrulanan ana iddia: 8 (aşağıdaki tablo); Claude'un kendisi açtığı kaynak sayısı: 7 (HNN Reisman, Jewish Magazine Reisman 2010, Citizendium, Yad Vashem kaydı, JTA 14.11.1933 haberi, Evrim Ağacı üzerinden Bali aktarımı, Bakanlar listesi/Cumhuriyet).
 - Görsel durumu (ön tarama, raporlardan; henüz indirilmedi ve kontrol.py gorsel'den geçmedi): kullanılabilir aday ~8 (Einstein 1931 Pasadena PD, Einstein Ekim 1933 Princeton PD, İnönü 1930'lar BYEGM PD, Reşit Galip TBMM Albümü PD, Atatürk İÜ ziyareti 2 Temmuz 1933 PD, Darülfünun binası 1909 PD, Ernst Reuter 1932 PD, Bundesarchiv Reuter 1953 CC BY-SA). Elenen: mektup ve İnönü cevabının tıpkıbasımı (Devlet Arşivleri izni yok; serbest lisans yok) → belge sahnesi yerine metin alıntısı ekranda yazıyla verilir ya da TEK1 izin kararı. Gereken görsel (~70 sn / 5 sn): ~14. Eksik: mektubun kendisi (izin), Schwartz'ın 1933 fotoğrafı, Günzberg.
@@ -22,12 +22,12 @@
 | 40 kişiden kaçının geldiği | Eşleştirme yok (4 rapor) | — | ÇIKARILDI (sayı verilmez) |
 
 ## Vurucu bilgiler
-- Mektupta Atatürk'ün adı yok; adres satırı Başbakanlık makamı | anahtar: Bakanlar Kurulu Başkanı
-- Cevap bir ret: "Teklifinizin çok cazip olduğunu kabul etmekle birlikte… kanun ve düzenlemelerle bağdaştırma imkânı görmüyorum" | anahtar: çok cazip ama
+- Mektupta Atatürk'ün adı yok; adres satırı Başbakanlık makamı | anahtar: Başbakanlığa
+- Cevap bir ret: "Teklifinizin çok cazip olduğunu kabul etmekle birlikte… kanun ve düzenlemelerle bağdaştırma imkânı görmüyorum" | anahtar: çok cazip
 - Türkiye bilim insanlarını mektuptan iki ay önce zaten almıştı (Temmuz 1933, ilk grup 30) | anahtar: mektuptan önce
-- Teklif "bir yıl ücretsiz çalışma" idi; Türkiye ise maaşla, sözleşmeyle aldı | anahtar: ücretsiz
-- Ret yazısının tarihi 14 Kasım 1933; aynı gün yabancı basın "hükümet olumlu bakıyor" diye yazdı | anahtar: aynı gün
-- Sonunda Türkiye'ye gelen bilim insanı ve aydın sayısı 190'ı aştı (Reisman) | anahtar: 190
+- Teklif "bir yıl ücretsiz çalışma" idi; Türkiye ise maaşla, sözleşmeyle aldı | anahtar: ücret almadan
+- Ret yazısının tarihi 14 Kasım 1933; aynı gün yabancı basın "hükümet olumlu bakıyor" diye yazdı | anahtar: verildiği gün
+- Sonunda Türkiye'ye gelen bilim insanı ve aydın sayısı yüzleri buldu (Reisman 190+, Frankfurt Üniv. ~300; sayı kaynağa göre değiştiği için rakam verilmez) | anahtar: yüzleri
 
 ## Tartışma (kapanış sorusu için, iki taraf)
 - İnsani sığınak mı, üniversite reformu için uzman alımı mı? (Reisman insani tarafı; Bahar ve Namal reform ihtiyacını öne çıkarıyor — rapor aktarımı)
