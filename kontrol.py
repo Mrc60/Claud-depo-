@@ -315,7 +315,7 @@ def fikir_kontrol(yol):
                 bulgu.append((skor, ad, sorted(ortak | baslikta)))
             elif baslikta and (len(baslikta) >= min(2, len(kokler)) or len(ortak) >= 2):
                 bulgu.append((len(baslikta) * 3 + len(ortak), ad, sorted(ortak)))
-            elif len(ortak) >= max(3, len(kokler)):
+            elif len(ortak) >= max(3, (len(kokler) + 1) // 2):  # 10.12.2026: #161 Einstein fikri #143 (Schwartz, 1933 Alman bilim insanları) ile örtüştü, yakalanmadı
                 bulgu.append((len(ortak), ad, sorted(ortak)))
         bulgu.sort(key=lambda b: (b[0], len(b[2])), reverse=True)
         # FB para kazanma incelemesi (DURUM 01.12.2026): 14.01.2027'ye kadar riskli konu (06.12 Hesap 2 hatası: Takrir-i Sükûn önerisi)
@@ -323,7 +323,7 @@ def fikir_kontrol(yol):
             riskli = [k for k in FB_RISK if k in _kucuk(fk)]
             if riskli:
                 uyari(f"'{fk}': FB İNCELEME RİSKİ ({', '.join(riskli)}) -> 14.01.2027'ye kadar yayınlanmaz; TEK1 açıkça onaylamadıkça önerme (DURUM 'FB PARA KAZANMA')")
-        bulgu = [b for b in bulgu if not (b[0] == 3.9 and any(x[0] >= 4.5 for x in bulgu))] or bulgu
+        bulgu = [b for b in bulgu if not (b[0] == 3.9 and len(b[2]) < 3 and any(x[0] >= 4.5 for x in bulgu))] or bulgu  # metinde 3+ ortak kelime varsa atılmaz (#143 kaçtı)
         if any(b[1].startswith("#") and b[0] >= 5 for b in bulgu):
             hata(f"'{fk}': yapılmış bölüm olabilir -> " + "; ".join(f"{a} ({', '.join(o)})" for _, a, o in bulgu[:3]))
         elif bulgu:

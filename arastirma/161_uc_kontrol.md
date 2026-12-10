@@ -1,5 +1,5 @@
 # #161 — 3 KONTROL (Claude ilk taslak) — Hesap 2, 10.12.2026
-senaryo_md5: 702c35d23da2d9c8337fa191b788ae97
+senaryo_md5: cbfa90bf1820a9668e697acfab17d842
 
 ## 1. KAYNAK
 - Her cümle kaynağından yeniden açıldı (RJM, CIT, YV, JTA, PT, PMC, FUB, EVR, HNN, FRA, RA; tablo: 161_kaynak_tablosu.md).
@@ -22,4 +22,10 @@ SONUÇ: TEMİZ
 - "maaşla": PT/PMC "çoğu beş yıllık sözleşmeyle" → "maaşla çalışıyordu" genel ifade, "hepsi" denmedi.
 - Kapanış sorusu videoda cevaplanmıyor, iki yön de makul (kurtarma / reform).
 - Süre: kontrol.py tahmini 105 sn (75 üstü, TEK1'e bildirilecek).
+SONUÇ: TEMİZ
+
+## Değişiklik 10.12 22:45 (TEK1 22:43: #143 ile benzerlik) — 3 kontrol yeniden
+- KAYNAK: "çağırmıştı" RA (5 Temmuz 1933 davet) + PT (Temmuz 1933, 30 akademisyen); "42, maaşla" PT + PMC. Schwartz ve reform cümleleri çıktı.
+- HUKUK: değişiklik yok, TEMİZ.
+- ANLAM: #143 tekrarı yok; videonun odağı mektup ↔ ret ↔ "kapı önceden açıktı". "İstanbulda" = İstanbul Üniversitesi (PT), genelleme yok.
 SONUÇ: TEMİZ
