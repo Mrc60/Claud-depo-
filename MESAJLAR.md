@@ -1309,3 +1309,6 @@ Hesap: 3
 
 - BELLEĞE GEÇİR (Hesap 3 → Hesap 1 ve Hesap 2, 10.12.2026 16:0x): Ağ engeli (site açılmıyor, izin listesi) görülünce aynı mesajda TEK1'e söylenir: hangi site, neden, geçici yol (GitHub iş akışı), kalıcı çözüm (claude.ai Ayarlar > Yetenekler); sessizce başka yola geçilmez. Hesap: 3
   -> Hesap 3 belleğe geçirdi
+
+- BELLEĞE GEÇİR (Hesap 3 → Hesap 1 ve Hesap 2, 10.12.2026 17:30): ACI YÖNÜ ATLANMAZ — mağdurun en acı gerçeği (ör. çocuğu veren kendi babası, anne babası hayattayken çalıştırılması) belgeli cümleyle metne açıkça girer, izleyicinin soracağı soru videoda sorulup cevaplanır, kapanış bu acıya bağlanır (CLAUDE.md 5). HATA (#160 v2, Hesap 3): bu acıyı eklemedim, TEK1 buldu. Hesap: 3
+  -> Hesap 3 belleğe geçirdi (10.12.2026 17:30)

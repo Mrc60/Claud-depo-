@@ -33,6 +33,7 @@ Yeni kural gelince: ayrıntı dosyasına + bu karta (tek satır) + MESAJLAR.md "
 - Senaryodan önce `python3 kontrol.py arastirma NNN` 0 HATA ("## Doğrulama" tablosu + "## Vurucu bilgiler").
 
 ## 4. Senaryo (CLAUDE.md 5)
+- Mağdurun EN ACI gerçeği (ör. çocuğu veren kendi babası) belgeli cümleyle açıkça girer; izleyicinin soracağı soru videoda sorulup cevaplanır (TEK1 10.12.2026 16:54).
 - En güçlü giriş: en şaşırtıcı doğrulanmış bilgi, bilineni boz, videoya özel somut soru ("Peki neden?" YASAK); tarihle açma; açılış yazısı ≤~20 harf.
 - Akış: bilinen → "Peki ya size … söylesem?" → soru-cevap bölümleri → "Demek ki" → denge cümlesi → "Peki, asıl soru şu:" + görüşe açık soru.
 - Mağdurlu hikâyede giriş mağdurla açılır, kapanış sorusu mağdurun yaşadığını sorar; ağır konuda hafif soru yok; kapanış sorusu akıştan çıkar, taraf tutmaz; öfke kurgusunda söz/hak bozulması belgeyle.

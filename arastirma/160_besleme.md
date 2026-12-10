@@ -29,6 +29,8 @@
 - 1914'te Mehmed Emin Yurdakul'un "Ahretlik" şiirinde besleme kız: "Benim birkaç yıllığımla babam öküz alacak!" | anahtar: öküz
 - Besleme ücretsiz, "boğaz tokluğuna" çalıştırılan çocuktu; okula gönderilmemesi 1955'te basında da sorgulandı (senaryoda TDK eşanlamlısı "karın tokluğuna", TEK1 16:44) | anahtar: tokluğuna
 
+- en acı gerçek: kızların birçoğunun anne babası hayattaydı; yoksul baba kızını doyuramayınca mahkeme kaydına geçen sözleşmeyle varlıklı bir eve verirdi (KAR s.389, 394-395; BAY s.23, 31) | anahtar: anne babası
+
 ## Doğrulama
 | iddia | kaynak 1 | kaynak 2 | durum |
 |---|---|---|---|

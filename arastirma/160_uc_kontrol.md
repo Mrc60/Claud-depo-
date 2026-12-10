@@ -1,5 +1,5 @@
 # #160 — 3 KONTROL (Claude ilk taslak) — Hesap 3, 10.12.2026
-senaryo_md5: fadb79e25754ad5336a9af6f1f06823b
+senaryo_md5: 7bba8e891d5f6bb798b2f8e8dbfd8fde
 
 ## 1. KAYNAK
 - Her cümle kaynağından yeniden açıldı (belgeler dalı 160_*.txt; ŞEK tez PDF s.51-52; AYD PDF; K361 RG 11599 PDF). Tarihler birebir: 12 Eylül 1920 (BAY + ŞEK, ikisi de BOA MV 220/85), 1914 Türk Sazı (AYD), 27.12.1963 kabul (K361).
@@ -38,3 +38,9 @@ KAYNAK: K361 Ek Sözleşme m.1(d) yeniden açıldı: çocuğun "şahsını veya 
 
 ## Değişiklik 10.12 17:05 (TEK1 16:44 "karın tokluğuna desek olmaz mı") — deyim
 KAYNAK: TDK Güncel Türkçe Sözlük (sozluk.gov.tr, 10.12.2026 açıldı): "boğaz tokluğuna" maddesi "► karın tokluğuna"ya gönderiyor; "karın tokluğuna": "Yapılan iş karşılığında yalnızca yiyecek ..." Anlam aynı; kaynaklardaki (KIL, KAR) ifade "boğaz tokluğuna". HUKUK/ANLAM: değişiklik yok.
+
+## Değişiklik 10.12 17:25 v3 (TEK1 16:53-16:54: "anne babası varken çalışıyorsa hikâye daha derin acı yöne gider, bu acıyı eklemiyorsun"; 16:46 giriş sıkıcı) — 3 kontrol yeniden
+KAYNAK: Yeni cümleler yeniden açıldı: KAR s.389 dn.1 (yoksul aile çocukları, erken yaş), KAR s.394-395 (Bursa sicilleri, para karşılığı kiralama, 47 kayıt), BAY s.23 ve s.31 (Ankara'da kızını doyuramayan baba kadıya başvurdu, evlenme çağına kadar hizmetçi; sözleşmeler mahkeme siciline geçerdi), ŞEK s.2 ve s.47 (fakir aile çocukları; on binlerce yetim). "Birçoğunun vardı" sayı vermiyor (kaynaklar oran vermiyor; KAR tanımı yoksul aile çocukları). Yaş (7-8) sese girmedi: yalnız KAR'daki Kurt tablosu. Aylık/yıllık sözleşme ayrıntısı girmedi (yalnız BAY).
+HUKUK: "baba" genel; belirli kişi yok. Kapanış sorusu babayı suçlamıyor, iki yönü soruyor.
+ANLAM: Açılış şiir dizesi (kurgu) "şiirinde onu böyle konuşturur" ile kurgu olduğu söyleniyor. "Mahkeme kaydına geçen sözleşme" her besleme için değil, belgelenen uygulama; "yapılırdı" genellemesi BAY/KAR'daki sicil kayıtlarına dayanıyor. Kapanış sorusu videoda cevaplanmıyor; mağdurun (kızın) yaşadığına bağlı.
+SÜRE: 223 kelime, ~131 sn.
