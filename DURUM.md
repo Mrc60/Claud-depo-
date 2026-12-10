@@ -784,3 +784,4 @@ TEK1: "hemen senle video yapmayacağım, eksiksiz kaydet". Video YAPILMADI; plan
 - ONAY 160 video üretimi: TEK1 18:51 "Üret". Hesap: 3
 - ONAY 160 RG belgesi benzerlik: TEK1 18:58 "Onaylıyorum, kullan". Hesap: 3
 - ONAY 160 sahne 14 uzatma: TEK1 19:04 "Uzat" (091_kadinlar çıktı, 126_koy_kadinlar 11,7 sn). Hesap: 3
+- ONAY 160 tek kaynak şiir dizesi ("Benim birkaç yıllığımla babam öküz alacak!", KIL): TEK1 19:45 "Onaylıyorum, kalsın". Hesap: 3

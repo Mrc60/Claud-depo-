@@ -563,7 +563,8 @@ def bolum_kontrol(yol):
             if sure < 4.5:  # TEK1 kararı 15.11.2026: görsel ~5 sn, daha kısası çok hızlı
                 hata(f"sahne {i}: görsel {sure:.1f} sn ekranda (<4,5 sn; hedef 5 sn, sahneyi birleştir)")
             elif sure > 7:
-                uyari(f"sahne {i}: görsel {sure:.1f} sn ekranda (hedef 5 sn, ikinci görsel ekle)")
+                _so = ((segs[i-1].get("image") or {}).get("onay") or {}).get("sure") if i <= len(segs) else None
+                uyari(f"sahne {i}: görsel {sure:.1f} sn ekranda (hedef 5 sn, ikinci görsel ekle)" + (f"  [TEK1 onaylı: {_so}]" if _so else ""))
     if segs and re.match(r"\s*\d{3,4}", segs[0].get("say", "")):
         # TEK1 metni kendisi tarihle açtıysa bölüm JSON'unda "onay": {"tarihle_acilis": "TEK1 GG.AA ..."} yazılır.
         if (d.get("onay") or {}).get("tarihle_acilis"):
