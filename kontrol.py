@@ -285,6 +285,14 @@ def fikir_kontrol(yol):
         metin = os.path.basename(f)[4:-5].replace("_", " ") + " " + " ".join(
             str(sg.get("say", "")) + " " + str(sg.get("caption", "")) for sg in d.get("segments", []))
         kaynaklar["#" + os.path.basename(f)[:3]] = (_kucuk(os.path.basename(f)[4:-5].replace("_", " ")), _kucuk(metin))
+    # DIZIN.md'deki Türkçe başlıklar da başlığa eklenir (10.12.2026: "köpek vergisi" #034 Köpek Sürgünü'nü kaçırdı; dosya adı "kopek")
+    dz = os.path.join(KOK, "DIZIN.md")
+    if os.path.exists(dz):
+        for x in open(dz, encoding="utf-8"):
+            m = re.match(r"\|\s*(\d{3})\s*\|\s*([^|]+)\|", x)
+            if m and "#" + m.group(1) in kaynaklar:
+                b, t = kaynaklar["#" + m.group(1)]
+                kaynaklar["#" + m.group(1)] = (b + " " + _kucuk(m.group(2)), t + " " + _kucuk(m.group(2)))
     for ad in ("KONU_FIKIRLERI.md", "arastirma/konu_havuzu.md"):
         p = os.path.join(KOK, ad)
         if os.path.exists(p):
@@ -300,16 +308,22 @@ def fikir_kontrol(yol):
         for ad, (baslik, metin) in kaynaklar.items():
             ortak = {k for k in kokler if re.search(r"\b" + re.escape(k), metin)}
             baslikta = {k for k in kokler if re.search(r"\b" + re.escape(k), baslik)}
-            if baslikta and (len(baslikta) >= min(2, len(kokler)) or len(ortak) >= 2):
+            if baslikta and ad.startswith("#"):
+                # bölüm BAŞLIĞINDA tek bir ortak kelime bile uyarı sebebi (aynı ana konu: köpek, tuz, kira...)
+                bas_kel = {_kok(w) for w in kel[:2]}  # fikrin ana kelimeleri (ör. "köpek vergisi")
+                skor = len(baslikta) * 3 + len(ortak) if len(baslikta) >= 2 else (4.5 if baslikta & bas_kel else 3.9)  # tek ortak kelime = UYARI (gözle bak)
+                bulgu.append((skor, ad, sorted(ortak | baslikta)))
+            elif baslikta and (len(baslikta) >= min(2, len(kokler)) or len(ortak) >= 2):
                 bulgu.append((len(baslikta) * 3 + len(ortak), ad, sorted(ortak)))
             elif len(ortak) >= max(3, len(kokler)):
                 bulgu.append((len(ortak), ad, sorted(ortak)))
-        bulgu.sort(reverse=True)
+        bulgu.sort(key=lambda b: (b[0], len(b[2])), reverse=True)
         # FB para kazanma incelemesi (DURUM 01.12.2026): 14.01.2027'ye kadar riskli konu (06.12 Hesap 2 hatası: Takrir-i Sükûn önerisi)
         if datetime.date.today() <= datetime.date(2027, 1, 14):
             riskli = [k for k in FB_RISK if k in _kucuk(fk)]
             if riskli:
                 uyari(f"'{fk}': FB İNCELEME RİSKİ ({', '.join(riskli)}) -> 14.01.2027'ye kadar yayınlanmaz; TEK1 açıkça onaylamadıkça önerme (DURUM 'FB PARA KAZANMA')")
+        bulgu = [b for b in bulgu if not (b[0] == 3.9 and any(x[0] >= 4.5 for x in bulgu))] or bulgu
         if any(b[1].startswith("#") and b[0] >= 5 for b in bulgu):
             hata(f"'{fk}': yapılmış bölüm olabilir -> " + "; ".join(f"{a} ({', '.join(o)})" for _, a, o in bulgu[:3]))
         elif bulgu:
