@@ -1,14 +1,16 @@
 {
  "bolum": "161",
  "min_w": 500,
- "tur": 4,
- "sorgular": [],
+ "tur": 5,
+ "sorgular": [
+  "Einstein De Haan 1933",
+  "Einstein Le Coq sur Mer 1933",
+  "Wilhelm Röpke portrait",
+  "Alexander Rüstow",
+  "Fritz Arndt chemist",
+  "Istanbul 1930s photograph Nationaal Archief",
+  "Istanbul University 1930s professors"
+ ],
  "incele": [],
- "indir": [
-  {"file": "File:Atatürk's visit of Istanbul University, 1933.jpg", "ad": "161_ataturk_iu_1933.jpg"},
-  {"file": "File:Place du Séraskiériat - Barth Hermann - 1913.jpg", "ad": "161_beyazit_kapi_1913.jpg"},
-  {"file": "File:Republic Boulevard from Victory Monument in Ulus Square to Ankara Railway Station, 1937 (16645160627).jpg", "ad": "161_ankara_bulvar_1937.jpg"},
-  {"file": "File:Republic Day Celebrations in Ankara (37353812134).jpg", "ad": "161_ankara_onuncu_yil.jpg"},
-  {"file": "File:Erich Auerbach um 1930.jpg", "ad": "161_auerbach_1930.jpg"}
- ]
+ "indir": []
 }
