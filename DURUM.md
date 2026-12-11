@@ -1,3 +1,4 @@
+- ONAY 163 konu + araştırma promptu (Kanuni nin kalbi, Zigetvar 1566): TEK1 22:42 "2". Prompt: arastirma/163_prompt.txt. Tekrar kontrolü: episodes/ içinde Zigetvar/Kanuni ölümü bölümü yok (026, 121, 124 sadece adı geçiyor). Hesap: 2
 - [11.12 22:28 TEK1] Kanal logosu depoda: assets/marka/siradan_degil_logo.jpg (TEK1 "bu logoyu sakla, bazen bulamıyorum"). İstenince bu dosya gönderilir. Hesap: 2
 - [11.12 21:59 TEK1] IG abonelik hoş geldin karşılama sesi depoda: assets/ses/ig_abone_hosgeldin.mp3 (ElevenLabs, TEK1 gönderdi). Duet alacak. Hesap: 2
 - [11.12 21:34 TEK1] Instagram'da ABONELİK açıldı. Konu/video seçiminde abonelere özel içerik de düşünülecek; TEK1 ayrıntıyı Duet ile konuşuyor, karar gelince buraya yazılacak. Hesap: 2
