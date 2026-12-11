@@ -1,3 +1,4 @@
+- [11.12 18:3x Hesap 2] #162 Hezarfen video (Releases 162_hezarfen_r251.mp4, 118 sn, 21 sahne) TEK1'e gönderildi; TESLİM-162-OK-9a9e38. Onay bekliyor; sonra set + kapak. Hesap: 2
 - ONAY 162 renkli: TEK1 18:00 "Kullan" (Ortaylı fotoğrafı + 1950 pulu, image.onay.renkli). Hesap: 2
 - ONAY 162 ses → video: TEK1 17:54 ElevenLabs mp3 gönderdi (assets/ses/162_hezarfen.mp3). Transkript başlatıldı. Hesap: 2
 - [11.12 17:5x Hesap 2] #162 TEK1 17:50 kendi metnini gönderdi; işlendi (kesme işareti, kapanış, "tehlikeli" ve "kendini boşluğa bırakır" kaynak dışı ifadeler düzeltildi). kontrol.py metin 0 hata, ~131 sn tahmini. Ses TEK1'de. Hesap: 2
