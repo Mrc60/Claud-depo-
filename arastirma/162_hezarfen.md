@@ -3,7 +3,7 @@
 ## Özet (en üstte)
 - Görsel: 19 aday indirildi, 16 kullanılabilir (2 tanesi SALT kaynaklı olduğu için elendi, 1 tanesi aynı fotoğrafın tekrarı). Eski bölümlerle tekrar yok.
 - Gereken sahne: 75-90 sn için yaklaşık 16. Sayıca yeter, ama eksik sahne var: Hezarfen'in döneme ait hiçbir resmi yok, IV. Murad ve Doğancılar yok, fotoğraflar 17. yüzyıldan çok sonra.
-- Bulunan ek belge: Seyahatnâme 1896 İkdam baskısı s.670 (Hezarfen paragrafı; archive.org, Toronto Üniversitesi taraması). Sayfa görüntüsüne bakıldı; depoya henüz kaydedilmedi.
+- Bulunan ek belge: Seyahatnâme 1896 İkdam baskısı s.670 (Hezarfen paragrafı; archive.org, Toronto Üniversitesi taraması). Sayfa görüntüsü: assets/belgeler/162_seyahatname670.jpg.
 - Doğrulanan iddia: aşağıdaki tabloda. Rapor: 3 (Manus, Genspark, Base44).
 
 ## Kaynaklar (kısaltma = kaynak, hepsini ben açtım)
