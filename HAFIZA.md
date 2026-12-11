@@ -54,6 +54,7 @@
 - Şehit için "ölü" deme; ceset fotoğrafı yok (yaralı asker fotoğrafı olabilir).
 
 ## Görsel ve video
+- HATA (11.12.2026 23:31, #163, TEK1 yakaladı: "görsel olup olmadığını bilmeden senaryoya geçeyim mi diyorsun"): Araştırma doğrulanınca görsel taraması yapmadan "senaryoya geçeyim mi" diye sordum. Sebep: ÖNCE GÖRSEL kuralını (13.11) araştırma kapısıyla birlikte uygulamadım. Önlem: sıra her zaman araştırma doğrulama → görsel taraması (gorsel-arastirma.yml, panoda göz, tekrar grep) → "senaryoya geçeyim mi". Görsel yetmiyorsa bunu senaryo sorusundan ÖNCE söyle. Hesap: 2
 - Gerçek, eski siyah-beyaz fotoğraflar; ne kadar eski o kadar iyi; renkli ciddi durmaz. 2B çizim yok.
 - Görsel anlatılanı göstermeli. Her görsel ~5 sn, 4,5 sn altı yok (15.11.2026; önce 4-5 sn, daha önce en az 6 sn); cümle uzunsa aynı konudan ikinci görsel; görsel yoksa sahne uzun kalabilir ama önce olabildiğince çok görsel ara; konu değişince görsel değişir. Gereksiz/ilgisiz dolgu görsel yok.
 - Belge taraması az; görsel ekranı doldursun, küçük pencere olmasın.

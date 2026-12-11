@@ -865,6 +865,7 @@ def arastirma_kontrol(no):
     if not v or len(re.findall(r"anahtar:", v.group(0), flags=re.I)) < 3:
         hata(f"{no}: notta '## Vurucu bilgiler' yok ya da 3'ten az (her satır: bilgi | anahtar: <senaryoda geçecek kelime>) (TEK1 10.12)")
     if not re.search(r"görsel", t[:1500], re.I): uyari(f"{no}: notun en üstünde görsel özeti yok (ARAŞTIRMA ÖZETİ EN ÜSTTE kuralı)")
+    if re.search(r"tarama(sı)? henüz yapılmadı|görsel taraması yapılmadı", t[:1500], re.I): hata(f"{no}: görsel taraması yapılmadan 'senaryoya geçeyim mi' sorulmaz (TEK1 11.12 23:31); önce gorsel-arastirma + pano + tekrar kontrolü, sonra notun özetini güncelle")
 
 
 # ---------------- GECE DENETİMİ (TEK1 09.12.2026: "başka zamanlarda yine yaparsanız") ----------------
