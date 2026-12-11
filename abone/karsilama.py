@@ -1,4 +1,4 @@
-# #164 IG abone karşılama videosu (birinci şahıs, taslak). Çalıştırma: python3 arastirma/164_karsilama.py video 164_karsilama.mp4  (pano: ... pano out.jpg)
+# IG abone karşılama videosu (bölüm değil, numara yok; birinci şahıs, taslak). Çalıştırma: python3 abone/karsilama.py video karsilama.mp4  (pano: ... pano out.jpg)
 # Birinci sahis / gogus kamerasi tarzi: kamera hic durmadan ayni hizda ileri gider,
 # gorseller yumusak capraz gecisle birbirine karisir. Fotografa ton/efekt yok.
 import subprocess, sys, math
