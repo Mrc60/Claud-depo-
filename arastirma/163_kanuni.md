@@ -3,8 +3,12 @@
 ## Özet (en üstte)
 - Raporlar: 4 (ChatGPT, Base44, Genspark, Manus) → arastirma/163_raporlar/.
 - Ana sonuç: Zigetvar'da Kanuni adına yapılmış türbe bulundu (2015), yanında cami ve tekke (2016-2017). Kalp ya da iç organ bulunmadı. Olayın tanığı Feridun Bey naaşın geçici olarak tahtın altına gömüldüğünü yazıyor, iç organdan söz etmiyor. İç organ bilgisi ilk kez 1590'larda Âlî'de ("sair füzûlat") geçiyor; "kalp" kelimesi 17. yüzyılda Evliya'da (tek rapor okudu, ben okumadım).
-- Görsel: tarama henüz yapılmadı. Raporlarda aday: Feridun yazmasının (TSMK H.1339) kamu malı minyatürleri (kuşatma, ordunun dönüşü "padişah sağ gibi", tabutun Belgrad'a varışı), Lokman 1579 cenaze minyatürü (Chester Beatty), Fortepan 1940 Szigetvár kalesi fotoğrafları (CC BY-SA 3.0), Esterházy 1664 planı, Flandin 1853 / Pertusier 1817 türbe gravürleri, kazı fotoğrafları (CC BY-SA 4.0, 2016, RENKLİ). Siyah-beyaz gerçek fotoğraf az; çoğu minyatür/gravür. Eski bölümlerle tekrar kontrolü indirmeden önce yapılacak.
-- Gereken sahne: 75-90 sn için ~16 görsel. Eksik olabilecekler: Sokullu, kazının siyah-beyaz görüntüsü (kazı fotoğrafları renkli → TEK1'e sorulacak).
+- Görsel (11.12 23:45, gorsel-arastirma + 4 pano + kontrol.py gorsel 0 hata, eski bölümlerle tekrar yok): 20 aday istendi, 18 indi (kuş bakışı kale ve Belgrad yolu cenaze minyatürü inmedi), aramada 47 sonuç.
+  - Siyah-beyaz / sepya kullanılabilir 8: Fortepan 1940 kale kapısı x2 + avlu (CC BY-SA 3.0), kale iç duvarı (Fortepan), Kanuni türbesi gravürü SPRY 1895 (kamu malı), Zrínyi portresi Zundt 16. yy (CC0), Zigetvar 16. yy gravürü (1908 baskı), Esterházy 1664 Turbék planı.
+  - Renkli dönem minyatürü 9 (Feridun'un kendi kitabı TSMK H.1339 ve Hünername, kamu malı): kuşatma x2, kuşatma öncesi, "padişah sağ gibi" dönen ordu, naaşın Belgrad'a varışı, Sokullu (3 ayrı), Lokman cenaze (düşük çözünürlük). Kullanmak için TEK1 renkli onayı gerekir.
+  - Renkli modern 4: kazı (hava, duvar, 2017; CC BY-SA 4.0) + Turbék kilisesindeki levha (Osmanlıca/Macarca, "kalbi ve iç organları burada gömüldü" diyor; yanlış yer). Lisans ve TEK1 onayı gerekir.
+  - Elenen: 19. yy Zrínyi tabloları (konu dışı sahne, renkli), modern kilise fotoğrafları, alakasız sonuçlar. Kanuni türbe gravürleri Flandin/Pertusier/Clement #121'de kullanıldı (tekrar).
+- Gereken sahne: 75-90 sn için ~16-18. Sadece siyah-beyaz ile 8 → yetmez; minyatürlerle ~17 olur. Kalp/Belgrad/gizleme sahneleri ancak minyatürle gösterilebilir.
 - Doğrulanan iddia: tabloda 12 okundu, 5 çıkarıldı.
 
 ## Kaynaklar (kısaltma = kaynak; hepsini ben açtım)
