@@ -152,6 +152,7 @@ Yeni konu/görsel seçmeden önce buraya bak: konu tekrarı ve görsel tekrarı.
 | 159 | Sigara kâğıdı tekeli | Sigara kâğıdı / yüzünden hapis? | 16 |
 | 160 | Besleme kızlar | Evlatlık mı, / hizmetçi mi? | 19 |
 | 161 | Einstein'ın mektubu | EINSTEIN'IN MEKTUBU / REDDEDİLDİ | 17 |
+| 162 | Hezarfen uçtu mu? | GALATA'DAN UÇTU MU? / TEK KAYNAK VAR | 21 |
 
 ## Birden fazla bölümde kullanılan görseller
 
@@ -379,3 +380,4 @@ Yeni konu/görsel seçmeden önce buraya bak: konu tekrarı ve görsel tekrarı.
 - **159 Sigara kâğıdı tekeli**: 159_cibali_isciler.jpg, 159_braunstein_defter.jpg, 159_paris1889_tutun.jpg, 159_sonposta_inhisar.jpg, 159_kahvehane_b.jpg, 159_jandarma_a.jpg, 159_zigzag_sari.jpg, 159_belge_3437_m8.jpg, 159_kahvehane_a.jpg, 159_bloc_zigzag.jpg, 159_belge_yargitay_172_adsiz.jpg, 159_braunstein_kirmizi.jpg, 159_samsun_fabrika_ici.jpg, 159_malatya_fabrika.jpg, 159_tutun_balya.jpg, 159_tutun_ayiklama.jpg
 - **160 Besleme kızlar**: 091_cocuklar.jpg, 079_kadincocuk1935.jpg, 126_iki_kadin_litografi.jpg, 091_anne_cocuk.jpg, 102_bilecik_kiz.jpg, 126_noter_nikah_rorbye.jpg, 160_kiz_1878.png, 126_ankara_kadinlar_1873.jpg, 126_cami_aileler.jpg, 160_darulaceze_1893.jpg, 084_emirgan_916.jpg, 084_uskudar_kiz_916.jpg, 126_dugun_gelin_ataturksuz.jpg, 126_koy_kadinlar.jpg, 160_rg1964.jpg, 102_bilecik_cocuk.jpg, 087_ogrenciler.jpg, 126_carsafli.jpg, 079_kiz1935.jpg
 - **161 Einstein'ın mektubu**: 161_einstein_1933.jpg, 161_einstein_grup_1931.jpg, 161_inonu_leningrad_1932.jpg, 161_kitap_yakma_1933.jpg, 161_einstein_belcika_1933.jpg, 161_ankara_bulvar_1937.jpg, 161_inonu_portre.jpg, 161_newyork_1932.jpg, 161_kitap_yakma_ogrenciler.jpg, 161_ataturk_iu_1933.jpg, 161_rustow_calisma.jpg, 161_auerbach_1930.jpg, 161_inonu_moskova_1932.jpg, 161_beyazit_kapi_1913.jpg, 161_kitap_kamyon_1933.jpg, 161_rustow_es.jpg, 161_onuncu_yil_1933.jpg
+- **162 Hezarfen uçtu mu?**: 162_galata_kule.jpg, 162_galata_gravur.jpg, 162_seyahatname670.jpg, 162_galata_album.jpg, 162_okmeydani_gravur.jpg, 162_galata_sokak.jpg, 162_bogaz_uskudar.jpg, 162_murad_gravur.jpg, 162_murad_ayakta.jpg, 162_cezayir_panorama.jpg, 162_cezayir_mol_cizim.jpg, 162_kizkulesi087.jpg, 162_galata_koprusu.jpg, 162_panorama_halic.jpg, 162_kuleden_uskudar.jpg, 162_ortayli2023.jpg, 162_galata_kule093.jpg, 162_pul1950_kart.jpg, 162_galata_koprusu_af.jpg, 162_kayiklar_halic.jpg, 162_bogaz_gravur.jpg

@@ -1,0 +1,942 @@
+{
+ "series": "Sıradan Değil",
+ "voice": "ana",
+ "takip_cagrisi": false,
+ "episode": 162,
+ "slug": "hezarfen",
+ "title": "Hezarfen uçtu mu?",
+ "youtube_title": "",
+ "youtube_description": "",
+ "sources": [
+  "Evliya Çelebi Seyahatnamesi 1. cilt (İkdam 1896, s. 670; YKY transkripsiyonu)",
+  "TDV İslâm Ansiklopedisi, Hezârfen Ahmed Çelebi",
+  "İlber Ortaylı açıklamaları",
+  "1950 PTT pulu (ICAO kongresi)"
+ ],
+ "acilis": "GALATA'DAN UÇTU MU?\nTEK KAYNAK VAR",
+ "dis_ses": {
+  "file": "assets/ses/162_hezarfen.mp3",
+  "kesimler": [
+   [
+    [
+     0.0,
+     7.46
+    ]
+   ],
+   [
+    [
+     7.46,
+     15.44
+    ]
+   ],
+   [
+    [
+     15.44,
+     20.18
+    ]
+   ],
+   [
+    [
+     20.18,
+     25.5
+    ]
+   ],
+   [
+    [
+     25.5,
+     31.02
+    ]
+   ],
+   [
+    [
+     31.02,
+     35.6
+    ]
+   ],
+   [
+    [
+     35.6,
+     40.24
+    ]
+   ],
+   [
+    [
+     40.24,
+     45.32
+    ]
+   ],
+   [
+    [
+     45.32,
+     52.48
+    ]
+   ],
+   [
+    [
+     52.48,
+     57.0
+    ]
+   ],
+   [
+    [
+     57.0,
+     62.4
+    ]
+   ],
+   [
+    [
+     62.4,
+     68.1
+    ]
+   ],
+   [
+    [
+     68.1,
+     72.9
+    ]
+   ],
+   [
+    [
+     72.9,
+     77.5
+    ]
+   ],
+   [
+    [
+     77.5,
+     82.08
+    ]
+   ],
+   [
+    [
+     82.08,
+     88.92
+    ]
+   ],
+   [
+    [
+     88.92,
+     93.64
+    ]
+   ],
+   [
+    [
+     93.64,
+     99.1
+    ]
+   ],
+   [
+    [
+     99.1,
+     105.14
+    ]
+   ],
+   [
+    [
+     105.14,
+     110.76
+    ]
+   ],
+   [
+    [
+     110.76,
+     118.13
+    ]
+   ]
+  ]
+ },
+ "segments": [
+  {
+   "say": "Bir adam düşünün, sırtına kanatlar takıyor ve Galata Kulesinden havalanarak Boğazın karşı yakasına uçuyor.",
+   "caption": "Bir adam düşünün, sırtına kanatlar takıyor ve Galata Kulesi'nden havalanarak Boğaz'ın karşı yakasına uçuyor.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Galata Kulesi ve çevresindeki binalar",
+   "bolumler": [
+    {
+     "start": 0.0,
+     "end": 1.94,
+     "n": 4
+    },
+    {
+     "start": 1.94,
+     "end": 3.74,
+     "n": 4
+    },
+    {
+     "start": 3.74,
+     "end": 6.06,
+     "n": 4
+    },
+    {
+     "start": 6.06,
+     "end": 7.46,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/162_galata_kule.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.233,
+     0.1,
+     0.767,
+     0.84
+    ],
+    "baslik": "Galata Kulesi, 19. yüzyıl · Abdullah Frères, Commons, kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Bu hikâyeyi hepimiz duyduk ama asıl ilginç olan şu, bu büyük uçuşu anlatan yalnızca tek bir kaynak var.",
+   "caption": "Bu hikâyeyi hepimiz duyduk ama asıl ilginç olan şu, bu büyük uçuşu anlatan yalnızca tek bir kaynak var.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Uzakta Galata Kulesi, önde vapurlar ve kayıklar, gravür",
+   "bolumler": [
+    {
+     "start": 7.46,
+     "end": 9.34,
+     "n": 4
+    },
+    {
+     "start": 9.34,
+     "end": 10.82,
+     "n": 4
+    },
+    {
+     "start": 10.82,
+     "end": 12.62,
+     "n": 4
+    },
+    {
+     "start": 12.62,
+     "end": 14.3,
+     "n": 4
+    },
+    {
+     "start": 14.3,
+     "end": 15.44,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/162_galata_gravur.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.304,
+     0,
+     0.696,
+     1
+    ],
+    "baslik": "Galata Kulesi ve Boğaz kayıkçıları, gravür (1883) · E. De Amicis, Commons, kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Seyyah Evliya Çelebi. Peki Evliya Çelebinin anlattıkları neydi?",
+   "caption": "Seyyah Evliya Çelebi. Peki Evliya Çelebi'nin anlattıkları neydi?",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Osmanlıca basılı sayfa, Seyahatname",
+   "bolumler": [
+    {
+     "start": 15.44,
+     "end": 17.94,
+     "n": 4
+    },
+    {
+     "start": 17.94,
+     "end": 20.18,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/162_seyahatname670.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Evliya Çelebi Seyahatnamesi, 1. cilt, İkdam baskısı 1896, s. 670 · archive.org, kamu malı",
+    "kaynak": "archive.org",
+    "lisans": "Kamu malı",
+    "yaklas": {
+     "hedef": [
+      0.5,
+      0.42
+     ],
+     "son": 0.5
+    }
+   }
+  },
+  {
+   "say": "Çok şey bildiği için, Hezarfen, yani bin fenli diye anılan Ahmed Çelebi,",
+   "caption": "Çok şey bildiği için, Hezarfen, yani bin fenli diye anılan Ahmed Çelebi,",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Yakından taş Galata Kulesi",
+   "bolumler": [
+    {
+     "start": 20.18,
+     "end": 22.34,
+     "n": 4
+    },
+    {
+     "start": 22.34,
+     "end": 24.5,
+     "n": 4
+    },
+    {
+     "start": 24.5,
+     "end": 25.5,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/162_galata_album.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.137,
+     0,
+     0.863,
+     1
+    ],
+    "baslik": "Galata Kulesi · Abdullah Frères, Library of Congress, kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "önce Okmeydanında kartal kanatlarıyla sekiz dokuz kez deneme yapar.",
+   "caption": "önce Okmeydanı'nda kartal kanatlarıyla sekiz dokuz kez deneme yapar.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Ağaçlı tepeden Haliç ve şehir manzarası, gravür",
+   "bolumler": [
+    {
+     "start": 25.5,
+     "end": 28.04,
+     "n": 4
+    },
+    {
+     "start": 28.04,
+     "end": 31.02,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/162_okmeydani_gravur.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.178,
+     0,
+     0.522,
+     0.82
+    ],
+    "baslik": "Okmeydanı'ndan Haliç, gravür (1838) · W. H. Bartlett, Commons, kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Ardından Galata Kulesinin tepesine çıkar. Lodos rüzgârını arkasına alır",
+   "caption": "Ardından Galata Kulesi'nin tepesine çıkar. Lodos rüzgârını arkasına alır",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Dar sokağın sonunda Galata Kulesi",
+   "bolumler": [
+    {
+     "start": 31.02,
+     "end": 33.02,
+     "n": 4
+    },
+    {
+     "start": 33.02,
+     "end": 35.6,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/162_galata_sokak.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.134,
+     0,
+     0.866,
+     1
+    ],
+    "baslik": "Galata Kulesi'ne çıkan sokak · Sébah & Joaillier, Commons, kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "ve havalanır. Ve Üsküdardaki Doğancılar Meydanına iner.",
+   "caption": "ve havalanır. Ve Üsküdar'daki Doğancılar Meydanı'na iner.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Damlar üzerinden Boğaz ve karşı kıyı, gemiler",
+   "bolumler": [
+    {
+     "start": 35.6,
+     "end": 38.24,
+     "n": 4
+    },
+    {
+     "start": 38.24,
+     "end": 40.24,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/162_bogaz_uskudar.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.174,
+     0,
+     0.826,
+     1
+    ],
+    "baslik": "Galata'dan Üsküdar yönü, 1870'ler · Commons, kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Evliya Çelebiye göre IV. Murad da bu uçuşu Sarayburnundan izlemektedir.",
+   "caption": "Evliya Çelebi'ye göre IV. Murad da bu uçuşu Sarayburnu'ndan izlemektedir.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kavuklu padişah portresi, oval çerçeveli gravür",
+   "bolumler": [
+    {
+     "start": 40.24,
+     "end": 42.12,
+     "n": 4
+    },
+    {
+     "start": 42.12,
+     "end": 45.32,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/162_murad_gravur.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.142,
+     0.04,
+     0.858,
+     0.96
+    ],
+    "baslik": "Sultan IV. Murad, gravür · Commons, CC0",
+    "kaynak": "Commons",
+    "lisans": "CC0"
+   }
+  },
+  {
+   "say": "Peki bu uçuşun sonunda Hezarfeni ne bekler? Önce bir kese altın, ardından sürgün.",
+   "caption": "Peki bu uçuşun sonunda Hezarfen'i ne bekler? Önce bir kese altın, ardından sürgün.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Ayakta duran kavuklu padişah, gravür",
+   "bolumler": [
+    {
+     "start": 45.32,
+     "end": 47.1,
+     "n": 4
+    },
+    {
+     "start": 47.1,
+     "end": 49.46,
+     "n": 4
+    },
+    {
+     "start": 49.46,
+     "end": 52.48,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/162_murad_ayakta.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.113,
+     0,
+     0.887,
+     1
+    ],
+    "baslik": "IV. Murad, gravür · Library of Congress, kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 11.12 05:20 (bulamazsan depoya bak)"
+    }
+   }
+  },
+  {
+   "say": "Evliya Çelebinin anlatımına göre padişah, bu adam ne isterse elinden",
+   "caption": "Evliya Çelebi'nin anlatımına göre padişah, bu adam ne isterse elinden",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Beyaz evlerle dolu kıyı şehri, Cezayir",
+   "bolumler": [
+    {
+     "start": 52.48,
+     "end": 54.44,
+     "n": 4
+    },
+    {
+     "start": 54.44,
+     "end": 56.18,
+     "n": 4
+    },
+    {
+     "start": 56.18,
+     "end": 57.0,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/162_cezayir_panorama.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.358,
+     0.18,
+     0.642,
+     0.86
+    ],
+    "baslik": "Cezayir panoraması, 1880-1900 dolayları · Rijksmuseum, CC0",
+    "kaynak": "Rijksmuseum",
+    "lisans": "CC0"
+   }
+  },
+  {
+   "say": "gelir diyerek onu Cezayire sürer. Hezarfen orada hayatını kaybeder.",
+   "caption": "gelir diyerek onu Cezayir'e sürer. Hezarfen orada hayatını kaybeder.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Denize uzanan kale ve liman, karakalem",
+   "bolumler": [
+    {
+     "start": 57.0,
+     "end": 58.8,
+     "n": 4
+    },
+    {
+     "start": 58.8,
+     "end": 62.4,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/162_cezayir_mol_cizim.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.459,
+     0,
+     0.781,
+     1
+    ],
+    "baslik": "Cezayir limanı, çizim (1830'lar) · A. Letouzé de Longuemar, Commons, kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Ancak asıl tartışma şimdi başlıyor. Böyle bir uçuş gerçekten mümkün mü?",
+   "caption": "Ancak asıl tartışma şimdi başlıyor. Böyle bir uçuş gerçekten mümkün mü?",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Denizde Kız Kulesi",
+   "bolumler": [
+    {
+     "start": 62.4,
+     "end": 64.12,
+     "n": 4
+    },
+    {
+     "start": 64.12,
+     "end": 66.2,
+     "n": 4
+    },
+    {
+     "start": 66.2,
+     "end": 68.1,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/162_kizkulesi087.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0.0,
+     1,
+     1.0
+    ],
+    "baslik": "Kız Kulesi, eski fotoğraf · Commons, kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 11.12 05:20 (bulamazsan depoya bak)"
+    }
+   }
+  },
+  {
+   "say": "Galatayla Üsküdar arasındaki mesafe 3 kmden uzun. Diyanet İslam",
+   "caption": "Galata'yla Üsküdar arasındaki mesafe 3 km'den uzun. Diyanet İslam",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kalabalık köprü ve arkada Galata Kulesi",
+   "bolumler": [
+    {
+     "start": 68.1,
+     "end": 70.3,
+     "n": 4
+    },
+    {
+     "start": 70.3,
+     "end": 72.9,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/162_galata_koprusu.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.399,
+     0,
+     0.841,
+     1
+    ],
+    "baslik": "Galata Köprüsü · Sébah & Joaillier, Commons, kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Ansiklopedisine göre, bu mesafenin kanat çırparak aşılması mümkün değil. Ancak",
+   "caption": "Ansiklopedisi'ne göre, bu mesafenin kanat çırparak aşılması mümkün değil. Ancak",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Yukarıdan şehir, Haliç ve camiler",
+   "bolumler": [
+    {
+     "start": 72.9,
+     "end": 75.06,
+     "n": 4
+    },
+    {
+     "start": 75.06,
+     "end": 76.94,
+     "n": 4
+    },
+    {
+     "start": 76.94,
+     "end": 77.5,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/162_panorama_halic.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.341,
+     0.12,
+     0.659,
+     1
+    ],
+    "baslik": "Galata ve İstanbul panoraması, kartpostal · Commons, kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "basit bir planör gibi süzülerek uçmuş olabileceği düşünülüyor.",
+   "caption": "basit bir planör gibi süzülerek uçmuş olabileceği düşünülüyor.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kuleden bakış: damlar, deniz ve gemiler",
+   "bolumler": [
+    {
+     "start": 77.5,
+     "end": 79.4,
+     "n": 4
+    },
+    {
+     "start": 79.4,
+     "end": 82.08,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/162_kuleden_uskudar.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.292,
+     0.08,
+     0.708,
+     0.92
+    ],
+    "baslik": "Galata Kulesi'nden İstanbul panoraması · M. Iranian, Gallica, kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Tarihçi İlber Ortaylı ise, Hezarfenin bu uçuşu gerçekleştirdiği iddiasının gerçek olmadığını savunmuştu.",
+   "caption": "Tarihçi İlber Ortaylı ise, Hezarfen'in bu uçuşu gerçekleştirdiği iddiasının gerçek olmadığını savunmuştu.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Mikrofonla konuşan yaşlı adam, İlber Ortaylı",
+   "bolumler": [
+    {
+     "start": 82.08,
+     "end": 84.02,
+     "n": 4
+    },
+    {
+     "start": 84.02,
+     "end": 86.08,
+     "n": 4
+    },
+    {
+     "start": 86.08,
+     "end": 88.92,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/162_ortayli2023.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.158,
+     0,
+     0.682,
+     1
+    ],
+    "baslik": "İlber Ortaylı, 2023 · Kayra, Commons, CC BY 4.0 (günümüz, renkli)",
+    "kaynak": "Commons",
+    "lisans": "CC BY 4.0",
+    "onay": {
+     "renkli": "TEK1 11.12 18:00 (Kullan)"
+    }
+   }
+  },
+  {
+   "say": "Peki bütün bu şüphelere rağmen hikâye unutuldu mu? Hayır.",
+   "caption": "Peki bütün bu şüphelere rağmen hikâye unutuldu mu? Hayır.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Galata Kulesi ve önünde binalar",
+   "bolumler": [
+    {
+     "start": 88.92,
+     "end": 90.48,
+     "n": 4
+    },
+    {
+     "start": 90.48,
+     "end": 93.64,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/162_galata_kule093.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.152,
+     0,
+     0.848,
+     0.9
+    ],
+    "baslik": "Galata Kulesi, 20. yüzyıl başı · Agence Rol, Commons, kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 11.12 05:20 (bulamazsan depoya bak)"
+    }
+   }
+  },
+  {
+   "say": "Öyle ki 1950 yılında Hezarfenin uçuşu posta puluna bile basıldı.",
+   "caption": "Öyle ki 1950 yılında Hezarfen'in uçuşu posta puluna bile basıldı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Galata Kulesi ve kanatlı adam resimli mavi pul",
+   "bolumler": [
+    {
+     "start": 93.64,
+     "end": 95.86,
+     "n": 4
+    },
+    {
+     "start": 95.86,
+     "end": 99.1,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/162_pul1950_kart.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0.0,
+     1,
+     1.0
+    ],
+    "baslik": "1950 PTT pulu: Hezarfen'in uçuşu (ICAO kongresi) · Commons, kamu malı; arka plan Berggren panoraması 1880'ler",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı",
+    "onay": {
+     "renkli": "TEK1 11.12 18:00 (Kullan)",
+     "tekrar": "TEK1 11.12 05:20 (bulamazsan depoya bak)"
+    }
+   }
+  },
+  {
+   "say": "Şimdi karar sizin. Hezarfen Ahmed Çelebi gerçekten Galatadan Üsküdara uçtu mu?",
+   "caption": "Şimdi karar sizin. Hezarfen Ahmed Çelebi gerçekten Galata'dan Üsküdar'a uçtu mu?",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Köprü, kayıklar ve uzakta Pera sırtları",
+   "bolumler": [
+    {
+     "start": 99.1,
+     "end": 101.16,
+     "n": 4
+    },
+    {
+     "start": 101.16,
+     "end": 103.72,
+     "n": 4
+    },
+    {
+     "start": 103.72,
+     "end": 105.14,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/162_galata_koprusu_af.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.281,
+     0,
+     0.719,
+     1
+    ],
+    "baslik": "Galata Köprüsü ve Pera, 1880-1900 · Abdullah Frères, Commons, kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Yoksa yüzyıllardır anlatılan bu hikâye Evliya Çelebinin kaleminde mi doğdu?",
+   "caption": "Yoksa yüzyıllardır anlatılan bu hikâye Evliya Çelebi'nin kaleminde mi doğdu?",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Haliç'te kayıklar ve kıyı, gravür",
+   "bolumler": [
+    {
+     "start": 105.14,
+     "end": 107.38,
+     "n": 4
+    },
+    {
+     "start": 107.38,
+     "end": 109.76,
+     "n": 4
+    },
+    {
+     "start": 109.76,
+     "end": 110.76,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/162_kayiklar_halic.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.297,
+     0,
+     0.703,
+     1
+    ],
+    "baslik": "Haliç'te kayıklar, gravür (1883) · E. De Amicis, Commons, kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 11.12 05:20 (bulamazsan depoya bak)"
+    }
+   }
+  },
+  {
+   "say": "Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "caption": "Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kıyıda ahşap evler ve tekneler, gravür",
+   "bolumler": [
+    {
+     "start": 110.76,
+     "end": 113.62,
+     "n": 4
+    },
+    {
+     "start": 113.62,
+     "end": 116.14,
+     "n": 4
+    },
+    {
+     "start": 116.14,
+     "end": 118.13,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/162_bogaz_gravur.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.328,
+     0,
+     0.672,
+     1
+    ],
+    "baslik": "İstanbul'da ahşap evler, gravür (1839) · Internet Archive, kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 11.12 05:20 (bulamazsan depoya bak)"
+    }
+   }
+  }
+ ]
+}
