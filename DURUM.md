@@ -804,3 +804,5 @@ TEK1: "hemen senle video yapmayacağım, eksiksiz kaydet". Video YAPILMADI; plan
 - ONAY 160 yükleme seti + kapak: TEK1 20:05 "Setleri ver". Hesap: 3
 - 10.12.2026 20:1x (Hesap 3) #160 set verildi (arastirma/set160.txt, kontrol.py set 0 hata, FB/IG 269 bayt). Kapak görselleri: 1 kız gravürü 1878 (Biseo), 2 Bilecik kız, 3 Üsküdar Kız Sanayi Mektebi, 4 köylü anne-çocuk. Önerilen kapak renk: yemeni gülü #C9707D / ocak külü #4A4E52; ton soğuk kül grisi. Başlık TEK1 onayı bekleniyor. Hesap: 3
 - 10.12.2026 20:1x (Hesap 3) #160 kapak başlığı TEK1 onaylı (20:16 "5"): ADI EVLAT / KENDİSİ HİZMETÇİ; kapak renk: yemeni gülü #C9707D / ocak külü #4A4E52; ton soğuk kül grisi. Görseller 1-4 hepsi (TEK1 görsel seçmedi). ChatGPT promptları verildi (arastirma/160_kapak_prompt.txt, 160_kapak_tiktok_prompt.txt; kontrol.py kapak 0 hata). Hesap: 3
+
+- ONAY 162 görsel: TEK1 11.12 05:20 "Başlat bulamazsan depoya bak ora da da yoksa yapacak bir şey yok senaryoya geçeriz". Eksikler: IV. Murad, eski Cezayir, 1950 pulu, Ortaylı. Önce Commons, yoksa depodan; ses/video başlamaz. Hesap: 2
