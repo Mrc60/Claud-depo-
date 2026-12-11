@@ -204,4 +204,4 @@ Sonuç: 4 raporun hiçbiri lisansı tam doğrulanmış dönem görseli bulamadı
 1. Genspark: 9 — 1896 İkdam s.670 metnini okumuş, sayfa görüntüsüyle uyuşuyor; rüzgâr yönü çelişkisini yakalamış; tek kaynaklıları işaretlemiş. Eksi: pul tarihini 17.11.1950 yazdı (ICAO 17.10.1950; Commons 17 Kasım diyor, çelişkili).
 2. Base44 Superagent: 8 — YKY çevriyazısındaki farklı metni ("yıldız rüzgârı", "düşdüğü müsbettir") doğru verdi; Milliyet 2002 yazısını buldu. Eksi: "arşivde altın kaydı yok" gerekçesini Milliyet'e bağlamış, yazıda yok.
 3. Manus: 7 — TDV, Koçu ve görsel künyeleri sağlam; baskılar arası farkı görmemiş, taslak senaryosu kullanılmaz.
-
+4. ChatGPT Derin Araştırma (GPT-6): 8 — okunan/okunmayan ayrımı dürüst; tek kaynak, yıl yok, mesafe çelişkisi doğru; 1992 Hezarfen Havaalanı ve 1996 filmi gibi yeni bilgi. Eksi: Evliya'nın asıl sayfasını okuyamamış (MEB aktarımı), Ortaylı tartışmasını bulamamış; ilk satıra uygulama adını yazmamış.
