@@ -1,52 +1,119 @@
 {
- "bolum": "135d",
- "min_w": 300,
+ "bolum": "163",
+ "min_w": 500,
  "sorgular": [
-  "Ahmet Kaya grave"
+  "Szigetvár Fortepan",
+  "Szigetvár vár 1900",
+  "Szigetvár castle old photograph",
+  "Turbék Szigetvár",
+  "Sokollu Mehmed Pasha portrait",
+  "Siege of Szigetvár 1566 engraving",
+  "Zrínyi kirohanása",
+  "Suleiman tomb Istanbul 19th century photograph",
+  "Türbe of Suleiman the Magnificent Abdullah Frères"
  ],
  "incele": [
-  "File:Ahmet Kaya grave.jpg",
-  "File:Père-Lachaise - Division 71 - Goiset 01.jpg",
-  "File:President Abdullah Gül (5160928605).jpg",
-  "File:Abdullah Gül (November 2013).jpg",
-  "File:View of the Seine in Paris, 1999.jpg",
-  "File:Eiffel Tower and Carousel, Paris 1999.jpg",
-  "File:Serdar Ortaç.jpg",
-  "File:Ahmet Kaya.jpg",
-  "File:Kayaharukata.jpg"
+  "File:Siege of Szigetvár 1566 A.jpg",
+  "File:Siege of Szigetvár 1566 B.jpg",
+  "File:Szigetvár before the siege.jpg",
+  "File:Return of the Turkish army from Szigetvár, feigning that Suleiman I is still alive A.jpg",
+  "File:The body of Suleiman I arrives to Belgrade, Selim II is waiting for it A.jpg",
+  "File:Bird's-eye view of Szigetvár Castle; Nüzhet, fols. 32b–33a.jpg",
+  "File:Sokollu Mehmed Pasha exploring the surroundings of Szigetvár; Nüzhet, fol. 22a.jpg",
+  "File:Süleyman and his army reach Szigetvár; Hünername II. fols. 277b–278a.jpg",
+  "File:The Funeral of Sultan Suleyman the Magnificent.jpg",
+  "File:Kanuni Sultan Süleyman'ın cenazesinin Zigetvar'dan Belgrad'a götürülmesi.jpg",
+  "File:Szigetvár, a vár főkapuja. Fortepan 92324.jpg",
+  "File:Szigetvár, a vár udvara. Fortepan 92332.jpg",
+  "File:A vár főkapuja. Fortepan 92325.jpg",
+  "File:Turbek 1664.jpg",
+  "File:Szulejmán szultán türbéje légifotón.jpg",
+  "File:Szulejmán szultán türbéjének feltárt falai.jpg",
+  "File:Turbéki ásatás.jpg",
+  "File:Mathis Zundt, Count Nicolas Zrinyi, NGA 54519.jpg",
+  "File:SPRY(1895) p078 TOMB OF SOLYMAN THE MAGNIFICENT.jpg",
+  "File:Szigetvár a 16. században.jpg"
  ],
  "indir": [
   {
-   "ad": "01_kaya_mezar_genis.jpg",
-   "file": "File:Ahmet Kaya grave.jpg"
+   "ad": "01_kusatma_A.jpg",
+   "file": "File:Siege of Szigetvár 1566 A.jpg"
   },
   {
-   "ad": "02_pl71_goiset.jpg",
-   "file": "File:Père-Lachaise - Division 71 - Goiset 01.jpg"
+   "ad": "02_kusatma_B.jpg",
+   "file": "File:Siege of Szigetvár 1566 B.jpg"
   },
   {
-   "ad": "03_gul_portre_2010.jpg",
-   "file": "File:President Abdullah Gül (5160928605).jpg"
+   "ad": "03_kusatma_oncesi.jpg",
+   "file": "File:Szigetvár before the siege.jpg"
   },
   {
-   "ad": "04_gul_kasim2013.jpg",
-   "file": "File:Abdullah Gül (November 2013).jpg"
+   "ad": "04_ordu_donus_sag_gibi.jpg",
+   "file": "File:Return of the Turkish army from Szigetvár, feigning that Suleiman I is still alive A.jpg"
   },
   {
-   "ad": "05_paris_sen_1999.jpg",
-   "file": "File:View of the Seine in Paris, 1999.jpg"
+   "ad": "05_naas_belgrad.jpg",
+   "file": "File:The body of Suleiman I arrives to Belgrade, Selim II is waiting for it A.jpg"
   },
   {
-   "ad": "06_paris_eyfel_1999.jpg",
-   "file": "File:Eiffel Tower and Carousel, Paris 1999.jpg"
+   "ad": "06_kale_kus_bakisi.jpg",
+   "file": "File:Bird's-eye view of Szigetvár Castle; Nüzhet, fols. 32b–33a.jpg"
   },
   {
-   "ad": "07_serdar_ortac.jpg",
-   "file": "File:Serdar Ortaç.jpg"
+   "ad": "07_sokullu_kesif.jpg",
+   "file": "File:Sokollu Mehmed Pasha exploring the surroundings of Szigetvár; Nüzhet, fol. 22a.jpg"
   },
   {
-   "ad": "08_kaya_portre.jpg",
-   "file": "File:Ahmet Kaya.jpg"
+   "ad": "08_hunername_varis.jpg",
+   "file": "File:Süleyman and his army reach Szigetvár; Hünername II. fols. 277b–278a.jpg"
+  },
+  {
+   "ad": "09_cenaze_lokman.jpg",
+   "file": "File:The Funeral of Sultan Suleyman the Magnificent.jpg"
+  },
+  {
+   "ad": "10_cenaze_belgrad_yolu.jpg",
+   "file": "File:Kanuni Sultan Süleyman'ın cenazesinin Zigetvar'dan Belgrad'a götürülmesi.jpg"
+  },
+  {
+   "ad": "11_kale_kapi_1940.jpg",
+   "file": "File:Szigetvár, a vár főkapuja. Fortepan 92324.jpg"
+  },
+  {
+   "ad": "12_kale_avlu_1940.jpg",
+   "file": "File:Szigetvár, a vár udvara. Fortepan 92332.jpg"
+  },
+  {
+   "ad": "13_kale_kapi2_1940.jpg",
+   "file": "File:A vár főkapuja. Fortepan 92325.jpg"
+  },
+  {
+   "ad": "14_turbek_plan_1664.jpg",
+   "file": "File:Turbek 1664.jpg"
+  },
+  {
+   "ad": "15_kazi_hava.jpg",
+   "file": "File:Szulejmán szultán türbéje légifotón.jpg"
+  },
+  {
+   "ad": "16_kazi_duvar.jpg",
+   "file": "File:Szulejmán szultán türbéjének feltárt falai.jpg"
+  },
+  {
+   "ad": "17_kazi_2017.jpg",
+   "file": "File:Turbéki ásatás.jpg"
+  },
+  {
+   "ad": "18_zrinyi_zundt.jpg",
+   "file": "File:Mathis Zundt, Count Nicolas Zrinyi, NGA 54519.jpg"
+  },
+  {
+   "ad": "19_spry_kanuni_turbe.jpg",
+   "file": "File:SPRY(1895) p078 TOMB OF SOLYMAN THE MAGNIFICENT.jpg"
+  },
+  {
+   "ad": "20_szigetvar_16yy.jpg",
+   "file": "File:Szigetvár a 16. században.jpg"
   }
  ]
 }
