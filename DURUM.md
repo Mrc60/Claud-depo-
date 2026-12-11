@@ -1,3 +1,4 @@
+- [11.12 22:28 TEK1] Kanal logosu depoda: assets/marka/siradan_degil_logo.jpg (TEK1 "bu logoyu sakla, bazen bulamıyorum"). İstenince bu dosya gönderilir. Hesap: 2
 - [11.12 21:59 TEK1] IG abonelik hoş geldin karşılama sesi depoda: assets/ses/ig_abone_hosgeldin.mp3 (ElevenLabs, TEK1 gönderdi). Duet alacak. Hesap: 2
 - [11.12 21:34 TEK1] Instagram'da ABONELİK açıldı. Konu/video seçiminde abonelere özel içerik de düşünülecek; TEK1 ayrıntıyı Duet ile konuşuyor, karar gelince buraya yazılacak. Hesap: 2
 - ONAY 162 set + kapak: TEK1 20:29 "Setleri ver". Set arastirma/set162.txt, kontrol.py set 0 hata, FB/IG 228 bayt. Kapak görselleri: 1 Galata Kulesi (Abdullah Frères), 2 IV. Murad gravürü, 3 Galata ve kayıklar gravürü. Önerilen kapak renk: Boğaz turkuazı #3A9A96 / lodos gecesi laciverti #1F2F4A; ton soğuk deniz grisi. Başlık seçimi bekleniyor. Hesap: 2
