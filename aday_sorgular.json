@@ -1,22 +1,52 @@
 {
- "bolum": "135c",
+ "bolum": "135d",
  "min_w": 300,
  "sorgular": [
-  "Grave of Kaya Père-Lachaise division 71",
-  "Père-Lachaise Division 71",
-  "Abdullah Gül 2013",
-  "Abdullah Gül Kremlin",
-  "Cumhurbaşkanlığı Kültür ve Sanat Büyük Ödülü",
-  "Paris 1999",
-  "Tour Eiffel 2000 compte à rebours",
-  "Paris Seine 1999",
-  "Berlin 1993",
-  "Berlin 1993 Konzert",
-  "Istanbul 1999",
-  "Taksim 1999",
-  "İstanbul Devlet Güvenlik Mahkemesi",
-  "State Security Court Turkey",
-  "Beşiktaş adliye",
-  "Hande Yener Serdar Ortaç"
+  "Ahmet Kaya grave"
+ ],
+ "incele": [
+  "File:Ahmet Kaya grave.jpg",
+  "File:Père-Lachaise - Division 71 - Goiset 01.jpg",
+  "File:President Abdullah Gül (5160928605).jpg",
+  "File:Abdullah Gül (November 2013).jpg",
+  "File:View of the Seine in Paris, 1999.jpg",
+  "File:Eiffel Tower and Carousel, Paris 1999.jpg",
+  "File:Serdar Ortaç.jpg",
+  "File:Ahmet Kaya.jpg",
+  "File:Kayaharukata.jpg"
+ ],
+ "indir": [
+  {
+   "ad": "01_kaya_mezar_genis.jpg",
+   "file": "File:Ahmet Kaya grave.jpg"
+  },
+  {
+   "ad": "02_pl71_goiset.jpg",
+   "file": "File:Père-Lachaise - Division 71 - Goiset 01.jpg"
+  },
+  {
+   "ad": "03_gul_portre_2010.jpg",
+   "file": "File:President Abdullah Gül (5160928605).jpg"
+  },
+  {
+   "ad": "04_gul_kasim2013.jpg",
+   "file": "File:Abdullah Gül (November 2013).jpg"
+  },
+  {
+   "ad": "05_paris_sen_1999.jpg",
+   "file": "File:View of the Seine in Paris, 1999.jpg"
+  },
+  {
+   "ad": "06_paris_eyfel_1999.jpg",
+   "file": "File:Eiffel Tower and Carousel, Paris 1999.jpg"
+  },
+  {
+   "ad": "07_serdar_ortac.jpg",
+   "file": "File:Serdar Ortaç.jpg"
+  },
+  {
+   "ad": "08_kaya_portre.jpg",
+   "file": "File:Ahmet Kaya.jpg"
+  }
  ]
 }
