@@ -85,7 +85,8 @@
 - [04.12.2026 02:12, Hesap 1] #144 Terakkiperver v1 video (18 sahne, 104 sn) TEK1'e gönderildi; #143 v5 + set + kapak promptu verildi.
 - [05.12.2026 04:00, Hesap 1] #146 Onbeşliler v1 video (r229, 76 sn, 13 sahne) TEK1'e gönderildi; kontrol.py bolum+video 0 hata. Senaryo TEK1'in kendi metni (SORU-CEVAP AKIŞI kuralı CLAUDE.md 5). Onay bekleniyor.
 - [04.12.2026 01:15, Hesap 1] #143 v5 video (d371edd) hazır, TEK1'e gönderildi; onay bekliyor. #144 ses geldi (104 sn), transkript + görsel indirme çalışıyor.
-# DURUM — şu anki işler (son güncelleme: 09.12.2026 05:40, Hesap 2 gece kontrolü)
+# DURUM — şu anki işler (son güncelleme: 11.12.2026 03:48, Hesap 2 gece kontrolü)
+- 11.12.2026 03:48 Hesap 2 gece kontrolü: Hesap 1 kaydı yok; Hesap 3 #158-#160 teslim OK; açık: ikinci kanal ONAY satırı yok, "Hesap: Duet" etiketi, YEDEK 2 işaret, bellek notları. Ayrıntı MESAJLAR.md en üstte.
 - #142 Abdülhamid: video v2 hazır (TEK1 18:03 düzeltmeleri: 14-20 sn takası, söz sahnesinde Abdülhamid, Jön Türk/1877 Meclis görselleri; 31917bd), kontrol.py video 0 hata; TEK1 setleri istedi, set142 verildi (kontrol 0 hata). Kapak promptu verildi.
 - #142 (numara önerisi) II. Abdülhamid: Kızıl Sultan mı, Ulu Hakan mı? TEK1 seçti (03.12 01:00). Hesap 1 araştırma promptu verdi; raporlar bekleniyor. Görsel taraması rapordan sonra. #113'te kullanılan 14 görsel tekrar edilmeyecek.
 - YENİ KOMUTLAR (03.12.2026 00:23, Hesap 1, TEK1 onayı): oturum.py (oturum başı + saat), kontrol.py kaynak / fikir, metin'e yeni HATA'lar. CLAUDE.md bölüm 5 bölme işi sonraya (kural sayısı karşılaştırmasıyla).
