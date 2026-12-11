@@ -1,3 +1,4 @@
+- ONAY 163 set + kapak: TEK1 01:02 "Setleri ver". Hesap: 2
 - [12.12 00:4x Hesap 2] #163 Kanuni video (Releases 163_kanuni_r252.mp4, 103 sn, 18 sahne) TEK1e gönderildi; TESLİM-163-OK-7d91ba. Onay bekliyor; sonra set + kapak. Hesap: 2
 - ONAY 163 ses: TEK1 00:13 mp3 gönderdi (senaryo onayı, 103,1 sn). Transkript başlatıldı. Hesap: 2
 - ONAY 163 renkli minyatür + kazı fotoğrafları ve senaryo: TEK1 23:50 "163 için de onayladım". Hesap: 2
@@ -19,7 +20,7 @@
 - ONAY 162 araştırma doğrulama: TEK1 11.12 3 raporu gönderdi (Manus, Genspark, Base44; ayrıca sözlü talimat yok). Not: arastirma/162_hezarfen.md. Senaryo için TEK1 onayı bekleniyor. Hesap: 2
 - ONAY 162 görsel araması (Hezarfen, sadece görsel; araştırma metni başka araçta): TEK1 02:06 "Ozaman sen sadece görsel araması yap". Hesap: Duet
 - #161 kapak başlığı TEK1 onaylı (00:40): EINSTEIN'IN / "ATATÜRK'E" MEKTUBU; kapak renk: mektup kâğıdı fildişi #EFE6D2 / arşiv dosyası hakisi #7A7351; ton soğuk arşiv grisi. Görseller 1 Einstein 1933, 2 İnönü portre, 3 Berlin kitap yakma. ChatGPT promptları verildi (arastirma/161_kapak_prompt.txt, 161_kapak_tiktok_prompt.txt; kontrol.py kapak 0 hata). Hesap: 2
-- ONAY 161 set + kapak: TEK1 00:37 "Setleri ver" (video v2 onayı). Set arastirma/set161.txt, kontrol.py set 0 hata, FB/IG 262 bayt. Kapak görselleri: 1 Einstein 1933, 2 İnönü portre, 3 Berlin kitap yakma 1933. Önerilen kapak renk: mektup kâğıdı fildişi #EFE6D2 / arşiv dosyası hakisi #7A7351; ton soğuk arşiv grisi. Başlık: TEK1 22:38 "1" → HEZARFEN / GERÇEKTEN UÇTU MU?; kapak renk: Boğaz turkuazı #3A9A96 / lodos gecesi laciverti #1F2F4A, ton soğuk deniz grisi. Promptlar arastirma/162_kapak_prompt.txt + 162_kapak_tiktok_prompt.txt, kontrol kapak 0 hata. Hesap: 2
+- ONAY 161 set + kapak: TEK1 00:37 "Setleri ver" (video v2 onayı). Set arastirma/set161.txt, kontrol.py set 0 hata, FB/IG 262 bayt. Kapak görselleri: 1 Einstein 1933, 2 İnönü portre, 3 Berlin kitap yakma 1933. Önerilen kapak renk: mektup kâğıdı fildişi #EFE6D2 / arşiv dosyası hakisi #7A7351; ton soğuk arşiv grisi. Hesap: 2
 - [11.12.2026 00:29, Hesap 2] #161 Einstein v2 video (Releases 161_einstein_r250.mp4, 90,8 sn, 17 sahne, alıntı daktilosu 2 sahne) TEK1'e gönderildi; TESLİM-161-OK-2bc3ec. Onay bekliyor; sonra yükleme seti + kapak. Hesap: 2
 - ONAY 161 görsel tekrarı: TEK1 23:39 "Görsel yetmezse depodan kullanırız uygun olanı" → elenen tekrarlar (inonu_portre #144, iu_ogrenciler #134, beyazit_kapi #134, ankara_bulvar #094, auerbach #143) image.onay.tekrar ile kullanılabilir. Hesap: 2
 - ONAY 161 ses → video: TEK1 23:09 ElevenLabs mp3 gönderdi (90,8 sn, assets/ses/161_einstein.mp3). Transkript + görsel tarama tur 1 başlatıldı (#143 görselleri hariç). Hesap: 2
