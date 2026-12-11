@@ -48,7 +48,7 @@ Not: FER'deki "kırk sekiz gün" bir şiirde, "kırk dokuz gün" düzyazıda ge�
 | Kalenin düştüğü gün 7 mi 8 mi | - | - | çıkarıldı (çelişkili) |
 
 ## Vurucu bilgiler
-- Kalbin Macaristan'da olduğu yaygın anlatılır; ama kazıda türbe bulundu, kalp bulunmadı. anahtar: kalp
+- Kalbin Macaristan'da olduğu yaygın anlatılır; ama kazıda türbe bulundu, kalp bulunmadı. anahtar: kalp, kalbi, kalbin
 - Olayın tanığı Feridun Bey naaşın tahtın altına geçici gömüldüğünü yazıyor; iç organdan hiç söz etmiyor. anahtar: Feridun
 - Padişahın ölümü yaklaşık 48 gün ordudan saklandı. anahtar: kırk sekiz
 - Naaş 42 gün otağdaki tahtın altında bekledi. anahtar: kırk iki

@@ -13,19 +13,19 @@ AJ = Al Jazeera 14.08.2016 — arama sonucu metnini okudum
 
 | Cümle | Kaynak | Kaynaktaki ifade |
 |---|---|---|
-| Kanuninin kalbinin Macaristanda gömülü olduğu anlatılır. | FOX; HAB | "where the heart of Suleiman the Magnificent is believed to have been buried"; "iç organları çıkartılarak otağının bulunduğu yere gömülmüştü" (yaygın anlatı) |
-| Oysa orada yapılan kazıda türbesi bulundu, kalbi bulunmadı. | FOP; MTI | FOP: türbe temeli 2015, kalıntı/organ rapor edilmiyor; MTI: Pap "no chance ... internal organs have most likely fully decomposed" |
-| Kanuni, Zigetvar Kalesini kuşatırken, kale düşmeden kısa süre önce otağında hayatını kaybetti. | TDVS; FOP | TDVS: "kaleye yapılan hücumdan biraz önce Kanûnî Sultan Süleyman burada vefat etti"; FOP: "died ... on September 7, 1566 ... in his tent" |
-| Sadrazam Sokullu Mehmed Paşa ölümü ordudan sakladı. | FER; FOP | FER vr.45b-46a: tezkire gelir, Sokullu haberin söylenmemesini emreder; FOP: "Sokollu Mehmed Pasha kept the death secret" |
-| Naaş, tahtın altına geçici olarak gömüldü ve kırk iki gün orada kaldı. | FER; PEK | "taht-ı saltanatı tahtında ber-vech-i vedî‘at defn olınub ... kırk iki gün mürûr idüb" (96b); PEK aynı alıntı s.95 |
-| Ölüm ancak yaklaşık kırk sekiz gün sonra açıklandı. | SEL; FOP | SEL: "meyyiti bu mahalle dek kırk sekiz gün tamâm setr olunmışdı"; FOP: "kept the death secret for 48 days" (FER düzyazı: kırk dokuz gün → "yaklaşık") |
-| Bedeni ise İstanbula götürülüp Süleymaniyede toprağa verildi. | FOX; HAB | FOX (LiveScience): "He was finally buried in Istanbul ... his embalmed body is now housed at the Süleymaniye Mosque"; HAB: "bedeni ise muhasaradan sonra İstanbul'a getirilerek Süleymaniye Camisi avlusundaki bugünkü yerine defnedilmişti" |
-| Seferde bulunan Feridun Bey, naaşın misk ve amberle hazırlandığını yazar. | FER; PEK | "misk-i ezfer ve ‘abîr ü ‘anberle ta‘biye vü terbiye olınub techîz ü tekfîn idüb" |
-| Ama iç organlardan hiç söz etmez. | TDVS; FER | TDVS: "Olayların tanığı olan Feridun Bey ... bu konuda hiçbir şey söylemez"; FER 96b-97a pasajında organ yok (okudum) |
-| İç organların gömüldüğü bilgisi, yıllar sonra yazılan bir tarih kitabında geçer. | PEK; TDVS | PEK: Âlî, Künhü'l-Ahbâr 354a "sair füzûlat Sigetvar mukabelesinde hufyeten defn ettirilip" (1590'lar); TDVS: "geç tarihli kaynaklarda yer alır" |
-| Kazıda türbenin yanında bir cami ve bir derviş tekkesi de çıktı. | FOP; AJ | FOP: 2016 cami temeli ve minare, 2017 tekke; AJ: "This year, the mosque and tekke [a Dervish cloister] were excavated" |
-| Ama kalbe ya da iç organlara ait hiçbir kalıntı bulunmadı. | FOP; MTI | FOP: kalıntı/organ rapor edilmiyor; MTI: Pap "no chance ... remains" |
-| Türbenin ortasında yalnızca, yağmacıların kazdığı düşünülen bir çukur vardı. | FOP; PTE | FOP: "a two-metre-deep robber pit that likely plunderers dug"; PTE: "2 metres deep robber pit ... presumably dug by raiders in the late 17th century" |
-| Kalp meselesinde ise kaynaklar farklı konuşuyor. | anlatım (geçiş) | — |
-| Demek ki türbenin yeri belli. Ama kalbin orada olduğunu gösteren bir kanıt yok. | anlatım (yukarıdaki satırların özeti) | — |
-| Sizce bu sırrın peşine düşülüp kazılara devam edilmeli mi, yoksa Kanuninin kalbi bir sır olarak mı kalmalı? | anlatım (kapanış sorusu) | — |
+| Kanuni Sultan Süleymanın kalbinin Macaristanda gömülü olduğu söyleniyor. | FOX; HAB | yaygın anlatı: "heart ... believed to have been buried"; "iç organları çıkartılarak otağının bulunduğu yere gömülmüştü" |
+| Ancak orada yapılan kazılarda türbesi bulundu, kalbi ise bulunamadı. | FOP; MTI | türbe temeli 2015; organ/kalıntı rapor edilmiyor; Pap "no chance ... remains" |
+| 1566 yılında Kanuni, Zigetvar Kalesini kuşatırken, kale henüz düşmeden kısa süre önce otağında hayatını kaybetti. | TDVS; FOP | TDVS: 5 Ağustos 1566'da Sigetvar önüne varıldı, "kaleye yapılan hücumdan biraz önce ... vefat etti"; FOP: "died ... September 7, 1566 ... in his tent" |
+| Ölümü ordudan gizlendi. Sadrazam Sokullu Mehmed Paşa bu haberi sakladı. | FER; FOP | FER vr.45b-46a Sokullu haberin söylenmemesini emreder; FOP "Sokollu ... kept the death secret" |
+| Naaşı tahtın altına geçici olarak gömüldü ve kırk iki gün boyunca orada kaldı. | FER; PEK | "taht-ı saltanatı tahtında ber-vech-i vedî‘at defn olınub ... kırk iki gün mürûr idüb" |
+| Ölümü ancak yaklaşık kırk sekiz gün sonra açıklandı. | SEL; FOP | SEL "kırk sekiz gün tamâm setr olunmışdı"; FOP "48 days" |
+| Kanuninin naaşı İstanbula getirildi ve Süleymaniyede toprağa verildi. | FOX; HAB | "buried in Istanbul ... Süleymaniye Mosque"; "İstanbul'a getirilerek Süleymaniye Camisi avlusundaki bugünkü yerine defnedilmişti" |
+| Kalbin Macaristanda bırakılıp bırakılmadığı konusunda ise kaynaklar aynı şeyi söylemiyor. | TDVS; PEK | TDVS: iddialar geç kaynaklarda, şüpheyle karşılanır; PEK: Âlî iç organların gömüldüğünü yazar |
+| Seferde bulunan Feridun Bey, naaşın misk ve amberle hazırlandığını yazıyor. | FER; PEK | "misk-i ezfer ve ‘abîr ü ‘anberle ta‘biye vü terbiye olınub" |
+| Ancak iç organlardan hiç söz etmiyor. | TDVS; FER | TDVS "Feridun Bey ... bu konuda hiçbir şey söylemez"; FER 96b-97a organ yok |
+| İç organların gömüldüğü bilgisi ise yıllar sonra yazılan bir tarih kitabında karşımıza çıkıyor. | PEK; TDVS | Âlî 354a (1590'lar) "sair füzûlat ... hufyeten defn ettirilip"; TDVS "geç tarihli kaynaklarda" |
+| Yüzyıllar sonra bölgede yapılan kazılarda bir türbe, cami ve derviş tekkesi ortaya çıkarıldı. | FOP; AJ | 2015 türbe, 2016 cami, 2017 tekke; AJ "the mosque and tekke ... were excavated" |
+| Fakat Kanuninin kalbine ya da iç organlarına ait hiçbir kalıntı bulunamadı. | FOP; MTI | kalıntı rapor edilmiyor; Pap "no chance ... remains" |
+| Türbenin ortasında yalnızca, yağmacıların kazdığı düşünülen bir çukur vardı. | FOP; PTE | "robber pit that likely plunderers dug"; "presumably dug by raiders in the late 17th century" |
+| Yani türbenin yeri bulundu. Ama Kanuninin kalbinin orada gömülü olduğunu kanıtlayan bir bulguya ulaşılamadı. | anlatım (özet) | — |
+| Sizce bu sırrın peşinden gidilip kazılara devam edilmeli mi, yoksa Kanuninin kalbi tarihin çözülemeyen sırlarından biri olarak mı kalmalı? | anlatım (kapanış sorusu) | — |
