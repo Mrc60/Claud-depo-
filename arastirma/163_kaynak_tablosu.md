@@ -26,5 +26,6 @@ AJ = Al Jazeera 14.08.2016 — arama sonucu metnini okudum
 | Kazıda türbenin yanında bir cami ve bir derviş tekkesi de çıktı. | FOP; AJ | FOP: 2016 cami temeli ve minare, 2017 tekke; AJ: "This year, the mosque and tekke [a Dervish cloister] were excavated" |
 | Ama kalbe ya da iç organlara ait hiçbir kalıntı bulunmadı. | FOP; MTI | FOP: kalıntı/organ rapor edilmiyor; MTI: Pap "no chance ... remains" |
 | Türbenin ortasında yalnızca, yağmacıların kazdığı düşünülen bir çukur vardı. | FOP; PTE | FOP: "a two-metre-deep robber pit that likely plunderers dug"; PTE: "2 metres deep robber pit ... presumably dug by raiders in the late 17th century" |
+| Kalp meselesinde ise kaynaklar farklı konuşuyor. | anlatım (geçiş) | — |
 | Demek ki türbenin yeri belli. Ama kalbin orada olduğunu gösteren bir kanıt yok. | anlatım (yukarıdaki satırların özeti) | — |
 | Sizce Kanuninin kalbi gerçekten Zigetvarda mı kaldı, yoksa bu yüzyıllar içinde büyüyen bir efsane mi? | anlatım (kapanış sorusu) | — |

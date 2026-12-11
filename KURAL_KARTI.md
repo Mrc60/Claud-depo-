@@ -79,3 +79,4 @@ Yeni kural gelince: ayrıntı dosyasına + bu karta (tek satır) + MESAJLAR.md "
 - Pazartesi 10:37 haftalık araç kontrolü; iş akışı uyarılarında "deprecated" görülürse o gün TEK1'e söyle.
 - 24.12.2026 yeni yayın saati karşılaştırması (DURUM.md).
 - Ağ engeli (site açılmıyor) görülünce aynı mesajda TEK1'e söyle: site, sebep, geçici yol, kalıcı çözüm; sessizce başka yola geçme (TEK1 10.12.2026 15:59).
+- ARA SORU YOK (TEK1 11.12 23:58): senaryoda kapanıştaki "Sizce … ?" dışında soru yok ("Bu hikâye nereden çıktı?", "Peki kalp?" saçma); geçiş düz cümleyle. kontrol.py metin HATA.

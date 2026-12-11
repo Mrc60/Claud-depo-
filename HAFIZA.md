@@ -43,6 +43,7 @@
 - Teslim: A) yayına hazır metin, B) iddia başına doğrudan bağlantılı kaynak tablosu, C) sahne sahne görsel planı, D) sadece gerçekten yapılan kontrolleri içeren doğrulama raporu, E) yayın kararı. Teslimden önce metni cümle cümle yeniden denetle.
 
 ## Senaryo
+- [11.12.2026 23:58, TEK1, kesin] Senaryoda kapanış sorusu dışında ara soru yok ("Bu hikâye nereden çıktı?", "Peki kalp?" gibi; "saçma kalıyor"). Geçiş düz cümleyle. Hesap: 2
 - Konuşur gibi, sade; rapor gibi resmî değil; zorlama/saçma soru yok.
 - Hikâyede zorluk, engel, mücadele; net ve kolay anlaşılır, izleyicinin alacağı bir amaç; hikâyenin sonucu olsun.
 - Cümle–kaynak tablosu zorunlu (cümle | kaynak | kaynaktaki birebir ifade); kaynaksız cümle "anlatım"; kaynakta olmayan dramatik ayrıntı yok.

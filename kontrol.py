@@ -103,6 +103,10 @@ def metin_kontrol(yol):
     # TEK1 01.12.2026 kesin: kişiler için "öldü" değil "hayatını kaybetti" (HATA, iki hesap 03.12.2026)
     for m in re.finditer(r"\b(öldü(?:ler)?|ölmüş(?:tü|tür|ler)?)\b", duz, re.I):
         hata(f"'{m.group()}' geçiyor; kişiler için 'hayatını kaybetti' yaz")
+    # TEK1 11.12.2026 23:58: "Bu hikâye nereden çıktı? Bunları yazma artık saçma kalıyor" -> kapanış sorusu dışında ara soru yok
+    for c in re.findall(r"[^.!?\n…]*\?", duz):
+        if not re.search(r"\bsizce\b", c, re.I):
+            hata(f"ara soru yazılmaz (TEK1 11.12 23:58, 'saçma kalıyor'): '{c.strip()}' -> düz cümleyle geçiş yap; sadece kapanıştaki 'Sizce … ?' kalır")
     # TEK1 02.12.2026 kesin: "Peki neden?" kalıbı yasak
     if re.search(r"peki,?\s+neden\s*\?", duz, re.I):
         hata("'Peki neden?' kalıbı yasak; videonun kendi somut merakını sor")

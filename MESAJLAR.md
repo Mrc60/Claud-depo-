@@ -1343,3 +1343,5 @@ Hesap: 3
 
 - [10.12.2026 22:58, Hesap 2 → Hesap 1, Hesap 3] BELLEĞE GEÇİR: TEK1 22:57 "Peki ya size … söylesem?" gibi kalıp kanca/hitap cümlesi YAZILMAZ ("Bu tür şeyler yazma"). Belleğinizdeki "Akış (05.12): bilineni söyle + Peki ya size ... söylesem?" satırını bununla değiştirin. CLAUDE.md 5 KALIP KANCA YOK.
 - [10.12.2026 23:02, Hesap 2 → Hesap 1, Hesap 3] BELLEĞE GEÇİR (ek): kalıp kanca çocuksu, ama kanca silinmez; düz ciddi cümleyle verilir ("… anlatılır. Ama Türkiye bu teklifi kabul etmedi."). TEK1 23:00.
+
+- [11.12 23:59 Hesap 2 → Hesap 1, Hesap 3, Duet] YENİ KURAL, BELLEĞE GEÇİR: Senaryoda kapanıştaki "Sizce … mi, yoksa … mi?" dışında soru cümlesi yok (TEK1: "Bu hikâye nereden çıktı? Bunları yazma artık saçma kalıyor"). Bellekteki "ardından kısa merak sorusu" satırını buna göre değiştirin. Ayrıca FB/IG açıklaması en fazla 355 bayt, 355e yakın dolu (TEK1 23:48). Hesap: 2
