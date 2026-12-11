@@ -1,19 +1,53 @@
 {
- "bolum": "162g",
- "min_w": 500,
+ "bolum": "162p",
+ "min_w": 300,
  "sorgular": [
-  "Sultan Murad IV engraving",
-  "Amurath IV portrait Sultan engraving",
-  "Algiers 19th century photograph port",
-  "Alger vue générale photographie 1860",
-  "Alger 1880 albumen Casbah",
-  "Algiers harbour 1890s Library of Congress",
-  "Alger Mosquée de la Pêcherie photo ancienne",
-  "Hezarfen Ahmed Celebi",
-  "Hezarfen pul 1950",
-  "Turkey stamp 1950 airmail Hezarfen",
-  "İlber Ortaylı"
+  "Turkey postage stamp 1950",
+  "Türkiye 1950 posta pulu uçak",
+  "stamp Turkey airmail 1950 Galata"
  ],
- "incele": [],
- "indir": []
+ "incele": [
+  "File:Sultan Murat Han Mechae Medinae Hierusalem alliorumque regnorum Turcicorum Imperator.png",
+  "File:Panorama van Algiers, RP-F-F01088-L.jpg",
+  "File:Souvenirs d'Algérie - Province d'Alger 08.jpg",
+  "File:Môle d'Alger.JPG",
+  "File:İlber Ortaylı 2023.jpg",
+  "File:Ilber Ortayli 1989.jpg",
+  "File:Ilber Ortayli 2009.jpg",
+  "File:Ilber Ortaylı 2008.jpg"
+ ],
+ "indir": [
+  {
+   "file": "File:Sultan Murat Han Mechae Medinae Hierusalem alliorumque regnorum Turcicorum Imperator.png",
+   "ad": "m1.jpg"
+  },
+  {
+   "file": "File:Panorama van Algiers, RP-F-F01088-L.jpg",
+   "ad": "c1.jpg"
+  },
+  {
+   "file": "File:Souvenirs d'Algérie - Province d'Alger 08.jpg",
+   "ad": "c2.jpg"
+  },
+  {
+   "file": "File:Môle d'Alger.JPG",
+   "ad": "c3.jpg"
+  },
+  {
+   "file": "File:İlber Ortaylı 2023.jpg",
+   "ad": "o1.jpg"
+  },
+  {
+   "file": "File:Ilber Ortayli 1989.jpg",
+   "ad": "o2.jpg"
+  },
+  {
+   "file": "File:Ilber Ortayli 2009.jpg",
+   "ad": "o3.jpg"
+  },
+  {
+   "file": "File:Ilber Ortaylı 2008.jpg",
+   "ad": "o4.jpg"
+  }
+ ]
 }
