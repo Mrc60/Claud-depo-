@@ -1,3 +1,4 @@
+- ONAY 135 görsel araması (Ahmet Kaya, önce 10 Şubat 1999 MGD ödül gecesi; TEK1 05:22 "o gece" = ödül töreni, 05:24 "Her yere bak"): TEK1 05:22 "Yeni görsel araması yap özellikle o geceye ait". Hesap: Duet
 - ONAY 162 senaryo: TEK1 05:15 "Evet, senaryoyu yaz" (soru kartı). Metin arastirma/162_senaryo.txt; ses ve video için ayrı onay gerekir. Hesap: 2
 - ONAY 162 araştırma doğrulama: TEK1 11.12 3 raporu gönderdi (Manus, Genspark, Base44; ayrıca sözlü talimat yok). Not: arastirma/162_hezarfen.md. Senaryo için TEK1 onayı bekleniyor. Hesap: 2
 - ONAY 162 görsel araması (Hezarfen, sadece görsel; araştırma metni başka araçta): TEK1 02:06 "Ozaman sen sadece görsel araması yap". Hesap: Duet
