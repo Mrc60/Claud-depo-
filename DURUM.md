@@ -1,3 +1,4 @@
+- [12.12 00:4x Hesap 2] #163 Kanuni video (Releases 163_kanuni_r252.mp4, 103 sn, 18 sahne) TEK1e gönderildi; TESLİM-163-OK-7d91ba. Onay bekliyor; sonra set + kapak. Hesap: 2
 - ONAY 163 ses: TEK1 00:13 mp3 gönderdi (senaryo onayı, 103,1 sn). Transkript başlatıldı. Hesap: 2
 - ONAY 163 renkli minyatür + kazı fotoğrafları ve senaryo: TEK1 23:50 "163 için de onayladım". Hesap: 2
 - [11.12 23:29 TEK1] IG abone karşılama için 2. ses: abone/ig_abone_hosgeldin_v2.mp3 (18,3 sn, ElevenLabs Fatih Yıldırım). Duet alacak; hangisinin kullanılacağı TEK1 kararı. Hesap: 2
