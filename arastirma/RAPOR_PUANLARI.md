@@ -199,3 +199,9 @@ Sonuç: 4 raporun hiçbiri lisansı tam doğrulanmış dönem görseli bulamadı
 - Manus: 8/10 — Bali, Ilgım, Andic-Reisman, IDCM; sayıların kapsamını ayırdı (144/188/190); "çoğu Almanya'ya döndü" genellemesini düzeltti. Eksi: Yad Vashem çelişkisini çözülmüş saymadı.
 - Base44 Superagent: 8/10 — kısa ve net; 2018 Koç Müzesi karışıklığını ve "1989'da bulundu" yanlışını yakaladı; Schwartz tarih çelişkisini (Haziran/Temmuz) yazdı. Eksi: adres satırını kendisi görmediğini açıkça yazdı; ayrıntılı rapor dış bağlantıda.
 - ChatGPT Derin Araştırma (GPT-6): 7/10 — doğru sonuç, iyi "doğrulanamayanlar" tablosu. Eksi: görsellerde sadece arama bağlantısı, kaynakların çoğu popüler site, sayım kontrolü vermedi.
+
+## #162 Hezarfen (11.12.2026, Hesap 2, 3 rapor)
+1. Genspark: 9 — 1896 İkdam s.670 metnini okumuş, sayfa görüntüsüyle uyuşuyor; rüzgâr yönü çelişkisini yakalamış; tek kaynaklıları işaretlemiş. Eksi: pul tarihini 17.11.1950 yazdı (ICAO 17.10.1950; Commons 17 Kasım diyor, çelişkili).
+2. Base44 Superagent: 8 — YKY çevriyazısındaki farklı metni ("yıldız rüzgârı", "düşdüğü müsbettir") doğru verdi; Milliyet 2002 yazısını buldu. Eksi: "arşivde altın kaydı yok" gerekçesini Milliyet'e bağlamış, yazıda yok.
+3. Manus: 7 — TDV, Koçu ve görsel künyeleri sağlam; baskılar arası farkı görmemiş, taslak senaryosu kullanılmaz.
+

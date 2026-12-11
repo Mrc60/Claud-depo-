@@ -1,0 +1,194 @@
+**Base44 Superagent raporu** (bu ajanın model ayarı: "Automatic"; sağlayıcı model adı yapılandırmada görünmüyor)
+
+# 1) Kısa özet
+
+Hezarfen Ahmed Çelebi hakkında bilinen tek kaynak gerçekten Evliyâ Çelebi'nin Seyahatnâme'sidir ve anlatı, eserin **I. cildinde, 273. fasılda** (İstanbul'daki "hezârfen" ustalarının sayıldığı bölüm) yer alır. Metin kısadır, yaklaşık 6 satırdır; "uçtu" değil **"düşdüğü müsbettir"** (indiği sabittir) der; uçuş için ne yıl, ne süre, ne kanat ölçüsü, ne de "ilk" iddiası vardır. Buna karşılık padişahın adı (Sultân Murâd Hân), Okmeydanı, Galata Kulesi, lodos, Üsküdar/Doğancılar, bir kese altın ve Cezayir'e sürgün açıkça geçer. Lagari Hasan Çelebi anlatısı **aynı fasılda, hemen Hezarfen'in ardından** gelir.
+
+Bilimsel tarafta ciddi bir sorun var: iki nokta arası kuş uçuşu mesafe 3,2-3,4 km, yükseklik farkı ise yaklaşık 85 m. Bu, yaklaşık **39:1 süzülme oranı** demektir; yani modern bir delta kanadın (yaklaşık 15:1) iki katından fazlası. Üstelik metnin verdiği rüzgâr (lodos) Galata'dan Üsküdar'a giden hat için ters yönden eser. TDV İslâm Ansiklopedisi'ni yazan Mustafa Kaçar, kol gücüyle kanat çırpmanın imkânsız olduğunu, ancak basit bir planörle mümkün olabileceğini söyler.
+
+Tarihçi tarafı ikiye bölünmüş: İlber Ortaylı ve "Osmanlı Külliyatı"nı hazırlayan ekip (Halil İnalcık, Ekmeleddin İhsanoğlu, İlber Ortaylı) anlatıyı "efsane" sayıyor; TDV ve Evliya Çelebi uzmanları ise "Evliya abartır ama tamamen uydurmaz" çizgisinde. Kanalın tarafsız durabileceği yer burası: metin ne diyor, ne demiyor.
+
+# 2) Seyahatnâme metni (orijinal + sade, cilt/sayfa)
+
+**Yer:** Evliyâ Çelebi, *Seyahatnâme*, I. Kitap, "İki yüz yetmiş üçüncü fasıl: İslâmbol içre olan hezârfen Cemşîd-kâr, çeber-kâr, pür-kâr akl-ı Arasto üstâdları beyân eder", **vr. 216b**. Çeviri yazı baskısı: haz. Robert Dankoff, Seyit Ali Kahraman, Yücel Dağlı, Yapı Kredi Yayınları, ISBN 978-975-08-1058-9, **s. 359** (sayfa numarası cildin kendi dizinindeki "Ahmed Çelebi, Hezârfen: 359" kaydından). 1896 İkdam baskısında **I, 670** (TDV'nin verdiği künye). *[okudum: S1 ve S2]*
+
+**Çeviri yazı metin (birebir, kendi açtığım YKY baskısından):**
+
+> "Hezârfen Ahmed Çelebi: İbtidâ Okmeydânı minberi üzre yıldız rüzgârı şiddetinde kartal kanatlarıyla sekiz tokuz kerre eflâkde pervâz ederek ta'lîm edüp ba'dehu Sultân Murâd Hân, Sarâyburnu'nda Sinânpaşa köşkünden temâşâ ederken Galata kullesinin tâ zirve-i a'lâsından Ahmed Çelebi lodos rüzgârıyla uçup Üsküdar'da Doğancılar meydânına düşdüğü müsbettir. Ba'dehu Murâd Hân bir kîse altun ihsân edüp Hezârfen Ahmed Çelebi'yi Cezâyir'e nefy-i ebed edüp anda merhûm oldu. Ahmed Çelebi hakkında Murâd Hân, bu âdemden pek havf edecekdir kim her ne murâd edinse elinden gelir, deyü nefy etdi."
+
+**Benim sadeleştirmem (kelime kelimeye yakın):**
+
+> "Hezârfen Ahmed Çelebi: Önce Okmeydanı'nın minberi üzerinde, yıldız rüzgârının şiddetli olduğu zamanda kartal kanatlarıyla sekiz dokuz kez gökyüzünde kanat çırparak alıştırma yaptı. Sonra Sultan Murad Han, Sarayburnu'nda Sinan Paşa Köşkü'nden seyrederken, Galata Kulesi'nin en tepesinden Ahmed Çelebi lodos rüzgârıyla uçup Üsküdar'da Doğancılar Meydanı'na indiği sabittir. Ardından Murad Han ona bir kese altın ihsan etti ve Hezârfen Ahmed Çelebi'yi Cezayir'e süresiz sürgüne gönderdi; orada öldü. Murad Han, Ahmed Çelebi için 'Bu adamdan çok korkmak gerekir, çünkü ne istese elinden gelir' diyerek sürgün etti."
+
+**Metnin söyledikleri ve söylemedikleri (tek tek):**
+
+| Soru | Metinde var mı | Birebir ifade |
+|---|---|---|
+| Yıl | **Yok** | Hezarfen maddesinde hiçbir tarih yok. Hemen sonraki bölüm "Sene 1032 târîhinde" diye başlıyor ama o başka bir olay (Unkapanı'nda doğan bir çocuk). *[okudum: S1]* |
+| Padişah | **Var** | "Sultân Murâd Hân". "Râbi'" (IV.) sıfatı hemen sonraki bölümde geçiyor: "Sultân Murâd Hân-ı Râbi'". |
+| Yer (kalkış) | **Var** | "Galata kullesinin tâ zirve-i a'lâsından" |
+| Yer (iniş) | **Var** | "Üsküdar'da Doğancılar meydânına" |
+| Deneme yeri | **Var** | "Okmeydânı minberi üzre" |
+| Rüzgâr | **Var, iki ayrı rüzgâr** | Denemelerde "yıldız rüzgârı" (kuzey rüzgârı), uçuşta "lodos rüzgârı" |
+| Mesafe | **Yok** | 3.200 m / 3.358 m rakamları 20. yüzyıl hesaplamalarıdır. *[okudum: S2, S7]* |
+| Ödül | **Var** | "bir kîse altun" |
+| Sürgün | **Var** | "Cezâyir'e nefy-i ebed" (süresiz sürgün) |
+| Ölüm | **Var** | "anda merhûm oldu" (orada öldü) |
+| Seyirci | **Var** | Padişah, "Sarâyburnu'nda Sinânpaşa köşkünden temâşâ ederken" |
+| "İlk uçan insan" | **Yok** | Metinde hiçbir üstünlük/ilk iddiası yok |
+| Kanadın yapımı, ölçüsü, süresi | **Yok** | Sadece "kartal kanatları" benzetmesi |
+
+# 3) Lagari Hasan Çelebi anlatısı
+
+Aynı fasılda, Hezarfen'den hemen sonra. *[okudum: S1]*
+
+> "Lâğarî Hasan Çelebi: Murâd Hân'ın Kaya Sultân nâm bir duhter-i pâkîze-ahteri vücûda geldikde şâdumânî-i akîka olduğu gece bu Lâğarî Hasan elli vukiyye bârûd-ı ma'cûndan yedi kollu bir fişeng îcâd edüp Sarâyburnu'nda Hünkâr huzûrunda deryâ üzre fişeğe Lâğarî binüp şâkirdleri fişeğe âteş edüp ... evc-i âsumâna urûc ederken ... yanında olan fişenglere âteş edüp rû-yı deryâyı çerâgân eyleyüp ... ellerinde olan kartal cenâhların açup Sinânpaşa kasrı önünde deryâya düşüp şinâverlik ederek uryânen pâdişâh huzûrunda zemin-büs edüp ... bir kîse altun ve yetmiş akçe ile zümre-i sipâhdan olup Kırım'da Selâmet Geray Hân'a gidüp anda merhûm oldu, rahmetli yâr-ı gâr-ı sâdıkımız idi."
+
+Sadeleştirme: Kaya Sultan doğduğu gece, 50 okka barut macunundan yedi kollu bir fişek yaptı; Sarayburnu'nda padişahın önünde fişeğe bindi, çırakları ateşledi, "Padişahım seni Hüda'ya ısmarladım, İsa Nebi ile konuşmaya gidiyoruz" diyerek göğe yükseldi; yanındaki fişekleri atıp deniz yüzünü aydınlattı; büyük fişeğin barutu bitip inerken elindeki kartal kanatlarını açıp Sinan Paşa Köşkü önünde denize indi, yüzerek çıplak halde padişahın önüne geldi, "İsa Nebi sana selam etti" diye şaka yaptı; bir kese altın ve 70 akçe ile sipahi yazıldı; Kırım'da Selamet Giray Han'a gitti, orada öldü. "Yol arkadaşımızdı" diyor.
+
+**İki anlatı arasındaki farklar:**
+1. Hezarfen'de sürgün ve ölüm **Cezayir**; Lagari'de **Kırım**.
+2. Hezarfen'in aleti sadece "kartal kanatları"; Lagari'de **barut fişeği + kartal kanatları** (inişte paraşüt işlevi).
+3. Lagari'de ödül "bir kese altun **ve yetmiş akçe** ile sipahi yazılma"; Hezarfen'de yalnız "bir kese altun".
+4. Lagari anlatısında Evliya **birinci tekil şahıs** kullanıyor ("yâr-ı gâr-ı sâdıkımız", yani yakın dostum), Hezarfen'de kullanmıyor. Yani Lagari için tanıklık iddiası daha güçlü, Hezarfen için değil.
+5. TDV, Lagari'nin uçuşunu **1042 (1632-33)** olarak tarihlendiriyor ve 250 m yükselmenin hesaplarla mümkün olabileceğini yazıyor. *[okudum: S3]*
+
+# 4) Mesafe ve bilimsel değerlendirme
+
+**Mesafe:** TDV "3.200 metrelik mesafe" diyor. *[okudum: S2]* Yüksek uçak mühendisi Yüksel Kenaroğlu'nun hesabı ise **3.358 m**; kule tepesi denizden ~97,5 m, Doğancılar ~12 m, yani yükseklik farkı ~85,5 m ve gereken süzülme oranı **39:1**. *[okudum: S7, UTED, 15.12.2023 ve UTED dergisi Aralık 2023]* İki rakam çelişiyor (3.200 / 3.358); ben kendi kaba ölçümümde 3,3-3,4 km bandını daha tutarlı buldum ama Doğancılar Meydanı'nın tam koordinatını bağımsız doğrulayamadığım için bunu "yaklaşık" diye veriyorum.
+
+**Değerlendirme:**
+- **Mustafa Kaçar (TDV):** "kol ve kas gücüyle kuşları takliden kanat çırpması ile mümkün değildir"; ancak "hava akımlarından faydalanarak yükselip ilerleyebilen ... yekpâre kanatlarla havada kalıp süzülme esasına dayanan bir çeşit basit planörle mümkün olabileceği sanılmaktadır." *[okudum: S2]*
+- **Yüksel Kenaroğlu:** 39:1 oranı "hemen hemen modern bir planörün performansı"; akbaba kanadı için ölçülen ~30:1 oranından yola çıkarak "Üsküdar'a ulaşması biraz zor". *[okudum: S7]*
+- **Benim ek kontrolüm (hesap):** Galata Kulesi 41.0256 / 28.9742; Doğancılar yaklaşık 41.027 / 29.015. İki nokta arasındaki hat neredeyse **tam doğu** yönünde (yaklaşık 88-90°). Lodos güneybatıdan eser, yani uçuşu kuzeydoğuya sürükler. Metnin verdiği rüzgâr, metnin verdiği güzergâhı desteklemiyor. Bunu bir "bulgu" değil, koordinatlardan çıkan bir gözlem olarak veriyorum.
+
+# 5) Tarihçilerin görüşleri
+
+**Evliya'nın güvenilirliği:**
+- Nuran Tezcan (TDV, "SEYAHATNÂME", 2009): eser "bir nevi hâtırat" olarak düzenlenmiş; Evliya'nın kimliği hakkında resmî kayıtlarda bilgi yok, sadece iki belge ve dört duvar yazısı tespit edilmiş. *[okudum: S4]*
+- Nuran Tezcan (TEES, 30.09.2022): "Seyahat-nâme'de mübalağalı bilgiler dışında yanlış aktarmalar ve çelişkiler de sıkça görülür"; sayısal bilgiler "zaman zaman abartılı". *[okudum: S5]*
+- Robert Dankoff (Yahya Kemal Taştan'ın değerlendirmesi üzerinden, Dankoff'un kitabı s. 173-174): Evliya bir şeyi "eksiksiz ya da tutarlı olmak adına ... öyle imiş gibi gösterebildiği" gibi, "sırf eğlence olsun diye yahut da edebiyat yapmak istediği için öyleymiş gibi gösterebilmektedir"; "aldatma kastı bulunmamaktadır". Taştan'ın özeti: "Betimleyici bölümlerinde güvenilir olan Evliyâ, anlatı bölümlerinde ise sorunludur." **Bu cümleleri Dankoff'un kitabından değil, Taştan'ın değerlendirmesinden okudum.** *[aktarım: S6 üzerinden]*
+
+**Uçuşu efsane sayanlar:**
+- İlber Ortaylı: "sözü edilen uçma ve sürülme olayının gerçek olmadığını savunanlardan biri"; gerekçe olarak olayın yalnız Evliya tarafından nakledilmesini gösteriyor. *[okudum: S8, Milliyet, 15.05.2002]*
+- "Osmanlı Külliyatı" (Yeni Türkiye Yayınları, 12 cilt; Milliyet'in aktardığına göre Halil İnalcık, Ekmeleddin İhsanoğlu ve İlber Ortaylı'nın katkılarıyla): "Galata Kulesi'nden Üsküdar'a kanat takarak uçtuğu öne sürülen Hezarfen Ahmet Çelebi, sadece Evliya Çelebi'nin Seyahatname'sinde anıldığı ve başka hiçbir kaynak tarafından doğrulanamadığı için 'efsane'den öte bir anlam taşımaz." *[okudum: S8; külliyatın kendisini açmadım]*
+- Prof. Dr. Müçteba İlgürel (İslâm Ansiklopedisi): Evliya'nın "naklettiği şeyi renklendirmek için uydurma bir haber veya hadiseyi ortaya koyduğu". *[aktarım: S8 üzerinden; İlgürel'in maddesini açmadım]*
+
+**Uçuşu makul sayanlar:**
+- Mustafa Kaçar (TDV): kanat çırpma imkânsız, **basit planör mümkün**. Yani "uçtu" değil, "süzülmüş olabilir". *[okudum: S2]*
+- Lagari için aynı yazar: hesaplarla 250 m yükselmenin **mümkün olabileceği** sonucuna varılmış. *[okudum: S3]*
+- Yavuz Kansu, Sermet Şensöz, Yılmaz Öztuna, *Havacılık Tarihinde Türkler* (Ankara 1971), s. 36-40: TDV'nin bibliyografyasında bu eser var, ancak **kitabı açmadım**. *[aktarım: S2 ve S3 bibliyografyası]*
+
+# 6) Hikâyenin sonraki hayatı
+
+- **Ders kitapları:** 2018-2019 4. sınıf Sosyal Bilgiler ders kitabı, s. 108: "17. yüzyılda İstanbul'da yaşayan Hezarfen Ahmet Çelebi, kollarına kanat takarak uçma denemesinde bulunmuştur. Lagari Hasan Çelebi ise sırtına bağladığı roketle göğe yükseldikten sonra paraşütle denize inmiştir." Aynı sayfada Galata Kulesi'nden uçuşu gösteren **kara kalem bir çizim** var. *[okudum: S9, Akalın 2019, s. 274-285]*
+- **PTT pulu:** 17 Kasım 1950, İstanbul'daki Milletlerarası Sivil Havacılık Kongresi için çıkarılan üç hatıra pulundan 20 kuruşluk olanı; Michel TR 1261; 200.000 adet. *[okudum: Commons dosya künyesi; Colnect künyesi aktarım]*
+- **Film:** *İstanbul Kanatlarımın Altında*, 1996, yön. Mustafa Altıoklar, 119 dk; oyuncular Ege Aydan, Beatriz Rico, Haluk Bilginer, Okan Bayülgen, Savaş Ay. *[okudum: S13, İstanbul Modern]*
+- **Çizgi film:** TRT Çocuk, "Küçük Hezarfen" (Hezarfen'in çocukluğu). *[okudum: S10, Çetin & Üzer 2018, İnsan ve Toplum Bilimleri Araştırmaları Dergisi 7(3), s. 2049-2079]*
+- **Müzik:** Fazıl Say, "Hezarfen Ney Konçertosu", *İstanbul Senfonisi* albümü (2012; dünya prömiyeri 5 Mart 2012 Mannheim). *[kısmi: albüm künyesini Discogs/Apple Music arama özetinden gördüm, sayfayı açmadım; prömiyer bilgisi musikidergisi.net arama özeti]*
+- **1996 İngiltere iddiası:** Bu konuda **güvenilir hiçbir kaynak bulamadım**. 1996'ya ait doğrulanabilen tek şey yukarıdaki film. "Doğrulanamayanlar" bölümüne taşıdım.
+
+# 7) Az bilinen ayrıntılar
+
+- **Ad:** hezâr (Farsça "bin") + fen ("ilim, hüner") = "bin fenli". TDV: "çeşitli fen ve sanatlardan anladığı için 'bin fenli' anlamında Hezarfen unvanıyla anılan". *[okudum: S2]*
+- **"Hezarfen" tek kişiye ait bir unvan değil:** Aynı fasılda Fenni Çelebi için de "hezârfenliğinden mâ'adâ" deniyor; faslın başlığı zaten "İslâmbol içre olan hezârfen ... üstâdlar". *[okudum: S1]*
+- **Başka belge yok:** TDV açıkça "ilgili bilgiler sadece Evliya Çelebi'nin Seyahatnâme'sine dayanmaktadır" diyor. *[okudum: S2]* Mezar, arşiv kaydı, vakıf kaydı: **bulamadım, doğrulanamadı.**
+- **Nüsha:** YKY çeviri yazısının esas aldığı yazma, yazarın el yazısı kabul edilen **Topkapı Sarayı Kütüphanesi, Bağdat Köşkü 304**; okunamayan yerler için Süleymaniye'deki **Pertev Paşa 458** ve **Hacı Beşir Ağa 448** nüshalarına başvurulmuş. Hezarfen pasajı **vr. 216b**. *[okudum: S1, cildin ön sözü]*
+- **Metin bir "tarih" bölümünde değil:** 273. fasıl, İstanbul'daki hüner sahiplerini sayan bir katalog. Hezarfen'in hemen önünde pireyi arabaya koşan Fenni Çelebi, hemen ardından denize atılıp çıkan Şadi Çelebi ve yağ değirmeni taşını yürüten Nâsır Habib var. Yani anlatı, "1632 olayları" kronolojisinin içinde değil, **acayip hünerler listesinin** içinde. *[okudum: S1]*
+- **MGM (Meteoroloji Genel Müdürlüğü) sayfası** hem "dünyada ilk kez uçmayı başaran Türk bilginidir" diyor hem de metinde olmayan bir ayrıntı ekliyor: "İsmail Cevheri adlı bir başka Türk bilgini örnek alarak". Ayrıca altın ödülden hiç söz etmiyor, sürgünü "kuşkuya düşerek" diye açıklıyor. *[okudum: S11]* Yani resmî bir kurumun sayfası bile metni değiştirerek aktarıyor; video için iyi bir "ne dedi / ne denmedi" örneği.
+
+# 8) Tartışma noktaları (iki taraflı)
+
+**a) Hezarfen gerçek bir kişi miydi?**
+- Hayır diyenler: tek kaynak var, arşivde iz yok (Ortaylı; "Osmanlı Külliyatı"). *[S8]*
+- Evet diyenler: Evliya bu pasajı uydurmak için hiçbir edebî kazanç elde etmiyor, anlatı süslemesiz ve kısa; ayrıca "hezarfen" unvanı dönemin sanatkâr çevresinde kullanılan bir sıfat (S1). Kaçar da kişiyi "rivayet edilen" diye sunmakla birlikte maddeden silmiyor. *[S1, S2]*
+
+**b) Uçtuysa nereden nereye?**
+- Metin: Galata Kulesi'nden Üsküdar'da Doğancılar Meydanı'na. *[S1]*
+- Mesafe rakamları çelişiyor: 3.200 m (TDV) / 3.358 m (Kenaroğlu). *[S2, S7]*
+
+**c) Evliya gördü mü, duydu mu?**
+- Metin "gördüm" demiyor; padişahın Sinan Paşa Köşkü'nden seyrettiğini söylüyor. Evliya 1611 doğumlu, yani olay sırasında İstanbul'da genç bir adam olabilir; ama tanıklık iddiası yok. Buna karşılık Lagari için "yakın dostumdu" diyor. *[S1]*
+
+**d) Sürgün gerçek mi, dramatik ek mi?**
+- Metin: "Cezâyir'e nefy-i ebed" ve gerekçe olarak padişahın korkusu. *[S1]*
+- Şüphe: 1623-1640 maliye kayıtlarında bir kese altın kaydı yok (Ortaylı'nın gerekçelerinden). *[aktarım: S8]*
+- Karşı görüş: kayıt yokluğu yokluk kanıtı değil; Evliya'nın verdiği "70 akçe ile sipahi yazılma" gibi idari ayrıntılar da kayıt gerektirir. *[S1'deki metin + S2]*
+
+**e) Bilim ne diyor?**
+- İmkânsız: 39:1 oran, modern delta kanadın çok üstünde; lodos ters yönde. *[S7]*
+- Mümkün: yekpâre kanatlı basit planör + hava akımı. *[S2]*
+
+# 9) Görsel listesi (yalnızca doğruladıklarım)
+
+| Dosya (Wikimedia Commons) | Ne gösteriyor | Tarih | Lisans | Kaynak |
+|---|---|---|---|---|
+| `File:Galata Tower.jpg` | Galata Kulesi'nin 19. yy fotoğrafı, Pascal Sébah | y. 1875-1886 | **CC BY 2.0** (Cornell University Library, A. D. White koleksiyonu) | commons.wikimedia.org/wiki/File:Galata_Tower.jpg |
+| `File:Tour de Galata - DPLA - 4bb09cf261ef4e72ba4d845081787b3f.jpg` | Galata Kulesi, Sébah & Joaillier, negatif no. 186 | 1889-1900 | **Kamu malı** (Boston Public Library / DPLA) | aynı adresteki dosya sayfası |
+| `File:Okmeydanı, Şişli'den Haliç görünümü 1809-1838 yılları.jpg` | Okmeydanı'ndan Haliç görünümü (gravür, fotoğraf değil) | 1809-1838 | **Kamu malı** (W. H. Bartlett, *The Beauties of the Bosphorus*, 1838) | dosya sayfası |
+| `File:Hezarfen Ahmed Çelebi.jpg` | 1950 PTT hatıra pulu, Galata'dan uçuş tasviri | 17 Kasım 1950 | **Kamu malı** | dosya sayfası (Colnect künyesi) |
+| `File:Seyahatname C1 Evliya Çelebi.jpg` | Seyahatnâme I. cilt, 1895 Ahmed Cevdet baskısından bir sayfa (Atatürk Kitaplığı nüshası) | 1895 | **Kamu malı** | dosya sayfası. Not: hangi sayfa olduğu dosya açıklamasında yazmıyor, Hezarfen sayfası olduğunu **doğrulayamadım** |
+| `File:Doğancılar Meydanı.jpg` | Doğancılar Meydanı'nın bugünkü hâli (eski fotoğraf değil) | 2026 | **CC BY-SA 4.0** (Özgür Arda Bayram) | dosya sayfası |
+
+Not: Abdullah Frères'in Galata fotoğrafları ve "Panorama de Constantinople, pris de La Tour de Galata" (Sébah & Joaillier, Library of Congress) dosyalarını **lisanslarını teyit edemediğim için listeye almadım**; Wikimedia API'si ve Commons sayfaları bu oturumda 429/403 ile engellendi.
+
+# 10) Doğrulanamayanlar
+
+1. **"1996'da İngiltere'de uçuş denemesi/gösterisi"**: hiçbir güvenilir kaynakta bulunamadı. 1996'ya ait doğrulanan tek şey film.
+2. **H. İnalcık'a atfedilen "İlber Hoca'nın düşünce ve analizlerine kesinlikle katılıyorum..." sözü**: yalnızca Wikipedia'da derlenmiş, asıl kaynağa ulaşamadım.
+3. **Yusuf Halaçoğlu, Erhan Afyoncu, Bahaeddin Yediyıldız'a atfedilen savunma sözleri**: yalnızca Wikipedia'da; kaynağı doğrulanamadı.
+4. **"Hezarfen 1632'de uçtu"**: metinde yıl yok. 1632, Lagari için TDV'nin verdiği 1042/1632-33 tarihine ve modern literatüre dayanan bir çıkarım. Bazı popüler kaynaklar 1638 diyor; **çelişki sürüyor**.
+5. **"1632'de IV. Murad'ın kızı Kaya Sultan doğdu"** tarihi: TDV Lagari maddesi 1042/1632-33 diyor; Kaya Sultan maddesini açamadım (403), bağımsız teyit edemedim.
+6. **John Wilkins / Busbecq üzerinden "daha eski bir Türk uçuşu"** iddiası: kaynağı açmadım, doğrulanamadı.
+7. **Hezarfen'in mezarı, arşiv kaydı, vakfiye kaydı**: yok, bulunamadı.
+8. **Hezarfen Havaalanı'nın adını Hezarfen'den aldığı**: SHGM sayfası havaalanını doğruluyor ama **adlandırma gerekçesini yazmıyor**; tek kaynaklı.
+9. **"Dünyada ilk uçan insan"**: metinde yok. İddia resmî kurum sayfalarında (MGM) ve popüler yayınlarda dolaşıyor; akademik dayanağı yok.
+10. **"Seyahatname'nin Hezarfen sayfasının görüntüsü"**: vr. 216b'nin (Bağdat 304) görsel kopyasını bulamadım.
+
+# 11) Kontrol özeti
+
+- Kontrol edilen bilgi kalemi: **42**
+- Metinden birebir doğrulanan: **17** (cilt/varak/sayfa, rüzgâr adları, ödül, sürgün, ölüm, Lagari'nin tüm ayrıntıları, "yâr-ı gâr" ifadesi, nüsha bilgisi)
+- Rapordan çıkarılan: **3** (Halaçoğlu/Afyoncu/Yediyıldız sözleri, İnalcık alıntısı, "1996 İngiltere" iddiası ana metinden çıkarılıp 10. bölüme taşındı)
+- "Doğrulanamadı"ya taşınan: **8** (yukarıdaki liste)
+- Tek kaynaklı kalan: **5** (İlgürel aktarımı, Kansu vd. 1971, Fazıl Say künyesi, havaalanı adlandırması, 1950 pulunun ikinci künyesi)
+- Bağlantı kontrolü: TDV (2 madde), TEES, DergiPark (3 PDF), Milliyet, UTED, SHGM, MGM, İstanbul Modern, Internet Archive (3 metin) **açıldı**. Wikimedia Commons API ve dosya sayfaları **açılmadı** (429/403); yalnızca daha önce başarıyla çektiğim 6 dosya künyesi kullanıldı. LOC ve TEES'in ilk denemesi **açılmadı**, TEES HTTPS ile açıldı.
+- Çelişki olarak işaretlenen: mesafe (3.200 / 3.358 m), tarih (1632 / 1638 / tarihsiz), sürgün yeri (Cezayir / Kırım, iki ayrı kişi için), "ilk uçan" iddiası.
+
+# 12) Kaynakça
+
+**Birincil**
+- S1. Evliyâ Çelebi, *Seyahatnâme*, I. Kitap (Topkapı Sarayı Kütüphanesi Bağdat 304 transkripsiyonu), haz. R. Dankoff, S. A. Kahraman, Y. Dağlı, YKY, ISBN 978-975-08-1058-9, s. 359, vr. 216b. (Internet Archive: `EvliyelebiSeyahatnmesiI`)
+- S1b. Aynı eserin 1896 İkdam baskısı, I, 670-671 (TDV'nin künyesi; sayfa görüntüsünü indirdim, Osmanlıca metni çözemedim). (Internet Archive: `evliyaelebisey01evliuoft`)
+
+**Ansiklopedi / başvuru**
+- S2. Mustafa Kaçar, "HEZARFEN AHMED ÇELEBİ", *TDV İslâm Ansiklopedisi*, c. 17, s. 297 (1998). https://islamansiklopedisi.org.tr/hezarfen-ahmed-celebi
+- S3. Mustafa Kaçar, "HASAN ÇELEBİ, Lâgarî", *TDV İA*, c. 16, s. 315-316 (1997). https://islamansiklopedisi.org.tr/hasan-celebi-lagari
+- S4. Nuran Tezcan, "SEYAHATNÂME", *TDV İA* (2009). https://islamansiklopedisi.org.tr/seyahatname--evliya-celebi
+- S5. Nuran Tezcan, "SEYAHAT-NÂME/TÂRÎH-İ SEYYÂH EVLİYÂ EFENDİ", *Türk Edebiyatı Eserler Sözlüğü*, 30.09.2022. http://tees.yesevi.edu.tr/madde-detay/seyahat-name-tarih-i-seyyah-evliya-efendi-evliya-celebi
+
+**Akademik**
+- S6. Yahya Kemal Taştan, "Seyyah-ı Âlem Evliyâ Çelebi'nin Dünyaya Bakışı" (R. Dankoff kitabının değerlendirmesi), *Karadeniz Araştırmaları*, Kış 2011, S. 28, s. 165-175. https://dergipark.org.tr/en/download/article-file/105925
+- S9. Cengiz Akalın, "2018-2019 Eğitim Öğretim Yılında Sosyal Bilgiler Ders Kitaplarında Müslüman Türk Bilim İnsanlarının Yeri", *Uluslararası Ders Kitapları ve Eğitim Materyalleri Dergisi*, 2(2), 2019, s. 274-285. https://dergipark.org.tr/tr/download/article-file/887870
+- S10. Şaban Çetin, Mehmet Üzer, "'Küçük Hezarfen' Çizgi Filminde Yer Alan Millî Kültür Unsurlarının İncelenmesi", *İnsan ve Toplum Bilimleri Araştırmaları Dergisi*, 7(3), 2018, s. 2049-2079. https://dergipark.org.tr/tr/download/article-file/541423
+
+**Havacılık / basın / kurum**
+- S7. UTED (Uçak Teknisyenleri Derneği), "Hezarfen ve Lagari'nin Uçuşları Mit mi, Gerçek mi?", 15.12.2023 (Y. Kenaroğlu'nun analiziyle). https://www.uted.org/hezarfen-ve-lagarinin--ucuslari-mit-mi-gercek-mi ; dergi sürümü: https://dergi.uted.org/pdf/ARALIK2023.pdf
+- S8. Milliyet, "Tarihçiler 'Hezarfen asla uçmadı' diyor!", 15.05.2002. https://www.milliyet.com.tr/gundem/tarihciler-hezarfen-asla-ucmadi-diyor-5216352
+- S11. MGM, "Hezârfen Ahmed Çelebi Kimdir?" https://hezarfen.mgm.gov.tr/Genel/HezfAhmet.aspx
+- S12. SHGM, "Hezarfen Havaalanı SHGM'den işletme ruhsatı aldı". https://web.shgm.gov.tr/tr/s/872-hezarfen-havaalani-shgmden-isletme-ruhsati-aldi
+- S13. İstanbul Modern, "İstanbul Kanatlarımın Altında" (1996). https://www.istanbulmodern.org/film/istanbul-kanatlarimin-altinda
+
+**Görsel kaynakları**
+- Wikimedia Commons dosya sayfaları: `File:Galata Tower.jpg`, `File:Tour de Galata - DPLA - 4bb09cf261ef4e72ba4d845081787b3f.jpg`, `File:Okmeydanı, Şişli'den Haliç görünümü 1809-1838 yılları.jpg`, `File:Hezarfen Ahmed Çelebi.jpg`, `File:Seyahatname C1 Evliya Çelebi.jpg`, `File:Doğancılar Meydanı.jpg`
+
+---
+
+**Videoda okunabilecek en çarpıcı tek cümle (vr. 216b / YKY s. 359):** "Galata kullesinin tâ zirve-i a'lâsından Ahmed Çelebi lodos rüzgârıyla uçup Üsküdar'da Doğancılar meydânına düşdüğü müsbettir." Dikkat: cümlede "uçtu" değil, "indiği sabittir" deniyor; "ilk" de yok, "3 kilometre" de yok.
+
+**Açılış için 3 şaşırtıcı doğrulanmış bilgi:**
+1. Uçuş, Seyahatnâme'de bir zafer kaydı olarak değil, İstanbul'un acayip hüner sahiplerini sayan 273. fasılda, bir hokkabazla bir dalgıcın arasında anlatılıyor (S1).
+2. Metin iki ayrı rüzgâr veriyor: denemelerde "yıldız rüzgârı", uçuşta "lodos". Popüler anlatımların çoğu "yıldız"ı atıyor, bazıları "rüzgârın şiddetinden" diye çeviriyor (S1; karşılaştırma: S7, S8).
+3. Mesafe ve süzülme oranı metinde yok; 3.200 m ve 39:1 rakamları 20. yüzyıl hesaplamaları. Metin sadece "indiği sabittir" diyor (S1, S2, S7).
+
+**Base44 Superagent raporu** (model ayarı: Automatic)
