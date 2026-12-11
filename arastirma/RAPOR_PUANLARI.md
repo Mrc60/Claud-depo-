@@ -205,3 +205,12 @@ Sonuç: 4 raporun hiçbiri lisansı tam doğrulanmış dönem görseli bulamadı
 2. Base44 Superagent: 8 — YKY çevriyazısındaki farklı metni ("yıldız rüzgârı", "düşdüğü müsbettir") doğru verdi; Milliyet 2002 yazısını buldu. Eksi: "arşivde altın kaydı yok" gerekçesini Milliyet'e bağlamış, yazıda yok.
 3. Manus: 7 — TDV, Koçu ve görsel künyeleri sağlam; baskılar arası farkı görmemiş, taslak senaryosu kullanılmaz.
 4. ChatGPT Derin Araştırma (GPT-6): 8 — okunan/okunmayan ayrımı dürüst; tek kaynak, yıl yok, mesafe çelişkisi doğru; 1992 Hezarfen Havaalanı ve 1996 filmi gibi yeni bilgi. Eksi: Evliya'nın asıl sayfasını okuyamamış (MEB aktarımı), Ortaylı tartışmasını bulamamış; ilk satıra uygulama adını yazmamış.
+
+## #163 Kanuni'nin kalbi (11.12.2026, 4 rapor)
+| Sıra | Araç | Puan | Gerekçe |
+|---|---|---|---|
+| 1 | Genspark | 9 | Feridun, Selânikî, Âlî, Evliya neşirlerini açtı; 42/48 ayrımı doğru; tek kaynakları işaretledi |
+| 2 | ChatGPT (GPT-6) | 8.5 | Peker 2019'u iyi okudu; kalp / iç organ / naaş ayrımı net; lisansı belirsiz görselleri eledi |
+| 3 | Manus | 8 | Feridun neşrinden 49 günü buldu (düzyazıda doğru); Evliya'yı okuyamadığını açıkça yazdı |
+| 4 | Base44 | 7 | Bâkî 48 gün, iki TDV maddesi çelişkisi iyi; Feridun'u ikinci elden verdi |
+Benim kontrolüm: Feridun 96b-97a (42 gün, taht altında emanet defin, organ yok) ve Belgrad bölümü (49 gün), Selânikî (48 gün), Peker (Âlî "sair füzûlat"), Fodor–Pap 2018 (organ/kalıntı yok, 1664 altın kap aranıp bulunamadı) okundu.
