@@ -1,3 +1,4 @@
+- ONAY 162 set + kapak: TEK1 20:29 "Setleri ver". Set arastirma/set162.txt, kontrol.py set 0 hata, FB/IG 228 bayt. Kapak görselleri: 1 Galata Kulesi (Abdullah Frères), 2 IV. Murad gravürü, 3 Galata ve kayıklar gravürü. Önerilen kapak renk: Boğaz turkuazı #3A9A96 / lodos gecesi laciverti #1F2F4A; ton soğuk deniz grisi. Başlık seçimi bekleniyor. Hesap: 2
 - [11.12 18:3x Hesap 2] #162 Hezarfen video (Releases 162_hezarfen_r251.mp4, 118 sn, 21 sahne) TEK1'e gönderildi; TESLİM-162-OK-9a9e38. Onay bekliyor; sonra set + kapak. Hesap: 2
 - ONAY 162 renkli: TEK1 18:00 "Kullan" (Ortaylı fotoğrafı + 1950 pulu, image.onay.renkli). Hesap: 2
 - ONAY 162 ses → video: TEK1 17:54 ElevenLabs mp3 gönderdi (assets/ses/162_hezarfen.mp3). Transkript başlatıldı. Hesap: 2
