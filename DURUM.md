@@ -1,3 +1,4 @@
+- ONAY 162 senaryo: TEK1 05:15 "Evet, senaryoyu yaz" (soru kartı). Metin arastirma/162_senaryo.txt; ses ve video için ayrı onay gerekir. Hesap: 2
 - ONAY 162 araştırma doğrulama: TEK1 11.12 3 raporu gönderdi (Manus, Genspark, Base44; ayrıca sözlü talimat yok). Not: arastirma/162_hezarfen.md. Senaryo için TEK1 onayı bekleniyor. Hesap: 2
 - ONAY 162 görsel araması (Hezarfen, sadece görsel; araştırma metni başka araçta): TEK1 02:06 "Ozaman sen sadece görsel araması yap". Hesap: Duet
 - #161 kapak başlığı TEK1 onaylı (00:40): EINSTEIN'IN / "ATATÜRK'E" MEKTUBU; kapak renk: mektup kâğıdı fildişi #EFE6D2 / arşiv dosyası hakisi #7A7351; ton soğuk arşiv grisi. Görseller 1 Einstein 1933, 2 İnönü portre, 3 Berlin kitap yakma. ChatGPT promptları verildi (arastirma/161_kapak_prompt.txt, 161_kapak_tiktok_prompt.txt; kontrol.py kapak 0 hata). Hesap: 2

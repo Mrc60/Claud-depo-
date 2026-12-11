@@ -49,7 +49,7 @@ Not: IKD ve YKY aynı eserin iki baskısıdır; "Evliya ne yazmış" bilgisini d
 - Padişah altın verdi, ardından sürgüne gönderdi. anahtar: sürg
 - Uçmadan önce Okmeydanında sekiz dokuz kez alıştırma yaptığı yazıyor. anahtar: Okmeydan
 - Üç kilometreden uzun yol; kanat çırparak imkânsız, ancak süzülme düşünülebilir. anahtar: süzül
-- Ortaylı aynı kitaptaki füze hikâyesini doğru, bu uçuşu hikâye sayıyor (füze kısmı tek kaynak: HUR). anahtar: Ortaylı
+- Tarihçi Ortaylı bu uçuşu gerçek saymıyordu (13.03.2026 tarihinde hayatını kaybetti; geçmiş zaman kullanılır). anahtar: Ortaylı
 - en acı gerçek: anlatıya göre başarısının ödülü sürgün oldu ve bir daha dönemeden Cezayirde hayatını kaybetti.
 
 ## Tartışma noktası
