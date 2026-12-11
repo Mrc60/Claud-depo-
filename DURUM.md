@@ -1,4 +1,4 @@
-- ONAY 163 set + kapak: TEK1 01:02 "Setleri ver". Hesap: 2
+- ONAY 163 set + kapak: TEK1 01:02 "Setleri ver". Set arastirma/set163.txt, kontrol.py set 0 hata, FB/IG 353 bayt, YT etiket 468. Kapak görselleri: 1 Turbék levhası, 2 Spry 1895 Kanuni türbesi, 3 Fortepan 1940 kale kapısı. Önerilen kapak renk: otağ kırmızısı #A8322D / sancak yeşili #3F6B4A; ton soğuk mermer grisi. Başlık seçimi bekleniyor (5 fikir: 1 KANUNİNİN KALBİ/MACARİSTANDA MI? önerilen). Hesap: 2
 - [12.12 00:4x Hesap 2] #163 Kanuni video (Releases 163_kanuni_r252.mp4, 103 sn, 18 sahne) TEK1e gönderildi; TESLİM-163-OK-7d91ba. Onay bekliyor; sonra set + kapak. Hesap: 2
 - ONAY 163 ses: TEK1 00:13 mp3 gönderdi (senaryo onayı, 103,1 sn). Transkript başlatıldı. Hesap: 2
 - ONAY 163 renkli minyatür + kazı fotoğrafları ve senaryo: TEK1 23:50 "163 için de onayladım". Hesap: 2
