@@ -66,4 +66,4 @@ Not: IKD ve YKY aynı eserin iki baskısıdır; "Evliya ne yazmış" bilgisini d
 ## 4. rapor (ChatGPT, 11.12 05:2x)
 - Metni değiştirecek yeni ya da çelişen bilgi yok: tek kaynak Evliya, uçuş yılı yok, mesafe tartışmalı, süzülme kanıt değil.
 - Yeni ek bilgiler (doğrulanmadı, metne alınmadı): Hezarfen Havaalanı 1992 (SHGM), İstanbul Kanatlarımın Altında filmi 1996.
-- Görsel önerisi 3 fotoğraf: Commons 429 verdi, lisans ve dosya kontrol edilemedi. Galata Abdullah Frères fotoğrafı #041 / #044 ile aynı olabilir; kullanmadan önce kontrol.py gorsel.
+- Görsel önerisi 3 fotoğraf: Üsküdar (Kadıköyden) daha önce indirilen aday havuzunda (51_aday, kamu malı). Diğer ikisi Commons 429 yüzünden kontrol edilemedi. Galata Abdullah Frères fotoğrafı #041 / #044 ile aynı olabilir; kullanmadan önce kontrol.py gorsel.
