@@ -43,6 +43,7 @@
 - Teslim: A) yayına hazır metin, B) iddia başına doğrudan bağlantılı kaynak tablosu, C) sahne sahne görsel planı, D) sadece gerçekten yapılan kontrolleri içeren doğrulama raporu, E) yayın kararı. Teslimden önce metni cümle cümle yeniden denetle.
 
 ## Senaryo
+- HATA (12.12.2026 00:01, #163, TEK1 yakaladı: "Biz bunu cevabını neden veremiyoruz izleyiciye soruyoruz"): kapanışta videonun zaten vardığı sonucu ("kanıt yok" → efsane mi?) soru diye sordum. Sebep: soruyu yazdıktan sonra "video bunu cevaplıyor mu?" diye metinle karşılaştırmadım. Önlem: kapanış sorusunu yazınca "Demek ki" cümlesiyle yan yana koy; soru o cümlenin cevapladığı şeyi soruyorsa değiştir, izleyicinin görüşüne kalan (ne yapılmalı, nasıl anılmalı) bir soru yaz. Hesap: 2
 - [11.12.2026 23:58, TEK1, kesin] Senaryoda kapanış sorusu dışında ara soru yok ("Bu hikâye nereden çıktı?", "Peki kalp?" gibi; "saçma kalıyor"). Geçiş düz cümleyle. Hesap: 2
 - Konuşur gibi, sade; rapor gibi resmî değil; zorlama/saçma soru yok.
 - Hikâyede zorluk, engel, mücadele; net ve kolay anlaşılır, izleyicinin alacağı bir amaç; hikâyenin sonucu olsun.

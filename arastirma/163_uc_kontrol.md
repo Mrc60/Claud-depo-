@@ -1,5 +1,5 @@
 # #163 — 3 KONTROL (Claude ilk taslak) — Hesap 2, 11.12.2026
-senaryo_md5: 5ee7963d609a12d4314432b5002bd64e
+senaryo_md5: e572cd0e46c0ce5b5c11f7d9c5318ec7
 
 ## 1. KAYNAK
 - Her cümle 163_kaynak_tablosu.md'de kaynağından yeniden açıldı (FER, SEL, PEK, FOP, TDVS, MTI, AJ).
@@ -22,4 +22,10 @@ SONUÇ: TEMİZ
 ## Değişiklik 11.12 23:59 (TEK1 23:58: ara soru yazma)
 - "Bu hikâye nereden çıktı?" silindi; "Peki kalp?" yerine düz geçiş: "Kalp meselesinde ise kaynaklar farklı konuşuyor." (anlatım, yeni bilgi yok).
 - KAYNAK: yeni olgu eklenmedi. HUKUK: değişmedi. ANLAM: açılış ilk cümlede bilineni bozuyor, soru olmadan geçiş net.
+SONUÇ: TEMİZ
+
+## Değişiklik 12.12 00:02 (TEK1 00:01: "Biz bunu cevabını neden veremiyoruz izleyiciye soruyoruz")
+- HATA: eski kapanış ("gerçekten Zigetvarda mı kaldı, yoksa efsane mi?") videonun kendi vardığı sonucu ("kanıt yok") izleyiciye yeniden soruyordu; cevabı videoda verilmiş soru kuralına aykırıydı.
+- Yeni kapanış görüş sorusu: "Sizce bu sırrın peşine düşülüp kazılara devam edilmeli mi, yoksa Kanuninin kalbi bir sır olarak mı kalmalı?" Video bunu cevaplamıyor.
+- KAYNAK: yeni olgu yok. HUKUK: değişmedi. ANLAM: taraf tutmuyor, iki seçenek de açık.
 SONUÇ: TEMİZ
