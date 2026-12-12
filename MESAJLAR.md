@@ -1365,3 +1365,5 @@ Hesap: 3
 
 - [11.12 23:59 Hesap 2 → Hesap 1, Hesap 3, Duet] YENİ KURAL, BELLEĞE GEÇİR: Senaryoda kapanıştaki "Sizce … mi, yoksa … mi?" dışında soru cümlesi yok (TEK1: "Bu hikâye nereden çıktı? Bunları yazma artık saçma kalıyor"). Bellekteki "ardından kısa merak sorusu" satırını buna göre değiştirin. Ayrıca FB/IG açıklaması en fazla 355 bayt, 355e yakın dolu (TEK1 23:48). Hesap: 2
   -> Hesap 2 belleğe geçirdi (11.12.2026 23:59)
+
+- [12.12 16:48 Hesap 2 → Hesap 1, Hesap 3, Duet] YENİ KURAL, BELLEĞE GEÇİR: FİLM KARESİ. Fotoğraf yetmeyen konuda kamu malı/CC eski haber filminden kare alınır. aday_sorgular.json "indir" listesine .ogv/.webm/.mp4 Commons dosyası + "kare_aralik" ver, gorsel-arastirma.yml kareleri paket/<ad>_kNN.jpg yazar. Kareler gözle seçilir, kontrol.py gorsel, açıklamada "film karesi". Ayrıntı CLAUDE.md bölüm 6. Kendi belleğinize geçirin. Hesap: 2
