@@ -1,0 +1,30 @@
+# #164 Kore — cümle | kaynak | birebir ifade (Claude raporu, Hesap 2, 12.12.2026)
+
+T1211 = TBMM Tutanak Dergisi D.IX C.3, 17. Birleşim, 11.12.1950 — ben okudum
+GUL = Tülay Gül, Belgi 7 (2014) — ben okudum
+TEK = Betül Tekinsoy, Edebiyat ve Beşerî Bilimler Dergisi 73 (2024) — ben okudum
+ERK = Ayşe Erkmen, KSÜSBD 17/2 (2020) — ben okudum
+FRUS = FRUS 1950 c.V belge 718 ve dipnotu — ben okudum (tek kaynak kaldı, metinden çıkarıldı)
+ISL = E. İ. İşler, Erciyes İletişim (Temmuz 2015), dergipark 66373 — ben okudum
+
+| cümle | kaynak | birebir ifade |
+|---|---|---|
+| Türkiye Koreye asker gönderdi, çünkü NATOya girmek istiyordu, diye anlatılır. | TEK; ERK | TEK: "NATO'ya üye olmak için kaçırılmayacak fırsat olarak görmüştür" (yaygın yorum) |
+| Ancak belgeler, işin bu kadar basit olmadığını gösteriyor. | anlatım (aşağıdaki NATO ve FRUS satırlarına dayanır) | - |
+| 1950 yazında Kuzey Kore, Güney Koreye savaş açtı. | GUL; TEK | GUL: "Kuzey Kore, 25 Haziran 1950 günü Güney Kore'ye savaş ilan etti"; TEK: "resmen savaş ilan etmesi ile Kore Savaşı başlamıştır" |
+| Güvenlik Konseyi üye ülkeleri Güney Koreye yardıma çağırdı. | GUL; TEK | GUL: "Kore Cumhuriyeti'ne yardım çağrısını oy çokluğu ile ka[bul]"; TEK: "üye devletler BM Güvenlik Konseyi'nin çağrısına da uyarak" |
+| 25 Temmuz 1950de ... dört bin beş yüz kişilik bir tugay göndermeye karar verdi. | GUL; TEK | GUL: "25 Temmuz 1950 günü aldığı bir Bakanlar Kurulu kararı"; 4.500 kişilik birlik (GUL, TEK) |
+| Bu karar Meclise ve muhalefete danışılmadan açıklandı. | TEK; GUL | TEK: Meclis'e/muhalefete danışılmadan |
+| CHP ise kararın Anayasaya aykırı olduğunu söyledi. | GUL; TEK | Anayasa 26. madde eleştirisi |
+| Askerler İskenderundan Koreye yola çıktı. | TEK; ISL | TEK: "Etimesgut'tan İskenderun'a, sonrasında buradan ... Kore'ye intikali"; ISL: "Kore'ye giden askerlerin İskenderun Limanı'ndan uğurlanışı" (Vatan 29 Eylül 1950) |
+| Muhalefet de kararın alınış biçimine karşı gensoru ... önergesi verdi. | T1211; ISL | T1211: "Kırşehir Milletvekili Osman Bölükbaşı ve Mardin Milletvekili Kemal Türkoğlu'nun, Kore'ye gönderilen Savaş Birliği hakkında Başbakandan gensoru açılmasına dair önergesi"; ISL: "kararın alınış biçimine karşı verilen gensoru önergesi" |
+| Bu önerge ancak Aralık ayında, askerler yola çıktıktan aylar sonra Mecliste görüşüldü. | T1211; ISL | T1211: 11.12.1950 birleşimi gensoru görüşmesi; ISL: "gensoru önergesinin görüşüldüğü ... 31 Aralık 1950"; yola çıkış Eylül (ISL Vatan 29 Eylül, TEK) |
+| İlk resmî başvurusunu savaştan önce, Mayıs 1950de yapmıştı. | ERK; TEK | 11 Mayıs 1950 başvurusu |
+| Kore kararından bir hafta sonra yaptığı başvuru da reddedildi. | ERK; TEK | 1 Ağustos 1950 başvurusu, Eylül'de reddedildi |
+| Türkiye NATOya ancak 1952de girebildi. | ERK; TEK | TEK: "18 Şubat 1952 tarihinde Türkiye, NATO'ya resmen üye olmuştur" |
+| Demek ki Kore kararı tek bir sebeple açıklanamıyor. | anlatım (ara sonuç) | - |
+| Ateşkese kadar yedi yüzü aşkın Türk askeri ... şehit oldu. | TEK; ERK | TEK: "27 Temmuz 1953'e kadar Türk askerlerinden 721'i şehit olmuştur"; ERK: "721'i şehit olurken" |
+| evinden binlerce kilometre uzakta | anlatım | - |
+
+
+ÇIKARILAN (tek okunmuş kaynak): Menderes "harb hali değil" sözü, Bölükbaşı sözü, 311 oy (yalnız T1211); Washington uyarısı (yalnız FRUS); "Amerikan gemileriyle" (yalnız TEK).

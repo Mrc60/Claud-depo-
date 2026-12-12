@@ -1,3 +1,4 @@
+- ONAY 164 senaryo: TEK1 16:52 "Geç". Taslak yazıldı; 2 vurucu bilgi tek kaynaklı (Menderes harp sözü, Washington uyarısı), TEK1 kararı bekleniyor. Hesap: 2
 - ONAY 164 görsel seçenek 2 (film kareleri): TEK1 16:42 "2". adaylar.py video indirip kare çıkaracak şekilde değiştirildi (imageio-ffmpeg). Hesap: 2
 - [12.12 16:2x Hesap 2] #164 Kore: 4 rapor geldi (arastirma/164_raporlar). Doğrulama + görsel taraması başladı. Hesap: 2
 - ONAY 164 konu + araştırma promptu (Kore Savaşı, Türkiye neden asker gönderdi 1950): TEK1 15:38 "4". Prompt: arastirma/164_prompt.txt. Tekrar: kontrol.py fikir 0 hata (#062 sadece "savaş" kelimesi). FB riski TEK1e söylendi. Hesap: 2
