@@ -1,3 +1,4 @@
+- 164 kapak: TEK1 21:20 başlık "KOREDE 721 ŞEHİT / NEDEN?"; kapak renk: Kore kışı buz mavisi #9CC3D8 / palto kahvesi #5E4B32; ton soğuk kış grisi-mavi. Promptlar arastirma/164_kapak_prompt.txt + 164_kapak_tiktok_prompt.txt. Hesap: 2
 - ONAY 165 Akşam gazetesi taraması: TEK1 21:11 "Akşam gazetesini de yap" (senaryo bekletildi). Hesap: 3
 - ONAY 165 senaryo: TEK1 21:10 "Geç" (15 görselle senaryoya geç). Hesap: 3
 - ONAY 165 görsel: TEK1 21:05 "10 kullan ve son bir arama yap" (Dekovil 10 numara onaylı; son tarama: film arşivleri + Europeana + archive.org). Hesap: 3

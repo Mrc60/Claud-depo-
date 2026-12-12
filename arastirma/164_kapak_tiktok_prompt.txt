@@ -1,0 +1,18 @@
+Ekte gönderdiğim kapağı YENİDEN TASARLAMA. Bu kapağın TİKTOK sürümünü istiyorum.
+
+Ekteki kapağın görsellerini, başlığını (1. satır: KORE'DE 721 ŞEHİT, 2. satır: NEDEN?), renklerini, yazı tipini, dokusunu ve yerleşim sırasını AYNEN koru. Yeni görsel, yeni kişi, yeni dekor ya da yeni yazı EKLEME; hiçbir öğeyi değiştirme, çıkarma ya da yeniden çizme. Sadece aynı kapağı yeni ölçüye uyarla.
+
+ÖLÇÜ: 941 x 1672 piksel.
+
+YERLEŞİM:
+- 0-270 px: BOŞ BÖLGE. Sadece düz kâğıt dokusu. Yazı, fotoğraf, yüz ya da süs YOK.
+- 270-1402 px: kapağın bütün içeriği (görseller, başlık, "Sıradan Değil" yazısı). Öğeleri bu alana sığacak şekilde orantılı küçült; başlık bu alanın dikeyde tam ortasında olsun.
+- 1402-1672 px: BOŞ BÖLGE. Sadece düz kâğıt dokusu. Yazı, fotoğraf ya da fotoğraf kenarı YOK.
+
+Yazılar ve yüzler kenarlara değmesin, hiçbiri kesilmesin. Başlığın iki satırı yine aynı büyüklükte, kalın ve okunur kalsın.
+
+KENARLAR YUMUŞAK: Üstteki ve alttaki görsellerin üst ve alt kenarı DÜZ BİR ÇİZGİYLE KESİLMESİN; çerçeve, kutu ya da kesilmiş fotoğraf gibi görünmesin. Görsellerin kenarı, boş bölgeye gelmeden önce yaklaşık 80-120 piksel boyunca hafif gölge ya da kapağın kendi renk tonunda sis ile yavaş yavaş kâğıt dokusuna karışıp kaybolsun. Bu geçiş de 270-1402 px içinde biter; boş bölgeler düz kâğıt kalır.
+
+SON KONTROL (göndermeden önce kendin bak): (1) Kapak 941 x 1672 piksel mi? (2) Üstteki 270 ve alttaki 270 pikselde hiçbir şey yok mu? (3) Ekteki kapakla aynı görseller, aynı başlık, aynı renkler mi; yeni bir şey eklenmedi mi? (4) Yazılar ve yüzler tam görünüyor mu? (5) Görsellerin üst ve alt kenarında keskin çizgi ya da çerçeve görüntüsü yok mu, kenarlar gölge/sisle kâğıda karışıyor mu? Biri tutmuyorsa düzelt, sonra gönder.
+
+Cevabını bana kopyalanabilir formatta ver.
