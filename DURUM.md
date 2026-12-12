@@ -1,3 +1,4 @@
+- ONAY 165 set + kapak: TEK1 00:14 "Setleri ver". Set arastirma/set165.txt, kontrol.py set 0 hata, FB/IG 342 bayt, YT etiket 457. Kapak görselleri: 1 Akşam 1934 maden kuyusu, 2 Dekovil ocak girişi, 3 Ereğli işçileri 1880ler (kontrol.py gorsel: yalnız kendi 165 dosyalarıyla eşleşiyor, başka bölümle tekrar yok). Önerilen kapak renk: maden lambası turuncusu #D9822B / kömür karası #2A2A2A, ton soğuk kömür grisi. Başlık TEK1 onayı bekleniyor. Hesap: 3
 - 165 VİDEO HAZIR (Hesap 3, 13.12 00:0x): Releases video-2026-12/165_zonguldak_r257.mp4, 104,7 sn, 18 sahne, TESLİM-165-OK-1d5956. TEK1 onayı bekleniyor; sonra yükleme seti + kapak.
 - ONAY 165 görsel tekrar: TEK1 12.12 23:3x "Tekrar kullan" (Akşam kuyu, Dekovil, liman 1925 farklı kırpımla 2. kez). Hesap: 3
 - ONAY 165 video: TEK1 23:09 sesi gönderdi (ElevenLabs Fatih Yıldırım, 104,7 sn; sese dokunulmadı) → transkript + bölüm JSON + video. Hesap: 3
