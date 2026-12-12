@@ -78,6 +78,53 @@ if incele:
     json.dump(incele, open(f"{OUT}/incele.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 print("pano sayısı:", (len(cands) + COLS * ROWS - 1) // (COLS * ROWS))
 
+# İsteğe bağlı: eski gazete PDF'lerinde metin araması + sayfa panoları (TEK1 12.12.2026 21:11, #165 Akşam gazetesi)
+# cfg["pdf_tara"] = {"sorgular": [...], "sayfa_gen": 420, "en_fazla_dosya": 10}
+pt = cfg.get("pdf_tara")
+if pt:
+    os.makedirs(f"{OUT}/pdf", exist_ok=True)
+    pdfs, notlar = [], []
+    for q in pt.get("sorgular", []):
+        d = api(action="query", list="search", srsearch=q, srnamespace=6, srlimit=50)
+        hits = [h for h in d.get("query", {}).get("search", []) if h["title"].lower().endswith(".pdf")]
+        print(f"pdf sorgu: {q}: {len(hits)}")
+        for h in hits:
+            if h["title"] not in [x[0] for x in pdfs]:
+                pdfs.append((h["title"], q, strip(h.get("snippet"))[:200]))
+        time.sleep(2)
+    json.dump(pdfs, open(f"{OUT}/pdf/pdf_sonuclar.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    gen = int(pt.get("sayfa_gen", 420))
+    for title, q, snip in pdfs[: int(pt.get("en_fazla_dosya", 10))]:
+        pg = api(action="query", prop="imageinfo", titles=title, iiprop="size|extmetadata").get("query", {}).get("pages", [])
+        ii = (pg[0].get("imageinfo") or [{}])[0] if pg else {}
+        n = int(ii.get("pagecount") or 0) or 12
+        thumbs = []
+        for s in range(1, min(n, 16) + 1):
+            r = api(action="query", prop="imageinfo", titles=title, iiprop="url", iiurlparam=f"page{s}-{gen}px")
+            pp = r.get("query", {}).get("pages", [])
+            u = ((pp[0].get("imageinfo") or [{}])[0].get("thumburl")) if pp else None
+            im = None
+            for deneme in range(3):
+                try:
+                    im = Image.open(io.BytesIO(requests.get(u, headers=HEADERS, timeout=60).content)).convert("RGB"); break
+                except Exception:
+                    time.sleep(4 * (deneme + 1))
+            thumbs.append(im); time.sleep(1)
+        cols = 4; rows = (len(thumbs) + cols - 1) // cols
+        tw = gen; th = int(gen * 1.45)
+        sheet = Image.new("RGB", (cols * tw, rows * (th + 40)), (25, 25, 25)); dd = ImageDraw.Draw(sheet)
+        for k, im in enumerate(thumbs):
+            x, y = (k % cols) * tw, (k // cols) * (th + 40)
+            if im: im.thumbnail((tw - 6, th - 6)); sheet.paste(im, (x + 3, y + 3))
+            dd.rectangle([x + 4, y + 4, x + 70, y + 46], fill=(240, 180, 60))
+            dd.text((x + 10, y + 6), str(k + 1), font=FONT_B, fill=(0, 0, 0))
+        kok = re.sub(r"[^A-Za-z0-9_]+", "_", title[5:-4])
+        dd.text((6, sheet.height - 34), title[5:][:60], font=FONT, fill=(230, 230, 230))
+        sheet.save(f"{OUT}/pdf/sayfa_{kok}.jpg", quality=80)
+        notlar.append(f"{title} | sayfa {n} | sorgu: {q} | {snip} | {strip(ii.get('extmetadata', {}).get('LicenseShortName', {}).get('value'))}")
+        print("pdf pano:", title, n)
+    open(f"{OUT}/pdf/notlar.txt", "w", encoding="utf-8").write("\n".join(notlar) + "\n")
+
 # İsteğe bağlı: seçilen dosyaları (uzun video paketi için) 1920 px indir + künye listesi
 indir = cfg.get("indir", [])
 if indir:
@@ -86,8 +133,9 @@ if indir:
     gen = int(cfg.get("indir_genislik", 1920))
     for it in indir:
         try:
+            ek_p = {"iiurlparam": f"page{it['sayfa']}-{gen}px"} if it.get("sayfa") else {"iiurlwidth": gen}
             pages = api(action="query", prop="imageinfo", titles=it["file"], iiprop="url|extmetadata",
-                        iiurlwidth=gen).get("query", {}).get("pages", [])
+                        **ek_p).get("query", {}).get("pages", [])
             ii = (pages[0].get("imageinfo") or [{}])[0] if pages else {}
             url = ii.get("thumburl") or ii.get("url")
             em = ii.get("extmetadata", {})

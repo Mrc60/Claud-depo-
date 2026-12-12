@@ -2,33 +2,20 @@
  "bolum": "165",
  "min_w": 400,
  "sorgular": [
-  "Zonguldak 1926"
+  "Zonguldak madenci"
  ],
  "incele": [],
- "indir": [
-  {
-   "file": "File:Zonguldak Kömür Ocak Dekovil Hattı.jpg",
-   "ad": "165_dekovil.jpg"
-  },
-  {
-   "file": "File:İsmet İnönü Dün Savarona Yatı ile Zonguldağa Geçti.png",
-   "ad": "165_tan_1938.jpg"
-  },
-  {
-   "file": "File:Serveti funun-1926-09-30-1 Zonguldak.jpg",
-   "ad": "165_servetifunun_1926.jpg"
-  },
-  {
-   "file": "File:Refik Saydam 1939.jpg",
-   "ad": "165_refik_saydam.jpg"
-  },
-  {
-   "file": "File:No-nb bldsa 6d131.jpg",
-   "ad": "165_liman_1925.jpg"
-  },
-  {
-   "file": "File:Mine train on bridge.jpg",
-   "ad": "165_maden_treni_1880ler.jpg"
-  }
- ]
+ "indir": [],
+ "pdf_tara": {
+  "sorgular": [
+   "Zonguldak maden intitle:Aksam",
+   "Zonguldak amele",
+   "Zonguldak kömür havzası",
+   "maden mükellefiyeti",
+   "Zonguldak mükellef",
+   "Ereğli kömür havzası amele"
+  ],
+  "sayfa_gen": 420,
+  "en_fazla_dosya": 10
+ }
 }
