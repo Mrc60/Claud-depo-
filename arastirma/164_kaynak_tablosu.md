@@ -5,6 +5,8 @@ GUL = Tülay Gül, Belgi 7 (2014) — ben okudum
 TEK = Betül Tekinsoy, Edebiyat ve Beşerî Bilimler Dergisi 73 (2024) — ben okudum
 ERK = Ayşe Erkmen, KSÜSBD 17/2 (2020) — ben okudum
 FRUS = FRUS 1950 c.V belge 718 ve dipnotu — ben okudum (tek kaynak kaldı, metinden çıkarıldı)
+MPVA = Güney Kore Gaziler Bakanlığı resmî sitesi, mpva.go.kr/english/contents.do?key=1327 — arama sonucu metnini okudum
+UNC = BM Komutanlığı resmî sitesi, unc.mil/Organization/Contributors/Turkey — arama sonucu metnini okudum
 ISL = E. İ. İşler, Erciyes İletişim (Temmuz 2015), dergipark 66373 — ben okudum
 
 | cümle | kaynak | birebir ifade |
@@ -35,3 +37,5 @@ TEK1 önerisi 17:15, ÇIKARILAN: "dört tugayla toplam 21 bin 212 asker" — sad
 | Kore Savaşının Türkiyenin NATO üyeliğini tek başına sağladığını söylemek ... göz ardı etmek olur. | anlatım (TEK1 metni; Mayıs ve Ağustos başvuru satırlarına dayanır) | - |
 | Ama ... ne kazandığı ve ne kaybettiği, bu kadar basit değil. | anlatım | - |
 TEK1 metni 17:19, ÇIKARILAN: "dört tugay hâlinde toplam 21 bin 212 asker" (kaynaklar çelişiyor); "Kore yarımadası iki ayrı devlet olarak kaldı" (iki okunmuş kaynak yok); "Batı ittifakı içindeki yerini güçlendirdi" (tek kaynak, yorum).
+| Türkiye savaş boyunca tugayını her yıl değiştirerek Koreye yaklaşık on beş bin asker gönderdi. | MPVA; UNC | MPVA: "Turkey entered in the Korean War with 14,936 soldiers"; UNC: "Turkey replaced their Brigade each year ... In total, Turkey sent almost 15,000 soldiers" |
+TOPLAM ASKER (TEK1 17:32 "Sayıyı araştır"): 14.936 (MPVA resmî) ve ~15.000 (UNC resmî) birbirini tutuyor → "yaklaşık on beş bin". 21.212 / dört tugay: sadece haber siteleri (AA'da Güney Kore askerî ataşesinin sözü; ateşkes sırasında limana varan tugayı da sayıyor gibi) → kullanılmadı.
