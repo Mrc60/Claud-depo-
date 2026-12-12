@@ -1,5 +1,5 @@
 # #164 — 3 KONTROL (Claude ilk taslak) — Hesap 2, 12.12.2026
-senaryo_md5: ceee99f577659a8afd2406a814719a42
+senaryo_md5: 21d1b78bec46cc4db3352963d9ca1d5f
 
 ## 1. KAYNAK
 - Her cümle 164_kaynak_tablosu.md'de kaynağından yeniden açıldı (T1211, GUL, TEK, ERK, ISL; hepsini ben okudum). kontrol.py kaynak 0 hata.
@@ -31,3 +31,14 @@ SONUÇ: TEMİZ
 - ANLAM: "iki yıl sonra NATO'ya üye oldu" sıralama; "Kore sayesinde" denmiyor, açılıştaki "işin bu kadar basit değil" ile çelişmiyor. Kapanış sorusu iki seçenekli, cevabı videoda yok. TEK1'in "Peki ... nasıl değerlendirilmeli?" kalıbı kural gereği "Sizce ... mi, yoksa ... mi?" yapıldı.
 SONUÇ: TEMİZ
 - ANLAM ek: "iki yıl sonra" 1953 cümlesinden sonra gelince 1955 sanılabilirdi; "1952de, savaş daha bitmeden" yapıldı (TEK + ERK).
+
+## DEĞİŞİKLİK 3 — TEK1 metni (17:19) → düzeltilen
+- Açılıştaki 3 soru ve "Peki, ... NATO üyeliği mi vardı?", "Peki, Türkiye bu savaşta ne yaşadı?" ara soruları → düz cümle (ARA SORU YOK, 11.12.2026).
+- "bu savaşın ardından NATO üyeliğine kabul edildi" YANLIŞ (1952, savaş sürerken) → "18 Şubat 1952de, savaş daha bitmeden" (TEK + ERK).
+- "iki yıl sonra NATOya üye oldu" (1953'ten sonra 1955 sanılır) → çıkarıldı, tarih yukarıda.
+- "21 bin 212 asker, dört tugay" → çıkarıldı (çelişkili). "Kore iki devlet kaldı", "Batı ittifakındaki yerini güçlendirdi" → çıkarıldı (iki okunmuş kaynak yok).
+- "saldırdı" → "savaş açtı" (kaynak: savaş ilan etti). "gensoru" açıklaması eklendi.
+- Kesme işaretleri silindi (ses metni). Sayılar yazıyla.
+- Kapanış sabit metne döndü ("Görüşlerinizi ... unutmayın" → sabit metin). Kapanış sorusu iki seçenekli "Sizce ... mi, yoksa ... mi?"; "Şimdi asıl soru şu" ve "Peki" çıkarıldı.
+- HUKUK: yok. ANLAM: "tek başına sağladığını söylemek ... göz ardı etmek olur" dengeyi kuruyor.
+SONUÇ: TEMİZ

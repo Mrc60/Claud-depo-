@@ -20,7 +20,7 @@ ISL = E. İ. İşler, Erciyes İletişim (Temmuz 2015), dergipark 66373 — ben 
 | Muhalefet de kararın alınış biçimine karşı gensoru ... önergesi verdi. | T1211; ISL | T1211: "Kırşehir Milletvekili Osman Bölükbaşı ve Mardin Milletvekili Kemal Türkoğlu'nun, Kore'ye gönderilen Savaş Birliği hakkında Başbakandan gensoru açılmasına dair önergesi"; ISL: "kararın alınış biçimine karşı verilen gensoru önergesi" |
 | İlk resmî başvurusunu savaştan önce, Mayıs 1950de yapmıştı. | ERK; TEK | 11 Mayıs 1950 başvurusu |
 | Kore kararından bir hafta sonra yaptığı başvuru da reddedildi. | ERK; TEK | 1 Ağustos 1950 başvurusu, Eylül'de reddedildi |
-| ... 1952de, savaş daha bitmeden NATOya üye oldu. | ERK; TEK | TEK: "henüz savaş devam ederken ... 18 Şubat 1952 tarihinde Türkiye, NATO'ya resmen üye olmuştur" |
+| Türkiye ise 18 Şubat 1952de, savaş daha bitmeden NATOya kabul edildi. | ERK; TEK | TEK: "henüz savaş devam ederken ... 18 Şubat 1952 tarihinde Türkiye, NATO'ya resmen üye olmuştur" |
 | Ancak Meclis bu önergeyi Aralık ayında görüşmeden önce, Türk Tugayı savaşın tam ortasındaydı. | T1211; TEK | gensoru 11.12.1950; Kunuri 26-30 Kasım 1950 (TEK, ERK) |
 | Kasım sonunda Kunuride girdiği muharebelerde ağır kayıplar verdi. | ERK; TEK | ERK: "26-30 Kasım tarihlerinde cereyan eden Kunuri muharebelerinde ağır kayıplar vererek"; TEK: "26-30 Kasım 1950 tarihlerinde gerçekleşen Kunuri muharebelerinde" |
 | Savaş, 1953teki ateşkese kadar sürdü. | TEK; ERK | TEK: "Ateşkesin imzalandığı 27 Temmuz 1953"; ERK: "27 Temmuz 1953 ... Panmunjan'da imzalanan" |
@@ -31,3 +31,7 @@ ISL = E. İ. İşler, Erciyes İletişim (Temmuz 2015), dergipark 66373 — ben 
 ÇIKARILAN (tek okunmuş kaynak): Menderes "harb hali değil" sözü, Bölükbaşı sözü, 311 oy (yalnız T1211); Washington uyarısı (yalnız FRUS); "Amerikan gemileriyle" (yalnız TEK).
 
 TEK1 önerisi 17:15, ÇIKARILAN: "dört tugayla toplam 21 bin 212 asker" — sadece Base44 raporu; Manus: Güney Kore Gaziler Bakanlığı 14.936, BM ~15.000 (kaynaklar çelişiyor, ben okumadım).
+| Türkiye de bu çağrı üzerine önemli bir karar aldı. | GUL; TEK | GUL: "Bu davete 25 Temmuz 1950 günü aldığı bir Bakanlar Kurulu kararı" |
+| Kore Savaşının Türkiyenin NATO üyeliğini tek başına sağladığını söylemek ... göz ardı etmek olur. | anlatım (TEK1 metni; Mayıs ve Ağustos başvuru satırlarına dayanır) | - |
+| Ama ... ne kazandığı ve ne kaybettiği, bu kadar basit değil. | anlatım | - |
+TEK1 metni 17:19, ÇIKARILAN: "dört tugay hâlinde toplam 21 bin 212 asker" (kaynaklar çelişiyor); "Kore yarımadası iki ayrı devlet olarak kaldı" (iki okunmuş kaynak yok); "Batı ittifakı içindeki yerini güçlendirdi" (tek kaynak, yorum).
