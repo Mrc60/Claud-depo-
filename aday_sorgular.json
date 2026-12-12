@@ -1,17 +1,18 @@
 {
- "bolum": "164c",
+ "bolum": "165",
  "min_w": 400,
  "sorgular": [
-  "Turkish Brigade Korea"
+  "Zonguldak coal mine",
+  "Zonguldak miners",
+  "Zonguldak 1940",
+  "Zonguldak 1930s",
+  "Ereğli kömür havzası",
+  "Zonguldak maden",
+  "Turkey coal miners",
+  "Turkish villagers 1940s",
+  "Kozlu Zonguldak",
+  "Turkey 1940s coal"
  ],
- "kare_aralik": 3,
- "incele": [
-  "File:Korean War Turkish Brigade and US 1 Cav Div Dec 1-2 1950.ogv"
- ],
- "indir": [
-  {
-   "ad": "12_film_tugay_1950.ogv",
-   "file": "File:Korean War Turkish Brigade and US 1 Cav Div Dec 1-2 1950.ogv"
-  }
- ]
+ "incele": [],
+ "indir": []
 }

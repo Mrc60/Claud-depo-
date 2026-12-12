@@ -1,3 +1,4 @@
+- ONAY 165 konu + araştırma promptu + görsel yoklaması (Zonguldak zorunlu madencilik 1940-1947): TEK1 18:28 "5" (18:2x listesinde 5 = Zonguldak; ön görsel yoklaması dahil teklif edilmişti). Prompt: arastirma/165_prompt.txt. kontrol.py fikir: tekrar yok (#032 sadece plaka "Zonguldak"). Not: konu_havuzu.md "Elenenler"de (görsel azlığı); görsel yoklaması önce. Hesap: 3
 - ONAY 164 ses: TEK1 17:58 mp3 gönderdi (119,8 sn). Takip animasyonu değişmez, sadece sarı alt çizgi kalktı (TEK1 17:58 "başka bir şey değiştirme"). Hesap: 2
 - ONAY 164 senaryo metni: TEK1 17:51 kendi kısalttığı metni "ses vereyim mi" diye gönderdi; sabit kapanış eklendi. Menderes sözü ve ABD uyarısı çıkarıldı. Hesap: 2
 - ONAY 164 senaryo: TEK1 16:52 "Geç". Taslak yazıldı; 2 vurucu bilgi tek kaynaklı (Menderes harp sözü, Washington uyarısı), TEK1 kararı bekleniyor. Hesap: 2
