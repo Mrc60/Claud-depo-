@@ -1,5 +1,5 @@
 # #165 — 3 KONTROL (Claude ilk taslak) — Hesap 3, 12.12.2026
-senaryo_md5: 542c6ece53f7a63101d0c4069a1413ff
+senaryo_md5: a486ac392011d07b0a5996762c71b2b3
 
 ## 1. KAYNAK
 - Her cümle 165_kaynak_tablosu.md'de kaynağından yeniden açıldı (K3780, RG4444, RG6393, KAR, MAK, OZE, KES; hepsini ben okudum). kontrol.py kaynak 0 hata.
@@ -19,4 +19,12 @@ SONUÇ: TEMİZ
 - 480 ölüm havzanın bütün işçilerine ait, sadece mükelleflere değil; cümle "havzadaki iş kazalarında ... işçi" diyor, "mükellef" demiyor.
 - "Ücretli iş mükellefiyeti" cümle içinde açıklandı. Ara soru yok; kapanış sorusu videoda cevaplanmıyor.
 - Kessler cümlesi "küçük görünen" diyor, "çocuk çalıştırıldı" demiyor (kaynak: izlenim).
+SONUÇ: TEMİZ
+
+## GPT metni dönüşü (TEK1 23:02) — 3 kontrol yeniden
+- KAYNAK: çıkarıldı "yerin yüzlerce metre altındaki" (derinlik okuduğum kaynaklarda yok). Kalan bütün bilgiler kaynak tablosundaki satırlarla aynı; "Ama asıl ağır bedel yer altında ödendi" anlatım (yeni bilgi yok).
+- HUKUK: "mücadelesi bitmedi" → "köylüler için zorunlu çalışma bitmedi" (köylülere kaynakta olmayan bir mücadele yüklenmesin). Yeni isnat yok.
+- ANLAM: "Peki ya gitmeyenler?" ara soru kuralı (11.12) gereği düz cümleye çevrildi. Kapanış sorusu videoda cevaplanmıyor (mecburiyet mi haksızlık mı açık kaldı).
+- Vurucu bilgi geri kondu: "ücretli iş mükellefiyeti" terimi (GPT metninde yoktu; vurucu bilgi TEK1'e sormadan çıkarılmaz).
+- Seslendirme: [serious, slow] birleşik etiket → [serious]; Zonguldak'ta → Zonguldakta, 1948'de → 1948de; 480 → dört yüz seksen.
 SONUÇ: TEMİZ
