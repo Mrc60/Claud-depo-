@@ -1,3 +1,4 @@
+- 165 VİDEO HAZIR (Hesap 3, 13.12 00:0x): Releases video-2026-12/165_zonguldak_r257.mp4, 104,7 sn, 18 sahne, TESLİM-165-OK-1d5956. TEK1 onayı bekleniyor; sonra yükleme seti + kapak.
 - ONAY 165 görsel tekrar: TEK1 12.12 23:3x "Tekrar kullan" (Akşam kuyu, Dekovil, liman 1925 farklı kırpımla 2. kez). Hesap: 3
 - ONAY 165 video: TEK1 23:09 sesi gönderdi (ElevenLabs Fatih Yıldırım, 104,7 sn; sese dokunulmadı) → transkript + bölüm JSON + video. Hesap: 3
 - 164 kapak: TEK1 21:20 başlık "KOREDE 721 ŞEHİT / NEDEN?"; kapak renk: Kore kışı buz mavisi #9CC3D8 / palto kahvesi #5E4B32; ton soğuk kış grisi-mavi. Promptlar arastirma/164_kapak_prompt.txt + 164_kapak_tiktok_prompt.txt. Hesap: 2
