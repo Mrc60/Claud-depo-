@@ -1,3 +1,4 @@
+- ONAY 164 senaryo metni: TEK1 17:51 kendi kısalttığı metni "ses vereyim mi" diye gönderdi; sabit kapanış eklendi. Menderes sözü ve ABD uyarısı çıkarıldı. Hesap: 2
 - ONAY 164 senaryo: TEK1 16:52 "Geç". Taslak yazıldı; 2 vurucu bilgi tek kaynaklı (Menderes harp sözü, Washington uyarısı), TEK1 kararı bekleniyor. Hesap: 2
 - ONAY 164 görsel seçenek 2 (film kareleri): TEK1 16:42 "2". adaylar.py video indirip kare çıkaracak şekilde değiştirildi (imageio-ffmpeg). Hesap: 2
 - [12.12 16:2x Hesap 2] #164 Kore: 4 rapor geldi (arastirma/164_raporlar). Doğrulama + görsel taraması başladı. Hesap: 2

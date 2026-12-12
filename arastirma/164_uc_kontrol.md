@@ -1,5 +1,5 @@
 # #164 — 3 KONTROL (Claude ilk taslak) — Hesap 2, 12.12.2026
-senaryo_md5: a9b1362497343b62639edafd6c56cd7f
+senaryo_md5: 2c9bb0a9003b5a69245af4651e932baf
 
 ## 1. KAYNAK
 - Her cümle 164_kaynak_tablosu.md'de kaynağından yeniden açıldı (T1211, GUL, TEK, ERK, ISL; hepsini ben okudum). kontrol.py kaynak 0 hata.
@@ -46,4 +46,8 @@ SONUÇ: TEMİZ
 ## DEĞİŞİKLİK 4 (toplam asker)
 - KAYNAK: MPVA 14.936 + UNC "almost 15,000" → "yaklaşık on beş bin"; "her yıl değiştirerek" UNC. 21.212 haber kaynaklı, kullanılmadı.
 - HUKUK/ANLAM: yok; "yaklaşık" iki resmî sayıyı kapsıyor.
+SONUÇ: TEMİZ
+
+## DEĞİŞİKLİK 5 (TEK1 17:51 kısaltması)
+- TEK1 "tek başına sağladığını söylemek..." cümlesini çıkardı. ANLAM: NATO paragrafındaki "göründüğü kadar basit değildi" dengeyi koruyor. Sabit kapanış TEK1 metninde eksikti, korundu.
 SONUÇ: TEMİZ

@@ -34,7 +34,6 @@ ISL = E. İ. İşler, Erciyes İletişim (Temmuz 2015), dergipark 66373 — ben 
 
 TEK1 önerisi 17:15, ÇIKARILAN: "dört tugayla toplam 21 bin 212 asker" — sadece Base44 raporu; Manus: Güney Kore Gaziler Bakanlığı 14.936, BM ~15.000 (kaynaklar çelişiyor, ben okumadım).
 | Türkiye de bu çağrı üzerine önemli bir karar aldı. | GUL; TEK | GUL: "Bu davete 25 Temmuz 1950 günü aldığı bir Bakanlar Kurulu kararı" |
-| Kore Savaşının Türkiyenin NATO üyeliğini tek başına sağladığını söylemek ... göz ardı etmek olur. | anlatım (TEK1 metni; Mayıs ve Ağustos başvuru satırlarına dayanır) | - |
 | Ama ... ne kazandığı ve ne kaybettiği, bu kadar basit değil. | anlatım | - |
 TEK1 metni 17:19, ÇIKARILAN: "dört tugay hâlinde toplam 21 bin 212 asker" (kaynaklar çelişiyor); "Kore yarımadası iki ayrı devlet olarak kaldı" (iki okunmuş kaynak yok); "Batı ittifakı içindeki yerini güçlendirdi" (tek kaynak, yorum).
 | Türkiye savaş boyunca tugayını her yıl değiştirerek Koreye yaklaşık on beş bin asker gönderdi. | MPVA; UNC | MPVA: "Turkey entered in the Korean War with 14,936 soldiers"; UNC: "Turkey replaced their Brigade each year ... In total, Turkey sent almost 15,000 soldiers" |

@@ -40,9 +40,9 @@
 
 ## Vurucu bilgiler
 - Askerleri Kore'ye gönderme kararı Meclis'e sorulmadan alındı; Meclis oyu askerler yola çıktıktan aylar sonra yapıldı. anahtar: Meclis
-- Menderes: "Bu bir harp hali değil." anahtar: harp
+- (ÇIKARILDI, tek okunmuş kaynak; TEK1 17:51 metni onsuz onayladı) Menderes: "Bu bir harp hali değil."
 - NATO başvurusu savaştan önce yapılmıştı; Kore kararından bir hafta sonraki başvuru da reddedildi. anahtar: NATO
-- ABD, Türklerin "asker gönderirsek NATO'ya gireriz" diye düşünmesini istemedi. anahtar: Washington
+- (ÇIKARILDI, tek okunmuş kaynak FRUS; TEK1 17:51 metni onsuz onayladı) ABD, Türklerin "asker gönderirsek NATO'ya gireriz" diye düşünmesini istemedi.
 - yedi yüzü aşkın şehit. anahtar: şehit
 - en acı gerçek: binlerce kilometre uzakta yedi yüzü aşkın asker şehit oldu; kararı Meclis vermemişti.
 
