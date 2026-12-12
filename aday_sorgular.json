@@ -2,17 +2,44 @@
  "bolum": "165",
  "min_w": 400,
  "sorgular": [
-  "Zonguldak coal mine",
-  "Zonguldak miners",
-  "Zonguldak 1940",
-  "Zonguldak 1930s",
-  "Ereğli kömür havzası",
-  "Zonguldak maden",
-  "Turkey coal miners",
-  "Turkish villagers 1940s",
-  "Kozlu Zonguldak",
-  "Turkey 1940s coal"
+  "Eregli coal Abdul Hamid II",
+  "Abdul Hamid II albums mine",
+  "Zonguldak 1926",
+  "Zonguldak 1938",
+  "Zonguldak 1950",
+  "Zonguldak İnönü",
+  "La Turquie Kemaliste Zonguldak",
+  "Turkish coal miner",
+  "Turkey mine workers 1930s",
+  "Karadeniz Ereğli 1930",
+  "Kilimli Zonguldak",
+  "Turkish peasants 1940s"
  ],
  "incele": [],
- "indir": []
+ "indir": [
+  {
+   "file": "File:Zonguldak Kömür Ocak Dekovil Hattı.jpg",
+   "ad": "165_dekovil"
+  },
+  {
+   "file": "File:İsmet İnönü Dün Savarona Yatı ile Zonguldağa Geçti.png",
+   "ad": "165_tan_1938"
+  },
+  {
+   "file": "File:Serveti funun-1926-09-30-1 Zonguldak.jpg",
+   "ad": "165_servetifunun_1926"
+  },
+  {
+   "file": "File:Refik Saydam 1939.jpg",
+   "ad": "165_refik_saydam"
+  },
+  {
+   "file": "File:No-nb bldsa 6d131.jpg",
+   "ad": "165_liman_1925"
+  },
+  {
+   "file": "File:Mine train on bridge.jpg",
+   "ad": "165_maden_treni_1880ler"
+  }
+ ]
 }

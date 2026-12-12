@@ -1,3 +1,4 @@
+- ONAY 165 görsel araması (2. tur: rapor görselleri + yeni Commons sorguları): TEK1 20:43 "Baksana raporlara birde sen görsel araması yap". Hesap: 3
 - 164 video: 164_kore_r255.mp4 (Meclis salonu + TBMM binası eklendi) teslim (TESLİM-164-OK-a9c79d). Hesap: 2
 - 164 video: 164_kore_r254.mp4 teslim edildi (TESLİM-164-OK-6a0170). Sarı alt çizgi yok (saniye panolarında kontrol). Hesap: 2
 - ONAY 165 konu + araştırma promptu + görsel yoklaması (Zonguldak zorunlu madencilik 1940-1947): TEK1 18:28 "5" (18:2x listesinde 5 = Zonguldak; ön görsel yoklaması dahil teklif edilmişti). Prompt: arastirma/165_prompt.txt. kontrol.py fikir: tekrar yok (#032 sadece plaka "Zonguldak"). Not: konu_havuzu.md "Elenenler"de (görsel azlığı); görsel yoklaması önce. Hesap: 3
