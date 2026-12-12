@@ -222,3 +222,12 @@ Benim kontrolüm: Feridun 96b-97a (42 gün, taht altında emanet defin, organ yo
 | 2 | Base44 | 8.5 | Tutanaklar + ABD resmî tarihi; efsaneleri ayıkladı; en iyi görsel listesi |
 | 3 | Manus | 8 | Oylama tutanaktan, NATO tarihleri doğru |
 | 4 | ChatGPT (GPT-6) | 6 | Genel, görsel listesi yok, kaynakları belirsiz |
+
+## #165 Zonguldak zorunlu madencilik (12.12.2026, 4 rapor, Hesap 3)
+| Sıra | Araç | Puan | Gerekçe |
+|---|---|---|---|
+| 1 | ChatGPT (GPT-6) | 8.5 | En kapsamlı; RG 4444/6393 maddeleri ve Makal sayıları doğru; "urganı" dizesini "organı" yazdı |
+| 2 | Genspark | 8 | Kanun/karar zinciri ve tarihler net; tek kaynakları işaretledi |
+| 3 | Manus | 7.5 | Ana sayılar doğru, sözlü tarih alıntıları Kara'dan; görsel listesi zayıf |
+| 4 | Base44 | 7 | En iyi görsel ipuçları (LOC, Quisling 1925); "Kessler serisi 601 ile uyuşmuyor" dedi, yanlış (toplam 601) |
+Benim kontrolüm: 3780 sayılı Kanun, RG 4444, 5119, 6393, Kara 2011, Makal 2004, Özeken 1948, Kessler 1949 okundu.
