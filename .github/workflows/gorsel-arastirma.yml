@@ -16,7 +16,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - name: Araçları kur
-        run: pip install -q requests pillow
+        run: pip install -q requests pillow imageio-ffmpeg
       - name: Adayları topla
         run: python3 adaylar.py 2>&1 | tee kayit.log || true
       - name: Adaylar dalına kaydet

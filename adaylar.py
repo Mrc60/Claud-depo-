@@ -93,6 +93,25 @@ if indir:
             em = ii.get("extmetadata", {})
             if not url:
                 print("İNDİRİLEMEDİ:", it["file"]); continue
+            if it["file"].lower().endswith((".ogv", ".webm", ".mp4", ".mpg", ".mpeg")):
+                # Video: aslını indir, her 'kare_aralik' saniyede bir kare çıkar (TEK1 12.12 16:42, #164)
+                import subprocess, imageio_ffmpeg
+                ff = imageio_ffmpeg.get_ffmpeg_exe()
+                vurl = ii.get("url"); vyol = f"/tmp/{it['ad']}"
+                for deneme in range(4):
+                    r = requests.get(vurl, headers=HEADERS, timeout=300)
+                    if r.ok and len(r.content) > 100000: open(vyol, "wb").write(r.content); break
+                    time.sleep(10 * (deneme + 1))
+                else:
+                    print("İNDİRİLEMEDİ (video):", it["file"]); continue
+                aralik = float(it.get("kare_aralik", cfg.get("kare_aralik", 4)))
+                kok = it["ad"].rsplit(".", 1)[0]
+                subprocess.run([ff, "-loglevel", "error", "-i", vyol, "-vf", f"fps=1/{aralik}", "-q:v", "2",
+                                f"{OUT}/paket/{kok}_k%02d.jpg"], check=False)
+                n = len([f for f in os.listdir(f"{OUT}/paket") if f.startswith(kok + "_k")])
+                kunye.append(f"{kok}_kNN.jpg ({n} kare, {aralik} sn arayla) | {it['file'][5:]} | "
+                             f"{strip(em.get('Artist', {}).get('value'))[:80]} | {strip(em.get('LicenseShortName', {}).get('value'))} | {ii.get('descriptionurl', '')}")
+                print("video kareleri:", kok, n); time.sleep(1); continue
             im = None
             for deneme in range(4):
                 data = requests.get(url, headers=HEADERS, timeout=60).content
