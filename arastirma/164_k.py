@@ -27,6 +27,9 @@ K={
 'wal':k('164_walker_yazici.jpg',"General Walker, Tahsin Yazıcı'ya madalya takıyor · ABD Ordusu, Commons, kamu malı","Kamu malı","Kasketli Amerikalı general, selam veren miğferli Türk komutanın göğsüne madalya takıyor",.7),
 'f110':fk(110,"Yolda bekleyen askerî kamyonlar ve önde paltolu bir asker",.6),
 }
+T="TEK1 12.12 19:17 (Meclis görselleri tekrar kullanılsın: evet)"
+K['sal']=k('164_meclis_salon1928.jpg',"TBMM Genel Kurul salonu, 1928 · Wikimedia Commons, kamu malı","Kamu malı","Meclis Genel Kurul salonu, sıralarda oturan milletvekilleri, önde kürsü",.4,on={"tekrar":T})
+K['bin']=k('164_meclis_bina.jpg',"TBMM binası, Ankara, 1940'ların sonu · DGPI arşivi, Wikimedia Commons, kısıtlamasız","Kısıtlamasız (DGPI)","Kemerli girişli taş Meclis binası ve önünde zincirli avlu",.5,on={"tekrar":T})
 from PIL import Image
 def kirp(f):
     p,_,_,_,_,(x0,x1,y0,y1),cx,_,_,_,yk=K[f]

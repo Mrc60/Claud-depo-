@@ -2,6 +2,7 @@
  "series": "Sıradan Değil",
  "voice": "ana",
  "takip_cagrisi": false,
+ "surum": 3,
  "episode": 164,
  "slug": "kore",
  "title": "Türkiye Kore'ye neden asker gönderdi?",
@@ -372,7 +373,7 @@
    "caption": "Ancak karar, Meclis'e ve muhalefete danışılmadan açıklandı. CHP ise",
    "key": [],
    "scene": "photo",
-   "gorunen": "Miğferli bir askerin yakın portresi",
+   "gorunen": "Meclis Genel Kurul salonu, sıralarda oturan milletvekilleri, önde kürsü",
    "bolumler": [
     {
      "start": 33.5,
@@ -386,18 +387,21 @@
     }
    ],
    "image": {
-    "local": "assets/belgeler/164_film_k78.jpg",
+    "local": "assets/belgeler/164_meclis_salon1928.jpg",
     "fit": "doldur",
     "hiz": 1.0,
     "kirp": [
-     0.263,
+     0.23,
      0,
-     0.637,
+     0.57,
      1
     ],
-    "baslik": "Kore cephesi, Aralık 1950 (film karesi) · ABD Ulusal Arşivi (NARA), Commons, kamu malı",
+    "baslik": "TBMM Genel Kurul salonu, 1928 · Wikimedia Commons, kamu malı",
     "kaynak": "Commons",
-    "lisans": "Kamu malı"
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 12.12 19:17 (Meclis görselleri tekrar kullanılsın: evet)"
+    }
    }
   },
   {
@@ -552,7 +556,7 @@
    "caption": "Muhalefet, kararın alınış biçimine karşı hükümete gensoru, yani hükümeti",
    "key": [],
    "scene": "photo",
-   "gorunen": "Bıyıklı bir asker çömelmiş, tıraş oluyor",
+   "gorunen": "Kemerli girişli taş Meclis binası ve önünde zincirli avlu",
    "bolumler": [
     {
      "start": 61.6,
@@ -566,18 +570,21 @@
     }
    ],
    "image": {
-    "local": "assets/belgeler/164_film_k71.jpg",
+    "local": "assets/belgeler/164_meclis_bina.jpg",
     "fit": "doldur",
     "hiz": 1.0,
     "kirp": [
-     0.263,
+     0.29,
      0,
-     0.637,
+     0.71,
      1
     ],
-    "baslik": "Kore cephesi, Aralık 1950 (film karesi) · ABD Ulusal Arşivi (NARA), Commons, kamu malı",
+    "baslik": "TBMM binası, Ankara, 1940'ların sonu · DGPI arşivi, Wikimedia Commons, kısıtlamasız",
     "kaynak": "Commons",
-    "lisans": "Kamu malı"
+    "lisans": "Kısıtlamasız (DGPI)",
+    "onay": {
+     "tekrar": "TEK1 12.12 19:17 (Meclis görselleri tekrar kullanılsın: evet)"
+    }
    }
   },
   {
@@ -907,6 +914,5 @@
     "lisans": "Kamu malı"
    }
   }
- ],
- "surum": 2
+ ]
 }
