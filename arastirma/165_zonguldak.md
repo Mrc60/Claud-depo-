@@ -11,12 +11,12 @@
 - Doğrulama: 16 iddia, 14 okundu (2 kaynak), 2 çıkarıldı (tek kaynak / bulunamadı). Okunan kaynak 8. Sayfa numaraları PDF sayfasıdır (dergi sayfası değil).
 
 ## Vurucu bilgiler
-- Kanun ve karar "ücretli" dedi, ama çağrılan gitmek zorundaydı; gitmeyene 50-500 lira ağır para cezası, tekrarında hapis, ceza ertelenemez | kaynak: K3780 md.9, 54, 60 + RG4444 (K/2) md.12 | anahtar: ücretli
+- Kanun ve karar "ücretli" dedi, ama çağrılan gitmek zorundaydı; gitmeyene 50-500 lira ağır para cezası, tekrarında hapis, ceza ertelenemez | kaynak: K3780 md.9, 54, 60 + RG4444 (K/2) md.12 | anahtar: ücretli iş mükellefiyeti
 - Mükellefin gündeliği serbest işçinin yaklaşık %35-40'ı (1945 Garp Linyitleri: mükellef 88-106 kuruş); mükellef Arif Yürükoğlu 70-80 kuruş aldığını, yetmediğini anlatıyor | kaynak: MAK pdf s.23 + KAR pdf s.14 | anahtar: kuruş
-- Savaş 1945'te bitti, mükellefiyet 1 Eylül 1947'ye kadar sürdü | kaynak: RG6393 (K/654) md.2 + MAK pdf s.13 | anahtar: 1947
-- 1941-1947 arasında havzada 601 kişi iş kazasında hayatını kaybetti, 24.805 kişi yaralandı (bütün havza, sadece mükellefler değil) | kaynak: MAK pdf s.28 Tablo + KES pdf s.7 (1941-46 yıllık seri aynı) | anahtar: 601
-- en acı gerçek: Asım Aydoğan: "8 saat çalıştıklarını ama 14 saat ocakta kaldıklarını, iş bitmeyince yeni vardiya gelse de ocaktan çıkamadıklarını"; Şaban Kalmaz: annesi babası ölse bile izin yoktu | kaynak: KAR pdf s.8 ve s.19 (tek kaynak: 2009 sözlü tarih görüşmesi; ancak tanık sözü olarak, kaynağıyla ve TEK1 onayıyla) | anahtar: 14 saat
-- 16 yaşından küçük görünen gençler ocakta: Kessler 1948'de yer altında "16 yaşından daha aşağı oldukları intibaını veren gençler" gördü, yaş kontrolünün sıkı olmadığını yazdı | kaynak: KES pdf s.15 + MAK pdf s.30 | anahtar: 16 yaş
+- Savaş bittikten sonra da mükellefiyet sürdü; geçiş dönemi 1 Eylül 1947'ye kadar | kaynak: RG6393 (K/654) md.2 + MAK pdf s.13 ve s.34 ("savaştan sonra da uzun süre yürürlükte") | anahtar: 1947
+- 1941-1946 arasında havzadaki iş kazalarında 480 işçi hayatını kaybetti (yıllık 75, 108, 72, 83, 81, 61; 1947 ile toplam 601 sadece MAK'ta, tek kaynak olduğu için 1941-46 kullanıldı) | kaynak: MAK pdf s.28 + KES pdf s.7 | anahtar: dört yüz seksen
+- (aday, tek kaynak) Asım Aydoğan: "8 saat çalıştıklarını ama 14 saat ocakta kaldıklarını"; Şaban Kalmaz: annesi babası ölse bile izin yoktu | kaynak: KAR pdf s.8, s.19 (tek kaynak) | senaryoya girmedi, TEK1 onayı bekleniyor (21:4x soruldu) | anahtar: 14 saat
+- en acı gerçek: Kessler 1948'de yer altında "16 yaşından daha aşağı oldukları intibaını veren gençler" gördü, yaş bildirimleri sıkı kontrol edilmiyordu | kaynak: KES pdf s.15 + MAK pdf s.30 | anahtar: on altı yaşından küçük
 
 ## Kısaltmalar
 - K3780 = 3780 sayılı Millî Korunma Kanunu, TBMM Kanunlar Mecmuası taraması — ben okudum
