@@ -1,0 +1,911 @@
+{
+ "series": "Sıradan Değil",
+ "voice": "ana",
+ "takip_cagrisi": false,
+ "episode": 164,
+ "slug": "kore",
+ "title": "Türkiye Kore'ye neden asker gönderdi?",
+ "youtube_title": "",
+ "youtube_description": "",
+ "sources": [
+  "TBMM Tutanak Dergisi, 11.12.1950",
+  "Gül 2014, Belgi",
+  "Tekinsoy 2024, Edebiyat ve Beşerî Bilimler Dergisi",
+  "Erkmen 2020, KSÜSBD",
+  "İşler 2015, Erciyes İletişim",
+  "Güney Kore Gaziler Bakanlığı",
+  "BM Komutanlığı"
+ ],
+ "acilis": "KORE'YE ASKER\nNATO İÇİN Mİ?",
+ "dis_ses": {
+  "file": "assets/ses/164_kore.mp3",
+  "kesimler": [
+   [
+    [
+     0.0,
+     5.5
+    ]
+   ],
+   [
+    [
+     5.5,
+     10.7
+    ]
+   ],
+   [
+    [
+     10.7,
+     16.1
+    ]
+   ],
+   [
+    [
+     16.1,
+     22.4
+    ]
+   ],
+   [
+    [
+     22.4,
+     27.9
+    ]
+   ],
+   [
+    [
+     27.9,
+     33.5
+    ]
+   ],
+   [
+    [
+     33.5,
+     38.5
+    ]
+   ],
+   [
+    [
+     38.5,
+     44.9
+    ]
+   ],
+   [
+    [
+     44.9,
+     49.6
+    ]
+   ],
+   [
+    [
+     49.6,
+     55.7
+    ]
+   ],
+   [
+    [
+     55.7,
+     61.6
+    ]
+   ],
+   [
+    [
+     61.6,
+     66.9
+    ]
+   ],
+   [
+    [
+     66.9,
+     72.3
+    ]
+   ],
+   [
+    [
+     72.3,
+     77.7
+    ]
+   ],
+   [
+    [
+     77.7,
+     83.3
+    ]
+   ],
+   [
+    [
+     83.3,
+     88.0
+    ]
+   ],
+   [
+    [
+     88.0,
+     93.1
+    ]
+   ],
+   [
+    [
+     93.1,
+     100.9
+    ]
+   ],
+   [
+    [
+     100.9,
+     107.0
+    ]
+   ],
+   [
+    [
+     107.0,
+     112.2
+    ]
+   ],
+   [
+    [
+     112.2,
+     119.8
+    ]
+   ]
+  ]
+ },
+ "segments": [
+  {
+   "say": "Türkiye, Koreye, NATOya girebilmek için asker gönderdi, diye anlatılır.",
+   "caption": "Türkiye, Kore'ye, NATO'ya girebilmek için asker gönderdi, diye anlatılır.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Sıra hâlinde miğferli askerler, sağda dalgalanan ay yıldızlı bayrak",
+   "bolumler": [
+    {
+     "start": 0.0,
+     "end": 2.52,
+     "n": 4
+    },
+    {
+     "start": 2.52,
+     "end": 5.5,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/164_tugay_bayrak.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.598,
+     0,
+     0.962,
+     1
+    ],
+    "baslik": "Kore'de Türk Tugayı ve Türk bayrağı · Commons, kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Ama binlerce kilometre uzaktaki bu savaşta, Türkiyenin ne kazandığı ve ne",
+   "caption": "Ama binlerce kilometre uzaktaki bu savaşta, Türkiye'nin ne kazandığı ve ne",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Miğferli, gülümseyen Türk askerleri yan yana",
+   "bolumler": [
+    {
+     "start": 5.5,
+     "end": 7.48,
+     "n": 4
+    },
+    {
+     "start": 7.48,
+     "end": 9.42,
+     "n": 4
+    },
+    {
+     "start": 9.42,
+     "end": 10.7,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/164_tugay_25tumen.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.342,
+     0,
+     0.658,
+     1
+    ],
+    "baslik": "ABD 25. Tümene bağlı Türk Tugayı askerleri · Commons, kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "kaybettiği bu kadar basit değil. 1950 yazında Kuzey Kore,",
+   "caption": "kaybettiği bu kadar basit değil. 1950 yazında Kuzey Kore,",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kamyon kasasında başlıklı, kalın paltolu askerler",
+   "bolumler": [
+    {
+     "start": 10.7,
+     "end": 12.4,
+     "n": 4
+    },
+    {
+     "start": 12.4,
+     "end": 16.1,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/164_film_k96.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.412,
+     0,
+     0.787,
+     1
+    ],
+    "baslik": "Kore cephesi, Aralık 1950 (film karesi) · ABD Ulusal Arşivi (NARA), Commons, kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Güney Koreye savaş açtı. Birleşmiş Milletler Güvenlik Konseyi de üye ülkeleri yardıma çağırdı.",
+   "caption": "Güney Kore'ye savaş açtı. Birleşmiş Milletler Güvenlik Konseyi de üye ülkeleri yardıma çağırdı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Dumanlar yükselen arazide yolda ilerleyen askerî araçlar",
+   "bolumler": [
+    {
+     "start": 16.1,
+     "end": 17.94,
+     "n": 4
+    },
+    {
+     "start": 17.94,
+     "end": 19.86,
+     "n": 4
+    },
+    {
+     "start": 19.86,
+     "end": 22.4,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/164_film_k102.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.263,
+     0,
+     0.637,
+     1
+    ],
+    "baslik": "Kore cephesi, Aralık 1950 (film karesi) · ABD Ulusal Arşivi (NARA), Commons, kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Türkiye de bu çağrı üzerine önemli bir karar aldı. 25 Temmuz 1950de",
+   "caption": "Türkiye de bu çağrı üzerine önemli bir karar aldı. 25 Temmuz 1950'de",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Sıra hâlinde duran miğferli askerler",
+   "bolumler": [
+    {
+     "start": 22.4,
+     "end": 23.54,
+     "n": 4
+    },
+    {
+     "start": 23.54,
+     "end": 25.06,
+     "n": 4
+    },
+    {
+     "start": 25.06,
+     "end": 27.9,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/164_film_k77.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.312,
+     0,
+     0.688,
+     1
+    ],
+    "baslik": "Kore cephesi, Aralık 1950 (film karesi) · ABD Ulusal Arşivi (NARA), Commons, kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Menderes hükümeti, 4.500 kişilik bir tugayı Koreye gönderme kararı verdi.",
+   "caption": "Menderes hükümeti, 4.500 kişilik bir tugayı Kore'ye gönderme kararı verdi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Yakın planda miğferli asker grubu",
+   "bolumler": [
+    {
+     "start": 27.9,
+     "end": 30.64,
+     "n": 4
+    },
+    {
+     "start": 30.64,
+     "end": 32.28,
+     "n": 4
+    },
+    {
+     "start": 32.28,
+     "end": 33.5,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/164_film_k83.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.312,
+     0,
+     0.688,
+     1
+    ],
+    "baslik": "Kore cephesi, Aralık 1950 (film karesi) · ABD Ulusal Arşivi (NARA), Commons, kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Ancak karar, Meclise ve muhalefete danışılmadan açıklandı. CHP ise",
+   "caption": "Ancak karar, Meclis'e ve muhalefete danışılmadan açıklandı. CHP ise",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Miğferli bir askerin yakın portresi",
+   "bolumler": [
+    {
+     "start": 33.5,
+     "end": 35.18,
+     "n": 4
+    },
+    {
+     "start": 35.18,
+     "end": 38.5,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/164_film_k78.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.263,
+     0,
+     0.637,
+     1
+    ],
+    "baslik": "Kore cephesi, Aralık 1950 (film karesi) · ABD Ulusal Arşivi (NARA), Commons, kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "kararın Anayasaya aykırı olduğunu savundu. NATO meselesi de göründüğü kadar basit değildi.",
+   "caption": "kararın Anayasa'ya aykırı olduğunu savundu. NATO meselesi de göründüğü kadar basit değildi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Paltolu, kalpaklı askerler bir arada duruyor",
+   "bolumler": [
+    {
+     "start": 38.5,
+     "end": 40.56,
+     "n": 4
+    },
+    {
+     "start": 40.56,
+     "end": 42.76,
+     "n": 4
+    },
+    {
+     "start": 42.76,
+     "end": 44.9,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/164_film_k62.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.312,
+     0,
+     0.688,
+     1
+    ],
+    "baslik": "Kore cephesi, Aralık 1950 (film karesi) · ABD Ulusal Arşivi (NARA), Commons, kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Türkiye, NATOya ilk resmî başvurusunu Kore Savaşı başlamadan Mayıs",
+   "caption": "Türkiye, NATO'ya ilk resmî başvurusunu Kore Savaşı başlamadan Mayıs",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "İki asker yan yana oturmuş konuşuyor",
+   "bolumler": [
+    {
+     "start": 44.9,
+     "end": 46.68,
+     "n": 4
+    },
+    {
+     "start": 46.68,
+     "end": 49.6,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/164_film_k73.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.473,
+     0,
+     0.848,
+     1
+    ],
+    "baslik": "Kore cephesi, Aralık 1950 (film karesi) · ABD Ulusal Arşivi (NARA), Commons, kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "1950de yapmıştı. Koreye asker gönderme kararından bir hafta sonra yaptığı başvuru ise",
+   "caption": "1950'de yapmıştı. Kore'ye asker gönderme kararından bir hafta sonra yaptığı başvuru ise",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Miğferli askerler yerde oturmuş dinleniyor",
+   "bolumler": [
+    {
+     "start": 49.6,
+     "end": 52.38,
+     "n": 4
+    },
+    {
+     "start": 52.38,
+     "end": 54.2,
+     "n": 4
+    },
+    {
+     "start": 54.2,
+     "end": 55.7,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/164_film_k68.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.312,
+     0,
+     0.688,
+     1
+    ],
+    "baslik": "Kore cephesi, Aralık 1950 (film karesi) · ABD Ulusal Arşivi (NARA), Commons, kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "reddedildi. Bu sırada Türk askerleri İskenderundan Koreye doğru yola çıkmıştı.",
+   "caption": "reddedildi. Bu sırada Türk askerleri İskenderun'dan Kore'ye doğru yola çıkmıştı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Köy yolunda sıralanmış askerî kamyonlar",
+   "bolumler": [
+    {
+     "start": 55.7,
+     "end": 57.92,
+     "n": 4
+    },
+    {
+     "start": 57.92,
+     "end": 60.36,
+     "n": 4
+    },
+    {
+     "start": 60.36,
+     "end": 61.6,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/164_film_k89.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.213,
+     0,
+     0.588,
+     1
+    ],
+    "baslik": "Kore cephesi, Aralık 1950 (film karesi) · ABD Ulusal Arşivi (NARA), Commons, kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Muhalefet, kararın alınış biçimine karşı hükümete gensoru, yani hükümeti",
+   "caption": "Muhalefet, kararın alınış biçimine karşı hükümete gensoru, yani hükümeti",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Bıyıklı bir asker çömelmiş, tıraş oluyor",
+   "bolumler": [
+    {
+     "start": 61.6,
+     "end": 63.66,
+     "n": 4
+    },
+    {
+     "start": 63.66,
+     "end": 66.9,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/164_film_k71.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.263,
+     0,
+     0.637,
+     1
+    ],
+    "baslik": "Kore cephesi, Aralık 1950 (film karesi) · ABD Ulusal Arşivi (NARA), Commons, kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "hesaba çekme önergesi verdi. Ancak Meclis bu önergeyi görüşmeden önce Türk Tugayı",
+   "caption": "hesaba çekme önergesi verdi. Ancak Meclis bu önergeyi görüşmeden önce Türk Tugayı",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Miğferli, tüfekli Türk askeri nöbette, arkada harap bina",
+   "bolumler": [
+    {
+     "start": 66.9,
+     "end": 68.92,
+     "n": 4
+    },
+    {
+     "start": 68.92,
+     "end": 70.64,
+     "n": 4
+    },
+    {
+     "start": 70.64,
+     "end": 72.3,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/164_nobet_pyongyang.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.161,
+     0,
+     0.739,
+     0.96
+    ],
+    "baslik": "Pyongyang'da nöbet tutan Türk piyadesi · Phillip Hobson, Avustralya Savaş Anıtı (AWM), Commons, kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "savaşın içine girmişti. Kasım 1950de Kunuri Muharebeleri yaşandı.",
+   "caption": "savaşın içine girmişti. Kasım 1950'de Kunuri Muharebeleri yaşandı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Taşlık arazide tüfekleriyle ilerleyen Türk askerleri",
+   "bolumler": [
+    {
+     "start": 72.3,
+     "end": 74.38,
+     "n": 4
+    },
+    {
+     "start": 74.38,
+     "end": 77.7,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/164_turk_asker_rok1.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.305,
+     0,
+     0.695,
+     1
+    ],
+    "baslik": "Kore'de Türk askerleri · Kore Cumhuriyeti Silahlı Kuvvetleri, Commons, CC BY-SA 2.0",
+    "kaynak": "Commons",
+    "lisans": "CC BY-SA 2.0"
+   }
+  },
+  {
+   "say": "Türk askerleri burada ağır kayıplar verdi. Türkiye savaş boyunca tugayını her yıl",
+   "caption": "Türk askerleri burada ağır kayıplar verdi. Türkiye savaş boyunca tugayını her yıl",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Havan topunun yanında bir yeri işaret eden Türk askerleri",
+   "bolumler": [
+    {
+     "start": 77.7,
+     "end": 79.48,
+     "n": 4
+    },
+    {
+     "start": 79.48,
+     "end": 81.8,
+     "n": 4
+    },
+    {
+     "start": 81.8,
+     "end": 83.3,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/164_turk_asker_rok2.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.081,
+     0,
+     0.479,
+     1
+    ],
+    "baslik": "Kore'de Türk askerleri · Kore Cumhuriyeti Silahlı Kuvvetleri, Commons, CC BY-SA 2.0",
+    "kaynak": "Commons",
+    "lisans": "CC BY-SA 2.0"
+   }
+  },
+  {
+   "say": "değiştirerek Koreye yaklaşık 15 bin asker gönderdi. Savaş",
+   "caption": "değiştirerek Kore'ye yaklaşık 15 bin asker gönderdi. Savaş",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Uzun bir sıra hâlinde dizilmiş paltolu askerler",
+   "bolumler": [
+    {
+     "start": 83.3,
+     "end": 85.94,
+     "n": 4
+    },
+    {
+     "start": 85.94,
+     "end": 88.0,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/164_film_k80.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.312,
+     0,
+     0.688,
+     1
+    ],
+    "baslik": "Kore cephesi, Aralık 1950 (film karesi) · ABD Ulusal Arşivi (NARA), Commons, kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "1953 yılında ateşkesle sona erdi. Bu sürede 721",
+   "caption": "1953 yılında ateşkesle sona erdi. Bu sürede 721",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Açık arazide yere oturmuş kalabalık asker grubu",
+   "bolumler": [
+    {
+     "start": 88.0,
+     "end": 90.84,
+     "n": 4
+    },
+    {
+     "start": 90.84,
+     "end": 93.1,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/164_film_k66.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.312,
+     0,
+     0.688,
+     1
+    ],
+    "baslik": "Kore cephesi, Aralık 1950 (film karesi) · ABD Ulusal Arşivi (NARA), Commons, kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "askerimiz şehit oldu, 2.147 askerimiz yaralandı, 175 askerimiz ise kayboldu.",
+   "caption": "askerimiz şehit oldu, 2.147 askerimiz yaralandı, 175 askerimiz ise kayboldu.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Sıra sıra ay yıldızlı beyaz mezar taşları",
+   "bolumler": [
+    {
+     "start": 93.1,
+     "end": 95.18,
+     "n": 4
+    },
+    {
+     "start": 95.18,
+     "end": 98.3,
+     "n": 4
+    },
+    {
+     "start": 98.3,
+     "end": 100.9,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/164_busan_turk_mezarligi.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.224,
+     0,
+     0.776,
+     0.96
+    ],
+    "baslik": "Pusan BM Askerî Mezarlığı'nın Türk bölümü · Douglas Lee, Avustralya Savaş Anıtı (AWM), Commons, kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Türkiye ise 18 Şubat 1952de savaş daha bitmeden NATOya kabul edildi.",
+   "caption": "Türkiye ise 18 Şubat 1952'de savaş daha bitmeden NATO'ya kabul edildi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Miğferli Türk ve Amerikalı subaylar el sıkışıyor",
+   "bolumler": [
+    {
+     "start": 100.9,
+     "end": 102.58,
+     "n": 4
+    },
+    {
+     "start": 102.58,
+     "end": 105.4,
+     "n": 4
+    },
+    {
+     "start": 105.4,
+     "end": 107.0,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/164_milburn_yazici.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.265,
+     0,
+     0.975,
+     1
+    ],
+    "baslik": "Tuğgeneral Tahsin Yazıcı ve ABD'li General Milburn · ABD Ordusu, Commons, kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Sizce Türkiyenin elde ettiği kazanımlar, Korede ödenen bu ağır bedele değdi",
+   "caption": "Sizce Türkiye'nin elde ettiği kazanımlar, Kore'de ödenen bu ağır bedele değdi",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kasketli Amerikalı general, selam veren miğferli Türk komutanın göğsüne madalya takıyor",
+   "bolumler": [
+    {
+     "start": 107.0,
+     "end": 109.08,
+     "n": 4
+    },
+    {
+     "start": 109.08,
+     "end": 111.16,
+     "n": 4
+    },
+    {
+     "start": 111.16,
+     "end": 112.2,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/164_walker_yazici.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.468,
+     0,
+     0.932,
+     1
+    ],
+    "baslik": "General Walker, Tahsin Yazıcı'ya madalya takıyor · ABD Ordusu, Commons, kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "mi, yoksa bu bedel çok mu ağırdı? Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında.",
+   "caption": "mi, yoksa bu bedel çok mu ağırdı? Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Yolda bekleyen askerî kamyonlar ve önde paltolu bir asker",
+   "bolumler": [
+    {
+     "start": 112.2,
+     "end": 113.92,
+     "n": 4
+    },
+    {
+     "start": 113.92,
+     "end": 116.28,
+     "n": 4
+    },
+    {
+     "start": 116.28,
+     "end": 119.8,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/164_film_k110.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.412,
+     0,
+     0.787,
+     1
+    ],
+    "baslik": "Kore cephesi, Aralık 1950 (film karesi) · ABD Ulusal Arşivi (NARA), Commons, kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  }
+ ]
+}
