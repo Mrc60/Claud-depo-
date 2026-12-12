@@ -316,8 +316,7 @@ def draw_caption(frame, t):
         a = 1.0 if t >= w["t0"] - 0.02 else 0.35
         ld.text((x, y), w["w"], font=f, fill=with_alpha(col, a * pop), anchor="lm",
                 stroke_width=7, stroke_fill=(5, 10, 18, int(230 * pop)))
-        if active:
-            ld.rounded_rectangle([x, y + 58, x + wd, y + 66], radius=4, fill=with_alpha(AMBER, pop))
+        # Altyazı altındaki sarı çizgi KALDIRILDI (TEK1 12.12.2026 17:56: 'her yazının altında sarı çizgi oluyor onu kaldırın hepiniz')
         x += wd + gap
     frame.alpha_composite(layer)
 

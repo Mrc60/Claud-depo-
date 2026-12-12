@@ -46,6 +46,7 @@ Yeni kural gelince: ayrıntı dosyasına + bu karta (tek satır) + MESAJLAR.md "
 
 ## 5. Görsel ve video (CLAUDE.md 6, 9, 12)
 - FİLM KARESİ (12.12): fotoğraf yetmezse kamu malı/CC eski filmden kare; aday_sorgular.json indir + kare_aralik → paket/<ad>_kNN.jpg; gözle seç, kontrol.py gorsel, "film karesi" yaz.
+- ALTYAZI ÇİZGİSİZ (12.12): okunan kelimenin altında sarı çizgi yok (render.py'dan kaldırıldı, geri ekleme).
 - Atatürk'lü fotoğraf ilgisiz cümlede kullanılacaksa Atatürk kırpılıp ayrı dosya: <ad>_ataturksuz.jpg; aday sunarken Atatürk var mı bakılır (TEK1 10.12.2026 18:30).
 - Eski siyah-beyaz gerçek fotoğraf; renkli için TEK1'e sor; yapay zekâ çizimi yok; temsili/ilgisiz görsel yok; söz kiminse görsel onun.
 - İSTİSNA: günümüz fotoğrafı (bugünkü meclis, cezaevi, istasyon, heykel vb.) siyah-beyaza ÇEVRİLMEZ, renkli kalır, altyazıda "(günümüz)".

@@ -221,3 +221,4 @@
 
 - [12.12.2026 Hesap 2] FİLM KARESİ: görsel aracı video indirip kare çıkarıyor (adaylar.py + imageio-ffmpeg). Fotoğraf yetmeyen konuda Commons/archive.org/Europeana kamu malı filmlerine bak. TEK1: "Bu işimize yarar, mutlaka yaz".
 - [12.12.2026 Hesap 2] ŞEHİTLİ VİDEO: kapanışta beğeni/takip istenmez (TEK1: "şehitlerimiz var beğeni istemeyelim"). kontrol.py metin denetliyor.
+- [12.12.2026 Hesap 2] ALTYAZI ÇİZGİSİZ: altyazıdaki sarı alt çizgi render.py'dan kaldırıldı (TEK1: "kaldırın hepiniz").
