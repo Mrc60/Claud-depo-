@@ -3,7 +3,9 @@
 ## Özet (en üstte)
 - Raporlar: 4 (Genspark, Base44, ChatGPT, Manus) → arastirma/164_raporlar/.
 - Ana sonuç: Karar 25 Temmuz 1950'de Bakanlar Kurulu'nda alındı, Meclis'e ve muhalefete danışılmadı. Meclis oyu (311 kabul) askerler yola çıktıktan aylar sonra, 11 Aralık 1950'de ve hükümetin açıklamasını "tasvip" için yapıldı. NATO: ilk resmî başvuru 11 Mayıs 1950'de, yani savaştan ÖNCE; kararın bir hafta sonrasındaki 1 Ağustos başvurusu Eylül'de reddedildi; üyelik 18 Şubat 1952. ABD Dışişleri, Büyükelçiye Türklerin "Kore yardımı NATO'ya girişi getirir" sonucunu çıkarmamaları konusunda uyarı yapmasını önermişti (FRUS).
-- Görsel: TARAMA SÜRÜYOR (gorsel-arastirma 164); sonuç gelince bu satır güncellenecek.
+- Görsel (12.12 16:3x, 2 tur gorsel-arastirma + panolar gözle + kontrol.py gorsel 0 hata, tekrar yok): kullanılabilir siyah-beyaz 10: Pyongyang'da nöbet (AWM, PD), Türk bayraklı tugay (PD), Kore'de Türk askerleri x2 (ROK arşivi, CC BY-SA 2.0, yüksek çözünürlük), Walker-Yazıcı madalya 15.12.1950 (PD), Milburn-Yazıcı 1951 (PD), Kore'de Türk minaresi 1953 (AWM, PD), tugay askerleri (PD, düşük çözünürlük), Busan Türk mezarlığı 1951 (AWM, PD), Kunuri haritası (CMH, PD).
+  - Elenen: MacArthur-Yazıcı (288 px), Menderes portreleri (1938-43 ve 1960, dönem uyumsuz), 2025 grafik/modern fotoğraflar, Film Mirasım (ticari izin belirsiz), Hawaii arşivi (izin gerekli), AWM C360966 (site bu oturumdan kapalı), 1950 PD filmi (iş akışı .ogv indirmiyor, Wikimedia doğrudan indirmede hata).
+  - Gereken ~16 (80 sn); eksik: Meclis 1950, Menderes 1950, NATO sahnesi.
 - Doğrulanan iddia: tabloda 10 okundu, 6 çıkarıldı.
 
 ## Kaynaklar (kısaltma = kaynak; hepsini ben açtım)
