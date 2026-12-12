@@ -1,5 +1,5 @@
 # #164 — 3 KONTROL (Claude ilk taslak) — Hesap 2, 12.12.2026
-senaryo_md5: bd2e08ac43fc7d51ed9675013238dbd3
+senaryo_md5: 2a1362bde649da0a8a6b95aadc8db1ba
 
 ## 1. KAYNAK
 - Her cümle 164_kaynak_tablosu.md'de kaynağından yeniden açıldı (T1211, GUL, TEK, ERK, ISL; hepsini ben okudum). kontrol.py kaynak 0 hata.
@@ -23,4 +23,10 @@ SONUÇ: TEMİZ
 - KAYNAK: Kunuri 26-30 Kasım 1950 ve ağır kayıp (ERK + TEK), ateşkes 1953 (TEK + ERK). "Meclis görüşmeden önce": gensoru 11.12.1950 (T1211), Kunuri Kasım sonu — tarih karşılaştırması.
 - HUKUK: "bedelini askerler ödedi" kimseye suç isnadı değil; şehit sayısına dayanan genel yargı.
 - ANLAM: "ağır kayıplar" ERK'in ifadesi; "kurtardı" efsanesi yok. Kapanış sorusu değişmedi.
+SONUÇ: TEMİZ
+
+## DEĞİŞİKLİK 2 (TEK1 17:15 önerisi)
+- KAYNAK: 721 şehit, 2.147 yaralı (672+1.475), 175 kayıp: TEK + ERK (ikisi de Erhan'a dayanıyor; resmî rakamla uyumlu). "21.212 asker / dört tugay" ÇIKARILDI: tek rapor, diğer kaynaklar 14.936 / ~15.000 diyor, çelişkili.
+- HUKUK: yok.
+- ANLAM: "iki yıl sonra NATO'ya üye oldu" sıralama; "Kore sayesinde" denmiyor, açılıştaki "işin bu kadar basit değil" ile çelişmiyor. Kapanış sorusu iki seçenekli, cevabı videoda yok. TEK1'in "Peki ... nasıl değerlendirilmeli?" kalıbı kural gereği "Sizce ... mi, yoksa ... mi?" yapıldı.
 SONUÇ: TEMİZ
