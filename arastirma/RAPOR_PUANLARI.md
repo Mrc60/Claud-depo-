@@ -214,3 +214,11 @@ Sonuç: 4 raporun hiçbiri lisansı tam doğrulanmış dönem görseli bulamadı
 | 3 | Manus | 8 | Feridun neşrinden 49 günü buldu (düzyazıda doğru); Evliya'yı okuyamadığını açıkça yazdı |
 | 4 | Base44 | 7 | Bâkî 48 gün, iki TDV maddesi çelişkisi iyi; Feridun'u ikinci elden verdi |
 Benim kontrolüm: Feridun 96b-97a (42 gün, taht altında emanet defin, organ yok) ve Belgrad bölümü (49 gün), Selânikî (48 gün), Peker (Âlî "sair füzûlat"), Fodor–Pap 2018 (organ/kalıntı yok, 1664 altın kap aranıp bulunamadı) okundu.
+
+## #164 Kore (12.12.2026, 4 rapor)
+| Sıra | Araç | Puan | Gerekçe |
+|---|---|---|---|
+| 1 | Genspark | 9 | TBMM tutanakları, FRUS, Savcı tezi; tarih farklarını ayırdı |
+| 2 | Base44 | 8.5 | Tutanaklar + ABD resmî tarihi; efsaneleri ayıkladı; en iyi görsel listesi |
+| 3 | Manus | 8 | Oylama tutanaktan, NATO tarihleri doğru |
+| 4 | ChatGPT (GPT-6) | 6 | Genel, görsel listesi yok, kaynakları belirsiz |

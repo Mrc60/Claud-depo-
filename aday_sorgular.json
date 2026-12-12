@@ -1,75 +1,22 @@
 {
- "bolum": "164",
+ "bolum": "164b",
  "min_w": 400,
  "sorgular": [
-  "Turkish Brigade Korean War",
-  "Turkish soldiers Korea 1951",
-  "Turkish troops Korea 1950",
-  "터키군",
-  "Tahsin Yazıcı",
-  "Turkish soldiers arrive Pusan",
-  "Adnan Menderes 1950",
-  "Celal Bayar 1950",
-  "TBMM 1950",
-  "Iskenderun 1950"
+  "Turkish soldiers Pyongyang 1950",
+  "Australian War Memorial Turkish Korea",
+  "Turkish Brigade Korea 1951 photograph",
+  "Turkish troops Korean War NARA",
+  "Turkish soldier Korea winter 1950",
+  "Grand National Assembly Turkey 1950",
+  "Turkey NATO 1952"
  ],
  "incele": [
-  "File:A Turkish infantryman stands guard in Pyongyang.jpg",
-  "File:Turkish section of the UN Military Cemetery at Pusan.jpg",
-  "File:WaltonWalker&TahsinYazici.jpg",
-  "File:Milburn Yazici.jpg",
-  "File:TAF soldiers in Korea.jpg",
-  "File:터키군 (7445441916).jpg",
-  "File:터키군 (7445442282).jpg",
-  "File:A prefabricated Turkish minaret in Korea.jpg",
-  "File:Turkish Brigade of the US 25th Infantry Division.jpg",
-  "File:2ndIDKunuri.jpg",
-  "File:Macarthur&TahsinYazici.jpg"
+  "File:Korean War Turkish Brigade and US 1 Cav Div Dec 1-2 1950.ogv"
  ],
  "indir": [
   {
-   "ad": "01_nobet_pyongyang.jpg",
-   "file": "File:A Turkish infantryman stands guard in Pyongyang.jpg"
-  },
-  {
-   "ad": "02_busan_turk_bolumu.jpg",
-   "file": "File:Turkish section of the UN Military Cemetery at Pusan.jpg"
-  },
-  {
-   "ad": "03_walker_yazici.jpg",
-   "file": "File:WaltonWalker&TahsinYazici.jpg"
-  },
-  {
-   "ad": "04_milburn_yazici.jpg",
-   "file": "File:Milburn Yazici.jpg"
-  },
-  {
-   "ad": "05_taf_kore.jpg",
-   "file": "File:TAF soldiers in Korea.jpg"
-  },
-  {
-   "ad": "06_turk_asker_rok1.jpg",
-   "file": "File:터키군 (7445441916).jpg"
-  },
-  {
-   "ad": "07_turk_asker_rok2.jpg",
-   "file": "File:터키군 (7445442282).jpg"
-  },
-  {
-   "ad": "08_minare_kore.jpg",
-   "file": "File:A prefabricated Turkish minaret in Korea.jpg"
-  },
-  {
-   "ad": "09_tugay_25tumen.jpg",
-   "file": "File:Turkish Brigade of the US 25th Infantry Division.jpg"
-  },
-  {
-   "ad": "10_kunuri_harita.jpg",
-   "file": "File:2ndIDKunuri.jpg"
-  },
-  {
-   "ad": "11_macarthur_yazici.jpg",
-   "file": "File:Macarthur&TahsinYazici.jpg"
+   "ad": "12_film_tugay_1950.ogv",
+   "file": "File:Korean War Turkish Brigade and US 1 Cav Div Dec 1-2 1950.ogv"
   }
  ]
 }
