@@ -1,5 +1,5 @@
 # #164 — 3 KONTROL (Claude ilk taslak) — Hesap 2, 12.12.2026
-senaryo_md5: 2a1362bde649da0a8a6b95aadc8db1ba
+senaryo_md5: ceee99f577659a8afd2406a814719a42
 
 ## 1. KAYNAK
 - Her cümle 164_kaynak_tablosu.md'de kaynağından yeniden açıldı (T1211, GUL, TEK, ERK, ISL; hepsini ben okudum). kontrol.py kaynak 0 hata.
@@ -30,3 +30,4 @@ SONUÇ: TEMİZ
 - HUKUK: yok.
 - ANLAM: "iki yıl sonra NATO'ya üye oldu" sıralama; "Kore sayesinde" denmiyor, açılıştaki "işin bu kadar basit değil" ile çelişmiyor. Kapanış sorusu iki seçenekli, cevabı videoda yok. TEK1'in "Peki ... nasıl değerlendirilmeli?" kalıbı kural gereği "Sizce ... mi, yoksa ... mi?" yapıldı.
 SONUÇ: TEMİZ
+- ANLAM ek: "iki yıl sonra" 1953 cümlesinden sonra gelince 1955 sanılabilirdi; "1952de, savaş daha bitmeden" yapıldı (TEK + ERK).

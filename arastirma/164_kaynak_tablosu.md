@@ -20,7 +20,7 @@ ISL = E. İ. İşler, Erciyes İletişim (Temmuz 2015), dergipark 66373 — ben 
 | Muhalefet de kararın alınış biçimine karşı gensoru ... önergesi verdi. | T1211; ISL | T1211: "Kırşehir Milletvekili Osman Bölükbaşı ve Mardin Milletvekili Kemal Türkoğlu'nun, Kore'ye gönderilen Savaş Birliği hakkında Başbakandan gensoru açılmasına dair önergesi"; ISL: "kararın alınış biçimine karşı verilen gensoru önergesi" |
 | İlk resmî başvurusunu savaştan önce, Mayıs 1950de yapmıştı. | ERK; TEK | 11 Mayıs 1950 başvurusu |
 | Kore kararından bir hafta sonra yaptığı başvuru da reddedildi. | ERK; TEK | 1 Ağustos 1950 başvurusu, Eylül'de reddedildi |
-| ... iki yıl sonra NATOya üye oldu. | ERK; TEK | TEK: "18 Şubat 1952 tarihinde Türkiye, NATO'ya resmen üye olmuştur" |
+| ... 1952de, savaş daha bitmeden NATOya üye oldu. | ERK; TEK | TEK: "henüz savaş devam ederken ... 18 Şubat 1952 tarihinde Türkiye, NATO'ya resmen üye olmuştur" |
 | Ancak Meclis bu önergeyi Aralık ayında görüşmeden önce, Türk Tugayı savaşın tam ortasındaydı. | T1211; TEK | gensoru 11.12.1950; Kunuri 26-30 Kasım 1950 (TEK, ERK) |
 | Kasım sonunda Kunuride girdiği muharebelerde ağır kayıplar verdi. | ERK; TEK | ERK: "26-30 Kasım tarihlerinde cereyan eden Kunuri muharebelerinde ağır kayıplar vererek"; TEK: "26-30 Kasım 1950 tarihlerinde gerçekleşen Kunuri muharebelerinde" |
 | Savaş, 1953teki ateşkese kadar sürdü. | TEK; ERK | TEK: "Ateşkesin imzalandığı 27 Temmuz 1953"; ERK: "27 Temmuz 1953 ... Panmunjan'da imzalanan" |
