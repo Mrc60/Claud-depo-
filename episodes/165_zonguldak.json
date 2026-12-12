@@ -102,12 +102,18 @@
    [
     [
      73.06,
-     82.14
+     78.02
     ]
    ],
    [
     [
-     82.14,
+     78.02,
+     83.32
+    ]
+   ],
+   [
+    [
+     83.32,
      90.08
     ]
    ],
@@ -615,11 +621,11 @@
    }
   },
   {
-   "say": "1948de havzayı inceleyen Profesör Gerhard Kessler, yer altında 16 yaşından küçük görünen gençlerle karşılaştığını yazdı.",
-   "caption": "1948'de havzayı inceleyen Profesör Gerhard Kessler, yer altında 16 yaşından küçük görünen gençlerle karşılaştığını yazdı.",
+   "say": "1948de havzayı inceleyen Profesör Gerhard Kessler, yer altında",
+   "caption": "1948'de havzayı inceleyen Profesör Gerhard Kessler, yer altında",
    "key": [],
    "scene": "photo",
-   "gorunen": "Fabrika binası önünde sıra hâlinde duran işçiler",
+   "gorunen": "Dik yamaçta maden yolu (ikinci kırpım)",
    "bolumler": [
     {
      "start": 73.06,
@@ -628,13 +634,49 @@
     },
     {
      "start": 76.32,
-     "end": 79.02,
+     "end": 78.02,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/165_egimler_eregli_1880ler_k.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.4,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Ereğli kömür ocaklarına inen yol · Abdülhamid II albümü, 1880'ler · Library of Congress, kamu malı",
+    "kaynak": "LOC",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 12.12 23:3x 'Tekrar kullan' (farklı kırpım)"
+    }
+   }
+  },
+  {
+   "say": "16 yaşından küçük görünen gençlerle karşılaştığını yazdı. Savaş bitti.",
+   "caption": "16 yaşından küçük görünen gençlerle karşılaştığını yazdı. Savaş bitti.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Fabrika binası önünde sıra hâlinde duran işçiler",
+   "bolumler": [
+    {
+     "start": 78.02,
+     "end": 80.48,
      "n": 5
     },
     {
-     "start": 79.02,
+     "start": 80.48,
      "end": 82.14,
-     "n": 5
+     "n": 2
+    },
+    {
+     "start": 82.14,
+     "end": 83.32,
+     "n": 2
     }
    ],
    "image": {
@@ -653,17 +695,12 @@
    }
   },
   {
-   "say": "Savaş bitti. Fakat köylüler için zorunlu çalışma bitmedi. Bu uygulama 1947 yılına kadar sürdü.",
-   "caption": "Savaş bitti. Fakat köylüler için zorunlu çalışma bitmedi. Bu uygulama 1947 yılına kadar sürdü.",
+   "say": "Fakat köylüler için zorunlu çalışma bitmedi. Bu uygulama 1947 yılına kadar sürdü.",
+   "caption": "Fakat köylüler için zorunlu çalışma bitmedi. Bu uygulama 1947 yılına kadar sürdü.",
    "key": [],
    "scene": "photo",
    "gorunen": "Denizde kayıklar, arkada şehir",
    "bolumler": [
-    {
-     "start": 82.14,
-     "end": 83.32,
-     "n": 2
-    },
     {
      "start": 83.32,
      "end": 85.52,
