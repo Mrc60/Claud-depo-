@@ -1,51 +1,75 @@
 {
- "bolum": "163b",
+ "bolum": "164",
  "min_w": 400,
  "sorgular": [
-  "Szigetvár Turbék tábla"
+  "Turkish Brigade Korean War",
+  "Turkish soldiers Korea 1951",
+  "Turkish troops Korea 1950",
+  "터키군",
+  "Tahsin Yazıcı",
+  "Turkish soldiers arrive Pusan",
+  "Adnan Menderes 1950",
+  "Celal Bayar 1950",
+  "TBMM 1950",
+  "Iskenderun 1950"
  ],
  "incele": [
-  "File:Szigetvár, a vár belső fala. Fortepan 21790.jpg",
-  "File:Grand Vizier Sokollu Mehmed Pasha (portrait) mourning the sultan’s death; Nüzhet, fol. 41a.jpg",
-  "File:Sokollu Mehmed Pasha enthroned (portrait). Nüzhetü’l-aḫbār der sefer-i Sīgetvār 1568–69 (Topkapı Palace Museum Library H 1339, fol. 41b).jpg",
-  "File:Sokollu Mehmed Pasha (portrait) exploring the surroundings of Szigetvár. Nüzhet, fol. 22a.jpg",
-  "File:Bird’s-eye view of Szigetvár Castle; Nüzhet, fols. 32b–33a.jpg",
-  "File:Szigetvár, turbéki római katolikus kegytemplom 2025 08.jpg",
-  "File:Szigetvár, turbéki római katolikus kegytemplom 2025 09.jpg",
-  "File:Ziget (BM 2AA+,a.43.57).jpg"
+  "File:A Turkish infantryman stands guard in Pyongyang.jpg",
+  "File:Turkish section of the UN Military Cemetery at Pusan.jpg",
+  "File:WaltonWalker&TahsinYazici.jpg",
+  "File:Milburn Yazici.jpg",
+  "File:TAF soldiers in Korea.jpg",
+  "File:터키군 (7445441916).jpg",
+  "File:터키군 (7445442282).jpg",
+  "File:A prefabricated Turkish minaret in Korea.jpg",
+  "File:Turkish Brigade of the US 25th Infantry Division.jpg",
+  "File:2ndIDKunuri.jpg",
+  "File:Macarthur&TahsinYazici.jpg"
  ],
  "indir": [
   {
-   "ad": "21_kale_ic_duvar.jpg",
-   "file": "File:Szigetvár, a vár belső fala. Fortepan 21790.jpg"
+   "ad": "01_nobet_pyongyang.jpg",
+   "file": "File:A Turkish infantryman stands guard in Pyongyang.jpg"
   },
   {
-   "ad": "22_sokullu_yas.jpg",
-   "file": "File:Grand Vizier Sokollu Mehmed Pasha (portrait) mourning the sultan’s death; Nüzhet, fol. 41a.jpg"
+   "ad": "02_busan_turk_bolumu.jpg",
+   "file": "File:Turkish section of the UN Military Cemetery at Pusan.jpg"
   },
   {
-   "ad": "23_sokullu_tahtta.jpg",
-   "file": "File:Sokollu Mehmed Pasha enthroned (portrait). Nüzhetü’l-aḫbār der sefer-i Sīgetvār 1568–69 (Topkapı Palace Museum Library H 1339, fol. 41b).jpg"
+   "ad": "03_walker_yazici.jpg",
+   "file": "File:WaltonWalker&TahsinYazici.jpg"
   },
   {
-   "ad": "24_sokullu_portre.jpg",
-   "file": "File:Sokollu Mehmed Pasha (portrait) exploring the surroundings of Szigetvár. Nüzhet, fol. 22a.jpg"
+   "ad": "04_milburn_yazici.jpg",
+   "file": "File:Milburn Yazici.jpg"
   },
   {
-   "ad": "25_kale_kus_bakisi.jpg",
-   "file": "File:Bird’s-eye view of Szigetvár Castle; Nüzhet, fols. 32b–33a.jpg"
+   "ad": "05_taf_kore.jpg",
+   "file": "File:TAF soldiers in Korea.jpg"
   },
   {
-   "ad": "26_turbek_levha.jpg",
-   "file": "File:Szigetvár, turbéki római katolikus kegytemplom 2025 08.jpg"
+   "ad": "06_turk_asker_rok1.jpg",
+   "file": "File:터키군 (7445441916).jpg"
   },
   {
-   "ad": "27_turbek_levha2.jpg",
-   "file": "File:Szigetvár, turbéki római katolikus kegytemplom 2025 09.jpg"
+   "ad": "07_turk_asker_rok2.jpg",
+   "file": "File:터키군 (7445442282).jpg"
   },
   {
-   "ad": "28_ziget_gravur.jpg",
-   "file": "File:Ziget (BM 2AA+,a.43.57).jpg"
+   "ad": "08_minare_kore.jpg",
+   "file": "File:A prefabricated Turkish minaret in Korea.jpg"
+  },
+  {
+   "ad": "09_tugay_25tumen.jpg",
+   "file": "File:Turkish Brigade of the US 25th Infantry Division.jpg"
+  },
+  {
+   "ad": "10_kunuri_harita.jpg",
+   "file": "File:2ndIDKunuri.jpg"
+  },
+  {
+   "ad": "11_macarthur_yazici.jpg",
+   "file": "File:Macarthur&TahsinYazici.jpg"
   }
  ]
 }
