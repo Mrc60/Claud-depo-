@@ -1,0 +1,785 @@
+{
+ "series": "Sıradan Değil",
+ "voice": "ana",
+ "takip_cagrisi": false,
+ "surum": 1,
+ "episode": 165,
+ "slug": "zonguldak",
+ "title": "Zonguldak'ta zorunlu madencilik",
+ "youtube_title": "",
+ "youtube_description": "",
+ "sources": [
+  "3780 sayılı Millî Korunma Kanunu, RG 26.1.1940",
+  "Resmî Gazete 27.2.1940 sayı 4444",
+  "Resmî Gazete 23.8.1946 sayı 6393",
+  "Kara 2011, ZKÜ Sosyal Bilimler Dergisi",
+  "Makal 2004, AÜ SBF GETA",
+  "Özeken 1948",
+  "Kessler 1949"
+ ],
+ "acilis": "KÖYLÜLER MADENE\nZORLA MI İNDİ?",
+ "dis_ses": {
+  "file": "assets/ses/165_zonguldak.mp3",
+  "kesimler": [
+   [
+    [
+     0.0,
+     6.32
+    ]
+   ],
+   [
+    [
+     6.32,
+     11.12
+    ]
+   ],
+   [
+    [
+     11.12,
+     17.1
+    ]
+   ],
+   [
+    [
+     17.1,
+     22.5
+    ]
+   ],
+   [
+    [
+     22.5,
+     27.72
+    ]
+   ],
+   [
+    [
+     27.72,
+     35.08
+    ]
+   ],
+   [
+    [
+     35.08,
+     40.08
+    ]
+   ],
+   [
+    [
+     40.08,
+     45.2
+    ]
+   ],
+   [
+    [
+     45.2,
+     50.12
+    ]
+   ],
+   [
+    [
+     50.12,
+     55.62
+    ]
+   ],
+   [
+    [
+     55.62,
+     60.22
+    ]
+   ],
+   [
+    [
+     60.22,
+     67.72
+    ]
+   ],
+   [
+    [
+     67.72,
+     73.06
+    ]
+   ],
+   [
+    [
+     73.06,
+     82.14
+    ]
+   ],
+   [
+    [
+     82.14,
+     90.08
+    ]
+   ],
+   [
+    [
+     90.08,
+     97.2
+    ]
+   ],
+   [
+    [
+     97.2,
+     104.67
+    ]
+   ]
+  ]
+ },
+ "segments": [
+  {
+   "say": "Zonguldakta binlerce köylü kömür ocaklarına indi. Ama birçoğu oraya kendi isteğiyle gitmedi.",
+   "caption": "Zonguldak'ta binlerce köylü kömür ocaklarına indi. Ama birçoğu oraya kendi isteğiyle gitmedi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Gazete fotoğrafı: maden kuyusu binası ve önünde kömür vagonları dizisi",
+   "bolumler": [
+    {
+     "start": 0.0,
+     "end": 2.88,
+     "n": 5
+    },
+    {
+     "start": 2.88,
+     "end": 5.16,
+     "n": 5
+    },
+    {
+     "start": 5.16,
+     "end": 6.32,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/165_aksam_1934_maden_kuyusu.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0.2,
+     0,
+     0.62,
+     1
+    ],
+    "baslik": "Zonguldak'ta bir maden kuyusu · Akşam gazetesi, 16 Ağustos 1934 · kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Çünkü devlet onları çağırmıştı. Ve gitmeme hakları yoktu.",
+   "caption": "Çünkü devlet onları çağırmıştı. Ve gitmeme hakları yoktu.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Taş tünel ağzında, raylar üzerinde duran işçiler",
+   "bolumler": [
+    {
+     "start": 6.32,
+     "end": 8.6,
+     "n": 4
+    },
+    {
+     "start": 8.6,
+     "end": 11.12,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/165_dekovil.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.0,
+     0,
+     0.5,
+     1
+    ],
+    "baslik": "Zonguldak'ta kömür ocağı girişi ve işçiler · 1930'lar (tarih kesin değil) · Commons, kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı",
+    "onay": {
+     "kaynak": "TEK1 12.12 21:05 '10 kullan'"
+    }
+   }
+  },
+  {
+   "say": "1940 yılıydı. İkinci Dünya Savaşı devam ederken Millî Korunma Kanunu çıkarıldı.",
+   "caption": "1940 yılıydı. İkinci Dünya Savaşı devam ederken Millî Korunma Kanunu çıkarıldı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kanun metninin ilk sayfası: 'Millî Korunma kanunu' başlığı",
+   "bolumler": [
+    {
+     "start": 11.12,
+     "end": 12.86,
+     "n": 2
+    },
+    {
+     "start": 12.86,
+     "end": 14.82,
+     "n": 5
+    },
+    {
+     "start": 14.82,
+     "end": 17.1,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/165_k3780.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "3780 sayılı Millî Korunma Kanunu, 18 Ocak 1940 · TBMM Kanunlar Dergisi",
+    "kaynak": "TBMM",
+    "lisans": "Kamu malı",
+    "yaklas": {
+     "hedef": [
+      0.5,
+      0.07
+     ],
+     "son": 0.4
+    }
+   }
+  },
+  {
+   "say": "Bu kanun, hükümete ücretli iş mükellefiyeti, yani ücret karşılığında",
+   "caption": "Bu kanun, hükümete ücretli iş mükellefiyeti, yani ücret karşılığında",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Yamaçta Zonguldak şehri, binalar",
+   "bolumler": [
+    {
+     "start": 17.1,
+     "end": 19.62,
+     "n": 5
+    },
+    {
+     "start": 19.62,
+     "end": 22.5,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/165_servetifunun_1926_sb.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.28,
+     0,
+     0.78,
+     1
+    ],
+    "baslik": "Zonguldak · Servet-i Fünun dergisi, 1926 · kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "insanları zorla çalıştırma yetkisi verdi. Aradan yalnızca bir ay geçti.",
+   "caption": "insanları zorla çalıştırma yetkisi verdi. Aradan yalnızca bir ay geçti.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Köprü üzerinde lokomotif ve kömür vagonları",
+   "bolumler": [
+    {
+     "start": 22.5,
+     "end": 25.54,
+     "n": 5
+    },
+    {
+     "start": 25.54,
+     "end": 27.72,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/165_kilinc_kopru_1880ler_k.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     0.62,
+     1
+    ],
+    "baslik": "Ereğli havzasında kömür vagonları, Kılıç köprüsü · Abdülhamid II albümü, 1880'ler · Library of Congress, kamu malı",
+    "kaynak": "LOC",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Ereğli kömür havzasındaki köylüler madenlere çağrıldı. Karar açıktı: Gelecek ve çalışacaklardı.",
+   "caption": "Ereğli kömür havzasındaki köylüler madenlere çağrıldı. Karar açıktı: Gelecek ve çalışacaklardı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Resmî Gazete sayfası: 'Karar sayısı: 2' ve Ereğli Kömür Havzası başlığı",
+   "bolumler": [
+    {
+     "start": 27.72,
+     "end": 30.54,
+     "n": 5
+    },
+    {
+     "start": 30.54,
+     "end": 32.82,
+     "n": 3
+    },
+    {
+     "start": 32.82,
+     "end": 35.08,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/165_rg4444_karar.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Ereğli Kömür Havzası ücretli iş mükellefiyeti kararı · Resmî Gazete, 27 Şubat 1940",
+    "kaynak": "Resmî Gazete",
+    "lisans": "Kamu malı",
+    "yaklas": {
+     "hedef": [
+      0.74,
+      0.17
+     ],
+     "son": 0.4
+    }
+   }
+  },
+  {
+   "say": "Köylüler nöbetleşe aylarca yer altında çalışmak zorundaydı. Gitmeyenleri",
+   "caption": "Köylüler nöbetleşe aylarca yer altında çalışmak zorundaydı. Gitmeyenleri",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Dik ormanlık yamaçta maden yolu",
+   "bolumler": [
+    {
+     "start": 35.08,
+     "end": 37.76,
+     "n": 5
+    },
+    {
+     "start": 37.76,
+     "end": 40.08,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/165_egimler_eregli_1880ler_k.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.1,
+     0,
+     0.7,
+     1
+    ],
+    "baslik": "Ereğli kömür ocaklarına inen yol · Abdülhamid II albümü, 1880'ler · Library of Congress, kamu malı",
+    "kaynak": "LOC",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "ağır para cezaları, tekrarlayanları ise hapis bekliyordu. Kaçakları takip",
+   "caption": "ağır para cezaları, tekrarlayanları ise hapis bekliyordu. Kaçakları takip",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Yamaç altında raylar ve birkaç işçi",
+   "bolumler": [
+    {
+     "start": 40.08,
+     "end": 42.84,
+     "n": 5
+    },
+    {
+     "start": 42.84,
+     "end": 44.28,
+     "n": 2
+    },
+    {
+     "start": 44.28,
+     "end": 45.2,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/165_kozlu_egim_1880ler_k.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.1,
+     0,
+     0.65,
+     1
+    ],
+    "baslik": "Kozlu kömür ocaklarına giden yol · Abdülhamid II albümü, 1880'ler · Library of Congress, kamu malı",
+    "kaynak": "LOC",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "etmek için ayrı bir müdürlük kuruldu. Jandarmanın yakaladığı köylüler yeniden",
+   "caption": "etmek için ayrı bir müdürlük kuruldu. Jandarmanın yakaladığı köylüler yeniden",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Denizden Zonguldak şehri ve kayıklar",
+   "bolumler": [
+    {
+     "start": 45.2,
+     "end": 46.82,
+     "n": 5
+    },
+    {
+     "start": 46.82,
+     "end": 50.12,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/165_liman_1925.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.3,
+     0,
+     0.72,
+     1
+    ],
+    "baslik": "Zonguldak · 1925 · Norveç Ulusal Kütüphanesi, kamu malı",
+    "kaynak": "Nasjonalbiblioteket",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "madenlere götürüldü. Üstelik bu insanlar, kendi isteğiyle çalışan işçilerden çok daha",
+   "caption": "madenlere götürüldü. Üstelik bu insanlar, kendi isteğiyle çalışan işçilerden çok daha",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kayalık boğazda lokomotif ve yanında işçiler",
+   "bolumler": [
+    {
+     "start": 50.12,
+     "end": 51.7,
+     "n": 2
+    },
+    {
+     "start": 51.7,
+     "end": 53.96,
+     "n": 5
+    },
+    {
+     "start": 53.96,
+     "end": 55.62,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/165_catalagzi_1880ler_k.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.25,
+     0,
+     0.85,
+     1
+    ],
+    "baslik": "Çatalağzı kömür istasyonu · Abdülhamid II albümü, 1880'ler · Library of Congress, kamu malı",
+    "kaynak": "LOC",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "az kazanıyordu. Gündelikleri çoğu zaman 100 kuruşu bile bulmuyordu.",
+   "caption": "az kazanıyordu. Gündelikleri çoğu zaman 100 kuruşu bile bulmuyordu.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Fırın binaları önünde lokomotifler ve işçiler",
+   "bolumler": [
+    {
+     "start": 55.62,
+     "end": 56.5,
+     "n": 2
+    },
+    {
+     "start": 56.5,
+     "end": 58.92,
+     "n": 5
+    },
+    {
+     "start": 58.92,
+     "end": 60.22,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/165_kok_firinlari_1880ler_k.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.15,
+     0,
+     0.75,
+     1
+    ],
+    "baslik": "Ereğli'de kok fırınları · Abdülhamid II albümü, 1880'ler · Library of Congress, kamu malı",
+    "kaynak": "LOC",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Ama asıl ağır bedel yer altında ödendi. Yalnızca 1941 ile 1946 yılları arasında",
+   "caption": "Ama asıl ağır bedel yer altında ödendi. Yalnızca 1941 ile 1946 yılları arasında",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Karanlık tünel ağzı, raylar ve işçiler",
+   "bolumler": [
+    {
+     "start": 60.22,
+     "end": 62.06,
+     "n": 5
+    },
+    {
+     "start": 62.06,
+     "end": 63.42,
+     "n": 2
+    },
+    {
+     "start": 63.42,
+     "end": 67.72,
+     "n": 6
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/165_dekovil.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.28,
+     0.05,
+     0.6,
+     0.95
+    ],
+    "baslik": "Zonguldak'ta kömür ocağı girişi · 1930'lar (tarih kesin değil) · Commons, kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı",
+    "onay": {
+     "kaynak": "TEK1 12.12 21:05 '10 kullan'",
+     "tekrar": "TEK1 12.12 23:3x 'Tekrar kullan' (farklı kırpım)"
+    }
+   }
+  },
+  {
+   "say": "havzadaki iş kazalarında 480 işçi hayatını kaybetti.",
+   "caption": "havzadaki iş kazalarında 480 işçi hayatını kaybetti.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kömür vagonları ve maden tesisleri",
+   "bolumler": [
+    {
+     "start": 67.72,
+     "end": 70.98,
+     "n": 5
+    },
+    {
+     "start": 70.98,
+     "end": 73.06,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/165_aksam_1934_maden_kuyusu.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0.38,
+     0,
+     0.8,
+     1
+    ],
+    "baslik": "Zonguldak'ta bir maden kuyusu · Akşam gazetesi, 16 Ağustos 1934 · kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 12.12 23:3x 'Tekrar kullan' (farklı kırpım)"
+    }
+   }
+  },
+  {
+   "say": "1948de havzayı inceleyen Profesör Gerhard Kessler, yer altında 16 yaşından küçük görünen gençlerle karşılaştığını yazdı.",
+   "caption": "1948'de havzayı inceleyen Profesör Gerhard Kessler, yer altında 16 yaşından küçük görünen gençlerle karşılaştığını yazdı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Fabrika binası önünde sıra hâlinde duran işçiler",
+   "bolumler": [
+    {
+     "start": 73.06,
+     "end": 76.32,
+     "n": 5
+    },
+    {
+     "start": 76.32,
+     "end": 79.02,
+     "n": 5
+    },
+    {
+     "start": 79.02,
+     "end": 82.14,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/165_tugla_fab_1880ler_k.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.05,
+     0,
+     0.65,
+     1
+    ],
+    "baslik": "Ereğli'de fabrika önünde işçiler · Abdülhamid II albümü, 1880'ler · Library of Congress, kamu malı",
+    "kaynak": "LOC",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Savaş bitti. Fakat köylüler için zorunlu çalışma bitmedi. Bu uygulama 1947 yılına kadar sürdü.",
+   "caption": "Savaş bitti. Fakat köylüler için zorunlu çalışma bitmedi. Bu uygulama 1947 yılına kadar sürdü.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Denizde kayıklar, arkada şehir",
+   "bolumler": [
+    {
+     "start": 82.14,
+     "end": 83.32,
+     "n": 2
+    },
+    {
+     "start": 83.32,
+     "end": 85.52,
+     "n": 5
+    },
+    {
+     "start": 85.52,
+     "end": 88.9,
+     "n": 5
+    },
+    {
+     "start": 88.9,
+     "end": 90.08,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/165_liman_1925.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.0,
+     0.2,
+     0.5,
+     1
+    ],
+    "baslik": "Zonguldak · 1925 · Norveç Ulusal Kütüphanesi, kamu malı",
+    "kaynak": "Nasjonalbiblioteket",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 12.12 23:3x 'Tekrar kullan' (farklı kırpım)"
+    }
+   }
+  },
+  {
+   "say": "Sizce savaş bittikten sonra da süren bu zorunlu çalışma bir mecburiyet mıydı, yoksa bir haksızlık mı?",
+   "caption": "Sizce savaş bittikten sonra da süren bu zorunlu çalışma bir mecburiyet mıydı, yoksa bir haksızlık mı?",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Tünel ağzında işçiler",
+   "bolumler": [
+    {
+     "start": 90.08,
+     "end": 92.08,
+     "n": 5
+    },
+    {
+     "start": 92.08,
+     "end": 94.08,
+     "n": 5
+    },
+    {
+     "start": 94.08,
+     "end": 97.2,
+     "n": 6
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/165_dekovil.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.5,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Zonguldak'ta kömür ocağı girişi ve işçiler · 1930'lar (tarih kesin değil) · Commons, kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı",
+    "onay": {
+     "kaynak": "TEK1 12.12 21:05 '10 kullan'",
+     "tekrar": "TEK1 12.12 23:3x 'Tekrar kullan' (farklı kırpım)"
+    }
+   }
+  },
+  {
+   "say": "Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "caption": "Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Maden kuyusu binası ve vagonlar",
+   "bolumler": [
+    {
+     "start": 97.2,
+     "end": 99.62,
+     "n": 3
+    },
+    {
+     "start": 99.62,
+     "end": 101.8,
+     "n": 3
+    },
+    {
+     "start": 101.8,
+     "end": 104.67,
+     "n": 6
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/165_aksam_1934_maden_kuyusu.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0.0,
+     0,
+     0.5,
+     1
+    ],
+    "baslik": "Zonguldak'ta bir maden kuyusu · Akşam gazetesi, 16 Ağustos 1934 · kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 12.12 23:3x 'Tekrar kullan' (farklı kırpım)"
+    }
+   }
+  }
+ ]
+}
