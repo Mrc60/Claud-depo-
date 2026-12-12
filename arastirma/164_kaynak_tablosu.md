@@ -16,13 +16,15 @@ ISL = E. İ. İşler, Erciyes İletişim (Temmuz 2015), dergipark 66373 — ben 
 | 25 Temmuz 1950de ... dört bin beş yüz kişilik bir tugay göndermeye karar verdi. | GUL; TEK | GUL: "25 Temmuz 1950 günü aldığı bir Bakanlar Kurulu kararı"; 4.500 kişilik birlik (GUL, TEK) |
 | Bu karar Meclise ve muhalefete danışılmadan açıklandı. | TEK; GUL | TEK: Meclis'e/muhalefete danışılmadan |
 | CHP ise kararın Anayasaya aykırı olduğunu söyledi. | GUL; TEK | Anayasa 26. madde eleştirisi |
-| Askerler İskenderundan Koreye yola çıktı. | TEK; ISL | TEK: "Etimesgut'tan İskenderun'a, sonrasında buradan ... Kore'ye intikali"; ISL: "Kore'ye giden askerlerin İskenderun Limanı'ndan uğurlanışı" (Vatan 29 Eylül 1950) |
+| Bu sırada askerler İskenderundan Koreye yola çıkmıştı. | TEK; ISL | TEK: "Etimesgut'tan İskenderun'a, sonrasında buradan ... Kore'ye intikali"; ISL: "Kore'ye giden askerlerin İskenderun Limanı'ndan uğurlanışı" (Vatan 29 Eylül 1950) |
 | Muhalefet de kararın alınış biçimine karşı gensoru ... önergesi verdi. | T1211; ISL | T1211: "Kırşehir Milletvekili Osman Bölükbaşı ve Mardin Milletvekili Kemal Türkoğlu'nun, Kore'ye gönderilen Savaş Birliği hakkında Başbakandan gensoru açılmasına dair önergesi"; ISL: "kararın alınış biçimine karşı verilen gensoru önergesi" |
-| Bu önerge ancak Aralık ayında, askerler yola çıktıktan aylar sonra Mecliste görüşüldü. | T1211; ISL | T1211: 11.12.1950 birleşimi gensoru görüşmesi; ISL: "gensoru önergesinin görüşüldüğü ... 31 Aralık 1950"; yola çıkış Eylül (ISL Vatan 29 Eylül, TEK) |
 | İlk resmî başvurusunu savaştan önce, Mayıs 1950de yapmıştı. | ERK; TEK | 11 Mayıs 1950 başvurusu |
 | Kore kararından bir hafta sonra yaptığı başvuru da reddedildi. | ERK; TEK | 1 Ağustos 1950 başvurusu, Eylül'de reddedildi |
 | Türkiye NATOya ancak 1952de girebildi. | ERK; TEK | TEK: "18 Şubat 1952 tarihinde Türkiye, NATO'ya resmen üye olmuştur" |
-| Demek ki Kore kararı tek bir sebeple açıklanamıyor. | anlatım (ara sonuç) | - |
+| Ancak Meclis bu önergeyi Aralık ayında görüşmeden önce, Türk Tugayı savaşın tam ortasındaydı. | T1211; TEK | gensoru 11.12.1950; Kunuri 26-30 Kasım 1950 (TEK, ERK) |
+| Kasım sonunda Kunuride girdiği muharebelerde ağır kayıplar verdi. | ERK; TEK | ERK: "26-30 Kasım tarihlerinde cereyan eden Kunuri muharebelerinde ağır kayıplar vererek"; TEK: "26-30 Kasım 1950 tarihlerinde gerçekleşen Kunuri muharebelerinde" |
+| Savaş, 1953teki ateşkese kadar sürdü. | TEK; ERK | TEK: "Ateşkesin imzalandığı 27 Temmuz 1953"; ERK: "27 Temmuz 1953 ... Panmunjan'da imzalanan" |
+| Demek ki bu kararın tek bir sebebi yoktu, ama bedelini Korede savaşan askerler ödedi. | anlatım (ara sonuç; yukarıdaki satırlara dayanır) | - |
 | Ateşkese kadar yedi yüzü aşkın Türk askeri ... şehit oldu. | TEK; ERK | TEK: "27 Temmuz 1953'e kadar Türk askerlerinden 721'i şehit olmuştur"; ERK: "721'i şehit olurken" |
 | evinden binlerce kilometre uzakta | anlatım | - |
 

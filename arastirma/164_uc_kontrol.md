@@ -1,5 +1,5 @@
 # #164 — 3 KONTROL (Claude ilk taslak) — Hesap 2, 12.12.2026
-senaryo_md5: 38b73f1a42703c5724eee340a03386f0
+senaryo_md5: bd2e08ac43fc7d51ed9675013238dbd3
 
 ## 1. KAYNAK
 - Her cümle 164_kaynak_tablosu.md'de kaynağından yeniden açıldı (T1211, GUL, TEK, ERK, ISL; hepsini ben okudum). kontrol.py kaynak 0 hata.
@@ -16,4 +16,11 @@ SONUÇ: TEMİZ
 - Açılış yaygın anlatıyı "diye anlatılır" ile veriyor, doğru diye sunmuyor; ardından belgeler NATO'nun tek sebep olmadığını gösteriyor (Mayıs başvurusu savaştan önce, Ağustos başvurusu reddedildi). "NATO hiç etkili değildi" denmiyor; "tek bir sebeple açıklanamıyor" deniyor.
 - "Gensoru" cümle içinde açıklandı. "Aylar sonra": yola çıkış Eylül sonu, görüşme Aralık.
 - Ara soru yok; kapanış sorusu videoda cevaplanmıyor, iki seçenek açık.
+SONUÇ: TEMİZ
+
+## DEĞİŞİKLİK 1 (TEK1 16:59: şehit cümlesi kopuk, haber gibi bitiyordu)
+- Sıra değişti: NATO bölümü karardan hemen sonra; sonra askerlerin yolculuğu, gensoru, Kunuri, ateşkes ve şehitler; "Demek ki" sonda iki tarafı bağlıyor.
+- KAYNAK: Kunuri 26-30 Kasım 1950 ve ağır kayıp (ERK + TEK), ateşkes 1953 (TEK + ERK). "Meclis görüşmeden önce": gensoru 11.12.1950 (T1211), Kunuri Kasım sonu — tarih karşılaştırması.
+- HUKUK: "bedelini askerler ödedi" kimseye suç isnadı değil; şehit sayısına dayanan genel yargı.
+- ANLAM: "ağır kayıplar" ERK'in ifadesi; "kurtardı" efsanesi yok. Kapanış sorusu değişmedi.
 SONUÇ: TEMİZ
