@@ -8,12 +8,12 @@
  "indir": [],
  "pdf_tara": {
   "sorgular": [
-   "Zonguldak maden intitle:Aksam",
-   "Zonguldak amele",
-   "Zonguldak kömür havzası",
-   "maden mükellefiyeti",
-   "Zonguldak mükellef",
-   "Ereğli kömür havzası amele"
+   "\"Zonguldakta maden\" -intitle:Aksam",
+   "\"Zonguldak amelesi\"",
+   "\"maden ocağında\" Zonguldak",
+   "\"kömür ocağı\" Zonguldak -intitle:Aksam",
+   "\"Kozlu\" maden ocak",
+   "\"maden amelesi\" Zonguldak"
   ],
   "sayfa_gen": 420,
   "en_fazla_dosya": 10
