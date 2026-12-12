@@ -220,3 +220,4 @@
 - HATA (11.12.2026 00:36, Hesap 2; Duet okuyunca çıktı): DIZIN.md #147de kalmıştı, #148-#161 yoktu (bölüm eklenince python3 dizin.py çalıştırılmamış). Önlem: her bölüm JSONu gönderilirken aynı kayıtta python3 dizin.py; gece kontrolü DIZIN son numarasını episodes/ ile karşılaştırır.
 
 - [12.12.2026 Hesap 2] FİLM KARESİ: görsel aracı video indirip kare çıkarıyor (adaylar.py + imageio-ffmpeg). Fotoğraf yetmeyen konuda Commons/archive.org/Europeana kamu malı filmlerine bak. TEK1: "Bu işimize yarar, mutlaka yaz".
+- [12.12.2026 Hesap 2] ŞEHİTLİ VİDEO: kapanışta beğeni/takip istenmez (TEK1: "şehitlerimiz var beğeni istemeyelim"). kontrol.py metin denetliyor.

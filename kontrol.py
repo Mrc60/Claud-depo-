@@ -124,7 +124,14 @@ def metin_kontrol(yol):
             uyari(f"'{k.strip()}' geçiyor: güçlü kanıt var mı?")
     if "Düşüncelerinizi yorumlarda paylaşın" not in duz:
         uyari("kapanışta yorum daveti yok")
-    if SON_CUMLE not in duz:
+    SEHIT_SON = "Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında."
+    if "şehit" in duz.lower():
+        # ŞEHİTLİ VİDEO (TEK1 12.12.2026 17:53): beğeni/takip istenmez
+        if "Beğenmeyi" in duz or "takip etmeyi" in duz:
+            hata("şehitli videoda beğeni/takip isteği var (TEK1 12.12: 'şehitlerimiz var beğeni istemeyelim')")
+        elif not duz.rstrip().endswith(SEHIT_SON):
+            hata("şehitli video kapanışı: '" + SEHIT_SON + "' ile bitmeli")
+    elif SON_CUMLE not in duz:
         hata("sabit son cümle yok ya da farklı yazılmış")
     if "dede" in duz.lower():
         uyari("'dede' çerçevesi geçiyor (her videoda kullanma)")

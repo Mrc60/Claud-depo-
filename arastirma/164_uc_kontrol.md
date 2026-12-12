@@ -1,5 +1,5 @@
 # #164 — 3 KONTROL (Claude ilk taslak) — Hesap 2, 12.12.2026
-senaryo_md5: 2c9bb0a9003b5a69245af4651e932baf
+senaryo_md5: 83ad1974620e4be0b21f2eda5cf24244
 
 ## 1. KAYNAK
 - Her cümle 164_kaynak_tablosu.md'de kaynağından yeniden açıldı (T1211, GUL, TEK, ERK, ISL; hepsini ben okudum). kontrol.py kaynak 0 hata.
@@ -50,4 +50,8 @@ SONUÇ: TEMİZ
 
 ## DEĞİŞİKLİK 5 (TEK1 17:51 kısaltması)
 - TEK1 "tek başına sağladığını söylemek..." cümlesini çıkardı. ANLAM: NATO paragrafındaki "göründüğü kadar basit değildi" dengeyi koruyor. Sabit kapanış TEK1 metninde eksikti, korundu.
+SONUÇ: TEMİZ
+
+## DEĞİŞİKLİK 6 (TEK1 17:53)
+- Kapanıştan beğeni/takip isteği çıkarıldı (şehitler var). Yeni kural ŞEHİTLİ VİDEO KAPANIŞI.
 SONUÇ: TEMİZ
