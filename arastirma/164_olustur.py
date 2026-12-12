@@ -24,7 +24,7 @@ for j,(bas,f) in enumerate(S):
     segs.append({"say":cap.replace("'",""),"caption":cap,"key":[],"scene":"photo","gorunen":gor,"bolumler":bol,
       "image":{"local":B+p,"fit":"doldur","hiz":hz,"kirp":kirp(f),**({"odak_y":oy} if oy is not None else {}),"baslik":bs,"kaynak":kay,"lisans":lis,**({"onay":on} if on else {}),**({"yaklas":yk} if yk else {})}})
     kes.append([[round(bas,2),round(bit,2)]])
-ep={"series":"Sıradan Değil","voice":"ana","takip_cagrisi":False,"episode":164,"slug":"kore","title":"Türkiye Kore'ye neden asker gönderdi?","youtube_title":"","youtube_description":"",
+ep={"series":"Sıradan Değil","voice":"ana","takip_cagrisi":False,"surum":2,"episode":164,"slug":"kore","title":"Türkiye Kore'ye neden asker gönderdi?","youtube_title":"","youtube_description":"",
 "sources":["TBMM Tutanak Dergisi, 11.12.1950","Gül 2014, Belgi","Tekinsoy 2024, Edebiyat ve Beşerî Bilimler Dergisi","Erkmen 2020, KSÜSBD","İşler 2015, Erciyes İletişim","Güney Kore Gaziler Bakanlığı","BM Komutanlığı"],
 "acilis":"KORE'YE ASKER\nNATO İÇİN Mİ?",
 "dis_ses":{"file":"assets/ses/164_kore.mp3","kesimler":kes},"segments":segs}

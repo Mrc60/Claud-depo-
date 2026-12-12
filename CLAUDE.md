@@ -135,7 +135,7 @@ Kalite ve doğrulama kurallarından ödün verme; sadece boşuna harcamayı kes.
 - SESE DOKUNMA (TEK1 10.12.2026 17:38, kesin: "ben demeden hiçbir seste değişiklik olmayacak"): TEK1'in gönderdiği seste (hız, kesim, ses seviyesi, sessizlik silme, gürültü temizleme dahil) TEK1 o ses için açıkça söylemeden hiçbir değişiklik yapılmaz; söylediği kadar yapılır (ör. #160: "yüzde 2 hızlandır" → sadece %2 hız, başka işlem yok). Önceki "gelen ses hızlandırılmaz, TEK1 isterse hızlandırılır" kuralını genişletir.
 - ÖLÜM DİLİ (TEK1, 01.12.2026, kesin): kişiler için "öldü" değil "hayatını kaybetti" yaz.
 - MAĞDURLU KAPANIŞ (TEK1, 01.12.2026, kesin: "ortada bir mağdur var"): hikâyede bir mağdur varsa kapanış sorusu mağdurun yaşadığını sorar ("Sizce X bunu hak etmiş miydi?"); "siz orada olsaydınız ne yapardınız" gibi izleyiciyi seyirci yapan soru YOK.
-- ŞEHİTLİ VİDEO KAPANIŞI (TEK1 kararı, 12.12.2026 17:53, kesin: "şehitlerimiz var beğeni istemeyelim"): Şehit geçen videoda kapanış sadece "[calm] Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında." Beğeni/takip isteği YOK. kontrol.py metin "şehit" geçen metinde bunu denetler. İlk uygulama #164.
+- ŞEHİTLİ VİDEO KAPANIŞI (TEK1 kararı, 12.12.2026 17:53, kesin: "şehitlerimiz var beğeni istemeyelim"): Şehit geçen videoda kapanış sadece "[calm] Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında." Beğeni/takip isteği YOK. kontrol.py metin ve tts_google.py (video üretimi) "şehit" geçen metinde bunu uygular. İlk uygulama #164.
 - Şehitler için "ölü" değil "şehit" de. Ceset fotoğrafı kullanma.
 - Senaryo teslimi: A) yayına hazır metin, B) kaynak tablosu ve bağlantılar, C) sahne sahne görsel planı, D) sadece yapılan kontrolleri içeren doğrulama raporu, E) yayın kararı.
 

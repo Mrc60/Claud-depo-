@@ -222,3 +222,4 @@
 - [12.12.2026 Hesap 2] FİLM KARESİ: görsel aracı video indirip kare çıkarıyor (adaylar.py + imageio-ffmpeg). Fotoğraf yetmeyen konuda Commons/archive.org/Europeana kamu malı filmlerine bak. TEK1: "Bu işimize yarar, mutlaka yaz".
 - [12.12.2026 Hesap 2] ŞEHİTLİ VİDEO: kapanışta beğeni/takip istenmez (TEK1: "şehitlerimiz var beğeni istemeyelim"). kontrol.py metin denetliyor.
 - [12.12.2026 Hesap 2] ALTYAZI ÇİZGİSİZ: altyazıdaki sarı alt çizgi render.py'dan kaldırıldı (TEK1: "kaldırın hepiniz").
+- [12.12.2026 Hesap 2] HATA: şehitli kapanış kuralını kontrol.py ye ekledim ama video üretimindeki tts_google.py kapanış denetimini (takip/beğeni şart) atladım, #164 ilk üretim düştü. Önlem: kapanış/altyazı/görsel kuralı değişince `grep -rn` ile kontrol.py, tts_google.py, render.py, run.py hepsini tara.

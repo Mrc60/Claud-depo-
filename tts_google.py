@@ -57,8 +57,11 @@ RATE = float(ep.get("hiz", RATE))
 # İstisna: TEK1 bir bölümde kapanışı bilerek kısaltırsa bölüm JSON'una "kapanis_kontrol_atla": true yazılır (ilk kez #111, 21.11.2026).
 if ep["segments"] and not ep.get("kapanis_kontrol_atla"):
     son = " ".join(s["say"] for s in ep["segments"][-3:]).lower()  # kapanış üç sahneye bölünebilir
-    eksik = [ad for ad, ok in (("soru (?)", "?" in son), ("yorum daveti", "yorum" in son),
-                               ("takip ricası", "takip" in son), ("beğeni ricası", "beğen" in son)) if not ok]
+    # ŞEHİTLİ VİDEO (TEK1 12.12.2026 17:53): beğeni/takip istenmez, sadece soru + yorum daveti aranır
+    sehitli = any("şehit" in s["say"].lower() for s in ep["segments"])
+    kosul = [("soru (?)", "?" in son), ("yorum daveti", "yorum" in son)]
+    if not sehitli: kosul += [("takip ricası", "takip" in son), ("beğeni ricası", "beğen" in son)]
+    eksik = [ad for ad, ok in kosul if not ok]
     if eksik:
         sys.exit("HATA: kapanış sahnesinde eksik: " + ", ".join(eksik) +
                  ". Kibar bir kapanış yazın (ör. 'Peki size soruyorum, değerli izleyicilerimiz... "
