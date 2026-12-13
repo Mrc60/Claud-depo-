@@ -231,3 +231,12 @@ Benim kontrolüm: Feridun 96b-97a (42 gün, taht altında emanet defin, organ yo
 | 3 | Manus | 7.5 | Ana sayılar doğru, sözlü tarih alıntıları Kara'dan; görsel listesi zayıf |
 | 4 | Base44 | 7 | En iyi görsel ipuçları (LOC, Quisling 1925); "Kessler serisi 601 ile uyuşmuyor" dedi, yanlış (toplam 601) |
 Benim kontrolüm: 3780 sayılı Kanun, RG 4444, 5119, 6393, Kara 2011, Makal 2004, Özeken 1948, Kessler 1949 okundu.
+
+## #166 Piri Reis haritası (13.12.2026, 4 rapor, Hesap 3)
+| Sıra | Araç | Puan | Gerekçe |
+|---|---|---|---|
+| 1 | Base44 | 9 | McIntosh'u sayfa sayfa okumuş; "Istonasia" hatası, güney notları (yılan, sıcak), Mallery/Hapgood eleştirisi, 1528 haritası ayrıntısı; okudum/aktarım ayrımı net |
+| 2 | Genspark | 8.5 | Çelişkileri (envanter, ölçü, idam yılı, kim buldu) en dikkatli işaretleyen; UNESCO 2013/2017 ayrımı; ücretli ajan kullanılmadığını açıkça yazdı |
+| 3 | Manus | 7.5 | UNESCO adaylık dosyasını okumuş (ölçü 87x63x41); Seale 2001 eleştirisi; McIntosh'u okumamış |
+| 4 | ChatGPT (GPT-6) | 6 | McIntosh'un yalnız yayıncı tanıtımını okumuş; rapora lisanssız web görselleri gömülü; kontrol özetinde sayı vermedi (dürüst ama zayıf) |
+Benim kontrolüm: TDV Pîrî Reis, TDV Harita, TTK İzahnâme 1935, Orhonlu 1970, Çığ 1992 okundu. UNESCO dosyası, Pinto, Hoye-Lunde, Akçura İngilizce: ağ izni yok, okunamadı.
