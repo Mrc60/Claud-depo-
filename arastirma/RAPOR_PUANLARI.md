@@ -249,3 +249,11 @@ Benim kontrolüm: TDV Pîrî Reis, TDV Harita, TTK İzahnâme 1935, Orhonlu 1970
 | 3 | Base44 | 8 | Sümbül 2018 risale metnini buldu (Müteferrika dinî kitap dışını kendisi istedi) — en değerli bulgu; ama "tabut anlatısının en eski versiyonu 1978" dedi, yanlış (Gerçek 1939) |
 | 4 | Manus | 7.5 | Sabev 2024 Alman basını bölümü ve ASCSA notu; fetva/ferman metnini okumadı; görsel listesi tek dosya |
 Benim kontrolüm: TDV Matbaa, TDV Müteferrika Matbaası (WebFetch), Sabev OTAM 2025, Özkul 2014, Sümbül 2018, Gündüz 1978 (PDF) okundu; Sabev 2025 kitabı kısmi. Schwartz 2017, Pektaş 2015, Titleman 2024: ağ izni yok.
+
+## #168 Kâzım Karabekir'in kitabı (13.12.2026, 4 rapor, Hesap 3)
+| sıra | rapor | puan | not |
+|---|---|---|---|
+| 1 | Genspark (OpenAI modeli) | 9 | Sinan Omur sonsözünü ve Milliyet 1933 sayılarını kendisi açtı; "yakmak üzere" ile "yakıldı" farkını doğru ayırdı; TBMM tarihlerini Meclis kaydıyla düzeltti. Eksi: Shorts metnini kendisi yazdı (istenmedi), soru-ağırlıklı. |
+| 2 | Base44 Superagent | 8,5 | 1933 Esasları / 1960 İstiklal Harbimiz ayrımı, 1968 kararı, kaynak zinciri (Kandemir tek zincir) iyi işaretlendi. Eksi: başlıkta "WANENS Superagent"; Kılıç Ali sözlerini Dündar aktarımıyla verdi; 1946 başkanlık tarihinde TDV'ye (23 Temmuz) yaslandı. |
+| 3 | Manus | 8 | Çelişkileri (3.000/5.000, iade) dürüst işaretledi; kaynak bağlantıları tam. Eksi: model adını yazmadı; Omur sonsözünü okumadı; 1960 davasını atladı. |
+| 4 | ChatGPT Derin Araştırma (GPT-6) | 3 | Rapor tamamlanmadı (kendisi söyledi); sadece 6 madde ve bağlantı. |
