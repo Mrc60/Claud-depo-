@@ -1,48 +1,30 @@
 {
  "bolum": "168",
  "min_w": 300,
- "sorgular": [],
+ "sorgular": [
+  "Milliyet gazetesi 1933",
+  "Cumhuriyet gazetesi 1933",
+  "Kılıç Ali Bey",
+  "Kılıç Ali 1930",
+  "İsmet İnönü 1933",
+  "Babıali Istanbul",
+  "printing press Turkey 1930s",
+  "matbaa 1930",
+  "Istanbul 1933 film",
+  "Istanbul newsreel 1930s",
+  "Topkapı city walls Istanbul old",
+  "Karabekir interview room",
+  "Türkiye Yayınevi",
+  "Grand National Assembly Turkey 1946",
+  "Ankara parliament 1940s",
+  "Cumhuriyet gazetesi 1960",
+  "Istanbul courthouse 1960s"
+ ],
  "incele": [],
  "indir": [
   {
-   "file": "File:Karabekir with orphans in Sarikamish.jpg",
-   "ad": "168_yetimler_sarikamis.jpg"
-  },
-  {
-   "file": "File:Karabekir with student girls.jpg",
-   "ad": "168_kiz_ogrenciler.jpg"
-  },
-  {
-   "file": "File:Musa Kâzım Karabekir.jpg",
-   "ad": "168_portre_1939b.jpg"
-  },
-  {
-   "file": "File:Kazım Karabekir.jpg",
-   "ad": "168_portre_1939.jpg"
-  },
-  {
-   "file": "File:Kazim karabekir speaker.jpg",
-   "ad": "168_meclis_baskani.jpg"
-  },
-  {
-   "file": "File:Kiazim Karabekir Pasha with Djemaliye.jpg",
-   "ad": "168_uniformali.jpg"
-  },
-  {
-   "file": "File:Kâzım Karabekir.jpg",
-   "ad": "168_kalpakli.jpg"
-  },
-  {
-   "file": "File:Karabekir Pasha.jpg",
-   "ad": "168_oval_portre.jpg"
-  },
-  {
-   "file": "File:Karabekir ve Gürbüz Çocuklar Ordusu.jpg",
-   "ad": "168_gurbuz_cocuklar.jpg"
-  },
-  {
-   "file": "File:Karabekir, Ali Hikmet, Mustafa Kemal in Balıkesir in 1923.jpg",
-   "ad": "168_balikesir1923.jpg"
+   "file": "File:Karabekir in his room during an interview.jpg",
+   "ad": "168_odasinda_roportaj.jpg"
   }
  ]
 }
