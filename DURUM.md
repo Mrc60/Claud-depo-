@@ -851,3 +851,4 @@ TEK1: "hemen senle video yapmayacağım, eksiksiz kaydet". Video YAPILMADI; plan
 - ONAY 162 görsel: TEK1 11.12 05:20 "Başlat bulamazsan depoya bak ora da da yoksa yapacak bir şey yok senaryoya geçeriz". Eksikler: IV. Murad, eski Cezayir, 1950 pulu, Ortaylı. Önce Commons, yoksa depodan; ses/video başlamaz. Hesap: 2
 
 - #166 Piri Reis: video r259 TEK1'e gönderildi 13.12 11:40 (TESLİM-166-OK-ec97db). v1 r258'de 2 harita kesitinde beyaz köşe vardı, Hesap 3 kendisi buldu, gönderilmeden düzeltildi. TEK1 onayı bekleniyor; set/kapak onaydan sonra. Hesap: 3
+- 13.12.2026 12:1x (Hesap 3) #166 set verildi (arastirma/set166.txt, kontrol.py set 0 hata, FB/IG 348 bayt). Kapak görselleri: 1 1513 haritası, 2 Hint Okyanusu donanma minyatürü, 3 Kitab-ı Bahriye İstanbul. Önerilen kapak renk: deniz turkuazı #2F8F8A / pusula kırmızısı #8E2B24; ton sıcak parşömen. Başlık TEK1 onayı bekleniyor. Hesap: 3
