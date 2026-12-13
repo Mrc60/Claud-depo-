@@ -1,20 +1,112 @@
 {
- "bolum": "169",
- "min_w": 300,
- "sorgular": [
-  "Dolmabahçe Palace 19th century",
-  "Dolmabahce Palace Abdullah Freres",
-  "Dolmabahçe Sébah Joaillier",
-  "Dolmabahce Palace Robertson",
-  "Abdülmecid I portrait",
-  "Abdülaziz portrait photograph",
-  "Balyan architect",
-  "Ottoman bond 1854",
-  "Ottoman Public Debt Administration building",
-  "Crimean War Roger Fenton",
-  "Çırağan Palace old photo",
-  "Beylerbeyi Palace old photo"
- ],
+ "bolum": 169,
+ "min_w": 500,
+ "sorgular": [],
  "incele": [],
- "indir": []
+ "indir": [
+  {
+   "file": "File:Swoboda-shopping in harem mid19th.jpg",
+   "ad": "169_01.jpg"
+  },
+  {
+   "file": "File:Guillaume Berggren - Dolmabahçe Palace and German Embassy - Google Art Project.jpg",
+   "ad": "169_05.jpg"
+  },
+  {
+   "file": "File:Robertson & Beato - Dolmabahçe Palace Imperial Gate - Google Art Project.jpg",
+   "ad": "169_06.jpg"
+  },
+  {
+   "file": "File:Dolmabahçe Palace and its Theatre - Google Art Project.jpg",
+   "ad": "169_07.jpg"
+  },
+  {
+   "file": "File:Robertson & Beato - Dolmabahçe Palace and Mosque - Google Art Project.jpg",
+   "ad": "169_08.jpg"
+  },
+  {
+   "file": "File:Gezicht op Istanbul met centraal het Paleis van de Sultan aan de Bosporus Palais du Sultan au Bosphore. (titel op object), RP-F-F01141-CC.jpg",
+   "ad": "169_13.jpg"
+  },
+  {
+   "file": "File:Palais Imperial à Dolma-Bagtché, Bosphore - DPLA - e541cff04d891e5de507c373f9bf90d9.jpg",
+   "ad": "169_14.jpg"
+  },
+  {
+   "file": "File:Vue générale du Palais de Dolma-Bagtché au Bospore - DPLA - d1e5b9bc85c0c52979804151991d5ab5.jpg",
+   "ad": "169_15.jpg"
+  },
+  {
+   "file": "File:Sultan Abdülmecid - Google Art Project.jpg",
+   "ad": "169_16.jpg"
+  },
+  {
+   "file": "File:Sultan Abdülmecid - Google Art Project (610084).jpg",
+   "ad": "169_17.jpg"
+  },
+  {
+   "file": "File:BASA-516K-1-2080-31-Abdülmecid I.JPG",
+   "ad": "169_19.jpg"
+  },
+  {
+   "file": "File:Abdulmecid I by Rupen Manas.jpg",
+   "ad": "169_20.jpg"
+  },
+  {
+   "file": "File:Abdülmecid Litho.jpg",
+   "ad": "169_21.jpg"
+  },
+  {
+   "file": "File:Sir David Wilkie (1785-1841) - Abd-ul-Mejid (1823-1861), Sultan of Turkey - RCIN 407268 - Royal Collection.jpg",
+   "ad": "169_23.jpg"
+  },
+  {
+   "file": "File:I. Abdülmecid.jpg",
+   "ad": "169_24.jpg"
+  },
+  {
+   "file": "File:The Crimean War, 1854 - 1856 Q71609.jpg",
+   "ad": "169_53.jpg"
+  },
+  {
+   "file": "File:Crimean War 1854-56 Q71100.jpg",
+   "ad": "169_54.jpg"
+  },
+  {
+   "file": "File:Crimean War 1854-56 Q71611.jpg",
+   "ad": "169_55.jpg"
+  },
+  {
+   "file": "File:Crimean War 1854-56 Q71136.jpg",
+   "ad": "169_56.jpg"
+  },
+  {
+   "file": "File:Crimean War 1854-56 Q71091.jpg",
+   "ad": "169_57.jpg"
+  },
+  {
+   "file": "File:Crimean War 1854-56 Q71542.jpg",
+   "ad": "169_59.jpg"
+  },
+  {
+   "file": "File:Crimean War 1854-56 Q71457.jpg",
+   "ad": "169_60.jpg"
+  },
+  {
+   "file": "File:Party of French and English soldiers, Crimean War.jpg",
+   "ad": "169_63.jpg"
+  },
+  {
+   "file": "File:Album Constantinople 1.jpg",
+   "ad": "169_65.jpg"
+  },
+  {
+   "file": "File:Album Constantinople 2.jpg",
+   "ad": "169_66.jpg"
+  },
+  {
+   "file": "File:Beylerbeyi-palace.jpg",
+   "ad": "169_68.jpg"
+  }
+ ]
 }
