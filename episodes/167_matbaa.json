@@ -1,0 +1,838 @@
+{
+ "series": "Sıradan Değil",
+ "voice": "ana",
+ "takip_cagrisi": false,
+ "surum": 1,
+ "episode": 167,
+ "slug": "matbaa",
+ "title": "Osmanlı'da matbaa yasak mıydı",
+ "youtube_title": "",
+ "youtube_description": "",
+ "sources": [
+  "K. Beydilli, 'Matbaa', TDV İslâm Ansiklopedisi",
+  "K. Beydilli, 'Müteferrika Matbaası', TDV İslâm Ansiklopedisi",
+  "O. Sabev, OTAM 58 (2025)",
+  "O. Sabev, The Müteferrika Press (2025)",
+  "O. Özkul (2014)",
+  "S. Sümbül, Bilgi ve Belge Araştırmaları 10 (2018)",
+  "M. Gündüz, Vakıflar Dergisi 12 (1978)"
+ ],
+ "acilis": "MATBAA YASAK\nMIYDI?",
+ "dis_ses": {
+  "file": "assets/ses/167_matbaa.mp3",
+  "kesimler": [
+   [
+    [
+     0.0,
+     6.7
+    ]
+   ],
+   [
+    [
+     6.7,
+     14.22
+    ]
+   ],
+   [
+    [
+     14.22,
+     19.46
+    ]
+   ],
+   [
+    [
+     19.46,
+     24.74
+    ]
+   ],
+   [
+    [
+     24.74,
+     31.92
+    ]
+   ],
+   [
+    [
+     31.92,
+     36.66
+    ]
+   ],
+   [
+    [
+     36.66,
+     42.5
+    ]
+   ],
+   [
+    [
+     42.5,
+     48.38
+    ]
+   ],
+   [
+    [
+     48.38,
+     53.92
+    ]
+   ],
+   [
+    [
+     53.92,
+     58.68
+    ]
+   ],
+   [
+    [
+     58.68,
+     63.94
+    ]
+   ],
+   [
+    [
+     63.94,
+     69.2
+    ]
+   ],
+   [
+    [
+     69.2,
+     74.52
+    ]
+   ],
+   [
+    [
+     74.52,
+     79.46
+    ]
+   ],
+   [
+    [
+     79.46,
+     84.3
+    ]
+   ],
+   [
+    [
+     84.3,
+     89.26
+    ]
+   ],
+   [
+    [
+     89.26,
+     94.0
+    ]
+   ],
+   [
+    [
+     94.0,
+     100.75
+    ]
+   ]
+  ]
+ },
+ "segments": [
+  {
+   "say": "Osmanlıda matbaanın yasak olduğu söylenir. İkinci Bayezidin yasakladığı, Yavuz Sultan Selimin de",
+   "caption": "Osmanlı'da matbaanın yasak olduğu söylenir. İkinci Bayezid'in yasakladığı, Yavuz Sultan Selim'in de",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Padişah meclisi minyatürü",
+   "bolumler": [
+    {
+     "start": 0.0,
+     "end": 3.32,
+     "n": 5
+    },
+    {
+     "start": 3.32,
+     "end": 5.26,
+     "n": 3
+    },
+    {
+     "start": 5.26,
+     "end": 6.7,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/167_bayezid2.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "II. Bayezid'in meclisi, minyatür, İstanbul, yak. 1495 · Topkapı Sarayı Müzesi H.1123 · Commons, kamu malı",
+    "kaynak": "II. Bayezid'in meclisi, minyatür, İstanbul, yak. 1495 · Topkapı Sarayı Müzesi H.1123 · Commons, kamu malı",
+    "lisans": "PD",
+    "onay": {
+     "renkli": "TEK1 13.12.2026 16:4x 'Renkli kalsın' (harita, kitap sayfası, minyatür)"
+    }
+   }
+  },
+  {
+   "say": "bu yasağı yenilediği anlatılır. Ama bu fermanları doğrulayan tek bir Osmanlı belgesi bugüne kadar bulunamadı.",
+   "caption": "bu yasağı yenilediği anlatılır. Ama bu fermanları doğrulayan tek bir Osmanlı belgesi bugüne kadar bulunamadı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Altın süslemeli el yazması belge sayfaları",
+   "bolumler": [
+    {
+     "start": 6.7,
+     "end": 8.98,
+     "n": 4
+    },
+    {
+     "start": 8.98,
+     "end": 11.08,
+     "n": 5
+    },
+    {
+     "start": 11.08,
+     "end": 14.22,
+     "n": 6
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/167_vakfiye.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Mihrimah Sultan vakfiyesi, 16. yüzyıl el yazması · Commons, kamu malı",
+    "kaynak": "Mihrimah Sultan vakfiyesi, 16. yüzyıl el yazması · Commons, kamu malı",
+    "lisans": "PD",
+    "yaklas": {
+     "hedef": [
+      0.5,
+      0.45
+     ],
+     "son": 0.4
+    },
+    "onay": {
+     "renkli": "TEK1 13.12.2026 16:4x 'Renkli kalsın' (harita, kitap sayfası, minyatür)"
+    }
+   }
+  },
+  {
+   "say": "Üstelik İstanbulda matbaa İbrahim Müteferrikadan çok önce vardı.",
+   "caption": "Üstelik İstanbul'da matbaa İbrahim Müteferrika'dan çok önce vardı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "İstanbul'un kuşbakışı planı ve limanı",
+   "bolumler": [
+    {
+     "start": 14.22,
+     "end": 17.66,
+     "n": 5
+    },
+    {
+     "start": 17.66,
+     "end": 19.46,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/167_istanbul_rijks.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "İstanbul planı ve görünümü, 18. yüzyıl gravürü · Rijksmuseum · Commons, CC0",
+    "kaynak": "İstanbul planı ve görünümü, 18. yüzyıl gravürü · Rijksmuseum · Commons, CC0",
+    "lisans": "CC0",
+    "onay": {
+     "renkli": "TEK1 13.12.2026 16:4x 'Renkli kalsın' (harita, kitap sayfası, minyatür)"
+    }
+   }
+  },
+  {
+   "say": "1493te İspanyadan göç eden Yahudiler İbranice kitap basmaya başladı.",
+   "caption": "1493'te İspanya'dan göç eden Yahudiler İbranice kitap basmaya başladı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Denizden İstanbul siluetine bakış",
+   "bolumler": [
+    {
+     "start": 19.46,
+     "end": 22.26,
+     "n": 5
+    },
+    {
+     "start": 22.26,
+     "end": 24.74,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/167_istanbul1780.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "İstanbul, G. M. Probst gravürü, 1780 · Commons, kamu malı",
+    "kaynak": "İstanbul, G. M. Probst gravürü, 1780 · Commons, kamu malı",
+    "lisans": "PD",
+    "onay": {
+     "renkli": "TEK1 13.12.2026 16:4x 'Renkli kalsın' (harita, kitap sayfası, minyatür)"
+    }
+   }
+  },
+  {
+   "say": "Daha sonra Ermeni ve Rum matbaaları da kuruldu. Türkçe kitap basımı ise çok daha geç başladı.",
+   "caption": "Daha sonra Ermeni ve Rum matbaaları da kuruldu. Türkçe kitap basımı ise çok daha geç başladı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Haliç ve İstanbul'un planı",
+   "bolumler": [
+    {
+     "start": 24.74,
+     "end": 26.38,
+     "n": 5
+    },
+    {
+     "start": 26.38,
+     "end": 28.14,
+     "n": 3
+    },
+    {
+     "start": 28.14,
+     "end": 30.06,
+     "n": 5
+    },
+    {
+     "start": 30.06,
+     "end": 31.92,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/167_istanbul_18yy.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Constantinopolis amplissima, 18. yüzyıl gravürü · Salzburg Üniversitesi · Commons, kamu malı",
+    "kaynak": "Constantinopolis amplissima, 18. yüzyıl gravürü · Salzburg Üniversitesi · Commons, kamu malı",
+    "lisans": "PD",
+    "onay": {
+     "renkli": "TEK1 13.12.2026 16:4x 'Renkli kalsın' (harita, kitap sayfası, minyatür)"
+    }
+   }
+  },
+  {
+   "say": "1727de İbrahim Müteferrika matbaa kurmak için fetva aldı.",
+   "caption": "1727'de İbrahim Müteferrika matbaa kurmak için fetva aldı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Müteferrika büstü ve bastığı kitapların listesi",
+   "bolumler": [
+    {
+     "start": 31.92,
+     "end": 35.1,
+     "n": 5
+    },
+    {
+     "start": 35.1,
+     "end": 36.66,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/167_bust.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "İbrahim Müteferrika büstü, Sahaflar Çarşısı (günümüz) · Commons, CC BY-SA 4.0 (Janabaevazizbek)",
+    "kaynak": "İbrahim Müteferrika büstü, Sahaflar Çarşısı (günümüz) · Commons, CC BY-SA 4.0 (Janabaevazizbek)",
+    "lisans": "CC BY-SA 4.0",
+    "onay": {
+     "renkli": "TEK1 13.12.2026 16:4x 'Renkli kalsın'; günümüz fotoğrafı renkli kalır (kural 08.12), altyazı (günümüz)"
+    }
+   }
+  },
+  {
+   "say": "Gerekçe, kitapların kısa zamanda çoğalması ve ucuza alınmasıydı. Basılacak eserleri",
+   "caption": "Gerekçe, kitapların kısa zamanda çoğalması ve ucuza alınmasıydı. Basılacak eserleri",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Açık basma kitap, resimli sayfa",
+   "bolumler": [
+    {
+     "start": 36.66,
+     "end": 39.52,
+     "n": 5
+    },
+    {
+     "start": 39.52,
+     "end": 41.44,
+     "n": 3
+    },
+    {
+     "start": 41.44,
+     "end": 42.5,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/167_hindigarbi.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Tarih-i Hind-i Garbi, Müteferrika baskısı, 1730 · Commons, CC BY-SA 4.0 (氏子)",
+    "kaynak": "Tarih-i Hind-i Garbi, Müteferrika baskısı, 1730 · Commons, CC BY-SA 4.0 (氏子)",
+    "lisans": "CC BY-SA 4.0",
+    "onay": {
+     "renkli": "TEK1 13.12.2026 16:4x 'Renkli kalsın' (harita, kitap sayfası, minyatür)"
+    }
+   }
+  },
+  {
+   "say": "denetlemek için ulemadan dört kişi görevlendirildi. Ama en ilginç ayrıntı şu.",
+   "caption": "denetlemek için ulemadan dört kişi görevlendirildi. Ama en ilginç ayrıntı şu.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Süslemeli hat levhası",
+   "bolumler": [
+    {
+     "start": 42.5,
+     "end": 44.72,
+     "n": 5
+    },
+    {
+     "start": 44.72,
+     "end": 48.38,
+     "n": 6
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/167_hat_rasim.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Eğrikapılı Mehmed Râsim'in hat kompozisyonu, 18. yüzyıl · Commons, kamu malı",
+    "kaynak": "Eğrikapılı Mehmed Râsim'in hat kompozisyonu, 18. yüzyıl · Commons, kamu malı",
+    "lisans": "PD",
+    "onay": {
+     "renkli": "TEK1 13.12.2026 16:4x 'Renkli kalsın' (harita, kitap sayfası, minyatür)"
+    }
+   }
+  },
+  {
+   "say": "Tefsir, hadis, fıkıh ve kelam kitaplarının basılmaması şartını Müteferrika",
+   "caption": "Tefsir, hadis, fıkıh ve kelam kitaplarının basılmaması şartını Müteferrika",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Basma kitabın ilk sayfası",
+   "bolumler": [
+    {
+     "start": 48.38,
+     "end": 49.86,
+     "n": 2
+    },
+    {
+     "start": 49.86,
+     "end": 52.28,
+     "n": 5
+    },
+    {
+     "start": 52.28,
+     "end": 53.92,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/167_vankulu.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Vankulu Lügati, Müteferrika matbaasının ilk kitabı, 1729 · Millî Kütüphane · Commons, kamu malı",
+    "kaynak": "Vankulu Lügati, Müteferrika matbaasının ilk kitabı, 1729 · Millî Kütüphane · Commons, kamu malı",
+    "lisans": "PD",
+    "yaklas": {
+     "hedef": [
+      0.5,
+      0.45
+     ],
+     "son": 0.4
+    },
+    "onay": {
+     "renkli": "TEK1 13.12.2026 16:4x 'Renkli kalsın' (harita, kitap sayfası, minyatür)"
+    }
+   }
+  },
+  {
+   "say": "kendi dilekçesinde yazmıştı. Hattatların kalemlerini tabuta koyup cenaze",
+   "caption": "kendi dilekçesinde yazmıştı. Hattatların kalemlerini tabuta koyup cenaze",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Hattatın yazdığı süslü icazet sayfası",
+   "bolumler": [
+    {
+     "start": 53.92,
+     "end": 55.68,
+     "n": 3
+    },
+    {
+     "start": 55.68,
+     "end": 58.68,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/167_icazet1.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Hattat icazetnamesi, Muhammed Es'ad Yesârî, 18. yüzyıl · Topkapı Sarayı Müzesi · Commons, kamu malı",
+    "kaynak": "Hattat icazetnamesi, Muhammed Es'ad Yesârî, 18. yüzyıl · Topkapı Sarayı Müzesi · Commons, kamu malı",
+    "lisans": "PD",
+    "onay": {
+     "renkli": "TEK1 13.12.2026 16:4x 'Renkli kalsın' (harita, kitap sayfası, minyatür)"
+    }
+   }
+  },
+  {
+   "say": "alayı düzenlediği de anlatılır. Ancak bu hikâyeyi doğrulayan bir belge yok.",
+   "caption": "alayı düzenlediği de anlatılır. Ancak bu hikâyeyi doğrulayan bir belge yok.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Masada yazı yazan kâtipler",
+   "bolumler": [
+    {
+     "start": 58.68,
+     "end": 60.72,
+     "n": 4
+    },
+    {
+     "start": 60.72,
+     "end": 62.74,
+     "n": 5
+    },
+    {
+     "start": 62.74,
+     "end": 63.94,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/167_nakkashane.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Saray kitap atölyesinde yazı yazanlar, minyatür, 1595-1603 · Topkapı Sarayı Müzesi H.1609 · Commons, kamu malı",
+    "kaynak": "Saray kitap atölyesinde yazı yazanlar, minyatür, 1595-1603 · Topkapı Sarayı Müzesi H.1609 · Commons, kamu malı",
+    "lisans": "PD",
+    "onay": {
+     "renkli": "TEK1 13.12.2026 16:4x 'Renkli kalsın' (harita, kitap sayfası, minyatür)"
+    }
+   }
+  },
+  {
+   "say": "Matbaa ilk kitabını 1729da bastı. 1742ye kadar",
+   "caption": "Matbaa ilk kitabını 1729'da bastı. 1742'ye kadar",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Müteferrika'nın bastığı harita",
+   "bolumler": [
+    {
+     "start": 63.94,
+     "end": 67.68,
+     "n": 5
+    },
+    {
+     "start": 67.68,
+     "end": 69.2,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/167_harita_hint1728.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Hint Okyanusu ve Çin Denizi haritası, Müteferrika baskısı, 1728 · Commons, kamu malı",
+    "kaynak": "Hint Okyanusu ve Çin Denizi haritası, Müteferrika baskısı, 1728 · Commons, kamu malı",
+    "lisans": "PD",
+    "onay": {
+     "renkli": "TEK1 13.12.2026 16:4x 'Renkli kalsın' (harita, kitap sayfası, minyatür)"
+    }
+   }
+  },
+  {
+   "say": "yalnızca on yedi eser yayımlandı. Müteferrika hayatını kaybettiğinde ise",
+   "caption": "yalnızca on yedi eser yayımlandı. Müteferrika hayatını kaybettiğinde ise",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Elle boyanmış basma harita",
+   "bolumler": [
+    {
+     "start": 69.2,
+     "end": 71.96,
+     "n": 4
+    },
+    {
+     "start": 71.96,
+     "end": 74.52,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/167_cihannuma_japonya.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Cihannümâ'da Japonya haritası, Müteferrika baskısı, 1732 · Commons, kamu malı",
+    "kaynak": "Cihannümâ'da Japonya haritası, Müteferrika baskısı, 1732 · Commons, kamu malı",
+    "lisans": "PD",
+    "onay": {
+     "renkli": "TEK1 13.12.2026 16:4x 'Renkli kalsın' (harita, kitap sayfası, minyatür)"
+    }
+   }
+  },
+  {
+   "say": "binden fazla kitap hâlâ satılmamış depoda bekliyordu. Ölümünden",
+   "caption": "binden fazla kitap hâlâ satılmamış depoda bekliyordu. Ölümünden",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Basma İran haritası",
+   "bolumler": [
+    {
+     "start": 74.52,
+     "end": 77.32,
+     "n": 5
+    },
+    {
+     "start": 77.32,
+     "end": 79.46,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/167_iran_harita.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "İran haritası, Müteferrika baskısı · Commons, kamu malı",
+    "kaynak": "İran haritası, Müteferrika baskısı · Commons, kamu malı",
+    "lisans": "PD",
+    "onay": {
+     "renkli": "TEK1 13.12.2026 16:4x 'Renkli kalsın' (harita, kitap sayfası, minyatür)"
+    }
+   }
+  },
+  {
+   "say": "sonra matbaa uzun yıllar neredeyse hiç çalışmadı. Sizce",
+   "caption": "sonra matbaa uzun yıllar neredeyse hiç çalışmadı. Sizce",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Müteferrika'nın mezar taşı",
+   "bolumler": [
+    {
+     "start": 79.46,
+     "end": 82.26,
+     "n": 5
+    },
+    {
+     "start": 82.26,
+     "end": 84.3,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/167_mezar.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "İbrahim Müteferrika'nın kabri, Galata (günümüz) · Commons, CC BY-SA 4.0 (Tarih)",
+    "kaynak": "İbrahim Müteferrika'nın kabri, Galata (günümüz) · Commons, CC BY-SA 4.0 (Tarih)",
+    "lisans": "CC BY-SA 4.0",
+    "onay": {
+     "renkli": "TEK1 13.12.2026 16:4x 'Renkli kalsın'; günümüz fotoğrafı renkli kalır (kural 08.12), altyazı (günümüz)"
+    }
+   }
+  },
+  {
+   "say": "Osmanlıda matbaanın gecikmesinin asıl nedeni dinî kitaplara getirilen sınır",
+   "caption": "Osmanlı'da matbaanın gecikmesinin asıl nedeni dinî kitaplara getirilen sınır",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Renkli basma İran haritası",
+   "bolumler": [
+    {
+     "start": 84.3,
+     "end": 87.4,
+     "n": 5
+    },
+    {
+     "start": 87.4,
+     "end": 89.26,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/167_iran_renkli.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "İran haritası, Müteferrika baskısı, elle boyanmış nüsha · Commons, CC0",
+    "kaynak": "İran haritası, Müteferrika baskısı, elle boyanmış nüsha · Commons, CC0",
+    "lisans": "CC0",
+    "onay": {
+     "renkli": "TEK1 13.12.2026 16:4x 'Renkli kalsın' (harita, kitap sayfası, minyatür)"
+    }
+   }
+  },
+  {
+   "say": "mıydı, yoksa kitap satın alacak okurun azlığı mı? Düşüncelerinizi",
+   "caption": "mıydı, yoksa kitap satın alacak okurun azlığı mı? Düşüncelerinizi",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Basma harita kesiti",
+   "bolumler": [
+    {
+     "start": 89.26,
+     "end": 91.46,
+     "n": 5
+    },
+    {
+     "start": 91.46,
+     "end": 94.0,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/167_cihannuma_cerkes.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Cihannümâ'da Çerkezya haritası, Müteferrika baskısı, 1732 · Commons, kamu malı",
+    "kaynak": "Cihannümâ'da Çerkezya haritası, Müteferrika baskısı, 1732 · Commons, kamu malı",
+    "lisans": "PD",
+    "onay": {
+     "renkli": "TEK1 13.12.2026 16:4x 'Renkli kalsın' (harita, kitap sayfası, minyatür)"
+    }
+   }
+  },
+  {
+   "say": "yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "caption": "yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kabir levhası: ilk Türk matbaası ve 17 kitap",
+   "bolumler": [
+    {
+     "start": 94.0,
+     "end": 95.64,
+     "n": 2
+    },
+    {
+     "start": 95.64,
+     "end": 97.9,
+     "n": 3
+    },
+    {
+     "start": 97.9,
+     "end": 100.75,
+     "n": 6
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/167_mezar_levha.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Müteferrika kabrindeki açıklama levhası (günümüz) · Commons, CC BY-SA 4.0 (Ahmet Yurtbakan)",
+    "kaynak": "Müteferrika kabrindeki açıklama levhası (günümüz) · Commons, CC BY-SA 4.0 (Ahmet Yurtbakan)",
+    "lisans": "CC BY-SA 4.0",
+    "onay": {
+     "renkli": "TEK1 13.12.2026 16:4x 'Renkli kalsın'; günümüz fotoğrafı renkli kalır (kural 08.12), altyazı (günümüz)"
+    }
+   }
+  }
+ ]
+}
