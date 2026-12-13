@@ -1,20 +1,20 @@
 {
- "bolum": "168",
+ "bolum": "169",
  "min_w": 300,
- "sorgular": [],
+ "sorgular": [
+  "Dolmabahçe Palace 19th century",
+  "Dolmabahce Palace Abdullah Freres",
+  "Dolmabahçe Sébah Joaillier",
+  "Dolmabahce Palace Robertson",
+  "Abdülmecid I portrait",
+  "Abdülaziz portrait photograph",
+  "Balyan architect",
+  "Ottoman bond 1854",
+  "Ottoman Public Debt Administration building",
+  "Crimean War Roger Fenton",
+  "Çırağan Palace old photo",
+  "Beylerbeyi Palace old photo"
+ ],
  "incele": [],
- "indir": [
-  {
-   "file": "File:2021-02-01 Karabekir Museum 1.jpg",
-   "ad": "168_muze_kitaplik.jpg"
-  },
-  {
-   "file": "File:162021-02-01 Karabekir Museum 2.jpg",
-   "ad": "168_muze_masa.jpg"
-  },
-  {
-   "file": "File:2021-02-01 Karabekir Museum 3.jpg",
-   "ad": "168_muze_dis.jpg"
-  }
- ]
+ "indir": []
 }
