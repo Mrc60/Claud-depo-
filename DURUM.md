@@ -884,3 +884,4 @@ TEK1: "hemen senle video yapmayacağım, eksiksiz kaydet". Video YAPILMADI; plan
 - ONAY 169 araştırma doğrulama: TEK1 01:52 4 rapor gönderdi (Genspark, Base44, ChatGPT GPT-6, Manus); 01:2x karar soruma cevap yazmadı, raporları göndermesi 1. seçenek (Dolmabahçe kalsın, saraya odaklı, #116 borç tarihçesi tekrar edilmez) olarak alındı, raporda yazıldı. Hesap: 3
 - ONAY 169 senaryo: TEK1 02:15 "Geç" (02:06 "Sence hangisi" sorusuna önerim 1: işçiler tek kaynak, girmez; senaryodan önce işçiler için 2. kaynak araması). Hesap: 3
 - ONAY 169 senaryo v1 onaylandı + görsel indirme: TEK1 02:44 "Tamam kalsın sesi veriyorum" (1855 eklenmedi; 02:2x mesajımda "onaylarsan görsel indirme ve taramaya geçerim" demiştim). Hesap: 3
+- ONAY 169 ses + video üretimi: TEK1 02:49 sesi gönderdi (02:44 "Tamam kalsın sesi veriyorum"; kural #152: ses gelince videoya geçilir). Ses 72,99 sn, dokunulmadı. Hesap: 3
