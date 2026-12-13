@@ -1,5 +1,5 @@
 # #167 — 3 KONTROL (Claude ilk taslak) — Hesap 3, 13.12.2026
-senaryo_md5: 00f6736ca311163705ae50febe64cf77
+senaryo_md5: 007a13ce9028b098c63e246f13a3935e
 
 ## 1. KAYNAK
 - Her cümle 167_kaynak_tablosu.md'de kaynağından yeniden açıldı (TDVM, TDVMM, SAB, SAB25 kısmi, OZK, SUM, GUN; hepsini ben okudum). kontrol.py kaynak 0 hata.
@@ -21,4 +21,11 @@ SONUÇ: TEMİZ
 - "Müteferrika dilekçesinde kendisi yazdı": SUM risale metni ve GUN dilekçe; "ulema dayattı" ya da "Müteferrika istemedi" iması kurulmuyor, sadece şartın kimin metninde geçtiği söyleniyor.
 - Kapanış sorusu videoda cevaplanmıyor; iki yorum (dinî kitap sınırı / okur azlığı) da kaynaklı tartışma.
 - Ara soru yok (yalnız kapanış). "Öldü" yok ("hayatını kaybettiğinde").
+SONUÇ: TEMİZ
+
+## GPT/TEK1 metni dönüşü (TEK1 16:07) — 3 kontrol yeniden
+- KAYNAK: Yeni cümleler tek tek tabloya işlendi (kontrol.py kaynak 0 hata). "Gerekçe, kitapların daha hızlı ve ucuza basılmasıydı" → fetva "çok nüsha çıkar, ucuza alınır" diyor: "kısa zamanda çoğalması ve ucuza alınmasıydı" yapıldı. "dört ulema" → "ulemadan dört kişi" (ulema çoğul). "depolarda" → "depoda" (TDVMM tek depo/oda). "yalnızca on yedi" TEK1 metninde kaldı (sayı belgeli; "yalnızca" değerlendirme, yanıltıcı değil).
+- HUKUK: değişiklik yok; yasak "anlatılır" iddia olarak, tabut "anlatılır + belge yok". Temiz.
+- ANLAM: Ara soru kuralı (TEK1 11.12): "Osmanlı'da matbaa gerçekten yasak mıydı?" → "Osmanlıda matbaanın yasak olduğu söylenir."; "Peki, Türkçe kitap basımı neden gecikti?" → "Türkçe kitap basımı ise çok daha geç başladı." Kapanış "Peki, ... neydi: ... mı, yoksa ... mı?" → "Sizce ... sınır mıydı, yoksa ... okurun azlığı mı?". "Müteferrika öldüğünde" → "hayatını kaybettiğinde" (ölüm dili kuralı). Sabit kapanış birebir ve [calm] ile ("Siz ne düşünüyorsunuz? Yorumlarda buluşalım. ... unutmayın." değiştirildi).
+- Seslendirme: kesme işaretleri kaldırıldı (Osmanlıda, Bayezidin, Selimin, İstanbulda, Müteferrikadan, 1493te, İspanyadan, 1727de, 1729da, 1742ye); soru sonrası [short pause]; etiketler tek kelime.
 SONUÇ: TEMİZ

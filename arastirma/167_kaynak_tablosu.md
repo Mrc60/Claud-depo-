@@ -11,23 +11,23 @@ GUN = Mahmut Gündüz, Vakıflar Dergisi 12 (1978) — ben okudum
 
 | cümle | kaynak | birebir ifade |
 |---|---|---|
-| Osmanlıda matbaanın padişah fermanıyla yasaklandığı anlatılır. | TDVM; SAB | TDVM: "yasaklanmış olduğu ileri sürülmüş"; SAB: "claims that Sultan Bayezid II ... issued a ferman in 1483" |
-| Ama o fermanın kendisi bugüne kadar hiçbir arşivde bulunamadı. | SAB; TDVM | SAB: "no archival evidence has been found to support his claim"; TDVM: "belgelemek mümkün değildir" |
-| İddiaya göre İkinci Bayezid matbaayı yasaklamış, Yavuz Sultan Selim de bu yasağı yenilemişti. | SAB; TDVM | SAB: "the next sultan, Selim I, confirmed this ferman in 1515"; TDVM: "II. Bayezid ve Yavuz Sultan Selim dönemlerinde" |
-| Ancak bunu doğrulayan tek bir Osmanlı belgesi yok. | SAB; TDVM | (yukarıdaki gibi) |
-| Üstelik İstanbulda bilinen ilk kitap çok daha önce, 1493te basıldı. | TDVM; OZK | TDVM: Arba'ah Turim 13 Aralık 1493, şehrin Yahudi matbaasının ilk ürünü; OZK: "1493 tarihinde İstanbul'da bir matbaa kurmasıyla" |
-| İspanyadan göç eden Yahudiler İbranice kitap bastı. | OZK; SUM | OZK: "İspanya'dan göç eden Seferad Yahudilerinin"; SUM: "İspanyol (seferad) Yahudileri tarafından İstanbul'a getirilmiş" |
-| Ardından Ermeni ve Rum matbaaları da kuruldu. | SUM; OZK | SUM: "bunu Rum ve Ermeni cemaatlerinin kendi matbaalarını açmaları takip etmiş"; OZK: "İstanbul'daki ilk Ermeni matbaası ise 1567'de kurulur" |
-| Türkçe kitap basmak için izin isteyen ise İbrahim Müteferrika oldu. | GUN; OZK | GUN: Müteferrika'nın dilekçesi ("basmağa izni şeriflerini ... hattı hümayun verilmesi"); OZK: "padişahın iznini talep etmekte" |
-| 1727de Şeyhülislam bir fetva verdi. | OZK; TDVMM | OZK: "7 Temmuz 1727'de Şeyhülislam Yenişehirli Abdullah Efendi bir fetva verdi"; TDVMM: 1139/1727 berat ve fetva |
-| Fetvaya göre matbaa sayesinde kısa zamanda çok kitap basılacak, kitaplar ucuza alınacaktı. | OZK; GUN | fetva: "zaman-ı kalilde bila-meşakkat nüsha-ı kesire hâsıla olup kesret-i kütüb rahis baha ile temellüke bâis olur" (iki yayında da) |
-| Basılacak kitapları denetlemek için de ulemadan dört kişi görevlendirildi. | OZK; TDVMM | OZK: "ulemadan İshak Efendi, Salih Efendi ve Esat Efendi ile Kasımpaşa Şeyhi Musa Efendi tayin ediliyorlar"; TDVMM: "ulemâdan dört kişinin musahhih olması" |
-| Asıl şaşırtıcı ayrıntı ise şu. | anlatım | — |
-| Tefsir, hadis, fıkıh ve kelam kitaplarının basılmaması şartını, Müteferrika dilekçesinde kendisi yazdı. | SUM; GUN | SUM (risale vr. 70a): "fıkıh ve tefsîr ve hadîs ve kelâm kitablarından mâʻada lügat ve tarih ... kütüb basılmak bâbında izn-i hümâyûnu"; GUN: Müteferrika "basmak istediği eserlerin çeşitlerini" lügat, hikmet, heyet, tıp, coğrafya diye sayıyor; "tefsir, hadis, fıkıh ve kelam kitapları tabetmemek şartıyle" |
-| Hattatların kalemlerini bir tabuta koyup cenaze alayıyla yürüdüğü hikâye de çok anlatılır. | SAB25 s. 49; GUN | SAB25: Gerçek "claimed that the calligraphers organized a 'funeral procession' by placing paper, pens ... in a coffin", "quoted in many studies"; GUN: "Hattatlar, kâğıt ve kalemleri ... bir tabuta koyarak bir cenaze olayı tertip etmek teşebbüsleriyle" |
-| Bu olayı gösteren bir belge de bulunamadı. | SAB25; TDVM | SAB25: "Gerçek's claim ... is not documented"; TDVM: müstensihlerin karşı çıktığı iddiası "tahmine dayalı bir yakıştırmadan öteye geçmez" |
-| Matbaa ilk kitabını 1729da bastı ve 1742ye kadar on yedi eser çıkardı. | TDVMM; OZK; GUN | TDVMM: "1729-1742 arasında yirmi iki cilt", 17 eser; OZK: 17 eser, Vankulu ilk, "basılış tarihi ise 1729'dur"; GUN: "31 Ocak 1729 tarihinde, ilk kitap" |
-| Ama Müteferrika hayatını kaybettiğinde, bastığı kitaplardan binden fazlası hâlâ satılmamış hâlde depoda duruyordu. | TDVMM; SAB25 | TDVMM: "2981 kitap satılmamış halde kaydedilmiştir"; SAB25 s. 105-106: 1747 terekesinde beş eserden 1.114, Gülşen-i Hulefâ'dan 235 satılmamış nüsha |
-| Onun ölümünden sonra matbaa uzun yıllar neredeyse hiç kitap basmadı. | TDVMM; TDVR | TDVMM: ölümden sonra matbaa büyük ölçüde atıl, yalnız 1757'de Vankulu 2. baskı; TDVR: "bu girişim sürekli ve başarılı olmadı" |
-| Sizce Osmanlıda matbaayı geciktiren dinî kitap sınırı mıydı, yoksa kitap alacak okurun azlığı mı? | anlatım | soru; iki yorum: dinî kitap sınırı (SUM, GUN); talep/okur (TDVMM satış verisi, SAB25) |
+| Osmanlıda matbaanın yasak olduğu söylenir. | TDVM; SAB | TDVM: "yasaklanmış olduğu ileri sürülmüş"; SAB: "European sources also repeatedly claim that printing ... was unwelcome" |
+| İkinci Bayezidin yasakladığı, Yavuz Sultan Selimin de bu yasağı yenilediği anlatılır. | SAB; TDVM | SAB: Bayezid II ferman 1483, "Selim I, confirmed this ferman in 1515"; TDVM: "II. Bayezid ve Yavuz Sultan Selim dönemlerinde" |
+| Ama bu fermanları doğrulayan tek bir Osmanlı belgesi bugüne kadar bulunamadı. | SAB; TDVM | SAB: "no archival evidence has been found"; TDVM: "belgelemek mümkün değildir" |
+| Üstelik İstanbulda matbaa, İbrahim Müteferrikadan çok önce vardı. | TDVM; SUM | TDVM: 1493 Yahudi matbaası; SUM: "XV. yüzyılın sonlarında ... İstanbul'a getirilmiş ... nihayet 1727 yılında ilk Türk matbaası" |
+| 1493te İspanyadan göç eden Yahudiler İbranice kitap basmaya başladı. | TDVM; OZK | TDVM: Arba'ah Turim, 13 Aralık 1493; OZK: "İspanya'dan göç eden Seferad Yahudilerinin, 1493 tarihinde İstanbul'da bir matbaa kurması" |
+| Daha sonra Ermeni ve Rum matbaaları da kuruldu. | SUM; OZK | SUM: "bunu Rum ve Ermeni cemaatlerinin kendi matbaalarını açmaları takip etmiş"; OZK: "İstanbul'daki ilk Ermeni matbaası ise 1567'de kurulur" |
+| Türkçe kitap basımı ise çok daha geç başladı. | SUM; TDVM | SUM: "nihayet 1727 yılında ilk Türk matbaası İstanbul'da açılmıştır"; TDVM: 1727'de ilk Türk matbaası |
+| 1727de İbrahim Müteferrika, matbaa kurmak için fetva aldı. | OZK; TDVMM | OZK: Müteferrika "şeyhülislamın fetvasını istemektedir", "7 Temmuz 1727'de ... bir fetva verdi"; TDVMM: 1139/1727 berat ve fetva |
+| Gerekçe, kitapların kısa zamanda çoğalması ve ucuza alınmasıydı. | OZK; GUN | fetva: "zaman-ı kalilde ... nüsha-ı kesire hâsıla olup kesret-i kütüb rahis baha ile temellüke bâis olur" (iki yayında) |
+| Basılacak eserleri denetlemek için ulemadan dört kişi görevlendirildi. | OZK; TDVMM | OZK: İshak, Salih, Esat efendiler ve Kasımpaşa Şeyhi Musa Efendi; TDVMM: "ulemâdan dört kişinin musahhih olması" |
+| Ama en ilginç ayrıntı şu. | anlatım | — |
+| Tefsir, hadis, fıkıh ve kelam kitaplarının basılmaması şartını Müteferrika kendi dilekçesinde yazmıştı. | SUM; GUN | SUM vr. 70a: "fıkıh ve tefsîr ve hadîs ve kelâm kitablarından mâʻada ... kütüb basılmak bâbında izn-i hümâyûnu"; GUN: Müteferrika dilekçesinde basmak istediği eserleri lügat, hikmet, tıp, coğrafya diye sayıyor |
+| Hattatların kalemlerini tabuta koyup cenaze alayı düzenlediği de anlatılır. | SAB25; GUN | SAB25 s. 49: "funeral procession" ... "in a coffin", "quoted in many studies"; GUN: "bir tabuta koyarak bir cenaze olayı tertip etmek" |
+| Ancak bu hikâyeyi doğrulayan bir belge yok. | SAB25; TDVM | SAB25: "is not documented"; TDVM: müstensih karşı çıkışı "tahmine dayalı bir yakıştırmadan öteye geçmez" |
+| Matbaa ilk kitabını 1729da bastı. | OZK; GUN | OZK: "basılış tarihi ise 1729'dur"; GUN: "31 Ocak 1729 tarihinde, ilk kitap" |
+| 1742ye kadar yalnızca on yedi eser yayımlandı. | TDVMM; OZK | TDVMM: 1729-1742, 17 eser; OZK: 17 eser listesi |
+| Müteferrika hayatını kaybettiğinde ise binden fazla kitap hâlâ satılmamış, depoda bekliyordu. | TDVMM; SAB25 | TDVMM: "2981 kitap satılmamış halde kaydedilmiştir"; SAB25 s. 105-106: 1747 terekesinde 1.114 + 235 satılmamış nüsha |
+| Ölümünden sonra matbaa uzun yıllar neredeyse hiç çalışmadı. | TDVMM; TDVR | TDVMM: ölümden sonra büyük ölçüde atıl, yalnız 1757 Vankulu 2. baskı; TDVR: "bu girişim sürekli ve başarılı olmadı" |
+| Sizce Osmanlıda matbaanın gecikmesinin asıl nedeni ... mı? | anlatım | soru; iki yorum: dinî kitap sınırı (SUM, GUN), okur/talep (TDVMM, SAB25) |
 | [calm] Düşüncelerinizi ... unutmayalım. | anlatım | sabit kapanış |
