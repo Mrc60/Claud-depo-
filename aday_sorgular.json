@@ -1,18 +1,86 @@
 {
  "bolum": "166",
- "min_w": 500,
+ "min_w": 400,
  "sorgular": [
-  "Piri Reis map",
-  "Piri Reis",
-  "Kitab-ı Bahriye",
-  "Kitab-i Bahriye",
-  "Piri Reis 1528 map",
-  "Topkapı Palace 1920s",
-  "Topkapi Sarayi 1930",
-  "Juan de la Cosa map",
-  "Ottoman galley",
-  "Ottoman navy 16th century"
+  "Piri Reis map"
  ],
  "incele": [],
- "indir": []
+ "indir": [
+  {
+   "file": "File:1513 Piri Reis.jpg",
+   "ad": "166_harita1513_a.jpg"
+  },
+  {
+   "file": "File:Piri reis world map 01.jpg",
+   "ad": "166_harita1513_b.jpg"
+  },
+  {
+   "file": "File:Piri Reis world map for annotations.png",
+   "ad": "166_harita1513_c.jpg"
+  },
+  {
+   "file": "File:Second World Map of Piri Reis.jpg",
+   "ad": "166_harita1528.jpg"
+  },
+  {
+   "file": "File:İstanbul, 1629 (Kitab-ı Bahriye).jpg",
+   "ad": "166_kb_istanbul1629.jpg"
+  },
+  {
+   "file": "File:Piri Ries Cairo Map.png",
+   "ad": "166_kb_kahire.jpg"
+  },
+  {
+   "file": "File:Kitab-i Bahriye Kingdom of Granada.png",
+   "ad": "166_kb_granada.jpg"
+  },
+  {
+   "file": "File:The Harbour of Marseilles by Ottoman Admiral Piri Reis 1526.jpg",
+   "ad": "166_kb_marsilya.jpg"
+  },
+  {
+   "file": "File:Sicily Kitab-i Bahriye first version Paris Bibliothèque nationale ms turc 220 f 100.jpg",
+   "ad": "166_kb_sicilya.jpg"
+  },
+  {
+   "file": "File:Kitab-i Bahriye izmir.jpg",
+   "ad": "166_kb_izmir.jpg"
+  },
+  {
+   "file": "File:Piri Reis map of Europe and the Mediterranean Sea.jpg",
+   "ad": "166_kb_avrupa.jpg"
+  },
+  {
+   "file": "File:Piri Reis - Map of the City of Constantinople - Walters W658370B - Full Page.jpg",
+   "ad": "166_kb_walters_istanbul.jpg"
+  },
+  {
+   "file": "File:Piri Reis - Map of the Eastern Part of the City of Venice - Walters W658185B - Full Page.jpg",
+   "ad": "166_kb_walters_venedik.jpg"
+  },
+  {
+   "file": "File:Sala del Museu del Palau de Topkapi d'Istanbul.jpeg",
+   "ad": "166_topkapi_salon.jpg"
+  },
+  {
+   "file": "File:Vue prise du Vieux-Séraïl - Abdullah Frères. LCCN2003677094.tif",
+   "ad": "166_topkapi_abdullah.jpg"
+  },
+  {
+   "file": "File:Pascal Sébah (Turkish, 1823-1886). Panoramic view of the Topkapi Saray Palace (section 1), ca. 1860-1880.jpg",
+   "ad": "166_topkapi_sebah.jpg"
+  },
+  {
+   "file": "File:1500 map by Juan de la Cosa.jpg",
+   "ad": "166_juandelacosa.jpg"
+  },
+  {
+   "file": "File:Ottoman fleet Indian Ocean 16th century.jpg",
+   "ad": "166_osmanli_filo_hint.jpg"
+  },
+  {
+   "file": "File:Portuguese attack on Jiddah 1517.jpg",
+   "ad": "166_portekiz_cidde.jpg"
+  }
+ ]
 }

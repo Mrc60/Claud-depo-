@@ -1,3 +1,4 @@
+- ONAY 166 video: TEK1 10:44 sesi gönderdi (ElevenLabs Fatih Yıldırım, 130,3 sn; sese dokunulmadı) → transkript + görsel indirme (19 dosya) + bölüm JSON + video. Hesap: 3
 - ONAY 166 senaryo: TEK1 10:19 "Senaryoya geçelim ama yazarken önemli ve vurucu yerleri sakın atlama". Hesap: 3
 - ONAY 166 renkli görsel: TEK1 10:08 "Renkli kalsın" (Piri Reis haritaları, Kitab-ı Bahriye sayfaları ve minyatürler renkli; JSON'da image.onay.renkli = "TEK1 13.12 10:08 Renkli kalsın"; altyazıda "harita, 1513" / "minyatür, 16. yüzyıl"). Görsel yoklaması: 44 aday, ~19 kullanılabilir; 18 Ege haritası #050 ile aynı olabilir (indirince kontrol.py gorsel). Hesap: 3
 - ONAY 166 konu + araştırma promptu + görsel yoklaması: Piri Reis haritası; TEK1 09:41 "3". Prompt arastirma/166_prompt.txt. Hesap: 3
