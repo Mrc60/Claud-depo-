@@ -873,3 +873,4 @@ TEK1: "hemen senle video yapmayacağım, eksiksiz kaydet". Video YAPILMADI; plan
 - ONAY 168 ek görsel arama: TEK1 23:20 "Ara" (23:41 sorum: senaryoya mı geçeyim, önce eksik görselleri mi arayayım). Hesap: 3
 - ONAY 168 senaryo: TEK1 23:29 "Geç" (00:08 sorum: senaryoya geçeyim mi; 11-12 sahne). Hesap: 3
 - ONAY 168 video: TEK1 23:46 senaryonun ElevenLabs sesini gönderdi (#167 düzeni: ses = video üretimi). Ses değiştirilmedi. Hesap: 3
+- ONAY 168 sahne: TEK1 23:4x seçim "3. belge: Milliyet 1933 (Önerilen)" — belge 3 (art arda değil), bir sahne ~9 sn. Hesap: 3
