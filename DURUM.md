@@ -864,3 +864,4 @@ TEK1: "hemen senle video yapmayacağım, eksiksiz kaydet". Video YAPILMADI; plan
 - ONAY 167 renkli: TEK1 16:4x soru kartında "Renkli kalsın (Önerilen)" (harita, kitap sayfası, minyatür). Hesap: 3
 - #167 Matbaa: video r260 TEK1'e gönderildi 13.12 17:1x. Hesap: 3
 - 13.12.2026 19:2x (Hesap 3) #167 set verildi (arastirma/set167.txt, kontrol.py set 0 hata, FB/IG 340 bayt, etiket 475). Kapak görselleri: 1 II. Bayezid meclisi minyatürü, 2 Tarih-i Hind-i Garbi açık kitap, 3 Müteferrika Hint Okyanusu haritası 1728. Önerilen kapak renk: yaldız altını #C9A23A / mürekkep laciverti #1F2E4A; ton eski kitap kâğıdı. Başlık TEK1 onayı bekleniyor. Hesap: 3
+- 13.12.2026 20:0x (Hesap 3) #167 kapak başlığı TEK1 onaylı (20:00 "5"): OSMANLI'DA / MATBAA EFSANESİ; kapak renk: yaldız altını #C9A23A / mürekkep laciverti #1F2E4A; ton eski kitap kâğıdı. Promptlar verildi (kontrol.py kapak 0 hata). Hesap: 3
