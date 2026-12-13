@@ -240,3 +240,12 @@ Benim kontrolüm: 3780 sayılı Kanun, RG 4444, 5119, 6393, Kara 2011, Makal 200
 | 3 | Manus | 7.5 | UNESCO adaylık dosyasını okumuş (ölçü 87x63x41); Seale 2001 eleştirisi; McIntosh'u okumamış |
 | 4 | ChatGPT (GPT-6) | 6 | McIntosh'un yalnız yayıncı tanıtımını okumuş; rapora lisanssız web görselleri gömülü; kontrol özetinde sayı vermedi (dürüst ama zayıf) |
 Benim kontrolüm: TDV Pîrî Reis, TDV Harita, TTK İzahnâme 1935, Orhonlu 1970, Çığ 1992 okundu. UNESCO dosyası, Pinto, Hoye-Lunde, Akçura İngilizce: ağ izni yok, okunamadı.
+
+## #167 Matbaa / Müteferrika (13.12.2026, 4 rapor, Hesap 3)
+| Sıra | Araç | Puan | Gerekçe |
+|---|---|---|---|
+| 1 | Genspark | 9 | Kabacalı'dan fetva metni, tabut anlatısını Gerçek 1939 / İskit 1939'a kadar izledi (Sabev 2025 s. 49 ile uyuşuyor); 2.981 ve %70'i tek zincir diye dürüstçe işaretledi |
+| 2 | ChatGPT (GPT-6) | 8.5 | Sabev 2025 kitabını ve OTAM makalesini okumuş (9.700 nüsha, 2.976 satılmamış, de Saussure mektubu); Özkul fetva metni; rapora lisanssız web görseli gömdü |
+| 3 | Base44 | 8 | Sümbül 2018 risale metnini buldu (Müteferrika dinî kitap dışını kendisi istedi) — en değerli bulgu; ama "tabut anlatısının en eski versiyonu 1978" dedi, yanlış (Gerçek 1939) |
+| 4 | Manus | 7.5 | Sabev 2024 Alman basını bölümü ve ASCSA notu; fetva/ferman metnini okumadı; görsel listesi tek dosya |
+Benim kontrolüm: TDV Matbaa, TDV Müteferrika Matbaası (WebFetch), Sabev OTAM 2025, Özkul 2014, Sümbül 2018, Gündüz 1978 (PDF) okundu; Sabev 2025 kitabı kısmi. Schwartz 2017, Pektaş 2015, Titleman 2024: ağ izni yok.
