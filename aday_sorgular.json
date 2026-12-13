@@ -1,30 +1,20 @@
 {
  "bolum": "168",
  "min_w": 300,
- "sorgular": [
-  "Milliyet gazetesi 1933",
-  "Cumhuriyet gazetesi 1933",
-  "Kılıç Ali Bey",
-  "Kılıç Ali 1930",
-  "İsmet İnönü 1933",
-  "Babıali Istanbul",
-  "printing press Turkey 1930s",
-  "matbaa 1930",
-  "Istanbul 1933 film",
-  "Istanbul newsreel 1930s",
-  "Topkapı city walls Istanbul old",
-  "Karabekir interview room",
-  "Türkiye Yayınevi",
-  "Grand National Assembly Turkey 1946",
-  "Ankara parliament 1940s",
-  "Cumhuriyet gazetesi 1960",
-  "Istanbul courthouse 1960s"
- ],
+ "sorgular": [],
  "incele": [],
  "indir": [
   {
-   "file": "File:Karabekir in his room during an interview.jpg",
-   "ad": "168_odasinda_roportaj.jpg"
+   "file": "File:2021-02-01 Karabekir Museum 1.jpg",
+   "ad": "168_muze_kitaplik.jpg"
+  },
+  {
+   "file": "File:162021-02-01 Karabekir Museum 2.jpg",
+   "ad": "168_muze_masa.jpg"
+  },
+  {
+   "file": "File:2021-02-01 Karabekir Museum 3.jpg",
+   "ad": "168_muze_dis.jpg"
   }
  ]
 }
