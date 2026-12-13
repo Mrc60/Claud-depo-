@@ -1,5 +1,5 @@
 # #166 — 3 KONTROL (Claude ilk taslak) — Hesap 3, 13.12.2026
-senaryo_md5: 217ae12456205d89d1e93e48db1a894a
+senaryo_md5: 37357e7c18a703f09ca2d66f87b17b1f
 
 ## 1. KAYNAK
 - Her cümle 166_kaynak_tablosu.md'de kaynağından yeniden açıldı (TDV, TDVH, TTK, ORH, CIG; hepsini ben okudum). kontrol.py kaynak 0 hata.
@@ -28,4 +28,8 @@ SONUÇ: TEMİZ
 - HUKUK: "rüşvet aldığı iddiaları" iddia olarak kalıyor. "idam" kelimesi metinde kaldı (TEK1 metni; FB inceleme riski TEK1'e bildirildi).
 - ANLAM: Ara soru kuralı (TEK1 11.12): "Peki ... nasıl oldu da ...?", "Peki ... neler var?", "Peki Piri Reis bu kıyıları nereden biliyordu?", "Ancak şimdi asıl soruya gelelim: ... neden idamla bitti?" düz cümleye çevrildi ya da çıkarıldı. Kapanış iki soru → tek "Sizce ... mı, yoksa ... mı?". "Siz nasıl değerlendiriyorsunuz?" çıkarıldı (tek soru). Sabit kapanış birebir ("lütfen unutmayalım").
 - Seslendirme: kesme işaretleri kaldırıldı (Piri Reisin, Mısırda, Geliboluda, Kolombun, Basrada, 1929da, Ankaraya).
+SONUÇ: TEMİZ
+
+## Giriş değişikliği (TEK1 10:39)
+- "Çizdiği haritayı padişaha kendi eliyle sunan": TDV (padişaha takdim etti, 1517) + TTK (bizzat takdim). "yıllar sonra": 1517 → 1553/54. İdam ve mallar: TDV + ORH. ANLAM: idam ve malların alınması metinde ikinci kez geçiyor (Hürmüz bölümü); TEK1'e söylendi.
 SONUÇ: TEMİZ
