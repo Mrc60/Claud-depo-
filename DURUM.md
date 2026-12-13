@@ -862,3 +862,4 @@ TEK1: "hemen senle video yapmayacağım, eksiksiz kaydet". Video YAPILMADI; plan
 - ONAY 167 senaryo: TEK1 15:45 "Vurucu noktaları atlamadan senaryoyu yaz ama görsel ayarlarken de en gerçekçi olanlara öncelik ver birde senaryoya uysun". 2.981 sorusu cevapsız: sayı yazılmadı, 'binden fazlası' (TDVMM 2981 + SAB25 1.349) kullanıldı. Hesap: 3
 - ONAY 167 video: TEK1 16:19 ElevenLabs sesini gönderdi (16:12 metni ile). Sese dokunulmadı. Renkli görsel kararı bekleniyor. Hesap: 3
 - ONAY 167 renkli: TEK1 16:4x soru kartında "Renkli kalsın (Önerilen)" (harita, kitap sayfası, minyatür). Hesap: 3
+- #167 Matbaa: video r260 TEK1'e gönderildi 13.12 17:1x. Hesap: 3
