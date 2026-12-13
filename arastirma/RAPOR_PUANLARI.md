@@ -257,3 +257,11 @@ Benim kontrolüm: TDV Matbaa, TDV Müteferrika Matbaası (WebFetch), Sabev OTAM 
 | 2 | Base44 Superagent | 8,5 | 1933 Esasları / 1960 İstiklal Harbimiz ayrımı, 1968 kararı, kaynak zinciri (Kandemir tek zincir) iyi işaretlendi. Eksi: başlıkta "WANENS Superagent"; Kılıç Ali sözlerini Dündar aktarımıyla verdi; 1946 başkanlık tarihinde TDV'ye (23 Temmuz) yaslandı. |
 | 3 | Manus | 8 | Çelişkileri (3.000/5.000, iade) dürüst işaretledi; kaynak bağlantıları tam. Eksi: model adını yazmadı; Omur sonsözünü okumadı; 1960 davasını atladı. |
 | 4 | ChatGPT Derin Araştırma (GPT-6) | 3 | Rapor tamamlanmadı (kendisi söyledi); sadece 6 madde ve bağlantı. |
+
+## #169 Dolmabahçe Sarayı devleti borca mı soktu (14.12.2026, Hesap 3)
+| sıra | araç | puan | gerekçe |
+|---|---|---|---|
+| 1 | ChatGPT Derin Araştırma (GPT-6) | 8,5 | En kapsamlı; Göncü tezini sayfa sayfa okudu, 5 icmali ve hesap hatasını yakaladı, Cevdet Paşa'dan alıntı verdi (ben Tezâkir'i açamadım). Eksi: uzun, "1,5-2 milyon lira" tahminini tezde bulamadım. |
+| 2 | Genspark | 8 | 1854 borcu ve saray borçlarını ayırdı, kaynak linkleri açılıyor. Eksi: bazı rakamlar tek kaynaklı olduğu halde işaretlenmedi. |
+| 3 | Manus | 8 | Tek kaynaklı bilgileri dürüstçe işaretledi (Esham-ı Cedide, Velay aktarımı). Eksi: model adını yazmadı. |
+| 4 | Base44 Superagent | 7 | Ana bulgular doğru, Esham-ı Cedide'yi aktarım olarak işaretledi. Eksi: başlıkta "wanens"; derinlik az. |
