@@ -875,3 +875,5 @@ TEK1: "hemen senle video yapmayacağım, eksiksiz kaydet". Video YAPILMADI; plan
 - ONAY 168 video: TEK1 23:46 senaryonun ElevenLabs sesini gönderdi (#167 düzeni: ses = video üretimi). Ses değiştirilmedi. Hesap: 3
 - ONAY 168 sahne: TEK1 23:4x seçim "3. belge: Milliyet 1933 (Önerilen)" — belge 3 (art arda değil), bir sahne ~9 sn. Hesap: 3
 - 168 video r261 üretildi (96,7 sn, 15 sahne), kontrol.py video 0 hata, saniye panoları gözle bakıldı. Hesap: 3
+- ONAY 168 yükleme seti + kapak görselleri: TEK1 00:22 "Setleri ver". Hesap: 3
+- 14.12.2026 00:3x (Hesap 3) #168 set verildi (arastirma/set168.txt, kontrol.py set 0 hata). Kapak görselleri: 1 oval portre 1922, 2 1951 kapak 'toplatılıp yakılan', 3 odasında röportaj. Önerilen kapak renk: kor turuncusu #C4571E / is siyahı #2B2A28; ton yanık kâğıt. Başlık TEK1 onayı bekleniyor. Hesap: 3
