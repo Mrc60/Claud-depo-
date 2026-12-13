@@ -1,21 +1,18 @@
 {
- "bolum": "165",
- "min_w": 400,
+ "bolum": "166",
+ "min_w": 500,
  "sorgular": [
-  "Zonguldak madenci"
+  "Piri Reis map",
+  "Piri Reis",
+  "Kitab-ı Bahriye",
+  "Kitab-i Bahriye",
+  "Piri Reis 1528 map",
+  "Topkapı Palace 1920s",
+  "Topkapi Sarayi 1930",
+  "Juan de la Cosa map",
+  "Ottoman galley",
+  "Ottoman navy 16th century"
  ],
  "incele": [],
- "indir": [],
- "pdf_tara": {
-  "sorgular": [
-   "\"Zonguldakta maden\" -intitle:Aksam",
-   "\"Zonguldak amelesi\"",
-   "\"maden ocağında\" Zonguldak",
-   "\"kömür ocağı\" Zonguldak -intitle:Aksam",
-   "\"Kozlu\" maden ocak",
-   "\"maden amelesi\" Zonguldak"
-  ],
-  "sayfa_gen": 420,
-  "en_fazla_dosya": 10
- }
+ "indir": []
 }
