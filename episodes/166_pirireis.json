@@ -1,0 +1,1038 @@
+{
+ "series": "Sıradan Değil",
+ "voice": "ana",
+ "takip_cagrisi": false,
+ "surum": 1,
+ "episode": 166,
+ "slug": "pirireis",
+ "title": "Piri Reis haritası",
+ "youtube_title": "",
+ "youtube_description": "",
+ "sources": [
+  "TDV İslâm Ansiklopedisi, Pîrî Reis (İ. Bostan)",
+  "TDV İslâm Ansiklopedisi, Harita",
+  "TTK, Pirî Reis Haritası Hakkında İzahnâme, 1935",
+  "C. Orhonlu, Belleten 34/134, 1970",
+  "M. İ. Çığ, Belleten 56/216, 1992"
+ ],
+ "acilis": "HARİTAYI SUNDU,\nİDAM EDİLDİ",
+ "dis_ses": {
+  "file": "assets/ses/166_pirireis.mp3",
+  "kesimler": [
+   [
+    [
+     0.0,
+     4.72
+    ]
+   ],
+   [
+    [
+     4.72,
+     11.1
+    ]
+   ],
+   [
+    [
+     11.1,
+     16.94
+    ]
+   ],
+   [
+    [
+     16.94,
+     23.68
+    ]
+   ],
+   [
+    [
+     23.68,
+     31.42
+    ]
+   ],
+   [
+    [
+     31.42,
+     36.0
+    ]
+   ],
+   [
+    [
+     36.0,
+     41.58
+    ]
+   ],
+   [
+    [
+     41.58,
+     46.88
+    ]
+   ],
+   [
+    [
+     46.88,
+     52.12
+    ]
+   ],
+   [
+    [
+     52.12,
+     58.04
+    ]
+   ],
+   [
+    [
+     58.04,
+     63.26
+    ]
+   ],
+   [
+    [
+     63.26,
+     67.96
+    ]
+   ],
+   [
+    [
+     67.96,
+     74.44
+    ]
+   ],
+   [
+    [
+     74.44,
+     79.06
+    ]
+   ],
+   [
+    [
+     79.06,
+     84.94
+    ]
+   ],
+   [
+    [
+     84.94,
+     89.7
+    ]
+   ],
+   [
+    [
+     89.7,
+     95.22
+    ]
+   ],
+   [
+    [
+     95.22,
+     101.82
+    ]
+   ],
+   [
+    [
+     101.82,
+     106.64
+    ]
+   ],
+   [
+    [
+     106.64,
+     112.62
+    ]
+   ],
+   [
+    [
+     112.62,
+     117.32
+    ]
+   ],
+   [
+    [
+     117.32,
+     123.02
+    ]
+   ],
+   [
+    [
+     123.02,
+     130.27
+    ]
+   ]
+  ]
+ },
+ "segments": [
+  {
+   "say": "Çizdiği haritayı padişaha kendi eliyle sunan Piri Reis yıllar sonra",
+   "caption": "Çizdiği haritayı padişaha kendi eliyle sunan Piri Reis yıllar sonra",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Haritanın tamamı: Atlas Okyanusu, Amerika ve Afrika kıyıları",
+   "bolumler": [
+    {
+     "start": 0.0,
+     "end": 2.58,
+     "n": 5
+    },
+    {
+     "start": 2.58,
+     "end": 4.72,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/166_harita1513_b.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Piri Reis'in 1513 dünya haritası (günümüze kalan parça) · Topkapı Sarayı Müzesi Kütüphanesi · Commons, kamu malı",
+    "kaynak": "Piri Reis'in 1513 dünya haritası (günümüze kalan parça) · Topkapı Sarayı Müzesi Kütüphanesi · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "renkli": "TEK1 13.12.2026 10:08 'Renkli kalsın' (harita/minyatür)"
+    }
+   }
+  },
+  {
+   "say": "Mısırda idam edildi. Bütün mallarına da el konuldu. Üstelik geride bıraktığı harita hâlâ",
+   "caption": "Mısır'da idam edildi. Bütün mallarına da el konuldu. Üstelik geride bıraktığı harita hâlâ",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Piri Reis'in Kitab-ı Bahriye'sinden bir harita sayfası",
+   "bolumler": [
+    {
+     "start": 4.72,
+     "end": 6.56,
+     "n": 3
+    },
+    {
+     "start": 6.56,
+     "end": 8.68,
+     "n": 5
+    },
+    {
+     "start": 8.68,
+     "end": 11.1,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/166_kb_walters_istanbul.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Piri Reis, Kitab-ı Bahriye'den bir sayfa · Walters Sanat Müzesi · Commons, kamu malı",
+    "kaynak": "Piri Reis, Kitab-ı Bahriye'den bir sayfa · Walters Sanat Müzesi · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "renkli": "TEK1 13.12.2026 10:08 'Renkli kalsın' (harita/minyatür)"
+    }
+   }
+  },
+  {
+   "say": "tartışılıyor. Antarktikayı henüz buzlarla kaplanmadan önce gösterdiği söyleniyor.",
+   "caption": "tartışılıyor. Antarktika'yı henüz buzlarla kaplanmadan önce gösterdiği söyleniyor.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Haritanın güneyindeki kıyı ve kara",
+   "bolumler": [
+    {
+     "start": 11.1,
+     "end": 15.0,
+     "n": 5
+    },
+    {
+     "start": 15.0,
+     "end": 16.94,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/166_1513_t_guney_dogu.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "1513 haritası: güneydeki kıyı · Topkapı Sarayı Müzesi Kütüphanesi · Commons, kamu malı",
+    "kaynak": "1513 haritası: güneydeki kıyı · Topkapı Sarayı Müzesi Kütüphanesi · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "renkli": "TEK1 13.12.2026 10:08 'Renkli kalsın' (harita/minyatür)"
+    }
+   }
+  },
+  {
+   "say": "Ama haritaya dikkatli bakınca tuhaf bir ayrıntı ortaya çıkıyor. O kıyının üzerinde bir yılan çizili.",
+   "caption": "Ama haritaya dikkatli bakınca tuhaf bir ayrıntı ortaya çıkıyor. O kıyı'nın üzerinde bir yılan çizili.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Güney karada silik yılan ve boynuzlu hayvan çizimi",
+   "bolumler": [
+    {
+     "start": 16.94,
+     "end": 19.48,
+     "n": 5
+    },
+    {
+     "start": 19.48,
+     "end": 21.34,
+     "n": 4
+    },
+    {
+     "start": 21.34,
+     "end": 23.68,
+     "n": 6
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/166_1513_t_guney_bati.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "1513 haritası: güney kıyıdaki hayvan çizimleri · Topkapı Sarayı Müzesi Kütüphanesi · Commons, kamu malı",
+    "kaynak": "1513 haritası: güney kıyıdaki hayvan çizimleri · Topkapı Sarayı Müzesi Kütüphanesi · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "renkli": "TEK1 13.12.2026 10:08 'Renkli kalsın' (harita/minyatür)"
+    }
+   }
+  },
+  {
+   "say": "Piri Reisin notunda da orada ulu yılanlar bulunduğu ve havanın gayet sıcak olduğu yazıyor.",
+   "caption": "Piri Reis'in notunda da orada ulu yılanlar bulunduğu ve havanın gayet sıcak olduğu yazıyor.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Haritanın alt kısmındaki el yazısı notlar",
+   "bolumler": [
+    {
+     "start": 23.68,
+     "end": 26.18,
+     "n": 5
+    },
+    {
+     "start": 26.18,
+     "end": 28.7,
+     "n": 5
+    },
+    {
+     "start": 28.7,
+     "end": 31.42,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/166_1513_t_not_guney.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "1513 haritası: güneybatıdaki notlar · Topkapı Sarayı Müzesi Kütüphanesi · Commons, kamu malı",
+    "kaynak": "1513 haritası: güneybatıdaki notlar · Topkapı Sarayı Müzesi Kütüphanesi · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "renkli": "TEK1 13.12.2026 10:08 'Renkli kalsın' (harita/minyatür)"
+    }
+   }
+  },
+  {
+   "say": "1513 yılında Geliboluda çizilen bu haritada Karayipler ve Güney",
+   "caption": "1513 yılında Gelibolu'da çizilen bu haritada Karayipler ve Güney",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Karayip adaları ve gemiler",
+   "bolumler": [
+    {
+     "start": 31.42,
+     "end": 34.06,
+     "n": 5
+    },
+    {
+     "start": 34.06,
+     "end": 36.0,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/166_1513_t_karayip.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "1513 haritası: Karayipler · Topkapı Sarayı Müzesi Kütüphanesi · Commons, kamu malı",
+    "kaynak": "1513 haritası: Karayipler · Topkapı Sarayı Müzesi Kütüphanesi · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "renkli": "TEK1 13.12.2026 10:08 'Renkli kalsın' (harita/minyatür)"
+    }
+   }
+  },
+  {
+   "say": "Amerikanın doğu kıyıları gerçekten yer alıyor. Piri Reis bu kıyıları nereden bildiğini",
+   "caption": "Amerika'nın doğu kıyıları gerçekten yer alıyor. Piri Reis bu kıyıları nereden bildiğini",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Güney Amerika kıyısı ve hayvan çizimleri",
+   "bolumler": [
+    {
+     "start": 36.0,
+     "end": 38.34,
+     "n": 5
+    },
+    {
+     "start": 38.34,
+     "end": 40.6,
+     "n": 5
+    },
+    {
+     "start": 40.6,
+     "end": 41.58,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/166_1513_t_guneyamerika.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "1513 haritası: Güney Amerika kıyıları · Topkapı Sarayı Müzesi Kütüphanesi · Commons, kamu malı",
+    "kaynak": "1513 haritası: Güney Amerika kıyıları · Topkapı Sarayı Müzesi Kütüphanesi · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "renkli": "TEK1 13.12.2026 10:08 'Renkli kalsın' (harita/minyatür)"
+    }
+   }
+  },
+  {
+   "say": "kendi notlarında açıkça yazıyor. Haritayı yaklaşık 20 eski haritadan,",
+   "caption": "kendi notlarında açıkça yazıyor. Haritayı yaklaşık 20 eski haritadan,",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Haritanın üzerindeki uzun el yazısı not",
+   "bolumler": [
+    {
+     "start": 41.58,
+     "end": 44.14,
+     "n": 4
+    },
+    {
+     "start": 44.14,
+     "end": 46.88,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/166_1513_t_not_bati.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "1513 haritası: Piri Reis'in uzun notu (batı kenarı) · Topkapı Sarayı Müzesi Kütüphanesi · Commons, kamu malı",
+    "kaynak": "1513 haritası: Piri Reis'in uzun notu (batı kenarı) · Topkapı Sarayı Müzesi Kütüphanesi · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "renkli": "TEK1 13.12.2026 10:08 'Renkli kalsın' (harita/minyatür)"
+    }
+   }
+  },
+  {
+   "say": "Portekiz haritalarından ve Kristof Kolombun çizdiği bir haritadan yararlanarak hazırlamıştı.",
+   "caption": "Portekiz haritalarından ve Kristof Kolomb'un çizdiği bir haritadan yararlanarak hazırlamıştı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "1500 tarihli İspanyol haritasında Amerika",
+   "bolumler": [
+    {
+     "start": 46.88,
+     "end": 49.58,
+     "n": 5
+    },
+    {
+     "start": 49.58,
+     "end": 52.12,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/166_juandelacosa.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Juan de la Cosa'nın dünya haritası, 1500 · Commons, kamu malı",
+    "kaynak": "Juan de la Cosa'nın dünya haritası, 1500 · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "renkli": "TEK1 13.12.2026 10:08 'Renkli kalsın' (harita/minyatür)"
+    }
+   }
+  },
+  {
+   "say": "Ancak Kolombun o haritası bugün kayıp. Üstelik elimizdeki harita,",
+   "caption": "Ancak Kolomb'un o haritası bugün kayıp. Üstelik elimizdeki harita,",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Okyanusta gemi ve rüzgâr çizgileri",
+   "bolumler": [
+    {
+     "start": 52.12,
+     "end": 54.76,
+     "n": 5
+    },
+    {
+     "start": 54.76,
+     "end": 58.04,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/166_1513_t_sag_gemi.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "1513 haritası: Atlas Okyanusu'nda gemiler · Topkapı Sarayı Müzesi Kütüphanesi · Commons, kamu malı",
+    "kaynak": "1513 haritası: Atlas Okyanusu'nda gemiler · Topkapı Sarayı Müzesi Kütüphanesi · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "renkli": "TEK1 13.12.2026 10:08 'Renkli kalsın' (harita/minyatür)"
+    }
+   }
+  },
+  {
+   "say": "büyük bir dünya haritasının yalnızca bir parçası. Doğu kenarındaki yazılar bile yarıda",
+   "caption": "büyük bir dünya haritasının yalnızca bir parçası. Doğu kenarındaki yazılar bile yarıda",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Haritanın yırtık doğu kenarı, Afrika kıyısı",
+   "bolumler": [
+    {
+     "start": 58.04,
+     "end": 60.04,
+     "n": 5
+    },
+    {
+     "start": 60.04,
+     "end": 61.22,
+     "n": 2
+    },
+    {
+     "start": 61.22,
+     "end": 63.26,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/166_1513_t_dogu.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "1513 haritası: kesik doğu kenarı · Topkapı Sarayı Müzesi Kütüphanesi · Commons, kamu malı",
+    "kaynak": "1513 haritası: kesik doğu kenarı · Topkapı Sarayı Müzesi Kütüphanesi · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "renkli": "TEK1 13.12.2026 10:08 'Renkli kalsın' (harita/minyatür)"
+    }
+   }
+  },
+  {
+   "say": "kesiliyor. Antarktika iddiası ise yüzyıllar sonra ortaya atıldı.",
+   "caption": "kesiliyor. Antarktika iddiası ise yüzyıllar sonra ortaya atıldı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Haritanın ortasında pusula gülü ve gemiler",
+   "bolumler": [
+    {
+     "start": 63.26,
+     "end": 66.7,
+     "n": 5
+    },
+    {
+     "start": 66.7,
+     "end": 67.96,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/166_1513_t_merkez.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "1513 haritası: pusula gülleri ve rüzgâr çizgileri · Topkapı Sarayı Müzesi Kütüphanesi · Commons, kamu malı",
+    "kaynak": "1513 haritası: pusula gülleri ve rüzgâr çizgileri · Topkapı Sarayı Müzesi Kütüphanesi · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "renkli": "TEK1 13.12.2026 10:08 'Renkli kalsın' (harita/minyatür)"
+    }
+   }
+  },
+  {
+   "say": "Charles Hapgood, haritanın kayıp bir uygarlıktan kalan çok eski bilgilere dayandığını savundu.",
+   "caption": "Charles Hapgood, haritanın kayıp bir uygarlıktan kalan çok eski bilgilere dayandığını savundu.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kitab-ı Bahriye'de Avrupa ve Akdeniz haritası",
+   "bolumler": [
+    {
+     "start": 67.96,
+     "end": 70.16,
+     "n": 5
+    },
+    {
+     "start": 70.16,
+     "end": 72.4,
+     "n": 5
+    },
+    {
+     "start": 72.4,
+     "end": 74.44,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/166_kb_avrupa.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Piri Reis, Kitab-ı Bahriye: Avrupa ve Akdeniz · Commons, kamu malı",
+    "kaynak": "Piri Reis, Kitab-ı Bahriye: Avrupa ve Akdeniz · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "renkli": "TEK1 13.12.2026 10:08 'Renkli kalsın' (harita/minyatür)"
+    }
+   }
+  },
+  {
+   "say": "Harita, 1929da Topkapı Sarayı müzeye çevrilirken bulundu.",
+   "caption": "Harita, 1929'da Topkapı Sarayı müzeye çevrilirken bulundu.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Denizden Topkapı Sarayı ve Haliç",
+   "bolumler": [
+    {
+     "start": 74.44,
+     "end": 77.74,
+     "n": 5
+    },
+    {
+     "start": 77.74,
+     "end": 79.06,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/166_topkapi_sebah_k.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Topkapı Sarayı ve Haliç, 1860-1880 · Pascal Sébah · Brooklyn Museum, Commons, kamu malı",
+    "kaynak": "Topkapı Sarayı ve Haliç, 1860-1880 · Pascal Sébah · Brooklyn Museum, Commons, kamu malı",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Atatürk, haritayı Ankaraya getirterek bizzat inceledi. Haritayı çizen Piri Reisin",
+   "caption": "Atatürk, haritayı Ankara'ya getirterek bizzat inceledi. Haritayı çizen Piri Reis'in",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Müze salonunda vitrinler ve sandıklar",
+   "bolumler": [
+    {
+     "start": 79.06,
+     "end": 82.26,
+     "n": 5
+    },
+    {
+     "start": 82.26,
+     "end": 84.94,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/166_topkapi_salon_k.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Topkapı Sarayı Müzesi'nde bir salon, 1920'ler · Commons, kamu malı",
+    "kaynak": "Topkapı Sarayı Müzesi'nde bir salon, 1920'ler · Commons, kamu malı",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "sonu ise başka bir hikâye. Hürmüz seferinde kaleyi alamadı.",
+   "caption": "sonu ise başka bir hikâye. Hürmüz seferinde kaleyi alamadı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Minyatürde yelkenli Osmanlı gemileri",
+   "bolumler": [
+    {
+     "start": 84.94,
+     "end": 87.36,
+     "n": 4
+    },
+    {
+     "start": 87.36,
+     "end": 89.7,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/166_filo_ust.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Hint Okyanusu'nda Osmanlı donanması, 16. yüzyıl minyatürü · Commons, kamu malı",
+    "kaynak": "Hint Okyanusu'nda Osmanlı donanması, 16. yüzyıl minyatürü · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "renkli": "TEK1 13.12.2026 10:08 'Renkli kalsın' (harita/minyatür)"
+    }
+   }
+  },
+  {
+   "say": "Donanmayı Basrada bırakarak üç kadırgayla geri döndü. Ardından rüşvet aldığı iddiaları",
+   "caption": "Donanmayı Basra'da bırakarak üç kadırgayla geri döndü. Ardından rüşvet aldığı iddiaları",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Minyatürde büyük gemiler",
+   "bolumler": [
+    {
+     "start": 89.7,
+     "end": 92.26,
+     "n": 5
+    },
+    {
+     "start": 92.26,
+     "end": 93.34,
+     "n": 2
+    },
+    {
+     "start": 93.34,
+     "end": 95.22,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/166_filo_alt.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Hint Okyanusu'nda Osmanlı donanması, 16. yüzyıl minyatürü · Commons, kamu malı",
+    "kaynak": "Hint Okyanusu'nda Osmanlı donanması, 16. yüzyıl minyatürü · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "renkli": "TEK1 13.12.2026 10:08 'Renkli kalsın' (harita/minyatür)"
+    }
+   }
+  },
+  {
+   "say": "ortaya atıldı. Bu suçlamalar sonucunda Mısırda idam edildi ve bütün mallarına el konuldu.",
+   "caption": "ortaya atıldı. Bu suçlamalar sonucunda Mısır'da idam edildi ve bütün mallarına el konuldu.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kitab-ı Bahriye'de Kahire ve Nil",
+   "bolumler": [
+    {
+     "start": 95.22,
+     "end": 96.42,
+     "n": 2
+    },
+    {
+     "start": 96.42,
+     "end": 98.9,
+     "n": 5
+    },
+    {
+     "start": 98.9,
+     "end": 101.82,
+     "n": 6
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/166_kb_kahire.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Piri Reis, Kitab-ı Bahriye: Kahire ve Nil · Commons, kamu malı",
+    "kaynak": "Piri Reis, Kitab-ı Bahriye: Kahire ve Nil · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "renkli": "TEK1 13.12.2026 10:08 'Renkli kalsın' (harita/minyatür)"
+    }
+   }
+  },
+  {
+   "say": "Fakat dikkat çekici bir ayrıntı daha vardı. Çok geçmeden Hürmüz önlerine",
+   "caption": "Fakat dikkat çekici bir ayrıntı daha vardı. Çok geçmeden Hürmüz önlerine",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kitab-ı Bahriye'de Marsilya sayfası",
+   "bolumler": [
+    {
+     "start": 101.82,
+     "end": 103.68,
+     "n": 5
+    },
+    {
+     "start": 103.68,
+     "end": 104.22,
+     "n": 2
+    },
+    {
+     "start": 104.22,
+     "end": 106.64,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/166_kb_marsilya_k.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Piri Reis, Kitab-ı Bahriye: Marsilya limanı, 1526 nüshası · Commons, CC BY-SA 3.0",
+    "kaynak": "Piri Reis, Kitab-ı Bahriye: Marsilya limanı, 1526 nüshası · Commons, CC BY-SA 3.0",
+    "lisans": "CC BY-SA 3.0",
+    "onay": {
+     "renkli": "TEK1 13.12.2026 10:08 'Renkli kalsın' (harita/minyatür)"
+    }
+   }
+  },
+  {
+   "say": "gelen Portekiz donanması, Piri Reisin geri çekilme kararını yeniden tartışmaya açtı.",
+   "caption": "gelen Portekiz donanması, Piri Reis'in geri çekilme kararını yeniden tartışmaya açtı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Liman önünde Portekiz gemileri",
+   "bolumler": [
+    {
+     "start": 106.64,
+     "end": 108.62,
+     "n": 3
+    },
+    {
+     "start": 108.62,
+     "end": 110.52,
+     "n": 5
+    },
+    {
+     "start": 110.52,
+     "end": 112.62,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/166_portekiz_cidde.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Portekiz donanması Cidde önünde, 1517 (çizim) · Commons, kamu malı",
+    "kaynak": "Portekiz donanması Cidde önünde, 1517 (çizim) · Commons, kamu malı",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Sizce Piri Reis başarısız bir seferin hesabını veren bir komutan mıydı,",
+   "caption": "Sizce Piri Reis başarısız bir seferin hesabını veren bir komutan mıydı,",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kitab-ı Bahriye'de İstanbul haritası",
+   "bolumler": [
+    {
+     "start": 112.62,
+     "end": 114.78,
+     "n": 5
+    },
+    {
+     "start": 114.78,
+     "end": 117.32,
+     "n": 6
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/166_kb_istanbul1629.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Piri Reis, Kitab-ı Bahriye: İstanbul, 1629 nüshası · Commons, kamu malı",
+    "kaynak": "Piri Reis, Kitab-ı Bahriye: İstanbul, 1629 nüshası · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "renkli": "TEK1 13.12.2026 10:08 'Renkli kalsın' (harita/minyatür)"
+    }
+   }
+  },
+  {
+   "say": "yoksa askerî şartlar yeterince değerlendirilmeden ağır bir cezaya mı çarptırıldı?",
+   "caption": "yoksa askerî şartlar yeterince değerlendirilmeden ağır bir cezaya mı çarptırıldı?",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kitab-ı Bahriye'de Venedik limanı",
+   "bolumler": [
+    {
+     "start": 117.32,
+     "end": 120.4,
+     "n": 5
+    },
+    {
+     "start": 120.4,
+     "end": 123.02,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/166_kb_walters_venedik_k.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Piri Reis, Kitab-ı Bahriye: Venedik · Walters Sanat Müzesi · Commons, kamu malı",
+    "kaynak": "Piri Reis, Kitab-ı Bahriye: Venedik · Walters Sanat Müzesi · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "renkli": "TEK1 13.12.2026 10:08 'Renkli kalsın' (harita/minyatür)"
+    }
+   }
+  },
+  {
+   "say": "Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "caption": "Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "1528 haritasında Kuzey Atlantik ve pusula gülü",
+   "bolumler": [
+    {
+     "start": 123.02,
+     "end": 125.38,
+     "n": 3
+    },
+    {
+     "start": 125.38,
+     "end": 127.48,
+     "n": 3
+    },
+    {
+     "start": 127.48,
+     "end": 130.27,
+     "n": 6
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/166_harita1528.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Piri Reis'in ikinci dünya haritası, 1528 · Topkapı Sarayı Müzesi Kütüphanesi · Commons, kamu malı",
+    "kaynak": "Piri Reis'in ikinci dünya haritası, 1528 · Topkapı Sarayı Müzesi Kütüphanesi · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "renkli": "TEK1 13.12.2026 10:08 'Renkli kalsın' (harita/minyatür)"
+    }
+   }
+  }
+ ]
+}
