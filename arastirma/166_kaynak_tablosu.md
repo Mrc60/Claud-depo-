@@ -18,8 +18,8 @@ CIG = Muazzez İlmiye Çığ, Belleten 56/216 (1992), Hapgood kitabının Türk�
 | Kolombun o haritası bugün kayıp. | TDVH; TTK | TDVH: Kahle, "Die verschollene Colombus-Karte" (kayıp Kolomb haritası); TTK: Kahle'nin tetkikleri |
 | Üstelik elimizdeki harita bütün değil, büyük bir dünya haritasının sadece bir parçası. | TTK; TDVH | TTK: "büyük kıt'ada bir dünya haritasının bir parçasıdır"; TDVH: "bugüne sadece bir parçası ulaşabilmiştir" |
 | Doğu kenarındaki yazılar yarıda kesik. | TTK; TDVH | TTK: "şark tarafı kenarlarındaki haşiyelerin yarı yarıya kesilmiş" |
-| Antarktika iddiasını yüzyıllar sonra Charles Hapgood ortaya attı. | CIG; TDVH | CIG: Hapgood, "The Maps of the Ancient Sea Kings"; TDVH: C. Hapgood 1979 |
-| Haritanın kayıp bir uygarlıktan kaldığını savundu. | CIG; TDVH | CIG: "Bu unutulmuş kaynaklar, Antarktika sahillerinin buzsuz olduğunu ... biliyorlardı"; TDVH: "Evidence of Advanced Civilization in the Ice Age" |
+| Antarktika iddiası yüzyıllar sonra ortaya atıldı. | CIG; TDVH | CIG: Mallery ve Hapgood'un 20. yüzyıl çalışmaları; TDVH: C. Hapgood 1979 |
+| Charles Hapgood ise haritanın kayıp bir uygarlıktan kaldığını savundu. | CIG; TDVH | CIG: "Bu unutulmuş kaynaklar, Antarktika sahillerinin buzsuz olduğunu ... biliyorlardı"; TDVH: "Evidence of Advanced Civilization in the Ice Age" |
 | Harita 1929da Topkapı Sarayı müzeye çevrilirken bulundu. | TTK; CIG | TTK: "Topkapı Sarayının kadîm eserler müzesi haline getirildiği sıralarda ... 1929 senesinde, bulunmuştur"; CIG: "1929 yılında İstanbul Topkapı Sarayı'nda bulunuşu" |
 | Atatürk onu Ankaraya getirtip inceledi. | TTK; CIG | TTK: "Ankara'ya getirterek bizzat tetkik buyurdukları"; CIG: "Kemâl Atatürk'ün ilgisini nasıl çektiği" |
 | Haritayı çizen Piri Reisin sonu ise acı oldu. | anlatım | - |

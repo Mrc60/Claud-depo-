@@ -1,5 +1,5 @@
 # #166 — 3 KONTROL (Claude ilk taslak) — Hesap 3, 13.12.2026
-senaryo_md5: f7f6652626fffee7fcb2f7157aa3e630
+senaryo_md5: 2e52da2c1e7d1697fab0e7716218b43d
 
 ## 1. KAYNAK
 - Her cümle 166_kaynak_tablosu.md'de kaynağından yeniden açıldı (TDV, TDVH, TTK, ORH, CIG; hepsini ben okudum). kontrol.py kaynak 0 hata.
@@ -19,5 +19,6 @@ SONUÇ: TEMİZ (FB kelime kararı TEK1'de)
 - Açılış yaygın inanışı doğru yazıyor ("buzsuz gösterdiği anlatılır"), ardından belgeyle bozuyor (yılan, sıcak notu). "Antarktika değil" diye kesin hüküm kurulmadı; not ve resim aktarıldı.
 - "Kolombun o haritası bugün kayıp": Kahle'nin kitap adı ("verschollene") ve raporlar; "kopyası" denmedi.
 - Geri çekilmenin "yerinde" olduğu TDV ve ORH'nin değerlendirmesi; Piri Reis'i aklama kesinliği kurulmadı ("gösteriyordu").
+- İddiayı ilk ortaya atan Mallery (CIG); bu yüzden "Hapgood ortaya attı" yazılmadı, "ortaya atıldı ... Hapgood ise savundu" yazıldı.
 - Ara soru yok (yalnız kapanış sorusu). "Öldü" yok.
 SONUÇ: TEMİZ
