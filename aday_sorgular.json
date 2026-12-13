@@ -1,58 +1,48 @@
 {
  "bolum": "168",
  "min_w": 300,
- "sorgular": [
-  "Karabekir with orphans",
-  "Karabekir student girls",
-  "Kazım Karabekir 1939",
-  "Erenköy Karabekir köşkü",
-  "Kılıç Ali",
-  "Cafer Tayyar Eğilmez",
-  "Topkapı surları 1930",
-  "İstanbul 1930s street",
-  "Babıali 1930"
- ],
+ "sorgular": [],
  "incele": [],
  "indir": [
   {
-   "file": "Karabekir with orphans in Sarikamish.jpg",
-   "ad": "168_yetimler_sarikamis"
+   "file": "File:Karabekir with orphans in Sarikamish.jpg",
+   "ad": "168_yetimler_sarikamis.jpg"
   },
   {
-   "file": "Karabekir with student girls.jpg",
-   "ad": "168_kiz_ogrenciler"
+   "file": "File:Karabekir with student girls.jpg",
+   "ad": "168_kiz_ogrenciler.jpg"
   },
   {
-   "file": "Musa Kâzım Karabekir.jpg",
-   "ad": "168_portre_1939b"
+   "file": "File:Musa Kâzım Karabekir.jpg",
+   "ad": "168_portre_1939b.jpg"
   },
   {
-   "file": "Kazım Karabekir.jpg",
-   "ad": "168_portre_1939"
+   "file": "File:Kazım Karabekir.jpg",
+   "ad": "168_portre_1939.jpg"
   },
   {
-   "file": "Kazim karabekir speaker.jpg",
-   "ad": "168_meclis_baskani"
+   "file": "File:Kazim karabekir speaker.jpg",
+   "ad": "168_meclis_baskani.jpg"
   },
   {
-   "file": "Kiazim Karabekir Pasha with Djemaliye.jpg",
-   "ad": "168_uniformali"
+   "file": "File:Kiazim Karabekir Pasha with Djemaliye.jpg",
+   "ad": "168_uniformali.jpg"
   },
   {
-   "file": "Kâzım Karabekir.jpg",
-   "ad": "168_kalpakli"
+   "file": "File:Kâzım Karabekir.jpg",
+   "ad": "168_kalpakli.jpg"
   },
   {
-   "file": "Karabekir Pasha.jpg",
-   "ad": "168_oval_portre"
+   "file": "File:Karabekir Pasha.jpg",
+   "ad": "168_oval_portre.jpg"
   },
   {
-   "file": "Karabekir ve Gürbüz Çocuklar Ordusu.jpg",
-   "ad": "168_gurbuz_cocuklar"
+   "file": "File:Karabekir ve Gürbüz Çocuklar Ordusu.jpg",
+   "ad": "168_gurbuz_cocuklar.jpg"
   },
   {
-   "file": "Karabekir, Ali Hikmet, Mustafa Kemal in Balıkesir in 1923.jpg",
-   "ad": "168_balikesir1923"
+   "file": "File:Karabekir, Ali Hikmet, Mustafa Kemal in Balıkesir in 1923.jpg",
+   "ad": "168_balikesir1923.jpg"
   }
  ]
 }
