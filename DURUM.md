@@ -849,3 +849,5 @@ TEK1: "hemen senle video yapmayacağım, eksiksiz kaydet". Video YAPILMADI; plan
 - 10.12.2026 20:1x (Hesap 3) #160 kapak başlığı TEK1 onaylı (20:16 "5"): ADI EVLAT / KENDİSİ HİZMETÇİ; kapak renk: yemeni gülü #C9707D / ocak külü #4A4E52; ton soğuk kül grisi. Görseller 1-4 hepsi (TEK1 görsel seçmedi). ChatGPT promptları verildi (arastirma/160_kapak_prompt.txt, 160_kapak_tiktok_prompt.txt; kontrol.py kapak 0 hata). Hesap: 3
 
 - ONAY 162 görsel: TEK1 11.12 05:20 "Başlat bulamazsan depoya bak ora da da yoksa yapacak bir şey yok senaryoya geçeriz". Eksikler: IV. Murad, eski Cezayir, 1950 pulu, Ortaylı. Önce Commons, yoksa depodan; ses/video başlamaz. Hesap: 2
+
+- #166 Piri Reis: video r259 TEK1'e gönderildi 13.12 11:40 (TESLİM-166-OK-ec97db). v1 r258'de 2 harita kesitinde beyaz köşe vardı, Hesap 3 kendisi buldu, gönderilmeden düzeltildi. TEK1 onayı bekleniyor; set/kapak onaydan sonra. Hesap: 3
