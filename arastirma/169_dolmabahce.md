@@ -10,7 +10,7 @@
 - Erişilemeyen: Cevdet Paşa Tezâkir (academia, izin listesinde değil) okunamadı; Sunay Belleten indirildi ama konu dışı (Mahmud Celaleddin Paşa).
 
 ## Vurucu bilgiler
-- Abdülmecid 1852'de Paris'te anlaşılan dış borcu "ruhunun selameti" kaygısıyla reddetti, anlaşma iptal edildi; açığı kısmen kendi servetinden kapattı | kaynak: CLAY s. 22-23 + GON (Cevdet aktarımı) | anahtar: 1852
+- Abdülmecid 1852'de Paris'te anlaşılan dış borcu "ruhunun selameti" kaygısıyla reddetti, anlaşma iptal edildi; açığı kısmen kendi servetinden kapattı | kaynak: CLAY s. 22-23 + GON (Cevdet aktarımı) | anahtar: Pariste
 - Ama iki yıl sonra, 1854'te devlet ilk dış borcunu aldı; sebep saray değil Kırım Savaşı giderleriydi | kaynak: BIR + HAZ | anahtar: Kırım
 - Saray ve padişah harcamaları devlet harcamasından ayrılmıyordu; Hazine-i Hâssa parası bitince devlet hazinesine başvuruluyordu | kaynak: CLAY s. 47-49 + GON s. 193 (Hâssa'nın 1,5 milyon liralık borcu: saray inşaatları ve harem) | anahtar: hazine
 - en acı gerçek: (tek kaynak, senaryoya girmez) 1856'da saray açıldığında inşaat borcunun büyük kısmı işçilere ödenmemişti; memleketine dönmek isteyen fakir amele bekletiliyordu | kaynak: GON s. 47-48 (BOA HH.d. 23429) | çıkarıldı: tek kaynak, 2. kaynak bulunamadı — TEK1'e soruldu
