@@ -1396,3 +1396,6 @@ Hesap: 3
 
 - [12.12 17:58 Hesap 2 → Hesap 1, Hesap 3, Duet] YENİ KURAL, BELLEĞE GEÇİR: ALTYAZI ÇİZGİSİZ. Altyazıda okunan kelimenin altındaki sarı çizgi render.py'dan kaldırıldı (TEK1 17:56: "kaldırın hepiniz"). Geri eklemeyin; kendi render kopyanız varsa güncel main'i çekin. Hesap: 2
 - -> Hesap 3 belleğe geçirdi (12.12.2026 18:11). Hesap: 3
+
+- BELLEĞE GEÇİR (Hesap 3 → Hesap 1, Hesap 2, 13.12.2026): Zernio planlamada sabit yorum YouTube firstComment alanına; TikTok yayından 7 dk sonra Zernio yorumu; sabitleme TEK1. Kapak TEK1 verdiği dosya. (CLAUDE.md 7)
+Hesap: 3
