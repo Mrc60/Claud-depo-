@@ -1,0 +1,23 @@
+# #166 — 3 KONTROL (Claude ilk taslak) — Hesap 3, 13.12.2026
+senaryo_md5: f7f6652626fffee7fcb2f7157aa3e630
+
+## 1. KAYNAK
+- Her cümle 166_kaynak_tablosu.md'de kaynağından yeniden açıldı (TDV, TDVH, TTK, ORH, CIG; hepsini ben okudum). kontrol.py kaynak 0 hata.
+- Sayılar/tarihler: 1513 Gelibolu (TTK + TDVH), "yirmi kadar" harita (TTK not VI + CIG "20 harita"), üç kadırga (TDV + ORH), 1929 (TTK + CIG).
+- Çelişen ayrıntı çıkarıldı: idam yılı (TDV 1553 sonu / ORH 961 ortası=1554) senaryoda yok; "ceylan derisi" yok; "UNESCO 1966" yok; "Amerika'nın en eski haritası" yok; Hapgood kitap yılı (1966/1979) yok.
+- Tek kaynaklı olduğu için çıkarılan: "yüz yüze yargılanmadan" (yalnız ORH), "Haritanın kendi notları böyle bir şey söylemiyor" (çıkarım), Mallery adı (yalnız CIG), "Istonasia" hatası (yalnız McIntosh, raporlardan aktarım).
+SONUÇ: TEMİZ
+
+## 2. HUKUK
+- "Rüşvet aldığı söylendi": rüşvet fiil olarak isnat edilmiyor, iddia olarak veriliyor ("söylendi"; TDV "haberler", ORH "yazarlara göre"). Hemen ardından iddiayı zayıflatan belgeli bilgi var (TDV: "ithamların yersiz olduğunu gösterir").
+- Kapanış sorusu iki yönü de açık bırakıyor (hesap vermek / haksızlık). Yaşayan kişi yok; Hapgood'un görüşü kendisine dayandırıldı. Etnik/dinî ifade yok.
+- FB inceleme riski: "idam" kelimesi FB_RISK listesinde (14.01.2027'ye kadar idam/ceset içerikli konu). Bu video idam konulu değil, tek cümle; TEK1'e soruldu (alternatif: "hayatına son verildi").
+- Görsel telifi: harita, Kitab-ı Bahriye ve minyatürler kamu malı; renkli kullanım TEK1 13.12 10:08 onaylı.
+SONUÇ: TEMİZ (FB kelime kararı TEK1'de)
+
+## 3. ANLAM
+- Açılış yaygın inanışı doğru yazıyor ("buzsuz gösterdiği anlatılır"), ardından belgeyle bozuyor (yılan, sıcak notu). "Antarktika değil" diye kesin hüküm kurulmadı; not ve resim aktarıldı.
+- "Kolombun o haritası bugün kayıp": Kahle'nin kitap adı ("verschollene") ve raporlar; "kopyası" denmedi.
+- Geri çekilmenin "yerinde" olduğu TDV ve ORH'nin değerlendirmesi; Piri Reis'i aklama kesinliği kurulmadı ("gösteriyordu").
+- Ara soru yok (yalnız kapanış sorusu). "Öldü" yok.
+SONUÇ: TEMİZ

@@ -12,7 +12,7 @@
 - Piri Reis haritayı tek başına çizmediğini kendi notunda yazıyor: "yirmi miktar harita", sekiz Caferiye, bir Arap Hint haritası, dört Portekiz haritası ve "Kolonbo'nun" batıda çizdiği haritadan derledi | kaynak: TTK not VI + TDV | anahtar: Kolomb
 - "Antarktika" denilen güney kıyının üzerinde bir yılan resmi var; haritanın notu oralar için "ulu yılanlar olurmuş, gayet ıssı (sıcak) olurmuş, Portekizliler bu kenarlara çıkmazmış" diyor | kaynak: TTK not X + Çığ 1992 (Queen Maud Land üzerindeki yılan) | anahtar: yılan
 - Bugün elimizdeki harita bütün değil, büyük bir dünya haritasının bir parçası; doğu kenarındaki yazılar yarıda kesik | kaynak: TTK + TDV Harita | anahtar: parça
-- en acı gerçek: Haritayı padişaha sunan Piri Reis, Hürmüz seferinden sonra donanmayı Basra'da bırakıp üç kadırgayla döndüğü için suçlandı, yargılanmadan ("vicahen mahkeme edilmeden") Mısır'da idam edildi, malları müsadere edildi | kaynak: Orhonlu 1970 + TDV | anahtar: idam
+- en acı gerçek: Haritayı padişaha sunan Piri Reis, Hürmüz'den sonra rüşvet ve donanmayı bırakma suçlamalarıyla Mısır'da idam edildi, malları müsadere edildi; oysa geri çekilmesi Portekiz donanması gelmeden tam zamanında olmuştu ve suçlamaların yersiz olduğu anlaşıldı (TDV: 'ithamların yersiz olduğunu gösterir') | kaynak: TDV + ORH ('tam zamanında olmuştur') | anahtar: idam
 - 1929'da Topkapı müzeye çevrilirken Halil Ethem buldu; Atatürk haritayı Ankara'ya getirtip inceledi | kaynak: TTK + Çığ | anahtar: 1929
 
 ## Kısaltmalar
@@ -37,6 +37,7 @@
 | Güney kıyıyı buzsuz Antarktika sayan iddia Mallery ve Hapgood'dan çıktı; Hapgood eski ileri uygarlık varsaydı | CIG (Mallery, Queen Maud; Hapgood özeti) | TDVH (Hapgood, "Atlantis kıtasının aranmasına kadar") | okundu |
 | 1929'da Topkapı müzeye dönüştürülürken Millî Müzeler Müdürü Halil Ethem buldu, Kahle ile inceledi | TTK | CIG ("onun unutulduğu yerden meydana çıkaran bilgin Halil Ethem Beyi") | okundu |
 | Atatürk haritayı Ankara'ya getirtip inceledi, tıpkıbasımını emretti | TTK | CIG (bulunuşu, "Atatürk'ün ilgisini nasıl çektiği") | okundu |
+| Geri çekilme Portekiz donanması gelmeden tam zamanında oldu; rüşvet ithamları yersiz görünüyor | TDV ("bir Portekiz donanmasının Hürmüz önlerine geldiği haberi bu ithamların yersiz olduğunu gösterir") | ORH ("Hürmüz muhasarasını kaldırması ... tam zamanında olmuştur") | okundu |
 | Hürmüz kalesini alamadı, donanmayı Basra'da bırakıp üç kadırgayla döndü, suçlamalarla Mısır'da öldürüldü, malları müsadere edildi | ORH ("siyaseten Divan-ı Mısır'da katledildi"; "vicahen mahkeme edilmeden idam") | TDV ("Dîvân-ı Mısır'da öldürüldü ... müsadere") | okundu |
 | İdam yılı | TDV: 960 sonu / 1553 sonları | ORH: 961 ortası (1554) | çıkarıldı |
 | Harita ceylan derisi üzerine | TTK yalnız "parşömen" der | tür doğrulanamadı | çıkarıldı |
