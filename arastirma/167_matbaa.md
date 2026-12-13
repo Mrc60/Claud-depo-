@@ -12,7 +12,7 @@
 - II. Bayezid ve Yavuz'un "matbaa yasağı" fermanı bugüne kadar bulunamadı; iddia 1584'te Fransız rahip Thevet'ten çıkıyor | kaynak: TDVM + SAB | anahtar: ferman
 - İstanbul'da ilk kitap 1493'te basıldı (Yahudi matbaası, İbranice) | kaynak: TDVM + OZK | anahtar: 1493
 - Matbaaya izin veren fetvayı Şeyhülislam verdi: kitaplar çoğalır, ucuzlar dedi | kaynak: OZK + GUN | anahtar: fetva
-- en acı gerçek: dinî kitap basılmayacağı şartını Müteferrika'nın kendisi dilekçesinde yazdı; matbaa kurulunca da kitaplar tam satılmadı, öldüğünde depoda satılmamış kitaplar kaldı | kaynak: SUM + GUN; TDVMM + SAB25 | anahtar: kendisi
+- en acı gerçek: dinî kitap basılmayacağı şartını Müteferrika'nın kendisi dilekçesinde yazdı; matbaa kurulunca da kitaplar tam satılmadı, öldüğünde depoda satılmamış kitaplar kaldı | kaynak: SUM + GUN; TDVMM + SAB25 | anahtar: kendi dilekçesinde
 - "Hattatlar kalemlerini tabuta koyup yürüdü" hikâyesi belgesiz | kaynak: SAB25 (s. 49) + GUN (anlatıyı kaynaksız veriyor) | anahtar: tabut
 
 ## Kısaltmalar
