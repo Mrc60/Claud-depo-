@@ -1,5 +1,5 @@
 # #166 — 3 KONTROL (Claude ilk taslak) — Hesap 3, 13.12.2026
-senaryo_md5: 2e52da2c1e7d1697fab0e7716218b43d
+senaryo_md5: 217ae12456205d89d1e93e48db1a894a
 
 ## 1. KAYNAK
 - Her cümle 166_kaynak_tablosu.md'de kaynağından yeniden açıldı (TDV, TDVH, TTK, ORH, CIG; hepsini ben okudum). kontrol.py kaynak 0 hata.
@@ -21,4 +21,11 @@ SONUÇ: TEMİZ (FB kelime kararı TEK1'de)
 - Geri çekilmenin "yerinde" olduğu TDV ve ORH'nin değerlendirmesi; Piri Reis'i aklama kesinliği kurulmadı ("gösteriyordu").
 - İddiayı ilk ortaya atan Mallery (CIG); bu yüzden "Hapgood ortaya attı" yazılmadı, "ortaya atıldı ... Hapgood ise savundu" yazıldı.
 - Ara soru yok (yalnız kapanış sorusu). "Öldü" yok.
+SONUÇ: TEMİZ
+
+## GPT/TEK1 metni dönüşü (TEK1 10:31) — 3 kontrol yeniden
+- KAYNAK: "Dünyanın en gizemli haritalarından" (en iddiası, kaynaksız) → "Ünlü haritasıyla bugün de konuşulan". "celladın karşısına çıktı" (cellat ayrıntısı kaynakta yok) çıkarıldı. "Atatürk ... inceletti" → "bizzat inceledi" (TTK: "bizzat tetkik buyurdukları"). Diğer bütün bilgiler kaynak tablosundaki satırlarla aynı.
+- HUKUK: "rüşvet aldığı iddiaları" iddia olarak kalıyor. "idam" kelimesi metinde kaldı (TEK1 metni; FB inceleme riski TEK1'e bildirildi).
+- ANLAM: Ara soru kuralı (TEK1 11.12): "Peki ... nasıl oldu da ...?", "Peki ... neler var?", "Peki Piri Reis bu kıyıları nereden biliyordu?", "Ancak şimdi asıl soruya gelelim: ... neden idamla bitti?" düz cümleye çevrildi ya da çıkarıldı. Kapanış iki soru → tek "Sizce ... mı, yoksa ... mı?". "Siz nasıl değerlendiriyorsunuz?" çıkarıldı (tek soru). Sabit kapanış birebir ("lütfen unutmayalım").
+- Seslendirme: kesme işaretleri kaldırıldı (Piri Reisin, Mısırda, Geliboluda, Kolombun, Basrada, 1929da, Ankaraya).
 SONUÇ: TEMİZ

@@ -27,4 +27,7 @@ CIG = Muazzez İlmiye Çığ, Belleten 56/216 (1992), Hapgood kitabının Türk�
 | Rüşvet aldığı söylendi. | TDV; ORH | TDV: "rüşvet karşılığında kuşatmayı kaldırdığı yolundaki haberler"; ORH: yazarlara göre "menfaatini gözeterek ... muhasarasını kaldırdı" |
 | Bu suçlamalarla Mısırda idam edildi, bütün malları elinden alındı. | TDV; ORH | TDV: "Bu ithamlar yüzünden muhtemelen Dîvân-ı Mısır'da öldürüldü ... Bütün malları ve eşyası ... müsadere edilerek"; ORH: "siyaseten Divan-ı Mısır'da katledildi" |
 | Oysa çok geçmeden Hürmüz önlerine gelen Portekiz donanması, geri çekilmesinin yerinde olduğunu gösteriyordu. | TDV; ORH | TDV: "çok geçmeden bir Portekiz donanmasının Hürmüz önlerine geldiği haberi bu ithamların yersiz olduğunu gösterir"; ORH: "Hürmüz muhasarasını kaldırması ... tam zamanında olmuştur" |
-| Sizce Piri Reise yapılan, bir komutanın hesap vermesi miydi, yoksa büyük bir haksızlık mı? | anlatım (kapanış sorusu) | - |
+| Ünlü haritasıyla bugün de konuşulan Piri Reisin sonu, Mısırda idam edilmek oldu. | TDV; ORH | TDV: "Dîvân-ı Mısır'da öldürüldü"; ORH: "Divan-ı Mısır'da katledildi" |
+| Antarktikayı, henüz buzlarla kaplanmadan önce gösterdiği söyleniyor. | CIG; TDVH | CIG: "henüz buz kaplamadığı zamanki haritası" (Mallery); TDVH: Hapgood "Ice Age" |
+| Çok geçmeden Hürmüz önlerine gelen Portekiz donanması, Piri Reisin geri çekilme kararını yeniden tartışmaya açtı. | TDV; ORH | TDV: "ithamların yersiz olduğunu gösterir"; ORH: "tam zamanında olmuştur" |
+| Sizce Piri Reis başarısız bir seferin hesabını veren bir komutan mıydı, yoksa askerî şartlar yeterince değerlendirilmeden ağır bir cezaya mı çarptırıldı? | anlatım (kapanış sorusu) | - |
