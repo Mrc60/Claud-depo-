@@ -9,14 +9,15 @@
 - Son durum: kullanılabilir 8 fotoğraf + 4 belge adayı (videoda en fazla 2) = 10 sahne; ~80 sn video için sahne başı ~8 sn (sınırda).
 - Gereken görsel: ~85 sn / 5 = ~17. Eldeki uygun: 10 → ~7 eksik.
 - Doğrulama: 12 iddia, 11 okundu, 1 çıkarıldı (nüsha sayısı çelişkili). Okunan kaynak 9 (Esasları 1951 baskısı, Zürcher 1986, Kaya-Karakök 2018, Koçak 2016 önizleme, Karagöz 2017, Evcin 2013, Saygın 2020, Özdemir 2019, TDV (Küre üzerinden)).
-- Erişilemeyen: islamansiklopedisi.org.tr ve ataturkansiklopedisi.gov.tr bu oturumda WebFetch izin listesinde değil (TDV metni Küre Ansiklopedi'deki aynı madde üzerinden okundu, Atatürk Ansiklopedisi okunamadı); upload.wikimedia.org kabuktan 429 (PDF'ler GitHub belge-indir ile indirildi); 1960 İstiklal Harbimiz PDF'i dala yazılamayacak kadar büyük (önsöz okunamadı).
+- Erişilemeyen (WebFetch izin listesi): islamansiklopedisi.org.tr ve ataturkansiklopedisi.gov.tr bu oturumda WebFetch izin listesinde değil (TDV metni Küre Ansiklopedi'deki aynı madde üzerinden okundu, Atatürk Ansiklopedisi okunamadı); upload.wikimedia.org kabuktan 429 (PDF'ler GitHub belge-indir ile indirildi); 1960 İstiklal Harbimiz PDF'i dala yazılamayacak kadar büyük (önsöz okunamadı).
 
 ## Vurucu bilgiler
 - Kitap matbaada basılmış, piyasaya çıkacağı gün formalar toplanıp yakılmak üzere götürüldü (matbaacıya göre Topkapı dışındaki çukurlara) | kaynak: OMUR + ZUR ("The proofs of the book were collected and burned") | anahtar: yak
 - en acı gerçek: Karabekir kitabının okura ulaştığını hiç göremedi; 1948'de hayatını kaybetti, kısa kitap 1951'de, büyük hatırat 1960'ta çıkabildi | kaynak: SAY (ölüm 26 Ocak 1948) + KK/ZUR (1960) + OMUR iç kapak (1933-1951) | anahtar: 1960
 - 1960'ta çıkan büyük hatırat da toplatıldı; dava yedi yıl sürdü, 1968'de mahkeme kitabı serbest bıraktı | kaynak: KK + ZUR | anahtar: 1968
 - Aynı günlerde Erenköy'deki köşkü arandı, evrakına el konuldu | kaynak: KOC + TDV | anahtar: arandı
-- Karabekir'in kendi cümlesi: "Milletin ve tarihin hakkı olan hakikati beraber gömmek feci bir cinayettir." | kaynak: ESAS (Başlangıç, s. 1, ben okudum; birincil) | anahtar: cinayet
+- Kitabın kapağındaki söz: "Yanlış bilgi felaket kaynağıdır." | kaynak: ESAS (iç kapak) + ZUR (s. 566, epigraf) | anahtar: felaket
+- (Değişiklik 14.12 00:1x, TEK1'e teslimden önce: "hakikati gömmek feci bir cinayettir" cümlesi tek kaynaklı (yalnız kitabın kendisi) olduğu için yerine iki kaynaklı kapak sözü kondu.)
 
 ## Kısaltmalar
 - ESAS = Kâzım Karabekir, İstiklâl Harbimizin Esasları, Sinan Matbaası ve Neşriyat Evi, iç kapakta "1933 - 1951" (Commons PDF, 208 s.) — ben okudum (PDF metni + sayfa görüntüleri: iç kapak, Başlangıç, s. 208 dış kapak)

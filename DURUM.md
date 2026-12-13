@@ -871,3 +871,4 @@ TEK1: "hemen senle video yapmayacağım, eksiksiz kaydet". Video YAPILMADI; plan
 - ONAY 168 konu + prompt + görsel tarama (Kâzım Karabekir kitabının toplatılması): TEK1 21:26 "2" (21:12 mesajımın son satırı: 'Seçince görsel taramasını ve araştırma promptunu başlatırım'). Hesap: 3
 - ONAY 168 araştırma doğrulama + rapor görselleri: TEK1 22:39 4 raporu gönderdi (Base44, Genspark, Manus, ChatGPT yarım); 21:29 mesajımda "Raporlar gelince kaynakları kendim açıp doğrulayacağım", 21:36 mesajımda "raporların görsel listelerini indirip ikinci tarama" yazıyordu. Hesap: 3
 - ONAY 168 ek görsel arama: TEK1 23:20 "Ara" (23:41 sorum: senaryoya mı geçeyim, önce eksik görselleri mi arayayım). Hesap: 3
+- ONAY 168 senaryo: TEK1 23:29 "Geç" (00:08 sorum: senaryoya geçeyim mi; 11-12 sahne). Hesap: 3
