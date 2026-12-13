@@ -1,7 +1,7 @@
 # #167 Osmanlı'da matbaa neden geç geldi? Yasak mıydı?
 
 ## Özet (13.12.2026 15:2x, Hesap 3)
-- Görsel 1. tur: Commons 10 sorgu, 53 aday; uygun ~28 (Müteferrika baskıları 8, Şeyhülislam tablosu, hat/el yazması 18, günümüz mezar/büst 4); elenen 25 (13 ve 18 #065 tekrarı, kopya, alakasız, filigran). 2. tur: raporların önerdiği 28 dosya indirme kuyruğunda (gorsel-arastirma, 66f05a7).
+- Görsel 1. tur: Commons 10 sorgu, 53 aday; uygun ~28 (Müteferrika baskıları 8, Şeyhülislam tablosu, hat/el yazması 18, günümüz mezar/büst 4); elenen 25 (13 ve 18 #065 tekrarı, kopya, alakasız, filigran). 2. tur (raporların önerileri, 28 indirildi, pano /tmp/167_pano2): tekrar HATA 2 (Cihannüma Akdeniz = #114, Şeyhülislam tablosu = #013) → elendi; küçük: Vankulu 300x435, nakkaşhane minyatürü 428x348 (hattatlar yazı yazarken, konuya en uygun ama bulanık olur); şüpheli: Abgar portresi (tarih belirsiz), Rijksmuseum portresi (kim olduğu doğrulanmadı). Kullanılabilir ~22: Müteferrika baskıları (Hint 1728, Füyuzat, Cihannüma Japonya ve Çerkes, Tarih-i Hind-i Garbi, İran 2), 18. yy İstanbul gravürü 3, hat/icazet 6, hattat aletleri, el yazması 2, II. Bayezid meclisi minyatürü (1495), günümüz büst/mezar/levha 3.
 - Görsellerin çoğu renkli el yazması/harita/minyatür → senaryo aşamasında TEK1'den renkli onayı gerekecek.
 - Gerçek, doğrulanmış Müteferrika portresi YOK (4 rapor aynı). Rijksmuseum "portre" doğrulanmadı, kullanılmaz. III. Ahmed, Said Efendi, Yenişehirli için lisanslı portre bulunmadı.
 - Gereken görsel: ~90 sn / 5 = ~18.
