@@ -877,3 +877,4 @@ TEK1: "hemen senle video yapmayacağım, eksiksiz kaydet". Video YAPILMADI; plan
 - 168 video r261 üretildi (96,7 sn, 15 sahne), kontrol.py video 0 hata, saniye panoları gözle bakıldı. Hesap: 3
 - ONAY 168 yükleme seti + kapak görselleri: TEK1 00:22 "Setleri ver". Hesap: 3
 - 14.12.2026 00:3x (Hesap 3) #168 set verildi (arastirma/set168.txt, kontrol.py set 0 hata). Kapak görselleri: 1 oval portre 1922, 2 1951 kapak 'toplatılıp yakılan', 3 odasında röportaj. Önerilen kapak renk: kor turuncusu #C4571E / is siyahı #2B2A28; ton yanık kâğıt. Başlık TEK1 onayı bekleniyor. Hesap: 3
+- 14.12.2026 00:2x (Hesap 3) #168 kapak başlığı TEK1 onaylı (00:26 "1"): KARABEKİR'İN / YAKILAN KİTABI; kapak renk: kor turuncusu #C4571E / is siyahı #2B2A28; ton yanık kâğıt. Görseller 1-3. Promptlar verildi (kontrol.py kapak 0 hata). Hesap: 3
