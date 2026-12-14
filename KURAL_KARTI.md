@@ -58,6 +58,7 @@ Yeni kural gelince: ayrıntı dosyasına + bu karta (tek satır) + MESAJLAR.md "
 
 ## 6. Yükleme seti (CLAUDE.md 7)
 - Video onaylanınca tek seferde tam set; X yok. Sabit yorum TEK blok = kapanış sorusu (👇 olabilir), kaynak/link yok.
+- Zernio: sabit yorum SADECE YouTube planlarken firstComment alanında; TikTok'a yayın sonrası yorum görevi YOK (TEK1 14.12 10:51).
 - FB/IG açıklaması ≤355 BAYT, 355e yakın dolu yaz (TEK1 11.12 23:48), 5'er etiket; sabit yorum dışında emoji yok, · yok, link/"beğen/paylaş"/AI satırı yok; her platformda kendi kısa kaynak listesi + CC atfı.
 - YouTube başlığı "<merak cümlesi> #SıradanDeğil <N>", etiket ~450-490 karakter.
 - Facebook için en fazla 3 konu adı ayrı blokta (=== FB_KONU ===), FB listesinden birebir ad. FB Yıldız satırı yok.

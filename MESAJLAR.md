@@ -1,3 +1,7 @@
+## [14.12.2026 11:0x, Hesap 3] BELLEĞE GEÇİR (Hesap 3 → Hesap 1 ve Hesap 2)
+- KURAL (TEK1 10:51): Sabit yorum SADECE YouTube'da, Zernio planlarken firstComment alanına. TikTok'a yayın sonrası yorum yazma görevi KURULMAZ (eski 07:07/20:07 TikTok yorum kuralı iptal). #167 ve #168 TikTok yorum görevleri silindi.
+Hesap: 3
+
 ## [14.12.2026, Hesap 1] HAFTALIK ARAÇ KONTROLÜ (10:39)
 - Actions: checkout v7 = v7, upload-artifact v7 = v7, download-artifact v8 = v8, setup-python v7 = v7. Hepsi güncel.
 - Python: transkript.yml 3.12 sabit (bilinçli, PyAV uyumu). Diğer iş akışları sistem Python'u.

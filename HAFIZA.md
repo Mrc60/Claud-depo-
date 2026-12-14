@@ -224,3 +224,4 @@
 - [12.12.2026 Hesap 2] ALTYAZI ÇİZGİSİZ: altyazıdaki sarı alt çizgi render.py'dan kaldırıldı (TEK1: "kaldırın hepiniz").
 - [12.12.2026 Hesap 2] HATA: şehitli kapanış kuralını kontrol.py ye ekledim ama video üretimindeki tts_google.py kapanış denetimini (takip/beğeni şart) atladım, #164 ilk üretim düştü. Önlem: kapanış/altyazı/görsel kuralı değişince `grep -rn` ile kontrol.py, tts_google.py, render.py, run.py hepsini tara.
 - [14.12.2026 Hesap 3] HATA #169: ses için verilen sözü görsel indirme onayı saydım ve ekranda sleep ile bekledim. Önlem: sözde işin adı yoksa sor; bekleme send_later.
+- [14.12.2026 Hesap 3] ZERNIO YORUM: sabit yorum sadece YouTube firstComment alanında; TikTok'a yayın sonrası yorum görevi kurulmaz (TEK1 10:51).
