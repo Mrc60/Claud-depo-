@@ -896,9 +896,11 @@ TEK1: "hemen senle video yapmayacağım, eksiksiz kaydet". Video YAPILMADI; plan
 - ONAY 170 konu + araştırma promptu (Fes): TEK1 21:34 "tamam bu geçerli bunu araştıralım". Görsel tarama için ayrıca onay alınacak. Hesap: 3
 - 170 araştırma: 4 rapor kaydedildi (170_raporlar/), puanlandı; arastirma/170_fes.md yazıldı (19 iddia: 9 okundu, 10 çıkarıldı; 8 kaynağı kendim açtım). Kapı: kontrol.py arastirma 170 = 1 HATA (görsel taraması yapılmadı; onay bekleniyor). Hesap: 3
 - ONAY 170 görsel tarama: TEK1 22:23 "Evet, başlat" (seçenekli soru). Hesap: 3
-- ONAY 170 ceza cümlesi (hatt, tek yayın): TEK1 22:23 "Belgeye dayandırarak al". Hesap: 3
+- ONAY 170 ceza cümlesi (hatt, tek yayın, tek kaynak): TEK1 22:23 "Belgeye dayandırarak al". Hesap: 3
 - ONAY kontrol.py denetim 'onay şüpheli' uyarısı: TEK1 22:23 "Ekle". Hesap: 3
 - 170 görsel arama r(6f388e3): Wikimedia API 429 (hız sınırı); 15 sorgunun 14'ü sonuçsuz, 5 aday (ilgisiz Abdülmecid portreleri). 10 dk sonra tekrar denenecek. Hesap: 3
 - ONAY 170 adaylar.py 429 bekleme düzeltmesi (tekrar takılırsa): TEK1 22:3x "Tekrar takılırsa düzelt" (seçenekli soru). Hesap: 3
 - 170 görsel tarama tur 1: 62 aday (pano /tmp, numaralar raporda); tur 2: 10 yeni sorgu + 19 aday indirme (raporların önerdiği Feshane, ulema, fes, Abdullah Frères dosyaları dahil). Hesap: 3
 - 170 görsel tur 2 bitti: 15 kullanılabilir aday assets/belgeler/170_*.jpg (pano TEK1'e), 5 tekrar elendi (kontrol.py gorsel + grep). Kapı: kontrol.py arastirma 170 = 0 hata. Hesap: 3
+- ONAY 170 senaryo: TEK1 00:0x "Evet, senaryoyu yaz" (seçenekli soru). Hesap: 3
+- ONAY 170 renkli tablolar (3,4,5,6,9,12) + fes fotoğrafı (15): TEK1 00:0x "Renkli kalsın" (seçenekli soru). Hesap: 3
