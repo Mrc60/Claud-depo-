@@ -1,5 +1,5 @@
 # #170 — 3 KONTROL (Claude ilk taslak) — Hesap 3, 15.12.2026
-senaryo_md5: 8413db3c251dceb5e56caea31b310bf2
+senaryo_md5: 6a4fe1a85a569d7730996c0b5108647e
 
 ## 1. KAYNAK
 - Her cümle 170_kaynak_tablosu.md'de kaynağından yeniden açıldı (BEL s. 224-230 metin dosyası, AŞK PDF, TDV Fes/Kıyafet, K671, YAV, GÖN).
