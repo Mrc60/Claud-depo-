@@ -886,3 +886,5 @@ TEK1: "hemen senle video yapmayacağım, eksiksiz kaydet". Video YAPILMADI; plan
 - ONAY 169 senaryo v1 onaylandı + görsel indirme: TEK1 02:44 "Tamam kalsın sesi veriyorum" (1855 eklenmedi; 02:2x mesajımda "onaylarsan görsel indirme ve taramaya geçerim" demiştim). Hesap: 3
 - ONAY 169 ses + video üretimi: TEK1 02:49 sesi gönderdi (02:44 "Tamam kalsın sesi veriyorum"; kural #152: ses gelince videoya geçilir). Ses 72,99 sn, dokunulmadı. Hesap: 3
 - ONAY 169 görsel kararı + bölüm JSON + video: TEK1 11:01 "Harem tablosu senaryoya uyuyorsa kalsın yoksa kaldır / Renkli olacakta kullan" (01 harem alışverişi = "haremin harcamaları" cümlesine uyuyor, kaldı; renkli tablolar renkli). Hesap: 3
+- ONAY 169 yükleme seti + kapak: TEK1 11:47 "Setleri ver" (video onayı). Hesap: 3
+- 14.12.2026 11:5x (Hesap 3) #169 set verildi (arastirma/set169.txt, kontrol.py set 0 hata, FB/IG 336 bayt, etiket ~480). Kapak görselleri: 1 saltanat kapısı, 2 Abdülmecid Wilkie, 3 saray ve cami. Önerilen kapak renk: Boğaz yeşili #2E6B57 / kurşun grisi #4A4F55; ton soğuk deniz sisi. Başlık TEK1 onayı bekleniyor. Hesap: 3
