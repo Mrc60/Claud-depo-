@@ -27,3 +27,5 @@ SONUÇ: TEMİZ
 - KAYNAK: yeni cümleler tabloya eklendi; bilgi eklenmedi, sadece geçişler ("Ancak bu başlık kısa sürede sorun oldu", "Fakat asıl dikkat çekici karar bundan sonra geldi", "Yıllar geçti…") anlatım. Sıra doğru: hatt, takrir ve meclisten sonra yazıldı (BEL).
 - HUKUK: açılış "bir başlık yüzünden insanlar cezalandırılabiliyordu" → "bir başlığa karşı konuşmak bile ceza sebebiydi" (belge konuşanı cezalandırmayı emrediyor; birinin cezalandırıldığı belgelenmedi). TEMİZ.
 - ANLAM/SES: birleşik etiket [serious, mysterious] → [serious]; ara soru "Peki, fesin seçilmesi bu kadar kolay mı oldu?" çıkarıldı (ARA SORU YOK, 11.12); kesme işaretleri bitişik yazıldı; sabit kapanış birebir ("Siz ne düşünüyorsunuz? Yorumlarda buluşalım" yerine). TEMİZ.
+- v4: kapanış TEK1 metni ("Kaynaklar video açıklamasında" yok, "unutmayın") — TEK1 15.12 02:5x seçenekli soru; açılış belgeye uygun hali (TEK1 onayı). Diğer düzeltmeler (etiket, ara soru, kesme) TEK1 onayıyla kaldı.
+- v4 son: TEK1 02:5x "Eski sabit kapanış kalsın" — sabit kapanış geri geldi.

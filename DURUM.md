@@ -906,3 +906,4 @@ TEK1: "hemen senle video yapmayacağım, eksiksiz kaydet". Video YAPILMADI; plan
 - ONAY 170 renkli tablolar (3,4,5,6,9,12) + fes fotoğrafı (15): TEK1 00:0x "Renkli kalsın" (seçenekli soru). Hesap: 3
 - 170 senaryo v2: 1925 Şapka Kanunu cümleleri çıkarıldı (TEK1 02:44 "Şapka kanununu eklemesek olmaz mı, onu başka videoda yapacağım"). Şapka videosu için hazır: K671 + Resmî Ceride 230 s.1 (assets/belgeler/170_resmiceride_230.jpg), notta 1925 satırları. TESLİM-170-OK-0370a2. Hesap: 3
 - 170 senaryo v3: TEK1'in (GPT) metni düzeltildi: etiket, ara soru, kesme, sabit kapanış, açılış ima. TESLİM-170-OK-70c538, 194 kelime ~114 sn. Hesap: 3
+- 170 senaryo v4 (son): TEK1 metni + düzeltmeler (TEK1 onaylı), açılış belgeye uygun, eski sabit kapanış. Hesap: 3
