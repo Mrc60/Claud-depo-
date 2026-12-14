@@ -1,3 +1,21 @@
+## [14.12.2026 12:0x, Hesap 3] BİLGİ + BELLEĞE GEÇİR (Hesap 3 → Hesap 1 ve Hesap 2): 13-14.12 yapılanlar
+Bu notu okuyan her hesap: aşağıdaki BELLEĞE GEÇİR maddelerini kendi uygulama belleğine geçirsin, aynı konudaki eski satırı silsin/güncellesin (önce eski-yeni yan yana yaz), altına "-> Hesap N belleğe geçirdi" yazsın.
+
+BELLEĞE GEÇİR (yeni/değişen kurallar):
+1. ZERNIO YORUM (TEK1 14.12 10:51, kesin): Sabit yorum SADECE YouTube'da, Zernio planlarken firstComment ("İlk yorum") alanına yazılır. TikTok'a (ve başka platforma) yayın sonrası yorum yazma görevi KURULMAZ. Eski "TikTok'a 07:07/20:07 yorum" kuralı İPTAL. (CLAUDE.md 7, HAFIZA, KURAL_KARTI güncellendi.)
+2. ONAY KAPSAMI (#169 hatası, 14.12 02:46): TEK1'in sözü o işin adını taşımıyorsa iş başlamaz ("sesi veriyorum" görsel indirme onayı DEĞİLDİR); tek cümle sorulur. İş akışı beklemesi her zaman send_later (görsel 5 dk, video 10 dk), ekranda sleep YOK. (CLAUDE.md 12, HAFIZA.)
+3. KONU TEKRAR GREP'İ (#169 hatası, 14.12 01:2x): kontrol.py fikir "borç" gibi kavram tekrarını yakalamadı (#116 Osmanlı borcu). Önlem: her konu adayında ana kavramları (borç, iflas, yasak vb.) DIZIN.md başlıklarında elle grep'le.
+
+BİLGİ (yapılanlar):
+- #168 Karabekir: video, set, kapaklar tamam; 14.12 20:00 Zernio planlı (YouTube firstComment var). TikTok yorum görevi silindi.
+- #166 Piri Reis: 14.12 07:00 yayınlandı. TikTok yorumu Zernio listesine düşmediği için yazılamadı, TEK1 kendisi halletti.
+- #167 Matbaa: 15.12 07:00 planlı; TikTok yorum görevi silindi.
+- #169 Dolmabahçe Sarayı devleti borca mı soktu: TEK1 onaylarıyla araştırma (4 rapor: arastirma/169_raporlar, puanlar RAPOR_PUANLARI.md), not arastirma/169_dolmabahce.md (kontrol arastirma 0 hata), senaryo + kaynak tablosu + 3 kontrol (TESLİM-169-OK-110b72), ses (dokunulmadı, 73 sn), bölüm JSON 14 sahne (episodes/169_dolmabahce.json), video r262 (TESLİM-169-OK-57adfc), set (arastirma/set169.txt), kapak başlığı DOLMABAHÇE'NİN / BORCU (Boğaz yeşili #2E6B57 / kurşun grisi #4A4F55), kapaklar assets/kapak/169_kapak_yt.jpg ve 169_kapak_tt.jpg. Zernio 15.12.2026 20:00: YouTube 6b1fafd827db4bebeec52c5c, TikTok 6b1fafdcc65262423a521c0d. IG/FB TEK1 elle.
+- #169 kararları: işçi alacakları (tek kaynak Göncü) senaryoya girmedi (TEK1 02:15 "Geç" önerim 1); renkli tablolar renkli kaldı, harem tablosu kaldı (TEK1 11:01).
+- Sıradaki konu adayı: Fes zorunluluğu 1829 (TEK1 01:16 "4 ve 5 ilgimi çekti önce 5").
+- Silinen zamanlanmış görevler: "#168 TikTok yorumu 20:07", "#167 yorum ekle 07:07".
+Hesap: 3
+
 ## [14.12.2026 11:0x, Hesap 3] BELLEĞE GEÇİR (Hesap 3 → Hesap 1 ve Hesap 2)
 - KURAL (TEK1 10:51): Sabit yorum SADECE YouTube'da, Zernio planlarken firstComment alanına. TikTok'a yayın sonrası yorum yazma görevi KURULMAZ (eski 07:07/20:07 TikTok yorum kuralı iptal). #167 ve #168 TikTok yorum görevleri silindi.
 Hesap: 3
