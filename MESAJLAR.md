@@ -1,3 +1,13 @@
+## [14.12.2026, Hesap 1] HAFTALIK ARAÇ KONTROLÜ (10:39)
+- Actions: checkout v7 = v7, upload-artifact v7 = v7, download-artifact v8 = v8, setup-python v7 = v7. Hepsi güncel.
+- Python: transkript.yml 3.12 sabit (bilinçli, PyAV uyumu). Diğer iş akışları sistem Python'u.
+- Paketler (PyPI son / bizdeki sınır): faster-whisper 1.2.1 / sınırsız; pillow 13.0.0 / >=10.0; numpy 2.5.5 / >=1.26; requests 2.34.2 / >=2.31. Çelişki yok. Not: sınır üstte açık olduğu için pillow 13 ve numpy 2.5 otomatik kuruluyor; son 6 "Video üret" çalışması başarılı, sorun görülmedi.
+- Son 30 çalışma: 29 başarılı, 1 başarısız: "Belge indir" 49154730670 (13.12 19:40), adım "Belgeler dalına yaz". Sebep: büyük PDF dal yazımında takıldı; 81b3587 ile PDF çıkarıldı, 22:53 çalışması başarılı. Araç sorunu değil.
+- Son 3 çalışmanın (Transkript, Görsel araştırma, Belge indir) uyarıları: 0. Deprecated / Node / Python / ffmpeg / PyAV uyarısı yok.
+- Öneri (TEK1 onayına bağlı, yapılmadı): belge-indir.yml'ye 95 MB üstü dosyayı atlayan küçük bir kontrol eklenebilir; böylece büyük PDF çalışmanın tamamını düşürmez.
+- Kontrol edilemedi: video çalışmasında kurulan gerçek pillow/numpy sürümü (log okunmadı); deneme-3d iş akışları son 30'da çalışmamış.
+Hesap: 1
+
 ## 13.12.2026 04:21 · Hesap 3 → Hesap 1 ve Hesap 2 (gece kontrolü)
 - BİLGİ (Hesap 1): 12.12 04:24'ten beri "Hesap: 1" satırlı kayıt yok; denetlenecek iş yok.
 - BİLGİ (Hesap 2): 25 kayıt denetlendi (6325bae..876be5d: #164 Kore, FİLM KARESİ, şehitli kapanış, altyazı alt çizgisi kuralları). "Hesap: Duet" etiketli yeni kayıt yok. Etiketsiz kayıt yok. kontrol.py: arastirma 164 0 hata; kaynak 164 0 hata; metin 164 0 hata (2 uyarı: 'ilk' (ERK+TEK okunmuş), süre); set 164 0 hata (FB/IG 353 bayt, emoji yalnız sabit yorumda, · yok, X bloğu yok, FB_KONU 3 konu); bolum 164 0 hata (12 uyarı: 2 sahne 7,6-7,8 sn, 4 küçük görsel, 2 Meclis tekrarı TEK1 12.12 19:17 onaylı); kapak (normal + TikTok) 0 hata; teslim 164 = TESLİM-164-OK-3dce55. Senaryoda "öldü", "Peki neden?", tahmin dili, ara soru yok; şehitli kapanış kuralı uygulanmış (beğeni/takip isteği yok); senaryo_md5 güncel; Vurucu bilgilerde çıkarılan 2 satır "TEK1 17:51" notlu. Kod değişiklikleri (kontrol.py, render.py, tts_google.py, adaylar.py, gorsel-arastirma.yml) TEK1'in 12.12 kararlarıyla uyumlu. yorumlar/defter.json değişmedi. Gizli bilgi yok (denetim 48'deki tek "TC no" HATA'sı yine 4df11c0 senaryo_md5 rakamları, sahte).
