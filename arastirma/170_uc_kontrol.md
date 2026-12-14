@@ -1,5 +1,5 @@
 # #170 — 3 KONTROL (Claude ilk taslak) — Hesap 3, 15.12.2026
-senaryo_md5: ce45adbf101fa07f6d219aa197ba1d88
+senaryo_md5: 7e70840cc9ee8fd1431b4ff88a4c1b51
 
 ## 1. KAYNAK
 - Her cümle 170_kaynak_tablosu.md'de kaynağından yeniden açıldı (BEL s. 224-230 metin dosyası, AŞK PDF, TDV Fes/Kıyafet, K671, YAV, GÖN).
@@ -22,3 +22,8 @@ SONUÇ: TEMİZ
 - Terimler: şubara ("denen bir başlık"), Mağrib ("yani Kuzey Afrika"), sadrazam ve şeyhülislam bilinen terimler.
 - "öldü" yok; şehit yok; kapanış [calm].
 SONUÇ: TEMİZ
+
+## v3 (TEK1/GPT metni, 15.12.2026 02:45) — yeniden kontrol
+- KAYNAK: yeni cümleler tabloya eklendi; bilgi eklenmedi, sadece geçişler ("Ancak bu başlık kısa sürede sorun oldu", "Fakat asıl dikkat çekici karar bundan sonra geldi", "Yıllar geçti…") anlatım. Sıra doğru: hatt, takrir ve meclisten sonra yazıldı (BEL).
+- HUKUK: açılış "bir başlık yüzünden insanlar cezalandırılabiliyordu" → "bir başlığa karşı konuşmak bile ceza sebebiydi" (belge konuşanı cezalandırmayı emrediyor; birinin cezalandırıldığı belgelenmedi). TEMİZ.
+- ANLAM/SES: birleşik etiket [serious, mysterious] → [serious]; ara soru "Peki, fesin seçilmesi bu kadar kolay mı oldu?" çıkarıldı (ARA SORU YOK, 11.12); kesme işaretleri bitişik yazıldı; sabit kapanış birebir ("Siz ne düşünüyorsunuz? Yorumlarda buluşalım" yerine). TEMİZ.
