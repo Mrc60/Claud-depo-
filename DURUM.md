@@ -901,3 +901,4 @@ TEK1: "hemen senle video yapmayacağım, eksiksiz kaydet". Video YAPILMADI; plan
 - 170 görsel arama r(6f388e3): Wikimedia API 429 (hız sınırı); 15 sorgunun 14'ü sonuçsuz, 5 aday (ilgisiz Abdülmecid portreleri). 10 dk sonra tekrar denenecek. Hesap: 3
 - ONAY 170 adaylar.py 429 bekleme düzeltmesi (tekrar takılırsa): TEK1 22:3x "Tekrar takılırsa düzelt" (seçenekli soru). Hesap: 3
 - 170 görsel tarama tur 1: 62 aday (pano /tmp, numaralar raporda); tur 2: 10 yeni sorgu + 19 aday indirme (raporların önerdiği Feshane, ulema, fes, Abdullah Frères dosyaları dahil). Hesap: 3
+- 170 görsel tur 2 bitti: 15 kullanılabilir aday assets/belgeler/170_*.jpg (pano TEK1'e), 5 tekrar elendi (kontrol.py gorsel + grep). Kapı: kontrol.py arastirma 170 = 0 hata. Hesap: 3
