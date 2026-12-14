@@ -18,11 +18,18 @@ FONT = ImageFont.truetype("fonts/Inter-SemiBold.otf", 18)
 FONT_B = ImageFont.truetype("fonts/InterDisplay-Black.otf", 34)
 
 def api(**p):
+    # 14.12.2026 (TEK1 onayı, #170): Wikimedia 429 (hız sınırı) gelince 30-60 sn bekle; her istekten önce 2 sn ara.
     p.update(format="json", formatversion=2)
-    for a in range(4):
+    for a in range(5):
+        time.sleep(2)
         try:
             r = requests.get(API, params=p, headers=HEADERS, timeout=30)
             if r.status_code == 200: return r.json()
+            if r.status_code == 429:
+                ra = r.headers.get("Retry-After", "")
+                bekle = min(int(ra), 120) if ra.isdigit() else 30 + 15 * a
+                print(f"429 hız sınırı, {bekle} sn bekleniyor ({a + 1}/5)", flush=True)
+                time.sleep(bekle); continue
         except Exception: pass
         time.sleep(2 ** a)
     return {}
