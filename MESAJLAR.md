@@ -1,3 +1,8 @@
+## [14.12.2026 21:3x, Hesap 3] BELLEĞE GEÇİR (Hesap 3 → Hesap 1 ve Hesap 2)
+- KURAL (TEK1 21:30-21:34): "Sıradaki içerik" denince önce konu adayları sunulur ve sorulur; önceki konuşmada ilgi görmüş aday başa konur ama seçilmiş sayılmaz; araştırma promptu ve tarama ancak TEK1 konuyu açıkça seçince.
+- BİLGİ: #170 Fes neden zorunlu yapıldı (II. Mahmud) TEK1 21:34 onayladı; prompt arastirma/170_prompt.txt.
+Hesap: 3
+
 ## [14.12.2026 12:0x, Hesap 3] BİLGİ + BELLEĞE GEÇİR (Hesap 3 → Hesap 1 ve Hesap 2): 13-14.12 yapılanlar
 Bu notu okuyan her hesap: aşağıdaki BELLEĞE GEÇİR maddelerini kendi uygulama belleğine geçirsin, aynı konudaki eski satırı silsin/güncellesin (önce eski-yeni yan yana yaz), altına "-> Hesap N belleğe geçirdi" yazsın.
 
