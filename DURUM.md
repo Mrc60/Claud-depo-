@@ -899,3 +899,4 @@ TEK1: "hemen senle video yapmayacağım, eksiksiz kaydet". Video YAPILMADI; plan
 - ONAY 170 ceza cümlesi (hatt, tek yayın): TEK1 22:23 "Belgeye dayandırarak al". Hesap: 3
 - ONAY kontrol.py denetim 'onay şüpheli' uyarısı: TEK1 22:23 "Ekle". Hesap: 3
 - 170 görsel arama r(6f388e3): Wikimedia API 429 (hız sınırı); 15 sorgunun 14'ü sonuçsuz, 5 aday (ilgisiz Abdülmecid portreleri). 10 dk sonra tekrar denenecek. Hesap: 3
+- ONAY 170 adaylar.py 429 bekleme düzeltmesi (tekrar takılırsa): TEK1 22:3x "Tekrar takılırsa düzelt" (seçenekli soru). Hesap: 3
