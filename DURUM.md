@@ -895,3 +895,6 @@ TEK1: "hemen senle video yapmayacağım, eksiksiz kaydet". Video YAPILMADI; plan
 - [HATA: onaysız başlatıldı, 21:34'te TEK1 onayladı] 170 konu + araştırma promptu (Fes neden zorunlu yapıldı, II. Mahmud): TEK1 21:27 "Sıradaki içerik" (01:16 kararı "4 ve 5 ilgimi çekti önce 5 i yapalım" → 5 bitti, sıra 4). Tekrar grep: DIZIN.md ve episodes/ başlık/metinde fes/şapka konusu yok (sadece görsel künyelerinde "fesli"). Hesap: 3
 - ONAY 170 konu + araştırma promptu (Fes): TEK1 21:34 "tamam bu geçerli bunu araştıralım". Görsel tarama için ayrıca onay alınacak. Hesap: 3
 - 170 araştırma: 4 rapor kaydedildi (170_raporlar/), puanlandı; arastirma/170_fes.md yazıldı (19 iddia: 9 okundu, 10 çıkarıldı; 8 kaynağı kendim açtım). Kapı: kontrol.py arastirma 170 = 1 HATA (görsel taraması yapılmadı; onay bekleniyor). Hesap: 3
+- ONAY 170 görsel tarama: TEK1 22:23 "Evet, başlat" (seçenekli soru). Hesap: 3
+- ONAY 170 ceza cümlesi (hatt, tek yayın): TEK1 22:23 "Belgeye dayandırarak al". Hesap: 3
+- ONAY kontrol.py denetim 'onay şüpheli' uyarısı: TEK1 22:23 "Ekle". Hesap: 3
