@@ -1,24 +1,96 @@
 {
  "bolum": "170",
  "min_w": 300,
+ "tekrar": 2,
  "sorgular": [
-  "Mahmud II portrait",
-  "Mahmud II fez",
-  "Mahmud II John Young",
-  "Ottoman fez 19th century photograph",
-  "Abdullah Freres pasha fez",
-  "Ottoman soldiers fez Abdullah Freres",
-  "Ottoman officials 1880s photograph",
-  "Feshane Istanbul",
-  "Imperial fez factory Constantinople",
-  "Ottoman ulema turban photograph",
-  "Sheikh al-Islam Ottoman",
-  "Husrev Pasha portrait",
-  "Austrian boycott 1908 Ottoman",
-  "kalpak 1909 Ottoman",
-  "Asakir-i Mansure-i Muhammediye"
+  "fez hat museum",
+  "tarboosh",
+  "fez makers Istanbul",
+  "fezzes shop Constantinople",
+  "Ottoman officer fez photograph Sebah",
+  "turban kavuk Ottoman",
+  "Ottoman headgear",
+  "Austria boycott fez 1908",
+  "Sultan Mahmud II reforms",
+  "Nizam-i Cedid"
  ],
  "incele": [],
- "indir": [],
- "tekrar": 1
+ "indir": [
+  {
+   "file": "File:Mahmud II by John Young.jpg",
+   "ad": "170_k01_young.jpg"
+  },
+  {
+   "file": "File:Sultan Mahmud II enthroned.jpg",
+   "ad": "170_k06_taht.jpg"
+  },
+  {
+   "file": "File:Portrait of Sultan Mahmud II of Turkey.jpg",
+   "ad": "170_k11_kavuklu.jpg"
+  },
+  {
+   "file": "File:Athanasios Karantz(ou)las - Sultan Mahmud II - Google Art Project.jpg",
+   "ad": "170_f03_karantzoulas.jpg"
+  },
+  {
+   "file": "File:Schlesinger-Mahmud.jpg",
+   "ad": "170_f07_atli.jpg"
+  },
+  {
+   "file": "File:Mahmud II (1785-1839) portrait.jpg",
+   "ad": "170_k10_bust.jpg"
+  },
+  {
+   "file": "File:Mehmet Alí, pachá de Egipto, por David Wilkie.jpg",
+   "ad": "170_mehmetali.jpg"
+  },
+  {
+   "file": "File:Shaykh al-Islām.jpg",
+   "ad": "170_seyhulislam.jpg"
+  },
+  {
+   "file": "File:Caricature Karagoz 1908 Mehmed Baha.jpg",
+   "ad": "170_karagoz1908.jpg"
+  },
+  {
+   "file": "File:The Ertugrul Cavalry Regiment crossing the Galata Bridge.jpg",
+   "ad": "170_ertugrul.jpg"
+  },
+  {
+   "file": "File:Third Class Carriage, Sultan's Railway, Syria WDL2510.png",
+   "ad": "170_tren.jpg"
+  },
+  {
+   "file": "File:Abdullah frères Ottoman Dept of Navy 1880s.jpg",
+   "ad": "170_bahriye.jpg"
+  },
+  {
+   "file": "File:Feshane in the late nineteenth century.jpg",
+   "ad": "170_feshane19.jpg"
+  },
+  {
+   "file": "File:Ibrahim Edhem Pasha.jpg",
+   "ad": "170_edhem.jpg"
+  },
+  {
+   "file": "File:Cuma selamlığı Abdül Hamid II Hamidiye Mosque 4.jpg",
+   "ad": "170_selamlik.jpg"
+  },
+  {
+   "file": "File:First Mobile Artillery.jpg",
+   "ad": "170_topcu.jpg"
+  },
+  {
+   "file": "File:Constantinople(1878)-ulema.png",
+   "ad": "170_ulema1878.jpg"
+  },
+  {
+   "file": "File:Fez.jpg",
+   "ad": "170_fes_obje.jpg"
+  },
+  {
+   "file": "File:Ahmed muhtar bey.jpg",
+   "ad": "170_muhtar.jpg"
+  }
+ ]
 }
