@@ -1,0 +1,608 @@
+{
+ "series": "Sıradan Değil",
+ "voice": "ana",
+ "takip_cagrisi": false,
+ "surum": 1,
+ "episode": 169,
+ "slug": "dolmabahce",
+ "title": "Dolmabahçe Sarayı devleti borca mı soktu",
+ "youtube_title": "",
+ "youtube_description": "",
+ "sources": [
+  "T. Göncü, Dolmabahçe Sarayı'nın İnşa Süreci, İdari Teşkilatı ve Kullanımı (1843-1924), İÜ doktora tezi",
+  "Hazine ve Maliye Bakanlığı, Osmanlı Devleti Dış Borçları",
+  "M. Birdal, The Political Economy of Ottoman Public Debt (2010)",
+  "C. Clay, Gold for the Sultan (2000)",
+  "M. Sözen, 'Dolmabahçe Sarayı', TDV İslâm Ansiklopedisi",
+  "J. Beşkonaklı, Dolmabahçe Sarayı cephe onarımları (DergiPark)"
+ ],
+ "acilis": "SARAY MI\nSAVAŞ MI",
+ "dis_ses": {
+  "file": "assets/ses/169_dolmabahce.mp3",
+  "kesimler": [
+   [
+    [
+     0.0,
+     4.64
+    ]
+   ],
+   [
+    [
+     4.64,
+     9.84
+    ]
+   ],
+   [
+    [
+     9.84,
+     14.56
+    ]
+   ],
+   [
+    [
+     14.56,
+     19.2
+    ]
+   ],
+   [
+    [
+     19.2,
+     24.44
+    ]
+   ],
+   [
+    [
+     24.44,
+     29.4
+    ]
+   ],
+   [
+    [
+     29.4,
+     34.42
+    ]
+   ],
+   [
+    [
+     34.42,
+     39.32
+    ]
+   ],
+   [
+    [
+     39.32,
+     43.98
+    ]
+   ],
+   [
+    [
+     43.98,
+     48.96
+    ]
+   ],
+   [
+    [
+     48.96,
+     54.24
+    ]
+   ],
+   [
+    [
+     54.24,
+     60.66
+    ]
+   ],
+   [
+    [
+     60.66,
+     65.88
+    ]
+   ],
+   [
+    [
+     65.88,
+     72.99
+    ]
+   ]
+  ]
+ },
+ "segments": [
+  {
+   "say": "Dolmabahçe Sarayını yaptıran padişah, dış borca karşıydı. Sultan",
+   "caption": "Dolmabahçe Sarayı'nı yaptıran padişah, dış borca karşıydı. Sultan",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Dolmabahçe Sarayı'nın süslü saltanat kapısı",
+   "bolumler": [
+    {
+     "start": 0.0,
+     "end": 2.66,
+     "n": 4
+    },
+    {
+     "start": 2.66,
+     "end": 4.64,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/169_saltanat_kapisi.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Dolmabahçe Sarayı Saltanat Kapısı, Robertson & Beato, 1850'ler · Commons, kamu malı",
+    "kaynak": "Dolmabahçe Sarayı Saltanat Kapısı, Robertson & Beato, 1850'ler · Commons, kamu malı",
+    "lisans": "PD"
+   }
+  },
+  {
+   "say": "Abdülmecid, Pariste hazırlanan bir borç anlaşmasını onaylamadı ve anlaşma iptal",
+   "caption": "Abdülmecid, Paris'te hazırlanan bir borç anlaşmasını onaylamadı ve anlaşma iptal",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Abdülmecid'in siyah-beyaz taşbaskı portresi",
+   "bolumler": [
+    {
+     "start": 4.64,
+     "end": 7.06,
+     "n": 5
+    },
+    {
+     "start": 7.06,
+     "end": 9.84,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/169_abdulmecid_litho.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Sultan Abdülmecid, taşbaskı (Eduard Kaiser) · Commons, kamu malı",
+    "kaynak": "Sultan Abdülmecid, taşbaskı (Eduard Kaiser) · Commons, kamu malı",
+    "lisans": "PD"
+   }
+  },
+  {
+   "say": "edildi. Bu borçtan dinî ve ahlaki sebeplerle çekiniyordu.",
+   "caption": "edildi. Bu borçtan dinî ve ahlaki sebeplerle çekiniyordu.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Abdülmecid'in renkli portresi (tablo)",
+   "bolumler": [
+    {
+     "start": 9.84,
+     "end": 12.2,
+     "n": 5
+    },
+    {
+     "start": 12.2,
+     "end": 14.56,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/169_abdulmecid_portre.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Sultan Abdülmecid, tablo · Commons, kamu malı",
+    "kaynak": "Sultan Abdülmecid, tablo · Commons, kamu malı",
+    "lisans": "PD",
+    "onay": {
+     "renkli": "TEK1 14.12.2026 11:01 'Renkli olacakta kullan' (renkli tablo)"
+    }
+   }
+  },
+  {
+   "say": "Ancak iki yıl sonra, 1854te devlet ilk dış borcunu",
+   "caption": "Ancak iki yıl sonra, 1854'te devlet ilk dış borcunu",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Abdülmecid kanepede oturuyor, renkli tablo",
+   "bolumler": [
+    {
+     "start": 14.56,
+     "end": 16.36,
+     "n": 4
+    },
+    {
+     "start": 16.36,
+     "end": 19.2,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/169_abdulmecid_wilkie.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Sultan Abdülmecid, David Wilkie'nin tablosu, 1840 · Royal Collection, Commons, kamu malı",
+    "kaynak": "Sultan Abdülmecid, David Wilkie'nin tablosu, 1840 · Royal Collection, Commons, kamu malı",
+    "lisans": "PD",
+    "onay": {
+     "renkli": "TEK1 14.12.2026 11:01 'Renkli olacakta kullan' (renkli tablo)"
+    }
+   }
+  },
+  {
+   "say": "aldı. Bu borcun sebebi saray değildi. Para, Kırım Savaşının giderleri için",
+   "caption": "aldı. Bu borcun sebebi saray değildi. Para, Kırım Savaşı'nın giderleri için",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kırım Savaşı'nda subaylar çadır önünde",
+   "bolumler": [
+    {
+     "start": 19.2,
+     "end": 21.46,
+     "n": 5
+    },
+    {
+     "start": 21.46,
+     "end": 23.0,
+     "n": 2
+    },
+    {
+     "start": 23.0,
+     "end": 24.44,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/169_kirim_fenton.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Kırım Savaşı, subaylar çadır önünde, Roger Fenton, 1855 · Commons, kamu malı",
+    "kaynak": "Kırım Savaşı, subaylar çadır önünde, Roger Fenton, 1855 · Commons, kamu malı",
+    "lisans": "PD"
+   }
+  },
+  {
+   "say": "alındı. O yıllarda Boğazın kıyısında yeni bir saray yükseliyordu. İç",
+   "caption": "alındı. O yıllarda Boğaz'ın kıyısında yeni bir saray yükseliyordu. İç",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Boğaz kıyısında Dolmabahçe Sarayı, önde yelkenliler",
+   "bolumler": [
+    {
+     "start": 24.44,
+     "end": 27.12,
+     "n": 5
+    },
+    {
+     "start": 27.12,
+     "end": 29.4,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/169_dolmabahce_bogaz.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Dolmabahçe Sarayı, Boğaz'dan, Sébah & Joaillier · Commons, kamu malı",
+    "kaynak": "Dolmabahçe Sarayı, Boğaz'dan, Sébah & Joaillier · Commons, kamu malı",
+    "lisans": "PD"
+   }
+  },
+  {
+   "say": "süslemeleri için Paris Operasının dekoratörü Seşan İstanbula getirildi.",
+   "caption": "süslemeleri için Paris Operası'nın dekoratörü Séchan İstanbul'a getirildi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Dolmabahçe Sarayı'nın uzun cephesi",
+   "bolumler": [
+    {
+     "start": 29.4,
+     "end": 32.18,
+     "n": 5
+    },
+    {
+     "start": 32.18,
+     "end": 34.42,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/169_dolmabahce_berggren.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Dolmabahçe Sarayı, Guillaume Berggren, 19. yüzyıl · Commons, kamu malı",
+    "kaynak": "Dolmabahçe Sarayı, Guillaume Berggren, 19. yüzyıl · Commons, kamu malı",
+    "lisans": "PD"
+   }
+  },
+  {
+   "say": "Dolmabahçe Sarayı 7 Haziran 1856da kullanıma açıldı.",
+   "caption": "Dolmabahçe Sarayı 7 Haziran 1856'da kullanıma açıldı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Sahilde Dolmabahçe Camii ve saray",
+   "bolumler": [
+    {
+     "start": 34.42,
+     "end": 37.9,
+     "n": 5
+    },
+    {
+     "start": 37.9,
+     "end": 39.32,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/169_dolmabahce_cami.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Dolmabahçe Sarayı ve Camii, Robertson & Beato, 1850'ler · Commons, kamu malı",
+    "kaynak": "Dolmabahçe Sarayı ve Camii, Robertson & Beato, 1850'ler · Commons, kamu malı",
+    "lisans": "PD"
+   }
+  },
+  {
+   "say": "Asıl mesele bu harcamaların hangi kasadan yapıldığıydı. O dönemde",
+   "caption": "Asıl mesele bu harcamaların hangi kasadan yapıldığıydı. O dönemde",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Abdülmecid ayakta, renkli tablo",
+   "bolumler": [
+    {
+     "start": 39.32,
+     "end": 41.66,
+     "n": 5
+    },
+    {
+     "start": 41.66,
+     "end": 43.3,
+     "n": 2
+    },
+    {
+     "start": 43.3,
+     "end": 43.98,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/169_abdulmecid_manas.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Sultan Abdülmecid, Rupen Manas'ın tablosu · Commons, kamu malı",
+    "kaynak": "Sultan Abdülmecid, Rupen Manas'ın tablosu · Commons, kamu malı",
+    "lisans": "PD",
+    "onay": {
+     "renkli": "TEK1 14.12.2026 11:01 'Renkli olacakta kullan' (renkli tablo)"
+    }
+   }
+  },
+  {
+   "say": "padişahın ve sarayın harcamaları devletin harcamalarından ayrılmıyordu.",
+   "caption": "padişahın ve sarayın harcamaları devletin harcamalarından ayrılmıyordu.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Abdülmecid tahtta oturuyor, renkli tablo",
+   "bolumler": [
+    {
+     "start": 43.98,
+     "end": 46.82,
+     "n": 5
+    },
+    {
+     "start": 46.82,
+     "end": 48.96,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/169_abdulmecid_taht.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Sultan Abdülmecid tahtta, tablo · Commons, kamu malı",
+    "kaynak": "Sultan Abdülmecid tahtta, tablo · Commons, kamu malı",
+    "lisans": "PD",
+    "onay": {
+     "renkli": "TEK1 14.12.2026 11:01 'Renkli olacakta kullan' (renkli tablo)"
+    }
+   }
+  },
+  {
+   "say": "Saray hazinesinin parası bitince devlet hazinesine başvuruluyordu. Tarihçiler,",
+   "caption": "Saray hazinesinin parası bitince devlet hazinesine başvuruluyordu. Tarihçiler,",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Denizden Dolmabahçe Sarayı'nın genel görünümü",
+   "bolumler": [
+    {
+     "start": 48.96,
+     "end": 51.36,
+     "n": 5
+    },
+    {
+     "start": 51.36,
+     "end": 54.24,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/169_dolmabahce_genel.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Dolmabahçe Sarayı genel görünüm, Sébah & Joaillier · Commons, kamu malı",
+    "kaynak": "Dolmabahçe Sarayı genel görünüm, Sébah & Joaillier · Commons, kamu malı",
+    "lisans": "PD"
+   }
+  },
+  {
+   "say": "saray inşaatlarını ve haremin harcamalarını devleti mali sıkıntıya sokan sebepler arasında sayar.",
+   "caption": "saray inşaatlarını ve haremin harcamalarını devleti mali sıkıntıya sokan sebepler arasında sayar.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Harem odasında kadınlar alışveriş yapıyor, renkli tablo",
+   "bolumler": [
+    {
+     "start": 54.24,
+     "end": 56.92,
+     "n": 5
+    },
+    {
+     "start": 56.92,
+     "end": 59.18,
+     "n": 5
+    },
+    {
+     "start": 59.18,
+     "end": 60.66,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/169_harem_alisveris.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Haremde alışveriş, Sándor Svoboda'nın tablosu, 19. yüzyıl (Avrupalı ressam) · Commons, kamu malı",
+    "kaynak": "Haremde alışveriş, Sándor Svoboda'nın tablosu, 19. yüzyıl (Avrupalı ressam) · Commons, kamu malı",
+    "lisans": "PD",
+    "onay": {
+     "renkli": "TEK1 14.12.2026 11:01 'Renkli olacakta kullan' (renkli tablo)"
+    }
+   }
+  },
+  {
+   "say": "Sizce devleti borca sokan padişahın sarayları mıydı, yoksa savaş mı?",
+   "caption": "Sizce devleti borca sokan padişahın sarayları mıydı, yoksa savaş mı?",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Çırağan Sarayı'nın cephesi ve bahçesi",
+   "bolumler": [
+    {
+     "start": 60.66,
+     "end": 63.28,
+     "n": 5
+    },
+    {
+     "start": 63.28,
+     "end": 65.88,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/169_ciragan.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Çırağan Sarayı, Sébah albümü, 19. yüzyıl sonu · Commons, kamu malı",
+    "kaynak": "Çırağan Sarayı, Sébah albümü, 19. yüzyıl sonu · Commons, kamu malı",
+    "lisans": "PD"
+   }
+  },
+  {
+   "say": "Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "caption": "Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Yukarıdan Dolmabahçe Sarayı, cami ve Boğaz",
+   "bolumler": [
+    {
+     "start": 65.88,
+     "end": 68.26,
+     "n": 3
+    },
+    {
+     "start": 68.26,
+     "end": 70.26,
+     "n": 3
+    },
+    {
+     "start": 70.26,
+     "end": 72.99,
+     "n": 6
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/169_dolmabahce_panorama.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.03,
+     0,
+     0.4,
+     1
+    ],
+    "baslik": "Dolmabahçe Sarayı ve tiyatrosu, panorama, 19. yüzyıl · Commons, kamu malı",
+    "kaynak": "Dolmabahçe Sarayı ve tiyatrosu, panorama, 19. yüzyıl · Commons, kamu malı",
+    "lisans": "PD"
+   }
+  }
+ ]
+}

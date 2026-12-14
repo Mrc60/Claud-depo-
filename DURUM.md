@@ -885,3 +885,4 @@ TEK1: "hemen senle video yapmayacağım, eksiksiz kaydet". Video YAPILMADI; plan
 - ONAY 169 senaryo: TEK1 02:15 "Geç" (02:06 "Sence hangisi" sorusuna önerim 1: işçiler tek kaynak, girmez; senaryodan önce işçiler için 2. kaynak araması). Hesap: 3
 - ONAY 169 senaryo v1 onaylandı + görsel indirme: TEK1 02:44 "Tamam kalsın sesi veriyorum" (1855 eklenmedi; 02:2x mesajımda "onaylarsan görsel indirme ve taramaya geçerim" demiştim). Hesap: 3
 - ONAY 169 ses + video üretimi: TEK1 02:49 sesi gönderdi (02:44 "Tamam kalsın sesi veriyorum"; kural #152: ses gelince videoya geçilir). Ses 72,99 sn, dokunulmadı. Hesap: 3
+- ONAY 169 görsel kararı + bölüm JSON + video: TEK1 11:01 "Harem tablosu senaryoya uyuyorsa kalsın yoksa kaldır / Renkli olacakta kullan" (01 harem alışverişi = "haremin harcamaları" cümlesine uyuyor, kaldı; renkli tablolar renkli). Hesap: 3
