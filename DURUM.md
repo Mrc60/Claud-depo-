@@ -904,3 +904,4 @@ TEK1: "hemen senle video yapmayacağım, eksiksiz kaydet". Video YAPILMADI; plan
 - 170 görsel tur 2 bitti: 15 kullanılabilir aday assets/belgeler/170_*.jpg (pano TEK1'e), 5 tekrar elendi (kontrol.py gorsel + grep). Kapı: kontrol.py arastirma 170 = 0 hata. Hesap: 3
 - ONAY 170 senaryo: TEK1 00:0x "Evet, senaryoyu yaz" (seçenekli soru). Hesap: 3
 - ONAY 170 renkli tablolar (3,4,5,6,9,12) + fes fotoğrafı (15): TEK1 00:0x "Renkli kalsın" (seçenekli soru). Hesap: 3
+- 170 senaryo v2: 1925 Şapka Kanunu cümleleri çıkarıldı (TEK1 02:44 "Şapka kanununu eklemesek olmaz mı, onu başka videoda yapacağım"). Şapka videosu için hazır: K671 + Resmî Ceride 230 s.1 (assets/belgeler/170_resmiceride_230.jpg), notta 1925 satırları. TESLİM-170-OK-0370a2. Hesap: 3

@@ -25,7 +25,5 @@ GÖN = Senem Gönenç, "Osmanlı Belgelerinde Avusturya Boykotu", Avrasya 10/32 
 | 1829da memurlara da fes giyme şartı getirildi. | AŞK, TDVK | AŞK s. ~79: "1829 Nisan'ında bir Elbise Nizamnamesi yayımlandı. Askeriyeyi takiben memurların da fes giymeleri böylece kararlaştırıldı"; TDVK: "sivil memur kıyafetlerinde … Kavuk yerine fes … giyilmesi şartı getirilmiş" |
 | Yaklaşık seksen yıl sonra, 1908de, Avusturya mallarına boykot başladı. | YAV, GÖN | GÖN başlık: "Avusturya Boykotu (5 Ekim 1908-26 Şubat 1909)"; YAV: Ekim 1908 boykotu |
 | İstanbulda ve İzmirde, Avusturya malı fesler başlardan çıkarılıp parçalandı. | YAV, GÖN | YAV: (İstanbul, Tanin'e göre) "Avusturya feslerini başından çıkarıp parçalamaktadır"; GÖN: "İzmir'de Avusturya feslerini giyen kişilerin başlarındaki feslerinin zorla alınıp, yırtılmakta olduğu" (BOA DH.MKT 2683/19) |
-| 1925te ise Şapka Kanunu çıktı. | K671, TDVF | K671: "Kabul Tarihi: 25/11/1925"; TDVF: "1925 yılında çıkarılan özel bir kanunla yasaklanan" |
-| Ama bu kanunda fes kelimesi bir kez bile geçmiyor. | K671, RG230 | K671 tam metin (3 madde): "Türkiye halkının da umumi serpuşu şapka olup buna münafi bir itiyadın devamını hükümet meneder", fes yok; RG230 s. 1 özgün Osmanlıca metin, 3 madde, fes yok |
 | Sizce fes, Osmanlının kendi ihtiyacından doğan bir adım mıydı, yoksa Batıyı taklit mi? | anlatım | kapanış sorusu (tartışma: BEL takrir gerekçeleri / SLA "mask for the man") |
 | Kapanış | anlatım | sabit kapanış |
