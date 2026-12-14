@@ -879,6 +879,33 @@ def arastirma_kontrol(no):
     if re.search(r"tarama(sı)? henüz yapılmadı|görsel taraması yapılmadı", t[:1500], re.I): hata(f"{no}: görsel taraması yapılmadan 'senaryoya geçeyim mi' sorulmaz (TEK1 11.12 23:31); önce gorsel-arastirma + pano + tekrar kontrolü, sonra notun özetini güncelle")
 
 
+# ---------------- ONAY ŞÜPHELİ (TEK1 14.12.2026 22:23 "Ekle") ----------------
+# 14.12'de iki kez: "sesi veriyorum" görsel indirmeye, "Sıradaki içerik" konu+prompt'a onay sayıldı.
+# DURUM.md'ye eklenen "ONAY NNN <iş>: TEK1 HH:MM "<söz>"" satırında söz işin adını taşımıyorsa UYARI.
+# Seçenekli soru kartıyla gelen cevap (satırda "seçenekli soru") soru zaten işi adlandırdığı için geçer.
+ONAY_ES_ANLAM = {
+    "görsel": ["görsel", "resim", "fotoğraf", "pano", "tara", "indir"], "indir": ["indir", "görsel"],
+    "senaryo": ["senaryo", "metin", "yaz"], "ses": ["ses", "seslendir"], "video": ["video", "üret", "render"],
+    "set": ["set", "yükleme"], "kapak": ["kapak"], "konu": ["konu", "araştır", "geçerli", "bunu", "seç"],
+    "araştırma": ["araştır", "prompt", "rapor"], "prompt": ["prompt", "araştır"], "yorum": ["yorum", "cevap", "gönder"],
+    "planla": ["planla", "saat", "yayın", "zernio"], "yayın": ["yayın", "planla", "saat"],
+}
+def onay_supheli(satir, kayit="?"):
+    m = re.match(r"\s*-?\s*ONAY\s+(\S+)\s+(.+?):\s*TEK1\s+(\d{1,2}:\d{2})\s*(.*)$", satir)
+    if not m or "seçenekli soru" in satir: return
+    is_ad, soz = m.group(2).lower(), m.group(4).lower()
+    soz_t = re.findall(r"[\"“](.+?)[\"”]", soz); soz = soz_t[0] if soz_t else soz  # sadece TEK1'in ilk alıntılanan sözü (sonraki açıklama sayılmaz)
+    anahtar = [k for k in ONAY_ES_ANLAM if k in is_ad]
+    if not anahtar: return
+    if any(w in soz for k in anahtar for w in ONAY_ES_ANLAM[k]): return
+    # Kısa cevap ("geç", "2", "evet") doğrudan soruya verilmiş sayılır; başka işin adını taşıyan ya da uzun söz şüpheli.
+    baska = [k for k in ONAY_ES_ANLAM if k not in anahtar and any(w in soz for w in ONAY_ES_ANLAM[k])]
+    # "Sıradaki içerik" konu adayı ister; prompt/araştırma/görsel onayı değildir (14.12.2026 21:30 dersi)
+    soru_soz = re.search(r"sıradaki|içerik ne|ne yapalım", soz)
+    if baska or soru_soz or len(soz.split()) > 4:
+        uyari(f"ONAY ŞÜPHELİ ({kayit}): '{m.group(2)[:50]}' işi için TEK1'in sözü işi adlandırmıyor: {soz[:70]} -> TEK1'e tek cümle sor (14.12.2026 dersi)")
+
+
 # ---------------- GECE DENETİMİ (TEK1 09.12.2026: "başka zamanlarda yine yaparsanız") ----------------
 # Son N saatin kayıtlarında bölüm işi var mı, DURUM'da TEK1 onay satırı var mı, senaryo kapısı geçmiş mi bakar.
 def denetim_kontrol(saat):
@@ -910,6 +937,7 @@ def denetim_kontrol(saat):
         for e in re.findall(r"[\w.+-]+@[\w-]+\.[\w.]+", l):
             if e not in izinli and not e.endswith("users.noreply.github.com"): bul.append("e-posta " + e)
         if bul: hata(f"GİZLİ BİLGİ? kayıt {kayit}: {', '.join(bul)} -> {l[1:90]}")
+        onay_supheli(l[1:], kayit)
     if not isler: print("denetim: bu aralıkta bölüm işi yok")
     for no, kay in sorted(isler.items()):
         if not re.search(rf"ONAY {no}\b", durum):

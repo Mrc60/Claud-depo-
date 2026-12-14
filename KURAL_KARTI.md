@@ -6,7 +6,7 @@ Yeni kural gelince: ayrıntı dosyasına + bu karta (tek satır) + MESAJLAR.md "
 
 ## 1. Çalışma (CLAUDE.md 1, 2, 2a, 2b)
 - Oturum başı: `python3 oturum.py N` → bu kart → değişen kurallar → bekleyen BELLEĞE GEÇİR notları → CLAUDE.md, HAFIZA.md, INCE_AYARLAR.md, DURUM.md, MESAJLAR.md, DEVIR.md, git log. Okuma damgası 1,5 saatte eskir; özet/aradan sonra yeniden `oturum.py`.
-- TEK1'in o iş için açık sözü yoksa iş YOK; başlamadan DURUM.md'ye `ONAY NNN <iş>: TEK1 HH:MM "<söz>"`. Onay sadece söylenen işi kapsar.
+- TEK1'in o iş için açık sözü yoksa iş YOK; başlamadan DURUM.md'ye `ONAY NNN <iş>: TEK1 HH:MM "<söz>"`. Onay sadece söylenen işi kapsar. Söz işin adını taşımıyorsa tek cümle sor; "Sıradaki içerik" = konu adayı sun. `kontrol.py denetim` ONAY ŞÜPHELİ uyarısı verir (14.12.2026).
 - Rapor: başta "[SS:DD] Claude raporu", sonda "Hesap: N"; ne yapıldı / ne kontrol edildi / ne edilemedi / onay gerekiyor mu.
 - Karar sorusu: soru kartı ya da mesajın başında VE sonunda "🟥 KARARIN GEREKİYOR: …". Karar yoksa işaret yok.
 - Kısa, sade Türkçe; metinler kopyalanabilir blokta; sadece telefon/tablet adımı; şifre/anahtar isteme-gösterme; ücretli işte maliyet + ücretsiz alternatif.

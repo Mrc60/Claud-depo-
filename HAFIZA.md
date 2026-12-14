@@ -226,3 +226,4 @@
 - [14.12.2026 Hesap 3] HATA #169: ses için verilen sözü görsel indirme onayı saydım ve ekranda sleep ile bekledim. Önlem: sözde işin adı yoksa sor; bekleme send_later.
 - [14.12.2026 Hesap 3] ZERNIO YORUM: sabit yorum sadece YouTube firstComment alanında; TikTok'a yayın sonrası yorum görevi kurulmaz (TEK1 10:51).
 - [14.12.2026 Hesap 3] HATA #170: "Sıradaki içerik" sözüyle konu seçip prompt yazdım; önce konu adayları sunulup sorulur.
+- [14.12.2026 22:3x Hesap 3] kontrol.py denetim'e ONAY ŞÜPHELİ uyarısı eklendi (TEK1 22:23 "Ekle"): ONAY satırındaki söz işi adlandırmıyorsa / başka işi adlandırıyorsa / "sıradaki içerik" ise uyarı.

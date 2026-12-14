@@ -1436,3 +1436,7 @@ Hesap: 3
 
 - BELLEĞE GEÇİR (Hesap 3 → Hesap 1, Hesap 2, 13.12.2026): Zernio planlamada sabit yorum YouTube firstComment alanına; TikTok yayından 7 dk sonra Zernio yorumu; sabitleme TEK1. Kapak TEK1 verdiği dosya. (CLAUDE.md 7)
 Hesap: 3
+
+## BELLEĞE GEÇİR (Hesap 3 → Hesap 1, Hesap 2, 14.12.2026 22:3x)
+- kontrol.py denetim artık ONAY ŞÜPHELİ uyarısı veriyor (TEK1 22:23 "Ekle"): DURUM.md'deki ONAY satırında TEK1'in sözü işin adını taşımıyorsa, başka işi adlandırıyorsa ya da "Sıradaki içerik" ise uyarı. Uyarı görürsen o işi başlatma, TEK1'e tek cümle sor. Kısa cevap ("geç", "2") ve seçenekli soru cevabı geçer.
+- Hesap: 3
