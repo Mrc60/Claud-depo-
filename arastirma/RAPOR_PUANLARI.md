@@ -265,3 +265,11 @@ Benim kontrolüm: TDV Matbaa, TDV Müteferrika Matbaası (WebFetch), Sabev OTAM 
 | 2 | Genspark | 8 | 1854 borcu ve saray borçlarını ayırdı, kaynak linkleri açılıyor. Eksi: bazı rakamlar tek kaynaklı olduğu halde işaretlenmedi. |
 | 3 | Manus | 8 | Tek kaynaklı bilgileri dürüstçe işaretledi (Esham-ı Cedide, Velay aktarımı). Eksi: model adını yazmadı. |
 | 4 | Base44 Superagent | 7 | Ana bulgular doğru, Esham-ı Cedide'yi aktarım olarak işaretledi. Eksi: başlıkta "wanens"; derinlik az. |
+
+## #170 Fes neden zorunlu yapıldı (14.12.2026, Hesap 3)
+| sıra | araç | puan | gerekçe |
+|---|---|---|---|
+| 1 | Genspark | 9 | Askerî takrir ile 1829 sivil nizamnameyi ayırdı, Lütfi 1999 baskısını sayfa sayfa verdi, tek kaynaklıları dürüstçe işaretledi; Slade alıntısı birebir doğru çıktı. Eksi: Shorts metni yazdı (istenmedi), model adını yazamadı. |
+| 2 | Base44 (Solas) | 8,5 | Belleten ve Slade alıntıları birebir doğru (kendim açtım), görsel listesi Commons adlarıyla. Eksi: 1908'de fes parçalama için "doğrulanamadı" dedi, oysa Yavuz ve Gönenç'te var. |
+| 3 | Manus | 7,5 | Temkinli, açmadığı kaynağı açık yazdı. Eksi: Slade'i açmadı; 1827-28 için "doğrulanamadı" dedi, Belleten'de 1243 (1827-28) var. |
+| 4 | ChatGPT Derin Araştırma (GPT-6) | 3 | Rapor yarım: sadece kaynak listesi, doğrulama yok. |
