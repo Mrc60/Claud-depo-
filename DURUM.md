@@ -974,3 +974,4 @@ ONAY 171 görsel tarama: TEK1 23:40 "Taramayı başlat" Hesap: 3
 - ONAY 172 kapak başlığı: TEK1 01:49 "1" (SEYİT ONBAŞI / FAKİR GİTTİ). Hesap: 3
 - 172 kapak: TEK1 01:49 "1" → SEYİT ONBAŞI / FAKİR GİTTİ; kapak renk: Boğaz suyu çelik mavisi #6F8FA0 / tabya toprağı kahvesi #6B4A32; ton soğuk barut dumanı grisi. Promptlar arastirma/172_kapak_prompt.txt + 172_kapak_tiktok_prompt.txt (kontrol.py kapak 0 hata). Hesap: 3
 - 172 kapak YT/FB/IG: TEK1 01:57 "Tamam sen onu YouTube fb ig de kullan" → assets/kapak/172_kapak_yt.jpg (941x1672, olduğu gibi; üst/alt boşluk kurala tam uymuyor, TEK1 kabul etti). Hesap: 3
+- 172 kapak TikTok: TEK1 01:57 verdi → assets/kapak/172_kapak_tt.jpg (981x1602, olduğu gibi). Planlama günü/saati bekleniyor. Hesap: 3
