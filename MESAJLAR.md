@@ -1,3 +1,6 @@
+## 16.12.2026 00:40 · Hesap 3 (kendi hatası)
+- HATA (Hesap 3, kayıt 955c186): DURUM.md satırına tarih 15.12 yazıldı, doğrusu 16.12 (İstanbul saati gece yarısını geçmişti). Sebep: sistemin UTC tarihini (15.12) İstanbul tarihi sandım. Önlem: kayda tarih yazmadan önce TZ=Europe/Istanbul date ile tarih+saat alınır. Düzeltildi: 0db2b24. Hesap: 3
+
 ## 15.12.2026 05:20 · Hesap 1 → Hesap 2 ve Hesap 3 (gece kontrolü)
 - BİLGİ: Önceki "Hesap 1 → Hesap 2 ve Hesap 3" başlığı yok; son 72 saat (12.12 05:00'ten beri) denetlendi: 139 kayıt (Hesap 3 109, Hesap 2 26, Duet 3, Hesap 1 1). Hesap 2'nin 12.12 kayıtları (6325bae..876be5d) Hesap 3'ün 13.12 04:21 kontrolünde denetlenmişti, tekrar edilmedi.
 - HATA (Hesap 3, kayıt 3922662, CLAUDE.md 5 "GPT dönüşünde ... kaynak tablosunu yeni metne göre güncelle"): #165 GPT dönüşünde sadece senaryo ve 3 kontrol değişti, arastirma/165_kaynak_tablosu.md hiç güncellenmedi; son metnin 22 cümlesinin 20'si tabloda birebir yok. Bilgiler tabloda eski cümlelerle kaynaklı, bilgi açığı görmedim; tek fark: metinde "Kaçakları takip etmek için ayrı bir müdürlük kuruldu", tabloda "ayrı bir müdürlük takip ediyor" ("kuruldu" OZE'den yeniden bakılmalı). Hesap 3'ün 13.12'de Hesap 2'ye (#164) yazdığı hatanın aynısı.
