@@ -1,11 +1,6 @@
-# IG abone gazete küpürü adayları 2. tur (Duet, 15.12.2026, TEK1 03:21 "1"): Ankara Üniv. açık arşivi
-kupur_zaman_19341206.pdf https://dspace.ankara.edu.tr/bitstreams/1879d93c-9ce0-438e-9ba8-76fb65cf95e9/download
-kupur_ulus_19360721.pdf https://dspace.ankara.edu.tr/bitstreams/d8de02d0-a27f-45b0-a984-5b359839a14f/download
-kupur_aksam_19340622.pdf https://dspace.ankara.edu.tr/bitstreams/73ecec36-a645-4e6b-838d-73cc2cd9cbd2/download
-kupur_lisans_zaman_19341206.txt https://dspace.ankara.edu.tr/bitstreams/5a58cf53-f519-42d1-add4-9507e76b3cd0/download
-# 169 Dolmabahçe (Hesap 3, 14.12.2026) satırları; yeniden indirmek için başlarındaki "#" silinir:
-#169_goncu_tez.pdf https://nek.istanbul.edu.tr/ekos/TEZ/52901.pdf
-#169_hazine_dis_borclar.pdf https://ms.hmb.gov.tr/uploads/2019/09/Osmanl%C4%B1-Devleti-D%C4%B1%C5%9F-Bor%C3%A7lar%C4%B1.pdf
-#169_birdal_ch2.pdf https://psi427.cankaya.edu.tr/uploads/files/Birdal%2C%20Pol%20Econ%20of%20Ott%20Public%20Debt--Ch2.pdf
-#169_sunay_belleten.pdf https://belleten.gov.tr/tam-metin-pdf/408/tur
-#169_goncu_beylerbeyi.pdf https://isamveri.org/pdfsbv/D01111/2010_6/2010_6_GONCUTC.pdf
+# #171 Hilmi İşgüzar doğrulama (Hesap 3, 15.12.2026): AYM Yüce Divan kararı, dizin, Meclis tutanakları, RG sevk kararı
+aym_karar_1981_1.pdf https://www.anayasa.gov.tr/media/6369/1981_1e_1982_2k.pdf
+aym_dizin_yd.pdf https://anayasa.gov.tr/media/5696/02_yilmaz_taner_05_02.pdf
+mm_19790607_b101.pdf https://www5.tbmm.gov.tr/tutanaklar/TUTANAK/MM__/d05/c012/mm__05012101.pdf
+mm_19790530_b97.pdf https://www5.tbmm.gov.tr/tutanaklar/TUTANAK/MM__/d05/c012/mm__05012097.pdf
+rg_19810205_17242.pdf https://www.resmigazete.gov.tr/arsiv/17242.pdf

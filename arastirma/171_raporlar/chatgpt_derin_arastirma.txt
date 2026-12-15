@@ -1,0 +1,878 @@
+Önceki etkinlik
+
+### ChatGPT Derin Araştırma Raporu
+
+Konu: Hilmi İşgüzar – Sosyal Güvenlik Bakanlığı dönemi ve Yüce Divan yargılaması
+
+15 Aralık 2026 · 18:14 · Araştırma sürümü
+
+### 1) Kısa özet
+
+Bu davanın en önemli özelliği, yalnızca eski bir bakanın mahkûm edilmesi değildir. İşçilerin sigorta primlerini ve esnafın sosyal güvenlik birikimlerini yöneten kurumlarla ilgili işlemler, bakan düzeyinde bir ceza yargılamasına konu olmuştur.
+
+Araştırmanın ilk aşamasında üç önemli ayrıntı doğrulandı:
+
+1\. 54 kişi ile 16 kişi arasındaki fark gerçek bir çelişki değil.
+
+Anayasa Mahkemesinin kararında, Millî Güvenlik Konseyinin 2 Şubat 1981 tarihli kararıyla Hilmi İşgüzar ve beraberindeki 15 kişinin Yüce Divan'a sevk edildiği yazıyor. Yani başlangıçta 16 kişi. Ancak davanın karar dizininde İşgüzar ve 53 kişi daha gösteriliyor. Bu, ilk sevkle sonraki yargılama kapsamının aynı olmadığını gösteriyor. anayasa.gov.tr +1
+
+2\. Karar tarihi konusunda Anayasa Mahkemesinin kendi kaydı esas alınmalı.
+
+Resmî kararın başlığında:
+
+* Esas: 1981/1
+
+* Karar: 1982/2
+
+* Karar günü: 13 Nisan 1982
+
+yazıyor. Bazı kaynaklarda 12 Nisan 1982 geçiyor. Bu farklılık, şimdilik karar günü bakımından resmî mahkeme kaydıyla çözülebiliyor. anayasa.gov.tr +1
+
+3\. Dokuz yıl sekiz ay ceza, tek bir ceza türünden oluşmuyor.
+
+Anayasa Mahkemesi karar dizininde ceza, beş yıl ağır hapis ve dört yıl sekiz ay hapis olarak ayrı ayrı yazılmış. Ayrıca 5.251.600 lira ağır para cezası ve memuriyetten temelli yoksun bırakılma kaydı bulunuyor. 02-yılmaz-taner_05_02.doc +1
+
+Önemli kaynak ayrımı: Bu raporda Anayasa Mahkemesinin kararı, mahkemenin kabul ettiği suç ve hükümler için temel kaynak olacaktır. Soruşturma raporundaki iddialar ise mahkûmiyet hükmü gibi sunulmayacaktır.
+
+### 2) Kişi ve görev
+
+Kimdir?
+
+TBMM'nin XVI. Dönem Parlamento Tarihi biyografisinde Hilmi İşgüzar için şu bilgiler yer alıyor:
+
+* Doğum: 1929.
+
+* Doğum yeri: Büyükyağlı köyü. TBMM biyografisi Yozgat'ın Boğazlıyan ilçesini belirtir.
+
+* Meslek: Orman yüksek mühendisi; ayrıca hukuk fakültesi mezunu.
+
+* Milletvekilliği: Sinop.
+
+* 1977 seçiminde: Adalet Partisi (AP) milletvekili.
+
+* Güneş Motel süreci sonrasında: Bağımsız milletvekili.
+
+* * Hükümette: Sosyal Güvenlik Bakanı.
+
+Kaynaklar: TBMM, Türk Parlamento Tarihi, XVI. Dönem (1977–1980), III. Cilt, Biyografi, s. 1733; Anayasa Mahkemesi, E.1981/1, K.1982/2, sanık bilgileri. İkisini de okudum. cdn.tbmm.gov.tr +1
+
+Doğum yeriyle ilgili küçük bir kayıt farkı var: TBMM biyografisi Yozgat/Boğazlıyan, mahkeme kimlik kaydı ise Nevşehir/Kozaklı olarak yazıyor. Büyükyağlı köyü iki kayıtta da ortak. Bu nedenle videoda yalnızca 1929 ve Büyükyağlı köyü bilgisini kullanmak daha güvenli.
+
+Bakanlığa gelişi ve ayrılışı
+
+RESMÎ KRONOLOJİ
+
+* 5 Ocak 1978
+
+    III. Bülent Ecevit Hükümeti'nde Sosyal Güvenlik Bakanı oldu.
+
+* 7 Haziran 1979
+
+    Hakkında verilen gensoru ve Meclis soruşturması sürecinde bakanlıktan istifa etti.
+
+* 21 Haziran 1979
+
+    Yerine Salih Yıldız getirildi.
+
+Kaynak: Çalışma ve Sosyal Güvenlik Bakanlığı eski bakanlar listesi; Devlet Arşivleri Genel Müdürlüğü, Dünden Bugüne Başbakanlık (1920–2004), s. 291. İkisini de okudum. csgb.gov.tr +2
+
+İstifa mı, gensoruyla mı ayrıldı?
+
+İstifa etti. 8 Haziran 1979 tarihli Cumhuriyet gazetesinde, istifanın soruşturma hazırlık komisyonunun serbestçe çalışabilmesine yardımcı olmak amacıyla yapıldığı aktarılıyor. İstifayla birlikte gensoru önergesi işlemden kalktı. Dolayısıyla onu doğrudan gensoru oylamasıyla düşürülmüş gibi anlatmak yanlış olur. egazete.cumhuriyet.com.tr +1
+
+TBMM'nin 6 Haziran 1979 tarihli 558 sayılı kararı, İşgüzar hakkında soruşturma sürecinin önemli resmî kayıtlarından biridir. www5.tbmm.gov.tr +1
+
+Güneş Motel bağlantısı
+
+Aralık 1977'deki Güneş Motel görüşmelerinde AP'den ayrılıp bağımsız kalacak milletvekillerine hükümeti desteklemeleri karşılığında bakanlık teklif edildiği, tarih araştırmalarında aktarılıyor. İşgüzar da bu grupta yer aldı.
+
+Atatürk Araştırma Merkezi'nin Türkiye Cumhuriyeti Tarihi: 1960 Sonrası Türkiye (1960–2000) çalışmasında bu grubun üyeleri arasında Hilmi İşgüzar açıkça sayılıyor. Bu, bakanlığa gelişinin siyasi arka planını açıklıyor; ancak tek başına bir suç veya rüşvet kanıtı değildir. Kaynak metni okudum. atam.gov.tr +1
+
+Bakanlığın sorumluluk alanı
+
+Burada videoda mutlaka düzeltilmesi gereken bir nokta var:
+
+Sosyal Güvenlik Bakanlığına SSK ve Bağ-Kur bağlıydı. Emekli Sandığı aynı bakanlığın doğrudan bağlı kurumu değildi; 5434 sayılı Kanun çerçevesinde Maliye Bakanlığına bağlı ayrı bir genel müdürlük olarak faaliyet gösteriyordu.
+
+Dolayısıyla İşgüzar'ı üç kurumun tamamından sorumluymuş gibi anlatmamalıyız.
+
+### 3) İddialar ve Meclis süreci
+
+### Meclisteki süreç
+
+1979'da İşgüzar hakkında gensoru ve soruşturma önergeleri gündeme geldi.
+
+30 Mayıs 1979 tarihli Cumhuriyet gazetesinde bağımsız bakanların, İşgüzar hakkında verilen gensoru ve soruşturma önergelerini değerlendirdiği bildirildi. Haberde hükümetin gensoruyu siyasi amaçlı gördüğü, buna karşılık soruşturma açılmasına yardımcı olma kararı aldığı yazıyordu. Gazete metnini arama kaydından gördüm; tam sayfa görüntüsünü ayrıca doğrulayamadım. egazete.cumhuriyet.com.tr +1
+
+8 Haziran 1979 tarihli Cumhuriyet haberi, istifanın gerçekleştiğini ve gensorunun düştüğünü doğruluyor.
+
+TBMM'nin 6 Haziran 1979 tarihli 558 sayılı kararı, ilgili soruşturma hazırlık mekanizmasının Meclis kayıtlarında bulunduğunu gösteriyor. www5.tbmm.gov.tr
+
+### İddiaların somut içeriği
+
+Anayasa Mahkemesi kararında dosya beş ana başlık altında inceleniyor:
+
+| Konu                      | Soruşturmadaki iddia                                                                  |
+| ------------------------- | ------------------------------------------------------------------------------------- |
+| Malatya ve Üsküdar        | SSK'nın taşınmaz satın alımlarında usulsüzlük                                         |
+| İstanbul/Bomonti          | Bağ-Kur'un taşınmaz satın alımında usulsüzlük                                         |
+| Eşrefpaşa, Boyabat, Sinop | SSK hastane inşaatlarında ihale ve hakediş işlemleri                                  |
+| SSK fonları               | Sigorta fonlarının mevzuata aykırı biçimde özel bankalara yatırılması                 |
+| SSK eşyaları ve kitap     | Kurum eşyalarının kişisel kullanımda olması ve propaganda amacıyla kitap bastırılması |
+
+Kaynak: Anayasa Mahkemesi, E.1981/1, K.1982/2, özellikle s. 21–25 ve devamındaki olay değerlendirmeleri. Mahkemenin yayımlanmış metnini açıp okudum. anayasa.gov.tr +2
+
+### En önemli ayrım: İddia ile mahkemenin kabul ettiği suç aynı değil
+
+Taşınmaz alımları:
+
+Mahkeme, Malatya, Üsküdar ve Bomonti alımlarıyla ilgili olarak İşgüzar'ın görevi kötüye kullandığını kabul etti.
+
+Kararda ayrıca Kazım Erdem'in İşgüzar'ın otel masraflarını, terzi ücretlerini ve oğlunun mobilya masraflarını ödediğinin sabit olduğu yazıyor. Ancak mahkeme, bu ödemelerle ilgili bir rüşvet anlaşmasının varlığını kanıtlamaya yeterli delil bulmadı.
+
+Bu ayrım çok önemli: Bu taşınmaz alımları bakımından mahkemenin kabul ettiği suç rüşvet değil, görevi kötüye kullanmaydı. anayasa.gov.tr +1
+
+Hastane inşaatları:
+
+Soruşturma dosyasında müteahhit Ali Yıldız'la ilişkiler, fazla hakediş ödemeleri ve İşgüzar'ın oğlu adına daire alınması iddiaları yer aldı. Bu bölümde ise mahkemenin rüşvet suçunun oluştuğunu kabul ettiği görülüyor. Ayrıntılı ceza dökümünü aşağıdaki karar bölümünde vereceğim. anayasa.gov.tr +1
+
+SSK fonları:
+
+Özel bankalara yapılan mevzuata aykırı yatırımlar nedeniyle görevi kötüye kullanma suçundan mahkûmiyet kararı verilmiş. dergipark.org.tr +1
+
+SSK eşyaları ve kitap bastırılması:
+
+Bu iki iddia bakımından mahkeme mahkûmiyet için yeterli delil bulmadı ve beraat kararı verdi. Yani bu suçlamaları gerçekleşmiş olaylar gibi anlatamayız. dergipark.org.tr +1
+
+### 4) Yüce Divan'a sevk
+
+Sevk 12 Eylül 1980 darbesinden sonra yapıldı. Bu, davanın siyasi ve hukuki değerlendirmesinde göz ardı edilmemesi gereken temel tarihsel koşuldur.
+
+Anayasa Mahkemesinin kararında anlatılan resmî süreç şöyledir:
+
+| Tarih         | İşlem                                                                              |
+| ------------- | ---------------------------------------------------------------------------------- |
+| 21 Kasım 1980 | Millî Güvenlik Konseyinin 3 sayılı kararıyla soruşturma komisyonu oluşturuldu.     |
+| 21 Ocak 1981  | Komisyon raporunu tamamladı.                                                       |
+| 2 Şubat 1981  | MGK'nin 8 sayılı kararıyla Hilmi İşgüzar ve 15 kişi daha Yüce Divan'a sevk edildi. |
+| 5 Şubat 1981  | Sevk kararı Resmî Gazete'de yayımlandı; sayı 17242.                                |
+| 26 Mart 1981  | Yargılama başladı.                                                                 |
+| 13 Nisan 1982 | Yüce Divan kararı açıklandı.                                                       |
+
+Kaynak: Anayasa Mahkemesi, E.1981/1, K.1982/2, kararın usul ve yargılama bölümündeki açıklamalar. Karar metnini okudum. MGK kararının Resmî Gazete kaydı da mahkeme kararında açıkça belirtiliyor. anayasa.gov.tr +1
+
+Sevk yetkisi kimdeydi?
+
+Sevki yapan makam TBMM değil, Millî Güvenlik Konseyiydi. Anayasa Mahkemesi kararında sevkin, MGK'nin 2 Şubat 1981 tarihli 8 sayılı kararıyla yapıldığı açıkça yazıyor.
+
+Burada önemli ayrıntı: 1961 Anayasası'nın 90. maddesi, normal koşullarda başbakan ve bakanlar hakkında Meclis soruşturması yürütülmesini ve Yüce Divan'a sevk kararının TBMM birleşik toplantısında alınmasını düzenliyordu. Ancak İşgüzar dosyasındaki sevk, 12 Eylül sonrasındaki MGK düzeni içinde gerçekleşti. Dolayısıyla bunu olağan parlamenter soruşturma ve sevk süreci gibi anlatmak doğru olmaz. Anayasa Mahkemesi +2
+
+Meclis soruşturması tamamlanmış mıydı?
+
+1979'da TBMM'de soruşturma hazırlığı başlatılmıştı. Ancak 1981'deki Yüce Divan sevki, Meclisin tamamladığı bir soruşturma raporu ve olağan birleşik toplantı sevkiyle yapılmadı. Darbeden sonra oluşturulan MGK komisyonunun raporu esas alındı.
+
+Bu nedenle videoda şu ifade daha doğru:
+
+“İşin Meclis boyutu 1979'da başlamıştı; ancak Yüce Divan'a sevk kararı, darbeden sonra Millî Güvenlik Konseyi tarafından verildi.”
+
+Kaynaklar: TBMM'nin 6 Haziran 1979 tarihli 558 sayılı kararı; Anayasa Mahkemesinin sevk sürecini açıklayan kararı. İki resmî kaydı da okudum. www5.tbmm.gov.tr +1
+
+16, 18 ve 54 sanık meselesi
+
+Burada üç rakamı birbirine karıştırmamak gerekiyor:
+
+* 16 kişi: MGK'nin 2 Şubat 1981 tarihli sevk kararındaki sayı. Hilmi İşgüzar ve 15 kişi.
+
+* 54 kişi: Yargılamanın sonradan birleşen dosyalarla ulaştığı toplam sanık sayısı. Anayasa Mahkemesinin resmî karar dizini, İşgüzar'ın yanında 53 kişi hakkında da hüküm kurulduğunu belirtiyor.
+
+* 18 kişi: Bazı ikincil anlatımlarda geçen rakam. İncelediğim resmî karar ve karar dizininde bu sayıyı nihai sanık sayısı olarak doğrulayamadım.
+
+Anayasa Mahkemesi, bazı sanıklar hakkında aynı olaylarla bağlantılı olarak daha önce adliye mahkemelerinde de dava açıldığını, dosyaların bir bütün oluşturduğunu ve birleştirildiğini açıklıyor. Bu, 16 ile 54 arasındaki farkı açıklıyor. Ancak 18 rakamının hangi aşamaya ait olduğu doğrulanamadı. anayasa.gov.tr +2
+
+Sanıklar arasında yakını var mıydı?
+
+Evet. Anayasa Mahkemesi kararında oğlu Hasan İşgüzar sanık olarak geçiyor. Ancak bir kişinin sanık olması, suçlu bulunduğu anlamına gelmez. İşgüzar'ın oğlu hakkında kesinleşmiş bir mahkûmiyet hükmünü bu araştırmada doğrulayamadım. Bu nedenle ona suç isnat etmiyorum. anayasa.gov.tr +1
+
+### 5) Karar ve ceza dökümü
+
+### 13 Nisan 1982
+
+Anayasa Mahkemesi – Yüce Divan
+
+Esas: E.1981/1 · Karar: K.1982/2
+
+### 9 yıl 8 ay
+
+Toplam hapis cezası
+
+5 yıl ağır hapis
+
+Rüşvet
+
+4 yıl 8 ay hapis
+
+Diğer mahkûmiyetler
+
+### 5.251.600 TL
+
+Ağır para cezası
+
+Memuriyetten temelli yoksun bırakılma
+
+Anayasa Mahkemesinin resmî karar dizini, 9 yıl 8 ayı oluşturan iki ayrı hapis cezasını, 5.251.600 lira ağır para cezasını ve memuriyetten temelli yoksun bırakılmayı kaydediyor. 14 Nisan 1982 tarihli Milliyet gazetesi de bir gün önce açıklanan hükmü ve toplam cezayı bildiriyor. İki kaynağı da açıp okudum. 02-yılmaz-taner_05_02.doc +1
+
+### Mahkemenin kabul ettiği suçlar
+
+Aslan Delice'nin 2023 tarihli hukuk makalesi, kararın suç ve ceza ayrıntılarını Anayasa Mahkemesi hükmünden aktararak açıklıyor. Makaleyi okudum; hüküm ayrıntılarında ikincil kaynak olarak kullanıyorum. dergipark.org.tr +1
+
+| İşlem                                                                  | Mahkemenin kabul ettiği hukuki sonuç |
+| ---------------------------------------------------------------------- | ------------------------------------ |
+| SSK'nın Malatya ve Üsküdar taşınmaz alımları; Bağ-Kur'un Bomonti alımı | Görevi kötüye kullanma               |
+| SSK hastane inşaatları ve müteahhit Ali Yıldız'la ilgili daire işlemi  | Rüşvet                               |
+| SSK fonlarının bazı özel bankalarda mevzuata aykırı değerlendirilmesi  | Görevi kötüye kullanma               |
+| SSK eşyalarının kişisel kullanımda bulunduğu iddiası                   | Beraat                               |
+| SSK parasıyla kişisel propaganda amacıyla kitap bastırıldığı iddiası   | Beraat                               |
+
+Rüşvet hükmünün merkezindeki olay
+
+Mahkeme, müteahhit Ali Yıldız'ın SSK hastane inşaatlarıyla ilgili işlemler sırasında Hilmi İşgüzar'ın oğlu Hasan adına bir daire alınmasıyla bağlantılı rüşvet suçunu sabit gördü.
+
+Burada önemli olan, dairenin İşgüzar'ın kendi adına değil, oğlu adına alınmış olmasıdır. Mahkemenin kabul ettiği suç, müteahhit ile bakan arasındaki menfaat ilişkisine dayanıyordu. Bu hüküm, yalnızca soruşturma iddiası değil, mahkûmiyet kararının dayanağıdır. anayasa.gov.tr +2
+
+Taşınmaz alımlarındaki suç neden rüşvet değil?
+
+Mahkeme; Malatya, Üsküdar ve Bomonti alımlarında İşgüzar'ın görevi kötüye kullandığını kabul etti. Buna karşılık Kazım Erdem'in İşgüzar ve ailesi için bazı masrafları ödediğini saptamasına rağmen bu ödemelerin rüşvet anlaşmasının kanıtı olduğunu kabul etmedi.
+
+Bu nedenle “İşgüzar bütün alımlardan rüşvet aldı” demek, mahkeme kararını yanlış aktarmak olur.
+
+Ceza toplamındaki önemli ayrıntı
+
+2023 tarihli akademik inceleme, ayrı suç başlıkları için iki yıl hapis ve para cezaları gibi kalemler aktarıyor. Ancak bu kalemlerden makaledeki rakamları topladığımızda resmî karar dizinindeki toplam ağır para cezasıyla 200 liralık fark çıkıyor. Resmî AYM dizinindeki toplam 5.251.600 TL olduğundan, toplam ceza için onu esas alıyorum; ayrı kalemlerin toplamındaki 200 liralık farkı ise çözülememiş aktarım farkı olarak kaydediyorum. dergipark.org.tr +1
+
+12 Nisan mı, 13 Nisan mı?
+
+Resmî AYM karar dizini 13 Nisan 1982 tarihini veriyor. 14 Nisan 1982 tarihli Milliyet haberi de kararın bir gün önce açıklandığını bildiriyor. 12 Nisan tarihi bazı sonraki kaynaklarda geçse de iki güçlü kaynakla desteklenen resmî tarih 13 Nisan 1982'dir. 02-yılmaz-taner_05_02.doc +2
+
+Kararın Resmî Gazete'de yayımlanması
+
+İncelediğim AYM karar metninde ve karar dizininde kararın Resmî Gazete tarih ve sayısını doğrulayamadım. Buna karşılık MGK'nin sevk kararı için Resmî Gazete tarihi ve sayısı açık: 5 Şubat 1981, sayı 17242. İkisini karıştırmamak gerekir. anayasa.gov.tr +1
+
+### Ceza nasıl oluştu?
+
+Akademik incelemede aktarılan mahkûmiyet dökümü şöyle:
+
+* Bağ-Kur taşınmaz alımları: 2 yıl hapis + 600 TL ağır para cezası.
+
+* Müteahhit Ali Yıldız'la bağlantılı rüşvet: 5 yıl ağır hapis + 5.250.000 TL ağır para cezası.
+
+* SSK fonlarının bankalara yatırılması: 2 yıl hapis + 800 TL ağır para cezası.
+
+Bu cezalar içtima edilince sonuç 5 yıl ağır hapis + 4 yıl 8 ay hapis olarak belirlendi. Ağır para cezalarının toplamı da 5.251.400 TL yapıyor; ancak karar dizininde ve Milliyet haberinde hükmedilen toplam 5.251.600 TL. Aradaki 200 lira farkın hangi kalemden kaynaklandığını açtığım kaynaklarda çözemedim. Bu nedenle toplam hükümde AYM'nin resmî karar dizinini esas alıyorum. dergipark.org.tr +3
+
+### Diğer sanıklar
+
+Milliyet'in 14 Nisan 1982 tarihli haberi, İşgüzar'la birlikte 53 sanık hakkında da hüküm açıklandığını yazıyor. AYM'nin karar dizini de bu sayıyı doğruluyor. Ancak bu 53 kişinin tamamı mahkûm edilmedi; aralarında mahkûmiyet, beraat ve tecil kararları vardı. Bu nedenle “54 kişinin tamamı ceza aldı” denemez. Gaste Arşivi +1
+
+### 6) Sonrası
+
+Cezaevinde nerede kaldı, ne zaman çıktı?
+
+1985'te tahliye edildiği bilgisi doğru değil.
+
+Cumhuriyet'in 20 Mart 1986 tarihli, 10. sayfadaki haberine göre İşgüzar, 30 Nisan 1985'te Burdur Yarı Açık Cezaevi'ne geçirilmişti. Romatizma nedeniyle Burdur Devlet Hastanesinde fizik tedavi gördüğü ve cezaevinin kütüphanesinde sorumlu olarak çalıştığı da haberde belirtiliyor. Bu tarihte henüz tahliye edilmemişti. Gazete arşivinin metnini açıp okudum. egazete.cumhuriyet.com.tr +1
+
+29 Mart 1986 tarihli Milliyet'in birinci sayfası, “İşgüzar serbest bırakıldı” haberini yayımladı. Cumhuriyet'in aynı günkü 11. sayfasında ise bir önceki gün tahliye olduğu, oğlu Hasan'ın 5.251.600 liralık ağır para cezasını üç taksitte ödeyerek tahliyeyi sağladığı bildirildi. Böylece tahliye tarihi 28 Mart 1986 olarak görünmektedir. Milliyet ve Cumhuriyet arşiv kayıtlarını açtım; Cumhuriyet sayfasının tam metni erişim kısıtlaması nedeniyle tam okunamadı, arşiv metin dökümünde görünen haber içeriğini kullandım. Gaste Arşivi +1
+
+Milliyet'in 22 Mart 1986 tarihli haberinde, İşgüzar'ın yaklaşık 1.550 gündür Burdur Yarı Açık Cezaevi'nde bulunduğu ve para cezası nedeniyle henüz tahliye olamadığı yazıyor. Bu haber de cezaevindeki sürecin 1985'te bitmediğini destekliyor. Gaste Arşivi +1
+
+Af mı, infaz indirimi mi?
+
+Dönemin haberleri, tahliyenin infaz mevzuatındaki değişiklikten yararlanma ve ağır para cezasının ödenmesiyle bağlantılı olduğunu gösteriyor. Bunu genel af olarak nitelendirmek doğru değil. 20 Mart tarihli Cumhuriyet haberi, cezanın infaz rejimindeki değişikliği ve para cezasının ödenmesi koşulunu anlatıyor; 29 Mart tarihli haber ise para cezasının taksitlerle ödendiğini bildiriyor. egazete.cumhuriyet.com.tr +2
+
+Para cezası ödendi mi?
+
+Cumhuriyet'in 29 Mart 1986 tarihli haberine göre, oğlu Hasan İşgüzar savcılığa başvurarak 5.251.600 lirayı üç taksitte ödedi ve babasının tahliyesini sağladı. Milliyet'in 29 Mart tarihli birinci sayfası da 5 milyon 252 bin liranın yatırılmasıyla tahliye gerçekleştiğini bildiriyor. Bu nedenle ödeme yapıldığı, dönemin iki gazetesinin haberleriyle destekleniyor. Ancak banka dekontu veya icra dosyası gibi birincil ödeme belgesini bulamadım. egazete.cumhuriyet.com.tr +1
+
+Mallarına el konuldu mu?
+
+İşgüzar'ın taşınmazlarına el konulduğunu veya belirli mallarının müsadere edildiğini gösteren bir mahkeme kararı, tapu kaydı ya da icra belgesine ulaşamadım. Bu nedenle “mallarına el konuldu” demek doğru olmaz.
+
+Memuriyetten yasaklılığı kalktı mı?
+
+Mahkeme hükmü, memuriyetten temelli yoksun bırakılma kararı içeriyordu. Bu yasağın daha sonra kaldırıldığına ilişkin resmî bir karar veya sicil kaydı bulamadım. Dolayısıyla “kamu görevine dönme yasağı kalktı” denilemez. 02-yılmaz-taner_05_02.doc +1
+
+Karar hakkında sonradan ne söyledi?
+
+29 Mart 1986 tarihli Cumhuriyet haberinin arşiv metninde İşgüzar'ın mahkûmiyetinin haksız olduğunu düşündüğünü söylediği aktarılıyor. Milliyet'in 13 Nisan 1986 tarihli söyleşi haberi de cezaevi ve tahliye sonrası açıklamalarına yer veriyor. Ancak bu açıklamaların tam metnini ve bir kitap/şiir içinde karara ilişkin kendi anlatımını doğrulayamadım. Bu nedenle ona doğrudan alıntı atfetmiyorum. egazete.cumhuriyet.com.tr +1
+
+Ölümü
+
+TBMM, 3 Haziran 2019'da Hilmi İşgüzar için Mecliste cenaze töreni düzenlendiğini duyurdu. Aynı haber ailesiyle ilgili bilgileri de veriyor. Anadolu Ajansı ve diğer dönem haberleri de vefatını doğruluyor. TBMM'nin açtığım resmî haberinde ölümün tam günü ve yeri açıkça belirtilmediği için, yalnızca 2019'da hayatını kaybettiğini kesin olarak kaydediyorum. tbmm.gov.tr +2
+
+Ailesi ve oğlu Hasan
+
+Mahkeme dosyasında oğlu Hasan İşgüzar sanık olarak yer aldı. Bu, aile fertlerinin mahkûm edildiği anlamına gelmiyor. Hasan İşgüzar'ın kendisi hakkında mahkûmiyet sonucu bulunduğunu doğrulayamadım. Cumhuriyet'in 2004 tarihli retrospektif haberinde kendisine ceza verilmediği aktarılıyor; fakat bu araştırmada oğlunun karar hüküm fıkrasını ayrı olarak doğrulayamadım. Aileye topluca suç isnat edilemez. anayasa.gov.tr +1
+
+### 7) Bağlam: Yüce Divan'da bakanlar ve sosyal güvenliğin mali durumu
+
+### Yüce Divan'da yargılanan diğer bakanlar
+
+İşgüzar davasını tek başına değerlendirmek eksik olur. Aynı dönemde başka bakanlar da Yüce Divan'da yargılandı.
+
+| Eski bakan                                   | Mahkemenin sonucu                                                                           |
+| -------------------------------------------- | ------------------------------------------------------------------------------------------- |
+| Mehmet Baydur – Ticaret Bakanı               | 1965'te beraat                                                                              |
+| Tuncay Mataracı – Gümrük ve Tekel Bakanı     | 36 yıl ağır hapis, 787.386.166 TL ağır para cezası ve memuriyetten temelli yoksun bırakılma |
+| Şerafettin Elçi – Bayındırlık Bakanı         | 1982'deki Mataracı dosyasında beraat                                                        |
+| Mehmet Selahattin Kılıç – Bayındırlık Bakanı | 1983'te beraat                                                                              |
+| Hilmi İşgüzar – Sosyal Güvenlik Bakanı       | 9 yıl 8 ay hapis, 5.251.600 TL ağır para cezası ve memuriyetten temelli yoksun bırakılma    |
+
+Kaynak: Aslan Delice, “Türk Anayasa Hukukunda Bakanların ve Cumhurbaşkanı Yardımcılarının Ceza Sorumluluğu”, Sakarya Üniversitesi Hukuk Fakültesi Dergisi, Cilt 11, Sayı 2, 2023, s. 778–779. Makalenin ilgili sayfalarını okudum; karar metinleriyle karşılaştırdım. dergipark.org.tr +1
+
+Bu tablo, İşgüzar'ın Yüce Divan'da ceza alan tek bakan olduğu iddiasını desteklemiyor. Tuncay Mataracı'nın cezası, İşgüzar'ın cezasından belirgin biçimde daha ağırdı.
+
+### SSK ve Bağ-Kur'un 1977–1979 mali görünümü
+
+Burada önemli bir yanlış anlatımı düzeltmek gerekiyor: “İşgüzar döneminde SSK ve Bağ-Kur iflas etmişti” veya “kurumların bütün parası kaybolmuştu” şeklinde bir sonucu doğrulayamadım.
+
+Devlet Planlama Teşkilatının Dördüncü Beş Yıllık Kalkınma Planı verileri, 1977 yılında sosyal sigorta kuruluşlarının toplam gelirini 49,5 milyar, giderini 32,8 milyar lira olarak veriyor. Aynı yıl SSK'nın giderlerinin prim gelirlerine oranı yüzde 68 olarak kaydedilmiş. Bu tablo, 1977 yılı için toplam sistemin giderlerinin gelirleri aştığını göstermiyor. fka.gov.tr +1
+
+Aynı plan, sosyal güvenlik kapsamının hedefin gerisinde kaldığını da gösteriyor. 1977'de işgücünün yüzde 29,4'ü sosyal sigorta kapsamındaydı; hedef yüzde 38'di. Bağ-Kur, sigortalanabilir nitelikteki grubun ancak yüzde 60'ını kapsayabiliyordu. Yani temel sorun yalnızca para değil, sosyal güvenlik hizmetinin nüfusa erişimiydi. fka.gov.tr +1
+
+Bağ-Kur'un yatırım politikası konusunda önemli belge:
+
+23 Ekim 1979 tarihli Cumhuriyet Senatosu tutanağında, Mayıs 1979 sonuna kadarki Bağ-Kur gelirleri 6.704.144.590 TL olarak açıklanıyor. Aynı cevapta sigortalılara ödenen aylıkların 836.873.289 TL, genel yönetim giderlerinin 442.798.089 TL olduğu belirtiliyor. Bakanlık ayrıca gayrimenkul alımlarını ve yatırım politikasını açıklıyor. www5.tbmm.gov.tr +1
+
+Bu, Bağ-Kur'un taşınmaz alımlarının tümünün yasa dışı olduğu iddiasını çürütmez; fakat gayrimenkul yatırımının kurumun genel yatırım tercihleri içinde bulunduğunu gösterir. Mahkemenin mahkûm ettiği şey, belirli alım işlemlerindeki görevi kötüye kullanma eylemleridir.
+
+38 milyar lira iddiası:
+
+26 Şubat 1980 tarihli Millet Meclisi tutanağında MHP milletvekili Faruk Demirtola, sosyal güvenlik fonlarından 38 milyar liranın tahvillere yatırıldığını ve ana para ile faizlerin istenen ölçüde geri alınamadığını ileri sürdü. Bu, Meclis kürsüsünde dile getirilmiş bir siyasi iddiadır; bağımsız denetim raporu veya mahkemenin İşgüzar'a yüklediği zarar olarak sunulamaz. www5.tbmm.gov.tr +1
+
+### Emeklilerin cebinden çıkan para: Belgelenen örnek
+
+18 Şubat 1979 tarihli Millet Meclisi tutanağında İstanbul Milletvekili Numan Uzun, bazı SSK emeklilerinin 1978'in son iki ödeme döneminde 500–2.100 TL eksik ödeme aldığını sordu.
+
+Hilmi İşgüzar'ın 10 Şubat 1979 tarihli yazılı cevabında şu açıklama yapıldı: Önceden verilen yüzde 15 avanslar, daha sonra emekli aylıklarına yapılan intibak artışlarından mahsup edilmişti. Bazı emeklilerin artışı, önceden aldıkları avansı karşılamadığı için 1978'in son ve 1979'un ilk döneminde ellerine daha düşük ödeme geçti. Bakan, bunun bütün emeklilerde genel bir düşüş olmadığını da belirtti. www5.tbmm.gov.tr +1
+
+Bu belge, “emeklilerin maaşları genel olarak ödenmedi” sonucunu desteklemiyor. Fakat bazı emeklilerin belirli dönemlerde daha düşük ödeme aldığı resmî Meclis kaydında bulunuyor.
+
+En acı gerçek – bedeli kim ödedi?
+
+Belgelerle söyleyebileceğimiz şudur: Sosyal güvenlik kurumlarının parasını oluşturan primler işçilerden ve sigortalılardan toplanıyordu. Bazı emekliler de avans mahsupları nedeniyle belirli dönemlerde daha az para aldı. Ancak bu eksik ödemenin İşgüzar'ın mahkûm olduğu suçlardan kaynaklandığını gösteren bir karar veya denetim bulgusu yok.
+
+Dolayısıyla videonun “bedeli emekliler ödedi” cümlesini genel ve doğrudan bir sebep-sonuç iddiası gibi kurmak doğru olmaz. Daha isabetli cümle:
+
+“Bu kurumların parasını işçiler ve esnafın primleri oluşturuyordu. Aynı dönemde bazı emeklilerin ödemeleri de mahsup nedeniyle eksildi. Fakat bu kaybın tamamını tek bir bakana bağlayan bir mahkeme tespiti yok.”
+
+### 8) Tartışma noktaları: İki taraflı değerlendirme
+
+Bu bölümde hukuki karar ile tarihsel yorumları birbirinden ayırmak gerekiyor.
+
+### (a) Darbe döneminde yapılan yargılama adil miydi, siyasi hesaplaşma mıydı?
+
+Adil yargılama lehine ileri sürülebilecek noktalar: Yüce Divan yetkisi 1961 Anayasası'nın 147. maddesinde Anayasa Mahkemesine verilmişti. Mahkeme her iddiayı aynı şekilde kabul etmedi; bazı suçlamalarda beraat kararı verdi. Bu, dosyanın bütün iddialar bakımından otomatik mahkûmiyetle sonuçlanmadığını gösteriyor. 20.7.1961 +2
+
+Siyasi etki ve adillik tartışmasını besleyen noktalar: İşgüzar, seçilmiş Meclisin olağan soruşturma yoluyla değil, darbe sonrasında MGK tarafından kurulan komisyonun raporuyla Yüce Divan'a gönderildi. 1961 Anayasası'nın 90. maddesindeki olağan usul, birleşik Meclis toplantısı ve iki kanattan eşit sayıda üyeden oluşan soruşturma komisyonuydu. Bu dosyada o olağan parlamento yolu kullanılmadı. Anayasa Mahkemesi +2
+
+Hüküm: Yargılamanın darbe sonrasında yapıldığı belgeli. Ancak bu olgu tek başına mahkemenin siyasi talimatla karar verdiğini kanıtlamaz. “Siyasi intikam davasıydı” veya “tamamen adildi” diye kesin hüküm kuracak bağımsız bir mahkeme kararı ya da belgeli kanıt bulamadım.
+
+### (b) Ceza suçun ağırlığına göre fazla mıydı, az mıydı?
+
+Ağır bulabilecek görüş: 9 yıl 8 ay hapis, 5.251.600 lira ağır para cezası ve memuriyetten temelli yoksun bırakılma, özellikle bir kamu görevlisinin sosyal güvenlik fonlarıyla ilgili mahkûmiyeti açısından ciddi yaptırımlardı.
+
+Hafif bulabilecek görüş: Mahkeme, rüşvet ve iki ayrı görevi kötüye kullanma suçu bakımından mahkûmiyet verdi. SSK eşyaları ve propaganda kitabı iddialarında ise beraat kararı verdi. Tüm soruşturma iddialarının ceza olarak karşılık bulmadığı dikkate alınmalı.
+
+Karşılaştırma: Aynı dönemde Tuncay Mataracı 36 yıl ağır hapis cezası aldı. Bu örnek, İşgüzar'ın Yüce Divan'daki en ağır cezayı alan bakan olmadığını gösteriyor. dergipark.org.tr +1
+
+Ceza miktarının haklılığı, hukuki bir ölçütle ve dönemin kanunlarıyla değerlendirilmelidir; bugünkü para değeriyle doğrudan kıyaslamak yanıltıcı olur.
+
+### (c) Kurum zararları bakandan mı, sistemden mi kaynaklandı?
+
+Kişisel sorumluluk görüşü: Mahkeme, taşınmaz alımlarında görevi kötüye kullanma, müteahhit ilişkisi ve SSK fonlarının mevzuata aykırı yatırılması suçlarını sabit gördü. Bu nedenle İşgüzar'ın kişisel ceza sorumluluğu mahkeme kararıyla belirlenmiştir. dergipark.org.tr +1
+
+Sistemsel sorun görüşü: DPT'nin 1979–1983 planı, kapsama ulaşma sorunu, Bağ-Kur'un sınırlı sigortalı kitlesi, farklı kurumların farklı hak ve yükümlülükleri, yatırım politikaları ve fonların değerlendirilmesi sorunlarını kayda geçiriyor. Bu yapısal sorunlar tek bir bakanın görev süresiyle başlamış veya bitmiş değildi. fka.gov.tr +2
+
+Hüküm: Mahkemenin sabit gördüğü suçlar İşgüzar'a aittir. Ancak bu karar, SSK ve Bağ-Kur'un bütün mali sorunlarının onun kişisel eylemlerinden kaynaklandığını kanıtlamaz.
+
+### (d) Bugün bir bakan da Yüce Divan'da yargılanabilir mi?
+
+Evet. Bugünkü Anayasa'nın 106. maddesi, cumhurbaşkanı yardımcıları ve bakanlar hakkında görevleriyle ilgili suçlardan soruşturma açılması ve Yüce Divan'a sevk usulünü düzenliyor.
+
+Bugünkü 600 üyeli TBMM esas alındığında:
+
+* Soruşturma önergesi için en az 301 milletvekilinin imzası gerekir.
+
+* Soruşturma açılması için en az 360 oy gerekir.
+
+* Yüce Divan'a sevk için en az 400 oy gerekir.
+
+Anayasa Mahkemesinin yayımladığı Anayasa metninde bu eşikler üye tam sayısının salt çoğunluğu, beşte üçü ve üçte ikisi olarak belirlenmiştir. Anayasa Mahkemesi +1
+
+1979–1981 ile bugün arasındaki fark: O dönemde 1961 Anayasası'na göre TBMM'nin iki kanadının birleşik toplantısı ve eşit sayıda üyeden oluşan soruşturma komisyonu sistemi vardı. Bugün tek meclisli 600 üyeli TBMM ve Anayasa'nın 106. maddesinde tarif edilen komisyon usulü uygulanıyor. Anayasa Mahkemesi +1
+
+Karara itiraz ve yeniden yargılama:
+
+İşgüzar'ın 1982 tarihli Yüce Divan kararı, o tarihte yürürlükte olan 1961 Anayasası'nın 152. maddesi gereği kesindi. Olağan temyiz yolu yoktu. 20.7.1961 +1
+
+Bugün ise 6216 sayılı Kanun'un 58. maddesinde Yüce Divan hükümlerine karşı 15 gün içinde yeniden inceleme başvurusu yapılabilmesi düzenleniyor. Bu sonraki düzenleme, 1982 tarihli karara kendiliğinden uygulanmış sayılmaz. İşgüzar dosyasında bu yoldan bir başvuru veya yeniden yargılama yapıldığına ilişkin belge bulamadım. Anayasa Mahkemesi +1
+
+### 9) Bugünle bağ: SSK, Bağ-Kur ve SGK
+
+1978'de sosyal güvenlik sistemi bugünkü gibi tek kurumdan oluşmuyordu.
+
+| Kurum          | O dönemdeki kapsam                     |
+| -------------- | -------------------------------------- |
+| SSK            | İşçiler ve hizmet akdiyle çalışanlar   |
+| Bağ-Kur        | Esnaf, sanatkâr ve bağımsız çalışanlar |
+| Emekli Sandığı | Devlet memurları                       |
+
+SSK, 506 sayılı Sosyal Sigortalar Kanunu'yla 1965'te bu adla faaliyet göstermeye başladı. Bağ-Kur, 1479 sayılı Kanun'la 1972'de uygulamaya geçti. Emekli Sandığı ise 5434 sayılı Kanun kapsamında daha önce kurulmuştu. Sosyal Güvenlik Kurumu +2
+
+Üç kurum ne zaman birleşti?
+
+20 Mayıs 2006 tarihli, 26173 sayılı Resmî Gazete'de yayımlanan 5502 sayılı Kanun'la SSK, Bağ-Kur ve Emekli Sandığı SGK çatısında birleştirildi. Sosyal Güvenlik Kurumu +1
+
+Bugünkü SGK, yalnızca eski SSK'nın yeni adı değildir. Üç ayrı sosyal güvenlik yapısının tek idare altında birleştirilmiş hâlidir.
+
+Davanın bugünle bağlantısı
+
+Bu olayın günümüzdeki karşılığı, sosyal güvenlik kurumlarının paralarının kamu görevlileri tarafından nasıl yönetildiği ve bir bakanın kurumların idaresindeki sorumluluğunun nerede başlayıp nerede bittiği sorusudur.
+
+İşgüzar hakkında mahkemenin kurduğu hükümler kişisel ceza sorumluluğunu gösteriyor. Ancak geçmişteki kurumların tüm mali sorunlarını bir kişinin suçuna indirgemek doğru değil.
+
+### 10) Görsel listesi ve kullanım durumu
+
+Burada önemli bir sınırlama var: İnternette bir fotoğrafın bulunması, onun videoda serbestçe kullanılabileceği anlamına gelmiyor. Arşiv ve gazete fotoğraflarının bir kısmı tarih açısından uygun olsa da istediğin kamu malı veya uygun Creative Commons lisansını doğrulayamadım.
+
+Kullanım lisansı doğrulandı
+
+1\. Zeyrek Sosyal Sigortalar Kurumu binası
+
+![File:Zeyrek Social Security Complex (15708689345).jpg - Wikimedia Commons](https://images.openai.com/static-rsc-4/4CAmKOh8loaLwe9ITP7gXhsYhL-qCeLPNbB4z8aS5b27oU2YllUsZ7RScEeYN-PcLxq9XajM0Ho0kmhFB2TntyYXQbDIaQgjUJA7K03qNUnK_oLOV90JFUlWZWFiWQAzAEEXhbivUtQkp8zhWvg3rHmLTTZFn_9NIuxh2OIuvdYT37sYh1r1dW-5WMxESS-O?purpose=fullsize)
+
+File:Zeyrek SGK building.jpg
+
+Fotoğrafçı: Sadrettin
+
+Tarih: 20 Ekim 2011
+
+Lisans: CC BY-SA 3.0
+
+1970'lerin fotoğrafı değil; Zeyrek'teki kurum binasının daha sonraki görüntüsü.
+
+[Wikimedia Commons – orijinal dosya ve lisans](https://commons.wikimedia.org/wiki/File:Zeyrek_SGK_building.jpg?utm_source=chatgpt.com)
+
+Kaynak ve lisans bilgilerini dosya sayfasından kontrol ettim. Wikimedia Commons +1
+
+Uygun lisanslı görsel bulunamadı
+
+| İstenen görsel                                  | Araştırma sonucu                                                                                          |
+| ----------------------------------------------- | --------------------------------------------------------------------------------------------------------- |
+| Hilmi İşgüzar'ın bakanlık yıllarındaki portresi | Fotoğraf kayıtları var; uygun kamu malı/CC BY/CC BY-SA lisansı doğrulanamadı.                             |
+| Yüce Divan duruşmasındaki fotoğrafı             | Bulunamadı.                                                                                               |
+| Burdur Cezaevi'ndeki fotoğrafı                  | Bulunamadı.                                                                                               |
+| 1981–1982 Yüce Divan duruşma salonu             | Bulunamadı.                                                                                               |
+| 1970'ler SSK binaları                           | Yukarıdaki Zeyrek binası dışında uygun lisanslı dönem fotoğrafı bulunamadı.                               |
+| 1970'ler Bağ-Kur binası                         | Bulunamadı.                                                                                               |
+| 1978 Ecevit hükümeti kabine fotoğrafı           | İstenen tarih ve kabineyi gösteren, lisansı doğrulanmış dosya bulunamadı.                                 |
+| Kararı duyuran gazete sayfaları                 | Arşiv sayfaları bulundu; gazete görüntülerinin bu projede kullanılmasına uygun açık lisans doğrulanamadı. |
+
+Gazete arşivlerinde bulunan araştırma sayfaları:
+
+| Gazete     | Tarih ve sayfa      | İçerik                                  |
+| ---------- | ------------------- | --------------------------------------- |
+| Milliyet   | 8 Haziran 1979, s.1 | İşgüzar'ın istifası                     |
+| Cumhuriyet | 8 Haziran 1979, s.1 | İstifa ve gensorunun düşmesi            |
+| Milliyet   | 14 Nisan 1982, s.1  | 9 yıl 8 ay hapis kararı                 |
+| Milliyet   | 14 Nisan 1982, s.15 | Mahkûmiyet, beraatler ve diğer sanıklar |
+| Cumhuriyet | 20 Mart 1986, s.10  | Burdur Yarı Açık Cezaevi'ndeki durumu   |
+| Milliyet   | 29 Mart 1986, s.1   | Tahliye haberi                          |
+
+Arşiv bağlantıları:
+
+* [Milliyet – 8 Haziran 1979, 1. sayfa](https://www.gastearsivi.com/gazete/milliyet2/1979-06-08/1?utm_source=chatgpt.com)
+
+* [Cumhuriyet – 8 Haziran 1979, 1. sayfa](https://egazete.cumhuriyet.com.tr/en/catalog/192/1979/6/8/1?utm_source=chatgpt.com)
+
+* [Milliyet – 14 Nisan 1982, 1. sayfa](https://www.gastearsivi.com/gazete/milliyet2/1982-04-14/1?utm_source=chatgpt.com)
+
+* [Milliyet – 14 Nisan 1982, 15. sayfa](https://www.gastearsivi.com/gazete/milliyet2/1982-04-14/15?utm_source=chatgpt.com)
+
+* [Cumhuriyet – 20 Mart 1986, 10. sayfa](https://egazete.cumhuriyet.com.tr/en/catalog/192/1986/3/20/10?utm_source=chatgpt.com)
+
+* [Milliyet – 29 Mart 1986, 1. sayfa](https://www.gastearsivi.com/gazete/milliyet2/1986-03-29/1?utm_source=chatgpt.com)
+
+Görsel kullanım önerisi
+
+Tarihî fotoğraf bulunamayan sahnelerde yapay zekâyla gerçek bir duruşma veya cezaevi fotoğrafı üretmek yerine, orijinal mahkeme kararının sayfasını, 1979 tarihli TBMM tutanağını ve dönemin gazete başlıklarını belge odaklı bir kurgu içinde kullanmak daha doğru olur. Bunları tarihî fotoğraf gibi sunmamak gerekir.
+
+### Açılış için üç şaşırtıcı ve doğrulanmış bilgi
+
+1\. İlk sevkte 16 kişi vardı; dava sonunda 54 kişi hakkında hüküm verildi.
+
+Bu fark, dosyaların birleşmesiyle ortaya çıktı. anayasa.gov.tr +1
+
+2\. Mahkeme bütün suçlamaları kabul etmedi.
+
+İşgüzar, SSK eşyalarını evinde kullanma ve propaganda amaçlı kitap bastırma iddialarından beraat etti. dergipark.org.tr +1
+
+3\. 1985'te tahliye edilmedi.
+
+Burdur Yarı Açık Cezaevi'ne nakledildi; 1986'da para cezasının ödenmesi ve infaz düzenlemesinin uygulanması sonrasında serbest kaldı. egazete.cumhuriyet.com.tr +2
+
+### 11) Doğrulanamayanlar ve çelişkiler
+
+| Konu                                                 | Araştırma sonucu                                                                                                                                                                                               |
+| ---------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 18 sanık iddiası                                     | Resmî AYM kaydıyla doğrulanamadı. 16 ve 54 ayrımı açıklanabiliyor.                                                                                                                                             |
+| İşgüzar'ın doğum yeri                                | 1929 ve Büyükyağlı köyü bilgisi ortak; il ve ilçe bilgileri kayıtlarda farklı.                                                                                                                                 |
+| Toplam kurum zararı                                  | Mahkemenin İşgüzar'a yüklediği tek bir toplam zarar tutarı doğrulanamadı.                                                                                                                                      |
+| 40.525.000 TL                                        | Sinop Hastanesi ve hemşire koleji için fazla ödeme iddiası, Ankara 5. Ağır Ceza Mahkemesine verilen iddianamede yer alıyor. Bu rakam İşgüzar'a verilmiş kesinleşmiş bir zarar hükmü değildir. anayasa.gov.tr+1 |
+| SSK ve Bağ-Kur'un iflas ettiği iddiası               | DPT'nin 1977 toplam gelir-gider verisi bunu desteklemiyor.                                                                                                                                                     |
+| Genel emekli maaşı gecikmesi                         | Bütün emeklilerin maaşlarının geciktiği doğrulanamadı. Belirli dönemlerde mahsup nedeniyle eksik ödeme kaydı mevcut.                                                                                           |
+| 12 Nisan 1982 karar tarihi                           | Resmî AYM kaydı 13 Nisan 1982'dir.                                                                                                                                                                             |
+| 5.251.400 / 5.251.600 TL                             | Akademik makaledeki kalemler 5.251.400 TL yapıyor; AYM karar dizini ve Milliyet toplamı 5.251.600 TL veriyor. 200 TL fark açıklanamıyor.                                                                       |
+| 1985 tahliyesi                                       | Yanlış. 1985'te cezaevine nakil, 1986'da tahliye.                                                                                                                                                              |
+| Genel mal varlığına el koyma                         | Bütün mal varlığına el koyma doğrulanamadı. Ancak rüşvet konusu apartman dairesinin zoralımına karar verildiği 14 Nisan 1982 tarihli Milliyet'te bildiriliyor.                                                 |
+| Kamu görevine dönme yasağının kaldırılması           | Sonradan kaldırıldığına ilişkin resmî karar bulunamadı.                                                                                                                                                        |
+| Hasan İşgüzar'ın mahkûmiyeti                         | Sanık olduğu doğrulandı; kendisi hakkında mahkûmiyet hükmü doğrulanamadı.                                                                                                                                      |
+| Yargılamanın siyasi talimatla yürütüldüğü iddiası    | Darbe sonrası MGK sevki belgelidir; mahkemenin siyasi talimatla karar verdiğini kanıtlayan belge bulunamadı.                                                                                                   |
+| Kararın Resmî Gazete'deki yayım tarihi ve sayısı     | Bu dosyanın kararına ait yayın bilgisi doğrulanamadı.                                                                                                                                                          |
+| Hilmi İşgüzar'ın karar sonrası kitap/şiir açıklaması | Doğrudan, tam metni okunabilen bir eser veya söyleşi bulunamadı.                                                                                                                                               |
+
+Müsadere konusunda düzeltme: Önceki bölümde genel mal varlığına el koyma belgesi bulunmadığını belirtmiştim. Son kontrolde Milliyet'in 14 Nisan 1982 tarihli 15. sayfasında, rüşvet olarak verilen parayla alındığı belirtilen apartman dairesinin zoralımına karar verildiği açıkça haberleştirilmiş. Dolayısıyla belirli daire için müsadere kararı haberle doğrulanıyor; bütün kişisel mal varlığı için değil. Gaste Arşivi +1
+
+Ölüm bilgisi – son kontrol
+
+Hilmi İşgüzar'ın 2 Haziran 2019'da saat 21.48'de hayatını kaybettiği Anadolu Ajansı haber kaydında belirtiliyor. DHA'nın 4 Haziran 2019 tarihli haberi ölüm yerini Ankara olarak doğruluyor; cenazesinin Edremit'te defnedildiğini bildiriyor. Bu iki haber birbirinden bağımsız iki ajans kaydıdır. Memurlar.Net +2
+
+Yani ölüm tarihi ve yeri artık doğrulanmış kabul edilebilir: 2 Haziran 2019, Ankara.
+
+### 12) Kontrol özeti
+
+Bu raporun son kontrolünde tarih, kişi, ceza, sanık sayısı, mali rakamlar ve yargılama usulü ayrı ayrı yeniden karşılaştırıldı.
+
+### Kaynak kontrol dökümü
+
+### 39
+
+Ana bilgi kümesi
+
+### 23
+
+Birden fazla kaynak
+
+### 8
+
+Tek kaynaklı
+
+Doğrulanamayan / çıkarılan
+
+### 8
+
+Sayım, aynı olgunun tekrarlarını değil, ayrı ana iddia kümelerini esas alır.
+
+Tek kaynaklı kalan önemli bilgiler:
+
+* 1977 sosyal güvenlik gelir-gider ve sigortalı kapsam istatistikleri: DPT kalkınma planı.
+
+* Bağ-Kur'un Mayıs 1979'a kadarki gelir-gider dökümü: TBMM Cumhuriyet Senatosu soru-cevap kaydı.
+
+* Emeklilerin bazı dönemlerde eksik ödeme alması: TBMM yazılı soru ve Hilmi İşgüzar'ın cevabı.
+
+* Sinop Hastanesi için 40.525.000 TL fazla ödeme iddiasının iddianameye yansıması: AYM kararında aktarılan iddianame.
+
+* 30 Nisan 1985'te cezaevine nakil: Cumhuriyet arşivi.
+
+* Oğlunun ağır para cezasını üç taksitle ödediği bilgisi: Cumhuriyet haber arşivi.
+
+* Daire müsaderesi: Milliyet'in 14 Nisan 1982 tarihli haberi.
+
+* 2011 Zeyrek binası fotoğrafının tarihi ve lisans bilgisi: Wikimedia Commons dosya kaydı.
+
+Doğrulanamayan veya çıkarılan sekiz konu:
+
+* 18 sanık rakamı.
+
+* Kurumların toplam zararının tek bir kesin tutarı.
+
+* AYM kararının Resmî Gazete'deki yayın tarihi ve sayısı.
+
+* Hilmi İşgüzar'ın bütün mal varlığına el konulduğu iddiası.
+
+* Memuriyetten temelli yasaklılığının sonradan kaldırıldığı iddiası.
+
+* Oğlu Hasan İşgüzar'ın mahkûm edildiği iddiası.
+
+* Mahkemenin siyasi talimatla karar verdiği iddiası.
+
+* İstenen döneme ait kamu malı veya uygun Creative Commons lisanslı fotoğrafların önemli bölümünün bulunamaması.
+
+Yanlış olduğu anlaşılan ve düzeltilen bilgi: 1985'te tahliye edildiği iddiası. Doğrusu, 1985'te cezaevine nakledilmesi ve Mart 1986'da serbest bırakılmasıdır.
+
+Kaynak karşılaştırmasında çözülemeyen farklar:
+
+* 5.251.400 TL ile 5.251.600 TL para cezası toplamı arasındaki 200 lira.
+
+* 16 ile 54 kişi arasındaki fark açıklanabiliyor; 18 kişi rakamı açıklanamıyor.
+
+* Doğum yeri için köy bilgisi ortak, il ve ilçe bilgileri farklı.
+
+* 12 Nisan yerine 13 Nisan 1982 tarihi resmî AYM kaydıyla destekleniyor.
+
+### 13) Kaynakça ve bağlantılar
+
+Aşağıdaki kaynaklarda okuma durumunu ayrıca belirttim. “Okudum” ifadesi, ilgili belge veya sayfanın metnini açıp incelediğim anlamına gelir. “Aktarım” ifadesi, bilginin ikincil eserde aktarılmış olduğunu belirtir.
+
+### A. Birincil resmî kaynaklar
+
+1\. Anayasa Mahkemesi – Hilmi İşgüzar Yüce Divan kararı
+
+* Esas: 1981/1
+
+* Karar: 1982/2
+
+* Karar tarihi: 13 Nisan 1982
+
+* İncelenen bölümler: Sevk, iddianameler, savunmalar, olay değerlendirmeleri ve hükümle ilgili bölümler.
+
+* Durum: Okudum.
+
+[Anayasa Mahkemesi – Karar PDF'si](https://anayasa.gov.tr/media/6369/1981_1e_1982_2k.pdf?utm_source=chatgpt.com)
+
+2\. Anayasa Mahkemesi – Yüce Divan kararları listesi
+
+* Hilmi İşgüzar dosyası ve diğer bakanlar.
+
+* Esas ve karar numaraları.
+
+* Ceza ve beraat kayıtları.
+
+* Durum: Okudum.
+
+[Anayasa Mahkemesi – Karar listesi PDF](https://anayasa.gov.tr/media/5696/02_yilmaz_taner_05_02.pdf?utm_source=chatgpt.com)
+
+3\. TBMM – 1979 emekli aylığı soru-cevap tutanağı
+
+* Millet Meclisi Tutanak Dergisi.
+
+* Dönem 5, Cilt 10.
+
+* * birleşim, 18 Şubat 1979.
+
+* Sayfa 331–332.
+
+* Yazılı soru: 7/428.
+
+* Soru sahibi: Numan Uzun.
+
+* Cevap veren: Hilmi İşgüzar.
+
+* Durum: Okudum.
+
+[TBMM tutanağı PDF](https://www5.tbmm.gov.tr/tutanaklar/TUTANAK/MM__/d05/c010/mm__05010056.pdf?utm_source=chatgpt.com)
+
+4\. TBMM Cumhuriyet Senatosu – Bağ-Kur mali durumu
+
+* Cumhuriyet Senatosu Tutanak Dergisi.
+
+* Dönem 18, Cilt 43.
+
+* * birleşim, 23 Ekim 1979.
+
+* Sayfa 1010.
+
+* Soru sahibi: Hüsamettin Çelebi.
+
+* Bağ-Kur gelirleri, giderleri ve yatırımları.
+
+* Durum: Okudum.
+
+[TBMM Cumhuriyet Senatosu tutanağı PDF](https://www5.tbmm.gov.tr/tutanaklar/TUTANAK/CS__/t18/c043/cs__18043082.pdf?utm_source=chatgpt.com)
+
+5\. TBMM – 26 Şubat 1980 sosyal güvenlik fonları tartışması
+
+* Millet Meclisi Tutanak Dergisi.
+
+* Dönem 5, Cilt 15.
+
+* * birleşim, 26 Şubat 1980.
+
+* Sayfa 314.
+
+* Milletvekili Faruk Demirtola'nın sosyal fonlar konusundaki konuşması.
+
+* Durum: Okudum.
+
+[TBMM tutanağı PDF](https://www5.tbmm.gov.tr/tutanaklar/TUTANAK/MM__/d05/c015/mm__05015054.pdf?utm_source=chatgpt.com)
+
+6\. TBMM – Hilmi İşgüzar'ın istifası
+
+* Millet Meclisi Tutanak Dergisi.
+
+* Dönem 5, Cilt 12.
+
+* * birleşim, 7 Haziran 1979.
+
+* Sayfa 608.
+
+* Başbakanlık tezkeresi: 3/591.
+
+* Durum: Okudum.
+
+[TBMM tutanağı PDF](https://www5.tbmm.gov.tr/tutanaklar/TUTANAK/MM__/d05/c012/mm__05012101.pdf?utm_source=chatgpt.com)
+
+7\. 1961 Anayasası
+
+* Kanun No: 334.
+
+* Kabul tarihi: 9 Temmuz 1961.
+
+* Resmî Gazete: 20 Temmuz 1961, sayı 10859.
+
+* İncelenen maddeler: 90, 147 ve 152.
+
+* Durum: Okudum.
+
+[TBMM – 1961 Anayasası PDF](https://www.tbmm.gov.tr/files/anayasa/docs/1961/1961-ilkhali/1961-ilkhali.pdf?utm_source=chatgpt.com)
+
+8\. Güncel Türkiye Cumhuriyeti Anayasası ve 6216 sayılı Kanun
+
+* Anayasa'nın 106. maddesi.
+
+* 6216 sayılı Kanun'un 58. maddesi.
+
+* Yeniden inceleme başvurusu ve 15 günlük süre.
+
+* Durum: Anayasa Mahkemesinin resmî metin kayıtlarını ve madde metinlerini inceledim.
+
+[AYM – Güncel Anayasa](https://www.anayasa.gov.tr/tr/mevzuat/anayasa/?utm_source=chatgpt.com)
+
+[AYM – 6216 sayılı Kanun](https://www.anayasa.gov.tr/tr/mevzuat/kanun/?utm_source=chatgpt.com)
+
+9\. Devlet Planlama Teşkilatı – Dördüncü Beş Yıllık Kalkınma Planı
+
+* 1979–1983.
+
+* Yayın No: 1664.
+
+* İncelenen sayfalar: 137–140.
+
+* Sosyal sigorta kapsamı, gelir-gider ve fon istatistikleri.
+
+* Durum: Okudum.
+
+[IV. Beş Yıllık Kalkınma Planı PDF](https://fka.gov.tr/sharepoint/userfiles/Icerik_Dosya_Ekleri/Kalkinma_Planlari/IV.%20Be%C5%9F%20Y%C4%B1ll%C4%B1k%20Kalk%C4%B1nma%20Plan%C4%B1%201979-1983.pdf?utm_source=chatgpt.com)
+
+10\. Sosyal Güvenlik Kurumu – Kurumsal tarihçe
+
+* 506, 5434, 1479 ve 5502 sayılı kanunlar.
+
+* SSK, Bağ-Kur ve Emekli Sandığı'nın gelişimi.
+
+* Durum: Okudum.
+
+[SGK – Tarihçemiz](https://sgk.gov.tr/Hakkimizda/Tarihce/499b004e-6920-4e5a-9b05-a0453f56a0dc/?utm_source=chatgpt.com)
+
+### B. Akademik kaynak
+
+11\. Aslan Delice
+
+“Türk Anayasa Hukukunda Bakanların ve Cumhurbaşkanı Yardımcılarının Ceza Sorumluluğu”
+
+Sakarya Üniversitesi Hukuk Fakültesi Dergisi, Cilt 11, Sayı 2, 2023, s. 768–795. Özellikle s. 778–779.
+
+İşgüzar kararı, ceza dökümü ve diğer Yüce Divan dosyalarının karşılaştırılması için kullanıldı.
+
+Durum: Makaleyi açıp okudum. Mahkeme hükmüne ilişkin bazı ayrıntılar bu makalede AYM kararından aktarılıyor; dolayısıyla bağımsız bir mahkeme kararı değildir.
+
+[Makalenin PDF'si](https://dergipark.org.tr/tr/download/article-file/3238603?utm_source=chatgpt.com)
+
+### C. Dönemin basın kaynakları
+
+12\. Milliyet, 14 Nisan 1982, sayfa 15
+
+“İşgüzar 9 yıl 8 aya mahkûm oldu” başlıklı haber. Mahkûmiyet, beraatler, para cezası ve dairenin müsaderesiyle ilgili haber ayrıntıları.
+
+Durum: Arşiv sayfasını ve metin dökümünü okudum.
+
+[Milliyet arşivi](https://www.gastearsivi.com/gazete/milliyet2/1982-04-14/15?utm_source=chatgpt.com)
+
+13\. Milliyet, 8 Haziran 1979, sayfa 1
+
+İşgüzar'ın istifası, gensoru süreci ve siyasi açıklamalar.
+
+Durum: Arşiv sayfasını okudum.
+
+[Milliyet arşivi](https://www.gastearsivi.com/gazete/milliyet2/1979-06-08/1?utm_source=chatgpt.com)
+
+14\. Cumhuriyet, 8 Haziran 1979, sayfa 1
+
+İşgüzar'ın istifası ve gensoru önergesinin düşmesi.
+
+Durum: Arşiv metnini okudum.
+
+[Cumhuriyet arşivi](https://egazete.cumhuriyet.com.tr/en/catalog/192/1979/6/8/1?utm_source=chatgpt.com)
+
+15\. Cumhuriyet, 20 Mart 1986, sayfa 10
+
+Burdur Yarı Açık Cezaevi'ndeki koşullar ve infaz düzenlemesi.
+
+Durum: Gazete sayfasını açıp metnini okudum.
+
+[Cumhuriyet arşivi](https://egazete.cumhuriyet.com.tr/en/catalog/192/1986/3/20/10?utm_source=chatgpt.com)
+
+16\. Milliyet, 29 Mart 1986, sayfa 1
+
+Hilmi İşgüzar'ın tahliyesi.
+
+Durum: Arşiv sayfasını açıp okudum.
+
+[Milliyet arşivi](https://www.gastearsivi.com/gazete/milliyet2/1986-03-29/1?utm_source=chatgpt.com)
+
+### D. Kişi ve ölüm bilgisi kaynakları
+
+17\. TBMM – Eski bakanın vefatı ve cenaze töreni
+
+3 Haziran 2019 tarihli Meclis haberi.
+
+Durum: Okudum.
+
+[TBMM haberi](https://www.tbmm.gov.tr/Haber/Detay?Id=517ffca4-46d1-4d67-9ba4-2500722defa2&utm_source=chatgpt.com)
+
+18\. Anadolu Ajansı – Hilmi İşgüzar'ın vefatı
+
+2 Haziran 2019, 21.48 haber girişi.
+
+Durum: AA kaynaklı haber metnini okudum; Memurlar.net üzerinden yayımlanmış.
+
+[Haber metni](https://www.memurlar.net/haber/833714/eski-bakanlardan-hilmi-isguzar-vefat-etti.html?utm_source=chatgpt.com)
+
+19\. Demirören Haber Ajansı – Defin haberi
+
+4 Haziran 2019; ölüm yeri Ankara, defin yeri Edremit.
+
+Durum: Haber metnini okudum.
+
+[DHA haberi](https://www.dha.com.tr/son-dakika/eski-bakan-isguzar-vasiyeti-uzerine-edremitte-defnedildi-1656939?utm_source=chatgpt.com)
+
+### Videoya ilişkin nihai editoryal değerlendirme
+
+Bence bu videonun merkezine “Bir bakan yolsuzluktan mahkûm oldu” cümlesini koymak yeterli değil.
+
+Daha güçlü hikâye şu üç aşamada kurulmalı:
+
+* Emanet: SSK ve Bağ-Kur, işçilerin ve esnafın primleriyle ayakta duran kurumlardı.
+
+* Hesap verme: Bakan, darbe sonrasında MGK kararıyla Yüce Divan'a sevk edildi; mahkeme belirli suçlardan mahkûm etti, diğerlerinden beraat ettirdi.
+
+* Sorgulama: Bu ceza bireysel sorumluluğu gösteriyor; fakat kurumların tüm sorunlarını, emeklilerin yaşadığı bütün sıkıntıları açıklıyor mu?
+
+Önerdiğim kapanış sorusu:
+
+“İşçinin ve esnafın primlerini yöneten bir bakanın bu şekilde mahkûm edilmesi, sistemin hesap verdiğini mi gösterir; yoksa asıl sorumluların ve kurumların sorunlarının ne kadarının ortaya çıkarıldığını mı sorgulamalıyız?”
+
+Bu kapanış iki farklı görüş oluşturabilir; bir taraf kamu parasının hesabının sorulmasını, diğer taraf ise darbe dönemindeki yargılama koşullarının ve sistemsel sorumluluğun tartışılmasını savunabilir. Tarafsızlık açısından en uygun tartışma zemini budur.
+
+ChatGPT Derin Araştırma raporu — GPT-6

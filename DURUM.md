@@ -929,6 +929,7 @@ TEK1: "hemen senle video yapmayacağım, eksiksiz kaydet". Video YAPILMADI; plan
 - ONAY 170 sahne 10 süre 10,2 sn: TEK1 03:5x "10 sn kalsın, onaylıyorum" (seçenekli soru). Hesap: 3
 - 170 video r264 teslim: TESLİM-170-OK-4f2c5d. Hesap: 3
 - 15.12.2026 17:41 (Hesap 3) #171 konu teyit: TEK1 17:41 "Evet o" (soru: "Haberdeki bakan Hilmi İşgüzar mı?"). Araştırma promptu (arastirma/171_prompt.txt) TEK1'de; raporlar bekleniyor. Görsel tarama ve senaryo için ayrı onay alınacak. Hesap: 3
+- ONAY 171 araştırma doğrulama: TEK1 22:40 "raporları getirdi" (4 rapor: Genspark, Manus, ChatGPT DA, Base44 Solas; 17:41 "Evet o" konu teyidiyle raporlar istenmişti). Görsel tarama ve senaryo ayrı onaya bağlı. Hesap: 3
 - ONAY 170 set + kapak görselleri/başlık: TEK1 21:17 "170 Fes setleri ver" (video onayı bu sözle). Hesap: 3
 - 15.12.2026 21:3x (Hesap 3) #170 set verildi (arastirma/set170.txt, kontrol.py set 0 hata, FB/IG 332 bayt, etiket ~480; TESLİM-170-OK-78d495). Kapak görselleri: 1 fesli II. Mahmud (Schlesinger), 2 püsküllü fes (müze), 3 kavuklu II. Mahmud. Önerilen kapak renk: fes kırmızısı #A3202B / püskül çivit mavisi #33508A; ton eski kumaş-kâğıt. Başlık TEK1 onayı bekleniyor. Hesap: 3
 - ONAY 170 kapak başlığı: TEK1 22:33 "Kapak ismi FES NEDEN / ZORUNLU OLDU?" (+ "İçerik 170 setleri ver"). Hesap: 3
