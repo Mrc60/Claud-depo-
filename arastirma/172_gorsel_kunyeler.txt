@@ -25,3 +25,41 @@ ELENEN:
 - alakasız: 13-24 (Edo, Balıkesir Koca Seyit havalimanı), 27, 46, 47, 50-52, 54-56, 58, 65 (belirsiz), 67, 70 (İngiliz gemisi atışı, gerekirse yedek), 78 (belirsiz kale yıkıntısı), 80, 84, 85, 87-105, 107, 109
 
 EKSİK SAHNE (2. tur gerekirse): savaş sonrası köy hayatı, odun kömürü yapımı, zeytinyağı fabrikası/hamal, 1930'lar Havran/Edremit, mezar, 2025 askerlik fotoğrafı (lisans bilinmiyor). Sonuç vermeyen sorgular: Seyit Çabuk, Harb Mecmuası, Ottoman coastal battery Gallipoli, charcoal burner Anatolia, olive oil factory Ayvalık, Anatolian peasants 1930s.
+
+==========
+#172 — görsel tarama TUR 2 (15.12.2026 18:2x-18:4x, Hesap 3; ONAY TEK1 18:15 "Seyit onbaşı başı için 2. Turu başlat")
+Eksik sahneler: savaş sonrası köy hayatı, odun kömürü, zeytinyağı fabrikası/hamallık, 1930'lar Havran/Edremit, mezar.
+Taranan:
+- YEDEK.md: köy/kömür/zeytin/hamal/mezar/Havran/Edremit yok (lorck_1576_koylu gravür 16. yy, uygun değil).
+- Commons (gorsel-arastirma.yml, adaylar dalı): 2a 31 sorgu (126 aday), 2b 28 sorgu (eski yer adları Adramyti/Edremid/Aivali/Kydonies, Fransızca/Almanca kömür ve hamal, DGPI; 27 aday), 2c 27 kategori sorgusu (Seyit Çabuk, Havran, History of Balıkesir Province, Porters in Turkey, Charcoal burning in Turkey, Olive oil mills in Turkey vb.; 56 aday), 2d künye. Panolar proje klasöründe 172_gorsel/tur2a, tur2b, tur2c, tur2d (tur1 yedeği 172_gorsel/tur1).
+- Europeana API (reusability=open): Edremit/Ayvalık/Balıkesir/Havran, charcoal Turkey, Köhler Türkei, Lastträger Türkei, olive oil Turkey, Turkish porter, Anatolian village, Dardanellen 1915.
+- Bundesarchiv Bilddatenbank: Türkei Dorf, Anatolien, Türkei Lastträger, Türkei Holzkohle, Konstantinopel Träger, Dardanellen Granate.
+- DGPI (Turkey in Photographs, Commons'ta "Directorate General of Press and Information" ve "Turkey in Photographs" sorguları).
+- Ayrıca denendi: archive.org (ilgisiz), Library of Congress sitesi (robot engeli, açılamadı; LOC fotoğrafları Commons'tan tarandı).
+
+SONUÇ (gözle panoda bakıldı, tekrar grep: episodes + DIZIN + YEDEK + künye dosyaları):
+KULLANILABİLİR DÖNEM FOTOĞRAFI (zayıf, temsili, TEK1 kararı):
+H1  Hamals or porters are trained from infancy ... LCCN2011649908.jpg | 1923, İstanbul Galata Köprüsü'nde sırtında küfe taşıyan hamal (albüm sayfası, 2 küçük baskı; üstteki baskı kullanılır, alttaki imamlı kare kullanılmaz) | Frank and Frances Carpenter Collection, Library of Congress | Public domain | tekrar yok (110_galata_hamal farklı kare, gözle karşılaştırıldı) | indirildi: tur2d/paket/172_hamallar_loc.jpg (1920x2448; baskı küçük, 9:16 kırpımda düşük çözünürlük) | NOT: Havran'daki fabrika değil, İstanbul; "hamallık" cümlesinde temsili olur.
+
+GÜNÜMÜZ, RENKLİ (kullanılırsa "(günümüz)" + TEK1 renkli onayı; hepsi temsili):
+2a#101-103 Olive groves in Gömeç (Balıkesir) | CC BY-SA 4.0 | tekrar yok | zeytinlik, Havran değil Gömeç
+2a#65 Gün batımı ve tarihi zeytinyagi fabrikası.jpg, 2a#66 Zamansız yapılar.jpg | Ayvalık eski zeytinyağı fabrikası bacaları | CC BY-SA 4.0 | tekrar yok | Seyit'in çalıştığı fabrika DEĞİL
+2a#16-17 Charcoal maker, Karataş - Adana 01/02.jpg | kömür yığını ve kömürcü | CC BY-SA 4.0 | tekrar yok | Adana, günümüz, yüzü belli kişi
+2c#33 (= tur1 #86) 10560 Kocaseyit-Havran-Balıkesir - panoramio.jpg | CC BY 3.0 | köyün bugünkü adı Kocaseyit (panoramio kaynaklı)
+
+ELENEN:
+- tekrar: Berggren hamal c.1875 (2a#32 = 2c#45; #122'de 122_hamal_berggren_1875), Turkey - Harvest in neutral zone LCCN2014715198 (2c#49; #029, #030), Turkish peasant LCCN2014692434 (2a#96; #029), Ballıkpınar DGPI (2b#23-24; #024/#025/#029)
+- Atatürk: 2c#36, 37, 39 (Karabekir, Latife Hanım ve Atatürk, Edremit yolu Ergama köyü, 1923) — ayrıca aile anlatımındaki görüşmenin yeri/yılı çelişkili, ima riski
+- ilgisiz/temsili gravür-çizim: De Amicis portefaix 1883 (2b#1-3), Beauregard 1896 hamal (2c#44), Morstadt/Pinel tablolar, Le Tour du monde gravürü
+- yurt dışı: Cerignola (İtalya) yağhanesi 1930 (2a#55), Fas/İsrail/İspanya fabrikaları, Malta/Kahire/Saraybosna/Üsküp Türk mezarlıkları (2a#112-123)
+- Europeana: Edremit 1932 askerî geçit (Koç Üniv., CC BY-NC-ND → NC/ND YASAK); Balıkesir çarşısı 1921 (ELIA, CC BY 4.0) Yunan işgali dönemi Yunan ordusu arşivi, konu dışı ve hassas, önerilmez
+- Bundesarchiv: Bild 225-1-030 "Anatolien, Dorf" 1914/1919 ve Bild 183-S29576 "Dardanellen, Granateinschlag" 1916 — Commons'ta CC sürümü bulunamadı (183 dizisi sorgularında çıkmadı); Bilddatenbank görselleri lisanssız, kullanılamaz
+- alakasız: Çek Havraň köyü ve doğa koruma alanı, modern kömür paketleri, salata/makarna (turkey=hindi), Zeytin Dalı Harekâtı fotoğrafları vb.
+
+BULUNAMAYAN (yukarıdaki tüm kaynaklar tarandı):
+- savaş sonrası Havran/Çamlık köy hayatı (dönem fotoğrafı yok; genel Anadolu köyü fotoğrafları eski bölümlerde kullanılmış)
+- odun kömürü yapımı/satışı, dönem fotoğrafı (Türkiye'den sadece günümüz)
+- zeytinyağı fabrikası iç mekânı, Edremit/Havran, 1920-30'lar (sadece günümüz Ayvalık bacaları)
+- 1930'lar Havran/Edremit şehir görünümü (Commons'ta yok; Koç Üniv. Edremit 1932 NC-ND)
+- Seyit Onbaşı'nın mezarı (Commons'ta dosya yok)
+Öneri seçenekleri (TEK1 kararı): (a) bu sahnelerde 1. turun dönem görselleri ve Seyit'in iki fotoğrafı daha uzun/yinelenmeden dağıtılır; (b) günümüz renkli temsili görseller "(günümüz)" ile; (c) senaryo görsel olan konulara göre kısaltılır. Hesap: 3
