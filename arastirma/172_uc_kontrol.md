@@ -1,5 +1,5 @@
 # #172 — 3 KONTROL (Claude ilk taslak) — Hesap 3, 15.12.2026 21:3x
-senaryo_md5: 9da512497347465047582f0203007893
+senaryo_md5: 95a1c7199dc5ad5c2a2def18c7cb1dde
 
 ## 1. KAYNAK
 - Her cümle kaynağından yeniden açıldı (21:2x): TAŞ (DergiPark PDF), HB (Havran Belediyesi), AAY (AA 2022), AAÖ (AA 2016, Hürriyet nüshası), GH (Gerçek Hayat). AKS (Akşam/AA 2015) bu oturumda açılamadı (site hatası); 15.12 Duet okumasına dayanıyor, sadece "fakir geldi, fakir gitti" cümlesinde ikinci kaynak.
@@ -26,4 +26,10 @@ SONUÇ: TEMİZ
 - "mermileri" (çoğul, TAŞ) sonra "o mermiyi" (tekil): izleyici için anlaşılır, fotoğraftaki mermi kastediliyor.
 - Etiketler tek kelime, soru sonrası [short pause], kapanış [calm], kesme işareti yok, "öldü" yok.
 SONUÇ: TEMİZ
+Hesap: 3
+
+## v2 (TEK1 23:50 "kontrol et sen yeniden yaz") — Hesap 3, 15.12.2026 23:5x
+1. KAYNAK: Yeni bilgi eklenmedi; her cümle kaynak tablosundaki birebir ifadelerle (21:2x yeniden açılmış TAŞ, HB, AAY, AAÖ, GH) tek tek karşılaştırıldı. Eklenen ayrıntılar kaynakta: "ne kadar zorlansa da" (TAŞ), "dağda" (AAÖ "dağdan kömür", AKS), "kimse engel olmadan" (GH "ormancılar mani olmasa", AAÖ "orman serbest"). "Kış" çıkarıldı (tek kaynak AAÖ); "fabrikada çalışırken" GH+AAÖ. Fabrikanın Havran'da olması tek kaynak (HB), metne girmedi. Kaynaklar bu turda yeniden açılmadı (aynı gün 21:2x açıldı). Zaman/bağlam: "fotoğrafı çekilmek istendiğinde" TAŞ'taki anla aynı. SONUÇ: TEMİZ
+2. HUKUK: Kapanış sorusu değişti: suç/fail isnadı yok, iki seçenek açık; mağduru suçlayan "yoksulluk onun seçimi miydi" ifadesi kaldırıldı. Aile anlatımı "Ailesinin anlattığına göre" diye kalıyor. SONUÇ: TEMİZ
+3. ANLAM: Akış: bilinen fotoğraf → dolu değildi → gerçek taşıma → savaş sonrası → hamallık (yük taşıyan kahraman) → maaş reddi → acı son → kapanış. Ara soru yok, kalıp kanca yok. "o mermiyi bir daha kaldıramadı": fotoğraf için istenen mermi, TAŞ ile uyumlu. Kapanış sorusunun cevabı videoda verilmiyor. SONUÇ: TEMİZ
 Hesap: 3
