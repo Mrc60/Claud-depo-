@@ -1,0 +1,864 @@
+{
+ "series": "Sıradan Değil",
+ "voice": "ana",
+ "takip_cagrisi": false,
+ "surum": 1,
+ "episode": 170,
+ "slug": "fes",
+ "title": "Osmanlı'da fes neden zorunlu yapıldı",
+ "youtube_title": "",
+ "youtube_description": "",
+ "sources": [
+  "İ. H. Uzunçarşılı, Asâkir-i Mansûre'ye Fes Giydirilmesi Hakkında Sadr-ı Âzam Takriri ve II. Mahmud'un Hatt-ı Hümâyunu, Belleten XVIII/70 (1954)",
+  "B. E. Aşkın, Feshane-i Amire Üzerine Bir İnceleme, OTAM 52 (2022)",
+  "H. Tezcan, 'Fes', TDV İslâm Ansiklopedisi",
+  "'Kıyafet', TDV İslâm Ansiklopedisi",
+  "S. Gönenç, Osmanlı Belgelerinde Avusturya Boykotu, Avrasya 10/32 (2022)",
+  "E. Yavuz, 1908 Boykotu (ODTÜ)"
+ ],
+ "acilis": "FES NEDEN\nSEÇİLDİ",
+ "dis_ses": {
+  "file": "assets/ses/170_fes.mp3",
+  "kesimler": [
+   [
+    [
+     0.0,
+     5.3
+    ]
+   ],
+   [
+    [
+     5.3,
+     11.44
+    ]
+   ],
+   [
+    [
+     11.44,
+     17.42
+    ]
+   ],
+   [
+    [
+     17.42,
+     22.42
+    ]
+   ],
+   [
+    [
+     22.42,
+     28.84
+    ]
+   ],
+   [
+    [
+     28.84,
+     34.86
+    ]
+   ],
+   [
+    [
+     34.86,
+     40.0
+    ]
+   ],
+   [
+    [
+     40.0,
+     45.7
+    ]
+   ],
+   [
+    [
+     45.7,
+     51.18
+    ]
+   ],
+   [
+    [
+     51.18,
+     56.58
+    ]
+   ],
+   [
+    [
+     56.58,
+     61.4
+    ]
+   ],
+   [
+    [
+     61.4,
+     66.96
+    ]
+   ],
+   [
+    [
+     66.96,
+     72.82
+    ]
+   ],
+   [
+    [
+     72.82,
+     77.56
+    ]
+   ],
+   [
+    [
+     77.56,
+     82.74
+    ]
+   ],
+   [
+    [
+     82.74,
+     87.74
+    ]
+   ],
+   [
+    [
+     87.74,
+     92.94
+    ]
+   ],
+   [
+    [
+     92.94,
+     98.92
+    ]
+   ],
+   [
+    [
+     98.92,
+     106.53
+    ]
+   ]
+  ]
+ },
+ "segments": [
+  {
+   "say": "Bir zamanlar Osmanlıda bir başlığa karşı konuşmak bile ceza sebebiydi.",
+   "caption": "Bir zamanlar Osmanlı'da bir başlığa karşı konuşmak bile ceza sebebiydi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Fesli II. Mahmud portresi",
+   "bolumler": [
+    {
+     "start": 0.0,
+     "end": 2.7,
+     "n": 5
+    },
+    {
+     "start": 2.7,
+     "end": 5.3,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/170_f25_mahmut1830.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "II. Mahmud fesli portre, 1830 civarı, tablo · Commons, kamu malı",
+    "kaynak": "II. Mahmud fesli portre, 1830 civarı, tablo · Commons, kamu malı",
+    "lisans": "PD",
+    "onay": {
+     "renkli": "TEK1 15.12.2026 00:0x 'Renkli kalsın' (tablo/gravür/obje)"
+    }
+   }
+  },
+  {
+   "say": "Üstelik bu başlığın seçilme nedeni resmî bir belgede açıkça yazıyordu. Eski başlıklar",
+   "caption": "Üstelik bu başlığın seçilme nedeni resmî bir belgede açıkça yazıyordu. Eski başlıklar",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kavuklu II. Mahmud tahtta",
+   "bolumler": [
+    {
+     "start": 5.3,
+     "end": 7.56,
+     "n": 5
+    },
+    {
+     "start": 7.56,
+     "end": 10.32,
+     "n": 5
+    },
+    {
+     "start": 10.32,
+     "end": 11.44,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/170_k06_taht.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "II. Mahmud tahtta, kavuklu, Rum ressam, 1809 civarı, tablo · Commons, kamu malı",
+    "kaynak": "II. Mahmud tahtta, kavuklu, Rum ressam, 1809 civarı, tablo · Commons, kamu malı",
+    "lisans": "PD",
+    "onay": {
+     "renkli": "TEK1 15.12.2026 00:0x 'Renkli kalsın' (tablo/gravür/obje)"
+    }
+   }
+  },
+  {
+   "say": "güneşe ve yağmura dayanmıyordu. 1826da Yeniçeri Ocağı kaldırıldı.",
+   "caption": "güneşe ve yağmura dayanmıyordu. 1826'da Yeniçeri Ocağı kaldırıldı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kavuklu II. Mahmud portresi",
+   "bolumler": [
+    {
+     "start": 11.44,
+     "end": 14.46,
+     "n": 4
+    },
+    {
+     "start": 14.46,
+     "end": 17.42,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/170_k11_kavuklu.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "II. Mahmud kavuklu, Rum ressam, 1809 civarı, tablo · Commons, kamu malı",
+    "kaynak": "II. Mahmud kavuklu, Rum ressam, 1809 civarı, tablo · Commons, kamu malı",
+    "lisans": "PD",
+    "onay": {
+     "renkli": "TEK1 15.12.2026 00:0x 'Renkli kalsın' (tablo/gravür/obje)"
+    }
+   }
+  },
+  {
+   "say": "Yeni kurulan orduya şubara denilen bir başlık giydirildi. Ancak bu başlık",
+   "caption": "Yeni kurulan orduya şubara denilen bir başlık giydirildi. Ancak bu başlık",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Şubaralı Osmanlı askerleri",
+   "bolumler": [
+    {
+     "start": 17.42,
+     "end": 19.56,
+     "n": 5
+    },
+    {
+     "start": 19.56,
+     "end": 21.34,
+     "n": 3
+    },
+    {
+     "start": 21.34,
+     "end": 22.42,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/170_neferi.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Şubaralı asker, Jean Brindesi taşbaskısı, 1855 · Commons, kamu malı",
+    "kaynak": "Şubaralı asker, Jean Brindesi taşbaskısı, 1855 · Commons, kamu malı",
+    "lisans": "PD",
+    "onay": {
+     "renkli": "TEK1 15.12.2026 00:0x 'Renkli kalsın' (tablo/gravür/obje)"
+    }
+   }
+  },
+  {
+   "say": "kısa sürede sorun oldu. Sadrazamın padişaha sunduğu rapora göre şubaralar çabuk eskiyor,",
+   "caption": "kısa sürede sorun oldu. Sadrazamın padişaha sunduğu rapora göre şubaralar çabuk eskiyor,",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kavuklu II. Mahmud oturuyor",
+   "bolumler": [
+    {
+     "start": 22.42,
+     "end": 23.82,
+     "n": 4
+    },
+    {
+     "start": 23.82,
+     "end": 26.88,
+     "n": 5
+    },
+    {
+     "start": 26.88,
+     "end": 28.84,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/170_k01_young.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "II. Mahmud, John Young gravürü, 1815 · Commons, kamu malı",
+    "kaynak": "II. Mahmud, John Young gravürü, 1815 · Commons, kamu malı",
+    "lisans": "PD"
+   }
+  },
+  {
+   "say": "hazineye zarar veriyordu. Fesin ise bir yıl belki daha fazla dayanacağı yazılıydı.",
+   "caption": "hazineye zarar veriyordu. Fesin ise bir yıl belki daha fazla dayanacağı yazılıydı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kırmızı fes",
+   "bolumler": [
+    {
+     "start": 28.84,
+     "end": 30.74,
+     "n": 3
+    },
+    {
+     "start": 30.74,
+     "end": 32.5,
+     "n": 5
+    },
+    {
+     "start": 32.5,
+     "end": 34.86,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/170_fes_obje.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.3,
+     0.25,
+     0.62,
+     0.8
+    ],
+    "baslik": "Fes, müze nesnesi (günümüz fotoğrafı) · Commons, CC BY-SA 3.0 (Édouard Hue)",
+    "kaynak": "Fes, müze nesnesi (günümüz fotoğrafı) · Commons, CC BY-SA 3.0 (Édouard Hue)",
+    "lisans": "CC BY-SA 3.0",
+    "onay": {
+     "renkli": "TEK1 15.12.2026 00:0x 'Renkli kalsın' (tablo/gravür/obje)"
+    }
+   }
+  },
+  {
+   "say": "Kararı görüşmek için şeyhülislamın dairesinde bir meclis toplandı. Bazı üyeler",
+   "caption": "Kararı görüşmek için şeyhülislamın dairesinde bir meclis toplandı. Bazı üyeler",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Sarıklı şeyhülislam",
+   "bolumler": [
+    {
+     "start": 34.86,
+     "end": 37.48,
+     "n": 5
+    },
+    {
+     "start": 37.48,
+     "end": 39.1,
+     "n": 3
+    },
+    {
+     "start": 39.1,
+     "end": 40.0,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/170_seyhulislam.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Şeyhülislam, çizim · Commons, kamu malı",
+    "kaynak": "Şeyhülislam, çizim · Commons, kamu malı",
+    "lisans": "PD"
+   }
+  },
+  {
+   "say": "halk arasında dedikodu çıkmasından çekiniyordu. Diğerleri ise Mısırda ve Mağribde",
+   "caption": "halk arasında dedikodu çıkmasından çekiniyordu. Diğerleri ise Mısır'da ve Mağrib'de",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Sarıklı ulema",
+   "bolumler": [
+    {
+     "start": 40.0,
+     "end": 43.22,
+     "n": 5
+    },
+    {
+     "start": 43.22,
+     "end": 45.7,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/170_ulema1878.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Osmanlı ulemâsı, gravür, 1878 · Commons, kamu malı",
+    "kaynak": "Osmanlı ulemâsı, gravür, 1878 · Commons, kamu malı",
+    "lisans": "PD"
+   }
+  },
+  {
+   "say": "yani Kuzey Afrikada askerlerin zaten fes giydiğini hatırlattı. Ama fesin de",
+   "caption": "yani Kuzey Afrika'da askerlerin zaten fes giydiğini hatırlattı. Ama fesin de",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Fesli Mehmed Ali Paşa",
+   "bolumler": [
+    {
+     "start": 45.7,
+     "end": 48.48,
+     "n": 5
+    },
+    {
+     "start": 48.48,
+     "end": 49.86,
+     "n": 3
+    },
+    {
+     "start": 49.86,
+     "end": 51.18,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/170_mehmetali.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Mısır valisi Mehmed Ali Paşa fesli, David Wilkie tablosu, 1841 · Commons, kamu malı",
+    "kaynak": "Mısır valisi Mehmed Ali Paşa fesli, David Wilkie tablosu, 1841 · Commons, kamu malı",
+    "lisans": "PD",
+    "onay": {
+     "renkli": "TEK1 15.12.2026 00:0x 'Renkli kalsın' (tablo/gravür/obje)"
+    }
+   }
+  },
+  {
+   "say": "beğenilmeyen bir tarafı vardı. Püskülü. Fazla uzun ve çirkin bulunmuştu.",
+   "caption": "beğenilmeyen bir tarafı vardı. Püskülü. Fazla uzun ve çirkin bulunmuştu.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Mavi püsküllü fes",
+   "bolumler": [
+    {
+     "start": 51.18,
+     "end": 53.2,
+     "n": 4
+    },
+    {
+     "start": 53.2,
+     "end": 56.58,
+     "n": 6
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/170_fes_am1.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Püsküllü fes, müze nesnesi · Commons, CC BY 4.0",
+    "kaynak": "Püsküllü fes, müze nesnesi · Commons, CC BY 4.0",
+    "lisans": "CC BY 4.0",
+    "onay": {
+     "renkli": "TEK1 15.12.2026 00:0x 'Renkli kalsın' (tablo/gravür/obje)"
+    }
+   }
+  },
+  {
+   "say": "Hatta şeyhülislam, mecliste püskülü bizzat yarım parmak kesti. Fakat",
+   "caption": "Hatta şeyhülislam, mecliste püskülü bizzat yarım parmak kesti. Fakat",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Püskülü kısa fes",
+   "bolumler": [
+    {
+     "start": 56.58,
+     "end": 58.02,
+     "n": 2
+    },
+    {
+     "start": 58.02,
+     "end": 60.12,
+     "n": 5
+    },
+    {
+     "start": 60.12,
+     "end": 61.4,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/170_fes_am4.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Fes, müze nesnesi · Commons, CC BY 4.0",
+    "kaynak": "Fes, müze nesnesi · Commons, CC BY 4.0",
+    "lisans": "CC BY 4.0",
+    "onay": {
+     "renkli": "TEK1 15.12.2026 00:0x 'Renkli kalsın' (tablo/gravür/obje)"
+    }
+   }
+  },
+  {
+   "say": "asıl dikkat çekici karar bundan sonra geldi. Padişah İkinci Mahmudun emrine göre",
+   "caption": "asıl dikkat çekici karar bundan sonra geldi. Padişah II. Mahmud'un emrine göre",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Fesli II. Mahmud",
+   "bolumler": [
+    {
+     "start": 61.4,
+     "end": 63.46,
+     "n": 5
+    },
+    {
+     "start": 63.46,
+     "end": 64.6,
+     "n": 2
+    },
+    {
+     "start": 64.6,
+     "end": 65.66,
+     "n": 2
+    },
+    {
+     "start": 65.66,
+     "end": 66.96,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/170_f03_karantzoulas.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "II. Mahmud fesli, Athanasios Karantzoulas tablosu · Commons, kamu malı",
+    "kaynak": "II. Mahmud fesli, Athanasios Karantzoulas tablosu · Commons, kamu malı",
+    "lisans": "PD",
+    "onay": {
+     "renkli": "TEK1 15.12.2026 00:0x 'Renkli kalsın' (tablo/gravür/obje)"
+    }
+   }
+  },
+  {
+   "say": "fese karşı konuşan büyük küçük herkes hemen cezalandırılacaktı.",
+   "caption": "fese karşı konuşan büyük küçük herkes hemen cezalandırılacaktı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Atlı II. Mahmud",
+   "bolumler": [
+    {
+     "start": 66.96,
+     "end": 69.04,
+     "n": 5
+    },
+    {
+     "start": 69.04,
+     "end": 72.82,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/170_f07_atli.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "II. Mahmud fesli, at üstünde, Schlesinger tablosu · Commons, kamu malı",
+    "kaynak": "II. Mahmud fesli, at üstünde, Schlesinger tablosu · Commons, kamu malı",
+    "lisans": "PD",
+    "onay": {
+     "renkli": "TEK1 15.12.2026 00:0x 'Renkli kalsın' (tablo/gravür/obje)"
+    }
+   }
+  },
+  {
+   "say": "1829da memurlara da fes giyme şartı getirildi. Yıllar geçti.",
+   "caption": "1829'da memurlara da fes giyme şartı getirildi. Yıllar geçti.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Fesli ve setreli devlet adamı",
+   "bolumler": [
+    {
+     "start": 72.82,
+     "end": 74.96,
+     "n": 5
+    },
+    {
+     "start": 74.96,
+     "end": 76.4,
+     "n": 2
+    },
+    {
+     "start": 76.4,
+     "end": 77.56,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/170_muhtar.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Fesli devlet adamı Ahmed Muhtar Bey, taşbaskı, 1844 · Commons, kamu malı",
+    "kaynak": "Fesli devlet adamı Ahmed Muhtar Bey, taşbaskı, 1844 · Commons, kamu malı",
+    "lisans": "PD",
+    "onay": {
+     "renkli": "TEK1 15.12.2026 00:0x 'Renkli kalsın' (tablo/gravür/obje)"
+    }
+   }
+  },
+  {
+   "say": "Bu kez fes bambaşka bir tartışmanın konusu oldu. 1908de",
+   "caption": "Bu kez fes bambaşka bir tartışmanın konusu oldu. 1908'de",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Fesli paşa",
+   "bolumler": [
+    {
+     "start": 77.56,
+     "end": 79.6,
+     "n": 5
+    },
+    {
+     "start": 79.6,
+     "end": 82.74,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/170_edhem.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Fesli İbrahim Edhem Paşa, Abdullah Frères fotoğrafı, 19. yy · Commons, kamu malı",
+    "kaynak": "Fesli İbrahim Edhem Paşa, Abdullah Frères fotoğrafı, 19. yy · Commons, kamu malı",
+    "lisans": "PD"
+   }
+  },
+  {
+   "say": "Avusturya mallarına boykot başladı. İstanbulda ve İzmirde Avusturya malı",
+   "caption": "Avusturya mallarına boykot başladı. İstanbul'da ve İzmir'de Avusturya malı",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Boykot karikatürü",
+   "bolumler": [
+    {
+     "start": 82.74,
+     "end": 85.4,
+     "n": 4
+    },
+    {
+     "start": 85.4,
+     "end": 87.74,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/170_karagoz1908.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "1908 boykotu karikatürü, Karagöz, Mehmed Baha · Commons, kamu malı",
+    "kaynak": "1908 boykotu karikatürü, Karagöz, Mehmed Baha · Commons, kamu malı",
+    "lisans": "PD"
+   }
+  },
+  {
+   "say": "fesler başlardan çıkarıldı ve parçalandı. Sizce fes Osmanlının",
+   "caption": "fesler başlardan çıkarıldı ve parçalandı. Sizce fes Osmanlı'nın",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Fesli süvari alayı köprüde",
+   "bolumler": [
+    {
+     "start": 87.74,
+     "end": 91.16,
+     "n": 5
+    },
+    {
+     "start": 91.16,
+     "end": 92.94,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/170_ertugrul.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Ertuğrul Süvari Alayı Galata Köprüsü'nde, Fausto Zonaro tablosu · Commons, kamu malı",
+    "kaynak": "Ertuğrul Süvari Alayı Galata Köprüsü'nde, Fausto Zonaro tablosu · Commons, kamu malı",
+    "lisans": "PD",
+    "onay": {
+     "renkli": "TEK1 15.12.2026 00:0x 'Renkli kalsın' (tablo/gravür/obje)"
+    }
+   }
+  },
+  {
+   "say": "kendi ihtiyaçlarından doğan bir yenilik miydi yoksa Batıyı taklit etme çabası mıydı?",
+   "caption": "kendi ihtiyaçlarından doğan bir yenilik miydi yoksa Batı'yı taklit etme çabası mıydı?",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kavuklu II. Mahmud",
+   "bolumler": [
+    {
+     "start": 92.94,
+     "end": 95.12,
+     "n": 5
+    },
+    {
+     "start": 95.12,
+     "end": 97.6,
+     "n": 5
+    },
+    {
+     "start": 97.6,
+     "end": 98.92,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/170_k10_bust.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "II. Mahmud kavuklu, Josef Kriehuber taşbaskısı · Commons, kamu malı",
+    "kaynak": "II. Mahmud kavuklu, Josef Kriehuber taşbaskısı · Commons, kamu malı",
+    "lisans": "PD"
+   }
+  },
+  {
+   "say": "Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "caption": "Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Feshane binası",
+   "bolumler": [
+    {
+     "start": 98.92,
+     "end": 101.28,
+     "n": 3
+    },
+    {
+     "start": 101.28,
+     "end": 103.62,
+     "n": 3
+    },
+    {
+     "start": 103.62,
+     "end": 106.53,
+     "n": 6
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/170_feshane19.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Feshane, İstanbul, 19. yüzyıl sonu fotoğrafı · Commons, kamu malı",
+    "kaynak": "Feshane, İstanbul, 19. yüzyıl sonu fotoğrafı · Commons, kamu malı",
+    "lisans": "PD"
+   }
+  }
+ ]
+}

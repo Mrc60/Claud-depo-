@@ -910,3 +910,4 @@ TEK1: "hemen senle video yapmayacağım, eksiksiz kaydet". Video YAPILMADI; plan
 - 170 senaryo v3: TEK1'in (GPT) metni düzeltildi: etiket, ara soru, kesme, sabit kapanış, açılış ima. TESLİM-170-OK-70c538, 194 kelime ~114 sn. Hesap: 3
 - 170 senaryo v4 (son): TEK1 metni + düzeltmeler (TEK1 onaylı), açılış belgeye uygun, eski sabit kapanış. Hesap: 3
 - ONAY 170 ses + transkript + görsel indirme + sahne panosu + video: TEK1 03:0x "Evet, hepsini başlat" (seçenekli soru). Ses 106,5 sn, dokunulmadı. Hesap: 3
+- 170 bölüm JSON (19 sahne, kontrol.py bolum 0 hata) + video üretimi başlatıldı. Hesap: 3
