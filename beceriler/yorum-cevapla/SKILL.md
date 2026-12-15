@@ -64,3 +64,4 @@ Yorum türüne göre:
 
 ## 7. Rapor
 Ne gönderildi, ne atlandı, ne kontrol edilemedi (ör. önbellek), onay gereken bir şey var mı. Kısa, Türkçe.
+- 15.12.2026 (Hesap 2, ZERN_O_2 bağlayıcısı, profil 6ade308173841bbead21be98): TikTok 6ade311b2981fad19e1d90f3, YouTube 6b04063d2c9a0e122073aab4, Facebook 6b218ed8417ba6109d57a272 (SiradanDegil), Instagram 6b218ef5587b8a02ad6ff5f3 (@siradandegill). Eski IG/FB numaraları geçersiz.

@@ -365,6 +365,7 @@ Cevabını bana kopyalanabilir formatta ver.
 - Kare kontrolü: kareleri tek tek değil, tek bir pano görselinde toplu kontrol et.
 - Video bitince kareleri çıkarıp kontrol et (ffmpeg), sonra gönder.
 - Zernio (yorum cevabı):
+  - 15.12.2026 (Hesap 2, ZERN_O_2 bağlayıcısı, profil 6ade308173841bbead21be98): TikTok 6ade311b2981fad19e1d90f3, YouTube 6b04063d2c9a0e122073aab4, Facebook 6b218ed8417ba6109d57a272 (SiradanDegil), Instagram 6b218ef5587b8a02ad6ff5f3 (@siradandegill). Eski IG/FB numaraları geçersiz.
   - 17.11.2026 yeni bağlantı (Hesap 2, ZERN_O_2 bağlayıcısı, ikisi de sağlıklı): Instagram 6ae7e1428d01bfa137edca93 (@siradandegill, token 16.01.2027'de doluyor), Facebook 6ae7ca62c2a9484aee7a62b3 (Sıradan Değil sayfası). TikTok bu bağlantıda yok.
   - Eski numaralar: Instagram 6af726139e9ae65dc6987f92 (14.11.2026), 6ade30e2924b817a8f5f9a8a (boş liste); TikTok 6ade311b2981fad19e1d90f3 (14.11'de doğrulanmadı). Hangi bağlayıcıdaysan accounts_list ile kontrol et.
   - 23.11.2026: YouTube bağlandı (sohbet oturumu bağlantısı): 6b04063d2c9a0e122073aab4 (siradan.degil). Aynı bağlantıda TikTok 6ade311b2981fad19e1d90f3.
