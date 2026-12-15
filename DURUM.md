@@ -956,3 +956,4 @@ ONAY 171 görsel tarama: TEK1 23:40 "Taramayı başlat" Hesap: 3
 - 172 görsel indirme (tur 4, video için): tur 1 dönem görselleri + mezar + Galata hamal; #171 dosyaları korunuyor. Hesap: 3
 - ONAY 172 Atatürk görseli: TEK1 00:35 "İstersen atatürk geçen yerde de atatürkü koy 5 sn ye zaman kazanırız" (maaş cümlesi, ~5 sn; Seyit ile birlikte görüşme fotoğrafı değil, tek portre). Hesap: 3
 - 172 görseller indi (assets/belgeler/172_*), kontrol.py gorsel: eski bölümlerle tekrar yok; 1 HATA: Harp Mecmuası kapağı = Seyit fotoğrafı (aynı foto). Sahne panosu TEK1e (15 numara, 13-15 depodaki kullanılmamış Atatürk portreleri). Sahne onayı bekleniyor. Hesap: 3
+- ONAY 172 Atatürk görseli: TEK1 00:46 "Atatürkün sadece 14 teki görselini kullan" (108_mk_portre → 172_mustafa_kemal_portre.jpg; 12 davet görseli çıkarıldı). Boşluk planı onayı bekleniyor. Hesap: 3
