@@ -63,3 +63,13 @@ BULUNAMAYAN (yukarıdaki tüm kaynaklar tarandı):
 - 1930'lar Havran/Edremit şehir görünümü (Commons'ta yok; Koç Üniv. Edremit 1932 NC-ND)
 - Seyit Onbaşı'nın mezarı (Commons'ta dosya yok)
 Öneri seçenekleri (TEK1 kararı): (a) bu sahnelerde 1. turun dönem görselleri ve Seyit'in iki fotoğrafı daha uzun/yinelenmeden dağıtılır; (b) günümüz renkli temsili görseller "(günümüz)" ile; (c) senaryo görsel olan konulara göre kısaltılır. Hesap: 3
+
+TUR 2 DÜZELTME + RENKLİ ADAYLAR (15.12.2026 21:1x, Hesap 3; TEK1 20:59 "2. Bana göster o renkli görselleri", 21:00 "depoyada bak yedekler varmı")
+HATA DÜZELTME: "Mezar: Commons'ta dosya yok" YANLIŞ. 2c#33 (= tur1 #86) "10560 Kocaseyit-Havran-Balıkesir, Turkey - panoramio.jpg" köy manzarası DEĞİL, Seyit'in MEZAR TAŞI: "Çanakkale Kahramanı Koca Seyit Çabuk 1889-1939 Ruhuna Fatiha" (büyük boy açılıp okundu). hakan kozan, CC BY 3.0, renkli, günümüz, dikey 1124x2712. Tekrar yok (episodes/DIZIN grep boş). Taştaki 1939 araştırma notuyla (1 Aralık 1939, 50 yaş) uyumlu.
+İndirilenler (proje klasörü 172_gorsel/tur2_renkli/, künyeler.txt içinde):
+r1-r3 172_r1/r2/r3_gomec_zeytinlik.jpg | Olive groves in Gömeç (+ District, + Balıkesir Province) | Maurice Flesier | CC BY-SA 4.0 | renkli günümüz, insan yok
+r4 172_r4_ayvalik_fabrika_bacalari.jpg | Zamansız yapılar.jpg | Özge Şendil | CC BY-SA 4.0 | Ayvalık eski fabrika bacaları, renkli günümüz
+r5 172_r5_ayvalik_fabrika_gunbatimi.jpg | Gün batımı ve tarihi zeytinyagi fabrikası.jpg | Özge Şendil | CC BY-SA 4.0 | 1080x720 küçük, siluet
+r6-r7 172_r6/r7_adana_komurcu.jpg | Charcoal maker, Karataş - Adana 01/02 | Zeynel Cebeci | CC BY-SA 4.0 | r6'da yakın yüz (özel kişi) önerilmez; r7 odun yığını, kişi uzakta
+r8 172_r8_kocaseyit_koy.jpg | yukarıdaki mezar taşı
+YEDEK.md + assets/yedek (89 dosya) tam tarandı: köy, kömür, zeytinyağı, hamal, Havran/Edremit, mezar için uygun dosya YOK. Askerî döneme yakın 2 kullanılmamış dosya (Seyit'in eksik sahnesi değil, cephe/asker sahnesine): osmanli_asker_silahli_bain.jpg (Turkish soldiers, with their guns LCCN2014683921, Bain, PD, tarihsiz) ve osmanli_geri_hizmet_1917.jpg (PD, 700x490 küçük); tekrar grep boş. lorck_1576_koylu 16. yy gravür, uygun değil. Hesap: 3
