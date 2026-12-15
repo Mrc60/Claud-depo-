@@ -949,3 +949,4 @@ ONAY 171 görsel tarama: TEK1 23:40 "Taramayı başlat" Hesap: 3
 - ONAY 172 18 Mart cümlesi doğrulama: TEK1 00:02 "Doğrula belki karşına başka bilgiler de çıkar". Hesap: 3
 - 172 senaryo v4 (Hesap 3, 16.12 00:1x): 18 Mart sonucu eklendi (TAŞ + Alan Başkanlığı, + De Robeck raporu); Ocean isabeti hâlâ çelişkili, girmedi. TESLİM-172-OK-88ce06, ~116 sn. TEK1 onayı bekliyor. Hesap: 3
 - ONAY 172 ses + transkript + video hazırlığı: TEK1 00:16 sesi gönderdi (kural #152: ses gelince videoya geçilir). Sese dokunulmaz. Hesap: 3
+- 172 eksik sahne görsel adayları yeniden indiriliyor (TEK1 00:18 "O görselleri bana ver ben seçerim"): Gömeç zeytinlik, Ayvalık bacaları, Adana kömür, Galata hamal 1923 (sorgu), Kaz Dağı orman (sorgu), mezar taşı. adaylar dalındaki #171 dosyaları da listeye eklendi (silinmesin). Hesap: 3
