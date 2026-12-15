@@ -1,39 +1,39 @@
 {
  "bolum": "172",
- "min_w": 300,
+ "tur": 2,
+ "min_w": 500,
  "tekrar": 3,
  "sorgular": [
-  "Seyit Onbaşı",
-  "Seyit Çabuk",
-  "Koca Seyit",
-  "Harp Mecmuası 1915",
-  "Harb Mecmuası",
-  "Rumeli Mecidiye",
-  "Mecidiye tabyası",
-  "Kilitbahir 1915",
-  "HMS Ocean 1915",
-  "Dardanelles 18 March 1915 battleship",
-  "Ottoman artillery Dardanelles 1915",
-  "Ottoman coastal battery Gallipoli",
-  "Havran Balıkesir",
-  "Edremit eski",
-  "charcoal burner Anatolia",
-  "olive oil factory Ayvalık",
-  "Turkish village 1930s",
-  "Anatolian peasants 1930s"
- ],
- "incele": [
-  "File:Seyit Onbaşı (Harp Mecmuası).jpg",
-  "File:Seyid Onbashi.jpg"
- ],
- "indir": [
-  {
-   "file": "File:Seyit Onbaşı (Harp Mecmuası).jpg",
-   "ad": "172_harp_mecmuasi_kapak.jpg"
-  },
-  {
-   "file": "File:Seyid Onbashi.jpg",
-   "ad": "172_seyid_onbashi.jpg"
-  }
+  "charcoal burner Turkey",
+  "charcoal kiln Anatolia",
+  "kömür ocağı",
+  "odun kömürü",
+  "kömürcü",
+  "charcoal seller Constantinople",
+  "charcoal Ottoman",
+  "hamal İstanbul",
+  "Turkish porter Constantinople",
+  "hammal porter Ottoman",
+  "porter carrying load Istanbul",
+  "olive oil factory",
+  "zeytinyağı fabrikası",
+  "olive press Turkey",
+  "Edremit zeytin",
+  "Ayvalık zeytinyağı",
+  "Edremit 1930",
+  "Havran",
+  "Edremit Körfezi eski",
+  "Balıkesir 1930",
+  "Turkey in Photographs village",
+  "Turkey in Photographs peasant",
+  "Turkey in Photographs olive",
+  "Turkish peasant 1920s",
+  "Anatolian village 1920s",
+  "Turkish villager ox cart",
+  "Ottoman soldiers 1918 return",
+  "Turkish veterans Gallipoli",
+  "Turkish cemetery old",
+  "Seyit Onbaşı mezarı",
+  "Ottoman shell 1915 Dardanelles fort"
  ]
 }
