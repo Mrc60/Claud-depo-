@@ -966,3 +966,4 @@ ONAY 171 görsel tarama: TEK1 23:40 "Taramayı başlat" Hesap: 3
 - ONAY 172 sahne süresi: TEK1 00:48 "Uzun kalmasına gerek yok hepsini eşit yapsan bile olur 5 sn is hepsini 6 sn çıkar gibi" (sahneler ~5-6 sn eşit; görseller farklı kırpımla tekrar kullanılabilir, image.onay.tekrar bu sözle). Hesap: 3
 - 172 bölüm JSON (19 sahne, ~5-6 sn; kontrol.py bolum 0 hata, 22 uyarı: TEK1 onaylı tekrarlar, küçük görsel) + video üretimi başlatıldı. Atatürk 108_mk_portre (ilk kullanım). Hesap: 3
 - 172 video r265 kontrol: hamal sahneleri (47-52, 69-76 sn) kadrajın çoğu boş gökyüzü, hamal küçük → kırpım hamala yakınlaştırıldı, video yeniden üretiliyor (surum 2). Hesap: 3
+- DEVİR (Duet → Hesap 3) okundu 16.12 01:2x: #174 dosyaları ls ile var (prompt, 4 rapor, not, tekrar panosu). Görsel taraması (ONAY TEK1 16.12 01:11 "Başlat") tur 1 başlatıldı: 22 Commons sorgusu + Kıbrıslı Türk ailesi indirme. Hesap: 3
