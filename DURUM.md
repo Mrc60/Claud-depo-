@@ -913,3 +913,5 @@ TEK1: "hemen senle video yapmayacağım, eksiksiz kaydet". Video YAPILMADI; plan
 - 170 bölüm JSON (19 sahne, kontrol.py bolum 0 hata) + video üretimi başlatıldı. Hesap: 3
 - ONAY 171 konu + araştırma promptu (emekli parası bakanı: Sosyal Güvenlik Bakanı Hilmi İşgüzar, Yüce Divan 1982, 9 yıl 8 ay): TEK1 03:37 "Bunu içerik yapalım" + 03:38 "Araştır işte". Hesap: 3
 - 15.12.2026 03:5x (Hesap 3) #171 haber bulundu: Hilmi İşgüzar (Sosyal Güvenlik Bakanı 1978-79), SSK ve Bağ-Kur'u zarara uğratma iddiası, Yüce Divan E.1981/1 K.1982/2, 9 yıl 8 ay ağır hapis (Hürriyet 2004 + NTV 2019 + AYM Yüce Divan listesi: "5 yıl ağır hapis, 4 yıl 8 ay hapis"). Çelişki: karar 12/13 Nisan 1982; sanık 16 (NTV) / 54 (AYM). 2019'da hayatını kaybetti. Tekrar: DIZIN + episodes grep yok; kontrol.py fikir 0 hata 1 uyarı (#056 başlık parası, sahte benzerlik). arastirma/171_prompt.txt yazıldı. Senaryo TEK1 onayına bağlı. Hesap: 3
+- ONAY 170 sahne 10 süre 10,2 sn: TEK1 03:5x "10 sn kalsın, onaylıyorum" (seçenekli soru). Hesap: 3
+- 170 video r264 teslim: TESLİM-170-OK-4f2c5d. Hesap: 3
