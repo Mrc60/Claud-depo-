@@ -1,49 +1,30 @@
 {
- "bolum": "172",
- "min_w": 800,
- "sorgular": [],
- "incele": [
-  "File:Olive groves in Gömeç.jpg",
-  "File:Olive groves in Gömeç District.jpg",
-  "File:Olive groves in Gömeç, Balıkesir Province.jpg",
-  "File:Zamansız yapılar.jpg",
-  "File:Gün batımı ve tarihi zeytinyagi fabrikası.jpg",
-  "File:Charcoal maker, Karataş - Adana 01.jpg",
-  "File:Charcoal maker, Karataş - Adana 02.jpg",
-  "File:10560 Kocaseyit-Havran-Balıkesir, Turkey - panoramio.jpg"
+ "bolum": "171",
+ "tur": "1",
+ "min_w": 500,
+ "tekrar": 3,
+ "sorgular": [
+  "incategory:\"Bülent Ecevit\"",
+  "Bülent Ecevit 1978",
+  "Ecevit 1979 Ankara",
+  "incategory:\"Sosyal Sigortalar Kurumu\"",
+  "Sosyal Sigortalar Kurumu",
+  "SSK hastanesi",
+  "incategory:\"Social Security Institution (Turkey)\"",
+  "Zeyrek SGK building",
+  "incategory:\"Constitutional Court of Turkey\"",
+  "Anayasa Mahkemesi Ankara",
+  "incategory:\"1980 Turkish coup d'état\"",
+  "Milli Güvenlik Konseyi 1980",
+  "Kenan Evren 1980",
+  "incategory:\"Grand National Assembly of Turkey\" 1970s",
+  "Türkiye Büyük Millet Meclisi 1979",
+  "incategory:\"Ankara in the 1970s\"",
+  "incategory:\"Sinop\" old",
+  "Bomonti bira fabrikası",
+  "Turkey in Photographs pensioners",
+  "Bağ-Kur"
  ],
- "indir": [
-  {
-   "file": "File:Olive groves in Gömeç.jpg",
-   "ad": "172_r1_gomec_zeytinlik.jpg"
-  },
-  {
-   "file": "File:Olive groves in Gömeç District.jpg",
-   "ad": "172_r2_gomec_zeytinlik.jpg"
-  },
-  {
-   "file": "File:Olive groves in Gömeç, Balıkesir Province.jpg",
-   "ad": "172_r3_gomec_zeytinlik.jpg"
-  },
-  {
-   "file": "File:Zamansız yapılar.jpg",
-   "ad": "172_r4_ayvalik_fabrika_bacalari.jpg"
-  },
-  {
-   "file": "File:Gün batımı ve tarihi zeytinyagi fabrikası.jpg",
-   "ad": "172_r5_ayvalik_fabrika_gunbatimi.jpg"
-  },
-  {
-   "file": "File:Charcoal maker, Karataş - Adana 01.jpg",
-   "ad": "172_r6_adana_komurcu.jpg"
-  },
-  {
-   "file": "File:Charcoal maker, Karataş - Adana 02.jpg",
-   "ad": "172_r7_adana_komurcu.jpg"
-  },
-  {
-   "file": "File:10560 Kocaseyit-Havran-Balıkesir, Turkey - panoramio.jpg",
-   "ad": "172_r8_kocaseyit_koy.jpg"
-  }
- ]
+ "incele": [],
+ "indir": []
 }
