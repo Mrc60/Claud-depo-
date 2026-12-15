@@ -980,3 +980,4 @@ ONAY 171 görsel tarama: TEK1 23:40 "Taramayı başlat" Hesap: 3
 - ONAY 174 görsel tarama 2. tur: TEK1 02:11 "Yap" (soru: "#174 için 2. tur görsel taraması yapayım mı?"). Hesap: 3
 - 174 görsel tur 2 bitti (Hesap 3): iki turda 54 aday; kullanılabilir 2 zayıf aile fotoğrafı (Mübadil Gencer 1923, Okan ailesi); ebe/doğumevi, anne-bebek, 1965/1983 için aday yok; RG 1489 indirilemedi. Not özeti güncellendi; kontrol.py arastirma 174 sonucu yukarıda. Karar TEK1in. Hesap: 3
 - ONAY 174 belge indirme: TEK1 02:36 "2" (Resmî Gazete 1489 + kanun sayfaları belge-indir ile). Hesap: 3
+- 174 RG belgeleri indi (1930/1965/1983), 5 sayfa assets/belgeler/174_rg*; pano TEK1e. Senaryo onayı bekleniyor. Hesap: 3
