@@ -228,3 +228,4 @@
 - [14.12.2026 Hesap 3] HATA #170: "Sıradaki içerik" sözüyle konu seçip prompt yazdım; önce konu adayları sunulup sorulur.
 - [14.12.2026 22:3x Hesap 3] kontrol.py denetim'e ONAY ŞÜPHELİ uyarısı eklendi (TEK1 22:23 "Ekle"): ONAY satırındaki söz işi adlandırmıyorsa / başka işi adlandırıyorsa / "sıradaki içerik" ise uyarı.
 - [15.12.2026 Duet] HATA #172: "Fes bitti mi" diye TEK1'e iki kez sordum; #170 video 04:07'de teslim edilmişti (DURUM.md). Önlem: başka bölümün durumunu sormadan önce DURUM.md + git log oku; depodan öğrenilebilecek şey TEK1'e sorulmaz.
+- (15.12.2026, Hesap 3) Yapay zekâ aracı/ürün bilgisi (var mı, fiyat, ne yapar) hafızadan verilmez, önce güncel kaynakla doğrulanır. Hata: Sora'yı kapatıldığı hâlde öneri diye yazdım.
