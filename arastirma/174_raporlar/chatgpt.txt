@@ -1,0 +1,909 @@
+1m 22s düşündü
+
+### ChatGPT Derin Araştırma Raporu
+
+16 Aralık 2026 · 00.06 · Konu: 1920–1983 Türkiye'de nüfus politikası
+
+Araştırmanın temel sorusu şu: Cumhuriyet'in ilk döneminde devlet neden çok çocuk sahibi olmayı teşvik etti, doğum kontrolünü ve kürtajı neden suç saydı ve yaklaşık kırk yıl sonra neden nüfus planlamasına geçti?
+
+Önemli yöntem notu: Kanun metinleri, uygulama kayıtları ve akademik yorumları birbirinden ayırıyorum. Bir kanunun yasak koyması, bu yasağın her yerde aynı biçimde uygulandığını veya ödül sisteminin geniş çapta işletildiğini tek başına kanıtlamaz. Özellikle kadın ölümleri, gizli düşükler ve madalya dağıtım sayıları konusunda belge olmadan kesin hüküm vermeyeceğim.
+
+### 1) Kısa özet
+
+Birincil mevzuatla doğrulandı
+
+Erken Cumhuriyet döneminde nüfus artırma politikası yalnızca söylemden ibaret değildi. Ceza hukuku, sağlık mevzuatı, doğum hizmetleri ve maddi teşvikler birlikte kullanıldı.
+
+Dönemin üç önemli düzenlemesi:
+
+* 1 Mart 1926 – 765 sayılı Türk Ceza Kanunu: Kadının kendi isteğiyle çocuk düşürmesini ve başkasının çocuk düşürtmesini cezalandırdı.
+
+* 24 Nisan 1930 – 1593 sayılı Umumi Hıfzıssıhha Kanunu: Çocuk düşürmeye yarayan belirli araç ve gereçlerin ithalini ve satışını yasakladı. Altı veya daha fazla yaşayan çocuğu olan kadınlara para ödülü veya madalya verilmesini öngördü.
+
+* 1 Nisan 1965 – 557 sayılı Nüfus Planlaması Hakkında Kanun: Devletin politikasını nüfusu artırmaktan, kişilerin istedikleri sayıda ve istedikleri zamanda çocuk sahibi olabilmesini desteklemeye çevirdi.
+
+Burada önemli bir ayrıntı var: 1965'te gebeliği önleyici yöntemlerin önündeki genel yasak anlayışı değişti; ancak isteğe bağlı kürtaj serbest bırakılmadı. Bu değişiklik 1983'te geldi.
+
+### 2) Yasaklar: Kanun ve madde
+
+### A. 765 sayılı Türk Ceza Kanunu
+
+Birincil kaynak: Adalet Bakanlığı, 765 sayılı Kanunun yürürlükten kaldırılmış hükümlerini içeren resmî mevzuat PDF'si. İlgili sayfa: 40. Okudum.
+
+* Kabul tarihi: 1 Mart 1926
+
+* Resmî Gazete: 13 Mart 1926, Sayı 320
+
+* Yürürlük: Kanunun 1 Mart'ta kabul edilmesi ile yürürlüğe girmesi aynı şey değildir. Yürürlük maddesindeki tarih ayrıca esas alınmalıdır.
+
+Madde 468 – Kadının kendi isteğiyle çocuk düşürmesi
+
+Kadın, alet veya ilaç kullanarak ya da başkasının bunları kullanmasına razı olarak çocuk düşürürse:
+
+\- 6 aydan 3 yıla kadar hapis cezası öngörülüyordu.
+
+Madde 469 – Kadına çocuk düşürten kişi
+
+Kadının rızasıyla çocuk düşürülmesini sağlayan kişiye:
+
+* 1 yıldan 3 yıla kadar hapis cezası veriliyordu.
+
+* İşlem veya kullanılan araç nedeniyle kadın ölürse ceza ağırlaşıyordu.
+
+Madde 470 – Kadının rızası olmadan çocuk düşürtme
+
+Kadının rızası dışında yapılan müdahaleler için daha ağır cezalar vardı. Ancak bu maddenin ilk metni ile 1933 değişikliğinden sonraki metnini birbirine karıştırmamak gerekiyor.
+
+Madde 471 – Sağlık mesleği mensupları
+
+Sağlık alanında düzenlemeye tabi bir meslek sahibi kişinin çocuk düşürme yöntemini öğretmesi veya uygulaması ve bunun kadının ölümüyle sonuçlanması hâlinde ceza artırılıyordu.
+
+Kaynak: [Adalet Bakanlığı – 765 sayılı Türk Ceza Kanunu, ilgili tarihî hükümler](https://adlisicil.adalet.gov.tr/Resimler/SayfaDokuman/1982019151032765%20Say%C4%B1l%C4%B1%20T%C3%BCrk%20Ceza%20Kanunu.pdf?utm_source=chatgpt.com). (1/3/1926 tarih ve 765 sayılı Ka +1
+
+Önemli düzeltme: 1926 tarihli metni anlatırken 1936 ve 1953 değişiklikleriyle ağırlaştırılmış cezaları 1926'ya aitmiş gibi aktarmamak gerekiyor. 1936'da 468. madde değiştirildi; 1953'te de yeni düzenleme yapıldı.
+
+### B. 1593 sayılı Umumi Hıfzıssıhha Kanunu
+
+* Kabul tarihi: 24 Nisan 1930
+
+* Resmî Gazete: 6 Mayıs 1930, Sayı 1489
+
+* Düstur: Tertip 3, Cilt 11, Sayfa 143.
+
+Madde 152
+
+Çocuk düşürmeye yarayan ve Sağlık Bakanlığınca belirlenecek araç ve gereçlerin ithalatı ve satışı yasaklandı.
+
+Ancak önemli bir istisna bulunuyordu: Tıpta kullanılan türler, Bakanlığın belirlediği şartlarla ithal edilebiliyor ve eczanelerde reçeteyle satılabiliyordu.
+
+Bu nedenle maddeyi, bütün tıbbi araçların istisnasız yasaklanması şeklinde anlatmak yanlış olur.
+
+Madde 152'nin kapsamı: Çocuk düşürmeye yarayan araç ve gereçlerdir. Gebeliği önleyici bütün ilaç ve araçların reklamını yasaklayan bir hüküm olarak gösterilemez. Reklam yasağı iddiasını bu maddeye dayanarak doğrulayamıyorum.
+
+Madde 153–155: Ücretsiz doğum yardımı, fakir kadınlara ücretsiz hekim ve ebe desteği, doğum öncesi ve sonrası çalışma koruması gibi düzenlemeler de içeriyordu.
+
+Kaynaklar:
+
+* [Sağlık Bakanlığı – 1593 sayılı Kanun](https://www.saglik.gov.tr/TR-10384/tarihi24041930--sayisi1593--rg-tarihi06051930--rg-sayisi1489--umumi-hifzissihha-kanunu.html?utm_source=chatgpt.com) – Metin arama sonucunda okundu; sayfanın doğrudan açılması başarısız oldu.
+
+* [Adalet Bakanlığı – 1593 sayılı Kanun künye ve mevzuat kaydı](https://mevzuat.adalet.gov.tr/mevzuat/105367/?utm_source=chatgpt.com) – Arama sonucu üzerinden okundu. saglik.gov.tr +1
+
+Ceza konusunda dikkat: 152. madde yasağı açıkça koyuyor. Fakat bu maddenin ihlaline uygulanacak ceza konusunda, kanunun ilk metnindeki ilgili yaptırım bağlantısını henüz bağımsız birincil kaynakla kesinleştiremedim. Bu yüzden belirli bir hapis veya para cezası rakamı vermiyorum.
+
+### 3) Ödüller ve madalya
+
+Belgesel dayanağı bulundu
+
+### A. Ödülün kanuni dayanağı
+
+1593 sayılı Kanun, Madde 156
+
+Bu madde 1930 tarihli kanunun ilk metninde yer alıyordu.
+
+Hükmün özeti:
+
+* Altı veya daha fazla yaşayan çocuğu bulunan kadınlara devlet tarafından nakit ödül verilecekti.
+
+* Kadın isterse nakit ödül yerine özel olarak hazırlanacak madalyayı alabilecekti.
+
+* Kanun yayımlandığında zaten altı veya daha fazla yaşayan çocuğu bulunan kadınlar da bu haktan yararlanacaktı.
+
+* Ödemeler için Sağlık ve İçtimai Muavenet Vekâleti bütçesine özel ödenek konulacaktı.
+
+Kaynak: Resmî Gazete, 6 Mayıs 1930, Sayı 1489, s. 8903; kanun metninin 1930 tarihli baskısı, s. 28. Bu hükmü Nuray Özdemir Tiryaki'nin çalışmasında birebir aktarılan metin üzerinden okudum. atam.gov.tr +1
+
+### B. Madalyanın adı ve görünüşü
+
+![Türkiye Cumhuriyeti 1923 / Emitasyon 6 çocuklu anne madalyası - Madalya](https://images.openai.com/static-rsc-4/igiDSt2z1hqlJYVTRwK6NPVD59Z2w9xLkVaWN8-ZzlULQXcBGdNQgW3Fo5JNQg_r9PltpQ8YuifJ-j2hzSat7ES4p_VOdl6E7ZRYd5PW-7xVVYtDBjlQqr6c64zfLja3m0_vkIkszB4vdGtUtzPlApK70yZkDHR4tIPH13_uWV9qJ-m1kxVFQtrMIgFdtwlc?purpose=fullsize)
+
+Görsel kaynağı: Nuray Özdemir Tiryaki, Cumhuriyetin İlk Yıllarında Türkiye'de Nüfusu Artırmaya Yönelik Uygulamalar, Ek 2. Akademik yayındaki madalya fotoğrafı. Wikimedia Commons lisansı doğrulanmış değil; doğrudan yeniden kullanım için izin alınmalı.
+
+Madalya, çalışmada Aile Madalyası olarak adlandırılıyor.
+
+Özellikleri:
+
+* Darphane'de özel olarak bastırıldı.
+
+* Ön yüzünde altı çocuğunu kolları altında koruyan anne figürü bulunuyordu.
+
+* Arka yüzünde defne dallarından oluşan çelenk vardı.
+
+* Kırmızı-beyaz kurdeleye bağlanmıştı.
+
+* Dağıtım Sağlık ve İçtimai Muavenet Vekâleti tarafından organize edildi.
+
+Madalyalar törenlerle dağıtıldı. atam.gov.tr +1
+
+### C. Kaç çocuk gerekiyordu?
+
+Burada iki aşama var:
+
+* İlk kanuni düzenleme: Altı veya daha fazla yaşayan çocuk.
+
+* Sonraki uygulama: Akademik çalışmaya göre teşvikten yararlanacak çocuk sayısı beşe indirildi.
+
+Beş çocuk şartının ilk kanuni metindeki altı çocuk şartıyla karıştırılmaması gerekiyor. Bu değişikliğin yürürlüğe konduğu ayrı düzenlemenin numarasını henüz birincil mevzuat üzerinden kesinleştiremedim.
+
+### D. Gerçekte kaç aile ödül aldı?
+
+Bu konuda önemli bir belgeye ulaştım.
+
+Nuray Özdemir Tiryaki'nin akademik çalışmasında, 1931–1948 yıllarına ait nakit ödül tablosu bulunuyor.
+
+| Yıl  | Ödül alan aile |
+| ---- | -------------- |
+| 1931 | 37             |
+| 1932 | 87             |
+| 1933 | 137            |
+| 1934 | 140            |
+| 1935 | 268            |
+| 1936 | 275            |
+| 1937 | 989            |
+| 1938 | 2.446          |
+| 1939 | 2.368          |
+| 1940 | 2.500          |
+| 1941 | 2.500          |
+| 1942 | 2.500          |
+| 1943 | 2.500          |
+| 1944 | 20.766         |
+| 1945 | 12.047         |
+| 1946 | 16.666         |
+| 1947 | 8.333          |
+| 1948 | 8.333          |
+
+Kaynak: Nuray Özdemir Tiryaki, ilgili makale, s. 1877–1878; tablo dipnotunda Semiz'in çalışması, s. 468. Okudum. Rakamlar akademik çalışmada aktarılan tarihî ödeme kayıtlarıdır; henüz özgün bütçe cetvelleriyle karşılaştırılmadı.
+
+Çalışmanın tablosundaki toplam 132.897 aile olarak veriliyor. Hemen sonraki paragrafta ise 132.847 aile yazıyor. Bu iki sayı arasında 50 ailelik fark var.
+
+Ayrıca 3.623 ailenin nakit ödül yerine madalya almayı seçtiği belirtiliyor.
+
+Bu çelişkiyi gizlemiyorum: Toplam nakit ödül alan aile sayısı için 132.847 ve 132.897 rakamları birlikte geçiyor. Özgün kayıt bulunmadan hangisinin doğru olduğunu kesinleştiremiyorum. atam.gov.tr +1
+
+### E. Ödül miktarı
+
+1931–1948 arasında toplam nakit ödül tutarı akademik tabloda 4.025.485 lira olarak veriliyor.
+
+1931'de 37 aileye toplam 1.850 lira ödenmiş. 1944'te ise 20.766 aileye 632.000 lira ödül verilmiş.
+
+Bunlar dönemin nominal Türk lirası tutarlarıdır. Günümüz parasıyla doğrudan karşılaştırılmamalıdır.
+
+Vergi muafiyeti: Bu özel aile madalyası düzenlemesinde ayrıca bir vergi muafiyeti bulunduğuna ilişkin kanun hükmü tespit edemedim. Dolayısıyla videoda madalyaya vergi muafiyeti eklemeyelim.
+
+### 4) Devletin gerekçesi
+
+### A. Savaşlardan sonra nüfus kaybı
+
+Cumhuriyet yönetiminin karşılaştığı temel sorunlardan biri, savaşların ve göçlerin ardından nüfusun azalmış olmasıydı.
+
+Balkan Savaşları, Birinci Dünya Savaşı ve Millî Mücadele dönemindeki kayıplar, nüfus artışını devletin önemli hedeflerinden biri hâline getirdi.
+
+Bu yalnızca asker ihtiyacıyla ilgili değildi. Tarım, üretim, iş gücü, ekonomik kalkınma ve ülkenin savunma kapasitesi de nüfusla ilişkilendiriliyordu.
+
+Duygu Yılmaz'ın ATAM'da yayımlanan akademik çalışması, erken Cumhuriyet'in nüfus politikasını askerî, ekonomik ve siyasi bağımsızlık hedefleriyle birlikte değerlendiriyor. Journal of Atatürk Research Center +1
+
+### B. 1927 nüfus sayımı
+
+TÜİK resmî verisi
+
+1927 genel nüfus sayımında Türkiye'nin nüfusu:
+
+### 13.648.270
+
+20 Ekim 1927 · Toplam nüfus
+
+Erkek
+
+6.563.879
+
+Kadın
+
+7.084.391
+
+Bu rakamlar TÜİK'in tarihî nüfus tablolarında yer alıyor. veriportali.tuik.gov.tr +1
+
+### C. Bebek ölümleri ve sağlık politikası
+
+Devletin politikası yalnızca daha fazla doğum sağlamak değildi. Doğan çocukların yaşamasını sağlamak da önemliydi.
+
+1593 sayılı Kanun'un:
+
+* * maddesi çocuk ölümlerinin azaltılmasını devlet görevi olarak düzenledi.
+
+* * maddesi resmî sağlık kuruluşlarında doğum yardımını ücretsiz hâle getirdi.
+
+* * maddesi fakir kadınlara ücretsiz hekim ve ebe yardımı öngördü.
+
+* * maddesi doğum öncesi ve sonrasındaki çalışma süreleri için koruma getirdi.
+
+Dönemin sağlık hizmetleri açısından bu hükümler önemlidir. saglik.gov.tr +1
+
+Duygu Yılmaz'ın çalışmasında ebe sayısının gelişimi şöyle veriliyor:
+
+| Yıl  | Ebe sayısı |
+| ---- | ---------- |
+| 1923 | 136        |
+| 1930 | 400        |
+| 1935 | 616        |
+| 1940 | 806        |
+
+Bu rakamlar doğum hizmetlerinin kurumsallaştırılması çabasını gösteriyor. Journal of Atatürk Research Center +1
+
+### D. Dönemin resmî gerekçesi
+
+1930'ların resmî yaklaşımını anlamak için dönemin parti programı da önemli.
+
+ATAM'da yayımlanan akademik çalışmada 1930'ların parti programındaki şu ifade aktarılıyor:
+
+> Nüfusumuzu artırmak ve gelecek nesli sağlam ve gürbüz yetiştirmek her zaman dikkate güdülecek işlerimizdendir.
+
+Bu ifade, nüfus artışının devletin açık hedeflerinden biri olduğunu gösteriyor.
+
+Kaynak: Duygu Yılmaz, Demografik Bir İnkılap: Cumhuriyet Döneminde Doğum ve Çocuk Bakımevleri (1925–1940). Akademik metni okudum; parti programının özgün nüshasını ayrıca açıp doğrulamadım. Journal of Atatürk Research Center
+
+### 5) Günlük hayat ve mağdurlar
+
+Bu bölümde özellikle dikkatli olmak gerekiyor. Çünkü yasakların varlığını kanıtlamak, belirli bir kadının başına gelenleri kanıtlamakla aynı şey değil.
+
+### A. Gizli düşükler ve kadın sağlığı
+
+Çocuk düşürmenin suç sayılması, uygulamanın ortadan kalktığı anlamına gelmedi.
+
+Daha sonraki araştırmalar, yasaklara rağmen gebelik sonlandırma işlemlerinin sürdüğünü ve güvenli olmayan yöntemlerin ciddi sağlık sorunlarına yol açtığını ortaya koyuyor.
+
+Dünya Bankası'nın The Global Family Planning Revolution kitabında Türkiye bölümü, 1950'lerdeki yasa dışı düşükleri ve anne ölümlerini nüfus politikasının değiştirilmesindeki önemli nedenlerden biri olarak gösteriyor.
+
+Özellikle 1959 yılında 137 köyde yapılan araştırmanın sonuçları aktarılıyor:
+
+* Kırsal bölgelerde bebek ölüm hızı: 1.000 doğumda yaklaşık 165.
+
+* Anne ölüm oranı: 100.000 canlı doğumda yaklaşık 280.
+
+* Anne ölümlerinin tahminen yüzde 53'ü düşükle ilişkili.
+
+Kaynak: Warren C. Robinson ve John A. Ross (ed.), The Global Family Planning Revolution: Three Decades of Population Policies and Programs, Dünya Bankası, Türkiye bölümü, s. 89. Metni okudum. documents1.worldbank.org +1
+
+Önemli sınırlama: Bu araştırma 1920'lerin veya 1930'ların kadın ölümlerini doğrudan ölçmüyor. 1959'daki durumu gösteriyor. Dolayısıyla bu oranları 1930'lara aitmiş gibi kullanmak yanlış olur.
+
+### B. Yasakların kadınları koruduğu söylenebilir mi?
+
+Bir taraftan kanunlar, özellikle tehlikeli müdahaleleri ve kadının rızası dışında yapılan işlemleri cezalandırıyordu.
+
+Diğer taraftan, gebeliği sonlandırmak isteyen kadınların güvenli sağlık hizmetine erişimini de kısıtlıyordu.
+
+Dünya Bankası çalışması, yasa dışı düşüklerin anne ölümleriyle ilişkisini ve 1950'lerdeki sağlık sorunlarını açıkça anlatıyor. documents1.worldbank.org +1
+
+### C. Somut mağdur veya tanık anısı
+
+İstenen anı doğrulanamadı
+
+İsmi, olay tarihi ve kitap sayfası belli olan; 1920–1940 döneminde yasa dışı düşük yaptığını veya bu işlem sırasında yaşadığı sağlık sorununu kendi sözleriyle anlatan bir kadının hatıratına bu araştırmada ulaşamadım.
+
+Bir ebenin aynı döneme ait, adıyla kaydedilmiş doğrudan tanıklığını da bulamadım.
+
+Bu nedenle herhangi bir kadına veya ebeye aitmiş gibi anı yazmayacağım.
+
+Bunun yerine kullanılabilecek belgeli insan hikâyesi: 1959 yılında 137 köyde yapılan sağlık araştırması. Bu, tek bir kişinin anısı değil; gerçek kadınların yaşadığı sağlık sorunlarını ölçmeye çalışan tarihî bir saha araştırmasıdır.
+
+### D. En acı gerçek
+
+Bu araştırmada ulaşılabilen en ağır somut veri, 1959 kırsal araştırmasında anne ölümlerinin yüzde 53'ünün düşükle ilişkilendirilmiş olmasıdır.
+
+Ancak bu oran, bütün Türkiye'deki kadınları veya 1920–1930 dönemini temsil eden kesin bir ulusal istatistik değildir.
+
+Bu yüzden videoda şu şekilde ifade etmek daha doğru:
+
+"1959'da 137 köyde yapılan araştırmada, anne ölümlerinin yüzde 53'ünün düşükle ilişkili olduğu tahmin edilmişti."
+
+documents1.worldbank.org +1
+
+### 6) Yasağın kalkması: 1965 ve 1983
+
+### A. 557 sayılı Kanun – 1965
+
+TBMM kanun metni okundu
+
+* Kanun numarası: 557
+
+* Kabul tarihi: 1 Nisan 1965
+
+* Resmî Gazete: 10 Nisan 1965, Sayı 11976
+
+* Kanun metnindeki yürürlük düzenlemesi: Madde 10.
+
+Burada önemli bir ayrıntı var: Kanunun 1. ve 2. maddeleri yayımlandığı gün yürürlüğe girdi. Diğer hükümleri ise yayımından üç ay sonra yürürlüğe girdi.
+
+Ne değişti?
+
+Madde 1, nüfus planlamasını şöyle tanımlıyordu:
+
+> Nüfus plânlaması, fertlerin istedikleri sayıda ve istedikleri zaman çocuk sahibi olmaları demektir.
+
+Madde 2 ile devlet, gebeliği önleyici ilaç ve araçları ihtiyaç sahiplerine ücretsiz veya düşük maliyetle ulaştırmak için yetkilendirildi.
+
+Böylece doğum kontrolü, devletin cezalandırdığı bir uygulama olmaktan çıkıp devletin desteklediği bir sağlık hizmetine dönüştü.
+
+Madde 8'in önemi:
+
+1593 sayılı Umumi Hıfzıssıhha Kanunu'nun 152. maddesindeki çocuk düşürmeye yarayan araçlarla ilgili hükmün başındaki "ilkaha mâni veya" ibaresi kaldırıldı. Ayrıca 156. madde, yani çok çocuklu annelere ödül ve madalya verilmesini öngören madde yürürlükten kaldırıldı.
+
+Böylece eski nüfus artırma politikasının kanuni teşvik mekanizması da sona erdi.
+
+Ancak 1965'te isteğe bağlı kürtaj serbest bırakılmadı. Gebeliğin sona erdirilmesi yalnızca kanunda sayılan tıbbi zorunluluklar kapsamında mümkündü.
+
+Kaynak: TBMM, 557 sayılı Kanun, 1 Nisan 1965, Resmî Gazete 11976, 10 Nisan 1965, s. 331–333. Metni okudum. www5.tbmm.gov.tr +1
+
+### B. 1983 – 2827 sayılı Kanun
+
+* Kanun numarası: 2827
+
+* Kabul tarihi: 24 Mayıs 1983
+
+* Resmî Gazete: 27 Mayıs 1983, Sayı 18059
+
+* Yürürlük: 27 Mayıs 1983
+
+Madde 5 – Gebeliğin sona erdirilmesi
+
+Gebeliğin onuncu haftası doluncaya kadar, annenin sağlığı bakımından tıbbi sakınca bulunmadığı takdirde, kadının isteği üzerine rahim tahliyesine izin verildi.
+
+On haftadan sonraki gebeliklerde ise yalnızca kanunda belirtilen tıbbi şartlar ve uzman hekim raporları çerçevesinde işlem yapılabiliyor.
+
+Madde 6 – İzin
+
+Gebe kadının izni esas alındı. Kanunda küçükler ve vesayet altındaki kişiler için ayrıca izin düzenlemeleri bulunuyor.
+
+Evli kişiler bakımından maddenin eş rızasına ilişkin hükmü de mevcut.
+
+Madde 9–12
+
+Eski Türk Ceza Kanunu'nun çocuk düşürme ve düşürtme hükümleri yeni sisteme göre değiştirildi.
+
+Kaynak:
+
+* [TBMM – 2827 sayılı Kanun, orijinal metin](https://www5.tbmm.gov.tr/tutanaklar/KANUNLAR_KARARLAR/kanuntbmmc066/kanunmgkc066/kanunmgkc06602827.pdf?utm_source=chatgpt.com)
+
+* [Adalet Bakanlığı – 2827 sayılı Kanun](https://mevzuat.adalet.gov.tr/mevzuat/104895?utm_source=chatgpt.com)
+
+TBMM kanun metnini okudum. Adalet Bakanlığı'nın mevzuat kaydını da kontrol ettim. www5.tbmm.gov.tr +2
+
+### C. Devlet neden politika değiştirdi?
+
+Bu değişimin tek bir sebebi yok.
+
+Araştırmalarda öne çıkan dört etken var:
+
+* Anne ölümleri: Yasa dışı ve güvensiz düşüklerin ciddi bir halk sağlığı sorunu hâline gelmesi.
+
+* Nüfus artışının ekonomik sonuçları: Hızlı nüfus artışının sağlık, eğitim, istihdam ve kalkınma üzerindeki baskısı.
+
+* Sağlık politikalarının değişmesi: Doğum kontrolünün halk sağlığı ve ailelerin yaşam koşulları açısından değerlendirilmesi.
+
+* Toplumun talebi: 1963'te yapılan araştırmaların ailelerin doğum kontrolü ve devlet desteğine olumlu yaklaştığını göstermesi.
+
+Dünya Bankası'nın tarihsel değerlendirmesine göre 1958, eski nüfus politikasının değiştirilmesi yönünde önemli bir dönüm noktasıydı. Sağlık Bakanlığı bünyesinde aşırı doğurganlığın sağlık sonuçlarını değerlendirecek bir danışma çalışması başlatılmıştı.
+
+1959 araştırması da düşüklerle anne ölümleri arasındaki ilişkiyi ortaya koydu.
+
+1961'de yeni nüfus planlaması kanununun hazırlıkları başladı. 1965'te 557 sayılı Kanun kabul edildi.
+
+Kaynak: Dünya Bankası, The Global Family Planning Revolution, Türkiye bölümü, s. 87–89. Okudum. documents.worldbank.org +1
+
+### 7) Sonuç ve rakamlar
+
+### A. Nüfus gerçekten arttı mı?
+
+Evet. Resmî nüfus sayımları bunu açıkça gösteriyor.
+
+| Sayım yılı | Toplam nüfus |
+| ---------- | ------------ |
+| 1927       | 13.648.270   |
+| 1935       | 16.158.018   |
+| 1945       | 18.790.174   |
+| 1965       | 31.391.421   |
+
+Kaynak: TÜİK, Toplumsal Cinsiyet İstatistikleri 2022, Nüfus tablosu, s. 25. Okudum. veriportali.tuik.gov.tr +1
+
+1927–1965 arasında nüfus yaklaşık 2,3 katına çıktı.
+
+Ancak bu artışın tamamını madalya, ödül veya yasaklara bağlamak bilimsel olarak doğru olmaz. Doğal nüfus artışı, sağlık hizmetlerinin gelişmesi, bebek ölümlerinin azalması ve savaş sonrası demografik toparlanma da etkiliydi.
+
+### B. Doğurganlık rakamları
+
+Burada bir ayrımı özellikle yapmak gerekiyor: Genel nüfus sayımları toplam nüfusu ölçer. Toplam doğurganlık hızı ise bir kadının doğurganlık dönemi boyunca doğurması beklenen ortalama çocuk sayısını gösteren demografik bir tahmindir.
+
+Cem Behar'ın tarihsel demografi çalışmasında 1927 için toplam doğurganlık hızı 6,6 çocuk olarak tahmin ediliyor.
+
+Diğer tarihsel demografi çalışmalarında şu değerler aktarılıyor:
+
+| Dönem     | Toplam doğurganlık hızı |
+| --------- | ----------------------- |
+| 1927      | 6,6                     |
+| 1935–1940 | 6,66                    |
+| 1940–1945 | 6,55                    |
+| 1945–1950 | 6,85                    |
+| 1950–1955 | 6,62                    |
+| 1955–1960 | 6,26                    |
+| 1960–1965 | 6,10                    |
+| 1965–1970 | 5,70                    |
+
+Kaynaklar:
+
+* Cem Behar, Osmanlı İmparatorluğu'nun ve Türkiye'nin Nüfusu 1500–1927, Tarihsel İstatistikler Dizisi, 1996, s. 66.
+
+* DİE verilerini aktaran akademik çalışma, Sosyoloji Dergisi, Sayı 34, 2016, s. 153.
+
+İlk çalışmanın tahmin tablosunu, ikinci çalışmanın aktardığı DİE/HÜNEE verilerini okudum. turuz.com +1
+
+Önemli: Bu veriler doğrudan 1927, 1935, 1945 ve 1965 sayım cetvellerinde yayımlanmış doğurganlık rakamları değildir. Dönemlere ilişkin tahmin ve araştırma sonuçlarıdır.
+
+### C. Nüfus artışı ile doğurganlık aynı şey değil
+
+Türkiye'nin nüfusu 1927'den 1965'e kadar büyüdü. Fakat nüfusun büyümesi, devletin bütün teşviklerinin başarılı olduğunu kanıtlamaz.
+
+Daha anlamlı gösterge, toplam doğurganlık hızının nasıl değiştiğidir.
+
+1927'de yaklaşık 6,6 olan toplam doğurganlık hızı, 1965–1970 döneminde 5,7'ye gerilemişti.
+
+Bu, yüksek doğurganlığın sürdüğünü fakat zaman içinde azalmaya başladığını gösteriyor. Avesis +1
+
+### 8) Tartışma noktaları: İki taraflı değerlendirme
+
+Bunlar tarihî olayları değerlendirmek için kullanılabilecek iki farklı bakış açısıdır. Birini kesin doğru, diğerini kesin yanlış olarak sunmuyorum.
+
+### A. Devletin doğum kararına müdahalesi
+
+Devletin politikası lehine tarihsel gerekçe:
+
+* Savaşların ardından nüfus kaybı yaşanmıştı.
+
+* Ülkenin iş gücü ve savunma kapasitesi önemli görülüyordu.
+
+* Çocuk ölümleri yüksekti.
+
+* Devlet, nüfusu ekonomik ve siyasi bağımsızlıkla ilişkili görüyordu.
+
+Eleştirel bakış:
+
+* Kadınların kaç çocuk sahibi olacağına devlet müdahale ediyordu.
+
+* Doğum kontrolünün yasaklanması, ailelerin kendi yaşamlarını planlama imkânını kısıtlıyordu.
+
+* Kadının bedeni, nüfus politikasının bir aracı hâline geliyordu.
+
+### B. Madalya ve para ödülü işe yaradı mı?
+
+İşe yaradığını savunan yaklaşım:
+
+* Binlerce aileye maddi destek verildi.
+
+* Madalya toplumda bir itibar sembolü hâline geldi.
+
+* Devlet, çok çocuk sahibi olmayı toplumsal açıdan değerli gösterdi.
+
+İşe yaramadığını savunan yaklaşım:
+
+* Nüfus artışının yalnızca ödüllerden kaynaklandığı gösterilemez.
+
+* Ödül alan ailelerin çocuk sayısı zaten yüksekti.
+
+* Teşviklerin doğurganlık hızını ne ölçüde değiştirdiğini gösteren karşılaştırmalı bir etki araştırması bulunamadı.
+
+### C. Yasak kadın sağlığını korudu mu?
+
+Koruduğunu savunan yaklaşım:
+
+* Kadının rızası dışında yapılan düşükler ağır cezalandırılıyordu.
+
+* Tehlikeli müdahaleler önlenmek isteniyordu.
+
+* Devlet doğum ve çocuk sağlığı hizmetlerini genişletmeye çalışıyordu.
+
+Zarar verdiğini savunan yaklaşım:
+
+* Yasak, gebeliği sonlandırma ihtiyacını ortadan kaldırmadı.
+
+* Kadınlar güvenli olmayan yöntemlere başvurabiliyordu.
+
+* 1959 araştırmasında düşükle ilişkili anne ölümlerinin yüksek olduğu tahmin edildi.
+
+Bu tartışmanın önemli tarafı şu: Bir uygulamanın kanunen yasaklanması, toplumda uygulanmasını ortadan kaldırmaz. Sağlık hizmetine erişim ve gerçek yaşam koşulları da değerlendirilmelidir. World Bank +2
+
+### 9) Bugünle bağ: Yürürlükteki kanun
+
+2827 sayılı Nüfus Planlaması Hakkında Kanun
+
+Araştırma tarihi itibarıyla kanunun ilgili hükümleri:
+
+* Madde 2: Nüfus planlaması, kişilerin istedikleri sayıda ve istedikleri zamanda çocuk sahibi olmasıdır.
+
+* Madde 3: Gebeliği önleyici yöntemlerin temini ve sağlık hizmetleri düzenlenir.
+
+* Madde 4: Tıbbi sakınca bulunmadığında reşit kişinin isteği üzerine sterilizasyon yapılabilir.
+
+* Madde 5: Gebeliğin onuncu haftası doluncaya kadar, annenin sağlığı bakımından tıbbi sakınca yoksa istek üzerine rahim tahliyesi yapılabilir.
+
+* Madde 6: Gebe kadının izni ve kanunda belirtilen diğer izin şartları düzenlenir.
+
+Önemli ayrıntı: Kanunun 6. maddesindeki eş rızası hükmü de yürürlükteki metinde yer alıyor.
+
+Kaynak: [2827 sayılı Kanun, güncel konsolide metin, Lexpera](https://www.lexpera.com.tr/mevzuat/kanunlar/nufus-planlamasi-hakkinda-kanun-2827?utm_source=chatgpt.com), özellikle 2–6. maddeler. Mevzuat metnini okudum. LEXPERA +1
+
+Bu tarihî değişimin en önemli sonucu, devletin doğumu artırmayı hedefleyen politikasından ailelerin doğum zamanını ve sayısını planlamasına yönelik bir sisteme geçmesidir.
+
+Bekârlık Vergisi tartışması da aynı nüfus artırma anlayışının başka bir örneğiydi; burada yalnızca bağlam olarak anmak yeterli.
+
+### 10) Görsel listesi
+
+Görsellerde özellikle iki şeyi ayırdım: Fotoğrafın tarihinin doğrulanması ve yeniden kullanım lisansının uygun olması. Bir fotoğrafın Wikimedia Commons'ta bulunması, tek başına bütün kullanım koşullarını karşılamaz.
+
+### A. Kullanılabilecek görseller
+
+![File:An early Republican family, 1920s. (15001811137).jpg - Wikimedia Commons](https://images.openai.com/static-rsc-4/WZpj9rsVJ6Nnn_2FsnvgzNxVv4vHVOT_mIsxhF5DnqTy9XGvPVlY37ENqrI05EAogOdBaR5lKnTUThDRe8opn8YW-I019bb7PrPctFmpFHTgJRyjywJTZD7MK6AZuIQ8zzX8h8G9RcA4HAqqcqCvs_qch-GZgIvS785gxyqzmZvEtd87uIgEPrOFx39I-o9v?purpose=fullsize)
+
+1\. Erken Cumhuriyet ailesi
+
+Dosya: `An early Republican family, 1920s. (15001811137).jpg`
+
+Tarih: 1920'ler.
+
+Kaynak: [Wikimedia Commons – Families of Turkey](https://commons.wikimedia.org/wiki/Category:Families_of_Turkey?utm_source=chatgpt.com)
+
+Lisans: Dosya bazında doğrulanmalı. Kategori sayfası lisans garantisi değildir.
+
+![Mustafa Kemal Atatürk Trabzon köylerinde oralı bir aile ile birlikte. (28.11.1930) | Who is Atatürk | Everything You Wanted To Know About Atatürk](https://images.openai.com/static-rsc-4/SOGvwJo_7g4qxXC_T09DMeNhZOqlrnJO7L0c1dk79mTX38CemMxJKIP7Aa-2uyEr9bqtMfZ6TcuikRtKKuTMBYi3GKJKTv_-w1xQovAIz-ScVxjVakWue-nqsqGIgfbG4iKVK4__S9sDtkdCa3UXamIdgPY7J3l-4jqRk9h7t4v5mpHsySTO78Zu9T_4BP7f?purpose=fullsize)
+
+2\. Köylü aile ve çocuklar
+
+Dosya: `Atatürk Trabzon'da köylü bir aile ile birlikte (28 Kasım 1930).jpg`
+
+Tarih: 28 Kasım 1930.
+
+Kaynak: [Wikimedia Commons – Dosya](https://commons.wikimedia.org/wiki/File:Atat%C3%BCrk_Trabzon%27da_k%C3%B6yl%C3%BC_bir_aile_ile_birlikte_%2828_Kas%C4%B1m_1930%29.jpg?utm_source=chatgpt.com)
+
+Lisans: Kamu malı olarak işaretlenmiş.
+
+![İnönü 1950 seçimini kaybedince eşi Mevhibe Hanım’a hangi soruları yöneltti? | Sedat ERGİN Köşe Yazısı - Hürriyet Haberler](https://images.openai.com/static-rsc-4/Y1b6E1BZ0A60VNStEK9hgXuIaNhH0O6iIyt7T0np5yY8sJHy1Gk-0v_puOFr1_0vTND3OntnMsTG-vW4RBYKak6tfmCfhpgB4vKNfHBkWZbh1gxqTwJFPVJsNLpoPDuTN64k63baACkfkcT6BpyYPA8jspAjATH6yy3XJlx2KQk-BEQkaqTMVLUJsZn9l3jL?purpose=fullsize)
+
+3\. Dönemin aile fotoğrafı
+
+Dosya: `Inonu family.jpg`
+
+Tarih: 1920'lerin sonu.
+
+Kaynak: [Wikimedia Commons – Dosya](https://commons.wikimedia.org/wiki/File:Inonu_family.jpg?utm_source=chatgpt.com)
+
+Lisans: Kamu malı olarak işaretlenmiş.
+
+Not: Çok çocuklu aile örneği olarak kullanılmamalı; yalnızca dönemin aile yaşamını gösterebilir.
+
+![Saving Turkey's Children](https://images.openai.com/static-rsc-4/Y7QJGRA07OJmbFFJxzLxYkaQi-DHDDvjLdgMeIbbfqovHwSLlJbTnm5kT7rx3SWJHQ1eu4RTM_5QCKzElS4oasjGyqNVzjPLFV2Ug8wC04ISKOSJ__feltXXQTmsKVA66isREAQtPakxgbSEI1uAHZWwbaOGiJxtFAHkSzW2JfYabtIvfIiaMUk6S8e5YqmY?purpose=fullsize)
+
+4\. 1930'larda kadın ve çocuk görüntüleri
+
+Kaynak: [Wikimedia Commons – Women of Turkey in 1930](https://commons.wikimedia.org/wiki/Category:Women_of_Turkey_in_1930?utm_source=chatgpt.com)
+
+Lisans: Her dosyanın ayrı kontrolü gerekiyor. Kategori içindeki bütün fotoğraflar kullanılabilir kabul edilmemeli.
+
+### B. Madalya ve tarihî belge görselleri
+
+| Görsel                          | Bulgu                                       | Kullanım durumu                                            |
+| ------------------------------- | ------------------------------------------- | ---------------------------------------------------------- |
+| Aile Madalyası ön ve arka yüz   | Akademik çalışmanın Ek 2 bölümünde bulundu. | Yayın hakkı ayrıca kontrol edilmeli.                       |
+| 1593 sayılı Kanun, Resmî Gazete | 6 Mayıs 1930, Sayı 1489.                    | Belge kaynağı bulundu; görsel lisansı ayrıca doğrulanmalı. |
+| 765 sayılı TCK                  | 13 Mart 1926, Sayı 320.                     | TBMM arşivindeki metin bulundu.                            |
+| 557 sayılı Kanun                | 10 Nisan 1965, Sayı 11976.                  | TBMM'nin orijinal PDF'si bulundu.                          |
+| 2827 sayılı Kanun               | 27 Mayıs 1983, Sayı 18059.                  | TBMM'nin orijinal PDF'si bulundu.                          |
+
+### C. Bulunamayan veya lisansı doğrulanamayan görseller
+
+| Görsel                                                                       | Sonuç                                             |
+| ---------------------------------------------------------------------------- | ------------------------------------------------- |
+| 1920–1940 döneminden kimliği ve tarihi doğrulanmış çok çocuklu anne portresi | Bulunamadı.                                       |
+| Dönemin bir ebenin doğum sırasında çekilmiş, lisansı uygun fotoğrafı         | Bulunamadı.                                       |
+| 1920–1940 Türkiye'sinden anne ve yeni doğmuş bebek fotoğrafı                 | Uygun lisanslı ve tarihli dosya doğrulanamadı.    |
+| Dönemin gebelik önleme karşıtı sağlık afişi                                  | Bulunamadı.                                       |
+| Aile Madalyası'nın Wikimedia Commons'ta uygun lisanslı orijinal dosyası      | Bulunamadı.                                       |
+| 1930 tarihli gazetelerin özgün sayfa görüntüleri                             | Bu araştırmada lisansı uygun dosya doğrulanamadı. |
+
+Görsel konusunda önemli önerim: Aile Madalyası'nın kendisi videonun en önemli görseli. Akademik yayındaki fotoğrafı referans olarak kullanabiliriz; ancak kullanım izni doğrulanmadan videoya koymayalım. Alternatif olarak Darphane veya müze koleksiyonundan kamu malı ya da uygun CC lisanslı bir görüntü aranmalı.
+
+### 11) Doğrulanamayanlar ve kaynak çelişkileri
+
+Aşağıdaki bilgileri kesinleşmiş tarihî gerçek olarak kullanmamak gerekiyor.
+
+| Konu                                                                                | Durum                                                      |
+| ----------------------------------------------------------------------------------- | ---------------------------------------------------------- |
+| 1593 sayılı Kanun 152. maddenin ilk metninde ihlale uygulanacak cezanın tam miktarı | Doğrulanamadı.                                             |
+| Gebeliği önleyici bütün ilaçların 1930'da reklamının yasak olduğu iddiası           | 152. maddeyle doğrulanamadı.                               |
+| Aile Madalyası için beş çocuk şartının hangi ayrı düzenlemeyle getirildiği          | İkincil akademik kaynakta var; özgün düzenleme bulunamadı. |
+| 1931–1948 nakit ödül alan ailelerin kesin toplamı                                   | 132.847 / 132.897 çelişkisi var.                           |
+| 1920–1940 arasında gizli düşük nedeniyle ölen kadınların kesin sayısı               | Doğrulanamadı.                                             |
+| Bu dönemde yargılanan kadınların isim listesi ve mahkeme kararları                  | Bu araştırmada bulunamadı.                                 |
+| Yasağın doğurganlığı ne kadar artırdığı                                             | Nedensel etki kanıtlanamadı.                               |
+| Adı belli bir kadının veya ebenin birinci ağızdan tanıklığı                         | Bulunamadı.                                                |
+| 1930'larda bütün ülkede madalya alan ailelerin yıllara göre kesin dağılımı          | Tam liste bulunamadı.                                      |
+
+### Önemli tarihî ayrıntı: 1936 değişikliği
+
+1926 tarihli kanunun ilk metni ile sonraki metinleri karıştırılmamalı.
+
+11 Haziran 1936 tarihli 3038 sayılı Kanun, TCK'nin 468. maddesini değiştirdi. Kadının rızasıyla çocuk düşürülmesinde hem işlemi yapan kişiye hem de rıza gösteren kadına 2–5 yıl hapis cezası öngördü.
+
+Kadının rızası olmadan yapılan müdahalelerde ise 7–12 yıl hapis cezası vardı.
+
+Bu nedenle videoda şu ifade kullanılabilir:
+
+"1926'da yasaklanan çocuk düşürme, 1936'da daha ağır cezalarla yeniden düzenlendi."
+
+Kaynak: Adalet Bakanlığı, 765 sayılı TCK tarihî hükümleri, 468. madde; 3038 sayılı Kanun, 11 Haziran 1936. (1/3/1926 tarih ve 765 sayılı Ka +1
+
+### Kaynakların birbirinden farklı gösterdiği önemli noktalar
+
+* Madalya ödülünde toplam nakit yardım alan aile sayısı 132.847 veya 132.897 olarak geçiyor.
+
+* 1920–1950 dönemi tek bir nüfus politikası dönemi olarak sınıflandırılmıyor. Bazı akademisyenler 1946'yı, bazıları 1950'yi, bazıları 1957'yi birinci dönemin sonu kabul ediyor.
+
+* 1927'deki 6,6 çocuk tahmini ile 1935–1940 dönemindeki 6,66 değeri aynı türden tarihsel tahminler olsa da farklı hesaplama dönemlerine dayanıyor.
+
+* 1959'daki yüzde 53 düşük kaynaklı anne ölümü tahmini, 1920'lere veya 1930'lara taşınamaz.
+
+TroyAcademy +3
+
+### 12) Açılış için en şaşırtıcı üç doğrulanmış bilgi
+
+Bunlar videonun ilk 5–10 saniyesinde kullanılabilecek, belgeli ve tartışma yaratabilecek bilgiler.
+
+Altı çocuk doğuran annelere devlet madalya veriyordu.
+
+Üstelik bu madalya Darphane'de özel olarak basılıyordu. Bir yüzünde altı çocuğunu koruyan anne vardı.
+
+Kaynak: 1593 sayılı Kanun, Madde 156; Nuray Özdemir Tiryaki, s. 1877.
+
+Aynı devlet bir taraftan çocuk düşürmeyi cezalandırıyor, diğer taraftan doğum kontrolünü sınırlıyordu.
+
+1930 tarihli kanunun 152. maddesi çocuk düşürmeye yarayan araçları sınırlandırırken 156. maddesi çok çocuklu annelere ödül öngörüyordu.
+
+Kaynak: 1593 sayılı Kanun, Resmî Gazete, 6 Mayıs 1930. Sağlık Bakanlığı +1
+
+1965'te yalnızca doğum kontrolü desteklenmedi; çok çocuklu annelere madalya verilmesini öngören kanun maddesi de kaldırıldı.
+
+557 sayılı Kanun'un 8. maddesi, 1593 sayılı Kanun'un 156. maddesini açıkça yürürlükten kaldırdı.
+
+Kaynak: TBMM, 557 sayılı Kanun, Madde 8. www5.tbmm.gov.tr +1
+
+### 13) Videoya eklenmesi gereken önemli bilgi
+
+Bence en önemli ayrıntı şu:
+
+1965'te doğum kontrolünün serbestleşmesiyle kürtajın serbestleşmesi aynı olay değildi.
+
+1965'te gebeliği önleyici ilaç ve araçların kullanılması desteklendi. Ancak isteğe bağlı kürtaj yasak olmaya devam etti.
+
+1983'te 2827 sayılı Kanun'la gebeliğin ilk on haftasında isteğe bağlı rahim tahliyesine izin verildi.
+
+Bu ayrım videoda mutlaka bulunmalı. Aksi hâlde izleyici, 1965'te kürtajın da serbest bırakıldığını düşünebilir. www5.tbmm.gov.tr +2
+
+### 14) 60–90 saniyelik video için önerilen senaryo
+
+Bu metin araştırmanın bulgularına dayanıyor. Henüz nihai yayın metni değil.
+
+[serious] Cumhuriyet'in ilk yıllarında devlet, kadınlara altı çocuk doğurmaları karşılığında madalya veriyordu.
+
+Üstelik mesele yalnızca ödül değildi.
+
+1926'da çıkarılan Türk Ceza Kanunu, kadının kendi isteğiyle çocuk düşürmesini de suç saymıştı. Kadına altı aydan üç yıla kadar hapis cezası verilebiliyordu.
+
+1930'da çıkarılan Umumi Hıfzıssıhha Kanunu ise çocuk düşürmeye yarayan belirli araçların satışını ve ithalatını yasakladı.
+
+Aynı kanun, altı veya daha fazla yaşayan çocuğu olan annelere para ödülü ya da özel bir madalya verilmesini öngörüyordu.
+
+Darphane'de basılan madalyanın üzerinde altı çocuğunu koruyan bir anne vardı.
+
+Ancak yıllar içinde bu politika değişti.
+
+1965'te doğum kontrolü devlet tarafından desteklenmeye başladı. 1983'te ise gebeliğin ilk on haftasında isteğe bağlı kürtaja izin verildi.
+
+Peki devletin bir dönem ödüllendirdiği, hatta kanunlarla teşvik ettiği çok çocuk sahibi olma anlayışı neden değişti?
+
+Sizce devlet, nüfus politikası adına insanların çocuk sahibi olma kararına ne ölçüde müdahale edebilirdi?
+
+Senaryo için tahmini süre: 75–90 saniye. Seslendirme hızına göre değişebilir.
+
+### 15) Kaynakça ve kaynakların okunma durumu
+
+Aşağıdaki liste, gerçekten açıp incelediğim kaynakları ve yalnızca başka çalışmaların dipnotlarında veya aktarımlarında gördüğüm kaynakları ayırıyor.
+
+### A. Birincil kaynaklar
+
+| Kaynak               | Künye                                                  | Durum                                              |
+| -------------------- | ------------------------------------------------------ | -------------------------------------------------- |
+| 765 sayılı TCK       | 1 Mart 1926, RG 13 Mart 1926, Sayı 320                 | Okudum                                             |
+| 1593 sayılı Kanun    | 24 Nisan 1930, RG 6 Mayıs 1930, Sayı 1489              | Metin arama sonucu okundu; doğrudan sayfa açılmadı |
+| 557 sayılı Kanun     | 1 Nisan 1965, RG 10 Nisan 1965, Sayı 11976, s. 331–333 | Okudum                                             |
+| 2827 sayılı Kanun    | 24 Mayıs 1983, RG 27 Mayıs 1983, Sayı 18059            | Okudum                                             |
+| TÜİK nüfus verileri  | Toplumsal Cinsiyet İstatistikleri 2022, s. 25          | Okudum                                             |
+| TBMM kanun kayıtları | 765, 557 ve 2827 sayılı kanunların kayıtları           | Okudum                                             |
+
+Doğrudan bağlantılar:
+
+* [1926 Türk Ceza Kanunu – Adalet Bakanlığı PDF](https://adlisicil.adalet.gov.tr/Resimler/SayfaDokuman/1982019151032765%20Say%C4%B1l%C4%B1%20T%C3%BCrk%20Ceza%20Kanunu.pdf?utm_source=chatgpt.com)
+
+* [1926 Türk Ceza Kanunu – TBMM arşivi](https://www5.tbmm.gov.tr/tutanaklar/TUTANAK/TBMM/d02/c023/tbmm02023064ss0080.pdf?utm_source=chatgpt.com)
+
+* [1930 Umumi Hıfzıssıhha Kanunu – Sağlık Bakanlığı](https://www.saglik.gov.tr/TR-10384/tarihi24041930--sayisi1593--rg-tarihi06051930--rg-sayisi1489--umumi-hifzissihha-kanunu.html?utm_source=chatgpt.com)
+
+* [1965 Nüfus Planlaması Kanunu – TBMM PDF](https://www5.tbmm.gov.tr/tutanaklar/kanunlar_kararlar/kanuntbmmc048/kanuntbmmc048/kanuntbmmc04800557.pdf?utm_source=chatgpt.com)
+
+* [1983 Nüfus Planlaması Kanunu – TBMM PDF](https://www5.tbmm.gov.tr/tutanaklar/KANUNLAR_KARARLAR/kanuntbmmc066/kanunmgkc066/kanunmgkc06602827.pdf?utm_source=chatgpt.com)
+
+* [TÜİK – Toplumsal Cinsiyet İstatistikleri](https://veriportali.tuik.gov.tr/?utm_source=chatgpt.com)
+
+### B. Akademik kaynaklar
+
+1\. Nuray Özdemir Tiryaki
+
+Cumhuriyetin İlk Yıllarında Türkiye'de Nüfusu Artırmaya Yönelik Uygulamalar.
+
+Atatürk Araştırma Merkezi, 10. Uluslararası Atatürk Kongresi Bildirileri, Cilt II, Ankara, 2024, s. 1876–1878 ve devamı.
+
+[PDF – Tam metin](https://atam.gov.tr/wp-content/uploads/2024/10/Nuray-OZDEMIR-TIRYAKI.pdf?utm_source=chatgpt.com)
+
+Durum: Okudum. Madalya, ödül ve tarihî uygulamalar için temel akademik kaynak.
+
+2\. Nuray Özdemir
+
+Cumhuriyet Döneminde Yurttaşlık Bilincini Artırmaya Yönelik Verilen Madalyalar.
+
+Türk Tarih Kurumu yayını.
+
+[PDF](https://www.ttk.gov.tr/wp-content/uploads/2022/04/23-NurayOzdemir.pdf?utm_source=chatgpt.com)
+
+Durum: Açtım ve ilgili bölümleri okudum.
+
+3\. Burhan Can
+
+Cumhuriyet Döneminde Türkiye'nin Nüfus Politikaları: Yeni Bir Kronolojik Sınıflandırma.
+
+TroyAcademy, Cilt 8, Sayı 1, 24 Mart 2023.
+
+[Makale](https://dergipark.org.tr/tr/pub/troyacademy/article/1130042?utm_source=chatgpt.com)
+
+Durum: Makale sayfasını ve özetini okudum.
+
+4\. Duygu Yılmaz
+
+Demografik Bir İnkılap: Cumhuriyet Döneminde Doğum ve Çocuk Bakımevleri (1925–1940).
+
+Atatürk Araştırma Merkezi Dergisi, Kasım 2024, Cilt XL, Sayı 110.
+
+[Makale](https://atamdergi.gov.tr/eng/full-text/1130/tur?utm_source=chatgpt.com)
+
+Durum: Tam metnin ilgili bölümlerini okudum.
+
+5\. Warren C. Robinson ve John A. Ross (Editörler)
+
+The Global Family Planning Revolution: Three Decades of Population Policies and Programs.
+
+World Bank, Washington, 2007. Türkiye bölümü, s. 87–89.
+
+[PDF](https://documents1.worldbank.org/curated/en/259541468177850467/pdf/405350Familiy0101OFFICIAL0USE0ONLY1.pdf?utm_source=chatgpt.com)
+
+Durum: Türkiye bölümünü okudum. 1959 araştırması ve politika değişimi için önemli kaynak.
+
+6\. Cem Behar
+
+Osmanlı İmparatorluğu'nun ve Türkiye'nin Nüfusu 1500–1927.
+
+Tarihsel İstatistikler Dizisi, 1996, s. 66.
+
+[PDF](https://turuz.com/storage/Turkologi/2018/3177-2-19.Yuzyilda_Osmanli_Impiraturlughunun_Ve_Turkiyenin_Nifusu-1500-1927-2-Tarixi_Istatistikler_Dizisi-Cem_Behar-1996-141s.pdf?utm_source=chatgpt.com)
+
+Durum: İlgili tabloyu okudum.
+
+7\. The unmet need for safe abortion in Turkey
+
+The unmet need for safe abortion in Turkey: a role for medical abortion and training of medical students.
+
+Reproductive Health Matters, 2014.
+
+[Makale](https://www.tandfonline.com/doi/full/10.1016/S0968-8080%2814%2943790-X?utm_source=chatgpt.com)
+
+Durum: Erişilebilen metni ve özetini inceledim. Tarihî sağlık sonuçlarının destekleyici kaynağı.
+
+8\. Hacettepe Nüfus Etütleri ve DİE verilerini aktaran çalışma
+
+Sosyoloji Dergisi, Sayı 34, 2016, s. 153.
+
+[PDF](https://dergipark.org.tr/tr/download/issue-file/38719?utm_source=chatgpt.com)
+
+Durum: İlgili doğurganlık tablosunu okudum.
+
+### C. Aktarım yoluyla görülen kaynaklar
+
+Aşağıdaki kaynakları özgün nüshalarından açıp okuyamadım:
+
+* Semiz'in aile madalyası uygulamasına ilişkin çalışması, s. 468. Nuray Özdemir Tiryaki'nin çalışmasında aktarılıyor.
+
+* Hâkimiyet-i Milliye, 1 Ocak 1931, s. 4.
+
+* Akşam, 29 Aralık 1930, s. 3.
+
+* Hâkimiyet-i Milliye, 12 Ocak 1931, s. 2.
+
+* Hâkimiyet-i Milliye, 21 Ocak 1931, s. 1.
+
+Bunları bağımsız olarak okunmuş gazete kaynakları şeklinde göstermiyorum.
+
+### 16) Kontrol özeti
+
+### 29
+
+Araştırmada tek tek kontrol edilen temel iddia ve veri grubu
+
+Birincil mevzuatla desteklenen
+
+6 ana düzenleme
+
+Tarihî istatistikleri kontrol edilen
+
+2 ana veri grubu
+
+Doğrulanamayan veya çıkarılması gereken
+
+9 konu
+
+Açıklığa kavuşturulamayan çelişki
+
+2 önemli sayı
+
+Tek akademik kaynağa dayanan ayrıntılar
+
+Birden fazla
+
+Bağlantı kontrolü:
+
+* TBMM'nin 557 ve 2827 sayılı kanun PDF'leri açıldı.
+
+* Adalet Bakanlığı'nın tarihî TCK PDF'si açıldı.
+
+* TÜİK PDF'si açıldı.
+
+* ATAM akademik yayınları açıldı.
+
+* Sağlık Bakanlığı'nın 1593 sayılı kanun sayfası doğrudan açılmadı; metin arama sonucundan incelendi.
+
+* Bazı tarihî gazete nüshaları ve özgün ödeme cetvelleri açılmadı.
+
+Son değerlendirmem:
+
+Bu konunun en güçlü ve belgeli tarafı, devletin nüfus artırma politikasının yalnızca bir söylem olmadığıdır. Ceza kanununda yasaklar, sağlık kanununda araçlara yönelik sınırlamalar ve aile madalyası gibi somut teşvikler bulunuyordu.
+
+Politikanın değişmesinde ise özellikle güvenli olmayan düşüklerin anne sağlığı üzerindeki sonuçları ve nüfus planlaması ihtiyacı öne çıkıyor.
+
+Ancak madalyaların nüfus artışına ne kadar katkıda bulunduğu ve 1920–1940 döneminde yasaklar nedeniyle kaç kadının hayatını kaybettiği bu araştırmayla kesin olarak belirlenemedi.
+
+Yayın açısından önerim: Videonun ana çatışması şu olmalı: "Bir zamanlar çok çocuk doğurmayı ödüllendiren devlet, neden yıllar sonra aile planlamasını desteklemeye başladı?"
+
+Bu soru hem tarihî belgelerle cevaplanabilir hem de yorumlarda iki farklı görüşün ortaya çıkmasını sağlayabilir.
+
+ChatGPT Derin Araştırma Raporu — GPT-6

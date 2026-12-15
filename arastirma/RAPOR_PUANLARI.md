@@ -289,3 +289,11 @@ Benim kontrolüm: TDV Matbaa, TDV Müteferrika Matbaası (WebFetch), Sabev OTAM 
 | 2 | ChatGPT Derin Araştırma | 8,5 | Doğum yeri farkını (Boğazlıyan/Kozaklı) ve 1985-86 cezaevi sonrasını buldu, 12/13 Nisan çelişkisini çözdü. Eksi: AYM'yi "okudum" diyor, ben açamadığım için doğrulayamadım. |
 | 3 | Base44 (Solas) | 8 | Gensoru süreci ve dört önerge doğru (tutanakla uyuştu), okudum/aktarım etiketleri düzenli. Eksi: 1 Kasım 1980 gözaltı gibi tek kaynaklıları ayırmadı. |
 | 4 | Manus | 7 | Temkinli, açmadığını yazdı. Eksi: doğum yeri ve Emekli Sandığı çelişkilerini çözmeden bıraktı. |
+
+## #174 Doğum kontrolüne yasak, çok çocuğa madalya (16.12.2026, 4 rapor, Duet)
+| Sıra | Araç | Puan | Not |
+|---|---|---|---|
+| 1 | Genspark | 9 | md.282 cezasını kanun metniyle uyumlu verdi (5-50 lira); Semiz tablosundaki toplam tutarsızlığını yakaladı; okudum/aktarım ayrımı net. Eksi: istenmeyen Shorts metni yazdı. |
+| 2 | ChatGPT Derin Araştırma | 8 | 132.897/132.847 çelişkisini açıkça yazdı, Semiz'i aktarım saydı. |
+| 3 | Base44 Superagent | 7,5 | Madde metinlerini alıntıladı; md.282 ve 1593 yürürlük tarihini doğrulayamadı. |
+| 4 | Manus | 7 | md.282 cezasını 10-50 lira yazdı (kanun metninde 5-50). |
