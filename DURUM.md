@@ -951,3 +951,5 @@ ONAY 171 görsel tarama: TEK1 23:40 "Taramayı başlat" Hesap: 3
 - ONAY 172 ses + transkript + video hazırlığı: TEK1 00:16 sesi gönderdi (kural #152: ses gelince videoya geçilir). Sese dokunulmaz. Hesap: 3
 - 172 eksik sahne görsel adayları yeniden indiriliyor (TEK1 00:18 "O görselleri bana ver ben seçerim"): Gömeç zeytinlik, Ayvalık bacaları, Adana kömür, Galata hamal 1923 (sorgu), Kaz Dağı orman (sorgu), mezar taşı. adaylar dalındaki #171 dosyaları da listeye eklendi (silinmesin). Hesap: 3
 - 172 transkript tamam (197 kelime, 106,6 sn; ses metinle birebir, sese dokunulmadı). Eksik sahne adayları panosu TEK1e gönderildi (1-7); seçim bekleniyor. Hesap: 3
+- ONAY 172 görsel: TEK1 00:30 "5 v 6 kullanabilirsin" (5 mezar taşı renkli günümüz, 6 Galata hamalı 1923; 1-4 ve 7 kullanılmaz). Hesap: 3
+- 172 görsel indirme (tur 4, video için): tur 1 dönem görselleri + mezar + Galata hamal; #171 dosyaları korunuyor. Hesap: 3
