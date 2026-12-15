@@ -2,7 +2,7 @@
  "series": "Sıradan Değil",
  "voice": "ana",
  "takip_cagrisi": false,
- "surum": 1,
+ "surum": 2,
  "episode": 172,
  "slug": "seyit",
  "title": "Seyit Onbaşı'nın sonu",
@@ -507,10 +507,10 @@
     "fit": "doldur",
     "hiz": 1.0,
     "kirp": [
-     0.42,
-     0.16,
-     0.58,
-     0.37
+     0.415,
+     0.2,
+     0.567,
+     0.412
     ],
     "baslik": "Sırtında yük taşıyan hamal, İstanbul 1923 · F. Carpenter, LOC, kamu malı",
     "kaynak": "Sırtında yük taşıyan hamal, İstanbul 1923 · F. Carpenter, LOC, kamu malı",
@@ -667,10 +667,10 @@
     "fit": "doldur",
     "hiz": 1.0,
     "kirp": [
-     0.4,
-     0.155,
-     0.6,
-     0.39
+     0.43,
+     0.23,
+     0.56,
+     0.412
     ],
     "baslik": "Sırtında yük taşıyan hamal, İstanbul 1923 · F. Carpenter, LOC, kamu malı",
     "kaynak": "Sırtında yük taşıyan hamal, İstanbul 1923 · F. Carpenter, LOC, kamu malı",
