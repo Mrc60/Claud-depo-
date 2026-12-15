@@ -977,3 +977,4 @@ ONAY 171 görsel tarama: TEK1 23:40 "Taramayı başlat" Hesap: 3
 - 172 kapak TikTok: TEK1 01:57 verdi → assets/kapak/172_kapak_tt.jpg (981x1602, olduğu gibi). Planlama günü/saati bekleniyor. Hesap: 3
 - ONAY 172 Zernio planlama (4 platform): TEK1 01:58 "Bugün ayın 16 sı 20 ye planla" (16.12.2026 20:00). Hesap: 3
 - 16.12.2026 02:00 (Hesap 3) #172 Zernio 4 platform planlandı, 16.12.2026 20:00: YouTube 6b21c655cd7b652ca2844c77 (kapak 172_kapak_yt, firstComment, kategori 27), TikTok 6b21c6567d5a91b50120bdd3 (kapak 172_kapak_tt), Facebook 6b21c657364132a1e88100f5 (reel, isAiGenerated, thumbnail, firstComment), Instagram 6b21c6587d5a91b50120bdd9 (reels, instagramThumbnail, firstComment). TikTok yorumu görevi trig_01AJLu7dV8AJrNibJiL1ijnA (16.12 20:07). Hesap: 3
+- ONAY 174 görsel tarama 2. tur: TEK1 02:11 "Yap" (soru: "#174 için 2. tur görsel taraması yapayım mı?"). Hesap: 3

@@ -1,39 +1,44 @@
 {
  "bolum": "174",
- "tur": "1",
+ "tur": "2",
  "min_w": 500,
  "tekrar": 3,
  "sorgular": [
-  "incategory:\"Families of Turkey\"",
-  "incategory:\"Women of Turkey in 1930\"",
-  "incategory:\"Women of Turkey in the 1930s\"",
-  "incategory:\"Children of Turkey\" 1930",
-  "Turkish family 1930s",
-  "Turkish mother child 1930",
-  "Anatolian village woman children",
-  "Turkish peasant family LCCN",
-  "Turkey midwife",
-  "Türkiye ebe doğumevi",
-  "Zeynep Kamil doğumevi",
-  "Turkish hospital nurses 1930s",
-  "Resmi Gazete 1930 Umumi Hıfzıssıhha",
-  "Umumi Hıfzıssıhha Kanunu",
-  "Turkey 1965 family planning",
-  "Türkiye aile planlaması",
-  "Turkey 1983",
-  "Turkish women Bundesarchiv",
-  "Türkei Frau Kind 1930",
-  "Turkey in Photographs family",
-  "Directorate General of Press and Information Turkey village family",
-  "Turkish children school 1930s"
+  "incategory:\"1930s in Turkey\" family",
+  "incategory:\"Mothers with children in Turkey\"",
+  "incategory:\"Midwives\" Turkey",
+  "incategory:\"Maternity hospitals in Istanbul\"",
+  "incategory:\"Hospitals in Turkey\" 1930",
+  "incategory:\"Children of Turkey in the 1930s\"",
+  "incategory:\"Turkish women in the 1930s\"",
+  "Turkish village family 1935",
+  "Anatolian peasant woman baby",
+  "Turkish mother baby portrait",
+  "Turkey nurses hospital 1930s",
+  "Kızılay 1930",
+  "Hilal-i Ahmer çocuk",
+  "Himaye-i Etfal",
+  "Çocuk Esirgeme Kurumu 1930",
+  "Gürbüz çocuk yarışması",
+  "Turkey 1930s Bundesarchiv family",
+  "Nationaal Archief Turkije 1930",
+  "Turkish family 1960s",
+  "Ankara 1965",
+  "Turkey family planning 1960s"
  ],
- "incele": [
-  "File:Türkiye'ye göç eden bir Kıbrıslı Türk ailesi (1930).jpg"
- ],
+ "incele": [],
  "indir": [
   {
    "file": "File:Türkiye'ye göç eden bir Kıbrıslı Türk ailesi (1930).jpg",
    "ad": "174_kibrisli_aile_1935.jpg"
+  },
+  {
+   "file": "File:Mübadil GENCER Ailesi-(1923).jpg",
+   "ad": "174_mubadil_gencer_1923.jpg"
+  },
+  {
+   "file": "File:The Okan family.jpg",
+   "ad": "174_okan_ailesi.jpg"
   }
  ]
 }
