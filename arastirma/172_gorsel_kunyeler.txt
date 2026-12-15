@@ -1,0 +1,27 @@
+#172 Seyit Onbaşı — görsel tarama tur 1 (15.12.2026, Duet; iş akışı aday_sorgular.json 6b84101, panolar adaylar dalında, 109 aday)
+Kontrol: tekrar grep (Commons adı / Bundesarchiv no / dosya adı) episodes + DIZIN + YEDEK + kunye dosyaları; panolar gözle (pano 5, 6, 7 ve Harp Mecmuası kapağı büyük boy). kontrol.py gorsel ÇALIŞMADI (OpenCV yok; kurulum TEK1 onayı ister).
+
+KULLANILABİLİR — dönem, siyah-beyaz, konuya ait (10):
+1   Seyid Onbashi.jpg | 1915, ünlü pozlu fotoğraf | PD | tekrar yok
+3   Seyit Onbaşı (Harp Mecmuası).jpg | Harp Mecmuası 2. sayı kapağı, Aralık 1915; alt yazı gözle okundu: "Mehmed oğlu Seyyid", "215 kıyye", rütbe "nefer" | PD | tekrar yok (1 ile aynı fotoğraf; videoda biri ya da kapak için)
+48  HMS Irresistible abandoned 18 March 1915.jpg | PD | tekrar yok
+49  HMS Ocean (Canopus-class battleship).jpg | PD | tekrar yok (gemi portresi, savaş öncesi; Ocean isabeti senaryoda yok)
+53  HMS Ocean QE2 66.jpg | PD | tekrar yok
+60  Bouvet sinking March 18 1915.jpg | PD | tekrar yok
+61  Bouvet capsizing March 18 1915.jpg | PD | tekrar yok (59-66 aynı olay; en fazla 2)
+63  Les marins survivants du Bouvet... | PD | tekrar yok
+69  Bundesarchiv Bild 183-R36248 Dardanellen schweres Geschütz | CC BY-SA 3.0 de | tekrar yok (R36225 #112'de kullanılmış, bu farklı kare)
+71  Ottoman artillery sank Bouvet, Hilmi and Fahri.jpg | Osmanlı topçu subayları ve top, 1915 | PD | tekrar yok
+
+GÜNÜMÜZ, RENKLİ (kullanılırsa altyazıda "(günümüz)" + TEK1 renkli onayı):
+2, 4, 5 heykel/anıt (Tarsus 2020'ler, anıt 2021); 6-12 Eceabat heykeli 2004/2006; 28-45 Rumeli Mecidiye tabyası 2014/2017 (top, anıt, Feyzi Efendi mezarı); 86 Kocaseyit köyü (panoramio).
+
+TABLO / ÇİZİM (altyazıda belirtilir): 57 Irresistible ve Ocean (çizim), 73-77 IWM 1915 eskizleri.
+
+ELENEN:
+- tekrar: 68 Bundesarchiv R36225 (#112), 106 Ballıkpınar köyü 1930'lar (#024, #025)
+- Atatürk: 25, 26
+- ilgisiz kişi: 81-83 Karabekir/Ali Hikmet Havran 1924 (Seyit yok), 108 Alişer Efendi ve Zarife (Dersim, hassas), 72 Gouraud, 79 Midilli Alman mürettebatı
+- alakasız: 13-24 (Edo, Balıkesir Koca Seyit havalimanı), 27, 46, 47, 50-52, 54-56, 58, 65 (belirsiz), 67, 70 (İngiliz gemisi atışı, gerekirse yedek), 78 (belirsiz kale yıkıntısı), 80, 84, 85, 87-105, 107, 109
+
+EKSİK SAHNE (2. tur gerekirse): savaş sonrası köy hayatı, odun kömürü yapımı, zeytinyağı fabrikası/hamal, 1930'lar Havran/Edremit, mezar, 2025 askerlik fotoğrafı (lisans bilinmiyor). Sonuç vermeyen sorgular: Seyit Çabuk, Harb Mecmuası, Ottoman coastal battery Gallipoli, charcoal burner Anatolia, olive oil factory Ayvalık, Anatolian peasants 1930s.
