@@ -1,5 +1,5 @@
 # #172 — 3 KONTROL (Claude ilk taslak) — Hesap 3, 15.12.2026 21:3x
-senaryo_md5: 0b37a9afabef9eb0c6be8e53dcaa9a9f
+senaryo_md5: 0990b3e7d104c036a4bf75834b34abc5
 
 ## 1. KAYNAK
 - Her cümle kaynağından yeniden açıldı (21:2x): TAŞ (DergiPark PDF), HB (Havran Belediyesi), AAY (AA 2022), AAÖ (AA 2016, Hürriyet nüshası), GH (Gerçek Hayat). AKS (Akşam/AA 2015) bu oturumda açılamadı (site hatası); 15.12 Duet okumasına dayanıyor, sadece "fakir geldi, fakir gitti" cümlesinde ikinci kaynak.
@@ -38,4 +38,10 @@ Hesap: 3
 1. KAYNAK: Yeni bilgi: "Hayatının sonu da yoksulluk içinde geldi" (GH + AKS "fakir gitti"), "yüzlerce kiloluk" (TAŞ ~275 kg/mermi). Çıkarılan: "tek başına omuzluyor" (kaynaksız; aile vardı). Diğer cümleler v2 ile aynı bilgi. SONUÇ: TEMİZ
 2. HUKUK: Değişiklik yok; kapanış sorusu isnatsız, iki seçenekli. SONUÇ: TEMİZ
 3. ANLAM: "Bir kahramanı düşünün" hitabı, "Peki ya savaştan sonra?" ara sorusu, "Şimdi size soruyorum" kalıbı çıkarıldı (KALIP KANCA YOK, ARA SORU YOK). [slow] etiketi izinli değil → [short pause]. Kesme işaretleri kaldırıldı. Sabit kapanış birebire döndürüldü. SONUÇ: TEMİZ
+Hesap: 3
+
+## v4 (TEK1 00:02 "Doğrula") — Hesap 3, 16.12.2026 00:1x
+1. KAYNAK: Eklenen 2 cümle (18 Mart sonucu) TAŞ s.35-36 + Alan Başkanlığı sayfası ile okundu; De Robeck raporu (London Gazette 1919) Ocean/Irresistible kaybını ayrıca destekliyor. "Üç büyük zırhlı" = Bouvet, Irresistible, Ocean (iki kaynakta aynı). Ocean'a Seyit'in isabeti hâlâ çelişkili (TAŞ ve Alan Başkanlığı 2021 kitabı aktarımı ↔ Corbett, Yılmazer "doğrulanmadı"), metne GİRMEDİ. SONUÇ: TEMİZ
+2. HUKUK: Değişiklik yok. SONUÇ: TEMİZ
+3. ANLAM: Cümle, batışı Seyit'e yüklemiyor ("O gün" bağlamı). Tahmin ("göndermeseydi ne olurdu") yok. SONUÇ: TEMİZ
 Hesap: 3

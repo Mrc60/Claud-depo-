@@ -49,6 +49,7 @@
 | Babası Abdurrahman, annesi Emine | HB1 | raporlar (Alan Başkanlığı aktarımı; sayfayı açamadım) | tek kaynak (okunan), senaryoya girmez |
 | 18 Mart 1915'te Rumeli Mecidiye tabyasında vinç bozulunca yaklaşık 275 kg'lık mermileri sırtlayıp topa taşıdı | TAŞ ("yaklaşık 275 kg") | HT ("276 kg") + HB1 | okundu; 1936 aktarımında 220 okka da var, kesin kilo yerine "yaklaşık 275 kilo" |
 | Fotoğraf istendiğinde mermiyi bir daha kaldıramadı (düzeltme 15.12 21:2x: "savaştan sonra" değil) | TAŞ | HB1 ("birkaç defa denemesine rağmen kaldıramaz") | okundu |
+| 18 Mart 1915'te İtilaf donanması Boğazı geçemedi; Bouvet, Irresistible, Ocean battı; donanma geri çekildi | TAŞ (s.35-36) | ALAN (+ GAZ De Robeck raporu) | okundu |
 | Ünlü fotoğraftaki mermi o gün taşıdığı dolu mermi değildi | TAŞ ve HB1 (tahta maket) | HB2 (Seyit'e atfedilen 1936 anlatımı: "boşalttılar da öyle yüklendim") | okundu; tahta mı boş mu belirsiz, senaryoda sadece "dolu değildi" |
 | Fotoğraf 1915'te Harp Mecmuası 2. sayısında yayımlandı | TAŞ (Harp Mecmuası için çekildi) | BAL (2. sayı, ilk sayfa) | okundu |
 | 1918'de köyüne döndü, odun kömürü yapıp Havran ve Edremit'te sattı | AKS | HB1 (+ TOR, AA16) | okundu |

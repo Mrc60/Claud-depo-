@@ -946,3 +946,5 @@ ONAY 171 görsel tarama: TEK1 23:40 "Taramayı başlat" Hesap: 3
 - ONAY 172 senaryo yeniden yazım + kontrol: TEK1 23:50 "Seyit onbaşı başı nın senaryosunu bana ver ama vermeden önce kontrol et sen yeniden yaz". Ses yok. Hesap: 3
 - 172 senaryo v2 (Hesap 3, 15.12 23:5x): TEK1 23:50 isteğiyle yeniden yazıldı (148 kelime, ~87 sn); kapanış sorusu değişti (maaş reddi onurlu mu / devlet ısrar etmeli miydi); 3 kontrol + kaynak tablosu güncellendi. TESLİM-172-OK-1e8635. TEK1 onayı bekliyor; ses yok. Hesap: 3
 - 172 senaryo v3 (Hesap 3, 15.12 23:5x): TEK1 23:55 GPT metni düzeltildi (kesme, ara soru, hitap kalıpları, [slow], sabit kapanış); TESLİM-172-OK-7e6653. TEK1 onayı bekliyor; ses yok. Hesap: 3
+- ONAY 172 18 Mart cümlesi doğrulama: TEK1 00:02 "Doğrula belki karşına başka bilgiler de çıkar". Hesap: 3
+- 172 senaryo v4 (Hesap 3, 16.12 00:1x): 18 Mart sonucu eklendi (TAŞ + Alan Başkanlığı, + De Robeck raporu); Ocean isabeti hâlâ çelişkili, girmedi. TESLİM-172-OK-88ce06, ~116 sn. TEK1 onayı bekliyor. Hesap: 3

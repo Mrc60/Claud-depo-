@@ -1,5 +1,7 @@
 # #172 Seyit Onbaşı'nın sonu — cümle | kaynak | birebir ifade (Claude raporu, Hesap 3, 15.12.2026 21:3x; v2 yeniden yazım 23:5x)
 
+ALAN = Çanakkale Savaşları Gelibolu Tarihi Alan Başkanlığı, "18 March Naval Victory" (canakkaletarihialan.gov.tr/en/canakkale-battles/naval-battles) — ben okudum (16.12 00:0x)
+GAZ = London Gazette, 2 Mayıs 1919 eki s. 5504, De Robeck raporu 24.3.1915 (thegazette.co.uk) — arama özetinden okudum (Ocean ve Irresistible kayıp; Inflexible, Suffren, Gaulois onarıma)
 TAŞ = Cemalettin Taşkıran, "18 Mart Çanakkale Deniz Savaşı", ATAM Dergisi 25/73 (2009), s. 35-36 (dergipark article-file/994127) — ben okudum (15.12 21:2x yeniden açıldı)
 HB = Havran Belediyesi, "Seyit Onbaşı hakkında" (havran.bel.tr) — ben okudum (15.12 21:2x yeniden açıldı; kaynak göstermiyor)
 AAY = Anadolu Ajansı, "Türk askerinin kahramanlığının simgesi Seyit Onbaşı" (haber 2751795, 2022; torun Muhammet Yıkar) — ben okudum (15.12 21:2x yeniden açıldı)
@@ -30,6 +32,8 @@ AKS = Akşam/AA, "Seyit Onbaşı'yı akrabaları ve arkadaşları anlattı", 11.
 | Savaş bittikten sonra ise kendi hayatının yükünü omuzladı. | anlatım | giriş benzetmesi |
 | Hayatının sonu da yoksulluk içinde geldi. | GH, AKS | "Fakir geldi fakir gitti" |
 | Yani bir zamanlar cephede mermi taşıyan sırtı, bu kez ekmeği için yük taşıdı. | anlatım | hamallığın açıklaması (HB, GH: hamallık) |
+| O gün İngiliz ve Fransız donanması Çanakkale Boğazını geçemedi. | TAŞ, ALAN | TAŞ s.35: "Çanakkale geçilememişti."; ALAN: "The fleet did not pass the Straits" (donanma Boğazı geçemedi) |
+| Üç büyük zırhlısı battı ve donanma geri çekildi. | TAŞ, ALAN (+ GAZ) | TAŞ s.36: 3 gemi battı, 4 gemi savaş dışı; s.35: de Robeck "saat 17'de ... geri dönüş emrini verdi"; ALAN: "Battleships Bouvet, Irresistable and Ocean sank", de Robeck geri çekilme emri verdi |
 
 Metne GİRMEYENLER (çelişkili/tek kaynak): doğduğu köy ve baba adı, Ocean'a isabet, mermiyi tek başına mı taşıdığı, madalya, Atatürk görüşmesinin yılı ve yeri, ayakkabı tamiri, soyadı, Kurtuluş Savaşı, 2025 askerlik kaydı (süre için). Mermi "tahta mı boşaltılmış mı" çelişkili, bu yüzden sadece "dolu değildi".
 Hesap: 3
