@@ -4,8 +4,8 @@
 - Görsel: görsel taraması yapılmadı (TEK1 onayı bekliyor). Dört rapor da açık lisanslı (kamu malı/CC) bir İşgüzar fotoğrafı bulamadı; gazete sayfaları için lisans doğrulanamadı. Gereken görsel ~15-18 (60-90 sn, her görsel ~5 sn). Elde kullanılabilir görsel: 0.
 - Raporlar: 4 (Genspark, ChatGPT Derin Araştırma, Base44 Solas, Manus) arastirma/171_raporlar/.
 - Kendim açıp okuduğum kaynak: 11 (AYM kararı kısmi OCR, Meclis tutanağı 7.6.1979, Resmî Gazete 5.2.1981, Milliyet 8.6.1979 ve 14.4.1982 iki sayfa, Cumhuriyet, TBMM haberi, AA, DHA, SGK tarihçe).
-- Doğrulanan iddia: 12 (iki kaynak, ben okudum). Senaryoya girmeyen: 11 (8 tek kaynak, 3 çıkarıldı). Güncelleme 15.12 23:3x: TEK1'in gönderdiği AYM karar OCR'ı (PDF s.1-24) eklendi.
-- AYM kararı (E.1981/1, K.1982/2): site bu ortamdan açılmadı; TEK1 kısmi OCR metnini gönderdi (171_raporlar/aym_1981-1_1982-2_ocr_kismi.txt, ev adresleri silindi). İçinde kapak, 54 sanık listesi, künyeler, MGK kararları, komisyon İSNATLARI ve birleştirilen 5 dava var. HÜKÜM sayfaları YOK: suç suç ceza dökümü, beraatler ve oğlu hakkındaki hüküm hâlâ mahkeme metninden okunmadı. İsnat (iddia) hüküm değildir; senaryoda isnat 'iddia' diye, hüküm Milliyet + Cumhuriyet'e göre verilir.
+- Doğrulanan iddia: 13 (iki kaynak, ben okudum). Senaryoya girmeyen: 13 (10 tek kaynak, 3 çıkarıldı). Güncelleme 15.12 23:2x-23:4x: TEK1'in gönderdiği AYM karar OCR'ı (önce s.1-24, sonra s.1-40) eklendi.
+- AYM kararı (E.1981/1, K.1982/2): site bu ortamdan açılmadı; TEK1 kısmi OCR metnini gönderdi (171_raporlar/aym_1981-1_1982-2_ocr_kismi.txt, PDF s.1-40, ev adresleri silindi). İçinde kapak, 54 sanık listesi, künyeler, MGK kararları, komisyon İSNATLARI, birleştirilen 5 dava, iddianameler ve SAVUNMALAR (s.32-36) var. HÜKÜM sayfaları 40. sayfaya kadar da YOK: suç suç ceza dökümü, beraatler ve oğlu hakkındaki hüküm hâlâ mahkeme metninden okunmadı. İsnat (iddia) hüküm değildir; senaryoda isnat 'iddia' diye, hüküm Milliyet + Cumhuriyet'e göre verilir.
 - Hukuk notu: İşgüzar 2019'da hayatını kaybetti, ailesi yaşıyor. Her suç cümlesi mahkeme kararına dayanır ("Yüce Divana göre"). "Emeklilerin parasını çaldı" yazılmaz (belgede yok). Oğlunun adı geçmez.
 
 ## Vurucu bilgiler
@@ -34,7 +34,7 @@
 - MIL82a = Milliyet 14.4.1982 s.1 — ben okudum
 - CUM = Cumhuriyet, "Yüce Divan'da kimler yargılandı" — ben okudum
 - TBMM = TBMM haber, 3.6.2019 vefat ve tören — ben okudum
-- AYM = Yüce Divan kararı E.1981/1 K.1982/2, kısmi OCR, PDF s.1-24 (TEK1 gönderdi) — ben okudum (hüküm sayfaları yok)
+- AYM = Yüce Divan kararı E.1981/1 K.1982/2, kısmi OCR, PDF s.1-40 (TEK1 gönderdi) — ben okudum (hüküm sayfaları yok)
 - AA = Anadolu Ajansı haberi (memurlar.net, 2.6.2019) — ben okudum (TBMM metniyle neredeyse aynı, tam bağımsız sayılmaz)
 - DHA = Demirören Haber Ajansı, defin haberi — ben okudum
 - SGK = SGK kurum tarihçesi — ben okudum (bakanlık bağlılığını yazmıyor)
@@ -44,6 +44,9 @@
 | iddia | kaynak 1 | kaynak 2 | durum |
 |---|---|---|---|
 | 42. Hükümette (Ecevit) Sosyal Güvenlik Bakanıydı | MM101 (Başbakanlık tezkeresi) | TBMM | okundu |
+| SSK Sosyal Güvenlik Bakanlığına bağlıydı | AYM s.19 ("Sosyal Güvenlik Bakanlığına bağlı Sosyal Sigortalar Kurumu") | MM101 (SSK fonları gensorusu bakana yöneltildi) | okundu |
+| Bağ-Kur'un taşınmaz alımına bakan onay verdi (Bomonti) | AYM s.20, s.33 | — | tek kaynak (birincil), senaryoya girmez |
+| İşgüzar'ın savunması: SSK özerk, taşınmaz alımı ve inşaat bakanın görevi değil, onaya aykırılık iddiası "siyasi ve maksatlı"; avukatına göre rüşvet ve görevi kötüye kullanma suçlarının öğeleri oluşmadı | AYM s.32-36 | — | tek kaynak (birincil), senaryoya girmez; denge cümlesi istenirse ikinci kaynak aranır |
 | Gensoru konusu: SSK fonlarını kurul kararına rağmen özel bankalara yatırmak, arsa alımlarında yolsuzluğa göz yummak | MM101 | MIL82 (aynı kalemler mahkemede görevi kötüye kullanma) | okundu |
 | Gensorunun görüşüleceği gün istifa etti, gensoru işlemden kaldırıldı | MM101 | MIL79 | okundu |
 | MGK 2 Şubat 1981 kararıyla Yüce Divana sevk; rüşvet, görevi kötüye kullanma | RG | AYM s.19 (aynı kararı aynen aktarıyor) | okundu |
