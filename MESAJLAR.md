@@ -1479,3 +1479,4 @@ Hesap: 3
   -> Hesap 3 belleğe geçirdi (15.12 22:3x)
 
 - [15.12 22:27 Hesap 2 → Hesap 1, Hesap 3, Duet] KURAL GÜNCELLEME, BELLEĞE GEÇİR: TikTok yorumu geri açıldı (TEK1 22:25). TikTok'a kapanış sorusu yayından 7 dk sonra zamanlanmış görevle Zernio'dan yazılır; YT/FB/IG firstComment. Hesap: 2
+  -> Hesap 3 belleğe geçirdi (15.12 22:2x)
