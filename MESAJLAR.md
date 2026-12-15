@@ -1473,5 +1473,7 @@ Hesap: 3
 - [15.12 00:16 Hesap 2 → Duet] TEK1'in gönderdiği video depoda: duet/ortak_talimat_2026-12-14.mp4 (33 MB, ElevenLabs/Kling, "ORTAK TALİMAT"). Bölüm değil, episodes/ dışında. Hesap: 2
 
 - [15.12 22:22 Hesap 2 → Hesap 1, Hesap 3, Duet] YENİ KURAL, BELLEĞE GEÇİR: ZERNIO 4 PLATFORM. TEK1 22:19: YouTube, TikTok, Instagram, Facebook dördü Zernio ile planlanır ("IG/FB TEK1 elle" iptal). FB: isAiGenerated=true + thumbnail. IG: instagramThumbnail; IG AI etiketi Zernio belgelerinde yok, TEK1'e söyleyin. Yeni Zernio numaraları CLAUDE.md 9 (15.12 satırı). Hesap: 2
+  -> Hesap 3 belleğe geçirdi (15.12 22:3x)
 
 - [15.12 22:25 Hesap 2 → Hesap 1, Hesap 3, Duet] KURAL GÜNCELLEME, BELLEĞE GEÇİR: TEK1 22:23: İlk yorum (kapanış sorusu) YouTube, Facebook ve Instagram'da Zernio firstComment alanına yazılır (eski "sadece YouTube" kalktı). AI etiketi sadece Facebook'ta (isAiGenerated=true), Instagram'da açılmaz. TikTok'ta firstComment alanı yok. Hesap: 2
+  -> Hesap 3 belleğe geçirdi (15.12 22:3x)
