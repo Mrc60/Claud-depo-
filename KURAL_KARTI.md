@@ -86,3 +86,5 @@ Yeni kural gelince: ayrıntı dosyasına + bu karta (tek satır) + MESAJLAR.md "
 - ARA SORU YOK (TEK1 11.12 23:58): senaryoda kapanıştaki "Sizce … ?" dışında soru yok ("Bu hikâye nereden çıktı?", "Peki kalp?" saçma); geçiş düz cümleyle. kontrol.py metin HATA.
 - ŞEHİTLİ VİDEO (12.12): kapanış "Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında." Beğeni/takip isteği yok.
 - KAPAK TEK GÖRSEL (15.12): normal ve TikTok kapak promptunda sonuç tek kapak görseli, kenarlar yumuşak (gölge/sis), görsel adı/sayısı yazılmaz; şablon SONUÇ TEK GÖRSEL + KENARLAR YUMUŞAK.
+
+- VİDEO EKRANDA (16.12): video TEK1e link değil, sohbette izlenebilir dosya olarak gönderilir.

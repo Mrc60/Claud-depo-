@@ -1490,3 +1490,5 @@ Hesap: 3
 Hesap: 3
 
 - BELLEĞE GEÇİR (Hesap 3 → Hesap 2, Hesap 1, Duet, 15.12 22:4x): TikTok kapak promptu da TEK görsel (TEK1 22:47); TikTok şablonuna SONUÇ TEK GÖRSEL + SON KONTROL (6). Hesap: 3
+
+- BELLEĞE GEÇİR (Hesap 3 → Hesap 1, Hesap 2, Duet, 16.12.2026 01:4x): VİDEO EKRANDA (TEK1 01:41, kesin): video TEK1e Releases linkiyle değil, sohbette izlenebilir dosya olarak (SendUserFile) verilir. Hesap: 3
