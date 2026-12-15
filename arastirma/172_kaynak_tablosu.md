@@ -23,5 +23,13 @@ AKS = Akşam/AA, "Seyit Onbaşı'yı akrabaları ve arkadaşları anlattı", 11.
 | Sizce Seyit Onbaşının maaşı reddetmesi onurlu bir tercih miydi, yoksa devlet ısrar edip ona sahip çıkmalı mıydı? | anlatım | kapanış sorusu (araştırma notu "Tartışma noktaları": maaşı kendisi istemedi ↔ devlet sahip çıktı mı); cevabı videoda yok |
 | Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım. | anlatım | sabit kapanış |
 
+## v3 ek satırlar (TEK1 GPT metni, 23:5x)
+| cümle | kaynak | kaynaktaki ifade |
+|---|---|---|
+| Savaş meydanında yüzlerce kiloluk mermileri sırtında taşıyan bir kahraman… | TAŞ, HB | TAŞ: "yaklaşık 275 kg. ağırlığındaki top mermilerini sırtlayarak"; HB: "276 Kg.lık top mermisini kaldırıp taşımasıyla" |
+| Savaş bittikten sonra ise kendi hayatının yükünü omuzladı. | anlatım | giriş benzetmesi |
+| Hayatının sonu da yoksulluk içinde geldi. | GH, AKS | "Fakir geldi fakir gitti" |
+| Yani bir zamanlar cephede mermi taşıyan sırtı, bu kez ekmeği için yük taşıdı. | anlatım | hamallığın açıklaması (HB, GH: hamallık) |
+
 Metne GİRMEYENLER (çelişkili/tek kaynak): doğduğu köy ve baba adı, Ocean'a isabet, mermiyi tek başına mı taşıdığı, madalya, Atatürk görüşmesinin yılı ve yeri, ayakkabı tamiri, soyadı, Kurtuluş Savaşı, 2025 askerlik kaydı (süre için). Mermi "tahta mı boşaltılmış mı" çelişkili, bu yüzden sadece "dolu değildi".
 Hesap: 3
