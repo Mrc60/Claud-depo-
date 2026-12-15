@@ -281,3 +281,11 @@ Benim kontrolüm: TDV Matbaa, TDV Müteferrika Matbaası (WebFetch), Sabev OTAM 
 | 2 | Base44 (Solas) | 8,5 | Havran Belediyesi'ndeki "Göğsüme bir nişan taktılar" çelişkisini buldu (kendim açtım, doğru), Valilik 1934 ziyaretini ve görüşme yılı çelişkisini listeledi, tek kaynaklıları dürüstçe işaretledi. Eksi: Osman oğlu Ali belgesini kendisi görmeden açılışa koydu. |
 | 3 | Manus | 7,5 | Temkinli; AA ve Alan Başkanlığı metinlerine dayanıyor, açmadığını yazdı. Eksi: Havran Belediyesi'ndeki "boşalttılar" anlatımını görmedi. |
 | 4 | Başlıksız rapor (uygulama adı yok) | 6 | Genel çerçeve doğru, sonuç dengeli. Eksi: uygulama adı yok; 1923 Havran görüşmesini sadece arama sonucu açıklamasına dayandırdı. |
+
+## #171 Hilmi İşgüzar ve Yüce Divan (15.12.2026, 4 rapor, Hesap 3)
+| sıra | rapor | puan | gerekçe |
+|---|---|---|---|
+| 1 | Genspark (OpenAI modeli) | 9 | En kesin: 13 Nisan, 16/54 ayrımı, ceza dökümü, Emekli Sandığı-Maliye ayrımı; AYM sayfa numaralı. Kontrol ettiğim kısımlar (ceza, beraat) Milliyet ve Cumhuriyet ile uyuştu. Eksi: istenmeyen Shorts metni yazdı. |
+| 2 | ChatGPT Derin Araştırma | 8,5 | Doğum yeri farkını (Boğazlıyan/Kozaklı) ve 1985-86 cezaevi sonrasını buldu, 12/13 Nisan çelişkisini çözdü. Eksi: AYM'yi "okudum" diyor, ben açamadığım için doğrulayamadım. |
+| 3 | Base44 (Solas) | 8 | Gensoru süreci ve dört önerge doğru (tutanakla uyuştu), okudum/aktarım etiketleri düzenli. Eksi: 1 Kasım 1980 gözaltı gibi tek kaynaklıları ayırmadı. |
+| 4 | Manus | 7 | Temkinli, açmadığını yazdı. Eksi: doğum yeri ve Emekli Sandığı çelişkilerini çözmeden bıraktı. |
