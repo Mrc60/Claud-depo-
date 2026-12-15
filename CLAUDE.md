@@ -177,6 +177,8 @@ Kalite ve doğrulama kurallarından ödün verme; sadece boşuna harcamayı kes.
 1. KAPAK: NORMAL 9:16 (YouTube, Instagram, Facebook için)
 Bu kapağı KENDİ GÖRSEL ÜRETİM ARACINLA tasarla. Python, kod ya da basit kolaj kullanma. Dikkat çekici, sinematik, profesyonel bir YouTube Shorts kapağı istiyorum.
 
+SONUÇ TEK GÖRSEL: Verdiğim görsellerin hepsini TEK bir kapak görselinde birleştir. Her görsel için ayrı kapak ya da ayrı ayrı birden fazla görsel ÜRETME; bana sadece tek bir kapak görseli ver.
+
 ÖLÇÜ: Dikey, 1080 x 1920 piksel (9:16).
 
 YERLEŞİM HARİTASI (yukarıdan aşağıya, piksel olarak; buna AYNEN uy):
@@ -190,6 +192,8 @@ YERLEŞİM HARİTASI (yukarıdan aşağıya, piksel olarak; buna AYNEN uy):
 STİL: 1900'lerin başından kalma eski bir gazete ya da afiş havası. Genel renk tonu: [HİKÂYEYE GÖRE TON]. Bütün kapak sarı-kahverengi sepya OLMASIN. Kâğıt dokusu, kapağın dış kenarlarında hafif yıpranma izleri, hafif gren. Derinlik, ışık ve gölge olsun; düz ve boş görünmesin.
 
 FOTOĞRAFLAR: Verdiğim görsel ya da görsellerin HEPSİNİ kullan. Fotoğrafları çerçeve, kart, beyaz kenar, kutu ya da yırtık kâğıt parçası içine KOYMA. Fotoğraflar arka plana yumuşakça karışsın; kenarları sis, gölge ve kâğıt dokusu içinde eriyip kaybolsun. Kapak, ayrı ayrı yapıştırılmış fotoğraflar gibi değil, tek parça eski bir afiş gibi görünsün. [ANA FOTOĞRAF] en büyük olsun ve üst bölgede dursun; [DİĞER FOTOĞRAFLAR] alt bölgede dursun. Fotoğraflardaki kişileri, yüzleri, kıyafetleri ve mekânları DEĞİŞTİRME; yeni kişi ÜRETME. Yüzler kesilmesin. Fotoğraflar siyah-beyaz kalsın (genel tona uyabilir), renklendirme yok.
+
+KENARLAR YUMUŞAK: Görsellerin birbirine ve kâğıda geçtiği yerlerde DÜZ, KESKİN bir çizgi OLMASIN. Her görselin üst ve alt kenarı yaklaşık 80-120 piksel boyunca hafif gölge ya da kapağın kendi renk tonunda sis ile yavaş yavaş kâğıda ve yanındaki görsele karışsın; kesilmiş fotoğraf ya da çerçeve gibi görünmesin.
 
 DEKOR: [KONUYA UYGUN DEKOR] eklenebilir, ama sadece 135-760 px arasında. Dekorda insan figürü üretme. Logo ya da arma koyma.
 
@@ -206,10 +210,11 @@ ALT YAZI: Küçük ve kalın: "Sıradan Değil". Bu yazının ALT KENARI kapağ�
 
 DOĞALLIK: Kapak yapay zekâ ile yapılmış gibi görünmesin: gerçek eski fotoğraf ve eski matbaa baskısı gibi doğal dursun; plastik, aşırı pürüzsüz, parlak, fazla keskin ya da yapay ışıklı görüntü olmasın.
 
-SON KONTROL (göndermeden önce kendin bak): (1) En üstteki 135 pikselde hiçbir şey yok mu? (2) En alttaki 290 pikselde hiçbir şey yok mu? (3) Başlık tam ortada mı? (4) Verdiğim görsel ya da görsellerin hepsi var mı? (5) Hiçbir fotoğrafın etrafında çerçeve ya da kart kenarı yok mu? (6) Başlığın iki satırı arasında boşluk var mı, iç içe girmiyor mu? Biri tutmuyorsa düzelt, sonra gönder.
+SON KONTROL (göndermeden önce kendin bak): (1) En üstteki 135 pikselde hiçbir şey yok mu? (2) En alttaki 290 pikselde hiçbir şey yok mu? (3) Başlık tam ortada mı? (4) Verdiğim görsel ya da görsellerin hepsi var mı? (5) Hiçbir fotoğrafın etrafında çerçeve ya da kart kenarı yok mu? (6) Başlığın iki satırı arasında boşluk var mı, iç içe girmiyor mu? (7) Sonuç tek bir kapak görseli mi? (8) Görsellerin üst ve alt kenarında keskin çizgi yok mu, kenarlar gölge/sisle kâğıda karışıyor mu? Biri tutmuyorsa düzelt, sonra gönder.
 
 Cevabını bana kopyalanabilir formatta ver.
 ```
+- KAPAK TEK GÖRSEL + YUMUŞAK KENAR (TEK1 15.12.2026 22:45, kesin: "bana 3 görsel üretti, bana tek görsel üretmeli ve alt ve üst görsel bitişi keskin olmayacak"): Normal kapak promptunda ChatGPT görsel başına ayrı kapak üretti. Şablona "SONUÇ TEK GÖRSEL" ve "KENARLAR YUMUŞAK" paragrafları ile SON KONTROL (7)-(8) eklendi; kontrol.py kapak şablon satırlarını CLAUDE.md'den okuduğu için bunları zorunlu tutar. HATA (#170, Hesap 3): promptta görselleri tek tek adıyla saydım ("fesli II. Mahmud, püsküllü fes, kavuklu II. Mahmud"); bu dolaylı görsel sayısıydı ve her biri için ayrı görsel üretilmesine yol açmış olabilir. Önlem: promptta görsel adı/sayısı yok; "ana görsel / diğer görseller" denir.
 - TİKTOK KAPAK ŞABLONU (TEK1, 09.12.2026 23:15, kesin: "Tamam ayrı olsun"): TikTok kapağı ana promptta İSTENMEZ (ChatGPT uyduruyordu). TEK1 1. kapağı aldıktan sonra aynı sohbette o kapağı ekler ve bu ayrı promptu yapıştırır; köşeli parantez bölüme göre doldurulur:
 ```
 Ekte gönderdiğim kapağı YENİDEN TASARLAMA. Bu kapağın TİKTOK sürümünü istiyorum.
