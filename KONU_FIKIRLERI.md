@@ -51,7 +51,7 @@ Hiçbir fikrin bilgisi doğrulanmadı; görsel taraması yapılmadı. Sıra TEK1
 | 43 | Hayvanat-ı Ehliye Vergisi | AÇIK (29 ile birleşebilir) |
 | 44 | Milli Korunma Kanunu cezaları | GÖRSEL BEKLİYOR (19.11): araştırma ve senaryo hazır (Hesap 2 dalı arastirma/101_milli_korunma_senaryo.txt; Doğu 2021, Albayrak 2005); uygun görsel yok (sadece 4-5 DGPI) |
 | 45 | Sigara yasağı | AÇIK (52 ile birleşebilir) |
-| 46 | Osmanlı'da kumar cezaları | AÇIK |
+| 46 | Osmanlı'da kumar cezaları | SIRADA: #173'ten sonra (TEK1 16.12 01:13 seçti; "kahvede kaybeden çayları öder, kumar mı" açısıyla) |
 | 47 | Savaş çıkınca olağanüstü vergi: avarız | SÜRÜYOR: #83 (arastirma/083_avariz_arastirma.md) |
 | 48 | Bir paşa şehre gelince masrafını halk ödüyordu | AÇIK (avarız/nüzul ile bağlantılı olabilir) |
 | 49 | İdam kararları ve idam edilenler | Kısmen: 072_cellat |
@@ -100,7 +100,7 @@ Hiçbir fikrin bilgisi doğrulanmadı; görsel taraması yapılmadı. Sıra TEK1
 | 80 | Tramvay ve vapurda kadın-erkek ayrı bölme (harem perdesi) | TEKRAR: #087 Kadınlara Konan Perdeler ile aynı konu, önerirken kontrol etmedim (Hesap 2 hatası) |
 | 81 | Odun kesen köylüye hapis (1937 Orman Kanunu, yakacak, tezek, af tartışması) | KAYITLI (TEK1 30.11: "1 3 kaydet"); doğrulama ve görsel taraması yapılmadı |
 | 82 | Plajda kadın-erkek ayrı günler/bölümler (İstanbul plajları) | ÖNERİLDİ 30.11, seçilmedi |
-| 83 | Kahve bulunmaz oldu: 1940'larda karaborsa, nohut kahvesi | KAYITLI (TEK1 30.11: "1 3 kaydet"); doğrulama ve görsel taraması yapılmadı |
+| 83 | Kahve bulunmaz oldu: 1940'larda karaborsa, nohut kahvesi | SÜRÜYOR #173 (TEK1 16.12 01:13 "1 v 3 önce 1 i bitirelim"); araştırma promptu arastirma/173_prompt.txt |
 | 84 | Fotoğraf çekme yasağı (köprü, liman, kışla; casusluk) | ÖNERİLDİ 30.11, seçilmedi |
 | 85 | Padişah ailesine 50 yıl sürgün (1924-1974), prensesler | ÖNERİLDİ 30.11, seçilmedi |
 | 86 | Kıbrıs'ın İngiltere'ye "kiralanması" (1878), kira Osmanlı borcuna gitti, Kıbrıslılar 1927'ye kadar ödedi, Churchill itirafı | YEDEK: TEK1 30.11 "hoşuma gitmedi, değiştirelim"; araştırma ve senaryo taslak 2 hazır (arastirma/135_kibris1878.md), video numarası boşa çıktı |
