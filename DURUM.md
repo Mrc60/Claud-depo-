@@ -954,3 +954,5 @@ ONAY 171 görsel tarama: TEK1 23:40 "Taramayı başlat" Hesap: 3
 - 172 transkript tamam (197 kelime, 106,6 sn; ses metinle birebir, sese dokunulmadı). Eksik sahne adayları panosu TEK1e gönderildi (1-7); seçim bekleniyor. Hesap: 3
 - ONAY 172 görsel: TEK1 00:30 "5 v 6 kullanabilirsin" (5 mezar taşı renkli günümüz, 6 Galata hamalı 1923; 1-4 ve 7 kullanılmaz). Hesap: 3
 - 172 görsel indirme (tur 4, video için): tur 1 dönem görselleri + mezar + Galata hamal; #171 dosyaları korunuyor. Hesap: 3
+- ONAY 172 Atatürk görseli: TEK1 00:35 "İstersen atatürk geçen yerde de atatürkü koy 5 sn ye zaman kazanırız" (maaş cümlesi, ~5 sn; Seyit ile birlikte görüşme fotoğrafı değil, tek portre). Hesap: 3
+- 172 görseller indi (assets/belgeler/172_*), kontrol.py gorsel: eski bölümlerle tekrar yok; 1 HATA: Harp Mecmuası kapağı = Seyit fotoğrafı (aynı foto). Sahne panosu TEK1e (15 numara, 13-15 depodaki kullanılmamış Atatürk portreleri). Sahne onayı bekleniyor. Hesap: 3
