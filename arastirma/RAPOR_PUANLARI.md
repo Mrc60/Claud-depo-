@@ -273,3 +273,11 @@ Benim kontrolüm: TDV Matbaa, TDV Müteferrika Matbaası (WebFetch), Sabev OTAM 
 | 2 | Base44 (Solas) | 8,5 | Belleten ve Slade alıntıları birebir doğru (kendim açtım), görsel listesi Commons adlarıyla. Eksi: 1908'de fes parçalama için "doğrulanamadı" dedi, oysa Yavuz ve Gönenç'te var. |
 | 3 | Manus | 7,5 | Temkinli, açmadığı kaynağı açık yazdı. Eksi: Slade'i açmadı; 1827-28 için "doğrulanamadı" dedi, Belleten'de 1243 (1827-28) var. |
 | 4 | ChatGPT Derin Araştırma (GPT-6) | 3 | Rapor yarım: sadece kaynak listesi, doğrulama yok. |
+
+## #172 Seyit Onbaşı'nın sonu (15.12.2026, Duet)
+| sıra | araç | puan | gerekçe |
+|---|---|---|---|
+| 1 | Genspark (ChatGPT modeli) | 9 | Harp Mecmuası alt yazısındaki "Mehmed oğlu" ile künyedeki Abdurrahman farkını, haberdeki 172 ile levhadaki 1972 farkını yakaladı; aile anlatımı ile belgeyi ayırdı; Corbett'i okudu. Eksi: Shorts metni yazdı (istenmedi), birkaç kaynağı sadece arşiv özetinden gördü. |
+| 2 | Base44 (Solas) | 8,5 | Havran Belediyesi'ndeki "Göğsüme bir nişan taktılar" çelişkisini buldu (kendim açtım, doğru), Valilik 1934 ziyaretini ve görüşme yılı çelişkisini listeledi, tek kaynaklıları dürüstçe işaretledi. Eksi: Osman oğlu Ali belgesini kendisi görmeden açılışa koydu. |
+| 3 | Manus | 7,5 | Temkinli; AA ve Alan Başkanlığı metinlerine dayanıyor, açmadığını yazdı. Eksi: Havran Belediyesi'ndeki "boşalttılar" anlatımını görmedi. |
+| 4 | Başlıksız rapor (uygulama adı yok) | 6 | Genel çerçeve doğru, sonuç dengeli. Eksi: uygulama adı yok; 1923 Havran görüşmesini sadece arama sonucu açıklamasına dayandırdı. |

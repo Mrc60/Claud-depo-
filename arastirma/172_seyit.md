@@ -1,24 +1,25 @@
 # #172 Seyit Onbaşı'nın sonu (tahta mermi, kömürcülük, yoksulluk, 1939)
 
-## Özet (15.12.2026 10:4x, Hesap: Duet)
+## Özet (15.12.2026 11:3x, Hesap: Duet)
 - Onay: konu TEK1 14.12 22:36 "Seyit onbaşı nın sonu"; araştırma doğrulama TEK1 15.12 10:35 "Şimdi başlat" (DURUM.md). #171 Hesap 3'te (İşgüzar), bu yüzden numara 172.
-- Raporlar: 0 (arastirma/172_raporlar/ yok). Diğer araçlar için prompt hazır: arastirma/172_prompt.txt (kullanmak TEK1'in kararı).
-- Görsel taraması henüz yapılmadı: Hesap 3 #170 Fes'i bitirince (aynı iş akışı ve adaylar dalı). Ön bakış (14.12, sadece Commons kategori sayfası, lisans açılmadı): Category:Seyit_Çabuk 15 dosya; dönemden 2 görsel (Seyid_Onbashi.jpg = tahta maketle çekilen ünlü fotoğraf; Seyit Onbaşı (Harp Mecmuası).jpg), gerisi günümüz heykel/anıt ve müze topları. 2025'te Tarihi Alan Başkanlığı'nın bulduğu Edremit askerlik şubesi fotoğrafının lisansı bilinmiyor. Gereken ~12-15 görsel; eksik: savaş sonrası köy hayatı, kömürcülük, Havran 1930'lar, mezar.
-- Doğrulama: 16 iddia; 10 okundu, 6 çıkarıldı/tek kaynak (senaryoya girmez). Kendim açıp okuduğum kaynak 6 (TAŞ, TOR, AKS, HT, CUM, BIA) + 1 elenen (MG, yazar "kurgu bana ait" diyor).
-- Zayıf nokta: tahta mermi ve "bir daha kaldıramadı" bilgisinin tek akademik dayanağı TAŞ; TOR bu kısımda TAŞ'a dayanıyor (bağımsız değil), ikinci kaynak BIA popüler. Yoksulluk bilgisi akrabaların sözlü anlatımı (AKS) + BIA; HT "mütevazı bir hayat" diyor. Raporlarda ikinci akademik/birincil kaynak aranmalı (Harp Mecmuası sayısı, Özdemir 2015, 1914-1918-online).
-- Atatürk görüşmesi ve maaş reddi sadece aile anlatımı (aynı torun iki haberde), yerler çelişkili: senaryoya girmez.
-- Şehitli video DEĞİL (1939'da hastalıktan hayatını kaybetti); kapanış normal sabit cümle. Atatürk adı geçerse yorum riski.
+- Raporlar: 4 (Genspark/ChatGPT, Base44 Solas, Manus, başlıksız; arastirma/172_raporlar/, puanlar RAPOR_PUANLARI.md). TEK1 15.12 11:27 gönderdi.
+- Görsel taraması henüz yapılmadı: TEK1'in görsel kararı bekleniyor, Hesap 3 #170 Fes'i bitirince (aynı iş akışı ve adaylar dalı). Ön bakış (14.12, sadece Commons kategori sayfası, lisans açılmadı): dönemden 2 görsel (Seyid_Onbashi.jpg = ünlü pozlu fotoğraf; Harp Mecmuası 2. sayı kapağı), gerisi günümüz heykel/anıt. Raporlardan ek aday: HMS Ocean 1915 (AWM A05301), Rumeli Mecidiye tabyası kategorisi, Kocaseyit köyü (günümüz). 2025 askerlik fotoğrafının lisansı bilinmiyor. Gereken ~12-15 görsel; eksik: savaş sonrası köy hayatı, kömürcülük, zeytinyağı fabrikası, Havran 1930'lar.
+- Doğrulama: 22 iddia; 14 okundu, 8 çıkarıldı/tek kaynak/çelişkili (senaryoya girmez). Kendim açıp okuduğum kaynak 13 (TAŞ, TOR, AKS, HT, CUM, BIA, HB1, HB2, AA16, AA22, AA25, GH, BAL) + 1 elenen (MG).
+- Raporlarla düzelen: "Tahta maket" tek anlatım değil; Seyit'e atfedilen 1936 anlatımında mermi boşaltılıp sırtına verilmiş (HB2). Senaryoda sadece "fotoğraftaki mermi o gün taşıdığı dolu mermi değildi" denir. Madalya konusu çelişkili ("nişan taktılar" ↔ "madalya için dövüşmedik") → çıkarıldı.
+- Aile anlatımı (Atatürk'ün maaş teklifi ve ret, "orman serbest") birbirinden bağımsız üç akrabadan dört yayında var (AKS Bağcı, AA22 ve GH Yıkar, AA16 Özçetin); belge yok. Senaryoda "ailesinin anlattığına göre" diye, birebir söz verilmeden girer. Görüşmenin yılı (1923/1934) ve yeri (Havran/Balıkesir) çelişkili → yıl ve yer söylenmez.
+- Şehitli video DEĞİL (1939'da hastalıktan hayatını kaybetti); kapanış normal sabit cümle. Atatürk adı geçer: yorum riski.
 
 ## Vurucu bilgiler
-- Herkesin bildiği fotoğraftaki mermi gerçek değil; Harp Mecmuası için tahta bir mermi maketiyle çekildi | kaynak: TAŞ + BIA (2. kaynak popüler, raporlarda güçlendirilecek) | anahtar: tahta
-- Savaştan sonra o mermiyi ne kadar zorlansa da bir daha kaldıramadı | kaynak: TAŞ (+ TOR, TAŞ'a dayanıyor) | anahtar: kaldıramadı
-- 1918'de köyüne döndü; dağda odun kömürü yapıp Havran ve Edremit'te sattı | kaynak: AKS (akrabalar) + TOR | anahtar: kömür
-- en acı gerçek: akrabasının sözüyle "fakir geldi fakir gitti"; Aralık 1939'da 50 yaşında hayatını kaybetti | kaynak: AKS + BIA (yoksulluk), CUM + BIA (Aralık 1939), AKS + BIA (50 yaş) | anahtar: fakir
-- 2025'te askerlik şubesindeki kaydı ve torununun hiç görmediği bir fotoğrafı bulundu | kaynak: HT + CUM (aynı olay, Tarihi Alan Başkanlığı açıklaması) | anahtar: kayıt
+- Herkesin bildiği fotoğraftaki mermi, o gün taşıdığı dolu mermi değildi (tahta maket ya da boşaltılmış mermi) | kaynak: TAŞ + HB1 (tahta) ve HB2 (boşaltılmış, Seyit'e atfedilen 1936 anlatımı) | anahtar: dolu
+- Savaştan sonra o mermiyi bir daha kaldıramadı | kaynak: TAŞ + HB1 ("yerinden bile oynatamamıştır") | anahtar: kaldıramadı
+- Savaştan sonra dağda odun kömürü yapıp sattı, zeytinyağı fabrikasında hamallık yaptı | kaynak: HB1 + GH + AA16 (+ AKS kömür) | anahtar: hamallık
+- Ailesinin anlattığına göre Atatürk ona maaş teklif etti, o kabul etmedi; sadece ormanda serbestçe çalışmayı istedi | kaynak: AKS (Bağcı) + AA22 (Yıkar) + GH (Yıkar) + AA16 (Özçetin, "orman serbest") — aile anlatımı, belge yok | anahtar: maaş
+- en acı gerçek: hamallık yaptığı fabrikada üşüyüp zatürreye yakalandı ve 1 Aralık 1939'da 50 yaşında hayatını kaybetti; akrabası "fakir geldi fakir gitti" diyor | kaynak: GH + AA16 (zatürre, fabrika), HB1 + AA22 (1 Aralık 1939), AA22 + AKS (50 yaş), AKS + GH (fakir) | anahtar: zatürre
 
 ## Tartışma noktaları (iki taraf)
-- Efsane mi, belge mi: kaldırış olayı ATAM dergisinde (TAŞ) anlatılıyor ama dipnotsuz; ayrıntılar kaynaklar arasında çelişiyor (tek başına mı/yardımla mı; Ocean'ın dümenine mi, bacasına mı). Yorumda "uydurma" diyen ve savunan çıkar.
-- Devlet kahramanına sahip çıktı mı: savaştan sonra kömürcülük ve yoksulluk (aile anlatımı) ↔ aile anlatımına göre maaş teklifini kendisi reddetti (tek kaynak, senaryoya girmez; raporlarda aranacak).
+- Efsane mi, belge mi: kahramanlık 1915'te Harp Mecmuası kapağına girdi (BAL aktarımı) ve ATAM dergisinde anlatılıyor (TAŞ, dipnotsuz); ama fotoğraf sonradan çekilmiş bir poz, mermi dolu değil; ağırlık 215/220 okka, yardım alıp almadığı ve Ocean'a isabet kaynaklar arasında çelişiyor (raporlar: Corbett Ocean'ın mayına da çarptığını yazıyor).
+- Devlet kahramanına sahip çıktı mı: yoksulluk, hamallık, 50 yaşında zatürre ↔ aileye göre maaşı kendisi istemedi. Kapanış sorusu buradan kurulabilir.
+- Kapaktaki baba adı (Mehmed oğlu) ile kayıtlardaki ad (Abdurrahman) farklı: BAL + raporlar ↔ HB1; görsel taramasında kapak gözle kontrol edilecek, o zamana kadar senaryoya girmez.
 
 ## Kısaltmalar
 - TAŞ = Cemalettin Taşkıran, "18 Mart Çanakkale Deniz Savaşı", Atatürk Araştırma Merkezi Dergisi 25/73 (Mart 2009), s. 25-38 (dergipark article-file/994127) — ben okudum. Seyit paragraflarında dipnot yok.
@@ -31,23 +32,37 @@
 - WIK = en.wikipedia Seyit Çabuk — okudum, kaynak sayılmaz.
 - 1914-1918-online "Çabuk, Seyit Ali" — açılamadı (robot engeli); raporlarda okunması istenecek.
 - Özdemir 2015 kitabı, Harp Mecmuası özgün sayısı — okunmadı.
+- HB1 = Havran Belediyesi, "Seyit Onbaşı hakkında" (havran.bel.tr/seyit-onbasi/seyit-onbasi-hakkinda/) — ben okudum (15.12). Kaynak göstermiyor. Baba Abdurrahman, anne Emine; tahta mermi; bir daha kaldıramadı; kömür, zeytinyağı fabrikasında hamallık, sonra ayakkabı tamiri; 1 Aralık 1939, akciğer rahatsızlığı / zatürre.
+- HB2 = Havran Belediyesi, "Çanakkale Kahramanı Koca Seyit" (havran.bel.tr/seyit-onbasi/canakkale-kahramani-koca-seyit/) — ben okudum (15.12). Cumhuriyet 1936, Gıyas Yetkin "Bir Aslan Türk'ün Hatırası" aktarımı (özgün nüsha görülmedi): "Dolu mermiyi sırtıma kaldıramadım ... boşalttılar da öyle yüklendim", "Göğsüme bir nişan taktılar"; aynı sayfada "Biz madalya için, maaş için dövüşmedik".
+- AA22 = Anadolu Ajansı, "Türk askerinin kahramanlığının simgesi Seyit Onbaşı" (haber 2751795, ölümünün 83. yılı, 2022) — ben okudum. Torun Muhammet Yıkar: Atatürk maaş teklifi ve ret; 1 Aralık 1939, 50 yaş.
+- AA25 = Anadolu Ajansı, Hakan Firik, 01.12.2025 (haber 3759073) — ben okudum. Edremit Askerlik Şubesi 172 numaralı defter künyesi ve fotoğraf (Genspark levhada "Defter No: 1972" okuduğunu yazıyor; numara senaryoya girmez).
+- AA16 = Anadolu Ajansı, "Torunları Seyit Onbaşı'yı anlattı" (haber 539487), 18.03.2016 — ben okudum. Torun Özçetin: dağdan kömür, zeytinyağı fabrikasında çalışırken zatürre; Atatürk "orman serbest".
+- GH = Gerçek Hayat, "Dedem madalya bile istemedi", 14.03.2016 (Muhammet Yıkar, Şaban Çabuk) — ben okudum. Madalya/maaş istemedi, Atatürk emekli maaşı teklif etti, sadece ormanda çalışmak istedi; "Fakir geldi fakir gitti"; zeytinyağı fabrikasında hamallık yaparken üşüyüp zatürreden 50 yaşında öldü.
+- BAL = K. B. Baltay, ilimvemedeniyet.com, 18.03.2025 — ben okudum. Harp Mecmuası 2. sayı alt yazısının çevirisi: "Mehmed Oğlu Seyyid ... '215' kıyye ağırlığındaki mermiyi".
+- Açılamayanlar (15.12): Haber7 Bağcı haberi (site hata verdi; Bağcı'nın sözü AKS'te okundu), Balıkesir Valiliği "Atatürk'e kapılarını açan ev" ve Alan Başkanlığı heykel sayfası (robots.txt okunamadı), Atatürk Ansiklopedisi 599 (JavaScript), Commons Harp Mecmuası dosya sayfası ve görseli (Wikimedia 429), 1914-1918-online (robot engeli). Bunlar sadece raporlardaki aktarımla biliniyor.
 
 ## Doğrulama
 | iddia | kaynak 1 | kaynak 2 | durum |
 |---|---|---|---|
-| 1889'da Balıkesir Havran'a bağlı Çamlık köyünde doğdu | TOR | HT | okundu |
-| 18 Mart 1915'te Rumeli Mecidiye tabyasında vinç/mermi asansörü bozulunca yaklaşık 275 kg'lık mermileri sırtlayıp topa taşıdı | TAŞ ("yaklaşık 275 kg") | HT ("276 kg") | okundu |
-| Savaştan sonra mermiyi ne kadar zorlansa da kaldıramadı | TAŞ | BIA (TOR, TAŞ'a dayanıyor) | okundu; 2. bağımsız kaynak zayıf (popüler), raporlarda güçlendirilecek |
-| Bugünkü ünlü fotoğraf Harp Mecmuası için tahta mermi maketiyle çekildi | TAŞ | BIA | okundu; 2. kaynak popüler, raporlarda güçlendirilecek |
-| 1918'de köyüne döndü, odunculuk ve kömürcülükle geçindi | TOR | AKS ("Dağlarda kömür yapardı, satardı Havran, Edremit'e") | okundu |
-| Yoksul yaşadı | AKS ("Fakirdi adam, fakir geldi fakir gitti") | BIA ("50 yaşında yine yoksul") | okundu; senaryoda "yakınlarına göre" diye dayandırılır (HT: "mütevazı bir hayat") |
-| 1939'da hayatını kaybetti | TOR | HT | okundu |
-| Aralık 1939'da hayatını kaybetti | BIA ("Aralık 1939'da öldü") | CUM (1 Aralık ölüm yıl dönümü töreni) | okundu |
-| 50 yaşında hayatını kaybetti | AKS (torun Yıkar) | BIA | okundu |
-| 2025'te askerlik şubesi kaydı (172 numara) ve Edremit'te çekilmiş fotoğrafı bulundu | HT | CUM | okundu (aynı olayın iki haberi; açıklama Tarihi Alan Başkanlığı) |
-| Zatürreden hayatını kaybetti | AKS (torun) | WIK (sayılmaz) | tek kaynak, senaryoya girmez |
-| 1934 Soyadı Kanunu ile "Çabuk" soyadını aldı | TOR | WIK (sayılmaz) | tek kaynak, senaryoya girmez |
-| Atatürk ile görüştü | AKS (torun Yıkar) | CUM (aynı torun) | tek kaynak (aynı aile), senaryoya girmez |
-| Atatürk maaş teklif etti, "Paşam ben devlete etimi satmam" deyip reddetti, ormanı serbest istedi | AKS (Bağcı ve Yıkar; yer çelişkili: Balıkesir/Havran) | - | tek kaynak, senaryoya girmez |
-| Madalya almadı, "Biz madalya için, maaş için dövüşmedik" dedi | BIA | - | tek kaynak, senaryoya girmez |
-| Mermiyi tek başına mı, arkadaşı Ali'nin yardımıyla mı taşıdı; mermi Ocean'ın dümenine mi bacasına mı isabet etti | TOR "tek başına", TAŞ "dümen" ve "baca" | BIA "Ali'nin yardımıyla" | çelişkili ayrıntı, çıkarıldı |
+| 1889'da Balıkesir Havran'a bağlı Çamlık (eski adı Manastır) köyünde doğdu | TOR | HB1 (+ HT) | okundu |
+| Babası Abdurrahman, annesi Emine | HB1 | raporlar (Alan Başkanlığı aktarımı; sayfayı açamadım) | tek kaynak (okunan), senaryoya girmez |
+| 18 Mart 1915'te Rumeli Mecidiye tabyasında vinç bozulunca yaklaşık 275 kg'lık mermileri sırtlayıp topa taşıdı | TAŞ ("yaklaşık 275 kg") | HT ("276 kg") + HB1 | okundu; 1936 aktarımında 220 okka da var, kesin kilo yerine "yaklaşık 275 kilo" |
+| Savaştan sonra mermiyi bir daha kaldıramadı | TAŞ | HB1 ("yerinden bile oynatamamıştır") | okundu |
+| Ünlü fotoğraftaki mermi o gün taşıdığı dolu mermi değildi | TAŞ ve HB1 (tahta maket) | HB2 (Seyit'e atfedilen 1936 anlatımı: "boşalttılar da öyle yüklendim") | okundu; tahta mı boş mu belirsiz, senaryoda sadece "dolu değildi" |
+| Fotoğraf 1915'te Harp Mecmuası 2. sayısında yayımlandı | TAŞ (Harp Mecmuası için çekildi) | BAL (2. sayı, ilk sayfa) | okundu |
+| 1918'de köyüne döndü, odun kömürü yapıp Havran ve Edremit'te sattı | AKS | HB1 (+ TOR, AA16) | okundu |
+| Zeytinyağı fabrikasında hamallık yaptı | HB1 | GH (+ AA16) | okundu |
+| Yoksul yaşadı ("fakir geldi fakir gitti") | AKS (Keser) | GH (Yıkar, Çabuk) | okundu; akrabaların sözü olarak verilir |
+| Ailesine göre Atatürk maaş teklif etti, kabul etmedi; ormanda serbestçe çalışmayı istedi | AKS (Bağcı) + AA22 (Yıkar) | GH (Yıkar) + AA16 (Özçetin "orman serbest") | okundu; aile anlatımı, belge yok, "ailesinin anlattığına göre" diye; birebir söz kullanılmaz |
+| Fabrikada çalışırken üşüyüp zatürreye yakalandı | GH | AA16 (+ HB1 "zatürreye yakalanmış") | okundu |
+| 1 Aralık 1939'da hayatını kaybetti | HB1 | AA22 (+ CUM yıl dönümü töreni) | okundu |
+| 50 yaşında hayatını kaybetti | AA22 | AKS (+ GH) | okundu |
+| 2025'te Edremit Askerlik Şubesi kaydı ve torununun hiç görmediği fotoğrafı bulundu | AA25 | HT + CUM | okundu; defter numarası (172/1972) çelişkili, numara söylenmez |
+| 1934 Soyadı Kanunu ile "Çabuk" soyadını aldı | TOR | raporlar (Alan Başkanlığı aktarımı) | tek kaynak (okunan), senaryoya girmez |
+| Harp Mecmuası alt yazısında "Mehmed oğlu" yazıyor, kayıtlarda baba Abdurrahman | BAL (alt yazı çevirisi) | HB1 (Abdurrahman) | çelişki; kapak gözle görülmeden senaryoya girmez |
+| Madalya: "Göğsüme bir nişan taktılar" ↔ "Biz madalya için, maaş için dövüşmedik" | HB2 (1936 aktarımı) | HB2 + GH + BIA | çelişkili, çıkarıldı |
+| Mermiyi tek başına mı, Ali'nin yardımıyla mı taşıdı; Konyalı Osman oğlu Ali de mermi taşıdı | TOR "tek başına"; HB1 Ali'den yardım istiyor; HB2 Niğdeli Ali | Osman oğlu Ali sadece 1914-1918-online aktarımı (açamadım) | çelişkili, çıkarıldı |
+| Mermi Ocean'ın dümenine/bacasına isabet etti | TAŞ (iki farklı ifade) | Genspark: Corbett mayın ve top ateşi diyor, isabeti Seyit'e bağlamıyor | çelişkili, çıkarıldı |
+| Atatürk ile görüşmenin yılı (1923/1934) ve yeri (Havran/Balıkesir) | AKS (iki akraba farklı yer) | Base44: Valilik 14 Nisan 1934 (açamadım); başlıksız rapor: 1923 | çelişkili, yıl ve yer çıkarıldı |
+| Ömrünün geri kalanında ayakkabı tamiri yaptı | HB1 | - | tek kaynak, senaryoya girmez |
+| Kurtuluş Savaşı'na (Büyük Taarruz) katıldı | HB2 | - | tek kaynak, senaryoya girmez |
