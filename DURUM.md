@@ -958,3 +958,5 @@ ONAY 171 görsel tarama: TEK1 23:40 "Taramayı başlat" Hesap: 3
 - ONAY 172 Atatürk görseli: TEK1 00:35 "İstersen atatürk geçen yerde de atatürkü koy 5 sn ye zaman kazanırız" (maaş cümlesi, ~5 sn; Seyit ile birlikte görüşme fotoğrafı değil, tek portre). Hesap: 3
 - 172 görseller indi (assets/belgeler/172_*), kontrol.py gorsel: eski bölümlerle tekrar yok; 1 HATA: Harp Mecmuası kapağı = Seyit fotoğrafı (aynı foto). Sahne panosu TEK1e (15 numara, 13-15 depodaki kullanılmamış Atatürk portreleri). Sahne onayı bekleniyor. Hesap: 3
 - ONAY 172 Atatürk görseli: TEK1 00:46 "Atatürkün sadece 14 teki görselini kullan" (108_mk_portre → 172_mustafa_kemal_portre.jpg; 12 davet görseli çıkarıldı). Boşluk planı onayı bekleniyor. Hesap: 3
+- ONAY 172 sahne süresi: TEK1 00:48 "Uzun kalmasına gerek yok hepsini eşit yapsan bile olur 5 sn is hepsini 6 sn çıkar gibi" (sahneler ~5-6 sn eşit; görseller farklı kırpımla tekrar kullanılabilir, image.onay.tekrar bu sözle). Hesap: 3
+- 172 bölüm JSON (19 sahne, ~5-6 sn; kontrol.py bolum 0 hata, 22 uyarı: TEK1 onaylı tekrarlar, küçük görsel) + video üretimi başlatıldı. Atatürk 108_mk_portre (ilk kullanım). Hesap: 3

@@ -1,0 +1,882 @@
+{
+ "series": "Sıradan Değil",
+ "voice": "ana",
+ "takip_cagrisi": false,
+ "surum": 1,
+ "episode": 172,
+ "slug": "seyit",
+ "title": "Seyit Onbaşı'nın sonu",
+ "youtube_title": "",
+ "youtube_description": "",
+ "sources": [
+  "C. Taşkıran, 18 Mart Çanakkale Deniz Savaşı, ATAM Dergisi 25/73 (2009)",
+  "Havran Belediyesi, Seyit Onbaşı",
+  "Anadolu Ajansı (2016, 2022)",
+  "Gerçek Hayat (2016)",
+  "Çanakkale Savaşları Gelibolu Tarihi Alan Başkanlığı"
+ ],
+ "acilis": "SEYİT ONBAŞI\nSONRA NE OLDU?",
+ "dis_ses": {
+  "file": "assets/ses/172_seyit.mp3",
+  "kesimler": [
+   [
+    [
+     0.0,
+     5.16
+    ]
+   ],
+   [
+    [
+     5.16,
+     9.68
+    ]
+   ],
+   [
+    [
+     9.68,
+     15.42
+    ]
+   ],
+   [
+    [
+     15.42,
+     20.22
+    ]
+   ],
+   [
+    [
+     20.22,
+     27.46
+    ]
+   ],
+   [
+    [
+     27.46,
+     32.22
+    ]
+   ],
+   [
+    [
+     32.22,
+     36.94
+    ]
+   ],
+   [
+    [
+     36.94,
+     42.04
+    ]
+   ],
+   [
+    [
+     42.04,
+     47.4
+    ]
+   ],
+   [
+    [
+     47.4,
+     52.6
+    ]
+   ],
+   [
+    [
+     52.6,
+     57.46
+    ]
+   ],
+   [
+    [
+     57.46,
+     62.92
+    ]
+   ],
+   [
+    [
+     62.92,
+     69.04
+    ]
+   ],
+   [
+    [
+     69.04,
+     75.84
+    ]
+   ],
+   [
+    [
+     75.84,
+     81.46
+    ]
+   ],
+   [
+    [
+     81.46,
+     89.2
+    ]
+   ],
+   [
+    [
+     89.2,
+     93.8
+    ]
+   ],
+   [
+    [
+     93.8,
+     99.16
+    ]
+   ],
+   [
+    [
+     99.16,
+     106.84
+    ]
+   ]
+  ]
+ },
+ "segments": [
+  {
+   "say": "Savaş meydanında yüzlerce kiloluk mermileri sırtında taşıyan bir kahraman.",
+   "caption": "Savaş meydanında yüzlerce kiloluk mermileri sırtında taşıyan bir kahraman.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Silahlı Osmanlı askerleri",
+   "bolumler": [
+    {
+     "start": 0.0,
+     "end": 2.74,
+     "n": 5
+    },
+    {
+     "start": 2.74,
+     "end": 5.16,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/172_osmanli_asker_bain.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.08,
+     0,
+     0.45,
+     0.86
+    ],
+    "baslik": "Silahlı Osmanlı askerleri, Bain News Service (LOC) · Commons, kamu malı",
+    "kaynak": "Silahlı Osmanlı askerleri, Bain News Service (LOC) · Commons, kamu malı",
+    "lisans": "PD",
+    "onay": {
+     "tekrar": "TEK1 16.12 00:48 'hepsini eşit yapsan bile olur ... 6 sn çıkar gibi' (aynı görsel farklı kırpımla)"
+    }
+   }
+  },
+  {
+   "say": "Savaş bittikten sonraysa kendi hayatının yükünü omuzladı. Seyit",
+   "caption": "Savaş bittikten sonraysa kendi hayatının yükünü omuzladı. Seyit",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Atlı ve yaya Osmanlı askerleri",
+   "bolumler": [
+    {
+     "start": 5.16,
+     "end": 7.74,
+     "n": 5
+    },
+    {
+     "start": 7.74,
+     "end": 9.68,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/172_osmanli_geri_hizmet_1917.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.4,
+     0,
+     0.8,
+     1
+    ],
+    "baslik": "Geri hizmetteki Osmanlı askerleri, 1917 · Commons, kamu malı",
+    "kaynak": "Geri hizmetteki Osmanlı askerleri, 1917 · Commons, kamu malı",
+    "lisans": "PD",
+    "onay": {
+     "tekrar": "TEK1 16.12 00:48 'hepsini eşit yapsan bile olur ... 6 sn çıkar gibi' (aynı görsel farklı kırpımla)"
+    }
+   }
+  },
+  {
+   "say": "Onbaşıyı hepimiz sırtında koca bir top mermisiyle çekilen o fotoğraftan tanıyoruz.",
+   "caption": "Onbaşı'yı hepimiz sırtında koca bir top mermisiyle çekilen o fotoğraftan tanıyoruz.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Harp Mecmuası kapağında Seyit'in mermili fotoğrafı",
+   "bolumler": [
+    {
+     "start": 9.68,
+     "end": 12.24,
+     "n": 5
+    },
+    {
+     "start": 12.24,
+     "end": 14.38,
+     "n": 5
+    },
+    {
+     "start": 14.38,
+     "end": 15.42,
+     "n": 1
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/172_harp_mecmuasi_kapak.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Harp Mecmuası, sayı 2, Aralık 1915, kapak · Commons, kamu malı",
+    "kaynak": "Harp Mecmuası, sayı 2, Aralık 1915, kapak · Commons, kamu malı",
+    "lisans": "PD",
+    "yaklas": {
+     "hedef": [
+      0.5,
+      0.42
+     ],
+     "son": 0.45
+    },
+    "onay": {
+     "tekrar": "TEK1 16.12 00:48 'hepsini eşit yapsan bile olur ... 6 sn çıkar gibi' (aynı görsel farklı kırpımla)",
+     "benzer": "Harp Mecmuası kapağı ile Seyit fotoğrafı aynı foto; TEK1 16.12 00:48 'hepsini eşit yapsan bile olur ... 6 sn çıkar gibi' (aynı görsel farklı kırpımla)"
+    }
+   }
+  },
+  {
+   "say": "Ancak o fotoğraftaki mermi, savaşta taşıdığı dolu mermi değildi.",
+   "caption": "Ancak o fotoğraftaki mermi, savaşta taşıdığı dolu mermi değildi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Seyit Onbaşı sırtında top mermisiyle",
+   "bolumler": [
+    {
+     "start": 15.42,
+     "end": 18.02,
+     "n": 5
+    },
+    {
+     "start": 18.02,
+     "end": 20.22,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/172_seyit_foto_1915.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.12,
+     0,
+     0.88,
+     1
+    ],
+    "baslik": "Seyit Onbaşı sırtında mermiyle, 1915 · Commons, kamu malı",
+    "kaynak": "Seyit Onbaşı sırtında mermiyle, 1915 · Commons, kamu malı",
+    "lisans": "PD",
+    "onay": {
+     "tekrar": "TEK1 16.12 00:48 'hepsini eşit yapsan bile olur ... 6 sn çıkar gibi' (aynı görsel farklı kırpımla)",
+     "benzer": "Harp Mecmuası kapağı ile Seyit fotoğrafı aynı foto; TEK1 16.12 00:48 'hepsini eşit yapsan bile olur ... 6 sn çıkar gibi' (aynı görsel farklı kırpımla)"
+    }
+   }
+  },
+  {
+   "say": "Çanakkalede mermiyi topa kaldıran vinç bozulunca, yaklaşık 275 kiloluk mermileri sırtlayarak taşıdı.",
+   "caption": "Çanakkale'de mermiyi topa kaldıran vinç bozulunca, yaklaşık 275 kiloluk mermileri sırtlayarak taşıdı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "İki Osmanlı topçu subayı ve büyük kıyı topu",
+   "bolumler": [
+    {
+     "start": 20.22,
+     "end": 22.66,
+     "n": 5
+    },
+    {
+     "start": 22.66,
+     "end": 26.24,
+     "n": 5
+    },
+    {
+     "start": 26.24,
+     "end": 27.46,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/172_osmanli_topcu_1915.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.42,
+     0,
+     0.88,
+     1
+    ],
+    "baslik": "Osmanlı topçu subayları ve kıyı topu, 1915 · Commons, kamu malı",
+    "kaynak": "Osmanlı topçu subayları ve kıyı topu, 1915 · Commons, kamu malı",
+    "lisans": "PD",
+    "onay": {
+     "tekrar": "TEK1 16.12 00:48 'hepsini eşit yapsan bile olur ... 6 sn çıkar gibi' (aynı görsel farklı kırpımla)"
+    }
+   }
+  },
+  {
+   "say": "O gün İngiliz ve Fransız donanması Çanakkale Boğazını geçemedi.",
+   "caption": "O gün İngiliz ve Fransız donanması Çanakkale Boğazı'nı geçemedi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Boğazda batan Bouvet zırhlısı",
+   "bolumler": [
+    {
+     "start": 27.46,
+     "end": 29.44,
+     "n": 5
+    },
+    {
+     "start": 29.44,
+     "end": 32.22,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/172_bouvet_devriliyor.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.29,
+     0,
+     0.71,
+     1
+    ],
+    "baslik": "Fransız zırhlısı Bouvet devriliyor, 18 Mart 1915 · Commons, kamu malı",
+    "kaynak": "Fransız zırhlısı Bouvet devriliyor, 18 Mart 1915 · Commons, kamu malı",
+    "lisans": "PD"
+   }
+  },
+  {
+   "say": "Üç büyük zırhlısı battı ve donanma geri çekildi. Fotoğrafı çekilmek",
+   "caption": "Üç büyük zırhlısı battı ve donanma geri çekildi. Fotoğrafı çekilmek",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Yan yatmış İngiliz zırhlısı Irresistible",
+   "bolumler": [
+    {
+     "start": 32.22,
+     "end": 34.14,
+     "n": 5
+    },
+    {
+     "start": 34.14,
+     "end": 36.94,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/172_irresistible_terk.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.26,
+     0,
+     0.65,
+     1
+    ],
+    "baslik": "HMS Irresistible terk ediliyor, 18 Mart 1915 · Royal Navy, Commons, kamu malı",
+    "kaynak": "HMS Irresistible terk ediliyor, 18 Mart 1915 · Royal Navy, Commons, kamu malı",
+    "lisans": "PD",
+    "onay": {
+     "tekrar": "TEK1 16.12 00:48 'hepsini eşit yapsan bile olur ... 6 sn çıkar gibi' (aynı görsel farklı kırpımla)"
+    }
+   }
+  },
+  {
+   "say": "istendiğindeyse bütün çabasına rağmen o mermiyi bir daha kaldıramadı.",
+   "caption": "istendiğindeyse bütün çabasına rağmen o mermiyi bir daha kaldıramadı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Harp Mecmuası kapağında Seyit'in mermili fotoğrafı",
+   "bolumler": [
+    {
+     "start": 36.94,
+     "end": 39.86,
+     "n": 5
+    },
+    {
+     "start": 39.86,
+     "end": 42.04,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/172_harp_mecmuasi_kapak.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Harp Mecmuası, sayı 2, Aralık 1915, kapak · Commons, kamu malı",
+    "kaynak": "Harp Mecmuası, sayı 2, Aralık 1915, kapak · Commons, kamu malı",
+    "lisans": "PD",
+    "yaklas": {
+     "hedef": [
+      0.5,
+      0.9
+     ],
+     "son": 0.4
+    },
+    "onay": {
+     "tekrar": "TEK1 16.12 00:48 'hepsini eşit yapsan bile olur ... 6 sn çıkar gibi' (aynı görsel farklı kırpımla)",
+     "benzer": "Harp Mecmuası kapağı ile Seyit fotoğrafı aynı foto; TEK1 16.12 00:48 'hepsini eşit yapsan bile olur ... 6 sn çıkar gibi' (aynı görsel farklı kırpımla)"
+    }
+   }
+  },
+  {
+   "say": "Savaştan sonra köyüne döndü. Dağda odun kömürü yaptı, Havranda sattı.",
+   "caption": "Savaştan sonra köyüne döndü. Dağda odun kömürü yaptı, Havran'da sattı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Atlı ve yaya Osmanlı askerleri",
+   "bolumler": [
+    {
+     "start": 42.04,
+     "end": 44.6,
+     "n": 5
+    },
+    {
+     "start": 44.6,
+     "end": 47.4,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/172_osmanli_geri_hizmet_1917.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.15,
+     0,
+     0.55,
+     1
+    ],
+    "baslik": "Geri hizmetteki Osmanlı askerleri, 1917 · Commons, kamu malı",
+    "kaynak": "Geri hizmetteki Osmanlı askerleri, 1917 · Commons, kamu malı",
+    "lisans": "PD",
+    "onay": {
+     "tekrar": "TEK1 16.12 00:48 'hepsini eşit yapsan bile olur ... 6 sn çıkar gibi' (aynı görsel farklı kırpımla)"
+    }
+   }
+  },
+  {
+   "say": "Ardından bir zeytinyağı fabrikasında hamallık yaparak geçimini sağladı. Yani bir",
+   "caption": "Ardından bir zeytinyağı fabrikasında hamallık yaparak geçimini sağladı. Yani bir",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Sırtında yük taşıyan hamal",
+   "bolumler": [
+    {
+     "start": 47.4,
+     "end": 50.08,
+     "n": 5
+    },
+    {
+     "start": 50.08,
+     "end": 52.6,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/172_galata_hamal_1923.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.42,
+     0.16,
+     0.58,
+     0.37
+    ],
+    "baslik": "Sırtında yük taşıyan hamal, İstanbul 1923 · F. Carpenter, LOC, kamu malı",
+    "kaynak": "Sırtında yük taşıyan hamal, İstanbul 1923 · F. Carpenter, LOC, kamu malı",
+    "lisans": "PD",
+    "onay": {
+     "tekrar": "TEK1 16.12 00:48 'hepsini eşit yapsan bile olur ... 6 sn çıkar gibi' (aynı görsel farklı kırpımla)"
+    }
+   }
+  },
+  {
+   "say": "zamanlar cephede mermi taşıyan sırtı, bu kez ekmeği için yük taşıdı.",
+   "caption": "zamanlar cephede mermi taşıyan sırtı, bu kez ekmeği için yük taşıdı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Seyit Onbaşı sırtında top mermisiyle",
+   "bolumler": [
+    {
+     "start": 52.6,
+     "end": 55.36,
+     "n": 5
+    },
+    {
+     "start": 55.36,
+     "end": 56.86,
+     "n": 5
+    },
+    {
+     "start": 56.86,
+     "end": 57.46,
+     "n": 1
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/172_seyit_foto_1915.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.35,
+     0.08,
+     0.85,
+     0.68
+    ],
+    "baslik": "Seyit Onbaşı sırtında mermiyle, 1915 · Commons, kamu malı",
+    "kaynak": "Seyit Onbaşı sırtında mermiyle, 1915 · Commons, kamu malı",
+    "lisans": "PD",
+    "onay": {
+     "tekrar": "TEK1 16.12 00:48 'hepsini eşit yapsan bile olur ... 6 sn çıkar gibi' (aynı görsel farklı kırpımla)",
+     "benzer": "Harp Mecmuası kapağı ile Seyit fotoğrafı aynı foto; TEK1 16.12 00:48 'hepsini eşit yapsan bile olur ... 6 sn çıkar gibi' (aynı görsel farklı kırpımla)"
+    }
+   }
+  },
+  {
+   "say": "Ailesinin anlattığına göre Atatürk ona maaş teklif etti. Ancak Seyit Onbaşı",
+   "caption": "Ailesinin anlattığına göre Atatürk ona maaş teklif etti. Ancak Seyit Onbaşı",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Mustafa Kemal Paşa portresi",
+   "bolumler": [
+    {
+     "start": 57.46,
+     "end": 60.34,
+     "n": 5
+    },
+    {
+     "start": 60.34,
+     "end": 62.54,
+     "n": 5
+    },
+    {
+     "start": 62.54,
+     "end": 62.92,
+     "n": 1
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/108_mk_portre.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.17,
+     0.04,
+     0.85,
+     0.9
+    ],
+    "baslik": "Mustafa Kemal Paşa, 1918, Agence Rol · BnF, kamu malı",
+    "kaynak": "Mustafa Kemal Paşa, 1918, Agence Rol · BnF, kamu malı",
+    "lisans": "PD",
+    "onay": {
+     "tekrar": "108_mk_portre depoda var ama hiçbir bölümde kullanılmadı (episodes grep boş); TEK1 16.12 00:46 'Atatürkün sadece 14 teki görselini kullan'"
+    }
+   }
+  },
+  {
+   "say": "kabul etmedi. Tek isteği, ormanda kimse kendisine engel olmadan çalışabilmekti.",
+   "caption": "kabul etmedi. Tek isteği, ormanda kimse kendisine engel olmadan çalışabilmekti.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Silahlı Osmanlı askerleri",
+   "bolumler": [
+    {
+     "start": 62.92,
+     "end": 65.7,
+     "n": 5
+    },
+    {
+     "start": 65.7,
+     "end": 69.04,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/172_osmanli_asker_bain.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.55,
+     0,
+     0.92,
+     0.86
+    ],
+    "baslik": "Silahlı Osmanlı askerleri, Bain News Service (LOC) · Commons, kamu malı",
+    "kaynak": "Silahlı Osmanlı askerleri, Bain News Service (LOC) · Commons, kamu malı",
+    "lisans": "PD",
+    "onay": {
+     "tekrar": "TEK1 16.12 00:48 'hepsini eşit yapsan bile olur ... 6 sn çıkar gibi' (aynı görsel farklı kırpımla)"
+    }
+   }
+  },
+  {
+   "say": "Hayatının sonu da yoksulluk içinde geldi. Fabrikada çalışırken üşüttü. zatürreye yakalandı.",
+   "caption": "Hayatının sonu da yoksulluk içinde geldi. Fabrikada çalışırken üşüttü. zatürreye yakalandı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Sırtında yük taşıyan hamal",
+   "bolumler": [
+    {
+     "start": 69.04,
+     "end": 71.08,
+     "n": 5
+    },
+    {
+     "start": 71.08,
+     "end": 74.78,
+     "n": 5
+    },
+    {
+     "start": 74.78,
+     "end": 75.84,
+     "n": 1
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/172_galata_hamal_1923.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.4,
+     0.155,
+     0.6,
+     0.39
+    ],
+    "baslik": "Sırtında yük taşıyan hamal, İstanbul 1923 · F. Carpenter, LOC, kamu malı",
+    "kaynak": "Sırtında yük taşıyan hamal, İstanbul 1923 · F. Carpenter, LOC, kamu malı",
+    "lisans": "PD",
+    "onay": {
+     "tekrar": "TEK1 16.12 00:48 'hepsini eşit yapsan bile olur ... 6 sn çıkar gibi' (aynı görsel farklı kırpımla)"
+    }
+   }
+  },
+  {
+   "say": "1 Aralık 1939da, henüz 50 yaşındayken hayatını kaybetti.",
+   "caption": "1 Aralık 1939'da, henüz 50 yaşındayken hayatını kaybetti.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Seyit Çabuk mezar taşı, 1889-1939",
+   "bolumler": [
+    {
+     "start": 75.84,
+     "end": 78.88,
+     "n": 5
+    },
+    {
+     "start": 78.88,
+     "end": 81.46,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/172_seyit_mezar_tasi_gunumuz.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.12,
+     0.05,
+     1.0,
+     0.8
+    ],
+    "baslik": "Seyit Onbaşı'nın mezar taşı, Havran (günümüz) · hakan kozan, Commons, CC BY 3.0",
+    "kaynak": "Seyit Onbaşı'nın mezar taşı, Havran (günümüz) · hakan kozan, Commons, CC BY 3.0",
+    "lisans": "CC BY 3.0",
+    "onay": {
+     "tekrar": "TEK1 16.12 00:48 'hepsini eşit yapsan bile olur ... 6 sn çıkar gibi' (aynı görsel farklı kırpımla)",
+     "renkli": "TEK1 15.12 21:11 '8 9 10 senaryoya uygunsa kullanılsın' (mezar taşı, günümüz)"
+    }
+   }
+  },
+  {
+   "say": "Akrabalarının onun hayatını anlatan cümlesi ise çok çarpıcı. Fakir geldi, fakir gitti.",
+   "caption": "Akrabalarının onun hayatını anlatan cümlesi ise çok çarpıcı. Fakir geldi, fakir gitti.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Seyit Çabuk mezar taşı, 1889-1939",
+   "bolumler": [
+    {
+     "start": 81.46,
+     "end": 84.28,
+     "n": 5
+    },
+    {
+     "start": 84.28,
+     "end": 87.8,
+     "n": 5
+    },
+    {
+     "start": 87.8,
+     "end": 89.2,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/172_seyit_mezar_tasi_gunumuz.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.2,
+     0.08,
+     0.9,
+     0.6
+    ],
+    "baslik": "Seyit Onbaşı'nın mezar taşı, Havran (günümüz) · hakan kozan, Commons, CC BY 3.0",
+    "kaynak": "Seyit Onbaşı'nın mezar taşı, Havran (günümüz) · hakan kozan, Commons, CC BY 3.0",
+    "lisans": "CC BY 3.0",
+    "onay": {
+     "tekrar": "TEK1 16.12 00:48 'hepsini eşit yapsan bile olur ... 6 sn çıkar gibi' (aynı görsel farklı kırpımla)",
+     "renkli": "TEK1 15.12 21:11 '8 9 10 senaryoya uygunsa kullanılsın' (mezar taşı, günümüz)"
+    }
+   }
+  },
+  {
+   "say": "Sizce Seyit Onbaşının maaşı reddetmesi onurlu bir tercih miydi?",
+   "caption": "Sizce Seyit Onbaşı'nın maaşı reddetmesi onurlu bir tercih miydi?",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Seyit Onbaşı sırtında top mermisiyle",
+   "bolumler": [
+    {
+     "start": 89.2,
+     "end": 91.84,
+     "n": 5
+    },
+    {
+     "start": 91.84,
+     "end": 93.8,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/172_seyit_foto_1915.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.12,
+     0,
+     0.88,
+     1
+    ],
+    "baslik": "Seyit Onbaşı sırtında mermiyle, 1915 · Commons, kamu malı",
+    "kaynak": "Seyit Onbaşı sırtında mermiyle, 1915 · Commons, kamu malı",
+    "lisans": "PD",
+    "onay": {
+     "tekrar": "TEK1 16.12 00:48 'hepsini eşit yapsan bile olur ... 6 sn çıkar gibi' (aynı görsel farklı kırpımla)",
+     "benzer": "Harp Mecmuası kapağı ile Seyit fotoğrafı aynı foto; TEK1 16.12 00:48 'hepsini eşit yapsan bile olur ... 6 sn çıkar gibi' (aynı görsel farklı kırpımla)"
+    }
+   }
+  },
+  {
+   "say": "Yoksa devlet bu kahramana sahip çıkmak için daha fazla ısrar etmeli miydi?",
+   "caption": "Yoksa devlet bu kahramana sahip çıkmak için daha fazla ısrar etmeli miydi?",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "İki Osmanlı topçu subayı ve büyük kıyı topu",
+   "bolumler": [
+    {
+     "start": 93.8,
+     "end": 96.0,
+     "n": 5
+    },
+    {
+     "start": 96.0,
+     "end": 97.86,
+     "n": 5
+    },
+    {
+     "start": 97.86,
+     "end": 99.16,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/172_osmanli_topcu_1915.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.05,
+     0,
+     0.51,
+     1
+    ],
+    "baslik": "Osmanlı topçu subayları ve kıyı topu, 1915 · Commons, kamu malı",
+    "kaynak": "Osmanlı topçu subayları ve kıyı topu, 1915 · Commons, kamu malı",
+    "lisans": "PD",
+    "onay": {
+     "tekrar": "TEK1 16.12 00:48 'hepsini eşit yapsan bile olur ... 6 sn çıkar gibi' (aynı görsel farklı kırpımla)"
+    }
+   }
+  },
+  {
+   "say": "Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "caption": "Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Yan yatmış İngiliz zırhlısı Irresistible",
+   "bolumler": [
+    {
+     "start": 99.16,
+     "end": 102.56,
+     "n": 5
+    },
+    {
+     "start": 102.56,
+     "end": 105.66,
+     "n": 5
+    },
+    {
+     "start": 105.66,
+     "end": 106.84,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/172_irresistible_terk.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.55,
+     0,
+     0.94,
+     1
+    ],
+    "baslik": "HMS Irresistible terk ediliyor, 18 Mart 1915 · Royal Navy, Commons, kamu malı",
+    "kaynak": "HMS Irresistible terk ediliyor, 18 Mart 1915 · Royal Navy, Commons, kamu malı",
+    "lisans": "PD",
+    "onay": {
+     "tekrar": "TEK1 16.12 00:48 'hepsini eşit yapsan bile olur ... 6 sn çıkar gibi' (aynı görsel farklı kırpımla)"
+    }
+   }
+  }
+ ]
+}
