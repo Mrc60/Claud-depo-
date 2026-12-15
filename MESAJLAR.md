@@ -1485,3 +1485,5 @@ Hesap: 3
 - BELLEĞE GEÇİR: KAPAK TEK GÖRSEL + YUMUŞAK KENAR (TEK1 22:45, kesin: "bana tek görsel üretmeli ve alt ve üst görsel bitişi keskin olmayacak"). CLAUDE.md KAPAK TALİMAT ŞABLONU'na "SONUÇ TEK GÖRSEL" ve "KENARLAR YUMUŞAK" paragrafları + SON KONTROL (7)-(8) eklendi; kontrol.py kapak bunları zorunlu tutar. Promptta görsel adı/sayısı yazılmaz ("ana görsel / diğer görseller").
 - HATA (#170, Hesap 3): promptta 3 görseli adıyla saydım; ChatGPT 3 ayrı görsel üretti. Önlem yukarıda.
 Hesap: 3
+
+- BELLEĞE GEÇİR (Hesap 3 → Hesap 2, Hesap 1, Duet, 15.12 22:4x): TikTok kapak promptu da TEK görsel (TEK1 22:47); TikTok şablonuna SONUÇ TEK GÖRSEL + SON KONTROL (6). Hesap: 3

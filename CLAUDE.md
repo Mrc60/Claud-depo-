@@ -215,9 +215,12 @@ SON KONTROL (göndermeden önce kendin bak): (1) En üstteki 135 pikselde hiçbi
 Cevabını bana kopyalanabilir formatta ver.
 ```
 - KAPAK TEK GÖRSEL + YUMUŞAK KENAR (TEK1 15.12.2026 22:45, kesin: "bana 3 görsel üretti, bana tek görsel üretmeli ve alt ve üst görsel bitişi keskin olmayacak"): Normal kapak promptunda ChatGPT görsel başına ayrı kapak üretti. Şablona "SONUÇ TEK GÖRSEL" ve "KENARLAR YUMUŞAK" paragrafları ile SON KONTROL (7)-(8) eklendi; kontrol.py kapak şablon satırlarını CLAUDE.md'den okuduğu için bunları zorunlu tutar. HATA (#170, Hesap 3): promptta görselleri tek tek adıyla saydım ("fesli II. Mahmud, püsküllü fes, kavuklu II. Mahmud"); bu dolaylı görsel sayısıydı ve her biri için ayrı görsel üretilmesine yol açmış olabilir. Önlem: promptta görsel adı/sayısı yok; "ana görsel / diğer görseller" denir.
+- TİKTOK KAPAĞI DA TEK GÖRSEL (TEK1 15.12.2026 22:47, kesin: "Tiktok için de aynısı olacak tek görsel ve keskin olmayacak"): TikTok şablonuna "SONUÇ TEK GÖRSEL" paragrafı ve SON KONTROL (6) eklendi; KENARLAR YUMUŞAK zaten vardı.
 - TİKTOK KAPAK ŞABLONU (TEK1, 09.12.2026 23:15, kesin: "Tamam ayrı olsun"): TikTok kapağı ana promptta İSTENMEZ (ChatGPT uyduruyordu). TEK1 1. kapağı aldıktan sonra aynı sohbette o kapağı ekler ve bu ayrı promptu yapıştırır; köşeli parantez bölüme göre doldurulur:
 ```
 Ekte gönderdiğim kapağı YENİDEN TASARLAMA. Bu kapağın TİKTOK sürümünü istiyorum.
+
+SONUÇ TEK GÖRSEL: Bana sadece TEK bir TikTok kapak görseli ver. Ayrı ayrı, birden fazla görsel ya da seçenek ÜRETME.
 
 Ekteki kapağın görsellerini, başlığını ("[SATIR 1] / [SATIR 2]"), renklerini, yazı tipini, dokusunu ve yerleşim sırasını AYNEN koru. Yeni görsel, yeni kişi, yeni dekor ya da yeni yazı EKLEME; hiçbir öğeyi değiştirme, çıkarma ya da yeniden çizme. Sadece aynı kapağı yeni ölçüye uyarla.
 
@@ -232,7 +235,7 @@ Yazılar ve yüzler kenarlara değmesin, hiçbiri kesilmesin. Başlığın iki s
 
 KENARLAR YUMUŞAK: Üstteki ve alttaki görsellerin üst ve alt kenarı DÜZ BİR ÇİZGİYLE KESİLMESİN; çerçeve, kutu ya da kesilmiş fotoğraf gibi görünmesin. Görsellerin kenarı, boş bölgeye gelmeden önce yaklaşık 80-120 piksel boyunca hafif gölge ya da kapağın kendi renk tonunda sis ile yavaş yavaş kâğıt dokusuna karışıp kaybolsun. Bu geçiş de 270-1402 px içinde biter; boş bölgeler düz kâğıt kalır.
 
-SON KONTROL (göndermeden önce kendin bak): (1) Kapak 941 x 1672 piksel mi? (2) Üstteki 270 ve alttaki 270 pikselde hiçbir şey yok mu? (3) Ekteki kapakla aynı görseller, aynı başlık, aynı renkler mi; yeni bir şey eklenmedi mi? (4) Yazılar ve yüzler tam görünüyor mu? (5) Görsellerin üst ve alt kenarında keskin çizgi ya da çerçeve görüntüsü yok mu, kenarlar gölge/sisle kâğıda karışıyor mu? Biri tutmuyorsa düzelt, sonra gönder.
+SON KONTROL (göndermeden önce kendin bak): (1) Kapak 941 x 1672 piksel mi? (2) Üstteki 270 ve alttaki 270 pikselde hiçbir şey yok mu? (3) Ekteki kapakla aynı görseller, aynı başlık, aynı renkler mi; yeni bir şey eklenmedi mi? (4) Yazılar ve yüzler tam görünüyor mu? (5) Görsellerin üst ve alt kenarında keskin çizgi ya da çerçeve görüntüsü yok mu, kenarlar gölge/sisle kâğıda karışıyor mu? (6) Sonuç tek bir kapak görseli mi? Biri tutmuyorsa düzelt, sonra gönder.
 
 Cevabını bana kopyalanabilir formatta ver.
 ```

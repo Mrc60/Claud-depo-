@@ -230,3 +230,4 @@
 - [15.12.2026 Duet] HATA #172: "Fes bitti mi" diye TEK1'e iki kez sordum; #170 video 04:07'de teslim edilmişti (DURUM.md). Önlem: başka bölümün durumunu sormadan önce DURUM.md + git log oku; depodan öğrenilebilecek şey TEK1'e sorulmaz.
 - (15.12.2026, Hesap 3) Yapay zekâ aracı/ürün bilgisi (var mı, fiyat, ne yapar) hafızadan verilmez, önce güncel kaynakla doğrulanır. Hata: Sora'yı kapatıldığı hâlde öneri diye yazdım.
 - [15.12.2026 22:45 TEK1, kesin] Normal kapak promptu: sonuç TEK bir kapak görseli (görsel başına ayrı kapak yok); görsellerin üst/alt kenarı keskin değil, gölge/sisle kâğıda karışır; promptta görsel adı/sayısı yok. Şablon: SONUÇ TEK GÖRSEL + KENARLAR YUMUŞAK + SON KONTROL (7)-(8). Hesap: 3
+- [15.12.2026 22:47 TEK1, kesin] TikTok kapak promptu da tek görsel (SONUÇ TEK GÖRSEL + SON KONTROL 6); kenarlar yumuşak zaten vardı. Hesap: 3
