@@ -73,3 +73,10 @@ r5 172_r5_ayvalik_fabrika_gunbatimi.jpg | Gün batımı ve tarihi zeytinyagi fab
 r6-r7 172_r6/r7_adana_komurcu.jpg | Charcoal maker, Karataş - Adana 01/02 | Zeynel Cebeci | CC BY-SA 4.0 | r6'da yakın yüz (özel kişi) önerilmez; r7 odun yığını, kişi uzakta
 r8 172_r8_kocaseyit_koy.jpg | yukarıdaki mezar taşı
 YEDEK.md + assets/yedek (89 dosya) tam tarandı: köy, kömür, zeytinyağı, hamal, Havran/Edremit, mezar için uygun dosya YOK. Askerî döneme yakın 2 kullanılmamış dosya (Seyit'in eksik sahnesi değil, cephe/asker sahnesine): osmanli_asker_silahli_bain.jpg (Turkish soldiers, with their guns LCCN2014683921, Bain, PD, tarihsiz) ve osmanli_geri_hizmet_1917.jpg (PD, 700x490 küçük); tekrar grep boş. lorck_1576_koylu 16. yy gravür, uygun değil. Hesap: 3
+
+TEK1 SEÇİMİ (15.12.2026 21:11, TEK1: "8 9 10 senaryoya uygunsa kullanılsın"). Kalanlar (r1-r7: Gömeç zeytinliği, Ayvalık bacaları, Adana kömürcü) seçilmedi, kullanılmaz.
+ONAYLI ADAYLAR (şart: senaryo yazılınca cümleyle uyumu kontrol edilecek; proje klasörü 172_gorsel/onayli/):
+8  172_seyit_mezar_tasi_gunumuz.jpg | Commons: 10560 Kocaseyit-Havran-Balıkesir, Turkey - panoramio.jpg | hakan kozan | CC BY 3.0 | Seyit Çabuk'un mezar taşı, renkli, günümüz; altyazıda "(günümüz)", image.onay.renkli TEK1 15.12 21:11
+9  osmanli_asker_silahli_bain.jpg (assets/yedek) | Commons: Turkish soldiers, with their guns LCCN2014683921.jpg | Bain News Service, LOC | Public domain | siyah-beyaz, tarihsiz
+10 osmanli_geri_hizmet_1917.jpg (assets/yedek) | Commons: Geri hizmetteki Osmanlı askerleri 1917-70955.jpg | yazar bilinmiyor | Public domain | siyah-beyaz, 700x490 küçük
+Bölümde kullanılınca assets/belgeler/172_*.jpg olarak kopyalanır, YEDEK.md'de "kullanıldı: #172" yazılır. Hesap: 3
