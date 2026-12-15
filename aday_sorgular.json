@@ -1,18 +1,49 @@
 {
  "bolum": "172",
- "tur": "2d (künye)",
- "min_w": 500,
- "tekrar": 3,
- "sorgular": [
-  "hamals porters union Carpenter"
- ],
+ "min_w": 800,
+ "sorgular": [],
  "incele": [
-  "File:Hamals or porters are trained from infancy to carry great loads on their backs. The son succeeds the father in the business and becomes a member of the union LCCN2011649908.jpg"
+  "File:Olive groves in Gömeç.jpg",
+  "File:Olive groves in Gömeç District.jpg",
+  "File:Olive groves in Gömeç, Balıkesir Province.jpg",
+  "File:Zamansız yapılar.jpg",
+  "File:Gün batımı ve tarihi zeytinyagi fabrikası.jpg",
+  "File:Charcoal maker, Karataş - Adana 01.jpg",
+  "File:Charcoal maker, Karataş - Adana 02.jpg",
+  "File:10560 Kocaseyit-Havran-Balıkesir, Turkey - panoramio.jpg"
  ],
  "indir": [
   {
-   "file": "File:Hamals or porters are trained from infancy to carry great loads on their backs. The son succeeds the father in the business and becomes a member of the union LCCN2011649908.jpg",
-   "ad": "172_hamallar_loc.jpg"
+   "file": "File:Olive groves in Gömeç.jpg",
+   "ad": "172_r1_gomec_zeytinlik.jpg"
+  },
+  {
+   "file": "File:Olive groves in Gömeç District.jpg",
+   "ad": "172_r2_gomec_zeytinlik.jpg"
+  },
+  {
+   "file": "File:Olive groves in Gömeç, Balıkesir Province.jpg",
+   "ad": "172_r3_gomec_zeytinlik.jpg"
+  },
+  {
+   "file": "File:Zamansız yapılar.jpg",
+   "ad": "172_r4_ayvalik_fabrika_bacalari.jpg"
+  },
+  {
+   "file": "File:Gün batımı ve tarihi zeytinyagi fabrikası.jpg",
+   "ad": "172_r5_ayvalik_fabrika_gunbatimi.jpg"
+  },
+  {
+   "file": "File:Charcoal maker, Karataş - Adana 01.jpg",
+   "ad": "172_r6_adana_komurcu.jpg"
+  },
+  {
+   "file": "File:Charcoal maker, Karataş - Adana 02.jpg",
+   "ad": "172_r7_adana_komurcu.jpg"
+  },
+  {
+   "file": "File:10560 Kocaseyit-Havran-Balıkesir, Turkey - panoramio.jpg",
+   "ad": "172_r8_kocaseyit_koy.jpg"
   }
  ]
 }
