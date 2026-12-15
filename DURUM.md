@@ -929,6 +929,7 @@ TEK1: "hemen senle video yapmayacağım, eksiksiz kaydet". Video YAPILMADI; plan
 - ONAY 170 sahne 10 süre 10,2 sn: TEK1 03:5x "10 sn kalsın, onaylıyorum" (seçenekli soru). Hesap: 3
 - 170 video r264 teslim: TESLİM-170-OK-4f2c5d. Hesap: 3
 - 15.12.2026 17:41 (Hesap 3) #171 konu teyit: TEK1 17:41 "Evet o" (soru: "Haberdeki bakan Hilmi İşgüzar mı?"). Araştırma promptu (arastirma/171_prompt.txt) TEK1'de; raporlar bekleniyor. Görsel tarama ve senaryo için ayrı onay alınacak. Hesap: 3
+171 GÖRSEL TARAMA BİTTİ (Hesap 3, 16.12 00:2x): 3 tur, 157 aday; konuya ait kullanılabilir 2 + belge 2, gereken ~15-18. İşgüzar fotoğrafı yok. TEK1 kararı bekleniyor (beklet / az görselle). Hesap: 3
 171 TANITIM DİLİ: TEK1 23:44 "1 olsun" -> "SSK ve Bağ-Kurun bağlı olduğu bakan" (altyazıda Bağ-Kur'un). Görsel tur 1: 47 aday, konuya uygun ~6 (Ecevit 1974 renkli, Evren 1982, AYM binası, Bomonti, Zeyrek SSK günümüz renkli); tur 2 başladı. Hesap: 3
 ONAY 171 görsel tarama: TEK1 23:40 "Taramayı başlat" Hesap: 3
 - 171 AYM OCR 40 SAYFA (Hesap 3, 15.12 23:4x): TEK1 23:36 s.1-40 gönderdi; dosya güncellendi (adresler silindi). Hüküm/ceza dökümü 40. sayfaya kadar yok. Yeni: SSK bakanlığa bağlıydı (okundu), İşgüzar savunması s.32-36 (tek kaynak). Doğrulanan 13, girmeyen 13 (Bağ-Kur onayı tek kaynak). Hesap: 3

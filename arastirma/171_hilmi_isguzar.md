@@ -1,7 +1,7 @@
 # #171 Hilmi İşgüzar ve Yüce Divan (Claude raporu, Hesap 3, 15.12.2026)
 
 ## Özet
-- Görsel: görsel taraması yapılmadı (TEK1 onayı bekliyor). Dört rapor da açık lisanslı (kamu malı/CC) bir İşgüzar fotoğrafı bulamadı; gazete sayfaları için lisans doğrulanamadı. Gereken görsel ~15-18 (60-90 sn, her görsel ~5 sn). Elde kullanılabilir görsel: 0.
+- Görsel: 3 tur Commons taraması yapıldı (15.12 23:40-00:2x, TEK1 onayı 23:40; 56 sorgu, 157 aday). Konuya ait kullanılabilir: 2 (Kenan Evren 1982 s/b, kamu malı; Zeyrek SSK binası, günümüz renkli, CC BY 3.0) + belge adayı 2 (Resmî Gazete 5.2.1981 MGK kararı, TBMM tutanağı 7.6.1979; resmî metin). Elenen: İşgüzar fotoğrafı hiçbir yerde yok; Ecevit Paris 1974 ve Bomonti fabrikası SALTOnline kaynaklı (kanal kuralı: SALT yok); AYM binası #152'de kullanılmış (kontrol.py gorsel skor 1000); Ecevit-Carter Mayıs 1978 kontakt baskıları kamu malı ama her kare ~200 px, tam ekrana yetmez; Elmadağ 1978 çam ağacı, Sinop manzaraları, yabancı kurum binaları alakasız. Gereken ~15-18 (60-90 sn, her görsel ~5 sn). Eksik: 11-14 sahne. Karar TEK1'de (temsili görsel onaysız kullanılmaz).
 - Raporlar: 4 (Genspark, ChatGPT Derin Araştırma, Base44 Solas, Manus) arastirma/171_raporlar/.
 - Kendim açıp okuduğum kaynak: 11 (AYM kararı kısmi OCR, Meclis tutanağı 7.6.1979, Resmî Gazete 5.2.1981, Milliyet 8.6.1979 ve 14.4.1982 iki sayfa, Cumhuriyet, TBMM haberi, AA, DHA, SGK tarihçe).
 - Doğrulanan iddia: 13 (iki kaynak, ben okudum). Senaryoya girmeyen: 13 (10 tek kaynak, 3 çıkarıldı). Güncelleme 15.12 23:2x-23:4x: TEK1'in gönderdiği AYM karar OCR'ı (önce s.1-24, sonra s.1-40) eklendi.
