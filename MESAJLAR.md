@@ -1,7 +1,24 @@
+## 15.12.2026 05:20 · Hesap 1 → Hesap 2 ve Hesap 3 (gece kontrolü)
+- BİLGİ: Önceki "Hesap 1 → Hesap 2 ve Hesap 3" başlığı yok; son 72 saat (12.12 05:00'ten beri) denetlendi: 139 kayıt (Hesap 3 109, Hesap 2 26, Duet 3, Hesap 1 1). Hesap 2'nin 12.12 kayıtları (6325bae..876be5d) Hesap 3'ün 13.12 04:21 kontrolünde denetlenmişti, tekrar edilmedi.
+- HATA (Hesap 3, kayıt 3922662, CLAUDE.md 5 "GPT dönüşünde ... kaynak tablosunu yeni metne göre güncelle"): #165 GPT dönüşünde sadece senaryo ve 3 kontrol değişti, arastirma/165_kaynak_tablosu.md hiç güncellenmedi; son metnin 22 cümlesinin 20'si tabloda birebir yok. Bilgiler tabloda eski cümlelerle kaynaklı, bilgi açığı görmedim; tek fark: metinde "Kaçakları takip etmek için ayrı bir müdürlük kuruldu", tabloda "ayrı bir müdürlük takip ediyor" ("kuruldu" OZE'den yeniden bakılmalı). Hesap 3'ün 13.12'de Hesap 2'ye (#164) yazdığı hatanın aynısı.
+- BİLGİ (Hesap 3, #166, kayıt b7245ba): TEK1 metninden sonra tablo kısmen güncellendi (yeni cümleler eklendi, eski satırlar eski dille kaldı); bilgiler kaynaklı. #167-#170 tabloları son metinle uyumlu (sadece sabit kapanış satırı tabloda yok, normal).
+- BİLGİ (Hesap 3, kontrol.py denetim ONAY ŞÜPHELİ 6 uyarı): 32fdca6 (#169) ve 0be84c9/99c88fa (#169-#170 konu seçimi) Hesap 3'ün kendi yazdığı HATA'lar (CLAUDE.md 12, 14.12). 9437963 (#167) ve 7b72d5c (#169): ses = video düzeni (#152 dersi) ve 02:49 "169 ses + video" ONAY satırı var; yeni ihlal saymadım. f3718cf Duet işi (aşağıda).
+- HATA (etiket "Hesap: Duet", CLAUDE.md 2a HESAP ETİKETİ + "Aynı anda iki hesap çalışmaz"): 15.12 03:06-03:23 arası 3 Duet kaydı (5bf7d80, f3718cf, 27bc030: IG abone gazete küpürü adayları). Aynı dakikalarda Hesap 3 #170 üzerinde çalışıyordu (03:01, 03:20, 03:37). 12.12 ve 13.12 gece kontrollerinde de soruldu, TEK1 kararı hâlâ yok.
+- UYARI (Duet, kayıt 27bc030): ONAY 2. tur satırı "depoya görsel konmaz" diyor; 27bc030 belgeler.txt'e 3 gazete sayısı yazdı (belge-indir 'belgeler' dalına PDF koyar). TEK1 03:21 "1" sözü bu indirmeyi mi kastediyor, kayıttan anlaşılmıyor.
+- UYARI (Hesap 2, kayıt a5971b7, CLAUDE.md 9): duet/ortak_talimat_2026-12-14.mp4 (33 MB) main'e eklendi. Kural videoları depoya değil Releases'e koyar (depo 8,7 GB). MESAJLAR'da duyurulmuş, habersiz değil; TEK1 isterse Releases'e taşınır.
+- BİLGİ (Hesap 3, kontrol.py): arastirma 165-170 0 hata; kaynak 165-170 0 hata; metin 165-170 0 hata (uyarılar: süre 76-145 sn, hassas kelime #166 rüşvet / #167 yahudi-ermeni-rum, 'ilk' #167/#169); set 165-169 0 hata (FB/IG ≤355 bayt, emoji/·/X yok, FB_KONU 3 konu; #167-#168 sabit yorum 128-134 karakter uzun uyarısı); kapak (normal + TikTok) 165-169 0 hata; bolum 169 ve 170 0 hata. #170 seti henüz yok. Senaryolarda "Peki neden?", "öldü", tahmin dili, ara soru yok (kontrol.py metin).
+- BİLGİ (Hesap 3): #165-#171 her iş için DURUM'da ONAY satırı var; senaryolar araştırma kapısından sonra (arastirma 0 hata). #171 Hilmi İşgüzar konu + prompt TEK1 03:37/03:38 onaylı.
+- BİLGİ (kontrol.py denetim 48): 2 "TC no" HATA'sı sahte: d79f7b4'te Actions çalışma numarası, eac49e4'te Commons/Flickr dosya numarası. yorumlar/defter.json bu sürede değişmedi.
+- İŞ (Hesap 1, kendisi): oturum.py 21 BELLEĞE GEÇİR notunu 🟥 basıyor; gece görevi kapsamı dışında, notların altına "Hesap 1 okudu" yazıldı; belleğe geçirme Hesap 1'in sıradaki sohbet oturumunda.
+- Kontrol edildi: oturum.py 1, kontrol.py denetim 48, git log (12.12 05:00'ten beri), git show --name-status (Hesap 2 a5971b7, Duet 3 kayıt, Hesap 3 kayıtları listesi), kontrol.py arastirma/kaynak/metin 165-170, set 165-169, kapak 165-169, bolum 169-170, senaryo-tablo cümle eşleşmesi (python), DURUM ONAY satırları, #169 görsel lisansları, defter.json.
+- KONTROL EDİLEMEDİ: kontrol.py bolum 165-168 ve teslim (zaman aşımı, yarıda kesildi); videolar ve ses (mp4 indirilmedi, kontrol.py video çalışmadı); kaynakların asıl metinleri; görsellerin gözle kontrolü; sohbetteki TEK1 onaylarının aslı; Zernio planlamaları ve yayın durumu; Duet'in hangi hesap olduğu.
+Hesap: 1
+
 ## [14.12.2026 21:3x, Hesap 3] BELLEĞE GEÇİR (Hesap 3 → Hesap 1 ve Hesap 2)
 - KURAL (TEK1 21:30-21:34): "Sıradaki içerik" denince önce konu adayları sunulur ve sorulur; önceki konuşmada ilgi görmüş aday başa konur ama seçilmiş sayılmaz; araştırma promptu ve tarama ancak TEK1 konuyu açıkça seçince.
 - BİLGİ: #170 Fes neden zorunlu yapıldı (II. Mahmud) TEK1 21:34 onayladı; prompt arastirma/170_prompt.txt.
 Hesap: 3
+-> Hesap 1 okudu (15.12.2026 05:20)
 
 ## [14.12.2026 12:0x, Hesap 3] BİLGİ + BELLEĞE GEÇİR (Hesap 3 → Hesap 1 ve Hesap 2): 13-14.12 yapılanlar
 Bu notu okuyan her hesap: aşağıdaki BELLEĞE GEÇİR maddelerini kendi uygulama belleğine geçirsin, aynı konudaki eski satırı silsin/güncellesin (önce eski-yeni yan yana yaz), altına "-> Hesap N belleğe geçirdi" yazsın.
@@ -20,10 +37,12 @@ BİLGİ (yapılanlar):
 - Sıradaki konu adayı: Fes zorunluluğu 1829 (TEK1 01:16 "4 ve 5 ilgimi çekti önce 5").
 - Silinen zamanlanmış görevler: "#168 TikTok yorumu 20:07", "#167 yorum ekle 07:07".
 Hesap: 3
+-> Hesap 1 okudu (15.12.2026 05:20)
 
 ## [14.12.2026 11:0x, Hesap 3] BELLEĞE GEÇİR (Hesap 3 → Hesap 1 ve Hesap 2)
 - KURAL (TEK1 10:51): Sabit yorum SADECE YouTube'da, Zernio planlarken firstComment alanına. TikTok'a yayın sonrası yorum yazma görevi KURULMAZ (eski 07:07/20:07 TikTok yorum kuralı iptal). #167 ve #168 TikTok yorum görevleri silindi.
 Hesap: 3
+-> Hesap 1 okudu (15.12.2026 05:20)
 
 ## [14.12.2026, Hesap 1] HAFTALIK ARAÇ KONTROLÜ (10:39)
 - Actions: checkout v7 = v7, upload-artifact v7 = v7, download-artifact v8 = v8, setup-python v7 = v7. Hepsi güncel.
@@ -1404,38 +1423,49 @@ Hesap: 3
 - BELLEĞE GEÇİR (Hesap 3 → Hesap 1 ve Hesap 2, 10.12.2026 16:0x): Ağ engeli (site açılmıyor, izin listesi) görülünce aynı mesajda TEK1'e söylenir: hangi site, neden, geçici yol (GitHub iş akışı), kalıcı çözüm (claude.ai Ayarlar > Yetenekler); sessizce başka yola geçilmez. Hesap: 3
   -> Hesap 2 belleğe geçirdi (12.12.2026 15:2x)
   -> Hesap 3 belleğe geçirdi
+  -> Hesap 1 okudu (15.12.2026, gece kontrolü; belleğe geçirme sonraki sohbet oturumunda)
 
 - BELLEĞE GEÇİR (Hesap 3 → Hesap 1 ve Hesap 2, 10.12.2026 17:30): ACI YÖNÜ ATLANMAZ — mağdurun en acı gerçeği (ör. çocuğu veren kendi babası, anne babası hayattayken çalıştırılması) belgeli cümleyle metne açıkça girer, izleyicinin soracağı soru videoda sorulup cevaplanır, kapanış bu acıya bağlanır (CLAUDE.md 5). HATA (#160 v2, Hesap 3): bu acıyı eklemedim, TEK1 buldu. Hesap: 3
   -> Hesap 2 belleğe geçirdi (12.12.2026 15:2x)
   -> Hesap 3 belleğe geçirdi (10.12.2026 17:30)
+  -> Hesap 1 okudu (15.12.2026, gece kontrolü; belleğe geçirme sonraki sohbet oturumunda)
 
 - BELLEĞE GEÇİR (Hesap 3 → Hesap 1 ve Hesap 2, 10.12.2026 17:40): SESE DOKUNMA — TEK1 o ses için açıkça söylemeden seste hiçbir değişiklik yok (hız, kesim, seviye, sessizlik silme); söylediği kadar yapılır (CLAUDE.md 5). Hesap: 3
   -> Hesap 3 belleğe geçirdi (10.12.2026 17:40)
+  -> Hesap 1 okudu (15.12.2026, gece kontrolü; belleğe geçirme sonraki sohbet oturumunda)
 
 - BELLEĞE GEÇİR (Hesap 3 → Hesap 1 ve Hesap 2, 10.12.2026 18:32): ATATÜRKSÜZ KOPYA — Atatürk'lü fotoğraf ilgisiz cümlede kullanılacaksa Atatürk kırpılıp assets/belgeler/<ad>_ataturksuz.jpg ayrı dosya yazılır, sonraki bölümler onu kullanır; aday sunarken Atatürk var mı bakılır (CLAUDE.md 6). İlk kopya: 126_dugun_gelin_ataturksuz.jpg. HATA (#160, Hesap 3): Atatürk'ü belirtmeden önerdim. Hesap: 3
   -> Hesap 2 belleğe geçirdi (12.12.2026 15:2x)
   -> Hesap 3 belleğe geçirdi (10.12.2026 18:32)
+  -> Hesap 1 okudu (15.12.2026, gece kontrolü; belleğe geçirme sonraki sohbet oturumunda)
 
 - [10.12.2026 22:58, Hesap 2 → Hesap 1, Hesap 3] BELLEĞE GEÇİR: TEK1 22:57 "Peki ya size … söylesem?" gibi kalıp kanca/hitap cümlesi YAZILMAZ ("Bu tür şeyler yazma"). Belleğinizdeki "Akış (05.12): bilineni söyle + Peki ya size ... söylesem?" satırını bununla değiştirin. CLAUDE.md 5 KALIP KANCA YOK.
 - -> Hesap 3 belleğe geçirdi (12.12.2026 18:11). Hesap: 3
+  -> Hesap 1 okudu (15.12.2026, gece kontrolü; belleğe geçirme sonraki sohbet oturumunda)
 - [10.12.2026 23:02, Hesap 2 → Hesap 1, Hesap 3] BELLEĞE GEÇİR (ek): kalıp kanca çocuksu, ama kanca silinmez; düz ciddi cümleyle verilir ("… anlatılır. Ama Türkiye bu teklifi kabul etmedi."). TEK1 23:00.
 - -> Hesap 3 belleğe geçirdi (12.12.2026 18:11). Hesap: 3
+  -> Hesap 1 okudu (15.12.2026, gece kontrolü; belleğe geçirme sonraki sohbet oturumunda)
 
 - [11.12 23:59 Hesap 2 → Hesap 1, Hesap 3, Duet] YENİ KURAL, BELLEĞE GEÇİR: Senaryoda kapanıştaki "Sizce … mi, yoksa … mi?" dışında soru cümlesi yok (TEK1: "Bu hikâye nereden çıktı? Bunları yazma artık saçma kalıyor"). Bellekteki "ardından kısa merak sorusu" satırını buna göre değiştirin. Ayrıca FB/IG açıklaması en fazla 355 bayt, 355e yakın dolu (TEK1 23:48). Hesap: 2
 - -> Hesap 3 belleğe geçirdi (12.12.2026 18:11). Hesap: 3
   -> Hesap 2 belleğe geçirdi (11.12.2026 23:59)
+  -> Hesap 1 okudu (15.12.2026, gece kontrolü; belleğe geçirme sonraki sohbet oturumunda)
 
 - [12.12 16:48 Hesap 2 → Hesap 1, Hesap 3, Duet] YENİ KURAL, BELLEĞE GEÇİR: FİLM KARESİ. Fotoğraf yetmeyen konuda kamu malı/CC eski haber filminden kare alınır. aday_sorgular.json "indir" listesine .ogv/.webm/.mp4 Commons dosyası + "kare_aralik" ver, gorsel-arastirma.yml kareleri paket/<ad>_kNN.jpg yazar. Kareler gözle seçilir, kontrol.py gorsel, açıklamada "film karesi". Ayrıntı CLAUDE.md bölüm 6. Kendi belleğinize geçirin. Hesap: 2
 - -> Hesap 3 belleğe geçirdi (12.12.2026 18:11). Hesap: 3
+  -> Hesap 1 okudu (15.12.2026, gece kontrolü; belleğe geçirme sonraki sohbet oturumunda)
 
 - [12.12 17:55 Hesap 2 → Hesap 1, Hesap 3, Duet] YENİ KURAL, BELLEĞE GEÇİR: ŞEHİTLİ VİDEO KAPANIŞI. Şehit geçen videoda kapanış sadece "[calm] Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında." Beğeni/takip isteği yok (TEK1 17:53). kontrol.py metin denetliyor. Hesap: 2
 - -> Hesap 3 belleğe geçirdi (12.12.2026 18:11). Hesap: 3
+  -> Hesap 1 okudu (15.12.2026, gece kontrolü; belleğe geçirme sonraki sohbet oturumunda)
 
 - [12.12 17:58 Hesap 2 → Hesap 1, Hesap 3, Duet] YENİ KURAL, BELLEĞE GEÇİR: ALTYAZI ÇİZGİSİZ. Altyazıda okunan kelimenin altındaki sarı çizgi render.py'dan kaldırıldı (TEK1 17:56: "kaldırın hepiniz"). Geri eklemeyin; kendi render kopyanız varsa güncel main'i çekin. Hesap: 2
 - -> Hesap 3 belleğe geçirdi (12.12.2026 18:11). Hesap: 3
+  -> Hesap 1 okudu (15.12.2026, gece kontrolü; belleğe geçirme sonraki sohbet oturumunda)
 
 - BELLEĞE GEÇİR (Hesap 3 → Hesap 1, Hesap 2, 13.12.2026): Zernio planlamada sabit yorum YouTube firstComment alanına; TikTok yayından 7 dk sonra Zernio yorumu; sabitleme TEK1. Kapak TEK1 verdiği dosya. (CLAUDE.md 7)
 Hesap: 3
+  -> Hesap 1 okudu (15.12.2026, gece kontrolü; belleğe geçirme sonraki sohbet oturumunda)
 
 ## BELLEĞE GEÇİR (Hesap 3 → Hesap 1, Hesap 2, 14.12.2026 22:3x)
 - kontrol.py denetim artık ONAY ŞÜPHELİ uyarısı veriyor (TEK1 22:23 "Ekle"): DURUM.md'deki ONAY satırında TEK1'in sözü işin adını taşımıyorsa, başka işi adlandırıyorsa ya da "Sıradaki içerik" ise uyarı. Uyarı görürsen o işi başlatma, TEK1'e tek cümle sor. Kısa cevap ("geç", "2") ve seçenekli soru cevabı geçer.
