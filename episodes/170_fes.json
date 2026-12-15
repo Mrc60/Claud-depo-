@@ -2,7 +2,7 @@
  "series": "Sıradan Değil",
  "voice": "ana",
  "takip_cagrisi": false,
- "surum": 1,
+ "surum": 2,
  "episode": 170,
  "slug": "fes",
  "title": "Osmanlı'da fes neden zorunlu yapıldı",
@@ -77,12 +77,6 @@
    [
     [
      51.18,
-     56.58
-    ]
-   ],
-   [
-    [
-     56.58,
      61.4
     ]
    ],
@@ -334,7 +328,7 @@
    "caption": "hazineye zarar veriyordu. Fesin ise bir yıl belki daha fazla dayanacağı yazılıydı.",
    "key": [],
    "scene": "photo",
-   "gorunen": "Kırmızı fes",
+   "gorunen": "Fesli süvari alayı köprüde",
    "bolumler": [
     {
      "start": 28.84,
@@ -353,18 +347,18 @@
     }
    ],
    "image": {
-    "local": "assets/belgeler/170_fes_obje.jpg",
+    "local": "assets/belgeler/170_ertugrul.jpg",
     "fit": "doldur",
     "hiz": 1.0,
     "kirp": [
-     0.3,
-     0.25,
-     0.62,
-     0.8
+     0,
+     0,
+     1,
+     1
     ],
-    "baslik": "Fes, müze nesnesi (günümüz fotoğrafı) · Commons, CC BY-SA 3.0 (Édouard Hue)",
-    "kaynak": "Fes, müze nesnesi (günümüz fotoğrafı) · Commons, CC BY-SA 3.0 (Édouard Hue)",
-    "lisans": "CC BY-SA 3.0",
+    "baslik": "Ertuğrul Süvari Alayı Galata Köprüsü'nde, Fausto Zonaro tablosu · Commons, kamu malı",
+    "kaynak": "Ertuğrul Süvari Alayı Galata Köprüsü'nde, Fausto Zonaro tablosu · Commons, kamu malı",
+    "lisans": "PD",
     "onay": {
      "renkli": "TEK1 15.12.2026 00:0x 'Renkli kalsın' (tablo/gravür/obje)"
     }
@@ -483,8 +477,8 @@
    }
   },
   {
-   "say": "beğenilmeyen bir tarafı vardı. Püskülü. Fazla uzun ve çirkin bulunmuştu.",
-   "caption": "beğenilmeyen bir tarafı vardı. Püskülü. Fazla uzun ve çirkin bulunmuştu.",
+   "say": "beğenilmeyen bir tarafı vardı. Püskülü. Fazla uzun ve çirkin bulunmuştu. Hatta şeyhülislam, mecliste püskülü bizzat yarım parmak kesti. Fakat",
+   "caption": "beğenilmeyen bir tarafı vardı. Püskülü. Fazla uzun ve çirkin bulunmuştu. Hatta şeyhülislam, mecliste püskülü bizzat yarım parmak kesti. Fakat",
    "key": [],
    "scene": "photo",
    "gorunen": "Mavi püsküllü fes",
@@ -496,8 +490,23 @@
     },
     {
      "start": 53.2,
-     "end": 56.58,
-     "n": 6
+     "end": 55.46,
+     "n": 5
+    },
+    {
+     "start": 55.46,
+     "end": 58.02,
+     "n": 3
+    },
+    {
+     "start": 58.02,
+     "end": 60.12,
+     "n": 5
+    },
+    {
+     "start": 60.12,
+     "end": 61.4,
+     "n": 2
     }
    ],
    "image": {
@@ -512,47 +521,6 @@
     ],
     "baslik": "Püsküllü fes, müze nesnesi · Commons, CC BY 4.0",
     "kaynak": "Püsküllü fes, müze nesnesi · Commons, CC BY 4.0",
-    "lisans": "CC BY 4.0",
-    "onay": {
-     "renkli": "TEK1 15.12.2026 00:0x 'Renkli kalsın' (tablo/gravür/obje)"
-    }
-   }
-  },
-  {
-   "say": "Hatta şeyhülislam, mecliste püskülü bizzat yarım parmak kesti. Fakat",
-   "caption": "Hatta şeyhülislam, mecliste püskülü bizzat yarım parmak kesti. Fakat",
-   "key": [],
-   "scene": "photo",
-   "gorunen": "Püskülü kısa fes",
-   "bolumler": [
-    {
-     "start": 56.58,
-     "end": 58.02,
-     "n": 2
-    },
-    {
-     "start": 58.02,
-     "end": 60.12,
-     "n": 5
-    },
-    {
-     "start": 60.12,
-     "end": 61.4,
-     "n": 2
-    }
-   ],
-   "image": {
-    "local": "assets/belgeler/170_fes_am4.jpg",
-    "fit": "doldur",
-    "hiz": 1.0,
-    "kirp": [
-     0,
-     0,
-     1,
-     1
-    ],
-    "baslik": "Fes, müze nesnesi · Commons, CC BY 4.0",
-    "kaynak": "Fes, müze nesnesi · Commons, CC BY 4.0",
     "lisans": "CC BY 4.0",
     "onay": {
      "renkli": "TEK1 15.12.2026 00:0x 'Renkli kalsın' (tablo/gravür/obje)"
@@ -753,7 +721,7 @@
    "caption": "fesler başlardan çıkarıldı ve parçalandı. Sizce fes Osmanlı'nın",
    "key": [],
    "scene": "photo",
-   "gorunen": "Fesli süvari alayı köprüde",
+   "gorunen": "Kırmızı fes",
    "bolumler": [
     {
      "start": 87.74,
@@ -767,7 +735,7 @@
     }
    ],
    "image": {
-    "local": "assets/belgeler/170_ertugrul.jpg",
+    "local": "assets/belgeler/170_fes_am4.jpg",
     "fit": "doldur",
     "hiz": 1.0,
     "kirp": [
@@ -776,9 +744,9 @@
      1,
      1
     ],
-    "baslik": "Ertuğrul Süvari Alayı Galata Köprüsü'nde, Fausto Zonaro tablosu · Commons, kamu malı",
-    "kaynak": "Ertuğrul Süvari Alayı Galata Köprüsü'nde, Fausto Zonaro tablosu · Commons, kamu malı",
-    "lisans": "PD",
+    "baslik": "Fes, müze nesnesi · Commons, CC BY 4.0",
+    "kaynak": "Fes, müze nesnesi · Commons, CC BY 4.0",
+    "lisans": "CC BY 4.0",
     "onay": {
      "renkli": "TEK1 15.12.2026 00:0x 'Renkli kalsın' (tablo/gravür/obje)"
     }
