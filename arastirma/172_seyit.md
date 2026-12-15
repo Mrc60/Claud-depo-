@@ -1,6 +1,6 @@
 # #172 Seyit Onbaşı'nın sonu (tahta mermi, kömürcülük, yoksulluk, 1939)
 
-## Özet (15.12.2026 10:5x, Hesap: Duet)
+## Özet (15.12.2026 10:4x, Hesap: Duet)
 - Onay: konu TEK1 14.12 22:36 "Seyit onbaşı nın sonu"; araştırma doğrulama TEK1 15.12 10:35 "Şimdi başlat" (DURUM.md). #171 Hesap 3'te (İşgüzar), bu yüzden numara 172.
 - Raporlar: 0 (arastirma/172_raporlar/ yok). Diğer araçlar için prompt hazır: arastirma/172_prompt.txt (kullanmak TEK1'in kararı).
 - Görsel taraması henüz yapılmadı: Hesap 3 #170 Fes'i bitirince (aynı iş akışı ve adaylar dalı). Ön bakış (14.12, sadece Commons kategori sayfası, lisans açılmadı): Category:Seyit_Çabuk 15 dosya; dönemden 2 görsel (Seyid_Onbashi.jpg = tahta maketle çekilen ünlü fotoğraf; Seyit Onbaşı (Harp Mecmuası).jpg), gerisi günümüz heykel/anıt ve müze topları. 2025'te Tarihi Alan Başkanlığı'nın bulduğu Edremit askerlik şubesi fotoğrafının lisansı bilinmiyor. Gereken ~12-15 görsel; eksik: savaş sonrası köy hayatı, kömürcülük, Havran 1930'lar, mezar.
