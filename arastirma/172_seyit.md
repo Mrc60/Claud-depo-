@@ -12,7 +12,7 @@
 
 ## Vurucu bilgiler
 - Herkesin bildiği fotoğraftaki mermi, o gün taşıdığı dolu mermi değildi (tahta maket ya da boşaltılmış mermi) | kaynak: TAŞ + HB1 (tahta) ve HB2 (boşaltılmış, Seyit'e atfedilen 1936 anlatımı) | anahtar: dolu
-- Savaştan sonra o mermiyi bir daha kaldıramadı | kaynak: TAŞ + HB1 ("yerinden bile oynatamamıştır") | anahtar: kaldıramadı
+- Fotoğrafı çekilmek istendiğinde o mermiyi bir daha kaldıramadı (15.12 21:2x düzeltme, Hesap 3: TAŞ'a göre an "o atıştan sonra" fotoğraf istendiğinde; "savaştan sonra" değil) | kaynak: TAŞ + HB1 ("birkaç defa denemesine rağmen kaldıramaz") | anahtar: kaldıramadı
 - Savaştan sonra dağda odun kömürü yapıp sattı, zeytinyağı fabrikasında hamallık yaptı | kaynak: HB1 + GH + AA16 (+ AKS kömür) | anahtar: hamallık
 - Ailesinin anlattığına göre Atatürk ona maaş teklif etti, o kabul etmedi; sadece ormanda serbestçe çalışmayı istedi | kaynak: AKS (Bağcı) + AA22 (Yıkar) + GH (Yıkar) + AA16 (Özçetin, "orman serbest") — aile anlatımı, belge yok | anahtar: maaş
 - en acı gerçek: hamallık yaptığı fabrikada üşüyüp zatürreye yakalandı ve 1 Aralık 1939'da 50 yaşında hayatını kaybetti; akrabası "fakir geldi fakir gitti" diyor | kaynak: GH + AA16 (zatürre, fabrika), HB1 + AA22 (1 Aralık 1939), AA22 + AKS (50 yaş), AKS + GH (fakir) | anahtar: zatürre
@@ -48,7 +48,7 @@
 | 1889'da Balıkesir Havran'a bağlı Çamlık (eski adı Manastır) köyünde doğdu | TOR | HB1 (+ HT) | okundu |
 | Babası Abdurrahman, annesi Emine | HB1 | raporlar (Alan Başkanlığı aktarımı; sayfayı açamadım) | tek kaynak (okunan), senaryoya girmez |
 | 18 Mart 1915'te Rumeli Mecidiye tabyasında vinç bozulunca yaklaşık 275 kg'lık mermileri sırtlayıp topa taşıdı | TAŞ ("yaklaşık 275 kg") | HT ("276 kg") + HB1 | okundu; 1936 aktarımında 220 okka da var, kesin kilo yerine "yaklaşık 275 kilo" |
-| Savaştan sonra mermiyi bir daha kaldıramadı | TAŞ | HB1 ("yerinden bile oynatamamıştır") | okundu |
+| Fotoğraf istendiğinde mermiyi bir daha kaldıramadı (düzeltme 15.12 21:2x: "savaştan sonra" değil) | TAŞ | HB1 ("birkaç defa denemesine rağmen kaldıramaz") | okundu |
 | Ünlü fotoğraftaki mermi o gün taşıdığı dolu mermi değildi | TAŞ ve HB1 (tahta maket) | HB2 (Seyit'e atfedilen 1936 anlatımı: "boşalttılar da öyle yüklendim") | okundu; tahta mı boş mu belirsiz, senaryoda sadece "dolu değildi" |
 | Fotoğraf 1915'te Harp Mecmuası 2. sayısında yayımlandı | TAŞ (Harp Mecmuası için çekildi) | BAL (2. sayı, ilk sayfa) | okundu |
 | 1918'de köyüne döndü, odun kömürü yapıp Havran ve Edremit'te sattı | AKS | HB1 (+ TOR, AA16) | okundu |

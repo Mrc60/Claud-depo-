@@ -404,6 +404,7 @@ Cevabını bana kopyalanabilir formatta ver.
 - Sıradaki konu ve güncel iş listesi DURUM.md'de (en üstte "SIRADAKİ VİDEO"). Son bölüm: 056_baslik.
 
 ## 12. DERSLER (kendi hatalarım; 30.10.2026 gözden geçirme)
+- HATA (15.12.2026 21:2x, #172, Hesap 3 kendisi buldu): araştırma notunda "Savaştan sonra o mermiyi bir daha kaldıramadı" yazıyordu, senaryo taslağına da öyle girdi; TAŞ'ta an "o atıştan sonra fotoğraf istendiğinde". SEBEP: not satırı kaynaktaki bağlamdan (ne zaman) koparılarak kısaltılmıştı. ÖNLEM: 3 KONTROL / KAYNAK adımında her cümlenin ZAMAN ve BAĞLAM ifadesi ("savaştan sonra", "o gün", "hayatının sonunda") kaynaktaki cümleyle ayrıca karşılaştırılır; not satırı değil kaynak esas. Hesap: 3
 - EKRAN GÖRÜNTÜSÜ (TEK1 kararı, 02.11.2026): Ekran görüntüsü atınca ekranda ne olduğunu anlat, bana faydalı mı zararlı mı söyle, net öneri ver. Geri soru sorma, "bilmiyorum, sen söyle" deme; elimdeki bilgiyle öner, emin olmadığımı ayrıca belirt.
 - YATAY FOTOĞRAF (03.11.2026): Yatay fotoğrafı bulanık zemine koyup ekranın üstüne yerleştirme (altı boş/bulanık kalıyor, TEK1 iki kez yakaladı: Önlük ve Çarşaf). Dikey 9:16 kırp (kişiler kadrajda kalsın), ekranı tamamen doldursun.
 - EKRAN GÖRÜNTÜSÜ (TEK1 kararı, 02.11.2026): Ekran görüntüsü atınca ekranda ne olduğunu anlat, faydalı mı zararlı mı söyle, net öneri ver; geri soru sorma.

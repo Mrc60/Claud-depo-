@@ -1,0 +1,29 @@
+# #172 — 3 KONTROL (Claude ilk taslak) — Hesap 3, 15.12.2026 21:3x
+senaryo_md5: 9da512497347465047582f0203007893
+
+## 1. KAYNAK
+- Her cümle kaynağından yeniden açıldı (21:2x): TAŞ (DergiPark PDF), HB (Havran Belediyesi), AAY (AA 2022), AAÖ (AA 2016, Hürriyet nüshası), GH (Gerçek Hayat). AKS (Akşam/AA 2015) bu oturumda açılamadı (site hatası); 15.12 Duet okumasına dayanıyor, sadece "fakir geldi, fakir gitti" cümlesinde ikinci kaynak.
+- Düzeltilen: taslakta "Savaştan sonra o mermiyi bir daha kaldıramadı" vardı (araştırma notundaki ifade). TAŞ'a göre kaldıramadığı an, atıştan sonra fotoğraf istendiği an; metin "Fotoğrafı çekilmek istendiğinde" diye düzeltildi.
+- Sayı/tarih: "yaklaşık 275 kilo" (TAŞ 275, HB 276; 1936 aktarımındaki 220 okka kullanılmadı), 1 Aralık 1939 (HB + AAY), 50 yaş (AAY + GH).
+- Mermi tahta mı boşaltılmış mı çelişkili (TAŞ/HB tahta, HB2 1936 aktarımı boşaltılmış): sadece "dolu değildi" denir.
+- Atatürk/maaş: belge yok, iki farklı torunun anlatımı (AAY Yıkar, GH Şaban Çabuk) → "Ailesinin anlattığına göre"; birebir söz verilmedi; görüşmenin yılı ve yeri söylenmedi.
+- Çıkarılanlar: doğum köyü/baba adı, Ocean isabeti, tek başına taşıma, madalya, ayakkabı tamiri, soyadı, Kurtuluş Savaşı, 2025 askerlik kaydı (süre).
+SONUÇ: TEMİZ (AKS'in bu oturumda yeniden açılamadığı TEK1'e söylenecek)
+
+## 2. HUKUK
+- Yaşayan kişi hakkında iddia yok; torunların sözü kendilerine dayandırıldı ("Ailesinin anlattığına göre", "Akrabalarının deyişiyle").
+- Devlet ya da kişiye suç/fail isnadı yok; kapanış sorusu iki yorumu açık bırakıyor, devleti suçlamıyor.
+- Ölünün hatırası: "fakir" sözü ailenin kendi sözü, aşağılayıcı değil; "hayatını kaybetti" kullanıldı; şehit değil (hastalık), sabit kapanış.
+- Atatürk adı geçiyor: anlatım saygılı, ailenin teklifin yapıldığını söylediği sahne; yorumda tartışma çıkabilir (FB siyasi risk düşük, güncel siyaset yok).
+- Görseller: 8 CC BY 3.0 (hakan kozan, atıf gerekir), 9 ve 10 kamu malı.
+SONUÇ: TEMİZ
+
+## 3. ANLAM
+- Açılış bilineni (fotoğraf) söyler, şaşırtıcı bilgi düz cümleyle gelir; kalıp kanca yok, tarihle açılmıyor, ara soru yok.
+- Denge: "dolu değildi" kahramanlığı yıkmasın diye hemen ardından gerçek taşımanın (vinç bozulunca, ~275 kilo) belgeli anlatımı geliyor.
+- En acı gerçek (fabrikada üşüyüp zatürre, 50 yaş, yoksulluk) sona yakın, kapanış sorusu bu acıya bağlı.
+- Kapanış sorusunun cevabı videoda verilmiyor: maaşı reddetmesi anlatılıyor ama yoksulluğun sebebi açık bırakılıyor.
+- "mermileri" (çoğul, TAŞ) sonra "o mermiyi" (tekil): izleyici için anlaşılır, fotoğraftaki mermi kastediliyor.
+- Etiketler tek kelime, soru sonrası [short pause], kapanış [calm], kesme işareti yok, "öldü" yok.
+SONUÇ: TEMİZ
+Hesap: 3
