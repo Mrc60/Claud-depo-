@@ -986,3 +986,4 @@ ONAY 171 görsel tarama: TEK1 23:40 "Taramayı başlat" Hesap: 3
 - 174 senaryo v2 (Hesap 3, 16.12 03:0x): TEK1 03:02 GPT metni düzeltildi (kesme, ara soru, hitap, iki soru → tek, sabit kapanış, "yürürlüğe girdi" → "yayımlandı"); TESLİM-174-OK-c24119, 201 kelime ~118 sn. TEK1 onayı bekleniyor; ses yok. Hesap: 3
 - ONAY 174 ses hız: TEK1 03:11 "Sana sesi vereceğim ... konuşma hızını yüzde 2 hızlandır" (sadece %2 hız, atempo 1.02; başka işlem yok; ses gelince transkript + video hazırlığı). Hesap: 3
 - 174 ses: TEK1 03:12 gönderdi (107,96 sn) → sadece atempo 1.02 → assets/ses/174_dogum.mp3 (105,90 sn); transkript başlatıldı; aile fotoğrafları assets/belgeler/174_*. Hesap: 3
+- ONAY 174 video (soru sormadan bitir): TEK1 03:15 "Ben yatıyorum bana bir şey sorma videoyu. Bitir". Hesap: 3
