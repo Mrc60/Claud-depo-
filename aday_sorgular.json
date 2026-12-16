@@ -1,34 +1,14 @@
 {
  "bolum": "171",
- "tur": "2",
+ "tur": "2b",
  "min_w": 500,
  "tekrar": 3,
- "sorgular": [
-  "IICCR Ecevit",
-  "Bülent Ecevit 1978",
-  "Bülent Ecevit 1979",
-  "Ecevit Ceausescu",
-  "Fototeca online a comunismului românesc Turcia",
-  "Kenan Evren 1981",
-  "Kenan Evren 1982",
-  "National Security Council Turkey 1980",
-  "Ankara 1979",
-  "Ankara 1981",
-  "Ankara 1982",
-  "Sosyal Sigortalar Kurumu hastanesi",
-  "SSK hastanesi",
-  "Turkey hospital 1970s",
-  "Grand National Assembly of Turkey 1970s",
-  "Turkish parliament 1979",
-  "Istanbul 1979 street",
-  "Turkey 1980 coup"
- ],
- "incele": [
-  "File:IICCR BA572 Bülent Ecevit and Nicolae Ceaușescu.jpg",
-  "File:1982 Kenan Evren presedintele Turciei la MIRSR.JPG"
- ],
+ "sorgular": [],
+ "incele": [],
  "indir": [
-  {"file": "File:IICCR BA572 Bülent Ecevit and Nicolae Ceaușescu.jpg", "ad": "171_ecevit_bukres_1978"},
-  {"file": "File:1982 Kenan Evren presedintele Turciei la MIRSR.JPG", "ad": "171_evren_1982"}
+  {
+   "file": "File:IICCR BA572 Bülent Ecevit and Nicolae Ceaușescu.jpg",
+   "ad": "171_ecevit_bukres_1978.jpg"
+  }
  ]
 }
