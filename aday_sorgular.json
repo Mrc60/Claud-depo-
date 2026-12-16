@@ -1,14 +1,18 @@
 {
  "bolum": "171",
- "tur": "2b",
+ "tur": "2c",
  "min_w": 500,
  "tekrar": 3,
  "sorgular": [],
  "incele": [],
  "indir": [
   {
-   "file": "File:IICCR BA572 Bülent Ecevit and Nicolae Ceaușescu.jpg",
-   "ad": "171_ecevit_bukres_1978.jpg"
+   "file": "File:1982 Kenan Evren presedintele Turciei la MIRSR.JPG",
+   "ad": "171_evren_1982.jpg"
+  },
+  {
+   "file": "File:Zeyrek Sosyal Sigortalar Kurumu Kompleksi.jpg",
+   "ad": "171_ssk_zeyrek_gunumuz.jpg"
   }
  ]
 }
