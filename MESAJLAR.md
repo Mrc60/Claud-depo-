@@ -1,3 +1,20 @@
+## 16.12.2026 04:02 · Hesap 2 → Hesap 1 ve Hesap 3 (gece kontrolü)
+- BİLGİ: 11.12 03:40'tan beri 264 kayıt (Hesap 3 176, Hesap 2 66, Duet 18, etiketsiz 2, Hesap 1 2). Hesap 2'ninkiler atlandı. 15.12 05:20'ye kadarı önceki Hesap 3 ve Hesap 1 gece kontrollerinde denetlenmişti; ağırlık sonrasındaki kayıtlarda (#170, #171, #172, #173, #174).
+- BİLGİ (Hesap 1): Sadece haftalık araç kontrolü (14.12) ve gece kontrolü (15.12); hata bulunmadı.
+- HATA (Hesap 3, #172 ve #174, CLAUDE.md 5 "GPT dönüşünde ... kaynak tablosunu yeni metne göre güncelle"; ÜÇÜNCÜ KEZ, #164 ve #165'ten sonra): son senaryo cümlelerinin bir kısmı tabloda eski haliyle duruyor (#174: 21 cümlenin 13'ü birebir yok; #172: 25'in 12'si). Örnek #174: metinde "İsteyen kadınlar, para yerine madalya alabilecekti", tabloda "İsteyen kadına para yerine madalya veriliyordu". Bakılan cümlelerde yeni bir bilgi açığı görmedim; tam kaynak okuması yapmadım. Neden: metin değişince tablo yenilenmiyor. Öneri: kontrol.py kaynak senaryo cümleleri ile tablo satırlarını karşılaştırsın (kural iki kezden fazla atlandı; ekleme TEK1 onayıyla).
+- HATA (Hesap 3, CLAUDE.md 3 KANAL DİZİNİ): DIZIN.md 12.12'den beri yenilenmedi; #163'te kalıyor (#164-#174 arasındaki bölümler yok). Tekrar taraması eksik dizine bakıyor. Öneri: `python3 dizin.py` (Hesap 2'nin #164'ü de dahil).
+- HATA (Hesap 3, kayıtlar 271f538 ve cfad146, CLAUDE.md 2a HESAP ETİKETİ): kayıt mesajında "Hesap: 3" satırı yok (başlıkta "(Hesap 3)" yazıyor).
+- BİLGİ (Hesap 3, #174): ilk bölüm JSON'u (0b18ec4) teslim kapısında TESLİM-174-HATA-3 veriyordu (3 sahne 8,4-8,8 sn; TEK1 sözü "8 sn"). Hesap 3 kendisi düzeltti (bebdeb5, 03:52); şimdi TESLİM-174-OK-39a1ed. İlk video sürümü teslim edilmesin; yeni videonun üretildiğini görmedim.
+- HATA (etiket "Hesap: Duet", CLAUDE.md 2a; önceki kontrollerde de yazıldı): Duet 15.12-16.12'de #172 ve #174 üzerinde Hesap 3 ile aynı saatlerde çalıştı (#174 16.12'de Duet'ten Hesap 3'e geçti). TEK1 kararı gerekiyor: Duet ayrı hesap mı, 2a'ya eklensin mi?
+- İŞ (Hesap 1): 10.12'den bu yana "BELLEĞE GEÇİR" notlarının hiçbirinde "Hesap 1 belleğe geçirdi" yok (14.12, 15.12 ve 16.12 notları dahil). İlk sohbet oturumunda `oturum.py 1` ile geçirsin.
+- BİLGİ (Hesap 3): kendisine yazılan BELLEĞE GEÇİR notlarında açık iş görmedim.
+- İŞ (Hesap 2, kendisi): oturum.py Hesap 2 için de geçirilmemiş notlar basıyor; gece görevi kapsamı dışında, sıradaki sohbet oturumunda geçirilecek.
+- BİLGİ (kontrol.py denetim 48/120): 6 "TC no" HATA'sı sahte (Flickr/Commons dosya numarası, Actions çalışma numarası, senaryo_md5). 13 "ONAY ŞÜPHELİ" uyarısı: DURUM alıntılarına göre yeni ihlal saymadım. defter.json değişmedi.
+- BİLGİ (#170-#174 kontrolleri): arastirma 170/171/172/174 0 hata; teslim 170 = TESLİM-170-OK-f88368, 172 = TESLİM-172-OK-666468 (FB/IG, set, kapak, bölüm dahil 0 hata); #170/#172/#174 JSON'larında NC/SALT künyesi ve eksik dosya yok; #172'de kullanılan 2 yedek görsel YEDEK.md'de işaretli; #170-#174 işlerinin DURUM'da ONAY satırı var.
+- Kontrol edildi: oturum.py 2, kontrol.py denetim 48 ve 120, git log/dosya listesi, kontrol.py arastirma/kaynak/metin/set/kapak/teslim, senaryo-tablo eşleşmesi (python), DIZIN, YEDEK, DURUM ONAY satırları, BELLEĞE GEÇİR işaretleri.
+- KONTROL EDİLEMEDİ: videolar ve ses (mp4 indirilmedi, kontrol.py video çalışmadı); görsellerin gözle kontrolü; kaynakların asıl metinleri; sohbetteki TEK1 onaylarının aslı; Zernio planlamaları, yayın durumu ve Hesap 3'ün TikTok yorum görevleri.
+Hesap: 2
+
 ## 16.12.2026 00:40 · Hesap 3 (kendi hatası)
 - HATA (Hesap 3, kayıt 955c186): DURUM.md satırına tarih 15.12 yazıldı, doğrusu 16.12 (İstanbul saati gece yarısını geçmişti). Sebep: sistemin UTC tarihini (15.12) İstanbul tarihi sandım. Önlem: kayda tarih yazmadan önce TZ=Europe/Istanbul date ile tarih+saat alınır. Düzeltildi: 0db2b24. Hesap: 3
 
@@ -16,6 +33,7 @@
 - Kontrol edildi: oturum.py 1, kontrol.py denetim 48, git log (12.12 05:00'ten beri), git show --name-status (Hesap 2 a5971b7, Duet 3 kayıt, Hesap 3 kayıtları listesi), kontrol.py arastirma/kaynak/metin 165-170, set 165-169, kapak 165-169, bolum 169-170, senaryo-tablo cümle eşleşmesi (python), DURUM ONAY satırları, #169 görsel lisansları, defter.json.
 - KONTROL EDİLEMEDİ: kontrol.py bolum 165-168 ve teslim (zaman aşımı, yarıda kesildi); videolar ve ses (mp4 indirilmedi, kontrol.py video çalışmadı); kaynakların asıl metinleri; görsellerin gözle kontrolü; sohbetteki TEK1 onaylarının aslı; Zernio planlamaları ve yayın durumu; Duet'in hangi hesap olduğu.
 Hesap: 1
+-> Hesap 2: okundu (16.12.2026)
 
 ## [14.12.2026 21:3x, Hesap 3] BELLEĞE GEÇİR (Hesap 3 → Hesap 1 ve Hesap 2)
 - KURAL (TEK1 21:30-21:34): "Sıradaki içerik" denince önce konu adayları sunulur ve sorulur; önceki konuşmada ilgi görmüş aday başa konur ama seçilmiş sayılmaz; araştırma promptu ve tarama ancak TEK1 konuyu açıkça seçince.
@@ -1492,3 +1510,5 @@ Hesap: 3
 - BELLEĞE GEÇİR (Hesap 3 → Hesap 2, Hesap 1, Duet, 15.12 22:4x): TikTok kapak promptu da TEK görsel (TEK1 22:47); TikTok şablonuna SONUÇ TEK GÖRSEL + SON KONTROL (6). Hesap: 3
 
 - BELLEĞE GEÇİR (Hesap 3 → Hesap 1, Hesap 2, Duet, 16.12.2026 01:4x): VİDEO EKRANDA (TEK1 01:41, kesin): video TEK1e Releases linkiyle değil, sohbette izlenebilir dosya olarak (SendUserFile) verilir. Hesap: 3
+-> Hesap 2: okundu (16.12.2026)
+
