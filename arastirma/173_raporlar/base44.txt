@@ -1,0 +1,224 @@
+Araştırmayı tamamladım. 13 kaynağı kendim açıp okudum; dönem gazetelerine ise yalnızca akademik aktarımlar üzerinden ulaşabildim ve bunu her bilgide ayrı ayrı işaretledim.
+
+---
+
+# Base44 Superagent raporu (model: Automatic)
+
+## 1) Kısa özet
+
+Türkiye 1930'larda kahveyi neredeyse tamamen Brezilya'dan alıyordu ve yıllık tüketim 1933'te yaklaşık 80 bin çuvaldı (K2). Savaş, deniz taşımacılığını ve döviz tahsisini kesti; devlet 1942'de kahve ve çayı tam tekel altına aldı, yurt çapında tek fiyat koydu, kavurucuların kârını %5 ile sınırladı (K4). Sonuç, 1942-1944 arasında en ağır halini alan bir karaborsa ve ikame dalgası oldu: nohut, fasulye, bakla kavurup "kahve" diye satan kahvehaneler, ev başına iki ayda 500 gramlık vesika, kilosu 100 lira cezalı "kaçak kahve" hükümleri. En yaygın anlatının aksine, 1940'larda çay halkın içeceği haline gelmedi: kişi başı yıllık çay tüketimi 54 gramdı (K5) ve çay, şehirlerin varlıklı ailelerinin içeceğiydi. Çayın kitle içeceği olması 1950'leri buldu (K12).
+
+## 2) Kıtlığın nedeni
+
+**Savaş öncesi tablo.** Türkiye kahve üretmiyordu; ithalata bağımlıydı ve ana kaynak Brezilya'ydı. 1933'te imzalanan Türkiye-Brezilya Kahve Mukavelesi ile memlekete kahve ithali inhisarı üç yıl süreyle Brezilya Kahve Meclisi'ne verildi; Meclis Türkiye'de 12 bin çuvallık daimi stok tutmayı taahhüt etti (okudum: K2, s.143-145). O tarihte Türkiye'de yıllık kahve tüketimi 80 bin çuval, Brezilya'dan gelen kısım 80-85 bin çuvaldı (okudum: K2, Brezilya sefiri M. de Pimentel'in beyanatı, s.144). Bu rakam **tek kaynak**: aynı makale içindeki iki ayrı gazete haberine dayanıyor, bağımsız ikinci bir kaynakla doğrulayamadım.
+
+Kahve Türkiye'ye doğrudan değil, Hamburg ve Trieste üzerinden aracılarla geliyordu; mukavele ile aracıların kaldırılması ve kahvenin ucuzlaması hedefleniyordu (okudum: K2, s.144). 1933 yılı içinde 1.141.420 liralık 65.644 çuval kahve ithal edildi (okudum: K2, s.148, "Kahve İthali", Akşam, 3 Aralık 1933, S.3441, s.2 aktarımı).
+
+**Devlet daha savaş başlamadan ithalatı kontrol altına almıştı.** 2 Temmuz 1932 tarih ve 2054 sayılı Çay Şeker ve Kahve İthalinin Bir Elden İdaresi Hakkında Kanun ile bu üç maddenin ithali tek elden idareye bırakıldı; 21 Eylül 1932 tarih ve 13341 sayılı kararname ile kahve ithalatı kontenjana tabi tutuldu (okudum: K2, s.142, BCA 30.18.1.2./31.63.17 aktarımı). Yani kıtlığın zemini savaştan önce atılmıştı.
+
+**Savaşın kesme biçimi.** Savaş yıllarında ithalatın daralması ve ulaşım güçlükleri temel gıdada fahiş dalgalanma yarattı (okudum: K1, s.119). 1940'ta Balıkesir'de gümrüklerde "aylardan beri bekletilmekte olan 25 bin çuval kahve" bulunuyordu; ithaline ancak Ticaret Vekâleti'nin fiyat tespitinden sonra izin verildi (okudum: K1, s.120, Türk Dili Gazetesi, 26 İkinci Teşrin 1940, s.1 aktarımı). Kurukahveci Mehmet Efendi'nin kurum tarihçesi, Türkiye'de üç büyük kahve darlığı dönemi sayıyor: **1942-44, 1955-58 ve 1977-82**; ikincisinde çiğ kahve ithalatı döviz yokluğu nedeniyle durdurulmuştu (okudum: K13, s.27). Kıtlığın en ağır yılları için iki bağımsız kaynak 1942-1944'te birleşiyor (K1 ve K13).
+
+**Kimin elindeydi.** Savaş öncesinde ithalat özel tüccar ve Brezilya kaynaklı bir tekel şirketi üzerinden yürüyordu (K2); 20 Mayıs 1942'den itibaren ise her nevi kahve ve çayın ithali ve yurt içinde satışı Devlet inhisarına geçti ve İnhisarlar Umum Müdürlüğünce işletildi (okudum: K4, md.1).
+
+## 3) Devletin kararları
+
+**Millî Korunma Kanunu (3780).** 18 Ocak 1940'ta kabul, 26 Ocak 1940'ta Resmî Gazete'de yayım (Sayı 4417), uygulanmasına 19 Şubat 1940 tarihli Bakanlar Kurulu kararnamesiyle başlandı (okudum: K10, s.413-428). Kanun hükümete azami fiyat tespiti, mala el koyma, stok beyanı zorunluluğu ve arama yetkisi veriyordu (K10). Kahveye özel bir madde yok; kahve, "türlerini hükümetin belirleyeceği mallar" kapsamında fiyat tespitine tabi tutuldu (okudum: K10, s.421-422).
+
+**Fiyat kararları.** 19 Mart 1942 Perşembe gününden itibaren, Başvekâlet'in 300 sayılı kararıyla her nevi çay fiyatına kiloda 750 kuruş, her nevi kahve fiyatına kiloda 300 kuruş zam yapıldı ve bu fiyatlarla satış serbest bırakıldı (okudum: K1, s.121, Türk Dili Gazetesi, 18 Mart 1942, s.1 aktarımı). Bağımsız ikinci kaynak: 1942 başında çay fiyatına kg'da yedi buçuk, kahve fiyatına kg'da üç buçuk lira zam yapıldığı BCA belgesinde kayıtlı (okudum: K5, s.222, BCA 30-1-0-0/40-240-6, 14.03.1942 aktarımı). **Çelişki:** kahve zammı K1'de 300 kuruş, K5'te 3,5 lira. İkisi de "zam" miktarı olduğu için biri yanlış okunmuş olabilir; kesin rakamı doğrulayamadım.
+
+**Kahve ve Çay İnhisarı Kanunu (4223).** Kabul 20 Mayıs 1942, Resmî Gazete 23 Mayıs 1942, Sayı 5114 (künye sayfasında 23.V.1942; K5 dipnotunda 25 Mayıs 1942 yazıyor, aynı kanun). Metni bizzat okudum (K4). Öne çıkan hükümler:
+- Her nevi kahve ve çayın ithali ve yurt içinde satışı Devlet inhisarı altında; çekirdek kahvenin kavrulmuş/çekilmiş olarak satışı istisna (md.1).
+- Perakende satış fiyatını İnhisarlar Umum Müdürlüğü tayin eder ve **"perakende satışlar yurdun her tarafında aynı fiyatla yapılır"** (md.3). Bu, tek fiyat uygulamasının kanuni dayanağıdır.
+- Kavrulmuş veya çekilmiş kahve satmak isteyenler ruhsat almak zorunda; kavurma/çekme kârı, masraf ve fire farkından sonra **en fazla %5** (md.5).
+- Yabancı maddelerle karıştırılmış kahve ve çay satmak **kaçakçılık** sayılır; kaçak kahvenin **kilosu için 100 lira** ağır para cezası, çay taklidi bitkilerin her kilosu için 90 lira (md.10).
+- Tayin edilen fiyattan fazlasına satan: ruhsat iptali artı **10 liradan 100 liraya kadar** hafif para cezası (md.11).
+- Sahte bandrol/etiket: 100-500 lira ağır para cezası, 6 aydan 2 seneye kadar hapis; fiil memur tarafından işlenmişse ceza iki kat (md.14).
+- Yolcuların beraberinde getireceği 100 gram kahve ve 50 gram çay inhisar resminden muaf (md.16).
+
+**Karne ve vesika.** Balıkesir'de 1943 Haziran'ında İnhisarlar Başmüdürlüğü şehri dört kısma ayırdı, halk önceden karnesini alıp belirlenen günde kahvesini aldı; 250 gram 150 kuruştan altı ticarethanede verildi (okudum: K1, s.122, Türk Dili Gazetesi 26 Haziran 1943 aktarımı). Ağustos-Eylül için hane başına 250 gram, bayram nedeniyle ek 200 gram (K1, s.122). 1944'te dağıtım belediye iaşe teşkilatına devredildi; **ev başına iki ayda 500 gram kahve, 100 gram çay**; kahvehanelere sınıfına göre 3, 2 veya 1 kilo (okudum: K1, s.123-124, Türk Dili Gazetesi 23 Ocak ve 10 Mart 1944 aktarımı). Bir süre sonra aile başına 700 grama çıkarıldı, ardından vesika kaldırılıp bayilik sistemine geçildi (K1, s.125).
+
+**Savaş sonrası ilk aylar.** 1 Ocak 1946 tarihli karara göre ocak-şubat için ekmek karnesindeki "K" harfli kuponla yalnız büyüklere 300 gram kahve, "L" kuponlarla 25 gram çay iki aylık olarak bayilerce satıldı (aktarım: K3, s.35, Cumhuriyet, 2 Ocak 1946, s.2 üzerinden). Yani kıtlık savaşla bitmedi.
+
+**Çay tarafı.** 29 Mart 1940 tarih ve 3788 sayılı Çay Kanunu çay tarımını ve üreticiyi destekleme altına aldı; Rize, Hopa, Sürmene ve Of'ta uygulanması 10 Mayıs 1940 tarihli Bakanlar Kurulu kararıyla kabul edildi (okudum: K5, s.219-220; K6, s.276). Bu, "devlet çayı teşvik etti" iddiasının belgeli çekirdeğidir.
+
+## 4) Karaborsa ve cezalar
+
+**Fiyat karşılaştırmaları (yıl ve şehir belirtilerek):**
+
+| Yer / tarih | Resmî fiyat | Karaborsa / fiilî fiyat | Fark | Kaynak |
+|---|---|---|---|---|
+| Balıkesir, Ağustos 1942 | 551 kuruş/kg | kahveciler 7-7,5 lira/kg'dan bulduklarını söylüyor | yaklaşık %27-36 | K1, s.121 (Türk Dili Gazetesi 26 Ağustos 1942 aktarımı) |
+| Balıkesir, Eylül 1943 | 630 kuruş/kg (çekilmiş), 750 kuruş/kg (kavrulmuş-çekilmiş) | - | - | K1, s.123 |
+| Gönen (Balıkesir), Haziran 1943 | 8 kuruş/fincan | 15 kuruş/fincan | %87,5 | K1, s.122 |
+| İzmir, Nisan 1943 | çekirdeksiz 6 lira/kg, kavrulmuş 7,5 lira/kg | - | - | K9 (Yeniasır, 16 Nisan 1943 aktarımı) |
+| İzmir, Mayıs 1943 | çekirdeksiz 10 lira/kg, kavrulmuş 9 lira/kg | - | - | K9 (Yeniasır, 12 Mayıs 1943 aktarımı) |
+| Ödemiş (İzmir), savaş yılları | 290 kuruş | 5 lira | yaklaşık %72 | K9 |
+| Konya, 1946 | - | 8 lira (karaborsa) | - | K8, s.625 (BCA 030.01/78.487.9, 26.09.1946 aktarımı) |
+
+**Uyarı:** K9'da tablo ile metin birbirini tam tutmuyor (tabloda "çekirdeksiz kahve Nisan 6 lira / Mayıs 10 lira", metinde "kavrulmuş çekirdek kahvenin kilosu 6 lira, kavrulmuş kahvenin kilosu 7,5 lira"). Ayrıca "birinci sınıf kahve 10, ikinci sınıf 9, üçüncü sınıf 8 kuruş" ifadesinin fincan fiyatı mı kilo fiyatı mı olduğu metinden net anlaşılmıyor. Bu üç noktayı **doğrulanamadı** sayıyorum.
+
+**Cezalar iki ayrı rejimden geliyor ve rakamlar çelişiyor.** Millî Korunma Kanunu tarafında K1, "bin liradan on bin liraya kadar ağır para cezası ve bir seneden on seneye kadar ağır hapis" diyor (K1, s.118); K10 ise Şubat 1942 değişikliği için "25 liradan 10 bin liraya kadar para cezası ile 7 günden 10 yıla kadar hapis" veriyor (K10, s.423). İkisi de kendi kaynağında böyle; **çelişki giderilemedi**. 4223 sayılı kanunun kendi cezaları ise çok daha somut ve metinden birebir doğrulanabilir: kaçak kahvenin kilosu başına 100 lira (K4, md.10). Bir kilo kahvenin resmî fiyatı 1943'te 6-10 lira olduğuna göre, ceza kahvenin kendi değerinin 10-16 katıydı. Bu, videonun en çarpıcı rakamı olabilir.
+
+**Adıyla geçen somut vakalar:**
+- **Mehmet Paydan**, Ege mahallesi bakkalı: Balıkesir'de tayin edilen fiyatın üstünde kahve sattığı tespit edildi, evinde sakladığı kahveler aramada bulundu ve müsadere edildi (okudum: K1, s.123, Türk Dili Gazetesi, 15 İkinci Kanun 1944, s.1 aktarımı).
+- Akhisar'da bir dernek pazarında kahvecilik yapan bir kişi, Balıkesir bayilerinden topladığı **41 paket çayla** istasyonda yakalandı, çaylar müsadere edildi (aynı haber, K1).
+- Aralık 1940 İstanbul: bazı kahvehane işletmecilerinin kahveye nohut karıştırdığı veya tamamen nohut esaslı ürünü kahve diye sattığı, Emniyet Altıncı Şube ve zabıta denetimleriyle tespit edildi (aktarım: K3, s.34, İkdam, "Kahveye Nohut Karıştıranlar", 6 Aralık 1940, s.2 üzerinden).
+
+**Sahte müfettişler.** Balıkesir Fiyat Murakabe Komisyonu, kendilerini "sahte kontrolör" olarak tanıtıp büyük ticarethanelerden rüşvet almaya çalışan kişiler tespit etti; komisyon piyasaya, kontrolörlerden Ticaret Müdürlüğü veya komisyon kimliği sorulmasını duyurdu (okudum: K1, s.120, Türk Dili Gazetesi 3 Birinci Teşrin 1940 aktarımı). Bu ayrıntı videoda az bilinen, çok işe yarayan bir detay.
+
+## 5) Yerine ne içildi
+
+**Nohut, fasulye, bakla.** İkdam'da Osman Cemal Kaygılı'nın "Nohutlu Kahveler" yazısındaki kahvehane sahnesinde yaşlı adam, önüne konan kahveye şöyle tepki veriyor: *"Hangi kahve? Renkleri kahve amma, içlerinde kahvenin zerresi yok! Sen nohudu, fasulyeyi, baklayı kavurmuş, değirmende çekmiş, sonra da bunları biraz şekerle kaynatıp kahve diye bize dayamışsın!"* (aktarım: K3, s.34-35, İkdam, 8 Birincikanun 1940, s.3 üzerinden). **Bu alıntıyı İkdam nüshasının kendisinden okuyamadım**, yalnızca K3'ün aktarımıyla veriyorum.
+
+**"Fakir kahvesi".** Nohut kahvesi dönem kaynaklarında "fakir kahvesi" olarak da anılıyor (aktarım: K3, s.45). Bir başka akademik derleme, ikame listesine "nohut kahvesi, süpürge sapından üretilen kahve" ekliyor (aktarım: K7, s.3965, Halıcı 2012 üzerinden).
+
+**Çayda da taklit vardı.** 4223 sayılı kanunun 10. maddesi, "terkibinde kafein ile birlikte tanen ve protein ihtiva etmeyen nebatların" çay taklit edilerek işlenmesini, satılmasını ve saklanmasını kaçakçılık sayıyor (okudum: K4, md.10/b). Yani taklit yalnızca kahvede değil, çayda da kanun koyucunun gündemindeydi. Bu, birincil kaynaktan doğrulanmış güçlü bir bilgi.
+
+**Kahvehaneler ne yaptı.** Kurukahveci Mehmet Efendi, 1942-44 darlığını "çay, sahlep, kakao ve kuruyemiş satarak" atlattı (okudum: K13, s.27). Balıkesir'de kahvehaneler ve kıraathaneler üç sınıfa ayrıldı, satabilecekleri kahve, çay ve meşrubat fiyatları belediyece tarife olarak ilan edildi; 1944'te kahvecilere sınıfına göre 3, 2 veya 1 kilo kahve tahsis edildi (okudum: K1, s.122-124). İzmir'de kahve, halka olduğu kadar kahvehane ve gazinolara da karneyle ve iş yerinin sınıfına göre veriliyordu (okudum: K9).
+
+**Belgeli olmayan nokta:** "Kahvehaneler kapandı" veya "kahvehaneler topluca çaya geçti" iddiasını hiçbir kaynakta bulamadım. Okuduğum kaynaklar kapanma değil, **sınıflandırma, karne ve ikame satış** anlatıyor. Bu iddia videoya konacaksa "doğrulanamadı" demek gerekir.
+
+## 6) Çayın yükselişi
+
+Bu bölüm, videonun tartışma yaratacak en güçlü yeri, çünkü yaygın anlatı verilerle çarpışıyor.
+
+**Çay savaş yıllarında hâlâ küçük bir kalemdi.** Savaştan önceki on yıllık dönemde Türkiye'de yılda ortalama 850 bin kg çay sarf ediliyordu; savaş döneminde yılda kişi başına düşen çay miktarı **54 gram** oldu ve "çay ve şekerin ucuz olmaması, çay tüketiminin şehirlerin varlıklı ailelerince yapılmasına yol açtı" (aktarım: K5, s.226-227, Reşat Aktan, "Rize Çayı", İktisadi Yürüyüş, C.5, S.115, 1 Birinci Teşrin 1944, s.10 üzerinden). **Bu 54 gram rakamı tek kaynaklı**; bağımsız ikinci bir kaynakla doğrulayamadım. Ama yönü başka bir veriyle tutarlı: 1944'te ithal çay 166 ton, 1945'te 356 ton (K5, s.226). 850 bin kg'lık savaş öncesi sarfın yanında bu, ciddi bir daralma.
+
+**Yerli üretim mikroskobikti.** 1938'de 135 kg yaş yaprak işlenip ilkel vasıtalarla 30 kg kuru çay elde edildi ve Ankara'ya gönderildi (okudum: K6, s.276). 1943'te Rize Çay İşletmeleri 7 tondan 17 tona çıktı; çay bahçeleri 20 bin dönüme yaklaştı, 7 bin çiftçi üretime katıldı (okudum: K5, s.222-223). 1944'te kuru çay üretimi 38 bin kg'ın üzerine çıktı (K5, s.223). Rize Çay Fabrikası'nın temeli 2 Haziran 1946'da atıldı, 1947'de işletmeye açıldı (okudum: K5, s.227; K6, s.276).
+
+**Çok önemli bir ayrıntı:** İnhisarlar İdaresi bir yandan ithal çayı 16,50 liraya satarken, öbür yandan "yüksek maliyetli Rize çayını ithal çay ile karıştırıp piyasaya sürmüştür" (okudum: K5, s.222). Yani yerli çay, tek başına değil, ithal çayla harmanlanarak piyasaya girdi. "Yerli çay kahvenin yerini aldı" anlatısını ciddi biçimde sınırlayan bir bilgi.
+
+**Devletin teşvik politikası gerçekti.** BBC Türkçe'ye konuşan çay araştırmacısı Fatma Genç, çayın popülerleşmesi için "iki ayaklı bir politika" izlendiğini söylüyor: "Biri yerli malı üretme ve tüketme kampanyaları. İkinci ayağı ise kahve ithalatının yasaklanması. Yasağın ardından çay devreye giriyor" (okudum: K12). Aynı haberde "Çayın Hikayesi" kitabının yazarı Esra Ansel Derinbay, "Yemen'in kaybıyla birlikte kahvenin Osmanlı dönemindeki düzenli tedarik yollarının sekteye uğraması ve yeni Cumhuriyet'in ithalata olan bağımlılığı azaltma hedefi çayın önünü açan başlıca faktörler oldu" diyor (K12). **Ama haberin kendi başlığı ve içeriği, kitlelerin çayla tanışmasının 1950'li yılları bulduğunu söylüyor** (K12). İki ifade çelişmiyor: politika 1930-40'larda kuruldu, etkisi 1950'lerde görüldü.
+
+**Tarihçiler ne diyor, özet:** Fatma Genç, Esra Ansel Derinbay ve Recep Koyuncu (BBC'ye konuşan üç araştırmacı) devlet teşvikini ve ithalat kısıtını sürecin parçası sayıyor, fakat popülerleşmeyi 1950'lere tarihliyor (K12). K5'in verileri bu çerçeveyi destekliyor: savaş yıllarında çay varlıklı aile içeceği, kişi başı 54 gram. **Hiçbir kaynakta "Türkiye'yi çay ülkesi yapan şey bu kıtlıktır" şeklinde tek nedenli bir tez okumadım.**
+
+## 7) Sonrası
+
+- **1946:** Kıtlık sürüyor; ocak-şubat için karneyle 300 gram kahve (K3).
+- **1947:** Çay inhisar vergisinde %50 indirim kararı, 1947 başından itibaren yürürlüğe girdi (okudum: K5, s.227, Başbakan Recep Peker'in 14 Ağustos 1946 tarihli hükümet programı aktarımı).
+- **1950'ler:** Demokrat Parti döneminde döviz sıkıntısı ve dış ticaret açığı kahveyi yeniden karneli hale getirdi; DP, muhalefetteyken sert biçimde eleştirdiği karne uygulamasını kendi iktidarında tekrar yürürlüğe koydu. 1957 seçimlerinde CHP'nin kullandığı **"Kahve gitti, adı kaldı yadigâr"** sloganı bu çelişkiyi siyasal metafora çevirdi (okudum: K3, özet ve s.41-44).
+- **1977-1982:** Kurukahveci Mehmet Efendi'nin kurum tarihçesine göre üçüncü büyük darlık dönemi; "yüksek enflasyon ve döviz darboğazı nedeniyle" çiğ kahve ithalatı durdu (okudum: K13, s.27; aynı ifade şirket söyleşisinde de var). **Bu 1970'ler bilgisi tek kaynaklı ve kaynağı bir firma tarihçesidir**, akademik veya resmî ikinci kaynakla doğrulayamadım. Videoda "şirket kaydına göre" diye verilmeli.
+
+## 8) Tartışma noktaları (iki taraflı)
+
+**Tartışma 1: Kıtlıkta asıl sorumlu karaborsacılar mı, devletin fiyat ve dağıtım politikası mı?**
+
+*Bir taraf (karaborsacı ve stokçu vurgusu):* K1, savaş yıllarında "çok sayıda üretici ve aracının karaborsa yoluyla hızla zengin olduğunu", istifçilerin şeker, tuz, kibrit, sabun, zeytinyağı gibi zorunlu maddeleri piyasadan çekerek bunalım yarattığını yazıyor; devletin bu yüzden cezaları artırdığını ve özel Millî Korunma mahkemeleri kurduğunu aktarıyor (okudum: K1, s.117-118). K7 de karaborsacılığın bir kesime "anormal gelirler" sağladığını, lüks tüketimin bu zümrede sürdüğünü yazıyor (K7, s.3965).
+
+*Diğer taraf (politika vurgusu):* Aynı K1, kanunun "uygulamada daha çok dar gelirlilerin, emekçi kesimin aleyhine işlediğini" ve "tüm önlemlere rağmen pahalılığın önü alınamadığını" yazıyor (K1, s.117). K10 daha sert: kanunun uygulanmasından doğan aksaklıklar savaşın ağır şartlarıyla birleşince buhran derinleşti; "elindeki ürünü tezgâhında sergilemeyi unutan bir esnaf uzun süreli hapis cezası ile karşılaşabilirken, sahte ekmek karneleri hazırlayanlar ceza almadan serbest kalabildi" (okudum: K10, s.426). K3 ise karneyi getiren iktidarın 1950'lerde aynı uygulamaya dönmesini, sorunun ahlaktan çok yapısal (döviz, ithalat) olduğunun kanıtı gibi sunuyor (K3).
+
+*Videoda kullanılabilecek en keskin kırılma:* Devlet tavan fiyat koydukça kahve raftan çekildi. 1942'de resmî fiyat 551 kuruşken piyasada 700-750 kuruş isteniyordu (K1). Bu, tavan fiyatın kıtlığı büyüttüğü yorumunu destekler; ama aynı veri, tavan fiyat olmasa fiyatın çok daha yüksek olacağı yorumuna da açıktır. İki tarafı da aynı rakamla kurabilirsiniz.
+
+**Tartışma 2: Millî Korunma Kanunu halkı korudu mu, karaborsayı mı büyüttü?**
+
+*Korudu tarafı:* 4223 sayılı kanun "perakende satışlar yurdun her tarafında aynı fiyatla yapılır" diyor (K4, md.3); kavurucunun kârını %5 ile sınırlıyor (md.5); satıcıya ruhsat ve denetim getiriyor (md.6). Bu, eşitlikçi ve fiyatı bastırmaya dönük bir tasarımdır. K10 ayrıca Saraçoğlu döneminde kanunun halk üzerindeki olumsuz etkilerini gidermek için düzenlemeler yapıldığını aktarıyor (K10, s.425).
+*Büyüttü tarafı:* K1 ve K10, kanunun pratikte yetersiz kaldığını, bürokratik keyfiyet ürettiğini ve cezaların sürekli artırılmasına rağmen karaborsanın sürdüğünü yazıyor (K1, s.117-118; K10, s.426). K11'in verisi de dolaylı destek veriyor: savaş döneminde reel ücretler yüzde elli oranında azaldı (aktarım: K11, s.204, Boratav 1995: 69 üzerinden).
+
+**Tartışma 3: Türkiye'yi "çay ülkesi" yapan bu kıtlık mıydı?**
+
+*Evet tarafı:* Fatma Genç, çay politikasının ikinci ayağının "kahve ithalatının yasaklanması" olduğunu söylüyor (K12). K7, "toplumda ulaşılması daha kolay olan çay bu dönemde kahvenin yerini almıştır" diyor (aktarım: K7, s.3965, Halıcı 2012 üzerinden).
+*Hayır tarafı:* Savaş döneminde kişi başı çay tüketimi 54 gramdı ve çay şehirli varlıklı ailelerin içeceğiydi (K5, s.226-227). Yerli üretim 1944'te 38 bin kg'dı (K5) ve piyasaya ithal çayla karıştırılarak sürüldü (K5, s.222). BBC'nin kendi çerçevesi de popülerleşmeyi 1950'lere koyuyor (K12). Bu verilere göre çayın yükselişi kıtlığın değil, **1940'larda kurulan üretim ve teşvik altyapısının 1950'lerde olgunlaşmasının** sonucudur.
+*Dürüst orta yol:* Kıtlık çayın önündeki en büyük rakibi (ithal kahve) zayıflattı, ama çayı kitle içeceği yapan şey üretim ve fiyattı. Bu sentezi destekleyen iki bağımsız kaynak var (K5 verileri ve K12'deki araştırmacı çerçevesi).
+
+## 9) Bugünle bağ
+
+- **Çay:** Türkiye kişi başına yıllık yaklaşık **3,16 kg** kuru çay tüketimiyle dünyada ilk sırada (Statista/FAO temelli ülke listeleri, birçok kaynakta aynı rakam). Tarım ve Orman Bakanlığı'nın Çay Ürün Raporu'na göre ise kişi başı tüketim **3,5-4 kg** (aktarım: K12). İki rakam farklı; hangisinin kullanıldığını videoda belirtmek gerekir.
+- **Kahve:** Türkiye'de kişi başı yıllık kahve tüketimi için resmî bir istatistik bulamadım. Sektör ve basın kaynakları 2010'ların başında 350-400 gram olan tüketimin bugün yaklaşık **1,5 kg** olduğunu söylüyor. **Bu rakam resmî değil, sektör tahminidir** ve tek bağımsız kaynakla doğrulayamadım.
+- **Karşılaştırma:** 1940'larda kişi başı 54 gram çay (K5) ile bugünkü 3,16-4 kg arasındaki fark, yaklaşık 60-70 kat. Videonun kapanış cümlesi bu olabilir.
+
+## 10) Açılış için: en şaşırtıcı 3 doğrulanmış bilgi
+
+1. **Çay, kahve kıtlığı sırasında halkın içeceği değildi.** Savaş döneminde kişi başı yıllık çay tüketimi 54 gramdı ve çay "şehirlerin varlıklı ailelerince" tüketiliyordu (aktarım: K5, s.226-227). Yani "kahve bitince halk çaya geçti" anlatısı, kıtlık yılları için verilerle uyuşmuyor. Çayın kitle içeceği olması 1950'leri buldu (K12).
+2. **Devlet kahvenin kavrulmasından bile pay aldı ve kârı yasayla sınırladı.** 4223 sayılı kanuna göre kavrulmuş/çekilmiş kahve satmak ruhsata bağlıydı ve kavurucunun kârı, masraf ve fire farkından sonra en fazla **%5** olabilirdi (okudum: K4, md.5). Yani bir kahve dükkânının kazancı, kanun metninde yüzde beşle yazılıydı.
+3. **Sahte kahve satmanın cezası, kahvenin kendi fiyatının 10-16 katıydı.** 4223 sayılı kanun, yabancı madde karıştırılmış kahveyi kaçakçılık sayıyor ve kaçak kahvenin **kilosu için 100 lira** ağır para cezası öngörüyordu (K4, md.10). 1943'te bir kilo kahvenin resmî fiyatı 6-10 liraydı (K9). Yani bir kilo nohutlu kahve, on kilodan fazla gerçek kahve değerinde ceza demekti.
+
+*(Dördüncü, isterseniz: 1933'te TBMM'de İzmir Mebusu Halil Bey, çay ve kahve ithalatına giden dövizi kastederek "kahve yerine süt ve ayran ikram ederek sorunun çözüleceğini" söylemiş ve ithalin yasaklanmasını teklif etmişti; teklif kabul görmedi. Aktarım: K2, s.142, TBMM Zabıt Ceridesi, C.19, 2 Aralık 1933 üzerinden.)*
+
+## 11) Tanığın somut anısı
+
+**En güçlü belge, bir mektup.** Konya'da yaşayan emekli bir subay, Başbakan Recep Peker'e yazdığı dilekçede Karaman'da kişi başı aylık **200 gram** kahve verilirken Konya'da **100 grama** düşürüldüğünü, bunu "gurur kırıcı" bulduğunu yazıyor; mektubunda ayrıca **karaborsada kahvenin 8 liradan satıldığı** bilgisini veriyor. Başbakanlık cevabında kahve tahsisinin yerleşim yerine göre nüfus başına belirlendiği, yeni yerleşim yerinde 100 gram almasının yasal olduğu ve "bir kişinin emekli subay olmasından ötürü diğer vatandaşlardan ayrı tutulamayacağı" bildiriliyor.
+Künye: Şinasi Sönmez, "İkinci Dünya Savaşı'nda Türk Hükümetlerinin Temel Gıda Maddelerinin Temini Konusunda Aldığı Tedbirler", Atatürk Yolu Dergisi, S.47, Bahar 2011, **s.625-626**; dayanak belgeler BCA 030.01/78.487.9 (26.09.1946) ve BCA No:189 (02.09.1946). **Kişinin adı belgede geçmiyor**, yalnızca "Konya'dan emekli bir subay" olarak anılıyor. Bu yüzden "kişi adı" isteğinizi tam karşılayamıyorum.
+
+**Adı belge olan ikinci anı:** Gazeteci ve yazar **Osman Cemal Kaygılı**'nın "Nohutlu Kahveler" başlıklı yazısındaki kahvehane sahnesi (İkdam, 8 Birincikanun 1940, s.3). Yukarıda alıntıladığım yaşlı adam repliği bu yazıda geçiyor. **Yazıyı İkdam nüshasından değil, Hilal İşçi Yiğit'in makalesinin 34-35. sayfasından okudum.**
+
+**Üçüncü:** Nadir Nadi, 1941'de Cumhuriyet'te kahve tiryakilerini eleştiriyor: kahvenin "saltanat rejiminden kalan bir miras" olduğunu, ülkede yetişmediği için "dişimizden, tırnağımızdan arttırdığımız dövizlerle" getirildiğini yazıyor (aktarım: K3, s.35, Cumhuriyet, 18 Şubat 1941 üzerinden).
+
+## 12) Rakamlar: resmî fiyat, karaborsa ve maaş
+
+**1943 yılı üzerinden karşılaştırma (tek yıl, karışık şehir uyarısıyla):**
+- Ortalama günlük işçi ücreti: **214 kuruş** (2,14 lira). 1940'ta 136 kuruştu, beş yılda nominal artışa rağmen reel ücretler yüzde elli azaldı (aktarım: K11, s.201-204, Makal 1999: 307 ve 433; Boratav 1995: 69 üzerinden).
+- İzmir'de resmî kahve fiyatı: Nisan 1943'te **6 lira/kg**, Mayıs 1943'te **10 lira/kg** (K9, Yeniasır aktarımı).
+- Hesap: Bir kilo kahve, ortalama bir işçinin **yaklaşık 2,8 ile 4,7 günlük** ücretine eşitti.
+- Memur tarafı: 1943'te **75 lira** aylık alan bir memur ailesi ancak bir aylık ekmeği, kirayı ve yakacak parasını zor karşılayabiliyordu; **30-40 lira** maaş alan memurların durumu daha kötüydü (okudum: K9, Yeniasır, 5 Eylül 1943 aktarımı).
+- Hesap: 75 lira maaşta bir kilo kahve maaşın **%8 ile %13'ü**; 30 lira maaşta **%20 ile %33'ü**. Bu, ayda bir kilo kahvenin bir memur için lüks olduğunu gösterir.
+- Karaborsa tarafı: Ödemiş'te 2,90 liralık kahve 5 liraya, Balıkesir'de 5,51 liralık kahve 7-7,5 liraya, 1946 Konya'da 8 liraya satılıyordu (K9, K1, K8).
+
+**Uyarı:** Bu karşılaştırma tek bir şehirden ve tek bir yıldan gelmiyor; işçi ücreti Türkiye geneli, kahve fiyatı İzmir, karaborsa örnekleri Balıkesir/Ödemiş/Konya. Videoda "aynı yıl içinde bir kilo kahve, ortalama bir işçinin 3-5 günlük ücreti kadardı" demek en savunulabilir ifade.
+
+## 13) Görsel listesi
+
+**Önce dürüst sınır:** Wikimedia Commons'ta 1939-1945 Türkiye'sine ait, serbest lisanslı **kahve kuyruğu, karaborsa haberi, karne ya da Resmî Gazete sayfası fotoğrafı bulamadım**. Commons'ta Türk gazetesi taramaları var ama bulabildiğim örnekler 1929-1935 tarihli (ör. "File:Ulus 1935 nisan 14.pdf", "File:Milliyet 1930 mart 20.pdf"), yani dönem dışı. Aşağıdaki listede hangisinin gerçekten dönem fotoğrafı, hangisinin dönem öncesi görsel olduğunu ayrı ayrı yazdım.
+
+**A) Gerçek 1940'lar Türkiye fotoğrafları (dönem, ama kahve konulu değil)**
+1. **Samsun Belediye Meydanı, 1940.** Ne gösteriyor: Samsun belediye meydanı ve çevresi, savaş yılının başında bir Anadolu şehir merkezi. Tarih: 1940. Lisans: Kamu malı. Kaynak: https://commons.wikimedia.org/wiki/File:Samsun_Belediye_Meydan%C4%B1,_1940.jpg (kaynak gösterimi: Samsun Yerel Tarih Grubu).
+2. **Old Houses of Ankara, 1940's.** Ne gösteriyor: 1940'larda Ankara'nın kale eteklerindeki eski mahalleleri, pazar ve çarşı çevresi. Tarih: 1940'lar. Lisans: "No known copyright restrictions" (kamu malı benzeri, kısıtlama yok). Kaynak: https://commons.wikimedia.org/wiki/File:Old_Houses_of_Ankara,_1940%27s_(16925975825).jpg (Basın Yayın ve Enformasyon Genel Müdürlüğü arşivi).
+3. **19 May Square, Ankara Railway Station, 1940s.** Ne gösteriyor: Ankara garı ve 19 Mayıs Meydanı, 1940'lar; dönemin ulaşım ve kalabalık dokusu için arka plan görüntüsü olarak kullanılabilir. Lisans: "No known copyright restrictions". Kaynak: https://commons.wikimedia.org/wiki/File:19_May_Square,_Ankara_Railway_Station,_1940s_(16664879068).jpg
+
+*Not: Bu üç dosyanın lisans ve tarih bilgisini Commons API üzerinden doğruladım; görsel içeriği Commons açıklamasına dayanarak yazdım, ayrıca tek tek görsel inceleme yapmadım.*
+
+**B) Kahvehane görselleri (gerçek, serbest lisanslı, ama 19. yüzyıl)**
+4. **Turkish coffeeehouse 1910.** Ne gösteriyor: Bir Osmanlı kahvehanesinin önünde oturan erkekler; kartpostal. Tarih: yaklaşık 1910. Lisans: Kamu malı. Kaynak: https://commons.wikimedia.org/wiki/File:Turkish_coffeeehouse_1910.jpg (British Museum).
+5. **V&A Turkish coffehouse.** Ne gösteriyor: İstanbul'da bir kahvehane, suluboya; Stratford Canning'in ısmarladığı Osmanlı âdetleri serisinden. Tarih: 1809. Lisans: Kamu malı. Kaynak: https://commons.wikimedia.org/wiki/File:V%26A_Turkish_coffehouse.jpg (Victoria and Albert Museum).
+6. **Depiction of an Ottoman Coffeehouse.** Ne gösteriyor: 18. yüzyıl sonu İstanbul kahvehanesi tasviri (Melling). Tarih: 1819. Lisans: Kamu malı. Kaynak: https://commons.wikimedia.org/wiki/File:Depiction_of_an_Ottoman_Coffeehouse.jpg
+7. **Preziosi, Ottoman Coffee House, 1862.** Ne gösteriyor: Kahvehane içi, Osmanlı gündelik hayatı (Amedeo Preziosi). Tarih: 19. yüzyıl. Lisans: Kamu malı. Kaynak: https://commons.wikimedia.org/wiki/File:Preziosi_-_Ottoman_Coffee_House_1862.jpg (çözünürlük düşük: 640x480).
+8. **Megerdich Jivanian (from Thomas Allom), A Coffee House in Tophane.** Ne gösteriyor: Tophane'de kahvehane. Tarih: 19. yüzyıl. Lisans: Kamu malı. Kaynak: https://commons.wikimedia.org/wiki/File:Megerdich_Jivanian_(from_Thomas_Allom)_-_A_Coffee_House_in_Tophane_-_Google_Art_Project.jpg (yüksek çözünürlük, 5637x4081).
+9. **Smokers in a Turkish coffee house listen eagerly to news brought by a courier.** Ne gösteriyor: Bir haberci haber getirirken kahvehanede pipe içenler; taş baskı (J. Nash, D. Wilkie'den sonra). Tarih: 1840. Lisans: **CC BY 4.0** (atıf gerekir). Kaynak: https://commons.wikimedia.org/wiki/File:Smokers_in_a_Turkish_coffee_house_listen_eagerly_to_news_bro_Wellcome_V0019283.jpg (Wellcome Collection).
+
+*Kullanım önerisi: 4-9 arası görseller "Türk kahvehane kültürü" kurulumu için uygun, ama hiçbiri 1940'lardan değil. Videoda "arşiv görseli, 19. yüzyıl" ibaresi koymadan kullanmak yanıltıcı olur.*
+
+**C) Çay bölümü için**
+10. **Turkish tea.** Ne gösteriyor: İnce belli bardakta Türk çayı. Tarih: 2014. Lisans: **CC BY 2.0** (atıf: Erik Cleves Kristensen). Kaynak: https://commons.wikimedia.org/wiki/File:Turkish_tea_(13956998894).jpg. Modern bir görsel; "bugün" bölümünde kullanılmalı, dönem görseli gibi sunulmamalı.
+
+**D) İstemediğiniz kategoriler:** NC, ND, Getty, Alamy, SALT Araştırma, blog ve forum kaynaklı görselleri kuralınız gereği listelemedim. Dönemin gazete sayfaları (Türk Dili, İkdam, Yeniasır, Cumhuriyet) için Gaste Arşivi, TBMM ve ilgili gazete arşivleri mevcut, ancak bu taramaların serbest lisans durumunu doğrulayamadığım için listeye almadım.
+
+## 14) Doğrulanamayanlar
+
+1. **Yıllık kahve tüketiminin 80 bin çuval olduğu** (1933): tek kaynak (K2), bağımsız ikinci kaynak yok.
+2. **Kıtlık döneminde kişi başı çay tüketiminin 54 gram olduğu**: tek kaynak (K5, Aktan 1944 aktarımı).
+3. **19 Mart 1942 zammının kahve için 300 kuruş mu 3,5 lira mı olduğu**: iki kaynak çelişiyor (K1 vs K5).
+4. **Millî Korunma Kanunu cezalarının alt sınırı**: K1 "bin lira + 1-10 yıl ağır hapis", K10 "25 lira + 7 gün-10 yıl hapis" diyor. Çelişki giderilemedi.
+5. **İzmir 1943 kahve fiyat tablosu**: K9'un tablosu ile metni tutmuyor; ayrıca "8-9-10 kuruş" ifadesinin fincan mı kilo mu olduğu belirsiz.
+6. **"Kahvehaneler kapandı" veya "kahvehaneler topluca çaya geçti" iddiası**: hiçbir kaynakta bulunamadı.
+7. **1977-1982 kahve darlığı**: yalnızca firma tarihçesi (K13); akademik veya resmî ikinci kaynak yok.
+8. **Bugünkü kişi başı kahve tüketimi (~1,5 kg)**: resmî istatistik değil, sektör tahmini.
+9. **Konya'daki emekli subayın adı**: belgede geçmiyor.
+10. **Yurtoğlu makalesinde "yılda ortalama 1 milyon ton çay ithal edilmiştir" ifadesi**: açık bir veri hatası (Türkiye'nin toplam çay ithalatı bu ölçekte olamaz); bu bilgiyi rapora almadım.
+11. **"Türkiye'yi çay ülkesi yapan tek neden bu kıtlıktır"** tezi: hiçbir kaynakta bu haliyle bulunmadı; iddianın kimden çıktığını da tespit edemedim.
+12. **Dönem gazetelerinin orijinal nüshaları**: hiçbirini kendi gözümle açamadım (Gaste Arşivi ve gazete arşivlerine erişim bu oturumda mümkün olmadı). Tüm gazete künyeleri akademik aktarımdır.
+
+## 15) Kontrol özeti
+
+- **Toplam kontrol edilen bilgi:** 68 ayrı bilgi, tarih, sayı, isim ve alıntı noktası.
+- **Kendi açtığım ve okuduğum birincil/akademik kaynak sayısı:** 13 (K1-K13). Bunlardan biri kanun metni (K4, Resmî Gazete künyeli), biri kurum tarihçesi (K13), biri haber (K12), geri kalanı hakemli dergi makalesi veya lisansüstü tez.
+- **Rapordan tamamen çıkarılan bilgi:** 4 (Yurtoğlu'nun "1 milyon ton çay ithali" hatası; doğrulanamayan "kahvehaneler kapandı" iddiası; teyit edilemeyen bir "fakir-i tiryakiye" terim iddiası; dönem dışı olduğu için bir görsel).
+- **"Doğrulanamayanlar" başlığına taşınan bilgi:** 12 madde.
+- **Tek kaynaklı kalan bilgi:** 5 (80 bin çuval tüketim; 54 gram çay; 1977-82 darlığı; bugünkü kahve tüketimi; emekli subayın kimliği).
+- **Çelişkili bulunan ve çelişkisiyle yazılan bilgi:** 3 (1942 kahve zammı; Millî Korunma cezaları; İzmir 1943 fiyat tablosu).
+- **Bağlantı kontrolü:** Raporda verilen 10 Wikimedia Commons dosya bağlantısının tamamını API üzerinden sorgulayıp dosyanın var olduğunu, boyutunu ve lisansını doğruladım. Açılmayan bağlantı yok. Akademik makale bağlantılarının tamamını indirip metnini açtım; açılmayan kaynak (DergiPark'ta 670901 numaralı Kurukahveci makalesi ve Uludağ tez dosyası) rapora alınmadı.
+- **Birebir alıntı:** Yalnızca iki alıntı birebir verildi. Birincisi 4223 sayılı kanun metninden (kendi okuduğum PDF), ikincisi Osman Cemal Kaygılı'nın yazısından (K3 aktarımı, bu açıkça belirtildi).
+
+## 16) Videoya eklenmesi gereken ek bilgiler
+
+1. **Devlet, kavurucunun kârını kanunla %5'e bağladı** (K4, md.5). Bugünün "üçüncü nesil kahveci" anlatısıyla kurulan sert bir karşıtlık.
+2. **Yurt çapında tek fiyat kuralı** (K4, md.3). Bugünkü "İstanbul'da pahalı, Anadolu'da ucuz" tartışmasına tarihsel bir kapı açar, yorum bölümünde tartışma üretir.
+3. **Sahte kontrolör/rüşvet vakaları** (K1, s.120). Kıtlığın "yeni bir suç ekonomisi" doğurduğunu gösteren en renkli detay.
+4. **Yerli çayın ithal çayla karıştırılarak satılması** (K5, s.222). "Yerli malı" söylemiyle çay gerçeği arasındaki mesafe.
+5. **Devletin çay taklidini de kanunla yasaklaması** (K4, md.10/b). Taklit sadece kahvede değildi.
+6. **İki farklı ceza rejiminin aynı ülkede aynı anda işlemesi**: Millî Korunma Kanunu'nun ağır hapis hükümleri ile 4223'ün nispeten hafif para cezaları. Hukuk tarihi açısından ilginç, videoda "hangi suça hangi ceza" sorusu yorum getirir.
+7. **Savaş sonrası 1946'da hâlâ karne olması** (K3). "1945'te bitti" anlatısını çürütür.
+
+---
+
+**Kısa kullanım notu:** Videonun en güvenli omurgası şu üç belgeli kırılma üzerine kurulabilir: (a) 1942'de devlet kahveyi tekeline aldı ve kavurma kârını %5'e indirdi, (b) buna rağmen karaborsa resmî fiyatın %30-90 üstünde seyretti, (c) çay bu kıtlıkta halkın içeceği değildi, kişi başı 54 gramdı, kitle içeceği olması 1950'leri buldu. Yorum bölümünde tartışma yaratacak asıl soru da buradan çıkıyor: tavan fiyat kıtlığı mı büyüttü, yoksa tavan fiyat olmasa kıtlık daha mı acı olurdu?
+
+# Base44 Superagent raporu (model: Automatic)

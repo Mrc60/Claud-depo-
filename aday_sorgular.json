@@ -1,44 +1,39 @@
 {
- "bolum": "174",
- "tur": "2",
+ "bolum": "173",
+ "tur": "1",
  "min_w": 500,
  "tekrar": 3,
  "sorgular": [
-  "incategory:\"1930s in Turkey\" family",
-  "incategory:\"Mothers with children in Turkey\"",
-  "incategory:\"Midwives\" Turkey",
-  "incategory:\"Maternity hospitals in Istanbul\"",
-  "incategory:\"Hospitals in Turkey\" 1930",
-  "incategory:\"Children of Turkey in the 1930s\"",
-  "incategory:\"Turkish women in the 1930s\"",
-  "Turkish village family 1935",
-  "Anatolian peasant woman baby",
-  "Turkish mother baby portrait",
-  "Turkey nurses hospital 1930s",
-  "Kızılay 1930",
-  "Hilal-i Ahmer çocuk",
-  "Himaye-i Etfal",
-  "Çocuk Esirgeme Kurumu 1930",
-  "Gürbüz çocuk yarışması",
-  "Turkey 1930s Bundesarchiv family",
-  "Nationaal Archief Turkije 1930",
-  "Turkish family 1960s",
-  "Ankara 1965",
-  "Turkey family planning 1960s"
+  "Turkish coffeehouse 1940s",
+  "kahvehane 1940",
+  "Turkey coffeehouse radio news",
+  "Istanbul coffeehouse 1940s",
+  "Ankara 1940s street",
+  "Istanbul 1940s street market",
+  "Turkey 1942 queue",
+  "Turkey World War II home front",
+  "Turkey ration card 1940s",
+  "ekmek karnesi",
+  "Turkish grocery store 1940s",
+  "Istanbul bakkal 1940",
+  "Mısır Çarşısı old photo",
+  "Kurukahveci Mehmet Efendi old",
+  "Rize tea plantation 1940s",
+  "Rize çay fabrikası 1947",
+  "Turkey tea harvest old photo",
+  "incategory:\"1940s in Turkey\"",
+  "incategory:\"1940s in Istanbul\"",
+  "Ulus gazetesi 1942",
+  "Turkish coffee pot old photo"
  ],
- "incele": [],
- "indir": [
-  {
-   "file": "File:Türkiye'ye göç eden bir Kıbrıslı Türk ailesi (1930).jpg",
-   "ad": "174_kibrisli_aile_1935.jpg"
-  },
-  {
-   "file": "File:Mübadil GENCER Ailesi-(1923).jpg",
-   "ad": "174_mubadil_gencer_1923.jpg"
-  },
-  {
-   "file": "File:The Okan family.jpg",
-   "ad": "174_okan_ailesi.jpg"
-  }
- ]
+ "incele": [
+  "File:Smokers in a Turkish coffee house listen eagerly to news bro Wellcome V0019283.jpg",
+  "File:1941 07 14 Ulus.pdf",
+  "File:Samsun Belediye Meydanı, 1940.jpg",
+  "File:Turkish coffeeehouse 1910.jpg",
+  "File:Old Houses of Ankara, 1940's (16925975825).jpg",
+  "File:Depiction of an Ottoman Coffeehouse.jpg",
+  "File:V&A Turkish coffehouse.jpg"
+ ],
+ "indir": []
 }
