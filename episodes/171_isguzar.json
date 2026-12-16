@@ -1,0 +1,747 @@
+{
+ "series": "Sıradan Değil",
+ "voice": "ana",
+ "takip_cagrisi": false,
+ "surum": 1,
+ "episode": 171,
+ "slug": "isguzar",
+ "title": "Gensoru günü istifa eden bakan: Hilmi İşgüzar",
+ "youtube_title": "",
+ "youtube_description": "",
+ "sources": [
+  "Millet Meclisi Tutanak Dergisi 7.6.1979 B.101 s.608",
+  "Resmî Gazete 5.2.1981 sayı 17242 MGK Kararı No 8",
+  "Yüce Divan Kararı E.1981/1 K.1982/2 (13.4.1982)",
+  "Milliyet 8.6.1979, 14.4.1982",
+  "Cumhuriyet",
+  "TBMM"
+ ],
+ "acilis": "GENSORU GÜNÜ\nİSTİFA ETTİ",
+ "dis_ses": {
+  "file": "assets/ses/171_isguzar.mp3",
+  "kesimler": [
+   [
+    [
+     0.0,
+     4.88
+    ]
+   ],
+   [
+    [
+     4.88,
+     10.4
+    ]
+   ],
+   [
+    [
+     10.4,
+     16.82
+    ]
+   ],
+   [
+    [
+     16.82,
+     22.24
+    ]
+   ],
+   [
+    [
+     22.24,
+     28.7
+    ]
+   ],
+   [
+    [
+     28.7,
+     36.04
+    ]
+   ],
+   [
+    [
+     36.04,
+     43.64
+    ]
+   ],
+   [
+    [
+     43.64,
+     48.32
+    ]
+   ],
+   [
+    [
+     48.32,
+     56.02
+    ]
+   ],
+   [
+    [
+     56.02,
+     61.04
+    ]
+   ],
+   [
+    [
+     61.04,
+     66.56
+    ]
+   ],
+   [
+    [
+     66.56,
+     73.3
+    ]
+   ],
+   [
+    [
+     73.3,
+     77.9
+    ]
+   ],
+   [
+    [
+     77.9,
+     84.78
+    ]
+   ],
+   [
+    [
+     84.78,
+     92.7
+    ]
+   ]
+  ]
+ },
+ "segments": [
+  {
+   "say": "Bir bakan, hakkında gensoru görüşüleceği gün istifa etti. Mecliste",
+   "caption": "Bir bakan, hakkında gensoru görüşüleceği gün istifa etti. Mecliste",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Meclis tutanağı: istifa tezkeresi ve gensoru",
+   "bolumler": [
+    {
+     "start": 0.0,
+     "end": 2.78,
+     "n": 5
+    },
+    {
+     "start": 2.78,
+     "end": 4.88,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/171_tutanak_19790607_s608.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "baslik": "Millet Meclisi Tutanak Dergisi, 101. Birleşim, 7 Haziran 1979, s.608 · TBMM, resmî belge",
+    "kaynak": "Millet Meclisi Tutanak Dergisi, 101. Birleşim, 7 Haziran 1979, s.608 · TBMM, resmî belge",
+    "lisans": "PD",
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "yaklas": {
+     "hedef": [
+      0.5,
+      0.7
+     ],
+     "son": 0.45
+    }
+   }
+  },
+  {
+   "say": "hesap vermedi. Ama hikâyesi burada bitmedi. Adı Hilmi İşgüzar.",
+   "caption": "hesap vermedi. Ama hikâyesi burada bitmedi. Adı Hilmi İşgüzar.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Resmî Gazete: MGK kararı, Yüce Divan'a sevk",
+   "bolumler": [
+    {
+     "start": 4.88,
+     "end": 7.4,
+     "n": 5
+    },
+    {
+     "start": 7.4,
+     "end": 10.4,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/171_rg_19810205_mgk.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "baslik": "Resmî Gazete, 5 Şubat 1981, sayı 17242: Millî Güvenlik Konseyi Kararı No 8 · resmî belge",
+    "kaynak": "Resmî Gazete, 5 Şubat 1981, sayı 17242: Millî Güvenlik Konseyi Kararı No 8 · resmî belge",
+    "lisans": "PD",
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "yaklas": {
+     "hedef": [
+      0.45,
+      0.9
+     ],
+     "son": 0.4
+    }
+   }
+  },
+  {
+   "say": "Ecevit hükümetinin Sosyal Güvenlik Bakanıydı. SSK da onun sorumluluğundaydı.",
+   "caption": "Ecevit hükümetinin Sosyal Güvenlik Bakanıydı. SSK da onun sorumluluğundaydı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Başbakan Bülent Ecevit",
+   "bolumler": [
+    {
+     "start": 10.4,
+     "end": 13.6,
+     "n": 5
+    },
+    {
+     "start": 13.6,
+     "end": 16.82,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/171_ecevit_bukres_1978.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "baslik": "Bülent Ecevit (solda), Bükreş, 13 Kasım 1978 · Fototeca online a comunismului românesc, foto BA572 (ANIC), atıfla",
+    "kaynak": "Bülent Ecevit (solda), Bükreş, 13 Kasım 1978 · Fototeca online a comunismului românesc, foto BA572 (ANIC), atıfla",
+    "lisans": "Atıf (IICCR/ANIC)",
+    "kirp": [
+     0,
+     0.0,
+     0.373,
+     1.0
+    ]
+   }
+  },
+  {
+   "say": "1979da hakkında gensoru verildi. İddialara göre SSKnın parasını",
+   "caption": "1979'da hakkında gensoru verildi. İddialara göre SSK'nın parasını",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "SSK binası (günümüz)",
+   "bolumler": [
+    {
+     "start": 16.82,
+     "end": 20.14,
+     "n": 5
+    },
+    {
+     "start": 20.14,
+     "end": 22.24,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/171_ssk_zeyrek_gunumuz.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "baslik": "Zeyrek SSK binası, İstanbul (günümüz) · S. Çağıran, CC BY 3.0, Wikimedia Commons",
+    "kaynak": "Zeyrek SSK binası, İstanbul (günümüz) · S. Çağıran, CC BY 3.0, Wikimedia Commons",
+    "lisans": "CC BY 3.0",
+    "kirp": [
+     0.363,
+     0.0,
+     0.737,
+     1.0
+    ],
+    "onay": {
+     "renkli": "TEK1 16.12 22:31 'Renkli kalsın' (günümüz SSK binası)"
+    }
+   }
+  },
+  {
+   "say": "yönetim kurulu kararına rağmen özel bankalara yatırmış, arsa alımlarındaki yolsuzluklara göz yummuştu.",
+   "caption": "yönetim kurulu kararına rağmen özel bankalara yatırmış, arsa alımlarındaki yolsuzluklara göz yummuştu.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Meclis tutanağı: istifa tezkeresi ve gensoru",
+   "bolumler": [
+    {
+     "start": 22.24,
+     "end": 24.5,
+     "n": 5
+    },
+    {
+     "start": 24.5,
+     "end": 27.86,
+     "n": 5
+    },
+    {
+     "start": 27.86,
+     "end": 28.7,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/171_tutanak_19790607_s608.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "baslik": "Millet Meclisi Tutanak Dergisi, 101. Birleşim, 7 Haziran 1979, s.608 · TBMM, resmî belge",
+    "kaynak": "Millet Meclisi Tutanak Dergisi, 101. Birleşim, 7 Haziran 1979, s.608 · TBMM, resmî belge",
+    "lisans": "PD",
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "yaklas": {
+     "hedef": [
+      0.3,
+      0.86
+     ],
+     "son": 0.4
+    },
+    "onay": {
+     "tekrar": "TEK1 16.12 22:1x 'Belge sayısını artır' + 22:43 'işine yarayan kullan' (aynı belge farklı yer)"
+    }
+   }
+  },
+  {
+   "say": "7 Haziran 1979da görüşmenin yapılacağı gün istifası Meclise bildirildi. gensoru",
+   "caption": "7 Haziran 1979'da görüşmenin yapılacağı gün istifası Meclis'e bildirildi. gensoru",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Meclis tutanağı: istifa tezkeresi ve gensoru",
+   "bolumler": [
+    {
+     "start": 28.7,
+     "end": 32.96,
+     "n": 5
+    },
+    {
+     "start": 32.96,
+     "end": 36.04,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/171_tutanak_19790607_s608.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "baslik": "Millet Meclisi Tutanak Dergisi, 101. Birleşim, 7 Haziran 1979, s.608 · TBMM, resmî belge",
+    "kaynak": "Millet Meclisi Tutanak Dergisi, 101. Birleşim, 7 Haziran 1979, s.608 · TBMM, resmî belge",
+    "lisans": "PD",
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "yaklas": {
+     "hedef": [
+      0.75,
+      0.69
+     ],
+     "son": 0.35
+    },
+    "onay": {
+     "tekrar": "TEK1 16.12 22:1x 'Belge sayısını artır' + 22:43 'işine yarayan kullan' (aynı belge farklı yer)"
+    }
+   }
+  },
+  {
+   "say": "görüşülmedi ve önergeler işlemden kaldırıldı. Ancak 12 Eylülden sonra hesaplaşma yeniden başladı.",
+   "caption": "görüşülmedi ve önergeler işlemden kaldırıldı. Ancak 12 Eylül'den sonra hesaplaşma yeniden başladı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Resmî Gazete 12 Eylül 1980",
+   "bolumler": [
+    {
+     "start": 36.04,
+     "end": 39.68,
+     "n": 5
+    },
+    {
+     "start": 39.68,
+     "end": 42.2,
+     "n": 5
+    },
+    {
+     "start": 42.2,
+     "end": 43.64,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/171_rg_19800912_evren.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "baslik": "Resmî Gazete, 12 Eylül 1980, sayı 17103 mükerrer · resmî belge",
+    "kaynak": "Resmî Gazete, 12 Eylül 1980, sayı 17103 mükerrer · resmî belge",
+    "lisans": "PD",
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "yaklas": {
+     "hedef": [
+      0.5,
+      0.42
+     ],
+     "son": 0.4
+    },
+    "onay": {
+     "tekrar": "TEK1 16.12 22:5x 'Kullan' (12 Eylül 1980 RG 17103; #075 RG 1982 ile yalnız gazete başlığı aynı, sayfa farklı)"
+    }
+   }
+  },
+  {
+   "say": "2 Şubat 1981de Millî Güvenlik Konseyi tarafından Yüce",
+   "caption": "2 Şubat 1981'de Millî Güvenlik Konseyi tarafından Yüce",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Resmî Gazete: MGK kararı, Yüce Divan'a sevk",
+   "bolumler": [
+    {
+     "start": 43.64,
+     "end": 46.72,
+     "n": 5
+    },
+    {
+     "start": 46.72,
+     "end": 48.32,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/171_rg_19810205_mgk.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "baslik": "Resmî Gazete, 5 Şubat 1981, sayı 17242: Millî Güvenlik Konseyi Kararı No 8 · resmî belge",
+    "kaynak": "Resmî Gazete, 5 Şubat 1981, sayı 17242: Millî Güvenlik Konseyi Kararı No 8 · resmî belge",
+    "lisans": "PD",
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "yaklas": {
+     "hedef": [
+      0.5,
+      0.83
+     ],
+     "son": 0.4
+    },
+    "onay": {
+     "tekrar": "TEK1 16.12 22:1x 'Belge sayısını artır' + 22:43 'işine yarayan kullan' (aynı belge farklı yer)"
+    }
+   }
+  },
+  {
+   "say": "Divana, yani bakanları yargılayan Anayasa Mahkemesine gönderildi. Suçlamalar, rüşvet ve görevi kötüye kullanmaktı.",
+   "caption": "Divan'a, yani bakanları yargılayan Anayasa Mahkemesine gönderildi. Suçlamalar, rüşvet ve görevi kötüye kullanmaktı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Yüce Divan kararının kapağı",
+   "bolumler": [
+    {
+     "start": 48.32,
+     "end": 51.34,
+     "n": 5
+    },
+    {
+     "start": 51.34,
+     "end": 54.64,
+     "n": 5
+    },
+    {
+     "start": 54.64,
+     "end": 56.02,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/171_aym_kapak.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "baslik": "Yüce Divan Kararı, E.1981/1, K.1982/2, karar günü 13.4.1982 · Anayasa Mahkemesi, resmî belge",
+    "kaynak": "Yüce Divan Kararı, E.1981/1, K.1982/2, karar günü 13.4.1982 · Anayasa Mahkemesi, resmî belge",
+    "lisans": "PD",
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "yaklas": {
+     "hedef": [
+      0.35,
+      0.2
+     ],
+     "son": 0.4
+    }
+   }
+  },
+  {
+   "say": "13 Nisan 1982de mahkeme kararını açıkladı.",
+   "caption": "13 Nisan 1982'de mahkeme kararını açıkladı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kenan Evren 1982",
+   "bolumler": [
+    {
+     "start": 56.02,
+     "end": 59.94,
+     "n": 5
+    },
+    {
+     "start": 59.94,
+     "end": 61.04,
+     "n": 1
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/171_evren_1982.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "baslik": "Kenan Evren, 1982 · Romanya Ulusal Tarih Müzesi, Wikimedia Commons, kamu malı",
+    "kaynak": "Kenan Evren, 1982 · Romanya Ulusal Tarih Müzesi, Wikimedia Commons, kamu malı",
+    "lisans": "PD",
+    "kirp": [
+     0.323,
+     0.0,
+     0.777,
+     1.0
+    ],
+    "onay": {
+     "renkli": "TEK1 16.12 22:5x 'Olduğu gibi kullan' (siyah-beyaz taramada hafif mavi ton)"
+    }
+   }
+  },
+  {
+   "say": "SSKnın sağlık tesisi inşaatlarında müteahhitten rüşvet aldığına hükmedildi.",
+   "caption": "SSK'nın sağlık tesisi inşaatlarında müteahhitten rüşvet aldığına hükmedildi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Karar sayfası: İşgüzar'ın rüşvet hükmü",
+   "bolumler": [
+    {
+     "start": 61.04,
+     "end": 64.46,
+     "n": 5
+    },
+    {
+     "start": 64.46,
+     "end": 66.56,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/171_aym_s376.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "baslik": "Yüce Divan Kararı E.1981/1, s.376: Sanık Hilmi İşgüzar, rüşvet almaktan hüküm · Anayasa Mahkemesi",
+    "kaynak": "Yüce Divan Kararı E.1981/1, s.376: Sanık Hilmi İşgüzar, rüşvet almaktan hüküm · Anayasa Mahkemesi",
+    "lisans": "PD",
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "yaklas": {
+     "hedef": [
+      0.4,
+      0.88
+     ],
+     "son": 0.4
+    }
+   }
+  },
+  {
+   "say": "Ceza: dokuz yıl sekiz ay hapis, ağır para cezası ve ömür boyu memuriyetten men.",
+   "caption": "Ceza: dokuz yıl sekiz ay hapis, ağır para cezası ve ömür boyu memuriyetten men.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Karar sayfası: ceza ve memuriyetten yoksunluk",
+   "bolumler": [
+    {
+     "start": 66.56,
+     "end": 68.5,
+     "n": 5
+    },
+    {
+     "start": 68.5,
+     "end": 71.14,
+     "n": 5
+    },
+    {
+     "start": 71.14,
+     "end": 73.3,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/171_aym_s377.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "baslik": "Yüce Divan Kararı E.1981/1, s.377: İşgüzar'ın cezası · Anayasa Mahkemesi",
+    "kaynak": "Yüce Divan Kararı E.1981/1, s.377: İşgüzar'ın cezası · Anayasa Mahkemesi",
+    "lisans": "PD",
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "yaklas": {
+     "hedef": [
+      0.45,
+      0.22
+     ],
+     "son": 0.4
+    }
+   }
+  },
+  {
+   "say": "İşgüzar 2019da 90 yaşında hayatını kaybetti.",
+   "caption": "İşgüzar 2019'da 90 yaşında hayatını kaybetti.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "SSK binası (günümüz)",
+   "bolumler": [
+    {
+     "start": 73.3,
+     "end": 76.8,
+     "n": 5
+    },
+    {
+     "start": 76.8,
+     "end": 77.9,
+     "n": 1
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/171_ssk_zeyrek_gunumuz.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "baslik": "Zeyrek SSK binası, İstanbul (günümüz) · S. Çağıran, CC BY 3.0, Wikimedia Commons",
+    "kaynak": "Zeyrek SSK binası, İstanbul (günümüz) · S. Çağıran, CC BY 3.0, Wikimedia Commons",
+    "lisans": "CC BY 3.0",
+    "kirp": [
+     0.625,
+     0.0,
+     1.0,
+     1.0
+    ],
+    "onay": {
+     "tekrar": "TEK1 16.12 22:1x 'Belge sayısını artır' + 22:43 'işine yarayan kullan' (aynı belge farklı yer)",
+     "renkli": "TEK1 16.12 22:31 'Renkli kalsın' (günümüz SSK binası)"
+    }
+   }
+  },
+  {
+   "say": "Sizce gensoru günü istifa etmek, hesap vermekten kaçmak mıydı yoksa sorumluluğu üstlenmek mi?",
+   "caption": "Sizce gensoru günü istifa etmek, hesap vermekten kaçmak mıydı yoksa sorumluluğu üstlenmek mi?",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Meclis tutanağı: istifa tezkeresi ve gensoru",
+   "bolumler": [
+    {
+     "start": 77.9,
+     "end": 80.66,
+     "n": 5
+    },
+    {
+     "start": 80.66,
+     "end": 83.32,
+     "n": 5
+    },
+    {
+     "start": 83.32,
+     "end": 84.78,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/171_tutanak_19790607_s608.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "baslik": "Millet Meclisi Tutanak Dergisi, 101. Birleşim, 7 Haziran 1979, s.608 · TBMM, resmî belge",
+    "kaynak": "Millet Meclisi Tutanak Dergisi, 101. Birleşim, 7 Haziran 1979, s.608 · TBMM, resmî belge",
+    "lisans": "PD",
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "yaklas": {
+     "hedef": [
+      0.75,
+      0.69
+     ],
+     "son": 0.45
+    },
+    "onay": {
+     "tekrar": "TEK1 16.12 22:1x 'Belge sayısını artır' + 22:43 'işine yarayan kullan' (aynı belge farklı yer)"
+    }
+   }
+  },
+  {
+   "say": "Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "caption": "Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Yüce Divan kararının kapağı",
+   "bolumler": [
+    {
+     "start": 84.78,
+     "end": 88.72,
+     "n": 5
+    },
+    {
+     "start": 88.72,
+     "end": 91.72,
+     "n": 5
+    },
+    {
+     "start": 91.72,
+     "end": 92.7,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/171_aym_kapak.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "baslik": "Yüce Divan Kararı, E.1981/1, K.1982/2, karar günü 13.4.1982 · Anayasa Mahkemesi, resmî belge",
+    "kaynak": "Yüce Divan Kararı, E.1981/1, K.1982/2, karar günü 13.4.1982 · Anayasa Mahkemesi, resmî belge",
+    "lisans": "PD",
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "yaklas": {
+     "hedef": [
+      0.7,
+      0.88
+     ],
+     "son": 0.45
+    },
+    "onay": {
+     "tekrar": "TEK1 16.12 22:1x 'Belge sayısını artır' + 22:43 'işine yarayan kullan' (aynı belge farklı yer)"
+    }
+   }
+  }
+ ]
+}
