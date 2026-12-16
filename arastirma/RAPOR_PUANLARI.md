@@ -297,3 +297,11 @@ Benim kontrolüm: TDV Matbaa, TDV Müteferrika Matbaası (WebFetch), Sabev OTAM 
 | 2 | ChatGPT Derin Araştırma | 8 | 132.897/132.847 çelişkisini açıkça yazdı, Semiz'i aktarım saydı. |
 | 3 | Base44 Superagent | 7,5 | Madde metinlerini alıntıladı; md.282 ve 1593 yürürlük tarihini doğrulayamadı. |
 | 4 | Manus | 7 | md.282 cezasını 10-50 lira yazdı (kanun metninde 5-50). |
+
+## #175 Karma eğitim (17.12.2026, Hesap 3)
+| sıra | rapor | puan | not |
+|---|---|---|---|
+| 1 | ChatGPT Derin Araştırma | 9 | Cumhuriyet 25.3.1931 birincil haberini buldu; Atatürk'lü ve SALT görselleri önerdi. |
+| 2 | Genspark | 8,5 | TÜİK serisi, çelişkileri açık bıraktı. |
+| 3 | Base44 Superagent | 8 | Kamer tutanağı, Cicioğlu geri adımı. |
+| 4 | Manus | 6,5 | Ulusal istatistik yok, görsel zayıf. |

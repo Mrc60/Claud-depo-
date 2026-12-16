@@ -1,0 +1,275 @@
+# Superagent (Base44) derin araştırma raporu
+**Uygulama:** Superagent (Base44) · **Model:** varsayılan (default)
+**Rapor tarihi:** 17 Aralık 2026 · **Konu:** Erken Cumhuriyet döneminde Türkiye'de karma eğitime geçiş
+
+> Kaynak etiketleri: **[okudum]** = metni kendim açıp okudum. **[aktarım: X]** = kaynağı açmadım, X'in aktardığı şekliyle veriyorum. **[tek kaynak]** = bağımsız ikinci kaynak bulamadım. **[doğrulanamadı]** = 11. bölümde.
+
+---
+
+## 1) Kısa özet
+
+Karma eğitim Türkiye'ye tek bir kanunla gelmedi. İlkokullarda Ağustos 1924'te Maarif Vekâleti düzeyinde alınan bir kararla, ortaokullarda Aralık 1925-8 Ocak 1926'daki Üçüncü Heyet-i İlmiye kararı ve Maarif Vekili Mustafa Necati'nin bizzat sorumluluk almasıyla, liselerde ise 1933-34/1934-35 öğretim yılında, yalnızca tek lisesi olan 19 ilde başladı. Yasal ilke hâline gelmesi 1973'tür (1739 sayılı Kanun, md. 15). Yani "karma eğitimi Tevhid-i Tedrisat getirdi" anlatısı belgeyle uyuşmuyor: 430 sayılı Kanun'un metninde karma eğitime dair tek bir hüküm yok. [okudum: K12, K11]
+
+En şaşırtıcı tarafı şu: kararın gerekçesinde eşitlik söylemi kadar, hatta ondan daha güçlü biçimde **bina ve öğretmen tasarrufu** var; uygulamanın ilk yıllarında kız öğrenci oranı düşünce bazı karma okullar 1929-30'da eski ayrı hâline döndürüldü. [okudum: K4, K6, K8; K8 tek kaynak]
+
+### Açılış için: en şaşırtıcı 3 doğrulanmış bilgi
+
+1. **Tevhid-i Tedrisat Kanunu'nda karma eğitim hükmü yok.** 430 sayılı Kanun (kabul 3 Mart 1924, Resmî Gazete 6 Mart 1924, no. 63, Düstur 3. tertip, c. 5, s. 322) yalnızca bütün eğitim kurumlarını Maarif Vekâleti'ne bağlar, medreseleri devreder, Darülfünun'da İlahiyat Fakültesi kurulmasını emreder. Karma eğitimden söz etmez. [okudum: K12]
+2. **Karma eğitim "kanunsuz" geldi, yasaya 1973'te girdi.** İlkokul kararı Ağustos 1924'te bakanlık düzeyinde, ortaöğretim kararı 1925-26'da Heyet-i İlmiye'de alındı; ortaöğretimde uygulamayı başlatan şey Talim ve Terbiye Kurulu kararı değil, Bakan Mustafa Necati'nin sorumluluğu üstlenip Anadolu'daki yaklaşık 70 ortaokulda uygulamayı başlatmasıydı. Yasal ilke 14 Haziran 1973 tarihli 1739 sayılı Kanun'un 15. maddesidir. [okudum: K4, K6, K11]
+3. **1913 tarihli ilköğretim kanunu, karma okullarda kızların zorunlu öğrenimini kısaltmaya izin veriyordu.** Tedrisat-ı İbtidaiye Kanun-ı Muvakkati'nin 77. maddesi ilköğretim yaşını 7-16 olarak belirliyor, karma okullarda kızlar için bu zorunluluğun ilçe maarif encümenince **dört yıla kadar** indirilebilmesine izin veriyordu. [okudum: K3; ikinci kaynak yalnızca arama özeti düzeyinde, aşağıda]
+
+Bonus: 15 Temmuz 1930'da toplanan Maarif Eminleri Kongresi'nde komisyon, **liselerde karma eğitimin yaygınlaştırılmasına karşı** rapor yazdı. [okudum: K2]
+
+---
+
+## 2) Önceki durum
+
+**Osmanlı son dönemi.** Geleneksel sıbyan mekteplerine kız ve erkek çocuklar ergenlik çağına kadar birlikte giderdi; medreselerde karma eğitim yoktu. Tanzimat sonrası kurulan modern okul sisteminde ise her kademe için ayrı okullar açıldı: kız rüştiyesi, kız idadisi, kız sultanisi, İnas Darülfünunu. Hususi girişimle açılan bazı ibtidâî ve rüştiyelerde karma uygulama vardı; 1913'te Tedrisat Mecmuası'nda "Muhtelit İbtidâîlerin Sınavları Hakkında" başlıklı yazı çıkmıştı. 15 Ağustos 1918'de Muallim Mecmuası "Mekteplerde Cinslerin Birleşmesi" başlığıyla tartışma açtı. [okudum: K1, K4]
+
+**1923-1924 tablosu.** 1923-24'te resmî lise sayısı 23'tür: 9 kız, 14 erkek lisesi. [okudum: K6] 1924 başında İstanbul'da üç yatılı kız lisesi (Erenköy, Çamlıca, Kandilli), altı gündüzlü kız lisesi vardır; gündüzlülerin üçü İstanbul'da (İstanbul Kız Lisesi, Bezmiâlem, Nişantaşı), üçü Ankara, İzmir ve Edirne'dedir. [okudum: K3]
+
+**Darülfünun: fiilî birleşme, sonra hukukî karar.** 1918'de işgal kuvvetlerinin binalara el koymasıyla İnas Darülfünunu binasız kalınca kızlar Zeynep Hanım Konağı'nda, öğleye kadar erkeklerin, öğleden sonra kızların devam ettiği düzende ders görmeye başladı; dershane, laboratuvar ve kütüphanenin ortak kullanımı bir arada eğitimi zorunlu hâle getirdi. Eylül 1919'da fiilen karma eğitim başladı. [okudum: K1]
+
+Uygulamanın ayrıntısı belgeli: kızlar **ayrı sıralara** oturtularak derse alındı; Şeyhülislam Mustafa Sabri Efendi ve Sebilürreşad çevresi itiraz etti, Darü'l-Hikmeti'l-İslamiyye resmî görüş bildirdi. 16 Eylül 1921'de İstanbul Darülfünunu Divanı, İnas Darülfünunu öğrencilerinin İstanbul Darülfünunu'na devamını hukuken kabul etti. [okudum: K5; K1, K4, K6 aynı tarihi veriyor]
+
+**Perde, ayrı sınıf, ayrı saat tartışması.** Zekeriya Sertel'in hatıratında aktardığı 27 Mart 1919 tartışmasında şeriatçı çevreler "kadınlarla erkeklerin aynı çatı altında ders görmeleri şeriate aykırıdır" fetvasını verdi; önerileri şunlardı: aynı ders ayrı sınıflarda verilsin, laboratuvarda birlikte çalışılmasın, tramvaylarda olduğu gibi üniversiteye **perde** gerilsin, erkekler içerideyken kadınlar dışarıda beklesin, üniversite öğleye kadar erkeklere öğleden sonra kızlara ayrılsın. Buna karşılık öğretmenler meclisi, kız ve erkek öğrencilerin bir arada okumasını "bir tek muhalif oya karşı kesin bir çoğunlukla" kararlaştırdı. [aktarım: K5, Zekeriya Sertel hatıratı s. 17-18'den]
+
+Tıp Fakültesi'ne kız öğrenci kabulü 1922-23 ders yılında gerçekleşti. [okudum: K6; K1 "Hukuk ve Tıp takip etmiştir" diyor]
+
+---
+
+## 3) Karar (tarih, sayı, kim)
+
+**Önemli tespit:** Bu geçişte Meclis kanunu, kararname numarası veya Resmî Gazete künyesi **yok**. Kararlar Maarif Vekâleti ve onun danışma kurulu Heyet-i İlmiye düzeyinde alındı. [okudum: K1, K4, K6, K12]
+
+| Kademe | Karar tarihi | Kararı veren | Uygulama |
+|---|---|---|---|
+| İlkokul | Ağustos 1924 | Maarif Vekâleti (bakanlık kararı) | 1924 sonrası; kızlar erkek okullarına, erkekler kız okullarına kaydolabilecek [okudum: K1, K6] |
+| Ortaokul (gündüzlü/yatısız) | Aralık 1925 - 8 Ocak 1926, Üçüncü Heyet-i İlmiye | Heyet-i İlmiye kararı + Maarif Vekili Mustafa Necati'nin uygulaması | 1926-27'den itibaren; 1927-28'de yaygınlaşma [okudum: K4, K6, K7, K8] |
+| Lise | 1933-34 [K1] / 1934-35 [K6, K8] | Maarif Vekâleti | Tek lisesi olan 19 ilde karma öğretim |
+
+Ayrıntılar:
+
+- **İlkokul:** "Ağustos 1924'te ilkokul eğitiminin karma olması kararı alınmıştır" ve "kızların erkek okullarına, erkeklerin de kız okullarına kaydolabilecekleri kararı" iki bağımsız akademik metinde aynı şekilde geçiyor. [okudum: K1, K6] Dönemin Maarif Vekili Vasıf Bey'in 1 Temmuz 1924'te gazetecilere verdiği demeç de bu yönde: "Türkiye'nin kız çocukları, erkek çocuklarıyla birlikte aynı eğitim ve öğretim programını izleyecektir." [aktarım: K4, orijinal gazete künyesi verilmemiş]
+- **Ortaokul:** Üçüncü Heyet-i İlmiye'nin toplanma tarihi kaynaklarda "1925 sonu" [K6], "1926 yılı başında" [K8] ve "Aralık 1925 ve 8 Ocak 1926" [K6] olarak geçiyor; karar metni ise tek: "Yatısız ortaokulların karma okul haline çevrilmesi." [okudum: K8, K7, K6] Talim ve Terbiye Kurulu'nda konu tartışılmış ama karar çıkmamış; Bakan Mustafa Necati sorumluluğu üzerine alarak Anadolu'daki 70 kadar ortaokulda karma eğitimi başlatmıştır. [aktarım: K4, Cevat Dursunoğlu, "Karma Eğitim", 1961, c. 1, s. 2, s. 22-23'ten]
+- **Lise:** Tarih çelişkili. Türk Maarif Ansiklopedisi "1933-1934", Cicioğlu ve Şimşek "1934-1935" diyor; üçü de "tek lisesi olan 19 şehir/il" ifadesini kullanıyor. Çelişki 11. bölümde. [okudum: K1, K6, K8]
+- **Ara adım:** 1928-29 ders yılından itibaren kız lisesi bulunmayan illerde erkek liselerine kız öğrenci kabulüne başlandı. [okudum: K3; dayanak olarak MEB Tebliğler Dergisi, sayı 25-26, 15 Mart 1928, s. 108-110 gösteriliyor, aktarım]
+
+---
+
+## 4) Gerekçe
+
+Resmî, numaralı bir gerekçe belgesi (tamim veya Meclis tutanağı) bulamadım; bulduğum gerekçeler dönemin metinlerine ve uygulamaya gömülü. Dört ayrı gerekçe belgeli:
+
+1. **Bina ve öğretmen tasarrufu.** Karma eğitim tartışmasının Türkiye'deki çıkış noktası "hem yer hem öğretmen bakımından israf" olarak tarif ediliyor; sorun önce bu yönüyle ortaya çıkmış ve karma eğitim "tasarruf sağlamak için bir gereklilik" hâline gelmiş. [okudum: K4] Aynı teşhis akademik literatürde de var: "Ortaokullarda karma eğitim uygulaması okul yetersizliğine bir çözüm olarak kızların erkek okullarına yazılması gibi ilk defa 1924'te Tekirdağ'da başladı ve Bursa, Bolu, Adapazarı'nda karma ortaokullar kurulmaya başlandı." [okudum: K6]
+2. **Somut bina çözümü.** Denizli'de 1926-27'de yaptırılan tarihî binanın bir bölümüne Kâtip Çelebi İlkokulu, bir bölümüne Orta Mektep yerleştirilmiş; MEB'in kendi yayını burayı "Türkiye'de ilk kez, kız-erkek karma eğitim yapılmıştır" diye anıyor. Yani kararın arkasında fizikî imkân değerlendirmesi var. [okudum: K13]
+3. **Kızların ortaöğretime erişimi ve aile talebi.** 1923'te ülke genelinde üç kız lisesi varken "aileler, kız öğrencilerin de orta dereceli okullara alınması için Bakanlığı zorluyorlardı." [aktarım: K4, Dursunoğlu 1961'den] 1923'te 40 eğitimciye sorulan ankette çoğunluk karma eğitimden yanaydı. [okudum: K2]
+4. **Eşitlik ve erken yaş argümanı.** 1924 basınında savunucular bunu açıkça dile getirdi: İstanbul Darülfünun Rektörü İsmail Hakkı Baltacıoğlu "Müşterek terbiye... bütün dünyada uygulanan bir sistem" diyor; Fevziye Mektebi Müdüresi Nakiye Elgün "Karma eğitim okullarda mümkün olduğunca erken yaşlarda başlamalıdır" diyordu. [aktarım: K6, Cumhuriyet, 29 Haziran 1924, s. 1-2'den]
+
+**Gerekçede olmayan şey:** Hiçbir kaynakta "dinî gerekçeyle karma eğitime geçildi" veya "eşitlik tek gerekçeydi" ifadesi yok. Literatür, zorunluluk ile eşitlik gerekçelerinin iç içe geçtiğini gösteriyor.
+
+---
+
+## 5) Tepkiler ve günlük hayat
+
+**Dinî çevreler (1919-1921, Darülfünun).** Şeyhülislam Mustafa Sabri Efendi'nin itirazı, Sebilürreşad'ın yayın kampanyası, Darü'l-Hikmeti'l-İslamiyye'nin resmî görüşü belgeli. 8 Mayıs 1919'da Sadrazam Damat Ferid'in Darülfünun ziyaretinde Rıza Tevfik'in karma eğitimden yana konuşması ve salonda kız-erkek öğrencilerin bir arada bulunması ertesi gün Sebilürreşad'da eleştirildi; Maarif-i Umumiye Nezareti, Şeyhülislam'a verdiği cevapta "karma eğitimin asla söz konusu olmadığını" beyan etti. [okudum: K5; aktarım: K6, Zafer Toprak 2022, s. 171'den]
+
+**Basın (1924).** Cumhuriyet gazetesinin 29 Haziran 1924 tarihli "Müşterek Terbiye Verilmeli mi?" dosyasında tartışma iki kutba ayrıldı:
+- Karşı: Hekim Fahrettin Kerim [Gökay], "karma eğitimi kabul etmek demek bekârete veda demektir" diyor; gazeteci Necmettin Sadak liselerde karma eğitimi "buluğ çağı" gerekçesiyle sakıncalı buluyor; İkdam'da Ahmet Cevdet, karma eğitimin uygulandığı ülkelerde "talebatın yılda bir hamile kaldığını" yazıyordu.
+- Yanında: Abdullah Cevdet (İçtihat, 1 Ağustos 1924, sayı 168), Mustafa Şekip [Tunç], İsmail Hakkı Baltacıoğlu, Nakiye Elgün.
+[aktarım: K6, adı geçen yayınlardan]
+
+**Öğretmenler (1924-25).** Liselerde karma eğitime geçileceğinin duyulması üzerine tepki doğdu: "İstanbul öğretmenleri, dindar ve vatansever öğretmen yetiştirilmediği gerekçesiyle protestolarda bulunmuşlar; ayrıca öğretmen okulu öğrencileri boykot yapmışlardır." [okudum: K14]
+
+**Öğretmen örgütü (1926).** Türkiye Muallimler Birliği'nin 1926 toplantısında karma eğitim gündem maddesi olarak tartışıldı. [okudum: K6, Yanardağ'dan aktarım]
+
+**Devletin kendi kurumu (1930).** 15 Temmuz 1930'da Kız Lisesi konferans salonunda başlayan Maarif Eminleri ve Müfettiş-i Umumileri Kongresi'nde İhsan (Sungu), Selim Sırrı, Ali Rıza, A. Hilmi, Münif Kemal ve Celil Beylerden oluşan komisyonun 16 numaralı projesi karma eğitim hakkındaydı. Raporun metni: "Muhtelit tedrisatın liselere teşmiline komisyonumuz taraftar değildir. Orta mekteplerde kat'i zaruret olduğu takdirde muhtelit tedrisata cevaz verilebilir. Fakat bunun için de mekteplerde hususi tertibat alınmalıdır... A) Mümkün olan yerde teneffüşhaneler, bahçeler ayrılmalıdır. B) Muhtelit orta mektepler kuvvetli talim ve idare unsurları ile teçhiz edilmelidir..." [aktarım: K2'nin Maarif Vekâleti Mecmuası, 1930, sayı 19'dan aktardığı şekliyle; aynı rapor K4'te de özetleniyor]
+
+Bu, "ayrı teneffüs, ayrı bahçe" tedbirinin belgeli dayanağıdır: 1930'da liselerde karmaya karşı çıkılırken, ortaokullarda karma eğitim ancak **teneffüshane ve bahçenin ayrılması** şartıyla kabul edilebilir görülüyordu. Sınıfın iki yanına oturma veya ayrı teneffüs uygulamasının Cumhuriyet dönemi okullarında belgelenmiş örneğini bulamadım.
+
+**Uygulamada geri adım (1929-30).** "1927-1928 öğretim yılından itibaren ilk defa 'Karma Öğretim'e geçilmiştir. Ancak, sonraki yıllarda karma okullarda kız öğrenci sayısında azalma görüldüğü için, 1929-1930 yıllarında 'Karma Öğretim'in hızı azaltılmış, bazı karma okullar önceki durumuna çevrilmiştir." [okudum: K8; aynı cümle K9'da Cicioğlu 1985, s. 137'ye atfen tekrar ediliyor, yani bağımsız ikinci kaynak değil: **tek kaynak**]
+
+**Aileler ve köyler.** 1940 sayımı verilerini aktaran kaynak, yetkililerin "kızların okula gönderilmemesinden, gönderilenlerin bir kısmının da sonunu beklemeden okuldan alınmalarından" yakındığını yazıyor. [okudum: K3] Kızını okuldan alan belirli bir ailenin dilekçesi veya köy adı belgesini bulamadım: **doğrulanamadı**.
+
+**Köy Enstitüleri (1940 sonrası).** Enstitülere yönelik eleştiri başlıkları arasında "kız ve erkek öğrencilerin bir arada eğitim görmesi" de sayılıyor. [okudum: K9]
+
+### Tanığın somut anısı
+Zekeriya Sertel, Mütareke yılları hatıratında Darülfünun tartışmasını adıyla anlatıyor: şeriatçı çevrelerin "kadınlarla erkeklerin aynı çatı altında ders görmeleri şeriate aykırıdır" fetvasını, üniversiteye perde gerilmesi talebini, "öğleye kadar erkeklere, öğleden sonra kızlara" önerisini ve öğretmenler meclisinin "bir tek muhalif oya karşı" karma eğitim kararını yazıyor. [aktarım: Zekeriya Sertel, hatırat, s. 17-18; kaynağı K5'in aktarımından okudum, Sertel'in kitabını açmadım]
+
+İkinci tanık, bir eğitimcinin kayda geçmiş gözlemi: Hıfzırrahman Raşit [Öymen], Viyana'da karma eğitim uygulayan Bürger Okulu'nda müdürle görüşüp "karma eğitim bir soruna yol açtı mı?" diye soruyor; müdür "4 senedir yalnızca 3 öğrencinin ahlak dışı harekette bulunduğunu, sebebinin aile terbiyesi olduğunu" söylüyor. [aktarım: K6, Öymen, "Mektepçiliğin Kâbesinde", 1927, s. 136-155'ten]
+
+---
+
+## 6) İstisnalar
+
+- **Kız liseleri korundu, sayıları azaldı.** 1923-24'te 9 kız lisesi varken 1935-36'da 6 kız lisesi kaldı; erkek lisesi 14'ten 30'a, toplam 23'ten 36'ya çıktı. Kaynak bunu "1934'te 19 lisede karma eğitime başlanması ile" açıklıyor. [okudum: K6] Yani kız liselerinin bir kısmı karma eğitime dönüştürüldü, bir kısmı yaşadı.
+- **Askerî okullar.** 430 sayılı Kanun'a 22 Nisan 1925 tarihli 637 sayılı Kanunla eklenen fıkra, "Mektebi Harbiyeden menşe teşkil eden askeri liseleri" bütçe ve kadrolarıyla Müdafaai Milliye Vekâleti'ne devretti. Bu okullar karma eğitimin dışında kaldı. [okudum: K12]
+- **Kız Enstitüleri.** 1927-28'de 2 kız enstitüsü ve 456 öğrenci var; bunlar kız-only kurumlardı. [okudum: K10]
+- **Köy Enstitüleri.** 17 Nisan 1940 tarihli 3803 sayılı Kanunla açılan enstitüler karma eğitim yaptı; "bu da yatılı okullarda ilk uygulamadır." 1950-51 öğretim yılı başından itibaren enstitülerdeki kız öğrenciler iki ayrı okulda toplandı. [okudum: K4; K1 aynı tarihi veriyor]
+- **Okul bazında geçiş yılları çok farklı.** Tokat (Gazi Osman Paşa) Lisesi 1928'de karma lise oldu; Davutpaşa 1955'te karma ortaokula dönüştü. [okudum: K13] Antalya Orta Mektebi 1927-28'den itibaren "Muhtelit Orta Mektep" adını aldı. [okudum: K7]
+- **İmam-hatip okullarının durumu:** Bu dönemde karma olup olmadıklarına dair belge bulamadım: **doğrulanamadı**.
+
+---
+
+## 7) Sonuç ve rakamlar
+
+**İlkokul (kız öğrenci):** 1923-24'te 62.954 → 1930-31'de 174.227. Aynı dönemde okul sayısı 4.804'ten 6.598'e, kadın öğretmen sayısı 1.217'den 4.814'e çıktı. [okudum: K3; 62.954 ve 174.227 rakamları bağımsız bir derlemede de aynı: K27, ancak o metnin tamamını açamadım]
+
+**Toplam ilkokul öğrencisi:** 1923-24'te 341.941 (erkek 273.107, kız 62.954); 1930-31'de 489.299 (erkek 315.072, kız 174.227). Bu tabloyu yalnızca bir alıntı özetinde gördüm: **tek kaynak**. [K27]
+
+**Ortaokul (kız öğrenci):** 1927-28'de 3.763 → 1935-36'da 13.889; kızların erkeklere oranı %18,9'dan %26,5'e çıktı. [okudum: K3] Resmî 1927-28 toplamı 78 okul ve 19.417 öğrenci olduğuna göre 3.763 kız, toplamın yaklaşık %19'u; iki kaynak birbirini tutuyor. [okudum: K10]
+
+**Lise:** 1927-28'de 19 lise ve 1.819 öğrenci (resmî rakam). [okudum: K10] Aynı yıl için "1.071 kız öğrenci" ve "%28" oranı veren ikinci kaynak, resmî toplamla çelişiyor (1.071/1.819 = %59). Bu nedenle lise kız sayısını **kullanmıyorum**; çelişki 11. bölümde.
+
+**1940 sayımı:** 7-16 yaş arası kız çocuk sayısı şehirlerde 376.481, köylerde 1.302.236. Bunlardan ilkokulu bitirenler şehirde 58.236, köyde 49.029; ilkokulda okuyanlar şehirde 143.652, köyde 159.520 (toplam 303.172). Aynı yıl 22.778 köyde okul yoktu. [okudum: K3]
+
+**Kalıcı mı oldu?** Evet. Karma eğitim 1930'larda ortaöğretimde yerleşti, 1940'ta yatılı okullara (Köy Enstitüleri) girdi, 1973'te yasal ilke oldu; 1977'den itibaren kız meslek okulları dışındaki bütün okullarda uygulandı. [okudum: K8, K11]
+
+### En zor gerçek
+Karma eğitim kızların okula erişimini artırdı ama kırlarda açığı kapatmadı: 1940'ta köylerde 7-16 yaşında 1.302.236 kız çocuğu varken ilkokulu bitiren kız sayısı 49.029'du; 22.778 köyde okul yoktu ve yetkililer kızların "sonunu beklemeden okuldan alındığından" yakınıyordu. Dahası, 1913 tarihli kanunun 77. maddesi karma okullarda kızların zorunlu öğrenimini dört yıla kadar kısaltmaya izin veriyordu. Yani hukuk, kızlar için daha kısa bir ilköğretim ihtimalini açık tutuyordu. [okudum: K3]
+
+---
+
+## 8) Tartışma noktaları (iki taraflı)
+
+**(a) Karma eğitim kızların okumasını artırdı mı, yoksa bazı ailelerin kızlarını okuldan almasına mı yol açtı?**
+
+*Artırdı diyen taraf:* 1923-24'ten 1930-31'e ilkokulda kız öğrenci 62.954'ten 174.227'ye çıktı; ortaokulda kız oranı %18,9'dan %26,5'e yükseldi. Kız lisesi olmayan illerde kızlar 1928-29'dan itibaren erkek liselerine girebildi; yani karma eğitim, kızların önündeki fiziki engeli kaldırdı. Ayrıca ailelerin kızlarını ortaokula alınması için Bakanlığı zorladığı kayıtlı. [okudum: K3, K4, K6]
+
+*Karşı taraf:* 1929-30'da "karma okullarda kız öğrenci sayısında azalma görüldüğü için" bazı karma okullar eski ayrı hâline döndürüldü; kız lisesi sayısı 9'dan 6'ya düştü, yani kız okulları karma okullara dönüştürülerek kızların ayrı okul seçeneği azaltıldı; yetkililer kızların okula gönderilmediğinden ve okuldan alındığından yakınıyordu. [okudum: K8 (tek kaynak), K6, K3]
+
+*Dürüst değerlendirme:* Sayılar artışı destekliyor, ancak artışın ne kadarının karma eğitimden ne kadarının genel okullaşma seferberliğinden geldiğini ayıran bir çalışma bulamadım. 1929-30 geri adımı ise tek kaynaklı.
+
+**(b) Karar eşitlik için mi alındı, yoksa okul ve öğretmen azlığı yüzünden zorunluluktan mı?**
+
+*Zorunluluk tarafı:* Karma eğitimin çıkış noktası "yer ve öğretmen israfı"; ortaokullarda uygulama "okul yetersizliğine bir çözüm olarak kızların erkek okullarına yazılması" biçiminde başladı; Denizli'de tek binaya ilkokul ve orta mektep birlikte yerleştirildi; Üçüncü Heyet-i İlmiye kararı da "yatısız" (yani pansiyonu olmayan, ucuz) ortaokullarla sınırlıydı. [okudum: K4, K6, K13, K8]
+
+*Eşitlik tarafı:* 1924 basınında savunucular eşitlik ve erken yaş argümanı kullandı; 1924 Anayasası'nın 87. maddesi ilköğretimi "kadın, erkek bütün Türkler" için mecburi kıldı; 1973'te karma eğitim "esas" olarak yasalaştı. [okudum: K6, K3, K11]
+
+*Dürüst değerlendirme:* Belge ağırlığı zorunluluk tarafında. Eşitlik, en azından 1924-1930 arasında kararın gerekçesinden çok savunucuların dili gibi görünüyor. Bu bir yorumdur, belge değildir.
+
+**(c) Tepkiler yalnızca dinî miydi, yoksa ahlak, aile ve gelenek kaygıları da var mıydı?**
+
+*Dinî taraf:* 1919-21 Darülfünun tartışmasında fetva, Şeyhülislam, Sebilürreşad ve Darü'l-Hikmeti'l-İslamiyye. [okudum: K5]
+
+*Dinî olmayan taraf:* Aynı dönemde itirazlar üç ayrı dille de kuruldu: tıbbi/cinsel ("bekârete veda", hamilelik iddiası), pedagojik (buluğ çağı, kız-erkek öğrenme farkı) ve idari (bina, teneffüshane, bahçe, personel). 1930 komisyon raporu tümüyle idari ve pedagojik dille yazılmış; dinî argüman kullanmıyor. [okudum: K2, K6]
+
+*Dürüst değerlendirme:* Tepki tek renk değil. 1919-21 dalgası ağırlıklı dinî; 1924-1930 dalgası ağırlıklı ahlak, sağlık ve pedagoji; taşrada ise aile ve gelenek (kızını okula göndermeme). Üçünü aynı kefeye koymak belgeyle uyuşmaz.
+
+---
+
+## 9) Bugünle bağ
+
+Bugün yürürlükteki temel kural: **1739 sayılı Millî Eğitim Temel Kanunu, md. 15 (Resmî Gazete 24.06.1973, no. 14574)**. Metin aynen: "Okullarda kız ve erkek karma eğitim yapılması esastır. Ancak eğitimin türüne, imkan ve zorunluluklara göre bazı okullar yalnızca kız veya yalnızca erkek öğrencilere ayrılabilir." [okudum: K11]
+
+Dikkat çeken nokta: 1973'teki formül, 1930 komisyon raporundaki mantığın (karma esas, ancak imkân ve zorunluluk hâlinde istisna) yasalaşmış hâli gibi okunabilir. Bu bir karşılaştırma, hukuki bir iddia değil.
+
+---
+
+## 10) Görsel listesi
+
+Yalnızca künyesini ve lisansını Commons üzerinden doğruladığım dosyalar. Hepsinde "ne gösteriyor" bilgisi dosya açıklamasına dayanıyor; **içeriği görsel olarak inceleme imkânım olmadı**, bunu ayrıca işaretledim.
+
+1. **Mustafa Necati Bey (portre)** · 1920'ler · TBMM Albümü, c. 1 · **Kamu malı** · Dosya: `Mustafa Necati Bey.jpg` · Dönem uyumlu (1920'ler, Maarif Vekilliği 1925-1929).
+2. **Hüseyin Vasıf Bey (Vasıf Çınar) (portre)** · 1920'ler · TBMM Albümü · **Kamu malı** · Dosya: `Hüseyin Vasıf Bey.jpg` · Dönem uyumlu (Maarif Vekilliği 1924).
+3. **Yusuf Hikmet Bey (Bayur) (portre)** · 1930'lar · TBMM Albümü · **Kamu malı** · Dosya: `Yusuf Hikmet Bey.jpg` · Dönem uyumlu.
+4. **Kandilli İnas Sultanisi binası** · 25 Ağustos 1911, Servet-i Fünun · Fotoğraf: Boghos Tarkulian · **Kamu malı** · Dosya: `1327 08 25 Serveti Funun Kandilli Inas Sultanisi.jpg` · Kız okulu binası; dönem uyumlu.
+5. **Bakırköy Birinci İlkokul Beşinci Sınıf** · 24 Mart 1931, Yeni Gün gazetesi · **Kamu malı** (İBB Atatürk Kitaplığı) · Dosya: `1931 03 24 Yeni Gun Bakirkoy Birinci Ilkokul Besinci Sinif.jpg` · Bir ilkokul sınıfı. **Sınıfın karma olduğu dosyada yazmıyor; ben de doğrulayamadım.** Karma sınıf arıyorsan riskli.
+6. **Denizli Lisesi** · 1932 · **Kamu malı** · Dosya: `Denizli Lisesi 1932.jpg` · Okul binası; MEB'e göre "ilk karma eğitim" iddiasının okulu. [K13]
+7. **Atatürk yeni alfabeyi öğretirken** · 20 Eylül 1928 · Cumhurbaşkanlığı arşivi · **Kamu malı** · Dosya: `Ataturk-September 20, 1928.jpg` · Sınıf içi, yetişkinlere harf dersi (Millet Mektepleri bağlamı; bir cümleyle değinilebilir).
+8. **Millet Mektebi şehadetnamesi, 1931** · Samsun Kent Müzesi · **CC BY-SA 3.0** (kullanıcı: Cobija) · Dosya: `Millet Mektebi şehadetnamesi, 1931.JPG` · Belge görseli.
+9. **Atatürk Bulvarı, İsmet Paşa Kız Enstitüsü ve kız öğrenciler** · 1940'lar · Basın-Yayın Genel Müdürlüğü (Flickr) · **"No restrictions"** · Dosya: `Atatürk Boulevard, Faculty of Language, History and Geography, İsmet Pasha Girls' Institute, 1940s (16852461225).jpg` · Kız öğrenciler ve kız enstitüsü.
+10. **Karma sınıf fotoğrafı (1920-1940, kız ve erkek aynı sırada):** Wikimedia Commons'ta lisansı açık ve karma olduğu doğrulanabilir bir örnek **bulunamadı**.
+11. **Karar veya istatistik belgesinin taranmış sayfası:** **bulunamadı** (1924 kararının orijinal metni dijital olarak erişilebilir değil; 430 sayılı Kanun'un resmî PDF'i var ama görsel değil: mevzuat.gov.tr).
+12. **Dönemin gazete haberi:** Commons'ta 1929-1936 tarihli Milliyet, Cumhuriyet, Akşam sayfaları PDF olarak var, ancak telif durumları açıkça kamu malı olarak işaretli değil; **önermiyorum**.
+13. **İhsan Sungu portresi:** **bulunamadı**.
+
+**Kişi portreleri notu:** 1-3 numaralı portreler TBMM Albümü kaynaklı ve 1920'ler/1930'lar tarihli, yani dönemle uyumlu. Tarihi belirsiz portre kullanmadım.
+
+---
+
+## 11) Doğrulanamayanlar
+
+1. **1924 Ağustos ilkokul kararının resmî metni, adı ve sayısı.** İki bağımsız kaynak kararın varlığını ve tarihini doğruluyor, ama belge numarası, tamim metni veya Resmî Gazete künyesi yok.
+2. **"71 ortaokulun 23'ü 1927-28'de karma oldu"** bilgisi: yalnızca bir arama özetinde gördüm, metnin tamamını açamadım. **Tek kaynak, teyit edilmedi.**
+3. **1940-41 ders yılı kız öğrenci sayısı:** taranmış metinde rakam net okunmuyor (204.468 / 294.468 belirsiz). Bu yüzden 1940 sayımı rakamlarını kullandım.
+4. **Lise kız öğrenci sayısı (1927-28'de 1.071) ve %28 → %21,5 oranı:** resmî lise toplamı 1.819 ile çelişiyor. Kullanmadım.
+5. **Ayrı teneffüs, sınıfın iki yanı, perde uygulamalarının Cumhuriyet dönemi okullarındaki belgeli örnekleri:** bulunamadı. Belgeli olan yalnızca 1919-21 Darülfünun (ayrı sıra, perde talebi) ve 1930 komisyonunun "teneffüshane ve bahçe ayrılsın" önerisi.
+6. **Kızını okuldan alan ailelere ait dilekçe, köy adı, arşiv belgesi:** bulunamadı. Yalnızca yetkililerin genel yakınması belgeli.
+7. **İmam-hatip okullarının bu dönemdeki karma/ayrı durumu:** bulunamadı.
+8. **"Tek lisesi olan 19 il" listesi:** kaynaklar sayıyı veriyor, il listesini vermiyor.
+9. **Grace Ellison'ın Ankara Kız Lisesi ziyaretinin kesin tarihi:** kaynakta net değil.
+
+### Çelişkiler
+- **Lise karma eğitim tarihi:** 1933-1934 [K1] ile 1934-1935 [K6, K8]. İkisi de "19 il" diyor. Çözemedim.
+- **Üçüncü Heyet-i İlmiye tarihi:** "1925 sonu" [K6] ile "1926 yılı başında" [K8]; K6 ayrıca "Aralık 1925 ve 8 Ocak 1926" diyor. Muhtemelen toplantı iki oturuma yayıldı, ama bunu belgeyle doğrulayamadım.
+- **"İlk karma eğitim" iddiası:** MEB, Denizli için "Türkiye'de ilk kez" diyor [K13]; Antalya 1926-27'de muhtelit orta mektep oldu [K7]; Tekirdağ 1924'te kızların erkek okuluna yazılması anlatılıyor [K6]. "İlk" iddiası tek bir okula bağlanamaz; bu bir kurum iddiasıdır.
+- **Lise kız oranı:** K3'ün verdiği oran ile K10'un resmî toplamı uyuşmuyor.
+
+---
+
+## 12) Kontrol özeti
+
+- Raporda kaynakla eşleştirilen bilgi/iddia sayısı: **48**.
+- "Doğrulanamayanlar" bölümüne taşınan: **9 madde** + **4 çelişki** ayrıca yazıldı.
+- Tek kaynaklı olarak işaretlenen: **5** (1929-30 geri adımı; 71/23 ortaokul; 1923-24 toplam öğrenci tablosu; 1913 md. 77'nin ikinci kaynağı yalnızca özet düzeyinde; lise kız sayısı).
+- Birebir alıntı olarak kullandığım ve **kendi açtığım** metinler: 430 sayılı Kanun (md. 1, 5), 1739 sayılı Kanun (md. 15). Diğer tüm alıntılar "aktarım" etiketiyle verildi ve orijinali açılmadı.
+- Bağlantı kontrolü: Mevzuat PDF'leri açıldı; DergiPark/CTAD/ATAM PDF'leri açıldı (bir kısmı taranmış olduğu için OCR ile okundu); **istanbultarihi.ist metni açılmadı** (metin çıkarılamadı); Scribd ve ResearchGate sayfaları açılmadı, yalnızca arama özetleri görüldü.
+- Rapora almadığım bilgiler: bugünkü siyasetçi adları, güncel tartışmalar, doğrulanmamış "ilk/en büyük" iddiaları (biri hariç, sahibi belirtilerek), roman/kurgu kaynaklar.
+
+---
+
+## 13) Kaynakça
+
+**Kendim açıp okuduğum kaynaklar**
+
+- **K1** Selman Tunay Kamer, "Karma Eğitim", *Türk Maarif Ansiklopedisi* (Türkiye Maarif Vakfı - TÜBA), son güncelleme 18.12.2022, erişim 17.12.2026. https://turkmaarifansiklopedisi.org.tr/karma-egitim
+- **K2** S. Tunay Kamer, "Karma Eğitime İlişkin İhsan Sungu'nun Görüşleri ve Çeviri Yazıları Üzerine Değerlendirme", *Cumhuriyet Uluslararası Eğitim Dergisi*, c. 6, s. 1 (2017), s. 157-172. https://dergipark.org.tr/tr/download/article-file/314396
+- **K3** Müjgân Cunbur, "Atatürk Döneminde Kadın Eğitimi", *Atatürk Araştırma Merkezi Dergisi*, s. 259-268 (cilt/sayı künyesi PDF'te yer almıyor). https://atamdergi.gov.tr/tam-metin-pdf/552/tur (taranmış; OCR ile okundu)
+- **K4** Cavit Binbaşıoğlu, "Türkiye'de Karma Eğitim", 2 s. (dergi künyesi PDF'te okunamadı). https://cavitbinbasioglu.org/wp-content/uploads/2014/10/Bel190.pdf (taranmış; OCR ile okundu)
+- **K5** Tülay Gencer, "Son Posta Gazetesinde Peride Celal'in Kadın Röportajları: 'Çalışan Kadınlar Arasında'", *Genel Türk Tarihi Araştırmaları Dergisi (GTTAD)*, Prof. Dr. Eşref Buharalı Özel Sayısı, Kasım 2024, s. 519 vd. https://dergipark.org.tr/tr/download/article-file/4201902
+- **K6** A. Şimşek, "İnsan Kadın Dönüşümünde Türkiye'de Karma Eğitim", *Tarih ve Eğitime Dair Cumhuriyetin 100. Yılı Konuşmaları*, İstanbul University Press, Bölüm 7, s. 61-70. https://www.iuc-universitypress.org/index.php?route=product/download&download_id=68
+- **K7** Muhammet Güçlü - Diren Çakılcı, "Antalya Orta Mektebi Tarihi ve Faaliyetleri (1924-1933)", *Cumhuriyet Tarihi Araştırmaları Dergisi*, yıl 22, sayı 44 (Bahar 2026), s. 353-396. https://ctad.hacettepe.edu.tr/22_44/12_Guclu_Cakilci.pdf
+- **K8** Hasan Cicioğlu, "Türkiye Cumhuriyetinde Ortaöğretimin Gelişimi", *Cumhuriyet Dönemi Eğitim Politikaları Sempozyumu*, Atatürk Araştırma Merkezi, s. 137 vd. https://atam.gov.tr/wp-content/uploads/2023/06/CUMHURIYET-DONEMI-EGITIM-POLITIKALARI-SEMPOZYUMU1.pdf
+- **K9** Duran - Fırat, "Erken Cumhuriyet Dönemi (1923-1950) Eğitim Alanı", DergiPark. https://dergipark.org.tr/tr/download/article-file/4262076
+- **K10** TBMM Zabıt Ceridesi, 21.2.1977, B: 51, s. 1 (bütçe görüşmesi, eğitim istatistikleri). https://www.tbmm.gov.tr/tutanaklar/tutanak/mm__/d04/c024/b051/mm__040240510575.pdf
+- **K11** 1739 sayılı Millî Eğitim Temel Kanunu, md. 15, Resmî Gazete 24.06.1973, no. 14574. https://www.mevzuat.gov.tr/MevzuatMetin/1.5.1739.pdf
+- **K12** 430 sayılı Tevhid-i Tedrisat Kanunu, kabul 3.3.1340 (3 Mart 1924), Resmî Gazete 6.3.1340, no. 63, Düstur 3. tertip, c. 5, s. 322; md. 1-5 ve 22.4.1341 tarihli 637 sayılı ek. https://www.mevzuat.gov.tr/MevzuatMetin/1.3.430.pdf
+- **K13** MEB, *Tarihî 100 Lise*, Ortaöğretim Genel Müdürlüğü, 2018 (Denizli Lisesi, Tokat/Gazi Osman Paşa, Davutpaşa maddeleri). https://ogm.meb.gov.tr/meb_iys_dosyalar/2018_01/12170536_tarihiiii.pdf
+- **K14** Mustafa Eski, "Mustafa Necati", *Atatürk Araştırma Merkezi Dergisi* (cilt/sayı künyesi PDF'te yok). https://atamdergi.gov.tr/tam-metin-pdf/811/tur
+
+**Aktarım yoluyla kullandığım kaynaklar (orijinalini açmadım)**
+
+- **K15** *Maarif Vekâleti Mecmuası*, 1930, sayı 19, s. 87-93 (16 numaralı proje ve kongre tutanağı). Aktarım: K2, K4.
+- **K16** *Hâkimiyet-i Milliye*, 2-9 Ağustos 1923; cevaplar 7 Ağustos 1923 (40 eğitimciye 14 soru). Aktarım: K2.
+- **K17** *Cumhuriyet*, 29 Haziran 1924, s. 1-2, "Müşterek Terbiye Verilmeli mi?". Aktarım: K6.
+- **K18** *İçtihat*, 1 Ağustos 1924, sayı 168, s. 3397-3402 (Abdullah Cevdet). Aktarım: K6.
+- **K19** *Maarif Vekâleti Mecmuası*, 1341, sayı 5, s. 83-86 (Dr. Grassman'ın Berliner Lokal Anzeiger, 27 Ekim 1925 yazısı). Aktarım: K6.
+- **K20** *MEB Tebliğler Dergisi*, sayı 25-26, 15 Mart 1928, s. 108-110. Aktarım: K3.
+- **K21** Zekeriya Sertel, hatırat, s. 17-18. Aktarım: K5.
+- **K22** Grace Ellison, *An Englishwoman in Angora* (Elison 1973 basımı, s. 217-218). Aktarım: K6.
+- **K23** Hıfzırrahman Raşit Öymen, *Mektepçiliğin Kâbesinde*, 1927, s. 136-155. Aktarım: K6.
+- **K24** Cevat Dursunoğlu, "Karma Eğitim", 1961, c. 1, sayı 2, s. 22-23. Aktarım: K4.
+- **K25** Faik Reşit Unat, *Türkiye Eğitim Sisteminin Gelişmesine Tarihi Bir Bakış*, 1964, s. 57. Aktarım: K4, K6.
+- **K26** Hasan Cicioğlu, *Türk Eğitim Tarihi*, 1985, s. 137. Aktarım: K9 (K8 ile aynı yazar olduğu için bağımsız saymadım).
+
+**Yalnızca arama özetini gördüğüm, tam metnini açamadığım kaynaklar (tek kaynak sayıldı)**
+
+- **K27** Nursal Kumaş, "Cumhuriyet Dönemi (1923-1935) Eğitim-Öğretim Faaliyetlerinin İstatistiki Veriler Işığında Analizi", 9. Uluslararası Atatürk Kongresi bildirisi, DOI 10.51824/978-975-17-4794-5 (1923-24 ve 1930-31 erkek/kız/toplam tablosu).
+- **K28** *Maarif Vekâletinin Kuruluşu ve Çağdaşlaşma Çabaları* (1927-28'de 71 ortaokulun 23'ünde karma eğitim bilgisi).
+
+---
+
+## Ek A: Videoya eklenebilecek ek bilgiler
+
+- **Tevhid-i Tedrisat'ın 5. maddesi ve askerî liseler:** 1925'te eklenen fıkrayla askerî liseler Müdafaai Milliye'ye devredildi; karma eğitimin kapsamı dışında kaldılar. [okudum: K12] Bu, "karma eğitim her yere aynı anda girmedi" anlatısının en somut kanıtı.
+- **Musiki Muallim Mektebi:** 1 Kasım 1924'te karma olacağı kararlaştırıldı, ilk kız öğrenci 1928-29'da alındı. [okudum: K1] Karma karar ile uygulama arasındaki 4 yıllık gecikmeye iyi bir örnek.
+- **Öğretmen okulları 1924'ten itibaren karma.** [okudum: K1]
+- **1930 komisyonundaki isimler** (İhsan Sungu, Selim Sırrı Tarcan, Celil, Muzaffer) bugün "reformcu" diye anılan isimler; bunların liselerde karmaya karşı çıkması, tartışmanın ideolojik değil pedagojik/idari bir hat üzerinde de yürüdüğünü gösterir. [okudum: K2]
+- **Kanalın önceki videolarına bağ:** Falaka ve Millet Mektepleri anlatıldığına göre, bu videoda yalnızca bir cümleyle "Millet Mektepleri'nde yetişkin kadınlar da sınıf arkadaşı oldu" deyip geçmek yeterli; ayrıntıya girmeye gerek yok.
+
+---
+
+*Rapor sonu. Bu raporda yer alan tüm tarih, sayı ve alıntılar yukarıdaki kaynak numaralarıyla eşleştirilmiştir; eşleştirilemeyenler 11. bölümde listelenmiştir.*
+
+**Superagent (Base44) derin araştırma raporu · Model: varsayılan (default)**
