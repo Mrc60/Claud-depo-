@@ -1,5 +1,5 @@
 # #171 — 3 KONTROL (Claude ilk taslak) — Hesap 3, 16.12.2026 15:2x
-senaryo_md5: e5b38aebe8b05f8b7e7b64ac8667fe60
+senaryo_md5: 7665a023f7ebe7fcaf82240346d404e1
 
 ## 1. KAYNAK
 - MM101 (tutanak) ve RG (MGK kararı) belgeler dalından bu oturumda yeniden açıldı; istifa tezkeresi, "mahal kalmamıştır", önergelerin işlemden kaldırılması, gensoru iddiasının metni ve MGK 2 Şubat 1981 kararı birebir karşılaştırıldı.
@@ -24,3 +24,19 @@ SONUÇ: TEMİZ
 - Kapanış sorusunun cevabı videoda verilmiyor.
 SONUÇ: TEMİZ
 Hesap: 3
+
+## v2 (TEK1 kısaltması, 16.12 18:37) — 3 KONTROL yeniden
+### 1. KAYNAK
+- Bilgiler v1 ile aynı kaynaklara dayanıyor (MM101, MIL79, RG, AYM, MIL82, CUM, TBMM, DHA). Yeni bilgi yok.
+- "Ceza: toplam dokuz yıl sekiz ay hapis": CUM 5 yıl ağır hapis + 4 yıl 8 ay hapis; MIL82 "9 yıl 8 aya mahkum oldu". "ağır hapis" toplamda kullanılmadı, doğru.
+- "yıllar sonra": istifa 1979, karar 1982 (yaklaşık 3 yıl), "yıllar" kabul edilebilir.
+- "Ankara" çıkarıldı (TEK1 metni), sorun yok.
+SONUÇ: TEMİZ
+### 2. HUKUK
+- TEK1 metnindeki "Böylece Mecliste hesap vermekten kurtuldu" değiştirildi: bu yargı kapanış sorusunun bir tarafını ("kaçmak") cevaplıyor ve aynı konuda soruşturma hazırlık komisyonu kurulmuştu (MM101), yani Meclis süreci tamamen bitmemişti. Yerine belgeli olgu: "Mecliste hesap vereceği gensoru görüşmesi hiç yapılmadı."
+- Suç cümlesi "Mahkemeye göre", gensoru "İddialara göre": korundu.
+SONUÇ: TEMİZ
+### 3. ANLAM
+- Seslendirme: kesme işaretleri kaldırıldı (1979da, SSKnın, 12 Eylülden, İşgüzarı, 1982de, 2019da). Kapanış sorusundan sonra [short pause] eklendi. Sabit kapanış birebir geri kondu ("Yorumlarınızı bekliyorum..." yerine). Yüce Divan terimi cümle içinde açıklandı.
+- Kapanış sorusunun cevabı videoda verilmiyor (v2'deki "kurtuldu" yargısı çıkınca).
+SONUÇ: TEMİZ

@@ -30,5 +30,16 @@ DHA = Demirören Haber Ajansı defin haberi — ben okudum (15.12)
 | Sizce bir bakanın gensoru günü istifa etmesi, hesap vermekten kaçmak mıdır, yoksa sorumluluğu üstlenmek mi? | anlatım | kapanış sorusu; videoda cevabı yok |
 | Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım. | anlatım | sabit kapanış |
 
+## v2 cümleleri (TEK1 kısaltması 18:37; kaynaklar yukarıdaki satırlarla aynı)
+| cümle | kaynak | kaynaktaki ifade |
+|---|---|---|
+| Bir bakan, hakkında gensoru görüşüleceği gün istifa etti. Böylece Mecliste hesap vereceği gensoru görüşmesi hiç yapılmadı. | MM101, MIL79 | tezkere "istifa etmiştir"; "Gensoru görüşmelerine mahal kalmamıştır" |
+| Ama karşısına yıllar sonra çok daha ağır bir hesaplaşma çıkacaktı. | anlatım | köprü |
+| Ecevit hükümetinin Sosyal Güvenlik Bakanıydı. SSK da onun sorumluluğundaydı. | MM101, TBMM, AYM | Bülent Ecevit tezkeresi; AYM s.19 "Sosyal Güvenlik Bakanlığına bağlı Sosyal Sigortalar Kurumu" |
+| 12 Eylülden sonra yönetimi devralan Millî Güvenlik Konseyi, 2 Şubat 1981de İşgüzarı Yüce Divana, yani bakanları yargılayan Anayasa Mahkemesine gönderdi. | RG, AYM | MGK Karar No 8, 2/2/1981 |
+| Mahkemeye göre İşgüzar, SSKnın sağlık tesisi inşaatlarında müteahhitten rüşvet almıştı. | MIL82, CUM | mahkûmiyet |
+| Cezası: Toplam dokuz yıl sekiz ay hapis, ağır para cezası ve ömür boyu memuriyetten men. | CUM, MIL82 | 5 yıl ağır hapis + 4 yıl 8 ay hapis; "9 yıl 8 aya mahkum oldu"; memuriyetten temelli yoksunluk |
+| Hilmi İşgüzar, 2019da 90 yaşında hayatını kaybetti. | DHA, TBMM | 1929 doğumlu, 2019 vefat |
+
 Metne GİRMEYENLER: oğlu (OCR bozuk), daireye el konulması (tek kaynak), beraat ettiği suçlamalar (tek), 54 sanık (süre için çıkarıldı; iki kaynaklı), Bağ-Kur bağlılığı (tek kaynak), gensoruyu verenler (MM101 tek: Turhan Feyzioğlu ve 14 arkadaşı), soruşturma hazırlık komisyonu (MM101 tek), suç suç ceza dağılımı (okunmadı), Burdur cezaevi/tahliye (çıkarıldı), emekli aylıkları ve toplam zarar (belgede yok).
 Hesap: 3
