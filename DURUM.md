@@ -1,3 +1,4 @@
+- ONAY 171 görsel turu 2: TEK1 21:19 "Başla" (soru: "#171 için ikinci görsel turunu başlatayım mı?"); 21:20 "Başlamadan önce bana araştırmam için görsel prompt ver" → önce prompt (arastirma/171_gorsel_prompt.txt), tarama raporlar gelince. Hesap: 3
 - ONAY 171 ses/transkript: TEK1 21:16 mp3 gönderdi (18:50 mesajım: "Sesi alıp gönderdiğinde transkripti çıkarırım"). Ses değiştirilmedi: assets/ses/171_isguzar.mp3. Görsel araması için ayrı söz bekleniyor. Hesap: 3
 - #172 Seyit (16.12 20:07, Hesap 3): YT ve TT 20:00 yayınlandı; FB ve IG 20:18 kontrolünde yayınlandı (published). TikTok ana yorumu yazıldı (7719946156138070785); sabitlemeyi TEK1 yapar. Hesap: 3
 - ONAY 171 senaryo: TEK1 15:11 "Geç" (soru: "#171 Hilmi İşgüzar senaryosuna şimdi geçeyim mi?"; 15:10 seçim "#171 Hilmi İşgüzar"). kontrol.py arastirma 171: 0 hata. Hesap: 3
