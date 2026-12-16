@@ -60,6 +60,7 @@ Yeni kural gelince: ayrıntı dosyasına + bu karta (tek satır) + MESAJLAR.md "
 - Video onaylanınca tek seferde tam set; X yok. Sabit yorum TEK blok = kapanış sorusu (👇 olabilir), kaynak/link yok.
 - Zernio: (14.12 kuralı 15.12'de değişti, aşağıdaki ZERNIO 4 PLATFORM satırı geçerli)
 - ZERNIO 4 PLATFORM (15.12): YT, TT, IG, FB dördü Zernio ile planlanır; FB isAiGenerated=true + thumbnail; IG instagramThumbnail; IG'de AI etiketi açılmaz; ilk yorum (kapanış sorusu) YT, FB, IG'de firstComment (TEK1 22:23); TikTok'ta alan yok, yayından 7 dk sonra zamanlanmış görevle Zernio yorumu (TEK1 15.12 22:25).
+- ZERNIO PINTEREST (16.12): videolar Zernio'da planlanırken Pinterest'e de gider (hesap siradandegil, account 6b22df6a2c582ef677076dd5); pano 'Türk Tarihinden Bilinmeyenler' 278097414429697223. 'Printable Wall Art' ve 'Printable Planners' Gumroad içindir, video konmaz.
 - FB/IG açıklaması ≤355 BAYT, 355e yakın dolu yaz (TEK1 11.12 23:48), 5'er etiket; sabit yorum dışında emoji yok, · yok, link/"beğen/paylaş"/AI satırı yok; her platformda kendi kısa kaynak listesi + CC atfı.
 - YouTube başlığı "<merak cümlesi> #SıradanDeğil <N>", etiket ~450-490 karakter.
 - Facebook için en fazla 3 konu adı ayrı blokta (=== FB_KONU ===), FB listesinden birebir ad. FB Yıldız satırı yok.
