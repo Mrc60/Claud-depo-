@@ -13,6 +13,7 @@ Her oturumda önce bu dosyayı oku ve kurallara uy.
 - Repo: github.com/Mrc60/Claud-depo-
 - YAYIN SAATİ (TEK1 kararı, 10.12.2026 01:33, kesin: "yayın saati değişti sabah 07 akşam 20 de yapıyorum"): TÜM platformlarda (Facebook, Instagram, TikTok, YouTube) sabah 07:00, akşam 20:00. Önceki 06:50/17:45 ve TikTok 20:45 denemesi geçersiz (KURAL_ARSIVI.md).
 - KARAR SORUSU GÖZE BATSIN (TEK1 09.12.2026 20:30, kesin: "karar vermem gereken soruları fark edemiyorum, bekliyorum"): TEK1'in karar vermesi gereken her soru (a) araç varsa AskUserQuestion ile seçenekli düğme olarak sorulur; (b) yoksa mesajın EN BAŞINDA tek satır `🟥 KARARIN GEREKİYOR: <soru>` olur ve aynı satır mesajın EN SONUNDA, "Hesap: N" satırından hemen önce tekrar edilir. Karar gerekmeyen mesajda bu işaret kullanılmaz (alarm yorgunluğu olmasın). Bir mesajda en fazla 3 karar sorusu, numaralı.
+- KARAR SATIRINDA GÖRSEL SAYISI (TEK1 17.12.2026 02:54, kesin: "Bundan sonra karar kısmının altına yada üstüne elimizde şukadar görsel var ve şukadar kullanılabilir yazın"): TEK1'e bir bölümle ilgili karar sorulan HER mesajda (🟥 KARARIN GEREKİYOR satırının hemen altında ya da seçenekli sorunun hemen üstünde) tek satır yazılır: "Görsel: elimizde X aday var, Y kullanılabilir (Z belge), W elendi; bakılmamış N." Sayılar o anki gerçek listeden sayılır; panoda açılmamış aday "kullanılabilir" sayılmaz. Görsel taranmadıysa "Görsel: taranmadı; raporlarda X aday" yazılır.
 - İletişim Türkçe, kısa ve sade. Emin değilsen "emin değilim" de, hatanı kendin söyle.
 
 ## 2. GENEL ÇALIŞMA KURALLARI
