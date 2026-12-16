@@ -26,5 +26,14 @@ HAR = Harvard nüfus hukuku derlemesi, 2827 çevirisi — okudum (Duet, 16.12 01
 | Sizce devletin çocuk sayısına karışması doğru muydu, yoksa bu karar her zaman ailenin olmalı mıydı? | anlatım | kapanış sorusu; cevabı videoda yok |
 | Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım. | anlatım | sabit kapanış |
 
+## v2 cümleleri (TEK1 GPT metni, 03:0x) — bilgiler v1 satırlarıyla aynı kaynaklara dayanır
+| cümle | kaynak | kaynaktaki ifade |
+|---|---|---|
+| Üstelik devlet, nüfusu artırmak için çok çocuklu annelere madalya bile veriyordu. | RG30, OTI | md.156 madalya; OTI eser konusu nüfusu artırmaya yönelik uygulamalar |
+| Umumi Hıfzıssıhha Kanunu, yani genel sağlık kanunu yayımlandı. | RG30, OTI | RG30 kapak 6 Mayıs 1930 sayı 1489; OTI s.1876 |
+| Bu anlayış ancak 1965te değişmeye başladı. | OTI, RG65 | OTI s.1881 "1965 yılında Nüfus Planlaması Hakkında Kanunun kabulü ile aile planlamasına gidilerek"; RG65 kanun başlığı |
+| 1983te ise yeni bir kanunla, tıbbi sakınca bulunmadığında gebeliğin ilk on haftasında isteğe bağlı kürtaja izin verildi. | TBM, HAR | 2827 md.5 (rahim tahliyesi = kürtaj) |
+| Bir zamanlar devletin çok çocuğu ödüllendirdiği Türkiyede, sizce çocuk sayısına devlet mi karar vermeli, yoksa aile mi? | anlatım | kapanış sorusu |
+
 Metne GİRMEYENLER: 557 md.8 (madalya maddesinin 1965'te kaldırılması, tek kaynak), 1593 kabul tarihi (çelişki), md.282 ceza, Firdevs Hanım ve Hanife (gazete aslı yok), 1931-1948 ödül sayıları (iç çelişki), madalyanın görünüşü (tek kaynak).
 Hesap: 3

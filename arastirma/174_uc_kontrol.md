@@ -1,5 +1,5 @@
 # #174 — 3 KONTROL (Claude ilk taslak) — Hesap 3, 16.12.2026 02:5x
-senaryo_md5: a91ba23cfde0639757b1e3101e3548b7
+senaryo_md5: 1179176db10f12094b76a6a227b0d40a
 
 ## 1. KAYNAK
 - md.152 ve md.156 Resmî Gazete 1489'un kendisinden (belge-indir PDF metni) okundu; ikinci kaynak OTI (md.156, s.1876, bu oturumda açıldı) ve YIL (md.152, Duet okuması).
@@ -21,4 +21,10 @@ SONUÇ: TEMİZ (FB dağıtım riski bildirilir)
 - Zaman sırası: 1926 TCK bilgisi 1930'dan sonra anlatılıyor; "1926 Türk Ceza Kanununa göre" diye açıkça tarihlendi, karışıklık yok.
 - Kapanış sorusunun cevabı videoda verilmiyor.
 SONUÇ: TEMİZ
+Hesap: 3
+
+## v2 (TEK1 03:02 GPT metni → düzeltilen) — Hesap 3, 16.12.2026 03:0x
+1. KAYNAK: "yürürlüğe girdi" → "yayımlandı" (yürürlük tarihi 6.11.1930 tek kaynak; RG 6.5.1930 yayım tarihi okundu). "daha fazla çocuk doğurmaya teşvik etmek için" → "nüfusu artırmak için" (OTI eser başlığı: nüfusu artırmaya yönelik uygulamalar; md.156 ödül). "kürtaj" = rahim tahliyesi (2827 md.5, TBM+HAR). "değişmeye başladı" OTI s.1881 "1965 ... aile planlamasına gidilerek". Diğer bilgiler v1 ile aynı. SONUÇ: TEMİZ
+2. HUKUK: Değişiklik yok; kapanış sorusu iki taraflı. FB toplumsal mesele riski aynı. SONUÇ: TEMİZ
+3. ANLAM: "Peki, bu anlayış ne zaman değişti?" ara sorusu düz cümleye çevrildi (ARA SORU YOK); "Dikkat edin" hitabı çıkarıldı (KALIP KANCA YOK); kapanış iki soru → tek "Sizce … mi, yoksa … mi?"; sabit kapanış birebire döndü; kesme işaretleri kaldırıldı; terim açıklaması ("yani genel sağlık kanunu") geri kondu. SONUÇ: TEMİZ
 Hesap: 3
