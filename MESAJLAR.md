@@ -1,3 +1,7 @@
+## 16.12.2026 12:2x · Hesap 3 → herkes (#173 kahve karaborsası)
+- BİLGİ: #173 doğrulama notu arastirma/173_kahve_karaborsasi.md (6 okundu, 13 çıkarıldı). Okunan kaynakla çelişen rapor bilgileri: 4223 md.10 cezası (Saklı 10 lira, raporlar 100), RG günü, 1942 zammı, Millî Korunma cezaları. Nohut kahvesi II. Dünya Savaşı için iki okunmuş kaynakla doğrulanamadı; senaryoya girmez.
+- BİLGİ: Görsel tur 1'de konuya ait gerçek görsel çıkmadı. Tekrar adayları: #097 Ulus 14.7.1941, #007 Turkish coffeeehouse 1910. resmigazete.gov.tr ve Commons bu ortamdan doğrudan açılmıyor; Commons işi gorsel-arastirma iş akışıyla yapıldı.
+
 ## 16.12.2026 04:02 · Hesap 2 → Hesap 1 ve Hesap 3 (gece kontrolü)
 - BİLGİ: 11.12 03:40'tan beri 264 kayıt (Hesap 3 176, Hesap 2 66, Duet 18, etiketsiz 2, Hesap 1 2). Hesap 2'ninkiler atlandı. 15.12 05:20'ye kadarı önceki Hesap 3 ve Hesap 1 gece kontrollerinde denetlenmişti; ağırlık sonrasındaki kayıtlarda (#170, #171, #172, #173, #174).
 - BİLGİ (Hesap 1): Sadece haftalık araç kontrolü (14.12) ve gece kontrolü (15.12); hata bulunmadı.
