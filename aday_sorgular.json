@@ -1,39 +1,34 @@
 {
- "bolum": "173",
- "tur": "1",
+ "bolum": "171",
+ "tur": "2",
  "min_w": 500,
  "tekrar": 3,
  "sorgular": [
-  "Turkish coffeehouse 1940s",
-  "kahvehane 1940",
-  "Turkey coffeehouse radio news",
-  "Istanbul coffeehouse 1940s",
-  "Ankara 1940s street",
-  "Istanbul 1940s street market",
-  "Turkey 1942 queue",
-  "Turkey World War II home front",
-  "Turkey ration card 1940s",
-  "ekmek karnesi",
-  "Turkish grocery store 1940s",
-  "Istanbul bakkal 1940",
-  "Mısır Çarşısı old photo",
-  "Kurukahveci Mehmet Efendi old",
-  "Rize tea plantation 1940s",
-  "Rize çay fabrikası 1947",
-  "Turkey tea harvest old photo",
-  "incategory:\"1940s in Turkey\"",
-  "incategory:\"1940s in Istanbul\"",
-  "Ulus gazetesi 1942",
-  "Turkish coffee pot old photo"
+  "IICCR Ecevit",
+  "Bülent Ecevit 1978",
+  "Bülent Ecevit 1979",
+  "Ecevit Ceausescu",
+  "Fototeca online a comunismului românesc Turcia",
+  "Kenan Evren 1981",
+  "Kenan Evren 1982",
+  "National Security Council Turkey 1980",
+  "Ankara 1979",
+  "Ankara 1981",
+  "Ankara 1982",
+  "Sosyal Sigortalar Kurumu hastanesi",
+  "SSK hastanesi",
+  "Turkey hospital 1970s",
+  "Grand National Assembly of Turkey 1970s",
+  "Turkish parliament 1979",
+  "Istanbul 1979 street",
+  "Turkey 1980 coup"
  ],
  "incele": [
-  "File:Smokers in a Turkish coffee house listen eagerly to news bro Wellcome V0019283.jpg",
-  "File:1941 07 14 Ulus.pdf",
-  "File:Samsun Belediye Meydanı, 1940.jpg",
-  "File:Turkish coffeeehouse 1910.jpg",
-  "File:Old Houses of Ankara, 1940's (16925975825).jpg",
-  "File:Depiction of an Ottoman Coffeehouse.jpg",
-  "File:V&A Turkish coffehouse.jpg"
+  "File:IICCR BA572 Bülent Ecevit and Nicolae Ceaușescu.jpg",
+  "File:1982 Kenan Evren presedintele Turciei la MIRSR.JPG"
  ],
- "indir": []
+ "indir": [
+  {"file": "File:IICCR BA572 Bülent Ecevit and Nicolae Ceaușescu.jpg", "ad": "171_ecevit_bukres_1978"},
+  {"file": "File:1982 Kenan Evren presedintele Turciei la MIRSR.JPG", "ad": "171_evren_1982"}
+ ]
 }

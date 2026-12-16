@@ -1,0 +1,43 @@
+Genspark Görsel Araştırma Raporu — Model: OpenAI GPT
+
+Hilmi İşgüzar’ın kimliği doğrulanmış siyah-beyaz portresi TBMM Albümü’nde bulundu; ancak ticari kullanım izni doğrulanamadığı için kullanım listesine alınmadı. Shorts için iki malzeme doğrulandı: 1978’den bir Bülent Ecevit fotoğrafı ve İşgüzar’ın 1982 tarihli Yüce Divan kararının resmî metni. Fotoğraf İşgüzar’ı, kabineyi veya duruşmayı göstermiyor.
+
+1. Kullanım için doğrulanan fotoğraf ve belge
+
+| No | Görselde ne var | Tarih | Renk | Lisans | Kaynak | Bağlantı | Not |
+|---|---|---|---|---|---|---|---|
+| 1 | Başbakan Bülent Ecevit ve ABD Başkanı Jimmy Carter, Beyaz Saray’da | 31 Mayıs 1978 — dönemle uyumlu | Renkli | PD-USGov — Commons dosya sayfasında ABD federal hükûmeti eseri, ABD’de kamu malı | Wikimedia Commons; ABD Ankara Büyükelçiliği kaydı, Jimmy Carter Başkanlık Kütüphanesi’ni kaynak gösteriyor | Commons dosya sayfası | Okudum: Dosya sayfasını ve lisansını yeniden kontrol ettim; fotoğrafın kendisini de açtım. Fotoğrafçı dosyada yalnızca “US Photographer” olarak belirtilmiş; adı doğrulanamadı. Okudum: Büyükelçilik kaydı. Arşiv kredisi aktarım: Büyükelçilik üzerinden; Commons’ın gösterdiği eski Dışişleri galerisi açılmadı. Kabine fotoğrafı değildir; İşgüzar kadrajda yoktur. |
+| 2 | Hilmi İşgüzar davasının daktilo edilmiş Yüce Divan kararı: ilk sayfada karar tarihi ve numarası, hüküm bölümünde İşgüzar’ın adı ve cezalar | 13 Nisan 1982 — dönemle uyumlu | Siyah-beyaz tarama | Resmî yargı kararı metni: FSEK m. 31 uyarınca serbest kullanım; CC lisansı değil | Anayasa Mahkemesi, Yüce Divan, E.1981/1, K.1982/2 | İlk sayfa · Hüküm: basılı s. 376–377 | Okudum: Resmî taramanın ilk sayfasını ve hüküm bölümünü; PDF’yi yeniden açıp aynı dosya olduğunu kontrol ettim. Fotoğrafçı: uygulanmaz. Kullanım dayanağı karar metni içindir; FSEK m. 31 — UYAP. |
+
+2. Bulunan ancak kullanım listesinden çıkarılanlar
+
+Aşağıdaki bağlantılar araştırma ve doğrulama içindir; Shorts’ta kullanılabilecek lisanslı görseller olarak listelenmemiştir.
+
+| No | Görselde ne var | Tarih | Renk | Lisans | Kaynak | Bağlantı | Not |
+|---|---|---|---|---|---|---|---|
+| 3 | Hilmi İşgüzar’ın portresi, Sinop milletvekili kaydının yanında | Tarih belirsiz. Kayıt 1977–1980 yasama dönemi altında; bu, çekim tarihi değil | Siyah-beyaz portre; albüm sayfası renkli | Kamu malı veya uygun CC lisansı doğrulanamadı | TBMM Albümü, Cilt 2, basılı s. 1078; PDF s. 560 | Albümdeki portre sayfası | Okudum: Sayfayı görüntüledim; portrenin yanında Hilmi İşgüzar adı yazıyor. Fotoğrafçı belirtilmemiş. Albüm künyesini ve Açık Erişim kaydını kontrol ettim; portreye özgü ticari kullanım izni doğrulanmadı. |
+| 4 | Bülent Ecevit’in Romanya ziyaretinden kırpılmış portre | 13 Kasım 1978 — dönemle uyumlu | Doğrulanamadı | FOCR: Atıfla ticari kullanıma izin veren özel koşul; dosyada kamu malı veya istenen CC lisansı yok | Romanya Komünizmi Çevrimiçi Fotoğraf Koleksiyonu, BA572, 342/1978 | Commons dosya sayfası | Okudum: Commons açıklaması ve izin metni. Fotoğrafçı belirtilmemiş. Arşiv numarası aktarım: Commons üzerinden. İzin türü kullanıcının belirlediği listenin dışında. |
+| 5 | Kenan Evren’in Romanya’da MIRSR’de çekilmiş fotoğrafı | 1982 — yıl uyumlu; gün ve ay belirsiz | Doğrulanamadı | Commons’ta PD-RO-photo etiketi ve müzenin atıflı kullanım koşulu var | Romanya Ulusal Tarih Müzesi, Communism in Romania | Commons dosya sayfası | Okudum: Commons açıklaması ve hak bilgisi. Fotoğrafçı bilinmiyor; müze bilgisi aktarım: Commons üzerinden. Özgün arşiv kaydı açılmadı. Fotoğraf 12 Eylül darbesini veya MGK toplantısını göstermediği için kullanım listesine alınmadı. |
+| 6 | Milliyet: İşgüzar’ın istifasına ilişkin haber | 8 Haziran 1979 — dönemle uyumlu | Tarama rengi doğrulanamadı | Uygun lisans doğrulanamadı | Milliyet, s. 1; Gaste Arşivi | 8 Haziran 1979, s. 1 | Okudum: Arşiv sayfasının künyesi ve özeti. Haber içeriği aktarım: Gaste Arşivi özeti üzerinden. Özgün sayfa taramasını okuyamadım; birebir başlık, devam sayfası ve fotoğrafçı doğrulanamadı. |
+| 7 | Milliyet: Yüce Divan’ın verdiği hapis cezasına ilişkin haber | 14 Nisan 1982 — dönemle uyumlu | Tarama rengi doğrulanamadı | Uygun lisans doğrulanamadı | Milliyet, s. 1; Gaste Arşivi | 14 Nisan 1982, s. 1 | Okudum: Arşiv sayfasının künyesi ve özeti. Haber içeriği aktarım: Gaste Arşivi özeti üzerinden. İstenen başlık özette yer alıyor; özgün taramadan birebir alıntı olarak doğrulanamadı. Fotoğrafçı ve devam sayfası doğrulanamadı. |
+| 8 | Cumhuriyet: İşgüzar’ın istifası ve gensoru haberi | 8 Haziran 1979 — dönemle uyumlu | Renkli önizleme | Uygun lisans doğrulanamadı | Cumhuriyet e-gazete arşivi, s. 1 | Sayı kaydı · Ön sayfa görseli | Okudum: Arşiv kaydı ve ön sayfa önizlemesi. Başlık: “Hilmi İşgüzar istifa etti gensoru önergesi düştü”. Tam metin ve fotoğrafçı kredileri açık önizlemeden doğrulanamadı. |
+| 9 | Cumhuriyet: Yüce Divan’ın kararına ilişkin ön sayfa haberi | Arşiv kaydı: 14 Nisan 1982 — dönemle uyumlu | Renkli önizleme; sayfadaki fotoğraflar siyah-beyaz | Uygun lisans doğrulanamadı | Cumhuriyet e-gazete arşivi, s. 1 | Sayı kaydı · Ön sayfa görseli | Okudum: Arşiv kaydı ve önizlemedeki “İşgüzar: 9 yıl 8 ay” başlığı. Önizlemenin küçük tarih satırını bağımsız olarak okuyamadım. Fotoğrafçı kredileri okunamadı; sayfadaki kişileri İşgüzar olarak etiketlemedim. |
+
+3. Video metni için birincil kaynak kontrolü
+
+- Bakanlık ve istifa: Hilmi İşgüzar, Sinop milletvekili ve 42. Hükûmetin Sosyal Güvenlik Bakanıydı. Bakanlık dönemi 5 Ocak 1978–7 Haziran 1979. Okudum: TBMM Albümü, s. 1078 ve Türk Parlamento Tarihi, s. 2123–2124. İstifanın kabul yazısı 7 Haziran 1979 tarihli; 15 Haziran 1979’da yayımlandı. Okudum: Resmî Gazete, sayı 16667, s. 1.
+- Gensoru: 11/54 sayılı önerge, SSK fonlarının özel bankalara yatırılması ve arsa alımlarındaki yolsuzluk iddialarıyla ilgiliydi. Görüşmenin 7 Haziran 1979’da yapılması kararlaştırılmıştı. Okudum: Millet Meclisi tutanağı, 6 Haziran 1979, s. 594.
+- Yüce Divan’a sevk: MGK, 2 Şubat 1981’de, 37. birleşiminde 8 sayılı kararla İşgüzar’ı Yüce Divan’a sevk etti. Karar 5 Şubat 1981’de yayımlandı. Okudum: MGK tutanağı ve Resmî Gazete, sayı 17242, s. 4.
+- Mahkûmiyet: Karar tarihi 13 Nisan 1982. En doğru anlatım: “Rüşvet almaktan 5 yıl ağır hapis, görevi kötüye kullanmaktan toplam 4 yıl 8 ay hapis cezası aldı.” Toplam 9 yıl 8 ay; tamamını “ağır hapis” diye söylememek gerekir. TBMM’nin Türk Parlamento Tarihi biyografisindeki sonuç tarihi ve “ağır hapis” ifadesi, mahkemenin kendi kararıyla uyuşmuyor. Okudum; esas aldım: AYM, kararın ilk sayfası ve hüküm, basılı s. 376–377.
+
+4. Bulunamadı / doğrulanamadı
+
+Bulunamadı: Ticari kullanıma uygun lisansla İşgüzar’ın bakanlık, yemin, Meclis veya duruşma fotoğrafı; İşgüzar davasının duruşma salonu veya sanık fotoğrafı; 42. Hükûmetin toplu kabine fotoğrafı; 1970’ler Millet Meclisi Genel Kurulu fotoğrafı; istenen SSK hastane, inşaat, kuyruk veya sigortalı işçi fotoğrafı; 12 Eylül 1980 darbesinin veya 1980–1981 MGK toplantısının olay fotoğrafı. Anayasa Mahkemesi’nin tarihçesinden Selanik Caddesi’ndeki binanın 1962–1989 arasında kullanıldığını doğruladım; o binanın uygun lisanslı dönem fotoğrafını bulamadım. Okudum: AYM hizmet binaları tarihçesi.
+
+Arşiv taramasının sınırı: Europeana’da adla arama sonucunu açtım; eşleşme çıkmadı. Nationaal Archief/Anefo, Bundesarchiv, Library of Congress ve Internet Archive katalog veya arama arayüzlerini açtım; bu taramada ilgili bir fotoğrafın dosya kaydına ulaşmadım. BYEGM/DGPI ve Sinop yerel arşivlerinde doğrudan açıp okuyabildiğim eşleşen bir fotoğraf kaydı bulunamadı. Bu sonuç, söz konusu arşivlerde hiç fotoğraf olmadığı anlamına gelmez.
+
+Kontrol özeti
+
+Bulunan ve kullanıma alınan: 2 — 1 fotoğraf, 1 resmî karar metni. Kullanım listesinden çıkarılan: 7 — 1 TBMM portre kaydı, 2 dönem fotoğrafı, 4 gazete sayfası kaydı. Hilmi İşgüzar olarak sunulan portrelerde kimliği doğrulanamayan: 0 — bulunan tek portre kaydında isim açıkça yazıyor; eksik olan ticari kullanım izni. NC, ND, SALT, blog veya forum kaynaklı hiçbir görsel kullanım listesine alınmadı.
+
+Genspark Görsel Araştırma Raporu — Model: OpenAI GPT
