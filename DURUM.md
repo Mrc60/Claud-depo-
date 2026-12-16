@@ -984,3 +984,4 @@ ONAY 171 görsel tarama: TEK1 23:40 "Taramayı başlat" Hesap: 3
 - ONAY 174 senaryo + tekrar adayları + sahne ~8 sn: TEK1 02:47 "8 sn olsun onaylıyorum" (soru: "#174 senaryosuna geçeyim mi? 5 tekrar adayını da kullanayım mı?"; sahneler ~8 sn). Ses yok. Hesap: 3
 - 174 SENARYO VERİLDİ (Hesap 3, 16.12 02:5x): arastirma/174_senaryo.txt (175 kelime, ~103 sn), kaynak tablosu, 3 kontrol; TESLİM-174-OK-5ce458. TEK1 onayı bekleniyor; ses yok. Hesap: 3
 - 174 senaryo v2 (Hesap 3, 16.12 03:0x): TEK1 03:02 GPT metni düzeltildi (kesme, ara soru, hitap, iki soru → tek, sabit kapanış, "yürürlüğe girdi" → "yayımlandı"); TESLİM-174-OK-c24119, 201 kelime ~118 sn. TEK1 onayı bekleniyor; ses yok. Hesap: 3
+- ONAY 174 ses hız: TEK1 03:11 "Sana sesi vereceğim ... konuşma hızını yüzde 2 hızlandır" (sadece %2 hız, atempo 1.02; başka işlem yok; ses gelince transkript + video hazırlığı). Hesap: 3
