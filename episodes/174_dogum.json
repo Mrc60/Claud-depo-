@@ -2,7 +2,7 @@
  "series": "Sıradan Değil",
  "voice": "ana",
  "takip_cagrisi": false,
- "surum": 1,
+ "surum": 2,
  "episode": 174,
  "slug": "dogum",
  "title": "Doğum kontrolüne yasak, çok çocuğa madalya",
@@ -58,12 +58,12 @@
    [
     [
      33.34,
-     37.98
+     39.1
     ]
    ],
    [
     [
-     37.98,
+     39.1,
      46.7
     ]
    ],
@@ -82,12 +82,12 @@
    [
     [
      57.56,
-     62.48
+     63.32
     ]
    ],
    [
     [
-     62.48,
+     63.32,
      70.88
     ]
    ],
@@ -106,12 +106,12 @@
    [
     [
      83.22,
-     89.72
+     90.98
     ]
    ],
    [
     [
-     89.72,
+     90.98,
      98.52
     ]
    ],
@@ -360,8 +360,8 @@
    }
   },
   {
-   "say": "6 veya daha fazla çocuğu bulunan kadınlara para ödülü verilecekti.",
-   "caption": "6 veya daha fazla çocuğu bulunan kadınlara para ödülü verilecekti.",
+   "say": "6 veya daha fazla çocuğu bulunan kadınlara para ödülü verilecekti. İsteyen kadınlar",
+   "caption": "6 veya daha fazla çocuğu bulunan kadınlara para ödülü verilecekti. İsteyen kadınlar",
    "key": [],
    "scene": "photo",
    "gorunen": "Anne, baba ve çocuklar",
@@ -375,6 +375,11 @@
      "start": 35.3,
      "end": 37.98,
      "n": 5
+    },
+    {
+     "start": 37.98,
+     "end": 39.1,
+     "n": 2
     }
    ],
    "image": {
@@ -396,31 +401,26 @@
    }
   },
   {
-   "say": "İsteyen kadınlar para yerine madalya alabilecekti. Önemli olan 6 kez doğum yapmak değil, 6 çocuğun hayatta olmasıydı.",
-   "caption": "İsteyen kadınlar para yerine madalya alabilecekti. Önemli olan 6 kez doğum yapmak değil, 6 çocuğun hayatta olmasıydı.",
+   "say": "para yerine madalya alabilecekti. Önemli olan 6 kez doğum yapmak değil, 6 çocuğun hayatta olmasıydı.",
+   "caption": "para yerine madalya alabilecekti. Önemli olan 6 kez doğum yapmak değil, 6 çocuğun hayatta olmasıydı.",
    "key": [],
    "scene": "photo",
    "gorunen": "Resmî Gazete madalya maddesi",
    "bolumler": [
     {
-     "start": 37.98,
-     "end": 40.28,
+     "start": 39.1,
+     "end": 41.96,
      "n": 5
     },
     {
-     "start": 40.28,
-     "end": 42.96,
+     "start": 41.96,
+     "end": 43.62,
      "n": 5
     },
     {
-     "start": 42.96,
-     "end": 45.14,
-     "n": 5
-    },
-    {
-     "start": 45.14,
+     "start": 43.62,
      "end": 46.7,
-     "n": 2
+     "n": 5
     }
    ],
    "image": {
@@ -528,8 +528,8 @@
    }
   },
   {
-   "say": "kalıyordu. Bu anlayış ancak 1965te değişmeye başladı.",
-   "caption": "kalıyordu. Bu anlayış ancak 1965'te değişmeye başladı.",
+   "say": "kalıyordu. Bu anlayış ancak 1965te değişmeye başladı. O yıl çıkarılan",
+   "caption": "kalıyordu. Bu anlayış ancak 1965'te değişmeye başladı. O yıl çıkarılan",
    "key": [],
    "scene": "photo",
    "gorunen": "Ankara'da Sağlık Bakanlığı binası",
@@ -541,8 +541,8 @@
     },
     {
      "start": 61.08,
-     "end": 62.48,
-     "n": 2
+     "end": 63.32,
+     "n": 5
     }
    ],
    "image": {
@@ -564,31 +564,26 @@
    }
   },
   {
-   "say": "O yıl çıkarılan Nüfus Planlaması Kanunuyla ailelerin istedikleri sayıda ve istedikleri zamanda çocuk sahibi olması amaçlandı.",
-   "caption": "O yıl çıkarılan Nüfus Planlaması Kanunu'yla ailelerin istedikleri sayıda ve istedikleri zamanda çocuk sahibi olması amaçlandı.",
+   "say": "Nüfus Planlaması Kanunuyla ailelerin istedikleri sayıda ve istedikleri zamanda çocuk sahibi olması amaçlandı.",
+   "caption": "Nüfus Planlaması Kanunu'yla ailelerin istedikleri sayıda ve istedikleri zamanda çocuk sahibi olması amaçlandı.",
    "key": [],
    "scene": "photo",
    "gorunen": "Beyaz önlüklü doktorlar",
    "bolumler": [
     {
-     "start": 62.48,
-     "end": 64.3,
+     "start": 63.32,
+     "end": 66.76,
      "n": 5
     },
     {
-     "start": 64.3,
-     "end": 67.6,
+     "start": 66.76,
+     "end": 68.98,
      "n": 5
     },
     {
-     "start": 67.6,
-     "end": 69.72,
-     "n": 5
-    },
-    {
-     "start": 69.72,
+     "start": 68.98,
      "end": 70.88,
-     "n": 1
+     "n": 3
     }
    ],
    "image": {
@@ -692,8 +687,8 @@
    }
   },
   {
-   "say": "isteğe bağlı kürtaja izin verildi. Ancak evli kadınlar için eşin rızası da şart koşuldu.",
-   "caption": "isteğe bağlı kürtaja izin verildi. Ancak evli kadınlar için eşin rızası da şart koşuldu.",
+   "say": "isteğe bağlı kürtaja izin verildi. Ancak evli kadınlar için eşin rızası da şart koşuldu. Bir zamanlar devletin",
+   "caption": "isteğe bağlı kürtaja izin verildi. Ancak evli kadınlar için eşin rızası da şart koşuldu. Bir zamanlar devletin",
    "key": [],
    "scene": "photo",
    "gorunen": "Köy evleri önünde kadın",
@@ -710,8 +705,13 @@
     },
     {
      "start": 87.78,
-     "end": 89.72,
-     "n": 4
+     "end": 89.86,
+     "n": 5
+    },
+    {
+     "start": 89.86,
+     "end": 90.98,
+     "n": 2
     }
    ],
    "image": {
@@ -733,31 +733,26 @@
    }
   },
   {
-   "say": "Bir zamanlar devletin çok çocuğu ödüllendirdiği Türkiyede sizce çocuk sayısına devlet mi karar vermeli yoksa aile mi?",
-   "caption": "Bir zamanlar devletin çok çocuğu ödüllendirdiği Türkiye'de sizce çocuk sayısına devlet mi karar vermeli yoksa aile mi?",
+   "say": "çok çocuğu ödüllendirdiği Türkiyede sizce çocuk sayısına devlet mi karar vermeli yoksa aile mi?",
+   "caption": "çok çocuğu ödüllendirdiği Türkiye'de sizce çocuk sayısına devlet mi karar vermeli yoksa aile mi?",
    "key": [],
    "scene": "photo",
    "gorunen": "Anneler ve bebekler",
    "bolumler": [
     {
-     "start": 89.72,
-     "end": 91.6,
+     "start": 90.98,
+     "end": 94.08,
      "n": 5
     },
     {
-     "start": 91.6,
-     "end": 94.94,
+     "start": 94.08,
+     "end": 95.88,
      "n": 5
     },
     {
-     "start": 94.94,
-     "end": 97.14,
-     "n": 5
-    },
-    {
-     "start": 97.14,
+     "start": 95.88,
      "end": 98.52,
-     "n": 2
+     "n": 4
     }
    ],
    "image": {
