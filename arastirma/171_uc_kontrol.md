@@ -1,5 +1,5 @@
 # #171 — 3 KONTROL (Claude ilk taslak) — Hesap 3, 16.12.2026 15:2x
-senaryo_md5: 7665a023f7ebe7fcaf82240346d404e1
+senaryo_md5: 1f08013f0a2f40c384de8f6e93f99a80
 
 ## 1. KAYNAK
 - MM101 (tutanak) ve RG (MGK kararı) belgeler dalından bu oturumda yeniden açıldı; istifa tezkeresi, "mahal kalmamıştır", önergelerin işlemden kaldırılması, gensoru iddiasının metni ve MGK 2 Şubat 1981 kararı birebir karşılaştırıldı.
@@ -39,4 +39,17 @@ SONUÇ: TEMİZ
 ### 3. ANLAM
 - Seslendirme: kesme işaretleri kaldırıldı (1979da, SSKnın, 12 Eylülden, İşgüzarı, 1982de, 2019da). Kapanış sorusundan sonra [short pause] eklendi. Sabit kapanış birebir geri kondu ("Yorumlarınızı bekliyorum..." yerine). Yüce Divan terimi cümle içinde açıklandı.
 - Kapanış sorusunun cevabı videoda verilmiyor (v2'deki "kurtuldu" yargısı çıkınca).
+SONUÇ: TEMİZ
+
+## v3 (TEK1 ikinci kısaltma, 16.12 18:45) — 3 KONTROL yeniden
+### 1. KAYNAK
+- Yeni bilgi yok. "istifası Meclise bildirildi" = MM101 Başbakanlık tezkeresi okundu; "Gensoru görüşülmedi, önergeler işlemden kaldırıldı" MM101 + MIL79. "rüşvet aldığına hükmedildi" MIL82 + CUM. "Dokuz yıl sekiz ay hapis" CUM + MIL82.
+- "hesaplaşma yeniden başladı": anlatım (MGK sevki RG + AYM).
+SONUÇ: TEMİZ
+### 2. HUKUK
+- "Mecliste hesap vermedi": olgu (gensoru görüşülmedi, MM101); yargı değil, bıraktım. v2'deki "kurtuldu" yargısı yok.
+- Suç cümlesi mahkeme hükmüne bağlı ("hükmedildi"); gensoru "İddialara göre".
+SONUÇ: TEMİZ
+### 3. ANLAM
+- Kesme işaretleri kaldırıldı; Yüce Divan terimi cümle içinde açıklandı; kapanış sorusundan sonra [short pause]; sabit kapanış TEK1 18:4x kararıyla ("Sabit kapanış kalsın") birebir.
 SONUÇ: TEMİZ

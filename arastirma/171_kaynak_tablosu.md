@@ -41,5 +41,12 @@ DHA = Demirören Haber Ajansı defin haberi — ben okudum (15.12)
 | Cezası: Toplam dokuz yıl sekiz ay hapis, ağır para cezası ve ömür boyu memuriyetten men. | CUM, MIL82 | 5 yıl ağır hapis + 4 yıl 8 ay hapis; "9 yıl 8 aya mahkum oldu"; memuriyetten temelli yoksunluk |
 | Hilmi İşgüzar, 2019da 90 yaşında hayatını kaybetti. | DHA, TBMM | 1929 doğumlu, 2019 vefat |
 
+## v3 cümleleri (TEK1 18:45)
+| cümle | kaynak | kaynaktaki ifade |
+|---|---|---|
+| 7 Haziran 1979da, görüşmenin yapılacağı gün istifası Meclise bildirildi. Gensoru görüşülmedi ve önergeler işlemden kaldırıldı. | MM101, MIL79 | Başbakanlık tezkeresi okutuldu; "mahal kalmamıştır ... işlemden kaldırılacaktır" |
+| 13 Nisan 1982de mahkeme kararını açıkladı. SSKnın sağlık tesisi inşaatlarında müteahhitten rüşvet aldığına hükmedildi. | AYM, MIL82, CUM | karar günü 13.4.1982; mahkûmiyet |
+| Ceza: Dokuz yıl sekiz ay hapis, ağır para cezası ve ömür boyu memuriyetten men. | CUM, MIL82 | 5 yıl ağır + 4 yıl 8 ay hapis; memuriyetten temelli yoksunluk |
+
 Metne GİRMEYENLER: oğlu (OCR bozuk), daireye el konulması (tek kaynak), beraat ettiği suçlamalar (tek), 54 sanık (süre için çıkarıldı; iki kaynaklı), Bağ-Kur bağlılığı (tek kaynak), gensoruyu verenler (MM101 tek: Turhan Feyzioğlu ve 14 arkadaşı), soruşturma hazırlık komisyonu (MM101 tek), suç suç ceza dağılımı (okunmadı), Burdur cezaevi/tahliye (çıkarıldı), emekli aylıkları ve toplam zarar (belgede yok).
 Hesap: 3
