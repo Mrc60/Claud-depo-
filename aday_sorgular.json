@@ -1,18 +1,65 @@
 {
- "bolum": "171",
- "tur": "2c",
+ "bolum": "175",
+ "tur": "1",
  "min_w": 500,
  "tekrar": 3,
- "sorgular": [],
+ "sorgular": [
+  "karma sınıf 1930 okul",
+  "ilkokul öğrencileri 1930 Türkiye",
+  "Darülfünun kız öğrenciler",
+  "İnas Darülfünunu",
+  "kız lisesi 1930 Türkiye",
+  "Mustafa Necati",
+  "Esat Sagay",
+  "ortaokul öğrencileri 1930 Türkiye",
+  "Turkish school children 1930s",
+  "Turkish schoolgirls 1920s",
+  "Ankara school 1930s students",
+  "Istanbul University 1920s students",
+  "Kız muallim mektebi",
+  "Cumhuriyet 1931",
+  "Yeni Gün 1931 okul",
+  "İsmet Paşa Kız Enstitüsü",
+  "Turkish classroom 1930s",
+  "coeducation Turkey 1930"
+ ],
  "incele": [],
  "indir": [
   {
-   "file": "File:1982 Kenan Evren presedintele Turciei la MIRSR.JPG",
-   "ad": "171_evren_1982.jpg"
+   "file": "File:1931 03 24 Yeni Gun Bakirkoy Birinci Ilkokul Besinci Sinif.jpg",
+   "ad": "175_bakirkoy_1931.jpg"
   },
   {
-   "file": "File:Zeyrek Sosyal Sigortalar Kurumu Kompleksi.jpg",
-   "ad": "171_ssk_zeyrek_gunumuz.jpg"
+   "file": "File:Mustafa Nejati Bey.jpg",
+   "ad": "175_mustafa_necati.jpg"
+  },
+  {
+   "file": "File:1923 12 22 Resimli Gazete Vasif Bey.jpg",
+   "ad": "175_vasif_bey.jpg"
+  },
+  {
+   "file": "File:1933 03 12 Cumhuriyet Sukufe Nihal.jpg",
+   "ad": "175_sukufe_nihal.jpg"
+  },
+  {
+   "file": "File:1327 08 25 Serveti Funun Kandilli Inas Sultanisi.jpg",
+   "ad": "175_kandilli_inas.jpg"
+  },
+  {
+   "file": "File:Denizli Lisesi 1932.jpg",
+   "ad": "175_denizli_lisesi.jpg"
+  },
+  {
+   "file": "File:1933 01 20 Cumhuriyet Erenkoy Kiz Lisesi.jpg",
+   "ad": "175_erenkoy_kiz.jpg"
+  },
+  {
+   "file": "File:Turkish girls of the Constantinople Woman's College (1918) 02.png",
+   "ad": "175_womans_college_1918.jpg"
+  },
+  {
+   "file": "File:Atatürk Boulevard, Faculty of Language, History and Geography, İsmet Pasha Girls' Institute, 1940s (16852461225).jpg",
+   "ad": "175_ismetpasa_enstitu.jpg"
   }
  ]
 }
