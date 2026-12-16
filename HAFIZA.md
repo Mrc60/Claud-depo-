@@ -235,3 +235,4 @@
 - [16.12.2026 01:41 TEK1, kesin] Video teslimi link değil, sohbette izlenebilir dosya (SendUserFile). Hesap: 3
 
 - [16.12.2026 Hesap 3 hata dersi] Görsel adayını 'kullanılabilir' diye sunmadan önce kontrol.py gorsel + Commons adı grep (Mübadil Gencer #045/#152 tekrarıydı). Hesap: 3
+- BELGE ORANINI ÖNCEDEN SÖYLE + SONUÇ GÖRMEDEN "ÇIKTI" DEME (#171, 16.12.2026 23:2x, Hesap 3; TEK1: "Bu videoda hep belge var"): "Belge sayısını artır" seçeneğini sorarken videonun 15 sahnesinin 9'unun belge olacağını yazmadım; ayrıca görsel taramasında arama adlarına bakıp "1979 ve 1982 Ankara fotoğrafları çıktı" dedim, sonuçlar harita ve ilgisiz dosyalardı. Sebep: seçeneğin sonucunu sayıyla göstermedim; listeyi açmadan özetledim. Önlem: belge sahnesi videonun yarısını geçecekse üretimden önce "X/Y sahne belge" diye sayıyla sorulur; bir taramanın sonucu ancak liste/pano açılıp bakıldıktan sonra söylenir. Hesap: 3

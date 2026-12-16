@@ -1,3 +1,4 @@
+- ONAY 171 video v2: TEK1 23:19 "Bu videoda hep belge var" → 23:34 "Depodakilerden de kullanabilirsin" (günümüz TBMM görselleri #150). Belge sahnesi 9 → 6; tutanak 4 → 1. Hesap: 3
 - #171 İşgüzar video r269 TESLİM-171-OK-dd94c1, TEK1e dosya olarak gönderildi (16.12 23:2x). Bekleyen: TEK1 izleyip onaylarsa set + kapak. Hesap: 3
 - ONAY 171 video: TEK1 22:5x "Üret" (seçenekli soru "Videoyu ürettireyim mi?"); RG 1980 "Kullan", Evren "Olduğu gibi kullan". AYM ekran görüntüleri TEK1 22:43 "işine yarayan kullan": kapak, s.376, s.377 (hüküm: rüşvet almaktan 5 yıl ağır hapis; içtima 5 yıl ağır + 4 yıl 8 ay hapis, 5.251.600 TL ağır para, temelli memuriyetten yoksunluk; senaryo ile uyumlu). Hesap: 3
 - 171: TEK1 22:31 "Renkli kalsın" → SSK Zeyrek günümüz renkli (image.onay.renkli, altyazıda "(günümüz)"). Hesap: 3

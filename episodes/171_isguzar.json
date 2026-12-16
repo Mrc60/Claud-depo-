@@ -2,7 +2,7 @@
  "series": "Sıradan Değil",
  "voice": "ana",
  "takip_cagrisi": false,
- "surum": 1,
+ "surum": 2,
  "episode": 171,
  "slug": "isguzar",
  "title": "Gensoru günü istifa eden bakan: Hilmi İşgüzar",
@@ -146,8 +146,8 @@
     ],
     "yaklas": {
      "hedef": [
-      0.5,
-      0.7
+      0.75,
+      0.69
      ],
      "son": 0.45
     }
@@ -158,7 +158,7 @@
    "caption": "hesap vermedi. Ama hikâyesi burada bitmedi. Adı Hilmi İşgüzar.",
    "key": [],
    "scene": "photo",
-   "gorunen": "Resmî Gazete: MGK kararı, Yüce Divan'a sevk",
+   "gorunen": "TBMM binası (günümüz)",
    "bolumler": [
     {
      "start": 4.88,
@@ -172,24 +172,21 @@
     }
    ],
    "image": {
-    "local": "assets/belgeler/171_rg_19810205_mgk.jpg",
+    "local": "assets/belgeler/150_tbmm_bina.jpg",
     "fit": "doldur",
-    "hiz": 0.5,
-    "baslik": "Resmî Gazete, 5 Şubat 1981, sayı 17242: Millî Güvenlik Konseyi Kararı No 8 · resmî belge",
-    "kaynak": "Resmî Gazete, 5 Şubat 1981, sayı 17242: Millî Güvenlik Konseyi Kararı No 8 · resmî belge",
-    "lisans": "PD",
+    "hiz": 1.0,
+    "baslik": "TBMM binası, Ankara (günümüz) · Makril, Commons, CC BY-SA 3.0",
+    "kaynak": "TBMM binası, Ankara (günümüz) · Makril, Commons, CC BY-SA 3.0",
+    "lisans": "CC BY-SA 3.0",
     "kirp": [
-     0,
-     0,
-     1,
-     1
+     0.369,
+     0.0,
+     0.631,
+     1.0
     ],
-    "yaklas": {
-     "hedef": [
-      0.45,
-      0.9
-     ],
-     "son": 0.4
+    "onay": {
+     "tekrar": "TEK1 16.12 23:34 'Depodakilerden de kullanabilirsin' (#150/#157 günümüz TBMM görselleri)",
+     "renkli": "TEK1 16.12 23:34 (günümüz TBMM, renkli kuralı 08.12)"
     }
    }
   },
@@ -231,7 +228,7 @@
    "caption": "1979'da hakkında gensoru verildi. İddialara göre SSK'nın parasını",
    "key": [],
    "scene": "photo",
-   "gorunen": "SSK binası (günümüz)",
+   "gorunen": "TBMM Genel Kurul salonu (günümüz)",
    "bolumler": [
     {
      "start": 16.82,
@@ -242,6 +239,48 @@
      "start": 20.14,
      "end": 22.24,
      "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/150_tbmm_genelkurul.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "baslik": "TBMM Genel Kurulu (günümüz) · VOA, kamu malı",
+    "kaynak": "TBMM Genel Kurulu (günümüz) · VOA, kamu malı",
+    "lisans": "PD",
+    "kirp": [
+     0.332,
+     0.0,
+     0.668,
+     1.0
+    ],
+    "onay": {
+     "tekrar": "TEK1 16.12 23:34 'Depodakilerden de kullanabilirsin' (#150/#157 günümüz TBMM görselleri)",
+     "renkli": "TEK1 16.12 23:34 (günümüz TBMM, renkli kuralı 08.12)"
+    }
+   }
+  },
+  {
+   "say": "yönetim kurulu kararına rağmen özel bankalara yatırmış, arsa alımlarındaki yolsuzluklara göz yummuştu.",
+   "caption": "yönetim kurulu kararına rağmen özel bankalara yatırmış, arsa alımlarındaki yolsuzluklara göz yummuştu.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "SSK binası (günümüz)",
+   "bolumler": [
+    {
+     "start": 22.24,
+     "end": 24.5,
+     "n": 5
+    },
+    {
+     "start": 24.5,
+     "end": 27.86,
+     "n": 5
+    },
+    {
+     "start": 27.86,
+     "end": 28.7,
+     "n": 2
     }
    ],
    "image": {
@@ -263,59 +302,11 @@
    }
   },
   {
-   "say": "yönetim kurulu kararına rağmen özel bankalara yatırmış, arsa alımlarındaki yolsuzluklara göz yummuştu.",
-   "caption": "yönetim kurulu kararına rağmen özel bankalara yatırmış, arsa alımlarındaki yolsuzluklara göz yummuştu.",
-   "key": [],
-   "scene": "photo",
-   "gorunen": "Meclis tutanağı: istifa tezkeresi ve gensoru",
-   "bolumler": [
-    {
-     "start": 22.24,
-     "end": 24.5,
-     "n": 5
-    },
-    {
-     "start": 24.5,
-     "end": 27.86,
-     "n": 5
-    },
-    {
-     "start": 27.86,
-     "end": 28.7,
-     "n": 2
-    }
-   ],
-   "image": {
-    "local": "assets/belgeler/171_tutanak_19790607_s608.jpg",
-    "fit": "doldur",
-    "hiz": 0.5,
-    "baslik": "Millet Meclisi Tutanak Dergisi, 101. Birleşim, 7 Haziran 1979, s.608 · TBMM, resmî belge",
-    "kaynak": "Millet Meclisi Tutanak Dergisi, 101. Birleşim, 7 Haziran 1979, s.608 · TBMM, resmî belge",
-    "lisans": "PD",
-    "kirp": [
-     0,
-     0,
-     1,
-     1
-    ],
-    "yaklas": {
-     "hedef": [
-      0.3,
-      0.86
-     ],
-     "son": 0.4
-    },
-    "onay": {
-     "tekrar": "TEK1 16.12 22:1x 'Belge sayısını artır' + 22:43 'işine yarayan kullan' (aynı belge farklı yer)"
-    }
-   }
-  },
-  {
    "say": "7 Haziran 1979da görüşmenin yapılacağı gün istifası Meclise bildirildi. gensoru",
    "caption": "7 Haziran 1979'da görüşmenin yapılacağı gün istifası Meclis'e bildirildi. gensoru",
    "key": [],
    "scene": "photo",
-   "gorunen": "Meclis tutanağı: istifa tezkeresi ve gensoru",
+   "gorunen": "TBMM Genel Kurul salonu (günümüz)",
    "bolumler": [
     {
      "start": 28.7,
@@ -329,27 +320,21 @@
     }
    ],
    "image": {
-    "local": "assets/belgeler/171_tutanak_19790607_s608.jpg",
+    "local": "assets/belgeler/150_tbmm_genelkurul2.jpg",
     "fit": "doldur",
-    "hiz": 0.5,
-    "baslik": "Millet Meclisi Tutanak Dergisi, 101. Birleşim, 7 Haziran 1979, s.608 · TBMM, resmî belge",
-    "kaynak": "Millet Meclisi Tutanak Dergisi, 101. Birleşim, 7 Haziran 1979, s.608 · TBMM, resmî belge",
+    "hiz": 1.0,
+    "baslik": "TBMM Genel Kurulu (günümüz) · Yıldız Yazıcıoğlu (VOA), kamu malı",
+    "kaynak": "TBMM Genel Kurulu (günümüz) · Yıldız Yazıcıoğlu (VOA), kamu malı",
     "lisans": "PD",
     "kirp": [
-     0,
-     0,
-     1,
-     1
+     0.361,
+     0.0,
+     0.639,
+     1.0
     ],
-    "yaklas": {
-     "hedef": [
-      0.75,
-      0.69
-     ],
-     "son": 0.35
-    },
     "onay": {
-     "tekrar": "TEK1 16.12 22:1x 'Belge sayısını artır' + 22:43 'işine yarayan kullan' (aynı belge farklı yer)"
+     "tekrar": "TEK1 16.12 23:34 'Depodakilerden de kullanabilirsin' (#150/#157 günümüz TBMM görselleri)",
+     "renkli": "TEK1 16.12 23:34 (günümüz TBMM, renkli kuralı 08.12)"
     }
    }
   },
@@ -438,9 +423,6 @@
       0.83
      ],
      "son": 0.4
-    },
-    "onay": {
-     "tekrar": "TEK1 16.12 22:1x 'Belge sayısını artır' + 22:43 'işine yarayan kullan' (aynı belge farklı yer)"
     }
    }
   },
@@ -652,7 +634,7 @@
    "caption": "Sizce gensoru günü istifa etmek, hesap vermekten kaçmak mıydı yoksa sorumluluğu üstlenmek mi?",
    "key": [],
    "scene": "photo",
-   "gorunen": "Meclis tutanağı: istifa tezkeresi ve gensoru",
+   "gorunen": "TBMM Genel Kurul salonu (günümüz)",
    "bolumler": [
     {
      "start": 77.9,
@@ -671,27 +653,21 @@
     }
    ],
    "image": {
-    "local": "assets/belgeler/171_tutanak_19790607_s608.jpg",
+    "local": "assets/belgeler/150_tbmm_genelkurul.jpg",
     "fit": "doldur",
-    "hiz": 0.5,
-    "baslik": "Millet Meclisi Tutanak Dergisi, 101. Birleşim, 7 Haziran 1979, s.608 · TBMM, resmî belge",
-    "kaynak": "Millet Meclisi Tutanak Dergisi, 101. Birleşim, 7 Haziran 1979, s.608 · TBMM, resmî belge",
+    "hiz": 1.0,
+    "baslik": "TBMM Genel Kurulu (günümüz) · VOA, kamu malı",
+    "kaynak": "TBMM Genel Kurulu (günümüz) · VOA, kamu malı",
     "lisans": "PD",
     "kirp": [
-     0,
-     0,
-     1,
-     1
+     0.082,
+     0.0,
+     0.418,
+     1.0
     ],
-    "yaklas": {
-     "hedef": [
-      0.75,
-      0.69
-     ],
-     "son": 0.45
-    },
     "onay": {
-     "tekrar": "TEK1 16.12 22:1x 'Belge sayısını artır' + 22:43 'işine yarayan kullan' (aynı belge farklı yer)"
+     "tekrar": "TEK1 16.12 23:34 'Depodakilerden de kullanabilirsin' (#150/#157 günümüz TBMM görselleri)",
+     "renkli": "TEK1 16.12 23:34 (günümüz TBMM, renkli kuralı 08.12)"
     }
    }
   },
@@ -700,7 +676,7 @@
    "caption": "Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
    "key": [],
    "scene": "photo",
-   "gorunen": "Yüce Divan kararının kapağı",
+   "gorunen": "TBMM binası (günümüz)",
    "bolumler": [
     {
      "start": 84.78,
@@ -719,27 +695,21 @@
     }
    ],
    "image": {
-    "local": "assets/belgeler/171_aym_kapak.jpg",
+    "local": "assets/belgeler/150_tbmm_bina.jpg",
     "fit": "doldur",
-    "hiz": 0.5,
-    "baslik": "Yüce Divan Kararı, E.1981/1, K.1982/2, karar günü 13.4.1982 · Anayasa Mahkemesi, resmî belge",
-    "kaynak": "Yüce Divan Kararı, E.1981/1, K.1982/2, karar günü 13.4.1982 · Anayasa Mahkemesi, resmî belge",
-    "lisans": "PD",
+    "hiz": 1.0,
+    "baslik": "TBMM binası, Ankara (günümüz) · Makril, Commons, CC BY-SA 3.0",
+    "kaynak": "TBMM binası, Ankara (günümüz) · Makril, Commons, CC BY-SA 3.0",
+    "lisans": "CC BY-SA 3.0",
     "kirp": [
-     0,
-     0,
-     1,
-     1
+     0.069,
+     0.0,
+     0.331,
+     1.0
     ],
-    "yaklas": {
-     "hedef": [
-      0.7,
-      0.88
-     ],
-     "son": 0.45
-    },
     "onay": {
-     "tekrar": "TEK1 16.12 22:1x 'Belge sayısını artır' + 22:43 'işine yarayan kullan' (aynı belge farklı yer)"
+     "tekrar": "TEK1 16.12 23:34 'Depodakilerden de kullanabilirsin' (#150/#157 günümüz TBMM görselleri)",
+     "renkli": "TEK1 16.12 23:34 (günümüz TBMM, renkli kuralı 08.12)"
     }
    }
   }
