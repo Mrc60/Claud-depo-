@@ -1,4 +1,4 @@
-- #172 Seyit (16.12 20:07, Hesap 3): YT ve TT 20:00 yayınlandı; FB ve IG 20:07 itibarıyla Zernio'da "publishing" (yükleniyor). TikTok ana yorumu yazıldı (7719946156138070785); sabitlemeyi TEK1 yapar. Hesap: 3
+- #172 Seyit (16.12 20:07, Hesap 3): YT ve TT 20:00 yayınlandı; FB ve IG 20:18 kontrolünde yayınlandı (published). TikTok ana yorumu yazıldı (7719946156138070785); sabitlemeyi TEK1 yapar. Hesap: 3
 - ONAY 171 senaryo: TEK1 15:11 "Geç" (soru: "#171 Hilmi İşgüzar senaryosuna şimdi geçeyim mi?"; 15:10 seçim "#171 Hilmi İşgüzar"). kontrol.py arastirma 171: 0 hata. Hesap: 3
 - #174 planlandı (TEK1 12:42 "Yarın sabah 07"): 17.12 07:00 Zernio YT 6b225d3d0f7159b83ad6ffe8, TT 6b225d40e4c4989c77186551, FB 6b225d40067fb4e759b9784e (AI etiketi, ilk yorum), IG 6b225d43091c2486569e1ea1 (ilk yorum). TikTok ilk yorum görevi trig_01FepkANu6CT6LJHxkTKQz4b (17.12 07:07). Hesap: 3
 - 174 kapak: TEK1 12:35 başlık "1" → DOĞUM KONTROLÜ / YASAKTI; kapak renk: gül kurusu #B5676C / eczane şişesi yeşili #3F6B5A; ton soğuk eski kâğıt grisi. Promptlar arastirma/174_kapak_prompt.txt + 174_kapak_tiktok_prompt.txt (kontrol.py kapak 0 hata). Hesap: 3
