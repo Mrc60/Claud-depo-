@@ -233,3 +233,5 @@
 - [15.12.2026 22:47 TEK1, kesin] TikTok kapak promptu da tek görsel (SONUÇ TEK GÖRSEL + SON KONTROL 6); kenarlar yumuşak zaten vardı. Hesap: 3
 
 - [16.12.2026 01:41 TEK1, kesin] Video teslimi link değil, sohbette izlenebilir dosya (SendUserFile). Hesap: 3
+
+- [16.12.2026 Hesap 3 hata dersi] Görsel adayını 'kullanılabilir' diye sunmadan önce kontrol.py gorsel + Commons adı grep (Mübadil Gencer #045/#152 tekrarıydı). Hesap: 3

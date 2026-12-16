@@ -987,3 +987,4 @@ ONAY 171 görsel tarama: TEK1 23:40 "Taramayı başlat" Hesap: 3
 - ONAY 174 ses hız: TEK1 03:11 "Sana sesi vereceğim ... konuşma hızını yüzde 2 hızlandır" (sadece %2 hız, atempo 1.02; başka işlem yok; ses gelince transkript + video hazırlığı). Hesap: 3
 - 174 ses: TEK1 03:12 gönderdi (107,96 sn) → sadece atempo 1.02 → assets/ses/174_dogum.mp3 (105,90 sn); transkript başlatıldı; aile fotoğrafları assets/belgeler/174_*. Hesap: 3
 - ONAY 174 video (soru sormadan bitir): TEK1 03:15 "Ben yatıyorum bana bir şey sorma videoyu. Bitir". Hesap: 3
+- 174 bölüm JSON (17 sahne, ~5-9 sn; kontrol.py bolum 0 hata). Mübadil Gencer #045/#152 tekrarı çıktı, kullanılmadı (TEK1 onayı yoktu). Video üretimi başlatıldı. Hesap: 3
