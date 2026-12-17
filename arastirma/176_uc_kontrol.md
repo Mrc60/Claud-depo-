@@ -1,5 +1,5 @@
 # #176 — 3 KONTROL (Claude ilk taslak) — Hesap 3, 17.12.2026 23:1x
-senaryo_md5: a2bc2f1b4b4199a25fad6c37a4f8f415
+senaryo_md5: 89a32144a6f7c8f3a2d29f79f8f8194a
 
 ## 1. KAYNAK
 - Özdemir 2023, Demir 2010, Bayar 2016 ve Cep Kılavuzu önsözü yeniden açıldı; tarih, isim ve ifadeler birebir karşılaştırıldı.
@@ -10,6 +10,8 @@ senaryo_md5: a2bc2f1b4b4199a25fad6c37a4f8f415
 - Zaman sırası: üniversitede okutulma DEM'de Kvergić tezinin ardından anlatılıyor; İnan ders notları 1936. "Sonra" kurultaydan sonra okutulduğu kesin değil → metindeki "Sonra" ifadesi "Teori ayrıca" olarak düzeltilmeli mi? DÜZELTİLDİ: aşağıya bak.
 - Çıkarılanlar: uçak/sorun (TEK1 22:48 kararı), 1382, 8752, Dilmen dersleri, ata=ağ+at+ağ (tek kaynak).
 SONUÇ: TEMİZ (düzeltme sonrası)
+
+- v2 (TEK1 23:23 "giriş etkili, Dolmabahçe Atatürk öne çıksın"): açılışa Dolmabahçe + Atatürk eklendi; kaynak Akşam 27.8.1936 s.1 (okudum) + Commons fotoğraf künyesi. 1932 kurultayının Dolmabahçede olduğu okunmuş kaynakta yok → o cümleden çıkarıldı. "Atatürk bulundu" = gazete metni (salona girdi); teoriyi onun savunduğu söylenmedi.
 
 ## 2. HUKUK
 - Kişi/kurum isnadı yok; Atatürk'ün rolü yalnız belgeli olarak (çalışma ona gönderildi) verildi, övgü/yergi yok.
