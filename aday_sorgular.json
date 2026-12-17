@@ -1,65 +1,43 @@
 {
  "bolum": "175",
- "tur": "1",
+ "tur": "2",
  "min_w": 500,
  "tekrar": 3,
  "sorgular": [
-  "karma sınıf 1930 okul",
-  "ilkokul öğrencileri 1930 Türkiye",
-  "Darülfünun kız öğrenciler",
-  "İnas Darülfünunu",
-  "kız lisesi 1930 Türkiye",
-  "Mustafa Necati",
-  "Esat Sagay",
-  "ortaokul öğrencileri 1930 Türkiye",
-  "Turkish school children 1930s",
-  "Turkish schoolgirls 1920s",
-  "Ankara school 1930s students",
-  "Istanbul University 1920s students",
-  "Kız muallim mektebi",
-  "Cumhuriyet 1931",
-  "Yeni Gün 1931 okul",
-  "İsmet Paşa Kız Enstitüsü",
-  "Turkish classroom 1930s",
-  "coeducation Turkey 1930"
+  "Turkey in Photographs school",
+  "Turkish students 1930s classroom",
+  "Türk öğrenciler 1930",
+  "okul talebeleri 1930 Cumhuriyet gazetesi",
+  "mektep talebeleri 1929",
+  "Istanbul Darülfünun 1920s",
+  "Kandilli Kız Lisesi",
+  "Erenköy Kız Lisesi",
+  "Gazi Terbiye Enstitüsü",
+  "Ankara Erkek Lisesi 1930",
+  "Bursa Kız Lisesi",
+  "Tekirdağ lise eski"
  ],
  "incele": [],
  "indir": [
   {
-   "file": "File:1931 03 24 Yeni Gun Bakirkoy Birinci Ilkokul Besinci Sinif.jpg",
-   "ad": "175_bakirkoy_1931.jpg"
+   "file": "File:1933 01 02 Milliyet Mustafa Necati.jpg",
+   "ad": "175_necati_1933.jpg"
   },
   {
-   "file": "File:Mustafa Nejati Bey.jpg",
-   "ad": "175_mustafa_necati.jpg"
+   "file": "File:Mehmet Esat Bey Sagay.jpg",
+   "ad": "175_esat_sagay.jpg"
   },
   {
-   "file": "File:1923 12 22 Resimli Gazete Vasif Bey.jpg",
-   "ad": "175_vasif_bey.jpg"
+   "file": "File:1932 05 28 Cumhuriyet Esat Sagay.jpg",
+   "ad": "175_cumhuriyet_1932_esat.jpg"
   },
   {
-   "file": "File:1933 03 12 Cumhuriyet Sukufe Nihal.jpg",
-   "ad": "175_sukufe_nihal.jpg"
+   "file": "File:Musiki Muallim Mektebi (literally Music Teachers’ School, later became Ankara State Conservatory), 1930s (16924970491).jpg",
+   "ad": "175_musiki_3.jpg"
   },
   {
-   "file": "File:1327 08 25 Serveti Funun Kandilli Inas Sultanisi.jpg",
-   "ad": "175_kandilli_inas.jpg"
-  },
-  {
-   "file": "File:Denizli Lisesi 1932.jpg",
-   "ad": "175_denizli_lisesi.jpg"
-  },
-  {
-   "file": "File:1933 01 20 Cumhuriyet Erenkoy Kiz Lisesi.jpg",
-   "ad": "175_erenkoy_kiz.jpg"
-  },
-  {
-   "file": "File:Turkish girls of the Constantinople Woman's College (1918) 02.png",
-   "ad": "175_womans_college_1918.jpg"
-  },
-  {
-   "file": "File:Atatürk Boulevard, Faculty of Language, History and Geography, İsmet Pasha Girls' Institute, 1940s (16852461225).jpg",
-   "ad": "175_ismetpasa_enstitu.jpg"
+   "file": "File:Musiki Muallim Mektebi (literally Music Teachers’ School, later became Ankara State Conservatory), 1930s (16230087064).jpg",
+   "ad": "175_musiki_4.jpg"
   }
  ]
 }
