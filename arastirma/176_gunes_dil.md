@@ -1,24 +1,29 @@
 # #176 Güneş Dil Teorisi ve öz Türkçe — araştırma notu (Hesap 3, 17.12.2026 21:2x)
 
-ÖZET: 4 rapor geldi (arastirma/176_raporlar: chatgpt.txt, rapor_adsiz.txt [araç adı yazılmamış], genspark.txt, manus.md [araç adı yazılmamış, dosya biçiminden Manus sanıyorum, emin değilim]). Doğrulama BAŞLADI: 6 iddia okundu, kalan iddialar bekliyor.
-Ben okudum: Özdemir 2023 (Atatürk Dergisi 12/1, DergiPark PDF), Bayar 2016 (Bartın EF Dergisi 1/1, DergiPark PDF), Türkçeden Osmanlıcaya Cep Kılavuzu 1935 (archive.org OCR tam metin).
-Okunamadı: Şendeniz 2014 (ctad.hacettepe.edu.tr bu oturumda kapalı, 403). Aytürk 2009 (ZDMG) henüz açılmadı.
+ÖZET: 4 rapor geldi (arastirma/176_raporlar: chatgpt.txt, rapor_adsiz.txt [araç adı yazılmamış], genspark.txt, manus.md [araç adı yazılmamış, dosya biçiminden Manus sanıyorum, emin değilim]). Doğrulama: 15 iddia, 8 okundu (2 okunmuş kaynak), 7 çıkarıldı.
+Ben okudum: Demir 2010 (U.Ü. FEF Sosyal Bilimler Dergisi 11/19, DergiPark PDF), Özdemir 2023 (Atatürk Dergisi 12/1, DergiPark PDF), Bayar 2016 (Bartın EF Dergisi 1/1, DergiPark PDF), Türkçeden Osmanlıcaya Cep Kılavuzu 1935 (archive.org OCR tam metin).
+Okunamadı: Şendeniz 2014 (ctad.hacettepe.edu.tr bu oturumda kapalı, 403). Aytürk 2009 (ZDMG) açılmadı. Kurun 1936 ve Cep Kılavuzu sayfa görüntüsü (archive.org dosya sunucusu ve Commons PDF) bu oturumdan indirilemedi.
 
 GÖRSEL: taranmadı. TEK1 17.12 21:17: Atatürk görselleri senaryoya göre kullanılır (Atatürkün rolü anlatılan cümlede Atatürklü, ilgisiz cümlede Atatürksüz kopya). Raporlarda aday: 1933 Dil Cemiyeti toplantısı ve 1936 kurultay fotoğrafları (hepsinde Atatürk VAR), Dilmen ve Tankut portreleri (TBMM albümü, 1930'lar), Agop Dilaçar (Akşam 29.8.1936), 1936 kurultay cildinden yabancı bilgin portreleri (Giese, Ross, Deny, Németh, Samoyloviç, Barenton, Okubo, Zajączkowski, Anagnostopoulos, Miyatev), Cep Kılavuzu 1935 sayfası (uçak/uçku), III. Kurultay zabıtları PDF, Ulus 20.12.1935 (Kvergić mektubu). Kvergić portresi yok.
 
 ## Doğrulama
 | iddia | kaynak 1 | kaynak 2 | durum |
 |---|---|---|---|
-| I. Türk Dili Kurultayı 26 Eylül 1932'de Dolmabahçe'de toplandı | Özdemir 2023 s.20 (okudum) | Bayar 2016 (bekliyor) | bekliyor (2. kaynak) |
-| 1933 anketinde 1382 Arapça ve Farsça kelimeye karşılık arandı (12 Mart 1933) | Bayar 2016 s.38 (okudum) | Balyemez 2017 s.118 (açılmadı) | bekliyor (2. kaynak) |
-| Türkçeden Osmanlıcaya Cep Kılavuzu'nda 8752 kelime | Bayar 2016 s.39 (okudum) | TDK yayın açıklaması (açılmadı) | bekliyor |
-| 1935 Cep Kılavuzu'nda "Uçak = Tayyare meydanı", "Uçku = Tayyare" | Cep Kılavuzu 1935 OCR satır 15149, 15155 (okudum) | Kurun 26.8.1936 / Çetin 2026 (açılmadı) | bekliyor (2. kaynak) |
-| 1935 Cep Kılavuzu'nda "Sorun = Mes'ul" (sorumlu), "Mesele (Bak: sorum, iş)" | Cep Kılavuzu 1935 OCR satır 13914, 11845 (okudum) | - | bekliyor (tek kaynak; NOT: rapor_adsiz "sorun = mesele" diyor, kılavuz metniyle çelişiyor) |
-| Kvergić 30 Ocak 1935'te Atatürk'e rapor gönderdi | Özdemir 2023 s.20 (okudum; Aytürk, Demir, Ercilasun'a dayanıyor) | Aytürk 2009 s.27 (açılmadı) | bekliyor |
-| Teoriye göre ilk insanlar için güneş her şeyden üstündü, kavramlar güneşten türedi | Özdemir 2023 s.20, İnan 1936'dan (okudum) | Demir 2010 (açılmadı) | bekliyor |
-| III. Kurultay 24-31 Ağustos 1936 Dolmabahçe; Kvergić son konuşmacı | Özdemir 2023 s.21, 23 (okudum) | zabıt (açılmadı) | bekliyor |
-| "Ata = ağ+at+ağ" çözümlemesi kurultayda sunuldu | Özdemir 2023 s.22 tablo (okudum) | Şendeniz 2014 (kapalı) | bekliyor |
-| Dilmen Atatürk'ün ölümünden sonra teori derslerine son verdi | Özdemir 2023 s.23 (okudum; Lewis 1999 aktarımı) | - | bekliyor (aktarım) |
+| Türk Dili Tetkik Cemiyeti 12 Temmuz 1932'de kuruldu | Özdemir 2023 s.20 (okudum) | Bayar 2016 s.37 (okudum) | okundu |
+| I. Türk Dili Kurultayı 26 Eylül 1932'de toplandı (bitiş günü çelişkili: 5 / 6 Ekim; bitiş verilmez) | Özdemir 2023 s.20 (okudum) | Bayar 2016 s.37 + Demir 2010 s.389 (okudum) | okundu |
+| Dil Anketi Mart 1933'te açıldı, yabancı sayılan sözlere öz Türkçe karşılık arandı | Cep Kılavuzu 1935, Bildirici s.V (okudum) | Bayar 2016 s.38 (12 Mart 1933) (okudum) | okundu |
+| 1382 Arapça ve Farsça kelimeye karşılık arandı | Bayar 2016 s.38 (okudum) | - | çıkarıldı (tek okunmuş kaynak) |
+| Kılavuz taslağı gazete ve mecmualarla halka sunuldu, herkesten öneri istendi; Cep Kılavuzu 26 Eylül 1935 Dil Bayramında satışa çıktı | Cep Kılavuzu 1935, Bildirici s.IV-V (okudum) | Bayar 2016 s.38-39 (okudum, tamamlanma 25 Mart / 19 Temmuz 1935) | okundu (satış tarihi tek kaynak: "1935" denir) |
+| Türkçeden Osmanlıcaya Cep Kılavuzu'nda 8752 kelime; 4696'sı zaten kullanılan Türkçe kelime | Bayar 2016 s.39 (okudum) | - | çıkarıldı (tek okunmuş kaynak; sayımlar çelişkili 8752/8753/8107) |
+| 1935 Cep Kılavuzunda "Uçak = Tayyare meydanı", "Uçku = Tayyare" | Cep Kılavuzu 1935 OCR (okudum) | Kurun 26.8.1936 (açılamadı) | çıkarıldı (şimdilik; görsel taramasında kılavuz sayfası indirilip gözle bakılacak + 2. kaynak aranacak) |
+| 1935 Cep Kılavuzunda "Sorun = Mes'ul", "Mesele (Bak: sorum)" | Cep Kılavuzu 1935 OCR (okudum) | - | çıkarıldı (şimdilik; aynı sebep) |
+| Kvergić'in Fransızca çalışması 1935'te Atatürk'e gönderildi | Özdemir 2023 s.20 (30 Ocak 1935) (okudum) | Demir 2010 s.390 (okudum) | okundu |
+| Kvergić'in 47 sayfalık tezi bütün dillerin Türkçeden geldiğini İDDİA ETMİYORDU; teori bu çalışmadan ilham aldı | Demir 2010 s.390 (okudum) | Aytürk 2009 (açılmadı) | çıkarıldı (tek okunmuş kaynak) |
+| Teoriye göre ilk insan için güneş her şeyden üstündü, ilk ses/kök "ağ"; kavramlar güneşten türedi | Özdemir 2023 s.20 (İnan 1936'dan) (okudum) | Demir 2010 s.391 (İnan 1936 s.3) (okudum) | okundu |
+| III. Türk Dil Kurultayı 24 Ağustos 1936'da Dolmabahçe'de toplandı; teori burada sunuldu | Özdemir 2023 s.21 (24-31 Ağustos) (okudum) | Demir 2010 s.390 (okudum) | okundu |
+| Teori Dil ve Tarih-Coğrafya Fakültesinde okutuldu | Demir 2010 s.390 (okudum) | Özdemir 2023 (İnan 1936 ders notları kaynakçada) (okudum) | okundu |
+| "Ata = ağ+at+ağ" çözümlemesi kurultayda sunuldu | Özdemir 2023 s.22 (okudum) | - | çıkarıldı (tek okunmuş kaynak) |
+| Dilmen Atatürk'ün ölümünden sonra teori derslerine son verdi | Özdemir 2023 s.23 (Lewis aktarımı) (okudum) | - | çıkarıldı (tek kaynak, aktarım) |
 
 ## Raporlardaki çelişkiler (videoya girmez ya da çözülmeli)
 - I. Kurultay bitişi 4 / 5 / 6 Ekim; Cep Kılavuzu kelime sayısı 8752 / 8753 / 8107; yabancı bilgin 15 / 13.
@@ -27,3 +32,10 @@ GÖRSEL: taranmadı. TEK1 17.12 21:17: Atatürk görselleri senaryoya göre kull
 
 ## Rapor puanları (Hesap 3, 17.12)
 Genspark 9 (uçak/uçku belgesi, Giese itirazı, İmer tablosunda dikkat); rapor_adsiz 8,5 (Aytürk, zabıt listesi; ama "sorun = mesele" yanlış, araç adı yok); ChatGPT 7,5 (Yeni Asır 16.5.1935 beş kelime; bazı rakamlar açık değil); manus.md 6,5 (genel, "sözcük/görev" doğrulanmadan listelemiş, araç adı yok).
+
+## Vurucu bilgiler
+- Bütün dillerin kaynağı ilk insanın güneşe bakıp çıkardığı "ağ" sesi diye anlatıldı | anahtar: ağ
+- Teori Viyanalı bir dilcinin Atatürk'e gönderdiği Fransızca çalışmadan ilham aldı | anahtar: Viyana
+- Teori üniversitede ders olarak okutuldu | anahtar: Fakülte
+- Kelime kılavuzu taslağı gazetelerle halka sunuldu, herkesten öneri istendi | anahtar: gazete
+- en acı gerçek: (henüz okunmuş 2 kaynakla belgeli değil; yazarların "yırtınız atınız" notu ve anlaşılmayan ders kitapları raporlarda var, açılmadı)
