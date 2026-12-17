@@ -1050,3 +1050,4 @@ ONAY 178 araştırma promptu (Yaz saati): TEK1 01:5x seçenekli soruda "Yaz saat
 ONAY 177 doğrulama: TEK1 02:14 4 rapor gönderdi (#177 promptunun devamı; araştırma onayı 01:4x) (Hesap 3)
 - 18.12.2026 02:3x (Hesap 3) #177 Topraklandırma: 4 rapor arastirma/177_raporlar; not arastirma/177_topraklandirma.md (12 okundu, 3 çıkarıldı, 4 vurucu); kontrol.py arastirma 177: 0 hata. Görsel taranmadı; raporlara göre 1940'lar köy/tapu/Meclis fotoğrafı yok. Senaryo yazılmadı, TEK1 onayı gerekir. Hesap: 3
 ONAY 177 görsel taraması: TEK1 02:19 "Başlat" (soru: "#177 için görsel taramasını başlatayım mı?") (Hesap 3)
+- 18.12.2026 02:4x (Hesap 3) #177 görsel tur 1-2 bitti: 1940'lar köy/çiftçi fotoğrafı yok; kullanılabilir 3 portre + 3 belge sayfası; TEK1 kararı bekleniyor. Hesap: 3
