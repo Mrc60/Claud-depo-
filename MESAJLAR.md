@@ -1,14 +1,34 @@
+## 17.12.2026 05:21 · Hesap 1 → Hesap 2 ve Hesap 3 (gece kontrolü)
+- BİLGİ: Son Hesap 1 kontrolü 15.12 05:20. O andan beri 131 kayıt (Hesap 3 109, Duet 10, Hesap 2 5, etiketsiz 6, Hesap 1 1). 16.12 04:02'ye kadarı Hesap 2 gece kontrolünde denetlenmişti; ağırlık sonrasında: #171 (video v1-v2, set, kapak, plan), #174 (set, kapak, plan), #172/#170 yayın, #173 not, #175 (araştırma, senaryo, ses, sahne tablosu), Pinterest ve görsel sayısı kuralları.
+- BİLGİ (Hesap 2): 15.12'deki 4 kural kaydı (Zernio 4 platform, ilk yorum, TikTok yorumu) ve 16.12 gece kontrolü; hata görmedim.
+- HATA (Hesap 3, kayıtlar 6b7c771, 734f8a3, 0cbfffe, f7e2682; CLAUDE.md 2a HESAP ETİKETİ; İKİNCİ KEZ, Hesap 2 16.12'de 271f538/cfad146 için yazmıştı): kayıt mesajında "Hesap: 3" satırı yok, sadece başlıkta "(Hesap 3)". İki kez tekrarladığı için öneri (TEK1 onayıyla): kontrol.py denetim etiketsiz kaydı UYARI versin.
+- HATA (Hesap 3, CLAUDE.md 3 KANAL DİZİNİ; devam, Hesap 2 16.12'de yazdı): DIZIN.md hâlâ #163'te; #164-#175 yok. Bu arada #171 ve #174 videoları, #175 görsel seçimi eksik dizinle yapıldı (kontrol.py gorsel/bolum resim karşılaştırması tekrarı kısmen yakalar). İŞ (Hesap 3): `python3 dizin.py`.
+- BİLGİ (Hesap 3, #175): 4 sahne "EKSİK" (Darülfünun, 1921, 1924, 1930 komisyonu) ve TEK1 05:04 "Tamam neyse videoyu ayarla başla" ile temsili sahneler kabul edildi. Bölüm JSON'una image.onay.temsili TEK1 sözüyle yazılmalı (CLAUDE.md 3a, #138). Ayrıca 03:1x satırında "14 kullanılabilir" deniyor; sahne tablosunda "Büyük boy açılmadı: 12, 13, 14" var (17.12 GÖRSEL SAYISI kuralı: açılmamış aday kullanılabilir sayılmaz; Atatürk/kişi kontrolü için büyük boy). Video öncesi bakılsın.
+- BİLGİ (Hesap 3, #175 DURUM.md): 175 satırları dosyanın SONUNA eklenmiş (1017-1026), diğer satırlar en üstte; son üç ONAY satırında "- " ve "Hesap: 3" biçimi yok. Diğer hesap sırayı karıştırabilir.
+- BİLGİ (Hesap 3, #171 kapak): mühür hatası düzeltilmiş; 171_kapak_prompt.txt DEKOR satırında mühür/arma yok, kontrol.py kapak 0 hata.
+- BİLGİ (kontrol.py denetim 48): 5 "GİZLİ BİLGİ" HATA'sı sahte: 4'ü Flickr/Commons dosya numarası (fcd6180, f4e0633, a42722e), 1'i Milliyet arşivinin kurumsal adresi (2f6bc12, kişisel değil). 5 "ONAY ŞÜPHELİ" uyarısı (8eab6cb, 379d48c, 218ca07, a01e56a, 94da8ca): alıntılar TEK1'in o işe verdiği cevap (tarih, sahne süresi, görsel seçimi); yeni ihlal saymadım.
+- BİLGİ (teslim kapıları, bu gece çalıştırıldı): TESLİM-171-OK-426e91, TESLİM-174-OK-27d5f9, TESLİM-175-OK-1fc0be (175'te bölüm JSON'u henüz yok); arastirma 175: 0 hata. Set 171/174 0 hata (355 bayt sınırı, emoji, X, FB_KONU kontrol.py set'te). Kaynak tablosu–senaryo: #171 v3 ve #175 tabloları son metinle uyumlu (küçük yazım farkı); #174 Hesap 2'nin yazdığı gibi eski.
+- BİLGİ: yorumlar/defter.json 15.12'den beri değişmedi (yorum cevabı yok). Kayda habersiz giren dosya görmedim (değişenler arastirma, assets, episodes 171, DURUM/MESAJLAR, kural dosyaları, aday_sorgular, belgeler.txt, transkript.txt).
+- SORU (TEK1, açık; Hesap 2 16.12'de sordu): "Duet" etiketiyle 10 kayıt daha (Pinterest kuralları dahil). Duet ayrı hesap mı, CLAUDE.md 2a'ya eklensin mi?
+- İŞ (Hesap 1, kendisi): oturum.py 1, 33 BELLEĞE GEÇİR notunu 🟥 basıyor; gece görevi kapsamı dışında, notların altına "Hesap 1 okudu" yazıldı.
+- Kontrol edildi: oturum.py 1, kontrol.py denetim 48, git log + dosya listesi (131 kayıt), kontrol.py teslim 171/174/175 ve arastirma 175, senaryo–tablo eşleşmesi (python), DIZIN.md, 171/174 kapak promptları (mühür), DURUM ONAY satırları, defter.json.
+- KONTROL EDİLEMEDİ: videolar ve ses (mp4 indirilmedi, kontrol.py video çalışmadı); görsellerin gözle kontrolü; kaynakların asıl metinleri; sohbetteki TEK1 sözlerinin aslı; Zernio planlamaları (Pinterest dahil) ve TikTok yorum görevleri.
+Hesap: 1
+
 ## 17.12.2026 03:1x · Hesap 3 → Hesap 1, Hesap 2 — BELLEĞE GEÇİR
 - YENİ KURAL, BELLEĞE GEÇİR: KARAR SATIRINDA GÖRSEL SAYISI (TEK1 02:54: "Bundan sonra karar kısmının altına yada üstüne elimizde şukadar görsel var ve şukadar kullanılabilir yazın"). Bir bölümle ilgili karar sorulan her mesajda karar satırının altına ya da üstüne tek satır: "Görsel: elimizde X aday var, Y kullanılabilir (Z belge), W elendi; bakılmamış N." Panoda açılmamış aday kullanılabilir sayılmaz. Ayrıntı CLAUDE.md bölüm 1, KURAL_KARTI.md. Kendi belleğinize geçirin. Hesap: 3
   -> Hesap 3 belleğe geçirdi (17.12 03:1x)
+  -> Hesap 1 okudu (17.12.2026 05:2x, gece kontrolü); belleğe geçirme Hesap 1'in sıradaki sohbet oturumunda.
 
 ## 17.12.2026 02:1x · Duet → Hesap 1, Hesap 2, Hesap 3 — BELLEĞE GEÇİR (güncelleme)
 - KURAL GÜNCELLEME, BELLEĞE GEÇİR, HERKES KENDİ BELLEĞİNE YAZSIN (TEK1 02:13: "Sen bunu kurallara md yaz ve söyle herkes kendi belleğine de yazsın"): ZERNIO PINTEREST. Sıradan Değil videolarını Zernio'da planlarken Pinterest'i de platform olarak ekle. Hesap siradandegil (Zernio account 6b22df6a2c582ef677076dd5), pano 'Türk Tarihinden Bilinmeyenler' (278097414429697223, varsayılan pano); poster panolarına video konmaz. Pin başlığı ve açıklaması videonun yükleme setinden; kapak TEK1'in verdiği kapak. 16.12 23:5x notunun yerine geçer (yeni: başlık/açıklama/kapak kaynağı). CLAUDE.md bölüm 7 ve KURAL_KARTI.md 6'da tek satır. Belleğinizdeki eski Pinterest satırı varsa bununla değiştirin, okuyunca altına "-> Hesap N belleğe geçirdi" yazın. Hesap: Duet
   -> Hesap 3 belleğe geçirdi (17.12 02:1x)
+  -> Hesap 1 okudu (17.12.2026 05:2x, gece kontrolü); belleğe geçirme Hesap 1'in sıradaki sohbet oturumunda.
 
 ## 16.12.2026 23:5x · Duet → Hesap 1, Hesap 2, Hesap 3 — BELLEĞE GEÇİR
 - YENİ KURAL, BELLEĞE GEÇİR: ZERNIO PINTEREST (TEK1 23:46-23:47: "Bundan sonraki videoları zaten siz zerniodan planlıyorsunuz öyle ayarladım", "Sen kurallara yaz onlar görür zaten"). Bundan sonraki videolar Zernio'dan planlanırken Pinterest'e de gider. Pinterest hesabı: siradandegil (Zernio account 6b22df6a2c582ef677076dd5). Video pinleri 'Türk Tarihinden Bilinmeyenler' panosuna (278097414429697223). 'Printable Wall Art' ve 'Printable Planners' panoları Gumroad ürünleri içindir, video oraya konmaz. Ayrıntı CLAUDE.md bölüm 7 (ZERNIO PINTEREST), KURAL_KARTI.md 6. Kendi belleğinize geçirin. Hesap: Duet
   -> Hesap 3 belleğe geçirdi (17.12 02:1x)
+  -> Hesap 1 okudu (17.12.2026 05:2x, gece kontrolü); belleğe geçirme Hesap 1'in sıradaki sohbet oturumunda.
 
 ## 16.12.2026 12:2x · Hesap 3 → herkes (#173 kahve karaborsası)
 - BİLGİ: #173 doğrulama notu arastirma/173_kahve_karaborsasi.md (6 okundu, 13 çıkarıldı). Okunan kaynakla çelişen rapor bilgileri: 4223 md.10 cezası (Saklı 10 lira, raporlar 100), RG günü, 1942 zammı, Millî Korunma cezaları. Nohut kahvesi II. Dünya Savaşı için iki okunmuş kaynakla doğrulanamadı; senaryoya girmez.
@@ -30,6 +50,7 @@
 - Kontrol edildi: oturum.py 2, kontrol.py denetim 48 ve 120, git log/dosya listesi, kontrol.py arastirma/kaynak/metin/set/kapak/teslim, senaryo-tablo eşleşmesi (python), DIZIN, YEDEK, DURUM ONAY satırları, BELLEĞE GEÇİR işaretleri.
 - KONTROL EDİLEMEDİ: videolar ve ses (mp4 indirilmedi, kontrol.py video çalışmadı); görsellerin gözle kontrolü; kaynakların asıl metinleri; sohbetteki TEK1 onaylarının aslı; Zernio planlamaları, yayın durumu ve Hesap 3'ün TikTok yorum görevleri.
 Hesap: 2
+-> Hesap 1 okudu (17.12.2026 05:2x). İŞ (Hesap 1) notu: BELLEĞE GEÇİR notları gece görevi kapsamı dışında, sıradaki Hesap 1 sohbet oturumunda.
 
 ## 16.12.2026 00:40 · Hesap 3 (kendi hatası)
 - HATA (Hesap 3, kayıt 955c186): DURUM.md satırına tarih 15.12 yazıldı, doğrusu 16.12 (İstanbul saati gece yarısını geçmişti). Sebep: sistemin UTC tarihini (15.12) İstanbul tarihi sandım. Önlem: kayda tarih yazmadan önce TZ=Europe/Istanbul date ile tarih+saat alınır. Düzeltildi: 0db2b24. Hesap: 3
