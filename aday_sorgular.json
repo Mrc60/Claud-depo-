@@ -1,30 +1,37 @@
 {
  "bolum": "177",
- "tur": "2",
+ "tur": "3",
  "min_w": 500,
  "tekrar": 1,
  "sorgular": [
-  "Turkey in Photographs village filetype:bitmap",
-  "Turkey in Photographs farmer filetype:bitmap",
-  "Turkey in Photographs harvest filetype:bitmap",
-  "Turkey in Photographs tractor filetype:bitmap",
-  "Turkey in Photographs peasant filetype:bitmap",
-  "Turkey in Photographs plough filetype:bitmap",
-  "Anatolian peasants filetype:bitmap",
-  "köylü Anadolu filetype:bitmap",
-  "Türkiye köylüler filetype:bitmap",
-  "Turkish farmers oxen filetype:bitmap",
-  "threshing sledge Turkey filetype:bitmap",
-  "Bundesarchiv Türkei Bauern filetype:bitmap",
-  "Turkey village Library of Congress filetype:bitmap",
-  "Adnan Menderes 1946 filetype:bitmap",
-  "Demokrat Parti 1946 filetype:bitmap",
-  "İsmet İnönü 1945 filetype:bitmap",
-  "Celal Bayar 1946 filetype:bitmap",
-  "Turkish Grand National Assembly 1945 filetype:bitmap",
-  "Marshall Plan Turkey tractor filetype:bitmap"
+  "Bundesarchiv Türkei filetype:bitmap",
+  "Bundesarchiv Ankara filetype:bitmap",
+  "Turkey 1940s filetype:bitmap",
+  "Türkiye 1946 filetype:bitmap",
+  "Ankara 1945 filetype:bitmap",
+  "Köy Enstitüsü filetype:bitmap",
+  "Hasanoğlan Köy Enstitüsü filetype:bitmap",
+  "Turkish village 1950 filetype:bitmap",
+  "Turkish farmer filetype:bitmap",
+  "İsmet İnönü 1946 filetype:bitmap",
+  "Demokrat Parti filetype:bitmap",
+  "Turkish parliament 1946 filetype:bitmap",
+  "Turkey filetype:video 1940",
+  "Türkiye filetype:video",
+  "Turkey newsreel filetype:video",
+  "Turkish village filetype:video"
  ],
  "incele": [],
+ "pdf_tara": {
+  "sorgular": [
+   "Ulus 1945",
+   "Akşam 1945",
+   "Cumhuriyet 1945",
+   "Vatan 1945"
+  ],
+  "sayfa_gen": 420,
+  "en_fazla_dosya": 8
+ },
  "indir": [],
  "indir_genislik": 2400
 }
