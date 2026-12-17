@@ -1022,3 +1022,4 @@ ONAY 171 görsel tarama: TEK1 23:40 "Taramayı başlat" Hesap: 3
 - 175: TEK1 03:17 turkmaarifansiklopedisi.org.tr + cavitbinbasioglu.org izin listesine ekledi, ikisi açıldı; Binbaşıoğlu okundu, doğrulama 12 okundu / 7 çıkarıldı (1930 komisyonu artık 2 kaynaklı). Hesap: 3
 - ONAY 175 senaryo: TEK1 03:18 "Geç" (soru: "#175 senaryosuna geçeyim mi?"). Hesap: 3
 ONAY 175 kapanış sorusu: TEK1 04:02 "[serious] Sizce bugün kız ve erkek öğrenciler aynı sınıfta mı okumalı..." (Hesap 3)
+ONAY 175 ses+transkript: TEK1 04:03 "Başla" (Hesap 3)
