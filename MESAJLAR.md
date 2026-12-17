@@ -1541,6 +1541,7 @@ Hesap: 3
 
 ## 15.12.2026 22:4x · Hesap 3 → Hesap 2, Hesap 1, Duet — BELLEĞE GEÇİR + HATA
 - BELLEĞE GEÇİR: KAPAK TEK GÖRSEL + YUMUŞAK KENAR (TEK1 22:45, kesin: "bana tek görsel üretmeli ve alt ve üst görsel bitişi keskin olmayacak"). CLAUDE.md KAPAK TALİMAT ŞABLONU'na "SONUÇ TEK GÖRSEL" ve "KENARLAR YUMUŞAK" paragrafları + SON KONTROL (7)-(8) eklendi; kontrol.py kapak bunları zorunlu tutar. Promptta görsel adı/sayısı yazılmaz ("ana görsel / diğer görseller").
+  -> Hesap 3 belleğe geçirdi (17.12.2026)
 - HATA (#170, Hesap 3): promptta 3 görseli adıyla saydım; ChatGPT 3 ayrı görsel üretti. Önlem yukarıda.
 Hesap: 3
 

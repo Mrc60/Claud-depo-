@@ -24,7 +24,8 @@ GÖRSEL (eski not): TEK1 17.12 21:17: Atatürk görselleri senaryoya göre kulla
 | Kvergić'in 47 sayfalık tezi bütün dillerin Türkçeden geldiğini İDDİA ETMİYORDU; teori bu çalışmadan ilham aldı | Demir 2010 s.390 (okudum) | Aytürk 2009 (açılmadı) | çıkarıldı (tek okunmuş kaynak) |
 | Teoriye göre ilk insan için güneş her şeyden üstündü, ilk ses/kök "ağ"; kavramlar güneşten türedi | Özdemir 2023 s.20 (İnan 1936'dan) (okudum) | Demir 2010 s.391 (İnan 1936 s.3) (okudum) | okundu |
 | III. Türk Dil Kurultayı 24 Ağustos 1936'da Dolmabahçe'de toplandı; teori burada sunuldu | Özdemir 2023 s.21 (24-31 Ağustos) (okudum) | Demir 2010 s.390 (okudum) | okundu |
-| Teori Dil ve Tarih-Coğrafya Fakültesinde okutuldu | Demir 2010 s.390 (okudum) | Özdemir 2023 (İnan 1936 ders notları kaynakçada) (okudum) | okundu |
+| Teori üniversitede (Dil ve Tarih-Coğrafya Fakültesi) ders olarak okutuldu | Demir 2010 s.390 (okudum) | Özdemir 2023 s.20 + kaynakça: İnan 1936 Güneş-Dil Teorisi Üzerine Ders Notları (okudum) | okundu |
+| Teoriye göre bütün diller tek kaynaktan geldi; Demire göre bu kaynak Türkçe | Demir 2010 s.390-391 (okudum) | Özdemir 2023 s.21 ("bütün dillerin tek bir kaynaktan geldiği savunuldu") (okudum) | okundu |
 | "Ata = ağ+at+ağ" çözümlemesi kurultayda sunuldu | Özdemir 2023 s.22 (okudum) | - | çıkarıldı (tek okunmuş kaynak) |
 | Dilmen Atatürk'ün ölümünden sonra teori derslerine son verdi | Özdemir 2023 s.23 (Lewis aktarımı) (okudum) | - | çıkarıldı (tek kaynak, aktarım) |
 
@@ -38,7 +39,7 @@ Genspark 9 (uçak/uçku belgesi, Giese itirazı, İmer tablosunda dikkat); rapor
 
 ## Vurucu bilgiler
 - Bütün dillerin kaynağı ilk insanın güneşe bakıp çıkardığı "ağ" sesi diye anlatıldı | anahtar: ağ
-- Teori Viyanalı bir dilcinin Atatürk'e gönderdiği Fransızca çalışmadan ilham aldı | anahtar: Viyana
-- Teori üniversitede ders olarak okutuldu | anahtar: Fakülte
+- Teori yabancı bir dilcinin Atatürk'e gönderdiği Fransızca çalışmadan ilham aldı | anahtar: Fransızca
+- Teori üniversitede ders olarak okutuldu | anahtar: ders
 - Kelime kılavuzu taslağı gazetelerle halka sunuldu, herkesten öneri istendi | anahtar: gazete
 - en acı gerçek: (henüz okunmuş 2 kaynakla belgeli değil; yazarların "yırtınız atınız" notu ve anlaşılmayan ders kitapları raporlarda var, açılmadı)
