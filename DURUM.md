@@ -1032,3 +1032,4 @@ ONAY 175 video (eldeki görsellerle, 4 temsili sahne, Erenköy kupürü): TEK1 0
 - 17.12 20:11 (Hesap 3) #175: YT, TT, IG, Pinterest yayında; FB hâlâ yayınlanıyor. TikTok kapanış sorusu yazıldı (yorum 7720313638842221333), gizli DEĞİL; sabitleme TEK1. Hesap: 3
 - 17.12 20:3x (Hesap 3) #175 FB de yayında (5/5). HATA: solak (#151 bekletilen) tekrar önerildi, CLAUDE.md+HAFIZA ders. Hesap: 3
 ONAY 176 araştırma promptu (Güneş Dil Teorisi / öz Türkçe): TEK1 20:38 "5" (soru: "Yeni listeden hangisi olsun (1-5)?", 5 = Güneş Dil Teorisi) (Hesap 3)
+- 17.12 21:17 (Hesap 3) #176 TEK1 kararı: Atatürk görselleri senaryoya göre kullanılır ("Atatürk şöyle kullanalım senaryoya göre kullanalım"); Atatürk ile ilgili cümlede Atatürklü fotoğraf, ilgisiz cümlede Atatürksüz kopya. Hesap: 3

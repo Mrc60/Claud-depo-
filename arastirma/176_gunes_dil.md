@@ -4,7 +4,7 @@
 Ben okudum: Özdemir 2023 (Atatürk Dergisi 12/1, DergiPark PDF), Bayar 2016 (Bartın EF Dergisi 1/1, DergiPark PDF), Türkçeden Osmanlıcaya Cep Kılavuzu 1935 (archive.org OCR tam metin).
 Okunamadı: Şendeniz 2014 (ctad.hacettepe.edu.tr bu oturumda kapalı, 403). Aytürk 2009 (ZDMG) henüz açılmadı.
 
-GÖRSEL: taranmadı. Raporlarda aday: 1933 Dil Cemiyeti toplantısı ve 1936 kurultay fotoğrafları (hepsinde Atatürk VAR), Dilmen ve Tankut portreleri (TBMM albümü, 1930'lar), Agop Dilaçar (Akşam 29.8.1936), 1936 kurultay cildinden yabancı bilgin portreleri (Giese, Ross, Deny, Németh, Samoyloviç, Barenton, Okubo, Zajączkowski, Anagnostopoulos, Miyatev), Cep Kılavuzu 1935 sayfası (uçak/uçku), III. Kurultay zabıtları PDF, Ulus 20.12.1935 (Kvergić mektubu). Kvergić portresi yok.
+GÖRSEL: taranmadı. TEK1 17.12 21:17: Atatürk görselleri senaryoya göre kullanılır (Atatürkün rolü anlatılan cümlede Atatürklü, ilgisiz cümlede Atatürksüz kopya). Raporlarda aday: 1933 Dil Cemiyeti toplantısı ve 1936 kurultay fotoğrafları (hepsinde Atatürk VAR), Dilmen ve Tankut portreleri (TBMM albümü, 1930'lar), Agop Dilaçar (Akşam 29.8.1936), 1936 kurultay cildinden yabancı bilgin portreleri (Giese, Ross, Deny, Németh, Samoyloviç, Barenton, Okubo, Zajączkowski, Anagnostopoulos, Miyatev), Cep Kılavuzu 1935 sayfası (uçak/uçku), III. Kurultay zabıtları PDF, Ulus 20.12.1935 (Kvergić mektubu). Kvergić portresi yok.
 
 ## Doğrulama
 | iddia | kaynak 1 | kaynak 2 | durum |
