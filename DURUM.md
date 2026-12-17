@@ -1042,3 +1042,4 @@ ONAY 176 video: TEK1 00:15 "Üret" (soru: "#176 sahne planı uygun mu, videoyu �
 - 176 sahne 5 cemiyet_1933 renkli tonu: TEK1 18.12 "Olduğu gibi kalsın" (Hesap 3)
 ONAY 176 set: TEK1 01:12 "Setleri ver" (Hesap 3)
 - 18.12.2026 01:2x (Hesap 3) #176 set verildi (arastirma/set176.txt, kontrol.py set 0 hata, FB/IG 355 bayt, etiket 480; TESLİM-176-OK-6ebd5e r273). Kapak görselleri: 1 kurultay 1936 Atatürk, 2 kurultay salon 1936, 3 cemiyet 1933. Önerilen kapak renk: gün doğumu turuncusu #C8642A / saray kadifesi yeşili #2F5D50; ton sıcak akşam ışığı kâğıdı (son kapaklar mavi/kırmızı ailesindeydi). Başlık TEK1 onayı bekleniyor. Hesap: 3
+- 176 kapak: TEK1 01:16 "4" → DOLMABAHÇE'DE / ŞAŞIRTAN TEORİ; kapak renk: gün doğumu turuncusu #C8642A / saray kadifesi yeşili #2F5D50; ton sıcak akşam ışığı kâğıdı. Promptlar arastirma/176_kapak_prompt.txt + 176_kapak_tiktok_prompt.txt (kontrol.py kapak 0 hata). Hesap: 3
