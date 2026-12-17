@@ -1,29 +1,31 @@
 {
  "bolum": "176",
- "tur": "2",
+ "tur": "2b",
  "min_w": 600,
  "tekrar": 1,
- "sorgular": [
-  "Dil ve Tarih-Coğrafya Fakültesi",
-  "Dil ve Tarih Coğrafya Fakültesi Ankara 1930s",
-  "Birinci Türk Dili Kurultayı 1932",
-  "Türk Dili Kurultayı Dolmabahçe 1932",
-  "Hermann F. Kvergic",
-  "Hasan Reşit Tankut",
-  "Abdülkadir İnan",
-  "Türk Dil Kurumu Dolmabahçe 1936 kurultay"
- ],
+ "sorgular": [],
  "incele": [],
- "pdf_tara": {
-  "sorgular": [
-   "Güneş Dil Teorisi gazete 1936",
-   "Dil Kurultayı 1936 Akşam",
-   "Dil Kurultayı 1932 Cumhuriyet"
-  ],
-  "sayfa_gen": 420,
-  "en_fazla_dosya": 6
- },
  "indir": [
+  {
+   "file": "File:Aksam 1936 agustos 27.pdf",
+   "ad": "176_aksam_19360827_s1.jpg",
+   "sayfa": 1
+  },
+  {
+   "file": "File:Aksam 1936 agustos 27.pdf",
+   "ad": "176_aksam_19360827_s4.jpg",
+   "sayfa": 4
+  },
+  {
+   "file": "File:Aksam 1936 agustos 28.pdf",
+   "ad": "176_aksam_19360828_s1.jpg",
+   "sayfa": 1
+  },
+  {
+   "file": "File:Aksam 1936 agustos 29.pdf",
+   "ad": "176_aksam_19360829_s1.jpg",
+   "sayfa": 1
+  },
   {
    "file": "File:Ulus 1935 ilkkanun 20.pdf",
    "ad": "176_ulus_19351220_s1_buyuk.jpg",
