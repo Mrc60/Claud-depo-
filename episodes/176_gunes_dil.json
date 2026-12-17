@@ -1,0 +1,753 @@
+{
+ "series": "Sıradan Değil",
+ "voice": "ana",
+ "takip_cagrisi": false,
+ "surum": 1,
+ "episode": 176,
+ "slug": "gunes_dil",
+ "title": "Güneş Dil Teorisi",
+ "youtube_title": "",
+ "youtube_description": "",
+ "sources": [
+  "Özdemir 2023, Atatürk Dergisi",
+  "Demir 2010, U.Ü. FEF Sosyal Bilimler Dergisi",
+  "Bayar 2016",
+  "Türkçeden Osmanlıcaya Cep Kılavuzu 1935",
+  "Akşam 27-29 Ağustos 1936"
+ ],
+ "acilis": "BÜTÜN DİLLER\nTEK BİR SESTEN",
+ "dis_ses": {
+  "file": "assets/ses/176_gunes_dil.mp3",
+  "kesimler": [
+   [
+    [
+     0.0,
+     6.5
+    ]
+   ],
+   [
+    [
+     6.5,
+     11.72
+    ]
+   ],
+   [
+    [
+     11.72,
+     18.5
+    ]
+   ],
+   [
+    [
+     18.5,
+     25.62
+    ]
+   ],
+   [
+    [
+     25.62,
+     31.42
+    ]
+   ],
+   [
+    [
+     31.42,
+     37.92
+    ]
+   ],
+   [
+    [
+     37.92,
+     43.32
+    ]
+   ],
+   [
+    [
+     43.32,
+     47.92
+    ]
+   ],
+   [
+    [
+     47.92,
+     53.76
+    ]
+   ],
+   [
+    [
+     53.76,
+     58.8
+    ]
+   ],
+   [
+    [
+     58.8,
+     63.42
+    ]
+   ],
+   [
+    [
+     63.42,
+     68.88
+    ]
+   ],
+   [
+    [
+     68.88,
+     73.62
+    ]
+   ],
+   [
+    [
+     73.62,
+     79.1
+    ]
+   ],
+   [
+    [
+     79.1,
+     86.34
+    ]
+   ],
+   [
+    [
+     86.34,
+     91.16
+    ]
+   ]
+  ]
+ },
+ "segments": [
+  {
+   "say": "Dolmabahçe Sarayında, Atatürkün de bulunduğu bir kurultayda şaşırtıcı bir iddia savunuldu.",
+   "caption": "Dolmabahçe Sarayı'nda, Atatürk'ün de bulunduğu bir kurultayda şaşırtıcı bir iddia savunuldu.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Atatürk ve kurultaya gelen bilginler Dolmabahçede oturuyor",
+   "bolumler": [
+    {
+     "start": 0.0,
+     "end": 1.86,
+     "n": 2
+    },
+    {
+     "start": 1.86,
+     "end": 3.88,
+     "n": 5
+    },
+    {
+     "start": 3.88,
+     "end": 6.5,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/176_kurultay_1936_1.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Atatürk, Türk ve yabancı bilginlerle, Dolmabahçe Sarayı, 24-31 Ağustos 1936 · kamu malı",
+    "kaynak": "Atatürk, Türk ve yabancı bilginlerle, Dolmabahçe Sarayı, 24-31 Ağustos 1936 · kamu malı",
+    "lisans": "PD"
+   }
+  },
+  {
+   "say": "Bütün diller, ilk insanın güneşe bakıp çıkardığı tek bir sesten doğmuştu.",
+   "caption": "Bütün diller, ilk insanın güneşe bakıp çıkardığı tek bir sesten doğmuştu.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Atatürk biriyle konuşuyor, gazete fotoğrafı",
+   "bolumler": [
+    {
+     "start": 6.5,
+     "end": 7.72,
+     "n": 2
+    },
+    {
+     "start": 7.72,
+     "end": 9.56,
+     "n": 5
+    },
+    {
+     "start": 9.56,
+     "end": 11.72,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/176_aksam29_ust.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Üçüncü Dil Kurultayı, Akşam, 29 Ağustos 1936, kamu malı",
+    "kaynak": "Üçüncü Dil Kurultayı, Akşam, 29 Ağustos 1936, kamu malı",
+    "lisans": "PD"
+   }
+  },
+  {
+   "say": "O ses \"ağ\" idi. Üstelik bu fikir, Türkiyede üniversitede ders olarak okutuldu.",
+   "caption": "O ses \"ağ\" idi. Üstelik bu fikir, Türkiye'de üniversitede ders olarak okutuldu.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "kürsüde kâğıttan tez okuyan gözlüklü konuşmacı",
+   "bolumler": [
+    {
+     "start": 11.72,
+     "end": 14.06,
+     "n": 4
+    },
+    {
+     "start": 14.06,
+     "end": 15.2,
+     "n": 3
+    },
+    {
+     "start": 15.2,
+     "end": 18.5,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/176_aksam27_kursu.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.45,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Kurultayda tez okunurken, Akşam, 27 Ağustos 1936, kamu malı",
+    "kaynak": "Kurultayda tez okunurken, Akşam, 27 Ağustos 1936, kamu malı",
+    "lisans": "PD"
+   }
+  },
+  {
+   "say": "Bu fikrin adı Güneş Dil Teorisiydi. Hikâye ise dört yıl önce, 1932de başladı.",
+   "caption": "Bu fikrin adı Güneş Dil Teorisi'ydi. Hikâye ise dört yıl önce, 1932'de başladı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "kürsüde konuşan bir kişi",
+   "bolumler": [
+    {
+     "start": 18.5,
+     "end": 20.42,
+     "n": 5
+    },
+    {
+     "start": 20.42,
+     "end": 21.9,
+     "n": 1
+    },
+    {
+     "start": 21.9,
+     "end": 23.68,
+     "n": 5
+    },
+    {
+     "start": 23.68,
+     "end": 25.62,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/176_aksam28_kursu.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     0.5,
+     1
+    ],
+    "baslik": "Kurultayın dördüncü günü, Akşam, 28 Ağustos 1936, kamu malı",
+    "kaynak": "Kurultayın dördüncü günü, Akşam, 28 Ağustos 1936, kamu malı",
+    "lisans": "PD"
+   }
+  },
+  {
+   "say": "Türk Dili Tetkik Cemiyeti kuruldu ve aynı yıl ilk dil kurultayı toplandı.",
+   "caption": "Türk Dili Tetkik Cemiyeti kuruldu ve aynı yıl ilk dil kurultayı toplandı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "uzun masada cemiyet üyeleri toplantıda",
+   "bolumler": [
+    {
+     "start": 25.62,
+     "end": 28.16,
+     "n": 5
+    },
+    {
+     "start": 28.16,
+     "end": 29.8,
+     "n": 5
+    },
+    {
+     "start": 29.8,
+     "end": 31.42,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/176_cemiyet_1933.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.02,
+     0.04,
+     0.98,
+     0.96
+    ],
+    "baslik": "Türk Dili Tetkik Cemiyeti toplantısı, Dolmabahçe, 1933 · kamu malı",
+    "kaynak": "Türk Dili Tetkik Cemiyeti toplantısı, Dolmabahçe, 1933 · kamu malı",
+    "lisans": "PD",
+    "onay": {
+     "renkli": "TEK1 18.12 (Olduğu gibi kalsın: eski baskının kendi tonu)"
+    }
+   }
+  },
+  {
+   "say": "Ardından bir anket açıldı. Arapça ve Farsça sayılan sözlere öz Türkçe karşılık aranıyordu.",
+   "caption": "Ardından bir anket açıldı. Arapça ve Farsça sayılan sözlere öz Türkçe karşılık aranıyordu.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "masada kâğıtlarla çalışan komisyon üyeleri",
+   "bolumler": [
+    {
+     "start": 31.42,
+     "end": 33.44,
+     "n": 4
+    },
+    {
+     "start": 33.44,
+     "end": 35.54,
+     "n": 5
+    },
+    {
+     "start": 35.54,
+     "end": 37.92,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/176_aksam27_komisyon.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Kurultay komisyonu çalışırken, Akşam, 27 Ağustos 1936, kamu malı",
+    "kaynak": "Kurultay komisyonu çalışırken, Akşam, 27 Ağustos 1936, kamu malı",
+    "lisans": "PD"
+   }
+  },
+  {
+   "say": "Hazırlanan kılavuz taslağı gazetelerle halka sunuldu, herkesten öneri istendi.",
+   "caption": "Hazırlanan kılavuz taslağı gazetelerle halka sunuldu, herkesten öneri istendi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Ulus gazetesi birinci sayfası, Güneş Dil yazısı",
+   "bolumler": [
+    {
+     "start": 37.92,
+     "end": 40.54,
+     "n": 5
+    },
+    {
+     "start": 40.54,
+     "end": 41.44,
+     "n": 1
+    },
+    {
+     "start": 41.44,
+     "end": 43.32,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/176_ulus_19351220_s1.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Ulus gazetesi, 20 Aralık 1935, s.1 · kamu malı",
+    "kaynak": "Ulus gazetesi, 20 Aralık 1935, s.1 · kamu malı",
+    "lisans": "PD",
+    "yaklas": {
+     "hedef": [
+      0.78,
+      0.55
+     ],
+     "son": 0.4
+    }
+   }
+  },
+  {
+   "say": "Asıl kırılma ise 1935te geldi. Yabancı bir dilcinin",
+   "caption": "Asıl kırılma ise 1935'te geldi. Yabancı bir dilcinin",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Atatürk koltukta bilginlerle konuşuyor",
+   "bolumler": [
+    {
+     "start": 43.32,
+     "end": 46.76,
+     "n": 5
+    },
+    {
+     "start": 46.76,
+     "end": 47.92,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/176_kurultay_1936_2.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     0.55,
+     1
+    ],
+    "baslik": "Atatürk, Türk ve yabancı bilginlerle, Dolmabahçe Sarayı, 1936 · kamu malı",
+    "kaynak": "Atatürk, Türk ve yabancı bilginlerle, Dolmabahçe Sarayı, 1936 · kamu malı",
+    "lisans": "PD"
+   }
+  },
+  {
+   "say": "Fransızca bir çalışması Atatürke gönderildi ve teori bu çalışmadan ilham aldı.",
+   "caption": "Fransızca bir çalışması Atatürk'e gönderildi ve teori bu çalışmadan ilham aldı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Atatürk elinde kâğıt okuyor",
+   "bolumler": [
+    {
+     "start": 47.92,
+     "end": 50.92,
+     "n": 5
+    },
+    {
+     "start": 50.92,
+     "end": 53.12,
+     "n": 5
+    },
+    {
+     "start": 53.12,
+     "end": 53.76,
+     "n": 1
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/176_aksam27_ust.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     0.62,
+     1
+    ],
+    "baslik": "Atatürk kurultay arasında bir kâğıdı inceliyor, karşısında Dilmen · Akşam, 27 Ağustos 1936, kamu malı",
+    "kaynak": "Atatürk kurultay arasında bir kâğıdı inceliyor, karşısında Dilmen · Akşam, 27 Ağustos 1936, kamu malı",
+    "lisans": "PD"
+   }
+  },
+  {
+   "say": "Teoriye göre ilk insan için güneş her şeyden üstündü. Işık,",
+   "caption": "Teoriye göre ilk insan için güneş her şeyden üstündü. Işık,",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "kurultay salonunda masada oturanlar ve ayaktakiler",
+   "bolumler": [
+    {
+     "start": 53.76,
+     "end": 55.82,
+     "n": 5
+    },
+    {
+     "start": 55.82,
+     "end": 57.96,
+     "n": 4
+    },
+    {
+     "start": 57.96,
+     "end": 58.8,
+     "n": 1
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/176_aksam28_ust.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Kurultayın dördüncü günü, Akşam, 28 Ağustos 1936, kamu malı",
+    "kaynak": "Kurultayın dördüncü günü, Akşam, 28 Ağustos 1936, kamu malı",
+    "lisans": "PD"
+   }
+  },
+  {
+   "say": "ateş, su, hatta Tanrı kavramı bile güneşten türemişti.",
+   "caption": "ateş, su, hatta Tanrı kavramı bile güneşten türemişti.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "kürsüde konuşan kadın delege",
+   "bolumler": [
+    {
+     "start": 58.8,
+     "end": 59.5,
+     "n": 1
+    },
+    {
+     "start": 59.5,
+     "end": 60.18,
+     "n": 1
+    },
+    {
+     "start": 60.18,
+     "end": 62.24,
+     "n": 5
+    },
+    {
+     "start": 62.24,
+     "end": 63.42,
+     "n": 1
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/176_aksam27_sabahat.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Kurultayda kürsüde konuşan bir delege, Akşam, 27 Ağustos 1936, kamu malı",
+    "kaynak": "Kurultayda kürsüde konuşan bir delege, Akşam, 27 Ağustos 1936, kamu malı",
+    "lisans": "PD"
+   }
+  },
+  {
+   "say": "Bütün dillerin de tek bir kaynaktan, Türkçeden geldiği savunuldu. 24 Ağustos",
+   "caption": "Bütün dillerin de tek bir kaynaktan, Türkçeden geldiği savunuldu. 24 Ağustos",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "salonda geniş grup oturuyor, Atatürk ortada",
+   "bolumler": [
+    {
+     "start": 63.42,
+     "end": 64.9,
+     "n": 5
+    },
+    {
+     "start": 64.9,
+     "end": 65.84,
+     "n": 1
+    },
+    {
+     "start": 65.84,
+     "end": 68.04,
+     "n": 3
+    },
+    {
+     "start": 68.04,
+     "end": 68.88,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/176_kurultay_1936_3.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Atatürk, Türk ve yabancı bilginlerle, Dolmabahçe Sarayı, 1936 · kamu malı",
+    "kaynak": "Atatürk, Türk ve yabancı bilginlerle, Dolmabahçe Sarayı, 1936 · kamu malı",
+    "lisans": "PD"
+   }
+  },
+  {
+   "say": "1936da Dolmabahçede açılan üçüncü kurultayda teori,",
+   "caption": "1936'da Dolmabahçe'de açılan üçüncü kurultayda teori,",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Atatürk masada oturuyor, arkada ayakta bekleyenler",
+   "bolumler": [
+    {
+     "start": 68.88,
+     "end": 73.12,
+     "n": 5
+    },
+    {
+     "start": 73.12,
+     "end": 73.62,
+     "n": 1
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/176_kurultay_hamit_dilmen.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.45,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Atatürk, Abdülhak Hamit ve İbrahim Necmi Dilmen ile, Dolmabahçe, 1936 · kamu malı",
+    "kaynak": "Atatürk, Abdülhak Hamit ve İbrahim Necmi Dilmen ile, Dolmabahçe, 1936 · kamu malı",
+    "lisans": "PD"
+   }
+  },
+  {
+   "say": "yerli ve yabancı dilcilerin önünde sunuldu. Sizce Güneş Dil Teorisi",
+   "caption": "yerli ve yabancı dilcilerin önünde sunuldu. Sizce Güneş Dil Teorisi",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "yabancı bilgin Ross portresi",
+   "bolumler": [
+    {
+     "start": 73.62,
+     "end": 75.86,
+     "n": 5
+    },
+    {
+     "start": 75.86,
+     "end": 76.98,
+     "n": 1
+    },
+    {
+     "start": 76.98,
+     "end": 79.1,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/176_ross.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Edward Denison Ross, 1936 Kurultay cildi · kamu malı",
+    "kaynak": "Edward Denison Ross, 1936 Kurultay cildi · kamu malı",
+    "lisans": "PD",
+    "odak_y": 0.2
+   }
+  },
+  {
+   "say": "bilimsel bir arayış mıydı, yoksa millî bir kimlik arayışı mı? Düşüncelerinizi yorumlarda paylaşın.",
+   "caption": "bilimsel bir arayış mıydı, yoksa millî bir kimlik arayışı mı? Düşüncelerinizi yorumlarda paylaşın.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "yabancı bilgin Giese portresi",
+   "bolumler": [
+    {
+     "start": 79.1,
+     "end": 80.78,
+     "n": 4
+    },
+    {
+     "start": 80.78,
+     "end": 83.06,
+     "n": 5
+    },
+    {
+     "start": 83.06,
+     "end": 83.18,
+     "n": 1
+    },
+    {
+     "start": 83.18,
+     "end": 86.34,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/176_giese.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Friedrich Giese, 1936 Kurultay cildi · kamu malı",
+    "kaynak": "Friedrich Giese, 1936 Kurultay cildi · kamu malı",
+    "lisans": "PD",
+    "odak_y": 0.2
+   }
+  },
+  {
+   "say": "Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "caption": "Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Dilaçar konuşurken portre",
+   "bolumler": [
+    {
+     "start": 86.34,
+     "end": 88.42,
+     "n": 3
+    },
+    {
+     "start": 88.42,
+     "end": 90.44,
+     "n": 5
+    },
+    {
+     "start": 90.44,
+     "end": 91.16,
+     "n": 1
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/176_dilacar.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Agop Dilaçar, Akşam 29 Ağustos 1936 · kamu malı",
+    "kaynak": "Agop Dilaçar, Akşam 29 Ağustos 1936 · kamu malı",
+    "lisans": "PD",
+    "odak_y": 0.2
+   }
+  }
+ ]
+}
