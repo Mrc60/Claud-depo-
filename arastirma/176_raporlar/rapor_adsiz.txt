@@ -1,0 +1,288 @@
+# GÜNEŞ DİL TEORİSİ VE ÖZ TÜRKÇE (1932-1938)
+## YouTube Shorts için kaynak etiketli araştırma raporu
+
+**Etiket anahtarı:** `[okudum]` = kaynağı kendim açtım ve metni okudum. `[aktarım: X]` = metni görmedim, X'in aktardığı haliyle veriyorum. `[doğrulanamadı]` = teyit edemedim.
+
+---
+
+## 0. AÇILIŞ: En şaşırtıcı 3 doğrulanmış bilgi
+
+**1) Teorinin "mucidi" sayılan Kvergić'in yazılarında "güneş" yok.**
+Kvergić'in Atatürk'e gönderdiği ilk kısa yazıda "güneş" kelimesi hiç geçmiyor; ikinci yazıda yaklaşık 300 sayfada yalnızca bir kez, o da anlamsız bir yerde geçiyor. Yine de 1936 kurultayındaki konuşmasında güneşin dilin ilk sebebi olduğunu söylüyor. Aytürk bunu "teorinin mucidi Kvergić değildi" tezinin dayanağı yapıyor. `[okudum: Aytürk 2009, s. 27, dipnot 21]`
+
+**2) "Sözcük" ve "uçak", 1930'ların TDK türetmesi değil.**
+- "sözcük": 1680'de Meninski'de "kelimecik" anlamında kayıtlı; bugünkü "kelime" anlamını Dil Devrimi'nin ikinci evresinde, muhtemelen Fransızca *vocable* etkisiyle kazanmış; TDK sözlüğünün 1969 baskısından önce sözlüklerde görünmüyor. Türetenin Melih Cevdet Anday olduğu "söylenir" (yani rivayet). `[okudum: Nişanyan Sözlük, "sözcük"]`
+- "uçak": ilk tanıklama 1928, Mahmut Afif'in *Dilimizi Nasıl Türkçeleştireceğiz* adlı kitabı; sonra Milliyet 1929, Cumhuriyet 1932, ancak ondan sonra Cep Kılavuzu 1935. Yani TDK kurulmadan önce de kullanımda. `[okudum: Nişanyan Sözlük, "uçak"]`
+
+**3) Kurultay zabıtları teoriyi "onaylamıyor", üstelik bunu kendi metniyle belli ediyor.**
+Güneş-Dil komisyonu raporunun 5. maddesi, yabancı bilginlerin teoriyi onayladığını değil, "bu kadar az zamanda tamamiyle tetkiki mümkün olamıyacağını dikkate alarak" ülkelerine dönünce çalışacaklarını "beyan ettiklerini" yazıyor. Aytürk, kurultayın "zar zor gizlenen bir mahcubiyet atmosferi" içinde bittiğini, bir konuğun teorinin bilimselliğini açıkça sorguladığını, bazılarının komisyon tartışmalarına hiç katılmadığını belirtiyor. `[okudum: Komisyon raporu, md. 5; Aytürk 2009, s. 23]`
+
+---
+
+## 1. ÖZ TÜRKÇE HAREKETİ: Kronoloji ve sayılar
+
+**Kuruluş.** Türk Dili Tetkik Cemiyeti (TDTC) 12 Temmuz 1932'de kuruldu. `[okudum: Balyemez 2017, s. 118; Bayar 2016, s. 37]` Kurum adı 1934'te Türk Dili Araştırma Kurumu (TDAK), 1936'da Türk Dil Kurumu (TDK) oldu. `[okudum: Balyemez 2017, s. 118]`
+
+**I. Türk Dili Kurultayı: 26 Eylül - 5 Ekim 1932, Dolmabahçe.** `[okudum: Özdemir 2023, s. 20; Çetin 2026, s. 10]` Açılış gündemi "Türk dilinin dünya dilleri arasındaki yeri". `[okudum: Çetin 2026, s. 10]` Kurultayda sunulan yaklaşık 30 bildirinin 9'u Türkçenin öteki dillerle ilişkisi üzerineydi; Saim Ali (Dilemre) Bey'in Türkçe ile Hint-Avrupa dillerinin ortaklığına dair bildirisi dikkat çekti. `[okudum: Çetin 2026, s. 10]`
+*Çelişki:* Kurultayın bitiş tarihi kaynaklarda 5 Ekim (Özdemir, Çetin) ve 6 Ekim (Bayar) olarak farklı veriliyor.
+
+**Dil Anketi.** 12 Mart 1933'te başladı, 2 Temmuz 1933'te bitti; 1382 Arapça ve Farsça kelimeye Türkçe karşılık arandı. `[okudum: Balyemez 2017, s. 118]` Çetin bitişi 3 Temmuz 1933 diyor. `[okudum: Çetin 2026, s. 11]` Gazetelerde dil köşeleri açıldı, günde 10-15 kelime verilerek anket yürütüldü. `[okudum: Bayar 2016, s. 38]`
+
+**II. Türk Dili Kurultayı: 18-23 Ağustos 1934.** `[okudum: Özdemir 2023, s. 20]` Bu kurultayda Tarama Dergisi'nin yayımı duyuruldu ve özleştirmedeki aşırılıklara karşı tedbir alındı. `[okudum: Özdemir 2023, s. 20; Bayar 2016, s. 39]`
+
+**Tarama Dergisi.** Tam adı *Osmanlıcadan Türkçeye Söz Karşılıkları Tarama Dergisi*. İlk fasikül Nisan 1934'te çıktı; fasiküller 1934 yazında tamamlanıp ciltlendi. I. cilt karşılıkları, II. cilt Türkçeden Osmanlıcaya indeksi içerir. `[okudum: Balyemez 2017, s. 118-119]` Özdemir derginin çıkışını II. Kurultay sonrasına (Ağustos 1934 sonrası) veriyor, bu bir çelişki. `[okudum: Özdemir 2023, s. 21]`
+Derginin önsözü, derginin bir "karar listesi" olmadığını açıkça yazıyor: *"Bir sözün dergide bulunması, o sözün dilimize gireceği manasını anlatmaz. Dergideki sözler öz türkçe karşılık arıyanların seçmesine arzedilmiş ham veya az işlenmiş malzeme demektir."* `[okudum: Çetin 2026, s. 10, TDTC 1934 önsözünden alıntı]`
+
+**Cep Kılavuzu.** İki cilt: *Osmanlıcadan Türkçeye Cep Kılavuzu* (komisyon çalışması 25 Mart 1935'te tamamlandı) ve *Türkçeden Osmanlıcaya Cep Kılavuzu* (19 Temmuz 1935'te tamamlandı). `[okudum: Bayar 2016, s. 39]` Satışa çıkış: 26 Eylül 1935, Dil Bayramı günü. `[okudum: Balyemez 2017, s. 119]` *Türkçeden Osmanlıcaya Cep Kılavuzu*'nda **8752 kelime** var: 4696'sı zaten kullanılan arı Türkçe kelime, bunlardan **1735** türetme; Türkiye dışından alınan **415** kelimeden **450** yeni kelime; Türkçeleşmiş sayılan **583** kelimeden **873** yeni kelime. `[okudum: Bayar 2016, s. 39-40]`
+*Uyarı:* Bu sayılar toplandığında 8752 tutmuyor (4696+1735+450+873 = 7754). Bayar'ın aktardığı dökümün kendi içinde tutarsızlığı var, raporda bu şekilde kullanılmalı.
+
+**Gazetelere talimat verildi mi? Belgeli olarak EVET, üç ayrı mekanizma:**
+1. **Kılavuz sözleri listeleri:** 25 Mart - 4 Mayıs 1935 arasında gazetelerde yayımlandı. `[okudum: Balyemez 2017, s. 119]`
+2. **"Her Gün Beş Kelime":** TDAK gazete ve mecmualara her gün beş kelimelik liste gönderdi ve "bundan sonra gazetelerde eski kelimeler yerine bu yeni kelimelerin kullanılması istendi". İlk liste 16 Mayıs 1935'te gazetelerde yayımlandı. `[okudum: Balyemez 2017, s. 119]`
+3. **İllere talimatname:** TDTC illere talimatnameler gönderdi. `[okudum: Balyemez 2017, s. 120]`
+Ayrıca Cep Kılavuzu'nun önsözünde 26 Eylül 1935 günü gazetelere bir bildiri verildiği yazılı. `[aktarım: PDF arama özeti; nüsha taranmış olduğu için önsözün tamamını okuyamadım]`
+
+**Basına yansıyan kendi kendine sansür örneği (belgeli):** Hüseyin Cahit Yalçın, *Fikir Hareketleri*'ndeki kelime listelerinin sonuna şu notu koydu: *"Mecmuamıza gönderilecek yazılarda bu kelimelerin Osmanlıcaları kullanılmamasını rica ederiz."* `[okudum: Kerimoğlu 2008, s. 107-108, Yalçın'ın "Birinci Liste"si, Fikir Hareketleri, S. 84, 30 Mayıs 1935, s. 92]`
+
+**Gazete adları da değişti:** Hakimiyeti Milliye 28 Kasım 1934'ten itibaren *Ulus*, Vakit 22 Kasım 1934'ten itibaren *Kurun* adını aldı; Kurun 1 Ocak 1939'da yeniden *Vakit* oldu. `[okudum: Balyemez 2017, s. 122 dipnot; Çetin 2026, s. 8, 11]`
+
+---
+
+## 2. GÜNEŞ DİL TEORİSİ: İddia, kaynak, kurultay
+
+**Temel iddia.** Dilin doğuşunda esas unsur güneştir; ilk insanlar güneşe bakan ilk varlıklardır ve ilk söz güneşe verilen addır. Abdülkadir İnan'ın 1936 tarihli ders notlarına dayanarak sıralanan altı kavram grubu: (1) güneşin kendisi, Allah, yükseklik, çokluk, kudret; (2) ışık, parlaklık; (3) sıcaklık, ateş; (4) hareket, zaman, mesafe, yer, toprak, gıda, hayat, büyüme; (5) renk, su; (6) ses, söz. `[okudum: Özdemir 2023, s. 20, İnan 1936, s. 3'ten alıntı]` İlk kelimenin "ağ" olması, bu seslerin hançereden en kolay çıkan sesler olmasıyla açıklanıyordu. `[aktarım: Türk Maarif Ansiklopedisi, "Güneş-Dil Teorisi" maddesi; madde gövdesini açamadım, yalnızca arama özetini gördüm]`
+
+**Teorinin yazılı ilk kamuya açık metni.** 1935'te *Ulus* gazetesinde imzasız yayımlandı, aynı yıl *Etimoloji, Morfoloji ve Fonetik Bakımından Türk Dili* adıyla broşür olarak basıldı ve Kvergić'e de gönderildi. `[okudum: Aytürk 2009, s. 29, dipnot 33]`
+
+**Kvergić'in rolü, belgelerle:**
+- İlk temas Ocak 1935: yazısını önce Ahmet Cevat Emre'ye, sonra doğrudan Atatürk'e gönderdi. `[okudum: Aytürk 2009, s. 27]`
+- Gönderdiği metin: *La psychologie de quelques éléments des langues turques*, Fransızca aslından 47 sayfalık daktilo Türkçe çevirisi, Atatürk Kitaplığı, Anıtkabir No: 1846; üst yazı 30 İkincikanun 1935 (30 Ocak 1935) tarihli. `[okudum: Aytürk 2009, s. 27, dipnot 21]`
+- Teori onun "dışarıdan getirdiği" bir şey değil: Aytürk, TDK arşiv belgelerine dayanarak Kvergić'in ancak 1935'in son aylarında, teorinin esasları zaten kurulduktan sonra "devşirildiğini" söylüyor. `[okudum: Aytürk 2009, s. 29-30]`
+- Maddi ilişki: Viyana büyükelçiliği üzerinden kendisine TDK'den gelen paranın 2116 şilininin 1000'ini elden aldı, kalanı iş bitince verilecekti; ayrıca sağlık masrafları için elçiliğe "ilave 600 Türk lirası" gönderildi. `[okudum: Aytürk 2009, s. 29, dipnot 31; s. 28]`
+- Kvergić 1937'de Ankara'daki derslerinden sonra Viyana'ya döndü; 1947'de Londra'dan yazıyordu. `[okudum: Aytürk 2009, s. 30, dipnot 35]`
+- **Dönemin gazetesinde belge:** *Ulus*, 20 İlkkanun (Aralık) 1935, Kvergić'in TDK'ye mektubunu yayımlıyor: *"(Güneş-Dil) teorisinin inkişafına ve tatbikine çalışmak benim için de en büyük ve şerefli zevklerden biri olacaktır. Çünkü bu yoldaki çalışmalar, klasik dilcilik görüşlerinden uzaklaşmak demektir."* `[okudum: Ulus, 20 İlkkanun 1935, OCR metni, Wikimedia Commons dosyası]`
+
+**Teorinin "sahibi" kim?** İbrahim Necmi Dilmen'in Meksika'daki elçi Tahsin Mayatepek'e yazdığı mektuba göre teori "geçen yaz [1935] Florya deniz hamamında" doğmuştur; Atatürk adının mucit olarak anılmasını istemediği için gazetelerde "Türk dehası tarafından bulundu" denmiştir. `[okudum: Aytürk 2009, s. 30, TDK arşivi Belge VII; Aytürk'ün İngilizce çevirisi üzerinden]`
+
+**III. Türk Dil Kurultayı: 24-31 Ağustos 1936, Dolmabahçe.** `[okudum: Özdemir 2023, s. 21; Komisyon raporu başlığı]` Bazı kaynaklar 31 Ağustos - 5 Eylül 1936 veriyor, bu bir çelişki olarak not edilmeli. `[doğrulanamadı: 31 Ağustos-5 Eylül versiyonu]`
+
+**Davet edilen yabancı bilginler: zabıttaki liste 15 isim.** Kurultay zabıtlarının "Üçüncü Türk Dil Kurultayına Türk Dil Kurumunun davetiyle gelen ecnebi bilginler" listesi: Prof. Anagnastopulos (Atina), Dr. Bartalini (İstanbul Ü.), Dr. Bombaci (Napoli), Sir Denison Ross (Londra), Prof. Gabidullin (Moskova), Dr. Giese (Prusya Akademisi), Père Hilaire de Barenton (Fransız Sümerolog), Prof. Jean Deny (Paris), Dr. Kvergic (Viyana), Prof. Koji Okubo (Japonya), Prof. Meşçeninof (SSCB İlimler Akademisi), Dr. Miater (Sofya), Prof. Németh Gyula (Budapeşte), Prof. Samoyloviç (SSCB), Prof. Zayançkovski (Varşova). `[okudum: Üçüncü Türk Dil Kurultayı 1936, s. vi, Vikikaynak transkripsiyonu]`
+*Çelişki:* Türk Maarif Ansiklopedisi "on üç yabancı dil bilgini" diyor. `[aktarım: arama özeti]` Zabıttaki liste 15 isim; kaçının fiilen katıldığı ayrıca doğrulanmalı.
+
+**Ne dediler?**
+- Komisyon raporunun kendi ifadesi: yabancı bilginlerin bir kısmı "pek çok noktalar üzerinde Türk arkadaşlarının görüşleriyle mutabakatlarını bildirdiler"; diğerleri "bu kadar az bir zamanda" teorinin incelenemeyeceğini söyleyip memleketlerine dönünce çalışacaklarını beyan ettiler; hepsi "etütler neşredeceklerini vadederler". `[okudum: Komisyon raporu, md. 5]`
+- Aytürk'ün zabıt okuması: kurultay "zar zor gizlenen bir mahcubiyet" havasıyla bitti; bir konuk teorinin bilimselliğini açıkça sorguladı; bazıları komisyon tartışmalarına katılmadı; verilen sözler tutulmadı. `[okudum: Aytürk 2009, s. 23; kaynak olarak zabıtlar s. 449-451 ve Bozarslan 2007'yi gösteriyor]`
+- Père Hilaire de Barenton, tüm dillerin kaynağı olarak Sümerceyi gösterdi. `[okudum: Özdemir 2023, s. 23, zabıtlar ss. 300-302'den]`
+- Kvergić kurultayın son konuşmacısı olarak Güneş-Dil'i anlattı. `[okudum: Özdemir 2023, s. 23, zabıtlar ss. 328-329'dan]`
+- Kurultaydaki tipik örnekler: Vecihe Kılıçoğlu "ata" kelimesini Bask *aita* = ay+at+ağ, Sümerce *adda* = ağ+ad+ağ, Grek *atta* = ağ+at+ağ gibi çözümledi; Sabahat Türkan "Halicarnasse"yi "sulu karnak" olarak açıkladı; Kemal Emin Bara Arapçadaki birçok kelimenin Türkçe olduğunu savundu. `[okudum: Özdemir 2023, s. 22-23, zabıtlar ss. 84-86, 140, 180'den]`
+
+**Basındaki tanıtım kampanyası (tarihleriyle):** Ulus'ta "Dil Hakkında Etimolojik Bir Anket" 4 Ekim 1935; ankette "akşam, akşamleyin, sabah, sabahleyin" incelendi; 31 Ekim 1935'te "dil, diş, dudak, ağız, gırtlak, alın, burun, göz"; 22 Kasım 1935'te "şimal/nord, şark/doğu, garp/batı, cenup/sud"; 24 Kasım 1935'te İsmail Hami Danişmend'in "İlk Tenkit"i; 25 Kasım 1935'te Abdülkadir İnan'ın yazısı; 4 Aralık 1935'te "honor, saha, şimal, nort, sol, onur"; 8-11 Aralık 1935'te şahıs zamirleri; 12-13 Aralık 1935'te "V+Ğ kanunu"; 14-15 Aralık 1935'te "ateş" kelimesinin farklı dillerdeki karşılıkları. `[okudum: Özdemir 2023, s. 21-22, Ulus gazetesi künyeleriyle]`
+
+---
+
+## 3. TEORİNİN İŞLEVİ: Özleştirmeyi frenledi mi?
+
+**Belgeli taraf 1, fren tezi:** Şendeniz, teorinin 1930'ların başındaki "dilde tasfiyecilik" aşırılığının önüne geçilmesine katkı sağladığını yazıyor. `[okudum: Şendeniz 2014, s. 312]` Çetin de 1934 sonrası özleştirmeciliğin "daha mutedil" davrandığını, Akalın'ın bu dönemi "mutedil özleştirmecilik, tereddüt dönemi" diye adlandırdığını aktarıyor. `[okudum: Çetin 2026, s. 10-11]` Ayrıca: "Bu vazgeçişte bütün dillerin Türkçe kökenden çıktığı düşüncesi ve bu düşünceyi daha düzenli hâle getiren Güneş-Dil Teorisi, başarısızlığı örten bir kurtarıcı olmuştur." `[okudum: Çetin 2026, s. 23]`
+
+**Belgeli taraf 2, itiraz:** Aytürk, bu tezi savunanlarla "bu iddiayı şiddetle reddedenler" arasında bir ayrım olduğunu açıkça yazıyor. `[okudum: Aytürk 2009, s. 24]` Yani "teori fren oldu" görüşü akademide tartışmalı, kesin değil.
+
+**"Yabancı sanılan kelimeler aslında Türkçe" görüşüyle geri kabul belgeli mi? EVET:**
+- Kurun gazetesi 1 Ocak 1939'da yeniden Vakit adını aldığı nüshada, her sözün kökeni Türkçe kabul edildiği için kelimelerin dilden atılmasına gerek kalmadığını yazıyor. `[okudum: Çetin 2026, s. 23]`
+- Aynı gazetede 1934'te kullanılan "angı" ve "ulusal" kelimeleri 27 Teşrinisani (Kasım) 1938 tarihli haberlerde "hatıra" ve "millî" olarak geri dönmüş durumda. `[okudum: Çetin 2026, s. 23]`
+- Teorinin zirvesinde Arapça kelimelerin Türkçe kökenli olduğu iddiası kurultayda açıkça savunuldu (Kemal Emin Bara, Naim Hazım Onat). `[okudum: Özdemir 2023, s. 23]`
+
+---
+
+## 4. KELİMELER: Tutanlar, tutmayanlar, tepkiler
+
+**Tutan ve bugün yaşayan, ilk tanıklama tarihiyle:**
+| Kelime | İlk tanıklama | Yerine geçtiği | Kaynak |
+|---|---|---|---|
+| okul | Haziran 1934'te "okulağ/okula" olarak Tarama Dergisi 5. fasikül; "okul" yazımı 1935'e doğru; Cep Kılavuzu 1935 | mektep | `[okudum: Balyemez 2017, s. 121-124; Nişanyan "okul"]` |
+| yazar | Cep Kılavuzu 1935 | muharrir | `[okudum: Nişanyan "yazar"]` |
+| öğretmen | Cumhuriyet gazetesi 1935 | muallim | `[okudum: Nişanyan "öğretmen"]` |
+| sorun | Cep Kılavuzu 1935 | mesele | `[okudum: Nişanyan "sorun"]` |
+| uçak | 1928 (Mahmut Afif), 1929, 1932, Cep Kılavuzu 1935 | tayyare | `[okudum: Nişanyan "uçak"]` |
+| egemen, egemenlik | 30 Mayıs 1935, Hüseyin Cahit'in listesi | hâkim, hâkimiyet | `[okudum: Kerimoğlu 2008, s. 107]` |
+| özgür | 30 Mayıs 1935, aynı liste | serbest | `[okudum: Kerimoğlu 2008, s. 107]` |
+| bayındır, bayındırlık | 6 Haziran 1935, ikinci liste | mamur, nafıa | `[okudum: Kerimoğlu 2008, s. 108]` |
+| duygu | 1732'de başka anlamda kayıtlı; bugünkü anlamda Cumhuriyet 1935 | his | `[okudum: Nişanyan "duygu"]` |
+| sözcük | 1680 "kelimecik"; bugünkü anlamı 20. yy ortası, sözlüklere 1969'da | kelime | `[okudum: Nişanyan "sözcük"]` |
+
+**Tutmayanlar, belgeli örnekler:**
+- Cep Kılavuzu'nda teklif edilip bugüne gelmeyenler: "acamı" (acemî), "aram" (âram), "aşık" (âşık) gibi biçimler. `[okudum: Bayar 2016, s. 40-41]` Bu örnekler daha çok imla düzeltmesi niteliğinde; "uydurma kelime" iddiası için zayıf kanıt.
+- Hüseyin Cahit'in önerdiği kelimelerin bir kısmı tutmadı ve kendisi de eski biçimlere döndü. `[okudum: Kerimoğlu 2008, s. 111]`
+- Alay konusu olan kelimelerin tek tek listesi için güvenilir, birincil dayanaklı bir döküm bulamadım. `[doğrulanamadı]`
+
+**Tepkiler (belgeli):**
+- Hüseyin Cahit Yalçın, dilin "içtimaî bir hadise" olduğunu, zorla yenilik yapılamayacağını savundu: *"Kimsenin zevkini birden bire değiştiremeyiz... Ona can verecek şey karşımızdakilerin gösterecekleri tasvipten ibarettir."* `[okudum: Kerimoğlu 2008, s. 111]`
+- Kurultaya katılmak için bildiri gönderirken komisyona şu notu ekledi: *"Eğer Atatürk bu kurultayda belli bir maksat elde etmek istiyor da benim yazdıklarım güçlük çıkarma mahiyetinde ise yırtınız, atınız."* `[okudum: Kerimoğlu 2008, s. 112]` Falih Rıfkı'nın "hiç okutmamak" önerisini Atatürk kabul etmedi. `[okudum: Kerimoğlu 2008, s. 112]`
+- Gazete ile halk dili arasındaki uçurum: Kurun'da yeni kelimeler büyük ölçüde köşe yazılarıyla sınırlı kaldı, haberlerde ve tefrikalarda günlük dil sürdü. `[okudum: Çetin 2026, s. 22-23]`
+
+---
+
+## 5. BIRAKILIŞ
+
+- Teori, Atatürk'ün ölümünden önce sönümlenmeye başladı; ölümünden sonra terk edildi. `[okudum: Şendeniz 2014, s. 320]`
+- Aytürk: Kurultayın hayal kırıklığından sonra konu sessizce gündemden düşürüldü; teorinin basında ve TDK bülteninde anılma sıklığı azaldı; Atatürk'ün 1938'deki ölümünden sonra "basitçe unutuldu". `[okudum: Aytürk 2009, s. 23]`
+- İbrahim Necmi Dilmen, Atatürk'ün ölümünden sonra teoriyle ilgili derslerine son verdi. `[aktarım: Özdemir 2023, s. 23, Lewis 1999, s. 73 üzerinden]`
+- Dilmen'e teori sorulduğunda verdiği cevap: *"Güneşimiz öldükten sonra teorisi mi kalır?"* `[aktarım: Şendeniz 2014, s. 320; kaynak dipnotu verilmemiş]`
+- Ders kitaplarından ve resmî yayınlardan çıkarılma tarihi için kesin bir belge bulamadım. `[doğrulanamadı]`
+- Teoriyi savunanların sonraki durumu: Kvergić Viyana'ya döndü, 1947'de Londra'daydı. `[okudum: Aytürk 2009]` Türk dilcilerin bireysel akıbetleri (görevden alınma vb.) için belge bulamadım. `[doğrulanamadı]`
+
+---
+
+## 6. RAKAMLAR
+
+**Söz varlığındaki değişim, yıl yıl (Cumhuriyet gazetesi haber dili, sözcük sayımı):**
+| Yıl | Türkçe % | Arapça % | Farsça % |
+|---|---|---|---|
+| 1930 | 36,6 | 53,6 | 2 |
+| 1932 | 40 | 46 | 4 |
+| 1934 | 37,6 | 49 | 2 |
+| 1935 | 63 | 22 | 3 |
+| 1936 | 45 | 42 | 3 |
+| 1939 | 45,6 | 37,8 | 5,3 |
+| 1945 | 55 | 32 | 3,3 |
+| 1965 | 57 | 26,8 | 1 |
+`[okudum: İmer, TDAY-Belleten 1973, s. 177-178]` İmer kendi sonuçları için "mutlaka o yılda o sayıda sözcük kullanılmıştır gibi bir kesinlik ileri sürülemez, sonuçlar fikir vericidir" uyarısını yapıyor. `[okudum: İmer 1973, s. 177]` 1935'teki sıçrama ve 1936'daki geri düşüş, örneklem dalgalanması olarak okunmalı.
+
+**Diğer sayılar:**
+- 1382: 1933 Dil Anketi'ne konu olan Arapça/Farsça kelime sayısı. `[okudum: Balyemez 2017, s. 118]`
+- 8752: Türkçeden Osmanlıcaya Cep Kılavuzu'ndaki kelime sayısı. `[okudum: Bayar 2016, s. 39]`
+- "Atılan" kelimelerin güvenilir bir toplam sayısı yok. `[doğrulanamadı]`
+
+---
+
+## 7. TARTIŞMA NOKTALARI (iki taraf, kaynaklarıyla)
+
+**(a) Bilim mi, siyasi proje mi?**
+- *Siyasi proje diyenler:* Aytürk, teorinin doğuşunu Dilmen'in mektubundaki "Florya" anlatısına ve Atatürk'ün adının gizlenmesine dayandırıyor; Kvergić'in sonradan devşirildiğini belgeliyor. `[okudum: Aytürk 2009]` Şendeniz, teoriyi doğrudan "resmî ideolojinin aracı" olarak çözümlüyor. `[okudum: Şendeniz 2014]` Özdemir, teoriyi ulus-devlet inşası bağlamına yerleştiriyor. `[okudum: Özdemir 2023]`
+- *Savunanlar:* Kurultay komisyon raporu teoriyi "tamamiyle orijinal, enteresan ve derin" sayıyor. `[okudum: Komisyon raporu, md. 1]` Bugün de savunanlar var; Özdemir, Kaan Arslanoğlu ve arkadaşlarının *Eleştirel Bakışla Güneş Dil Kuramı ve İlk Güneş Dil Sözlüğü* çalışmasını örnek gösteriyor. `[okudum: Özdemir 2023, s. 23]`
+- *Dönemin bağlamı:* Tek kaynaklı ("monogenesis") dil teorileri yalnız Türkiye'ye özgü değildi; Şendeniz bunu "ilk ulus, ilk dil olma" yarışının genel bir özelliği olarak açıklıyor. `[okudum: Şendeniz 2014, s. 313]`
+
+**(b) Fren mi, gaz mı?**
+- *Fren diyenler:* Şendeniz (s. 312), Çetin (s. 23), Bozdoğan (Çetin üzerinden, s. 10).
+- *İtiraz edenler:* Aytürk, bu görüşü "şiddetle reddeden" bir grup olduğunu yazıyor (s. 24).
+- *Somut gösterge:* 1935'te Türkçe kelime oranının %63'e çıkması (İmer), teorinin hemen ardından 1936'da %45'e düşmesi. Bu veri tek başına fren tezini kanıtlamaz, ama tartışmada kullanılabilir. `[okudum: İmer 1973]`
+
+**(c) Zenginleşme mi, kopuş mu?**
+- *Zenginleşme:* İmer'in sayımları (1930'da %36,6 Türkçe, 1965'te %57). `[okudum]` Hüseyin Cahit'in önerdiği egemen, özgür, bayındır gibi kelimeler bugün yaşıyor. `[okudum: Kerimoğlu 2008]`
+- *Kopuş:* Aynı dönemde yazı dili ile haber dili arasındaki fark, eski metinlerin anlaşılmazlığı ve sonradan geri alınan kelimeler (angı→hatıra, ulusal→millî). `[okudum: Çetin 2026, s. 22-23]` Kerimoğlu'nun aktardığı Hüseyin Cahit eleştirisi de bu tarafta. `[okudum]`
+
+---
+
+## 8. GÖRSELLER (lisansı doğrulanmış)
+
+| Ne gösteriyor | Tarih | Commons dosya adı | Lisans | Atatürk |
+|---|---|---|---|---|
+| TDTC/Dil Kurumu toplantısı, Dolmabahçe; soldan sağa Besim Atalay, Hasan Âli Yücel, Celâl Sahir Erozan, Ahmet Cevat Emre, Reşit Galip, Mustafa Kemal, Afet İnan, Ruşen Eşref Ünaydın, İbrahim Necmi Dilmen, Hamit Zübeyr Koşay | 4 Ocak 1933 | `Meeting of the Turkish Language Association, 1933, Dolmabahçe Palace.jpg` | Kamu malı | **VAR** |
+| Atatürk, Türk ve yabancı bilginlerle konuşurken, III. Kurultay | 24-31 Ağustos 1936 | `Atatürk Türk ve yabancı bilginler ile görüşürken. Dolmabahçe Sarayı, İstanbul, 24-31 Ağustos 1936 (2).jpg` | Kamu malı | **VAR** |
+| Aynı seri, ikinci kare | 24-31 Ağustos 1936 | `... (3).jpg` | Kamu malı | **VAR** |
+| Atatürk, Abdülhak Hamit Tarhan ve TDK Genel Sekreteri İbrahim Necmi Dilmen ile | 24-31 Ağustos 1936 | `Şair Abdülhak Hamit Tarhan ve Türk Dil Kurumu Genel Sekreteri İbrahim Necmi Dilmen ile, Dolmabahçe Sarayı, İstanbul, 24-31 Ağustos 1936.jpg` | Kamu malı | **VAR** |
+| İbrahim Necmi Dilmen portresi | 1930'lar (tarih belirsiz) | `İbrahim Necmi Dilmen.jpg` | Kamu malı | yok |
+| Agop Dilaçar, TRT "Atatürk'ten Anılar" programı | 1979 (dönemle uyuşmuyor) | `Agop Dilaçar TRT 1979.jpg` | CC0 | yok |
+| III. Türk Dil Kurultayı zabıtları, 505 sayfa, taranmış; yabancı bilginler listesi s. vi buradan | 1936 (basım 1937) | `III. Türk Dil Kurultayı 1936.pdf` | Kamu malı | yok |
+| II. Türk Dil Kurultayı | 1934 | `II. Türk Dil Kurultayı 1934.pdf` | Kamu malı | yok |
+| Cep Kılavuzu tam metni, sayfa görüntüleri için | 1935 | `Türkçeden Osmanlıcaya Cep Kılavuzu.pdf` | Kamu malı | yok |
+| Milliyet gazetesi, kurultaydan iki gün önce | 24 Eylül 1932 | `Milliyet 1932 eylul 24.pdf` | Kamu malı | yok |
+| Ulus gazetesi, Kvergić'in TDK'ye mektubu | 20 Aralık 1935 | `Ulus 1935 ilkkanun 20.pdf` | Kamu malı | yok |
+
+**Bulunamadı:** Kvergić portresi, Hasan Reşit Tankut portresi, Naim Hazım Onat portresi, Tarama Dergisi sayfa taraması (Commons'ta yok; archive.org'da nüsha var, lisansı doğrulanmadı). `[doğrulanamadı]`
+
+---
+
+## 9. TANIĞIN SOMUT ANISI
+
+**Besim Atalay, "okul" kelimesinin doğuşunu anlatıyor** (*Bir Doçentin Türkçe Okutuşu ve Münakaşalarımız*, 1940, s. 40):
+*"Siyasal Bilgiler Okulu açıldığı zaman Atatürk'e bir tazim telgrafı çekilmiş... mektep kelimesi yerine türkçe bir kelime aramışlar, o sıralarda (Urfa)dan Dil Kurumuna bu anlamda okula kelimesi gelmiş, kendisine bu söylendiği zaman çok beğenmiş... Aradan birkaç gün geçtikten sonra kelimenin sonundaki a sesinin atılarak okul şeklinde kullanılmasını emretmişler... ben bunu o gece Atatürk'ün sofrasında bulunan arkadaşlardan işittim."*
+`[aktarım: Balyemez 2017, s. 123-124, Atalay 1940, s. 40'tan]`
+
+**Karşı tanıklık, Tahsin Banguoğlu** (1977 semineri, *Yeni Türkçenin Gelişmesi*):
+*"Ben doçenttim henüz, Dil Fakültesinde, dedim ki 'bu okula kelimesi eğer Urfa'da mektep mânâsına varsa ben kendimi asarım'... Ama sonradan yine Kurumdan biri kulağıma eğildi: 'Bizim Urfa mebusu Refet uydurdu' dedi."*
+`[aktarım: Balyemez 2017, s. 124, Banguoğlu 1987, s. 303'ten]`
+Balyemez iki anlatının tarihsel olarak çeliştiğini gösteriyor: "okulağ/okula" Haziran 1934'te Tarama Dergisi'nde zaten vardı, Dil ve Tarih-Coğrafya Fakültesi ise 22 Haziran 1935'te kuruldu, eğitime 9 Ocak 1936'da başladı. `[okudum: Balyemez 2017, s. 124-125]`
+
+---
+
+## 10. EN ZOR GERÇEK (belgeli)
+
+1. **Yazarın kendi metnini geri çekme ihtimali.** Hüseyin Cahit'in bildirisine eklediği "yırtınız, atınız" notu, dönemin entelektüel baskısını belgeliyor. `[okudum: Kerimoğlu 2008, s. 112]`
+2. **Aynı sayfada iki dil.** Kurun'da köşe yazıları yeni kelimelerle, haberler eski dille yazılıyordu; gazetenin kendi içinde dil birliği yoktu. `[okudum: Çetin 2026, s. 22-23]`
+3. **Verilen sözlerin tutulmaması.** Yabancı bilginlerin "memleketimize dönünce çalışacağız" beyanı, komisyon raporunda resmî kayda geçti ve Aytürk'e göre hiçbiri sözünü tutmadı. `[okudum: Komisyon raporu md. 5; Aytürk 2009, s. 23]`
+4. **Bir dilcinin dersini bırakması.** Dilmen, Atatürk'ün ölümünden sonra Güneş-Dil derslerine son verdi. `[aktarım: Lewis 1999, s. 73, Özdemir 2023 üzerinden]`
+Eleştirdiği için görevden alınan bir dilci/yazar için belge bulamadım. `[doğrulanamadı]`
+
+---
+
+## 11. BUGÜNLE BAĞ
+
+- **okul** (1934 "okulağ/okula", 1935 "okul"), yerine geçtiği kelime: mektep. `[okudum: Balyemez; Nişanyan]`
+- **yazar** (Cep Kılavuzu 1935), muharrir. `[okudum: Nişanyan]`
+- **öğretmen** (1935), muallim. `[okudum: Nişanyan]`
+- **sorun** (Cep Kılavuzu 1935), mesele. `[okudum: Nişanyan]`
+- **egemen, egemenlik, özgür, bayındır** (1935, Hüseyin Cahit'in listeleri), hâkim, hâkimiyet, serbest, mamur. `[okudum: Kerimoğlu]`
+- **uçak** (1928'den itibaren), tayyare. `[okudum: Nişanyan]`
+- **sözcük** ve **duygu**: 1930'ların resmî türetmesi değil, daha eski kökleri var; "sözcük"ün bugünkü anlamı 20. yy ortasında yerleşti. `[okudum: Nişanyan]`
+
+---
+
+## 12. KİŞİ PORTRELERİ VE GÖRSEL TARİH UYUMU
+
+| Kişi | Görsel var mı | Tarih uyumu |
+|---|---|---|
+| Atatürk | Var, 1933 ve 1936 fotoğrafları | Uyumlu |
+| İbrahim Necmi Dilmen | Var, portre "1930'lar" | Uyumlu, tarih belirsiz |
+| Agop Dilaçar | Var, 1979 TRT | **Uyumsuz**, geç dönem |
+| Besim Atalay, Hasan Âli Yücel, Ahmet Cevat Emre, Afet İnan | Yalnızca 1933 grup fotoğrafında | Uyumlu |
+| Hermann F. Kvergić | Bulunamadı | - |
+| Hasan Reşit Tankut, Naim Hazım Onat, Saim Ali Dilemre | Bulunamadı | - |
+| Hüseyin Cahit Yalçın | Commons'ta aramadım/doğrulanmadı | - |
+
+---
+
+## 13. DOĞRULANAMADI
+
+- Ders kitaplarından çıkarılma tarihi.
+- "Alay konusu olan uydurma kelimeler"in birincil kaynaklı tam listesi.
+- Eleştiri yüzünden görevden alınan kişi örneği.
+- Atılan kelimelerin toplam sayısı.
+- Kurultaya fiilen kaç yabancı bilginin katıldığı (davetli liste 15, ansiklopedi 13 diyor).
+- Kvergić portresi.
+
+## 14. KAYNAKLARDAKİ ÇELİŞKİLER
+
+1. I. Kurultay bitişi: 5 Ekim (Özdemir, Çetin) / 6 Ekim (Bayar).
+2. Dil Anketi bitişi: 2 Temmuz (Balyemez) / 3 Temmuz 1933 (Çetin).
+3. Tarama Dergisi'nin çıkışı: Nisan 1934 fasikülleri (Balyemez) / II. Kurultay sonrası (Özdemir).
+4. Cep Kılavuzu ciltleri: II. cilt 19 Temmuz 1935'te tamamlandı (Bayar) / "26 Eylül 1935'te satışa sunulan eser, indeksi kısa süre sonra basıldı" (Balyemez).
+5. III. Kurultay tarihi: 24-31 Ağustos (zabıt, Özdemir, fotoğraf künyeleri) / 31 Ağustos-5 Eylül (bir kısım popüler kaynak).
+6. Cep Kılavuzu sayı dökümünün aritmetiği tutmuyor (Bayar 2016, s. 39-40).
+7. Yabancı bilgin sayısı: 15 (zabıt listesi) / 13 (Türk Maarif Ansiklopedisi).
+8. Komisyon raporunun Vikikaynak transkripsiyonunda tarih "Dolmabahçe, 31/8/1935" görünüyor; kurultay 1936 olduğu için bu tarih şüpheli, teyit edilmeli.
+
+## 15. KAYNAKÇA (okuduğum tam künyeler)
+
+1. Özdemir, Nagihan. "Atatürk Dönemi Türk Dil Kurultayları ve Güneş Dil Teorisi". *Atatürk Dergisi* 12/1 (2023): 19-24. DOI: 10.5152/JA.2023.23060.
+2. Şendeniz, Özlem. "Erken Cumhuriyet Dönemi Dil Politikaları: Güneş Dil Teorisi'nin Türk Basınına Yansımaları". *CTAD* 10/20 (Güz 2014): 307-326.
+3. Aytürk, İlker. "H. F. Kvergić and the Sun-Language Theory". *Zeitschrift der Deutschen Morgenländischen Gesellschaft* 159/1 (2009): 23-44.
+4. Balyemez, Sedat. "'Okul' Kelimesi, 'Ekol'den mi Geliyor?" *SDÜ Fen-Edebiyat Fakültesi Sosyal Bilimler Dergisi* 40 (Mayıs 2017): 115-147.
+5. Bayar, Nevnihal. "1935 Cep Kılavuzlarında Yerlileştirme Örnekleri". *Bartın Üniversitesi Edebiyat Fakültesi Dergisi* 1/1 (Haziran 2016): 35-50.
+6. Çetin, Engin. "Türkçenin Sadeleşme/Özleşme Döneminde Gazetelerin Durumu ve Kurun Gazetesi". *Orun* 2 (2026): 7-24. DOI: 10.65552/orun.2026.2.001.
+7. Kerimoğlu, Caner. "Hüseyin Cahit Yalçın (1875-1957)'ın Dil ile İlgili Görüşleri". *ÇTTAD* VII/16-17 (2008): 103-118.
+8. İmer, Kâmile. "Türk Yazı Dilinde Dil Devriminin Başlangıcından 1965 Yılı Sonuna Kadar Özleşme Üzerine Sayıma Dayanan Bir Araştırma". *TDAY-Belleten* 1973: 173-187.
+9. *Üçüncü Türk Dil Kurultayı 1936: Tezler, Müzakere Zabıtları*. Ankara, 1937 (s. vi ecnebi bilginler listesi; Vikikaynak transkripsiyonu).
+10. Güneş-Dil Teorisi ve Dil Karşılaştırmaları Komisyonu raporu (Vikikaynak transkripsiyonu).
+11. *Ulus*, 20 İlkkanun 1935, Kvergić mektubu (Wikimedia Commons, kamu malı).
+12. Nişanyan Sözlük: "okul", "yazar", "uçak", "öğretmen", "sözcük", "duygu", "sorun".
+
+## 16. SHORTS İÇİN ÖNERİ (60-90 sn iskeleti)
+
+1. **0-5 sn kanca:** "Bütün diller Türkçeden doğdu" diyen bir teori, 1936'da Dolmabahçe'de 15 yabancı bilginin önünde savunuldu. Ama tutanaklarda tek bir onay cümlesi yok.
+2. **5-20 sn:** Teorinin iddiası ve "ağ" kökü; 1935'te Ulus'ta çıkan metin.
+3. **20-40 sn:** Kvergić paradoxu: yazılarında güneş yok, yine de "mucit" ilan edildi.
+4. **40-60 sn:** Teorinin gerçek işlevi: 1932-34 tasfiyeciliğini yumuşatmak; 1939'da kelimelerin geri dönüşü (angı→hatıra).
+5. **60-80 sn:** Kelimeler: okul, yazar, öğretmen, sorun tuttu; "sözcük" ve "uçak" aslında 1930'ların icadı değil.
+6. **80-90 sn:** Kapanış sorusu: "Sizce bu bir dilbilim tartışması mıydı, yoksa bir kimlik projesi mi?"
+
+Harf devrimi ve Türkçe ezan videolarınıza tek cümleyle gönderme yeterli: "Alfabe değişikliği ve Türkçe ezan videolarımızda anlattığımız sürecin devamı niteliğinde bir dönem bu."

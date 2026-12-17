@@ -305,3 +305,6 @@ Benim kontrolüm: TDV Matbaa, TDV Müteferrika Matbaası (WebFetch), Sabev OTAM 
 | 2 | Genspark | 8,5 | TÜİK serisi, çelişkileri açık bıraktı. |
 | 3 | Base44 Superagent | 8 | Kamer tutanağı, Cicioğlu geri adımı. |
 | 4 | Manus | 6,5 | Ulusal istatistik yok, görsel zayıf. |
+
+## #176 Güneş Dil (17.12.2026, Hesap 3)
+- Genspark 9, rapor_adsiz 8,5, ChatGPT 7,5, manus.md 6,5 (ikisi araç adı yazmamış).
