@@ -1037,3 +1037,4 @@ ONAY 176 doğrulama: TEK1 21:18 "Tamamla" (soru: "Doğrulamayı tamamlayayım m�
 ONAY 176 görsel taraması (tur 1, kılavuz sayfaları dahil): TEK1 22:35 "Başlat" (soru: "Görsel taramasını başlatayım mı? Tarama kılavuz sayfalarını da indirsin mi?") (Hesap 3)
 ONAY 176 görsel tur 2 + karar: TEK1 22:48 "Belgeden 17 18 kullan şimdi eksik varmı varsa bir tur daha yap" (uçak/sorun bilgisi ve 16 kılavuz sayfası kullanılmaz; belge = 17 Ulus 20.12.1935 + 18 zabıt kapağı) (Hesap 3)
 ONAY 176 senaryo: TEK1 23:10 "Zabıta kapağını kaldır 17 gazete kalsın senaryoya geç" (belge: sadece 17 Ulus 20.12.1935; 18 zabıt kapağı çıkarıldı) (Hesap 3)
+ONAY 176 ses+transkript: TEK1 23:49 "Başla" (soru: "#176 için sesi depoya koyup transkripti başlatayım mı?") (Hesap 3)
