@@ -308,3 +308,9 @@ Benim kontrolüm: TDV Matbaa, TDV Müteferrika Matbaası (WebFetch), Sabev OTAM 
 
 ## #176 Güneş Dil (17.12.2026, Hesap 3)
 - Genspark 9, rapor_adsiz 8,5, ChatGPT 7,5, manus.md 6,5 (ikisi araç adı yazmamış).
+
+## #177 Topraklandırma Kanunu (18.12.2026, Hesap 3)
+1. Superagent 9 — tutanakları açtı, 3 metin farkı
+2. Genspark 9 — 50 dönüm/oylama düzeltmeleri
+3. ChatGPT 7 — ikincil alıntılar
+4. Manus 6 — tutanak açamadı, "oybirliği"

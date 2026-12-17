@@ -1,0 +1,353 @@
+# Superagent (Base44) derin araştırma raporu
+**Konu:** 4753 sayılı Çiftçiyi Topraklandırma Kanunu (11 Haziran 1945) ve 17. madde tartışması
+**Araştırma tarihi:** 18 Aralık 2026 · **Model:** Base44 Superagent ajanı (arayüzde ayrı bir model adı gösterilmiyor)
+**Not:** Bugünkü siyasetçi adları ve güncel siyasi tartışmalar bilinçli olarak dışarıda bırakıldı. Her bilginin yanında "okudum" (metni kendim açtım) ya da "aktarım: X" etiketi var.
+
+---
+
+## 0) AÇILIŞ: En şaşırtıcı 3 doğrulanmış bilgi
+
+**1. Kanun, kayıtlı tek bir ret oyu olmadan geçti: 345 kabul, 0 ret, 0 çekimser, 104 katılmayan, 6 boş.**
+11 Haziran 1945 birleşiminin sonunda tutanağa geçen resmî cetvel aynen şöyle: "Üye sayısı: 455 / Oy verenler: 345 / Kabul edenler: 345 / Kabul etmiyenler: 0 / Çekimserler: 0 / Oya katılmayanlar: 104 / Boşlar: 6". Yani "sert tartışmalar" doğru, ama oylamada muhalefet sandığa yansımadı; muhalefet oya katılmamayı seçti. *(okudum: TBMM Tutanak Dergisi, D. VII, C. 18, B. 72, 11.6.1945, "Çiftçiyi Topraklandırma Kanununa verilen oyların sonucu" cetveli)*
+
+**2. Efsaneleşen 17. madde, hükümet tasarısında yoktu; komisyondan çıktığında bugünkünden daha yumuşaktı, sertleşmesi 4 Haziran 1945'te verilen bir önergeyle oldu.**
+Hükümet tasarısında kamulaştırma maddesi 12. maddeydi ve ortakçı/kiracı topraklarına özel bir hüküm yoktu. Geçici Komisyon metninde 17. madde, "üzerlerinde yerleşmiş bulundukları arazi" ve "civarında dağıtılacak arazi yetmiyorsa" kayıtlarıyla sınırlıydı. 4 Haziran'da kabul edilen önerge bu iki kaydı kaldırdı; yürürlüğe giren metin, boyut sınırı tanımayan hale geldi. *(okudum: C. 17, B. 54, 14.5.1945, S. Sayısı 97, s. 25-27; C. 18, B. 68, 4.6.1945)*
+
+**3. 17. madde 1950'de kaldırıldı ve literatüre göre hiç uygulanmadı.**
+22 Mart 1950 tarihli 5618 sayılı Kanun'un "EK MADDE 9"u, 4753'ün 3, 4 ve 17. maddelerini kaldırdı. Akademik değerlendirme: madde hiç uygulanmadı ve kanun yürürlükte kaldığı çeyrek asırda dağıtım için kamulaştırılan arazi, dağıtılan arazinin %1'inden bile az oldu. *(okudum: 5618 sayılı Kanun metni, TBMM; aktarım: S. Yelda Kaya, "İskân ve Toprak Dağıtımı Politikaları Işığında Çiftçiyi Topraklandırma Kanunu"; Kayıran & Metintaş 2018, Aydemir 1985: 350'den)*
+
+---
+
+## 1) Kısa özet
+
+1945 kanunu, Türkiye'de toprak mülkiyetine devlet eliyle müdahale eden en kapsamlı yasal çerçevedir: devlet, vakıf ve belediye topraklarını, 5.000 dönümü aşan özel mülklerin fazlasını ve (dar topraklı bölgelerde) 2.000 dönümü aşan orta mülklerin fazlasını dağıtıma açtı. 17. madde ise boyut sınırını tümüyle kaldırıp, topraksız/az topraklı ortakçı, kiracı ve tarım işçilerinin işlediği toprakların kamulaştırılmasına imkân veriyordu. Kanun 11 Haziran 1945'te 345 oyla, ret oyu olmadan kabul edildi, 15 Haziran 1945'te yürürlüğe girdi. Uygulama 1947'de başladı; 1972 sonuna kadar yaklaşık 22 milyon dönüm dağıtıldı, ancak bunun çok küçük bir kısmı kamulaştırılmış özel topraktı. 17. madde 1950'de kaldırıldı, kanun 1973'te tümüyle yürürlükten çıkarıldı.
+
+---
+
+## 2) Kanun öncesi toprak durumu
+
+**Yapı:** Nüfusun büyük bölümü tarımda. Dönemin resmî yıllığına dayanarak: çalışan nüfusun %76,4'ü ziraatle uğraşıyor, millî gelirin yarısından fazlası ve ihracatın %93'ü tarımdan geliyor. *(okudum: Bülent Köprülü, "Çiftçiyi Topraklandırma Kanununun İhtiva Ettiği Hükümler...", İstatistik Yıllığı 1951'e atıfla)*
+
+**Ailelerin toprak büyüklüğüne göre dağılımı (1937-1943):**
+
+| Dönüm | Çiftçi aile sayısı |
+|---|---|
+| 1-10 | 244.828 |
+| 10-20 | 161.380 |
+| 20-30 | 124.514 |
+| 30-40 | 92.222 |
+| 40-50 | 75.313 |
+| 50-75 | 112.720 |
+| 75-100 | 74.914 |
+| 100-200 | 88.355 |
+| 200-500 | 31.886 |
+| 500-1.000 | 40.104 |
+| 1.000 dönümden fazla | 1.876 |
+| **Toplam** | **~1.048.000** |
+
+*(aktarım: Kayıran & Metintaş 2018, Tablo 1, kaynak olarak İnce 2006: 64 gösteriliyor; "1.000 dönümden fazla 1.876" satırı bağımsız olarak Erdal İnce'nin DEÜ yüksek lisans tezinde de aynı sayıyla geçiyor. Tablo toplamı tarafımdan hesaplandı, kaynakta toplam satırı yok.)*
+
+Bu tablodaki en çarpıcı oran: 1.000 dönümün üzerinde toprağı olan 1.876 aile, yaklaşık 1,05 milyon aile içinde binde 2'ye yakın bir pay oluşturuyor.
+
+**Meclis kürsüsünden rakam:** 4 Haziran 1945'te Hamit Pekcan (Kütahya): "yurdumuzda geçimlerini toprağa bağlamış (125 000)'i topraksız 800 küsur bini yetmiyen topraklı çiftçi ailelerinin bulunması..." *(okudum: C. 18, B. 68, 4.6.1945; OCR okuması)*
+
+**Menderes'in Meclis'te verdiği oran:** "Bugün Türkiye'de 150 milyon dönümlük küçük toprak mülkiyetine karşı büyük ve orta mülkiyet 20 milyon dönümü biraz aşmaktadır. Bu iki rakam arasındaki nispet aşağı yukarı % 15 tir." *(okudum: C. 18, B. 67, 1.6.1945)*
+
+**Kanun neden gündeme geldi (belgelenen gerekçeler):**
+- Savaş yıllarında seferberlik, karaborsa, enflasyon ve Toprak Mahsulleri Vergisi kırsalda hoşnutsuzluk yarattı. *(aktarım: Balcı & Karadeniz 2018, Koçak 2008'den)*
+- Cumhurbaşkanı İsmet İnönü 1941-1944 Meclis açış konuşmalarında toprak kanununu tekrarladı. *(aktarım: Balcı & Karadeniz 2018; TBMM Zabıt Ceridesi D. VII, C. 14, 1.6.1944: 2-6 atfıyla)*
+- Hükümet gerekçesi, sorunu "mülkiyet rejimi" değil "mülkiyet bünyesi" ve "arazi işletme rejimi" olarak tanımlıyor; eleştirinin merkezinde büyük mülkler ve ortakçılık (absentee sahiplik) var. *(aktarım: Kaya, T.B.M.M. Tutanak Dergisi 1945a: 2-5 atfıyla)*
+
+**Çelişki (kaynaklar ayrışıyor):** Kaya, Türkiye'de toprak mülkiyetinin sanıldığı ölçüde kutuplaşmadığını, reformun asıl iticininin ekili alanı büyütmek, kadastro/tapu düzenini kurmak ve ortakçılıkla mücadele olduğunu savunuyor. Buna karşılık Meclis'teki rakamlar (125.000 topraksız aile) ve muhalefetin "büyük mülk yok" tezi birbirine zıt iki çerçeve sunuyor. Bu, videonun en verimli tartışma eksenlerinden biri.
+
+---
+
+## 3) Kanunun maddeleri ve tarihleri
+
+**Tarihler (ayrı ayrı):**
+- **Kabul:** 11 Haziran 1945 *(okudum: TBMM TD, C. 18, B. 72; lexpera künyesi)*
+- **Resmî Gazete:** 15 Haziran 1945, sayı 6032 *(okudum: lexpera "RG. 15.06.1945/6032" künyesi; gayrimenkulmevzuati künyesi)*
+- **Yürürlük:** 15 Haziran 1945. Çünkü 65. madde: "Bu kanun yayımlandığı tarihten başlayarak yürürlüğe girer." *(okudum: konsolide metin, md. 65)*
+- Kanun 8 bölüm ve 66 maddeden oluşuyor. *(aktarım: Kayıran & Metintaş 2018)*
+
+**Dağıtılacak topraklar (md. 8):** (a) devletin hüküm ve tasarrufu veya özel mülkiyetinde olup kamu işlerinde kullanılmayan arazi, (b) köy/kasaba/şehir ortamalı arazinin ihtiyaçtan fazla kısmı, (c) sahibi bulunamayan arazi, (d) kurutulan sahipsiz bataklıklar, (e) göllerin kuruması ve nehirlerin doldurmasıyla elde edilen arazi, (f) kamulaştırılacak arazi. *(okudum: RG metni)*
+
+**Kamulaştırma (md. 14):** (a) mülhak ve mazbut vakıfların bütün vakıf arazisinin tamamı, (b) özel idare ve belediyelerin kamu hizmeti dışı arazisi, (c) gerçek ve özel hukuk tüzel kişilerine ait araziden **beş bin dönümü geçen parçaları**, (d) kanunun yürürlüğe girmesinden sonra işlenmeyen arazi, (e) 1944 Ekim'inden sonra bölünerek iktisap edilip sahibi tarafından işletilmeyen arazinin tamamı. *(okudum: RG metni)*
+
+**Boyut eşikleri:**
+- Geniş topraklı bölgelerde 5.000 dönüm üstü (md. 14/c).
+- **Dar topraklı bölgelerde orta arazinin 2.000 dönümden fazlası** (md. 16). Şu istisna var: mahallî şartlara göre gerekli tesis ve donatımı olan, düzenli biçimde sahibi tarafından işletilen orta arazi kamulaştırılamaz.
+- 17. madde uygulandığında **15 ve 16. maddeler işlemez**, yani boyut eşiği devre dışı kalır. *(okudum: RG metni, md. 16 ve 17)*
+
+**TARTIŞMALI MADDE: 17. YÜRÜRLÜĞE GİREN METİN (RG 15.6.1945/6032):**
+
+> "Topraksız veya az topraklı olan ortakçılar, kiracılar veya tarım işçileri tarafından işlenmekte bulunan arazi, o bölgede 39 uncu madde gereğince dağıtmaya esas tutulan miktarın kendi seçtiği yerde üç katı sahibine bırakılmak şartıyla yukarıda yazılı çiftçi ve işçilere dağıtılmak üzere kamulaştırılabilir. Sahibine bırakılacak olan arazi 50 dönümden aşağı olamaz. Bu madde hükmünün uygulanmasında 15 ve 16 ncı maddelerin hükümleri işlemez. Geçici mevsim işçileri hakkında bu hüküm uygulanmaz. İşçinin geçici mevsim işçisi olup olmadığını Tarım Bakanlığı belli eder."
+
+*(okudum: lexpera "orijinal metin", RG 6032; imlâ sadeleştirildi: "arazı/dağıtmıya/uç/şartiyle" → "arazi/dağıtmaya/üç/şartıyla")*
+
+**Kritik teknik nokta (videoda vurgulanmalı):** "50 dönüm" bir üst sınır değil, **taban**. Mal sahibine bırakılacak arazi, 39. maddeye göre o bölgede bir aileye verilecek miktarın **üç katı**; bu da hiçbir hâlde 50 dönümün altına inemez. Bu yüzden Meclis'te "50 dönüme indiriliyor" denmesi, maddenin gerçek etkisini olduğundan sert gösteriyor. Nitekim Menderes "bu 50-150 dönüm olabilir" derken, Ülkümen "50 ile 500 dönüm arasında tehalüf edecektir" diyor. *(okudum: C. 18, B. 68, 4.6.1945; iki konuşmacının sözleri)*
+
+**Üç ayrı metin, üç ayrı 17. madde:**
+1. **Hükümet tasarısı:** 17. madde yok; kamulaştırma 12. maddede. *(okudum: C. 17, B. 54, S. Sayısı 97, s. 25-26, tasarı ve komisyon sütunları)*
+2. **Geçici Komisyon metni:** "Topraksız veya az topraklı çiftçiler tarafından ortakçılık veya kiracılıkla işlenmekte olan veya hiç arazisi olmayıp ötedenberi tarım işçiliği ile geçinenlerin **üzerlerinde yerleşmiş bulundukları** arazi... **Şu kadar ki bu hükmün uygulanmasında da ha yakınında** dağıtılabilecek veya kamulaştırılabilecek araziden bunlara verilmesi mümkün olan miktarın bu çiftçileri topraklandırmaya **yetmemesi şarttır**." *(okudum: aynı yer, s. 26-27; OCR)*
+3. **Kanunlaşan metin:** Yukarıdaki RG metni, yani kayıtlar kaldırılmış, en geniş hali. *(okudum)*
+
+**"4. madde" meselesi: kaynaklarda ne geçiyor?**
+- 4753'ün **4. maddesi** bir tanım maddesidir: "Bu kanunda yazılı araziden maksat, ormandan başka olan kültür arazisidir..." 11 Haziran oturumunda "4 üncü madde" tartışması vardır ama konu kavaklık/okaliptüslük arazi tanımıdır, kamulaştırma değil. *(okudum: RG metni; C. 18, B. 72, 11.6.1945, Abidin Binkaya önergesi)*
+- 1945 tutanaklarında kamulaştırma tartışması **her yerde "17 nci madde"** olarak geçiyor; "4. madde" diye anılan bir kamulaştırma tartışması bulamadım.
+- "4. madde" atfının kaynağı büyük olasılıkla **1929 tarihli 1505 sayılı Kanun**'un 4. maddesi: "Yasanın hem Doğu'da hem de gerekli görüldüğü takdirde ülkenin her yerinde uygulanacağını açıklayan 4. madde..." Bu, 1945 kanunu değil, 1929 kanunu etrafındaki tartışmadır. *(aktarım: tr.wikipedia "Türkiye'de toprak reformu" maddesi; tek kaynak, akademik doğrulama yapılmadı)*
+- **Sonuç:** 1945 kanunu için "4. madde tartışması" demek birincil kaynaklarla uyuşmuyor. Doğru numara **17**. Ayrıca 1950 değişikliği 3. ve 4. maddeleri de kaldırdığı için, sonraki metinlerde numaralandırma karışabiliyor. *(okudum: 5618, Ek Madde 9)*
+
+**Para ve ödeme (md. 21, 45, 46):**
+- Kamulaştırma bedeli gerçek değer değil, **1944 bütçe yılı arazi vergisine matrah olan değer** üzerinden: 5.000 dönüm üstünde 1 katı, 5.000 altında 2 katı, 2.000 dönüm altında 3 katı. *(okudum: RG metni, md. 21)*
+- Ödeme **"Toprak Tahvilleri"** ile: 20 yılda eşit taksit, yıllık %4 faiz, 1.000 liralık kısmı peşin. *(okudum: md. 45)*
+- Arazi alan çiftçi de borçlandırılıyor: 20 eşit taksit, faizsiz, ilköğretim çağındaki her çocuk için %5 indirim. *(okudum: md. 46)*
+- 1950 değişikliği bu çarpanı **tek kalemde 4 katına** çıkardı. *(okudum: 5618, md. 21)*
+
+**Kimlere toprak verilecek (md. 34):** Öncelik sırası: (a) hiç arazisi olmayıp başkasının arazisinde ortakçılık/kiracılık yapanlar, (b) arazisi yetmeyen çiftçiler, (c) tarım işçiliğiyle geçinenler, (d) göçebeler, göçmenler, göçürülenler. Ayrıca md. 36: "Arazi verileceklerin Türk olmaları..." şartı. *(okudum)*
+
+**Dağıtım ölçüsü (md. 39):** "Hiç arazisi olmayanlara... küçük arazi haddi içinde arazi verilir", yani bölgeye ve tarım çeşidine göre bir ailenin geçimine yetecek miktar. Sabit bir dönüm yok. *(okudum)*
+
+---
+
+## 4) Meclis tartışması ve oylama
+
+**Kronoloji:**
+- Tasarı ("Çiftçiye Toprak Dağıtılması ve Çiftçi Ocakları Kurulması Hakkında Kanun Tasarısı") 17.1.1945'te Başbakanlık yazısıyla Meclis'e sunuldu. *(aktarım: Kayıran & Metintaş 2018)*
+- Geçici Komisyon kuruldu; başkan Rahmi Köken, sözcü Adnan Menderes. *(aktarım: Balcı & Karadeniz 2018, Özkök 1966 ve Toker 1990'dan)*
+- **14 Mayıs 1945:** Görüşmeler başladı; komisyon raporu (S. Sayısı 97) tutanağa girdi. *(okudum: C. 17, B. 54)*
+- 16 Mayıs, 1 Haziran, 4 Haziran, 5 Haziran oturumları. *(okudum: C. 17 B. 55; C. 18 B. 67, 68, 69)*
+- **11 Haziran 1945:** Kanun kabul edildi. *(okudum: C. 18, B. 72)*
+
+**Adnan Menderes (Aydın), 1 Haziran 1945:** "…Komisyonca hazırlanan metin maksadı temine kâfidir kanaatindeyim." ve "Bu itibarla son hazırlanan takriri maksadı çok aşan ve zararlı olmak sahasına giren bir ifratta görmekteyim." Aynı konuşmada, komisyon metninde 2.000 dönüme kadar parçalanmanın ve 500 dönüme kadar kamulaştırmanın zaten kabul edildiğini, bunun Türkiye'de küçük mülkiyeti "tamamen hâkim" hale getireceğini söylüyor. *(okudum: C. 18, B. 67, 1.6.1945; OCR okuması, cümleler kısaltılarak alındı)*
+
+**Emin Sazak (Eskişehir), 4 Haziran 1945:** "Toprak nasıl iştir? sermaye yeyici bir iştir. Meşhurdur, rençberin karnını yarmışlar 40 tane gelecek sene çıkmış. Böyle tehlikeli bir işte emniyetsizlikle kim çalışır?" ve "…Ziraat Vekilinin keyfi olmazsa, hapı yuttun, 50 dönüme gittin. Keyfi olursa sana bütün bırakır." Aynı konuşmada kendi durumunu da anlatıyor: "Kendi toprağımı da hazmettim, dedim." *(okudum: C. 18, B. 68, 4.6.1945; OCR)*
+
+**Mümtaz Ökmen (Ankara), 4 Haziran 1945 (maddeyi savunan taraf):** "Tasarıdan alın bu 17 nci maddeyi, rica ediyorum, ne kalıyor, Türk köylüsüne?" *(okudum: C. 18, B. 68)*
+
+**Lütfi Ülkümen (Mardin), 4 Haziran 1945:** 17. maddeden "tarım işçisi" kaydının çıkarılmasını istedi; gerekçesi, 15 ve 16. maddelerle korunan, sahibi tarafından düzenli işletilen 5.000 dönüme kadar işletmelerde çalışanların da hak sahibi olacağı endişesiydi. *(okudum: C. 18, B. 68)*
+
+**Refik Koraltan (İçel), 5 Haziran 1945:** "Bu kanunla istihdaf edilen gaye topraksız köylüyü toprak sahibi yapmaktır. Mecliste buna karşı gelenler oluyor." Aynı konuşmada "her birinin elinde 65 dönüm bulunacak" hesabını ve 14 milyon dönümün dağıtılacağı tahminini tartışıyor. *(okudum: C. 18, B. 69, 5.6.1945; OCR)*
+
+**16 Mayıs 1945'te bir başka hat (H. Şarlan, Ordu):** "eğer rakamlar doğru ise... 77 milyon hektar arazinin 14 milyonu tarla ve ziraate elverişli şekilde kullanılmakta imiş de gerisi, bilhassa 40 milyonu mera ve çayır halinde imiş" diyerek resmî rakamlara itiraz ediyor: "bizde kadastro olmadığından... bu konuda şu rakama, bu rakama itimat etmeye cevaz yoktur." *(okudum: C. 17, B. 55, 16.5.1945; OCR)*
+
+**Oylama (11 Haziran 1945):**
+
+| | |
+|---|---|
+| Üye sayısı | 455 |
+| Oy verenler | 345 |
+| Kabul edenler | 345 |
+| Kabul etmeyenler | 0 |
+| Çekimserler | 0 |
+| Oya katılmayanlar | 104 |
+| Boşlar | 6 |
+
+*(okudum: C. 18, B. 72)*
+
+**Önemli metodolojik uyarı:** Madde madde oylamalar sesli yapıldı ve tutanağa sayı yazılmadı ("Kabul edenler... Etmiyenler... Kabul edilmiştir"). Yani 17. maddeye kaç kişinin karşı çıktığı **kayıtlı değil**. Elde olan tek sayısal veri, kanunun bütününe ait yukarıdaki cetvel. Videoda "muhalefet şu kadar oy verdi" denmemeli.
+
+**Celal Bayar ve Fuat Köprülü:** 1, 4, 5 ve 11 Haziran oturumlarında bu iki ismin toprak kanunu tartışmasında söz aldığına dair tutanak kaydı bulamadım. Bayar ve Köprülü'nün adları yalnızca oylama listelerinde geçiyor. *(okudum: ilgili dört birleşimde ad taraması; söz alma kaydı yok)*
+
+---
+
+## 5) Siyasi sonuçları
+
+**Belgelenen zincir:**
+- Kanun görüşmeleri 14 Mayıs - 11 Haziran 1945.
+- **Dörtlü Takrir: 7 Haziran 1945**, yani kanunun son oylamasından dört gün önce, aynı yasama döneminde, aynı kadro tarafından verildi. *(aktarım: Balcı & Karadeniz 2018; tarih genel kabul)*
+- **Demokrat Parti: 7 Ocak 1946.** *(genel kabul, bu raporda birincil kaynak açılmadı)*
+
+**Bağı kuran kaynaklar:**
+- Balcı & Karadeniz (2018), makalenin tamamını bu teze yaslıyor: kanun tartışması CHP içinde muhalif kanat doğurdu, ihraçlar ve DP'nin kuruluşu bu sürecin sonucu. *(okudum: makale)*
+- Kayıran & Metintaş (2018): "Bu kanun büyük toprak sahiplerini tedirgin etmiş, parti içindeki muhalefeti güçlendirmiş ve DP'nin kurulmasına yol açan faktörlerden biri olarak da tarihe geçmiştir." *(okudum)*
+- Aydemir: 17. maddenin hiç uygulanmadığı değerlendirmesi. *(aktarım: Kayıran & Metintaş, Aydemir 1985: 350'den)*
+
+**Farklı anlatan kaynak:**
+- Kaya, 17. maddenin "son anda tasarıya dahil edilmesi bir tür misillemedir" diyor: reform taraftarları, komisyonun tasarıyı sulandırdığını düşündükleri için maddeyi esnek ve sert kaleme aldı. Aynı yazar, ÇTK'nin literatürde olduğundan daha radikal resmedilmesini doğrudan 17. madde üzerinden okunmasına bağlıyor. Bu, "kanun muhalefeti doğurdu" tezini çürütmüyor ama nedeni tersine çeviriyor: muhalefet önce vardı, madde ona cevap olarak sertleşti. *(okudum: Kaya)*
+- Ayrıca Dörtlü Takrir'in metni demokratikleşme talepleri etrafındadır; takrir metnini bu araştırmada açmadım, dolayısıyla "takrir toprak kanunu için verildi" iddiasını birincil metinle doğrulayamıyorum. *(doğrulanamadı)*
+
+**Dengeli cümle:** Zamanlama ve aktör örtüşmesi belgeli; nedensellik ise yorum. Literatürün çoğunluğu "belirleyici etkenlerden biri" diyor, "tek neden" diyen ciddi kaynak görmedim.
+
+---
+
+## 6) Uygulama ve rakamlar
+
+**Başlangıç:** Kanunun uygulama tüzüğü 1947'de yürürlüğe girdi, dağıtım 1947'de başladı. *(aktarım: Kaya; Kayıran & Metintaş, RG 4 Haziran 1947 atfıyla)*
+
+**Yıllık dağıtım:**
+- 1947-1950 toplamı: **1.463.833 dönüm**. *(aktarım: Kayıran & Metintaş, Taraklı 1976: 117'den)*
+- 1950: **820.193 dönüm / 18.589 aile**. *(aktarım: Hasan Gürkan, İstatistik Genel Müdürlüğü 1951: 200'den)*
+- 1951: **1.031.685 dönüm / 19.034 aile**. *(aktarım: aynı yer, İGM 1952: 209-210'dan)*
+- 1947-1972 toplamı: **22.054.178 dönüm / 446.817 aile**. *(aktarım: Kayıran & Metintaş, Taraklı 1976: 163'ten)*
+- Bağımsız ikinci toplam: **8.116 köyde 446.825 aileye 2.205.428 hektar** (yani ~22,05 milyon dönüm). *(aktarım: Hasan Gürkan, Karluk 2002: 177'den)*
+- İki toplam arasındaki fark yuvarlamadan kaynaklanıyor, çelişki sayılmaz.
+
+**Dağıtılan toprağın niteliği:** Aile başına ortalama ~50 dönüm, ortalama **7 ayrı parça**, ağırlıklı olarak "kıraç ve susuz mer'a". *(aktarım: Kayıran & Metintaş, Köylü 1957: 163 ve Barkan 1980'den)*
+
+**Kamulaştırma ne kadar oldu?** 1945-1962 arasında **798.000 dekar** toprak kamulaştırıldı. *(aktarım: Hasan Gürkan, Geray 1974: 10'dan)* Kaya'ya göre dağıtım amacıyla kamulaştırılan arazi, dağıtılan arazinin **%1'inden bile az**. *(okudum: Kaya)* Yani kanun fiilen "devlet toprağı dağıtma" kanununa dönüştü.
+
+**Kredi:** 1947-1952 arasında aile başına verilen kredi **168-242 TL** bandında; 1947-1950 ortalaması ~190 TL. *(aktarım: Kayıran & Metintaş, Tablo 5, Arık 1961 ve Köprülü'den)*
+
+**1950 değişikliği (22.3.1950, 5618, RG 27.3.1950/7467):**
+- **Kaldırılan maddeler:** 3, 4 ve **17**; ayrıca 36. maddenin son fıkrası, 62. madde ve 1505 sayılı Kanun. *(okudum: 5618, Ek Madde 9)*
+- **Değiştirilen maddeler:** 1, 2, 6, 7, 11, 13, 14, 15, 16, 18, 20, 21, 24, 31, 33, 34, 38, 39, 45, 47, 51, 53, 56. *(okudum: 5618, Birinci Madde)*
+- Etki: 14. maddedeki (e) bendi (1944 sonrası bölünerek edinilen araziler) çıkarıldı; 16. maddede kamulaştırma "sahibi tarafından işletilmeyen orta arazinin 2.000 dönümden fazlası" ile sınırlandı; kamulaştırma bedeli 4 katına çıkarıldı. *(okudum: 5618 metni ve konsolide 14/16/21)*
+
+**Kanunun sonu:** **1757 sayılı Toprak ve Tarım Reformu Kanunu** (RG 19.7.1973/14599) **235. maddesinin (a) bendi** ile 4753 ve ek/tadilleri yürürlükten kaldırıldı. *(okudum: 1757 metni, md. 235/a)*
+
+**Yan sonuç (belgeli):** 1948-1965 arasında tahrip edilen mera arazisi **100 milyon dönümü** aşıyor; aynı dönemde ÇTK kapsamında dağıtılan toprak 18,2 milyon dönüm. *(aktarım: Kayıran & Metintaş, DİE Tarım İstatistikleri Özeti 1966: 3 ve Arık 1961: 172'den)*
+
+---
+
+## TANIĞIN SOMUT ANISI
+
+**Bir milletvekilinin birinci ağzı, Emin Sazak (Eskişehir), 4 Haziran 1945:** "Geçen gün konuşuyorduk, artık hiç konuşmıyayım, bırakayım gideyim dedim. **Kendi toprağımı da hazmettim, dedim.**" Aynı konuşmada köylülerin kendisine sorduğu endişeyi aktarıyor: "Acaba ben mi yanlış anladım diye işçisine sordum, köylüsüne sordum, şehirlisine sordum, fabrikacısına sordum... hepsinin içinde bir endişe gördüm." *(okudum: TBMM TD, C. 18, B. 68, 4.6.1945; OCR)*
+
+**Bir devlet adamının köy anlatısı, isim vermeden:** İsmet İnönü'nün 1946 seçim beyannamesinde aktardığı iki Eskişehir köyü: "Eskişehir'de bir yerli köy bilirim ki... bütün köy, bir çiftlik sahibinin mülküdür. Yine Eskişehir'de bir muhacir köyü bilirim ki, kurulalı yetmiş sene olmuştur ve bugüne kadar bir dönüm toprakları yoktur." *(aktarım: Kayıran & Metintaş 2018)*
+
+**Adıyla aktarılmış bir köylü/ortakçı hatıratı bulunamadı.** Bu araştırmada eriştiğim kaynaklarda toprak alan ya da alamayan bir ortakçının kendi adına kayıtlı somut anısı yok. Uydurmak yerine "bulunamadı" olarak işaretliyorum.
+
+---
+
+## EN ZOR GERÇEK (sadece belgeli olan)
+
+Toprak dağıtımı kâğıt üzerinde cömert, pratikte yıkıcıydı: aile başına ortalama **50 dönüm**, ama ortalama **7 ayrı parça** ve ağırlıklı olarak **kıraç, susuz mera**. Yanına **190 TL** kredi kondu. Yani köylü, kendi başına işletemeyeceği, sulanamayan, birbirinden kopuk parçalardan oluşan bir mülkiyete borçlandırıldı; bir yıl sonra üretime devam edecek sermayesi yoktu. *(aktarım: Kayıran & Metintaş 2018, Köylü 1957 ve Barkan 1980'den)*
+
+Bunun üstüne 17. madde, kendisi için yazılmış görünen ortakçıya hiç ulaşmadı: madde 1950'de kaldırıldı ve literatüre göre hiç uygulanmadı. Yani ortakçı, yıllarca işlediği toprağın tapusunu hiçbir zaman almadı. *(okudum: 5618 Ek Madde 9; aktarım: Kaya; Kayıran & Metintaş, Aydemir'den)*
+
+Üçüncü ve en az konuşulan sonuç: aynı yıllarda **100 milyon dönümü aşan mera** tahrip edildi. Bu, toprak alamayan köylünün hayvancılık ve otlatma hakkını da götürdü. *(aktarım: DİE 1966: 3, Kayıran & Metintaş'tan)*
+
+---
+
+## 7) Sonuç ve bugünle bağ
+
+**Kişilere ve kanuna sonra ne oldu (doğrulanmış olanlar):**
+- 17. madde: 22.3.1950'de kaldırıldı. *(okudum)*
+- 4753: 1973'te 1757 sayılı Kanun'la tümüyle yürürlükten kaldırıldı. *(okudum)*
+- Kanunun mimarı Tarım Bakanı Şevket Raşit Hatipoğlu, kanunun kabulünden birkaç ay sonra bakanlıktan ayrıldı; yerine kanunun baş muhaliflerinden Cavit Oral geldi. *(aktarım: Kayıran & Metintaş, Avcıoğlu 1977: 446'dan)*
+- Menderes, Bayar, Koraltan ve Köprülü'nün sonraki kariyer ayrıntıları bu raporda birincil kaynakla doğrulanmadı (bkz. bölüm 10).
+
+**BUGÜNLE BAĞ (resmî istatistik):** TÜİK 2016 Tarımsal İşletme Yapı Araştırması'na göre tarımsal işletmelerin **%80,7'si 100 dekardan küçük** ve bu işletmeler toplam arazinin yalnızca **%29,1'ine** sahip. *(aktarım: TÜİK 2016 TİYA bülteninin basına yansıması, DHA/Doviz.com; TÜİK'in kendi bülten sayfası bu oturumda açılamadı, tek kaynak)*
+
+1950 Ziraat Sayımı ile karşılaştırma, 75 yılda yapının değişmediğini gösteriyor: 1950'de işletmelerin yalnızca **%5,4'ü tek parça**, ortalama parça sayısı **~7**, 10 ve daha fazla parçaya bölünmüş ailelerin oranı **%22,6**. *(aktarım: Kayıran & Metintaş, Tablo 3, Doğan 1977: 274'ten)*
+
+Yani 1945'in çözmeye çalıştığı parçalanma sorunu, bugün de aynı yerde duruyor. Videonun kapanışı bu olabilir: kanun toprağı dağıttı ama arazi yapısını değiştirmedi.
+
+---
+
+## 8) Tartışma noktaları (iki taraflı)
+
+**(a) Gerçek toprak reformu muydu, kâğıt üzerinde mi kaldı?**
+- *Reformdu:* Kanun 5.000 dönüm üstünü, dar bölgelerde 2.000 dönüm üstünü ve 17. maddeyle boyut sınırı olmadan ortakçı topraklarını kamulaştırmaya açtı; 1972'e kadar 22 milyon dönüm dağıtıldı. *(okudum: RG metni; aktarım: Taraklı 1976)*
+- *Kâğıt üzerinde kaldı:* Kamulaştırma 1945-1962'de 798.000 dekar; dağıtılanın %1'inden az. 17. madde hiç uygulanmadı, 1950'de kaldırıldı. Dağıtım ağırlıklı olarak devlet toprağıydı. *(aktarım: Geray 1974; okudum: Kaya; 5618)*
+
+**(b) 17. madde topraksız köylüye hak mı veriyordu, mülkiyete ve üretime mi zarar veriyordu?**
+- *Hak veriyordu:* Toprağı işleyenle mülk sahibini ayırıyor, emeği ödüllendiriyordu. Ökmen: "Tasarıdan alın bu 17 nci maddeyi... ne kalıyor, Türk köylüsüne?" *(okudum)*
+- *Zarar veriyordu:* Sazak: "Toprak nasıl iştir? sermaye yeyici bir iştir... emniyetsizlikle kim çalışır?"; Menderes: madde "maksadı çok aşan ve zararlı olmak sahasına giren bir ifrat". Ayrıca bedel 1944 vergi değeri üzerinden ve 20 yıllık tahville ödeniyordu, yani mülk sahibi fiilen kamulaştırma finansmanı yükleniyordu. *(okudum: C. 18 B. 67, B. 68; md. 21 ve 45)*
+
+**(c) Çok partili hayatın başlamasında belirleyici miydi, vesile mi?**
+- *Belirleyici:* Aynı kadro, aynı hafta içinde (7 Haziran takrir, 11 Haziran oylama) harekete geçti; iki literatür kaynağı doğrudan bağ kuruyor. *(okudum: Balcı & Karadeniz; Kayıran & Metintaş)*
+- *Vesile:* Takrir metni demokratikleşme talepleri etrafındadır; 17. madde son anda eklenmiş bir "misilleme"dir, dolayısıyla kanun nedensel olarak önce değil, sonra gelir. *(okudum: Kaya)*
+
+---
+
+## VİDEOYA EKLENEBİLECEK EK BİLGİLER
+
+1. **Kamulaştırma bedeli formülü** (md. 21): 1944 vergi değeri, 5.000 dönüm üstünde 1 kat, altında 2 kat, 2.000 dönüm altında 3 kat. 1950'de tek kalemde 4 kat. Bu, muhalefetin "gerçek değer ödenmiyor" itirazının somut dayanağı.
+2. **Toprak Tahvilleri** (md. 45): 20 yıl, %4 faiz, 1.000 lira peşin. Yani çiftçi değil, toprak sahibi devlete uzun vadeli alacaklı oldu.
+3. **11 Haziran oturumunun kapanışı:** Behçet Kemal Çağlar ve arkadaşlarının önergesinin ilk üç fıkrası (Atatürk'ü anma, İnönü'ye teşekkür, hükümeti kutlama) oybirliğiyle kabul edildi; **dördüncü fıkra (her yıl "Toprak Bayramı") oylanmadı**, çünkü Başkan "ayrıca bir kanun teklifine ihtiyaç gösterir" dedi. Yani "Toprak Bayramı bu oturumda kabul edildi" anlatısı tutanakla uyuşmuyor. *(okudum: C. 18, B. 72)*
+4. **1950 değişikliği sadece 17. maddeyi değil, 3 ve 4. maddeleri de kaldırdı.** Yani çiftçi kütüğü ve arazi tanımları da yürürlükten çıktı; sonraki metinlerde numaralandırma bu yüzden karışıyor. *(okudum: 5618)*
+5. **Kanunun kendi tanımı:** 5.000 dönüm üstü "büyük arazi" (md. 6). 1945'te 1.000 dönüm üstünde toprağı olan aile sayısı 1.876. Bu iki sayı yan yana konduğunda, kanunun hedeflediği mülk sayısının ne kadar küçük olduğu görülüyor.
+
+---
+
+## 9) Görsel listesi
+
+Aşağıdakilerin hepsini Wikimedia Commons API'sinden tek tek sorgulayıp lisans ve tarih bilgisini doğruladım. NC/ND, SALT, Getty, Alamy, blog ve forum kaynaklı hiçbir görsel listelenmedi.
+
+| # | Görsel (Commons dosya adı) | Ne gösteriyor | Tarih | Lisans | Atatürk var mı |
+|---|---|---|---|---|---|
+| 1 | `File:1938 04 15 Son Posta Adnan Menderes.jpg` | Adnan Menderes, Son Posta gazetesinde, Türk Spor Kurumu başkanı olarak | 15 Nisan 1938 | Kamu malı | Yok |
+| 2 | `File:Celal Bayar.jpg` | Celal Bayar portre | 1940 | Kamu malı | Yok |
+| 3 | `File:Refik Koraltan.jpg` | Refik Koraltan portre | 1939 | Kamu malı | Yok |
+| 4 | `File:Mehmet Fuat Köprülü.jpg` | Fuat Köprülü portre | 1930'lar | Kamu malı | Yok |
+| 5 | `File:Fuat Koprulu MSB.jpg` | Köprülüzade Mehmed Fuad, alternatif portre | 1930'lar | Kamu malı | Yok |
+| 6 | `File:Mehmet Emin Sazak.jpg` | Mehmet Emin (Sazak) portre | 1930'lar | Kamu malı | Yok |
+| 7 | `File:İsmet İnönü portresi.jpg` | İsmet İnönü portre | **Tarih belirsiz** | Kamu malı | Yok |
+| 8 | `File:Harman-Namık İsmail-1923.jpg` | "Harman", Namık İsmail, tuval (İstanbul Resim ve Heykel Müzesi) | 1923 | Kamu malı | Yok |
+
+Bağlantı kalıbı: `https://commons.wikimedia.org/wiki/<dosya adı>`
+
+**Kişi portrelerinin dönem uyumu:** 1, 2, 3, 4, 5 ve 6 numaralı portreler 1945 öncesine ait, dönemle uyumlu. 7 numaralı İnönü portresinin tarihi belirsiz, 1940'lar olduğu doğrulanamadı. Menderes'in **1940'lardan bir portresi bulunamadı**; elde yalnızca 1938 tarihli gazete fotoğrafı var. 8 numaralı "Harman" bir tablodur, 1940'lar fotoğrafı değildir, 1923 tarihlidir.
+
+**Bulunamadı (Commons'ta doğrulanmış kamu malı/CC örneği yok):**
+- 1940'lar Türk köyü ve çiftçileri (saban, harman, tarla) fotoğrafı: **bulunamadı**
+- Toprak dağıtım töreni / tapu dağıtımı fotoğrafı: **bulunamadı**
+- Kanunun Meclis görüşmesini gösteren 1945 tarihli fotoğraf: **bulunamadı**
+- Resmî Gazete 15.6.1945/6032 sayfası görseli: **bulunamadı**
+- Dönemin gazete manşetleri (17. madde ile ilgili): **bulunamadı**
+- Emin Sazak'ın 1940'lar fotoğrafı: **bulunamadı** (1930'lar portresi var)
+
+**Pratik öneri:** Boşlukları kapatmanın en güvenli yolu, TBMM Tutanak Dergisi'nin 4 ve 11 Haziran 1945 birleşimlerinin PDF sayfalarını doğrudan kullanmak. Bu PDF'ler kamu malı resmî yayındır ve 17. madde metni ile oy cetveli tek karede görünüyor.
+
+---
+
+## 10) Doğrulanamayanlar
+
+1. **Menderes'in "Erbhof" benzetmesi:** Balcı & Karadeniz bu sözü Celal Sarç'a atfediyor; Menderes'in kendisinin söylediği iddiası tutanakta doğrulanamadı.
+2. **Menderes'in Geçici Komisyon'dan istifası:** Yavan 2011'e dayanarak aktarılıyor; tutanakta böyle bir istifa kaydı bulamadım.
+3. **"Toprak Bayramı" kararı:** 11 Haziran oturumunda dördüncü fıkra oylanmadı; "RG 16 Haziran 1945 ile Toprak Bayramı kabul edildi" iddiası doğrulanamadı.
+4. **17. maddenin "hiç uygulanmadığı":** İki akademik kaynak böyle diyor, ancak resmî istatistiklerde madde bazında uygulama verisi yok; "hiç uygulanmadı" ifadesi kaynak görüşü olarak okunmalı.
+5. **Celal Bayar ve Fuat Köprülü'nün toprak kanunu tartışmasında söz alması:** Dört birleşimde adları yalnızca oy listelerinde geçiyor; konuşma kaydı yok.
+6. **Menderes, Bayar, Koraltan, Köprülü ve Sazak'ın sonraki kariyer ayrıntıları:** Bu rapor için birincil kaynak açılmadı.
+7. **1947-1950 yıllık aile sayıları:** Bir dönem kaynağının (Bülent Köprülü) tablosu OCR'da bozuk çıktı; yalnızca toplam (1.463.833 dönüm) güvenilir biçimde okunabildi.
+8. **Adıyla kayıtlı köylü/ortakçı hatıratı:** Bulunamadı.
+9. **"4. madde" atfının kaynağı:** Yalnızca Wikipedia maddesinde gördüm; 1929 tarihli 1505 sayılı Kanun bağlantısı akademik kaynakla doğrulanmadı.
+10. **1757 sayılı Kanun'un kabul tarihi (25.06.1973):** İkincil kaynaktan; RG tarihi (19.7.1973/14599) birincil metinden doğrulandı.
+
+---
+
+## 11) Kontrol özeti
+
+- **Kontrol edilen bilgi sayısı:** 48 ayrı tarih, sayı, madde numarası ve alıntı.
+- **Açtığım ve okuduğum birincil kaynak:** 7 TBMM tutanak birleşimi (C.17 B.54, B.55; C.18 B.67, B.68, B.69, B.72), 2 kanun metni (4753 RG metni, 5618), 1 kanun metni (1757 md. 235).
+- **Açtığım akademik/ikincil kaynak:** 5 (Kaya; Kayıran & Metintaş; Balcı & Karadeniz; Bülent Köprülü; Hasan Gürkan).
+- **Doğrulama sırasında düzelttiğim hata:** Kayıran & Metintaş'ın 17. maddeyi "50 dönümü aşan özel mülkler" diye özetlemesi kanun metniyle uyuşmuyor; metin boyut sınırı koymuyor, 50 dönüm tabanını koruyor. Rapor kanun metnini esas aldı.
+- **Çelişki olarak işaretlenen:** 4 (Kaya'nın "kutuplaşma sınırlı" tezi ile Meclis rakamları; 22.054.178 dönüm ile 2.205.428 hektar; 1945-1972 toplamları; 17. maddenin niteliği).
+- **"Doğrulanamadı"ya taşınan:** 10 madde (bölüm 10).
+- **Tek kaynaklı kalan:** 4 bilgi (TÜİK 2016 TİYA rakamları; "4. madde"nin 1505 bağlantısı; 1757 kabul tarihi; DP'nin 7 Ocak 1946 kuruluşu).
+- **Kaldırılan iddia:** "Kanun oybirliğiyle kabul edildi" ifadesi. Tutanakta 104 üye oya katılmadı, 6 boş oy var; "oybirliği" yalnızca kapanış önergesinin ilk üç fıkrası için geçerli.
+- **Bağlantı kontrolü:** TBMM PDF'leri, DergiPark PDF'leri, journals.gen.tr, intoba.org, lexpera ve Commons API bağlantılarının tamamı açıldı. Açılmayan: TÜİK veri portalı bülten sayfası ("bu haber bülteni şu anda görüntülenememektedir" hatası verdi), praksis.org PDF'i (bağlantı açılmadı).
+
+---
+
+## 12) Kaynakça
+
+**Birincil kaynaklar (açtım ve okudum)**
+1. TBMM Tutanak Dergisi, D. VII, C. 17, B. 54, 14.5.1945 (Geçici Komisyon raporu, S. Sayısı 97; hükümet tasarısı ve komisyon metni karşılaştırmalı). https://www5.tbmm.gov.tr/tutanaklar/TUTANAK/TBMM/d07/c017/tbmm07017054.pdf
+2. TBMM Tutanak Dergisi, D. VII, C. 17, B. 55, 16.5.1945. https://www5.tbmm.gov.tr/tutanaklar/TUTANAK/TBMM/d07/c017/tbmm07017055.pdf
+3. TBMM Tutanak Dergisi, D. VII, C. 18, B. 67, 1.6.1945 (Menderes). https://www5.tbmm.gov.tr/tutanaklar/TUTANAK/TBMM/d07/c018/tbmm07018067.pdf
+4. TBMM Tutanak Dergisi, D. VII, C. 18, B. 68, 4.6.1945 (Sazak, Ökmen, Pekcan, Ülkümen; 17. madde önergesi). https://www5.tbmm.gov.tr/tutanaklar/TUTANAK/TBMM/d07/c018/tbmm07018068.pdf
+5. TBMM Tutanak Dergisi, D. VII, C. 18, B. 69, 5.6.1945 (Koraltan). https://www5.tbmm.gov.tr/tutanaklar/TUTANAK/TBMM/d07/c018/tbmm07018069.pdf
+6. TBMM Tutanak Dergisi, D. VII, C. 18, B. 72, 11.6.1945 (kabul ve oy cetveli). https://www5.tbmm.gov.tr/tutanaklar/TUTANAK/TBMM/d07/c018/tbmm07018072.pdf
+7. 4753 sayılı Çiftçiyi Topraklandırma Kanunu, RG 15.6.1945/6032, orijinal metin. https://www.lexpera.com.tr/resmi-gazete/metin/ciftciyi-topraklandirma-kanunu-6032-4753
+8. 4753 sayılı Kanun, konsolide metin (1950 değişiklikleri işlenmiş). https://gayrimenkulmevzuati.com/ciftciyi-topraklandirma-kanunu/
+9. 5618 sayılı Kanun, RG 27.3.1950/7467 (22.3.1950 kabul). https://www5.tbmm.gov.tr/tutanaklar/KANUNLAR_KARARLAR/kanuntbmmc032/kanuntbmmc032/kanuntbmmc03205618.pdf
+10. 1757 sayılı Toprak ve Tarım Reformu Kanunu, RG 19.7.1973/14599, md. 235. https://www.lexpera.com.tr/resmi-gazete/metin/toprak-ve-tarim-reformu-kanunu-14599-1757-1
+
+**İkincil kaynaklar (açtım ve okudum)**
+11. S. Yelda Kaya, "İskân ve Toprak Dağıtımı Politikaları Işığında Çiftçiyi Topraklandırma Kanunu". https://journals.gen.tr/jlecon/article/download/52/39
+12. Mehmet Kayıran & Mustafa Yahya Metintaş, "1945 Çiftçiyi Topraklandırma Kanunu ve Uygulanması", KSBD, Sonbahar 2018, Y. 10, C. 10, S. 19, s. 647-666. https://dergipark.org.tr/tr/download/article-file/604410
+13. Meral Balcı & Yeşim Karadeniz, "1945 Çiftçiyi Topraklandırma Kanunu Tartışmalarının Siyasetteki Muhalif Oluşuma Etkisi ve Demokrat Parti'nin Kuruluşu", Dumlupınar Üniversitesi Sosyal Bilimler Dergisi, 57, Temmuz 2018, s. 271 vd. https://dergipark.org.tr/tr/download/article-file/525648
+14. Bülent Köprülü, "Çiftçiyi Topraklandırma Kanununun İhtiva Ettiği Hükümler ve Bunların Memleketin Toprak ve Ziraat Reformunun Tahakkukunda Oynadığı Roller". https://dergipark.org.tr/tr/download/article-file/96663
+15. Hasan Gürkan, "Türkiye'de Toprak Reformu Meselesi Üzerine Bir İnceleme". https://intoba.org/wp-content/uploads/2026/06/TURKIYEDE-TOPRAK-REFORMU-MESELESI-UZERINE-BIR-INCELEME.pdf
+
+**Aktarım yoluyla kullanılanlar (kendim açmadım)**
+16. Erdal İnce, "1945 Köylüyü Topraklandırma Kanunu ve Türk Siyasal Yaşamına Etkisi", YL tezi, DEÜ Atatürk İlkeleri ve İnkılap Tarihi Enstitüsü, İzmir 2008. https://avesis.deu.edu.tr/advisingtheses/showdocument/f0cf4ae2-f387-4c07-baff-9175cf9043ce
+17. TÜİK 2016 Tarımsal İşletme Yapı Araştırması bülteninin basına yansıması. https://haber.doviz.com/gundem-haberleri/tarimsal-isletme-yapi-arastirmasi-sonuclari-aciklandi/536331
+18. tr.wikipedia, "Türkiye'de toprak reformu" (yalnızca "4. madde" atfının izini sürmek için, kaynak olarak kullanılmadı). https://tr.wikipedia.org/wiki/Türkiye%27de_toprak_reformu
+
+---
+
+**Superagent (Base44) derin araştırma raporu · 18 Aralık 2026**
