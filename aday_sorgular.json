@@ -1,18 +1,30 @@
 {
  "bolum": "177",
- "tur": "1",
- "min_w": 600,
+ "tur": "2",
+ "min_w": 500,
  "tekrar": 1,
- "sorgular": ["Turkish village 1940s", "Turkey farmers 1940s plough", "Anatolia harvest threshing 1940s", "Türkiye köy 1940", "Turkish peasants oxen plow", "harman Anadolu köy eski fotoğraf", "Turkey agriculture 1945", "Çiftçiyi Topraklandırma", "Toprak Bayramı 1945", "Türkiye Büyük Millet Meclisi 1940s", "İsmet İnönü 1945", "Adnan Menderes 1946", "Celal Bayar 1946", "Demokrat Parti 1946 kuruluş", "Turkish village Mark Riboud OR Library of Congress Turkey village", "Turkey tractor 1948"],
- "incele": [],
- "pdf_tara": {"sorgular": ["Ulus 1945 haziran", "Akşam 1945 haziran", "Cumhuriyet 1945 haziran", "Tan 1945 haziran"], "sayfa_gen": 420, "en_fazla_dosya": 8},
- "indir": [
-  {"file": "File:Adnan Menderes VI. Yasama Dönemi.jpg", "ad": "177_menderes_1939.jpg"},
-  {"file": "File:Emin Sazak.jpg", "ad": "177_sazak_1939.jpg"},
-  {"file": "File:Refik Koraltan.jpg", "ad": "177_koraltan_1939.jpg"},
-  {"file": "File:Mahmut Celâl Bayar.jpg", "ad": "177_bayar_1935.jpg"},
-  {"file": "File:Fuat Koprulu MSB.jpg", "ad": "177_koprulu_1930lar.jpg"},
-  {"file": "File:Harman-Namık İsmail-1923.jpg", "ad": "177_harman_tablo_1923.jpg"}
+ "sorgular": [
+  "Turkey in Photographs village filetype:bitmap",
+  "Turkey in Photographs farmer filetype:bitmap",
+  "Turkey in Photographs harvest filetype:bitmap",
+  "Turkey in Photographs tractor filetype:bitmap",
+  "Turkey in Photographs peasant filetype:bitmap",
+  "Turkey in Photographs plough filetype:bitmap",
+  "Anatolian peasants filetype:bitmap",
+  "köylü Anadolu filetype:bitmap",
+  "Türkiye köylüler filetype:bitmap",
+  "Turkish farmers oxen filetype:bitmap",
+  "threshing sledge Turkey filetype:bitmap",
+  "Bundesarchiv Türkei Bauern filetype:bitmap",
+  "Turkey village Library of Congress filetype:bitmap",
+  "Adnan Menderes 1946 filetype:bitmap",
+  "Demokrat Parti 1946 filetype:bitmap",
+  "İsmet İnönü 1945 filetype:bitmap",
+  "Celal Bayar 1946 filetype:bitmap",
+  "Turkish Grand National Assembly 1945 filetype:bitmap",
+  "Marshall Plan Turkey tractor filetype:bitmap"
  ],
+ "incele": [],
+ "indir": [],
  "indir_genislik": 2400
 }
