@@ -1049,3 +1049,4 @@ ONAY 177 araştırma promptu (Çiftçiyi Topraklandırma Kanunu 1945): TEK1 01:4
 ONAY 178 araştırma promptu (Yaz saati): TEK1 01:5x seçenekli soruda "Yaz saati" seçti (soru: "Raporları beklerken hangi konuya bakalım?") (Hesap 3)
 ONAY 177 doğrulama: TEK1 02:14 4 rapor gönderdi (#177 promptunun devamı; araştırma onayı 01:4x) (Hesap 3)
 - 18.12.2026 02:3x (Hesap 3) #177 Topraklandırma: 4 rapor arastirma/177_raporlar; not arastirma/177_topraklandirma.md (12 okundu, 3 çıkarıldı, 4 vurucu); kontrol.py arastirma 177: 0 hata. Görsel taranmadı; raporlara göre 1940'lar köy/tapu/Meclis fotoğrafı yok. Senaryo yazılmadı, TEK1 onayı gerekir. Hesap: 3
+ONAY 177 görsel taraması: TEK1 02:19 "Başlat" (soru: "#177 için görsel taramasını başlatayım mı?") (Hesap 3)

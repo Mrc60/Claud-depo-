@@ -1,41 +1,18 @@
 {
- "bolum": "176",
- "tur": "2b",
+ "bolum": "177",
+ "tur": "1",
  "min_w": 600,
  "tekrar": 1,
- "sorgular": [],
+ "sorgular": ["Turkish village 1940s", "Turkey farmers 1940s plough", "Anatolia harvest threshing 1940s", "Türkiye köy 1940", "Turkish peasants oxen plow", "harman Anadolu köy eski fotoğraf", "Turkey agriculture 1945", "Çiftçiyi Topraklandırma", "Toprak Bayramı 1945", "Türkiye Büyük Millet Meclisi 1940s", "İsmet İnönü 1945", "Adnan Menderes 1946", "Celal Bayar 1946", "Demokrat Parti 1946 kuruluş", "Turkish village Mark Riboud OR Library of Congress Turkey village", "Turkey tractor 1948"],
  "incele": [],
+ "pdf_tara": {"sorgular": ["Ulus 1945 haziran", "Akşam 1945 haziran", "Cumhuriyet 1945 haziran", "Tan 1945 haziran"], "sayfa_gen": 420, "en_fazla_dosya": 8},
  "indir": [
-  {
-   "file": "File:Aksam 1936 agustos 27.pdf",
-   "ad": "176_aksam_19360827_s1.jpg",
-   "sayfa": 1
-  },
-  {
-   "file": "File:Aksam 1936 agustos 27.pdf",
-   "ad": "176_aksam_19360827_s4.jpg",
-   "sayfa": 4
-  },
-  {
-   "file": "File:Aksam 1936 agustos 28.pdf",
-   "ad": "176_aksam_19360828_s1.jpg",
-   "sayfa": 1
-  },
-  {
-   "file": "File:Aksam 1936 agustos 29.pdf",
-   "ad": "176_aksam_19360829_s1.jpg",
-   "sayfa": 1
-  },
-  {
-   "file": "File:Ulus 1935 ilkkanun 20.pdf",
-   "ad": "176_ulus_19351220_s1_buyuk.jpg",
-   "sayfa": 1
-  },
-  {
-   "file": "File:Üçüncü Türk Dili Kurultayı 1936.pdf",
-   "ad": "176_zabit_kapak_buyuk.jpg",
-   "sayfa": 1
-  }
+  {"file": "File:Adnan Menderes VI. Yasama Dönemi.jpg", "ad": "177_menderes_1939.jpg"},
+  {"file": "File:Emin Sazak.jpg", "ad": "177_sazak_1939.jpg"},
+  {"file": "File:Refik Koraltan.jpg", "ad": "177_koraltan_1939.jpg"},
+  {"file": "File:Mahmut Celâl Bayar.jpg", "ad": "177_bayar_1935.jpg"},
+  {"file": "File:Fuat Koprulu MSB.jpg", "ad": "177_koprulu_1930lar.jpg"},
+  {"file": "File:Harman-Namık İsmail-1923.jpg", "ad": "177_harman_tablo_1923.jpg"}
  ],
  "indir_genislik": 2400
 }
