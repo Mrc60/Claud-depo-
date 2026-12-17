@@ -1,126 +1,39 @@
 {
  "bolum": "176",
- "tur": "1",
- "min_w": 400,
+ "tur": "2",
+ "min_w": 600,
  "tekrar": 1,
  "sorgular": [
-  "Türk Dil Kurultayı 1936",
-  "Türk Dili Kurultayı 1932 Dolmabahçe",
-  "Dil Kurultayı Dolmabahçe",
-  "Türk Dil Kurumu 1930s",
-  "Güneş Dil Teorisi",
-  "Dil Bayramı 1930s Turkey",
-  "İbrahim Necmi Dilmen",
-  "Hermann Kvergic"
+  "Dil ve Tarih-Coğrafya Fakültesi",
+  "Dil ve Tarih Coğrafya Fakültesi Ankara 1930s",
+  "Birinci Türk Dili Kurultayı 1932",
+  "Türk Dili Kurultayı Dolmabahçe 1932",
+  "Hermann F. Kvergic",
+  "Hasan Reşit Tankut",
+  "Abdülkadir İnan",
+  "Türk Dil Kurumu Dolmabahçe 1936 kurultay"
  ],
  "incele": [],
+ "pdf_tara": {
+  "sorgular": [
+   "Güneş Dil Teorisi gazete 1936",
+   "Dil Kurultayı 1936 Akşam",
+   "Dil Kurultayı 1932 Cumhuriyet"
+  ],
+  "sayfa_gen": 420,
+  "en_fazla_dosya": 6
+ },
  "indir": [
   {
-   "file": "File:Meeting of the Turkish Language Association, 1933, Dolmabahçe Palace.jpg",
-   "ad": "176_cemiyet_1933.jpg"
-  },
-  {
-   "file": "File:Atatürk Türk ve yabancı bilginler ile görüşürken. Dolmabahçe Sarayı, İstanbul, 24-31 Ağustos 1936 (1).jpg",
-   "ad": "176_kurultay_1936_1.jpg"
-  },
-  {
-   "file": "File:Atatürk Türk ve yabancı bilginler ile görüşürken. Dolmabahçe Sarayı, İstanbul, 24-31 Ağustos 1936 (2).jpg",
-   "ad": "176_kurultay_1936_2.jpg"
-  },
-  {
-   "file": "File:Atatürk Türk ve yabancı bilginler ile görüşürken. Dolmabahçe Sarayı, İstanbul, 24-31 Ağustos 1936 (3).jpg",
-   "ad": "176_kurultay_1936_3.jpg"
-  },
-  {
-   "file": "File:Şair Abdülhak Hamit Tarhan ve Türk Dil Kurumu Genel Sekreteri İbrahim Necmi Dilmen ile, Dolmabahçe Sarayı, İstanbul, 24-31 Ağustos 1936.jpg",
-   "ad": "176_kurultay_hamit_dilmen.jpg"
-  },
-  {
-   "file": "File:İbrahim Necmi Dilmen.jpg",
-   "ad": "176_dilmen.jpg"
-  },
-  {
-   "file": "File:Hasan Reşit Bey Tankut.jpg",
-   "ad": "176_tankut.jpg"
-  },
-  {
-   "file": "File:Agop Dilaçar.jpg",
-   "ad": "176_dilacar.jpg"
-  },
-  {
-   "file": "File:Friedrich Giese (1936).jpg",
-   "ad": "176_giese.jpg"
-  },
-  {
-   "file": "File:Edward Denison Ross (1936).jpg",
-   "ad": "176_ross.jpg"
-  },
-  {
-   "file": "File:Jean Deny (1936).jpg",
-   "ad": "176_deny.jpg"
-  },
-  {
-   "file": "File:Gyula Németh (1936).jpg",
-   "ad": "176_nemeth.jpg"
-  },
-  {
-   "file": "File:Alexander Samoylovich (1936).jpg",
-   "ad": "176_samoylovich.jpg"
-  },
-  {
-   "file": "File:Hilaire de Barenton (1936).jpg",
-   "ad": "176_barenton.jpg"
-  },
-  {
-   "file": "File:Türkçeden Osmanlıcaya Cep Kılavuzu.pdf",
-   "ad": "176_cep_s275.jpg",
-   "sayfa": 275
-  },
-  {
-   "file": "File:Türkçeden Osmanlıcaya Cep Kılavuzu.pdf",
-   "ad": "176_cep_s277.jpg",
-   "sayfa": 277
-  },
-  {
-   "file": "File:Türkçeden Osmanlıcaya Cep Kılavuzu.pdf",
-   "ad": "176_cep_s279.jpg",
-   "sayfa": 279
-  },
-  {
-   "file": "File:Türkçeden Osmanlıcaya Cep Kılavuzu.pdf",
-   "ad": "176_cep_s281.jpg",
-   "sayfa": 281
-  },
-  {
-   "file": "File:Türkçeden Osmanlıcaya Cep Kılavuzu.pdf",
-   "ad": "176_cep_s300.jpg",
-   "sayfa": 300
-  },
-  {
-   "file": "File:Türkçeden Osmanlıcaya Cep Kılavuzu.pdf",
-   "ad": "176_cep_s302.jpg",
-   "sayfa": 302
-  },
-  {
-   "file": "File:Türkçeden Osmanlıcaya Cep Kılavuzu.pdf",
-   "ad": "176_cep_s304.jpg",
-   "sayfa": 304
-  },
-  {
-   "file": "File:Türkçeden Osmanlıcaya Cep Kılavuzu.pdf",
-   "ad": "176_cep_kapak.jpg",
-   "sayfa": 1
-  },
-  {
    "file": "File:Ulus 1935 ilkkanun 20.pdf",
-   "ad": "176_ulus_19351220_s1.jpg",
+   "ad": "176_ulus_19351220_s1_buyuk.jpg",
    "sayfa": 1
   },
   {
    "file": "File:Üçüncü Türk Dili Kurultayı 1936.pdf",
-   "ad": "176_zabit_kapak.jpg",
+   "ad": "176_zabit_kapak_buyuk.jpg",
    "sayfa": 1
   }
  ],
- "indir_genislik": 1600
+ "indir_genislik": 2400
 }
