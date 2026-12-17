@@ -1046,3 +1046,4 @@ ONAY 176 set: TEK1 01:12 "Setleri ver" (Hesap 3)
 ONAY 176 zernio plan: TEK1 01:25 "Ozaman bugün 20 ye planla bunu" (Hesap 3)
 - 18.12.2026 01:2x (Hesap 3) #176 Zernio planlandı 18.12 20:00: YT 6b2461729b58477d05a87943, TT 6b246173e5bdd0c879b46714, FB 6b246174350b12b4c7aa2ee7 (AI etiketi), IG 6b24617444d89ed4866bf18a, Pinterest 6b24617544d89ed4866bf190 (Türk Tarihinden Bilinmeyenler). İlk yorum YT/FB/IG firstComment. TikTok yorumu görevi trig_01RYRrYoqgLDQwTm55tC62dW (20:07). Hesap: 3
 ONAY 177 araştırma promptu (Çiftçiyi Topraklandırma Kanunu 1945): TEK1 01:4x seçenekli soruda "Topraklama Kanunu 1945" seçti (soru: "Sıradaki konu hangisi olsun?") (Hesap 3)
+ONAY 178 araştırma promptu (Yaz saati): TEK1 01:5x seçenekli soruda "Yaz saati" seçti (soru: "Raporları beklerken hangi konuya bakalım?") (Hesap 3)
