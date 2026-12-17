@@ -1026,3 +1026,4 @@ ONAY 175 kapanış sorusu: TEK1 04:02 "[serious] Sizce bugün kız ve erkek öğ
 ONAY 175 ses+transkript: TEK1 04:03 "Başla" (Hesap 3)
 ONAY 175 video (eldeki görsellerle, 4 temsili sahne, Erenköy kupürü): TEK1 05:04 "Tamam neyse videoyu ayarla başla" (Hesap 3)
 - 17.12 07:07 #174 Doğum kontrolü: YT/TT/FB/IG yayınlandı (Zernio published). TikTok kapanış sorusu kanal adına yazıldı (yorum 7720117392336306950); sabitleme TEK1. #175 video r271 TEK1e gönderildi (TESLİM-175-OK-2d6846), onay bekliyor. (Hesap 3)
+- 17.12.2026 12:1x (Hesap 3) #175 set verildi (arastirma/set175.txt, kontrol.py set 0 hata, FB/IG 342 bayt, etiket 490). TEK1 12:06 "175 setleri ver". Kapak görselleri: 1 Gazi Enstitüsü ders, 2 Bakırköy 1931, 3 Esat Bey. Önerilen kapak renk: okul mürekkebi laciverti #2E4C7E / karne bordosu #8C2F3A; ton soğuk sınıf tebeşiri grisi. Başlık TEK1 onayı bekleniyor. Hesap: 3
