@@ -1034,3 +1034,4 @@ ONAY 175 video (eldeki görsellerle, 4 temsili sahne, Erenköy kupürü): TEK1 0
 ONAY 176 araştırma promptu (Güneş Dil Teorisi / öz Türkçe): TEK1 20:38 "5" (soru: "Yeni listeden hangisi olsun (1-5)?", 5 = Güneş Dil Teorisi) (Hesap 3)
 - 17.12 21:17 (Hesap 3) #176 TEK1 kararı: Atatürk görselleri senaryoya göre kullanılır ("Atatürk şöyle kullanalım senaryoya göre kullanalım"); Atatürk ile ilgili cümlede Atatürklü fotoğraf, ilgisiz cümlede Atatürksüz kopya. Hesap: 3
 ONAY 176 doğrulama: TEK1 21:18 "Tamamla" (soru: "Doğrulamayı tamamlayayım mı (2-3 makale)? Görsel taraması da aynı anda başlasın mı?"; görsel taraması bu söze dahil değil) (Hesap 3)
+ONAY 176 görsel taraması (tur 1, kılavuz sayfaları dahil): TEK1 22:35 "Başlat" (soru: "Görsel taramasını başlatayım mı? Tarama kılavuz sayfalarını da indirsin mi?") (Hesap 3)
