@@ -1019,3 +1019,4 @@ ONAY 171 görsel tarama: TEK1 23:40 "Taramayı başlat" Hesap: 3
 - ONAY 175 görsel taraması: TEK1 02:56 "Başlat" (soru: "#175 için görsel taramasını başlatayım mı?"). Hesap: 3
 - 175 görsel tur 1 (Hesap 3, 03:0x): 38 aday (9 rapor indirmesi + 29 arama); kullanılabilir 11 (9 fotoğraf/çizim + 2 kupür), elenen 27 (küçük 2, tekrar 1 Musiki keman #021/#036/#053, renkli günümüz 3, ilgisiz 21). Karma sınıfı gösteren tek fotoğraf: Yeni Gün 24.3.1931 Bakırköy ilkokulu (kız-erkek birlikte). Tur 2 başlatıldı (indir 5 + 12 sorgu). Hesap: 3
 - 175 görsel tur 2 bitti (Hesap 3, 03:1x): 68 aday, 14 kullanılabilir (12 foto + 2 kupür) + 3 belge, 54 elendi; pano arastirma/175_raporlar/175_gorsel_pano.jpg. Senaryo için TEK1 onayı bekleniyor. Hesap: 3
+- 175: TEK1 03:17 turkmaarifansiklopedisi.org.tr + cavitbinbasioglu.org izin listesine ekledi, ikisi açıldı; Binbaşıoğlu okundu, doğrulama 12 okundu / 7 çıkarıldı (1930 komisyonu artık 2 kaynaklı). Hesap: 3
