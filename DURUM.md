@@ -1023,3 +1023,4 @@ ONAY 171 görsel tarama: TEK1 23:40 "Taramayı başlat" Hesap: 3
 - ONAY 175 senaryo: TEK1 03:18 "Geç" (soru: "#175 senaryosuna geçeyim mi?"). Hesap: 3
 ONAY 175 kapanış sorusu: TEK1 04:02 "[serious] Sizce bugün kız ve erkek öğrenciler aynı sınıfta mı okumalı..." (Hesap 3)
 ONAY 175 ses+transkript: TEK1 04:03 "Başla" (Hesap 3)
+ONAY 175 video (eldeki görsellerle, 4 temsili sahne, Erenköy kupürü): TEK1 05:04 "Tamam neyse videoyu ayarla başla" (Hesap 3)
