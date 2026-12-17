@@ -1,0 +1,708 @@
+{
+ "series": "Sıradan Değil",
+ "voice": "ana",
+ "takip_cagrisi": false,
+ "surum": 1,
+ "episode": 175,
+ "slug": "karma_egitim",
+ "title": "Karma eğitim nasıl geldi",
+ "youtube_title": "",
+ "youtube_description": "",
+ "sources": [
+  "430 sayılı Tevhid-i Tedrisat Kanunu (RG 6.3.1924)",
+  "Cumhuriyet 25.3.1931 s.1",
+  "Türk Maarif Ansiklopedisi, Karma Eğitim",
+  "Cunbur, ATAM",
+  "Kamer 2017; Binbaşıoğlu"
+ ],
+ "acilis": "KANUNDA\nTEK SATIR YOK",
+ "dis_ses": {
+  "file": "assets/ses/175_karma_egitim.mp3",
+  "kesimler": [
+   [
+    [
+     0.0,
+     4.84
+    ]
+   ],
+   [
+    [
+     4.84,
+     12.4
+    ]
+   ],
+   [
+    [
+     12.4,
+     18.2
+    ]
+   ],
+   [
+    [
+     18.2,
+     24.48
+    ]
+   ],
+   [
+    [
+     24.48,
+     32.5
+    ]
+   ],
+   [
+    [
+     32.5,
+     37.68
+    ]
+   ],
+   [
+    [
+     37.68,
+     43.14
+    ]
+   ],
+   [
+    [
+     43.14,
+     50.74
+    ]
+   ],
+   [
+    [
+     50.74,
+     56.72
+    ]
+   ],
+   [
+    [
+     56.72,
+     61.76
+    ]
+   ],
+   [
+    [
+     61.76,
+     67.52
+    ]
+   ],
+   [
+    [
+     67.52,
+     74.02
+    ]
+   ],
+   [
+    [
+     74.02,
+     81.34
+    ]
+   ],
+   [
+    [
+     81.34,
+     88.98
+    ]
+   ],
+   [
+    [
+     88.98,
+     96.6
+    ]
+   ]
+  ]
+ },
+ "segments": [
+  {
+   "say": "Kız ve erkek öğrencilerin aynı sınıfta okumasının, 1924teki",
+   "caption": "Kız ve erkek öğrencilerin aynı sınıfta okumasının, 1924'teki",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Gazi Enstitüsünde laboratuvar dersi, kız ve erkek öğrenciler",
+   "bolumler": [
+    {
+     "start": 0.0,
+     "end": 2.02,
+     "n": 5
+    },
+    {
+     "start": 2.02,
+     "end": 4.04,
+     "n": 2
+    },
+    {
+     "start": 4.04,
+     "end": 4.84,
+     "n": 1
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/175_gazi_ders.jpg",
+    "baslik": "Gazi Enstitüsü'nde ders, 1930'lar · Oguloncel, CC BY-SA 4.0",
+    "lisans": "CC BY-SA 4.0",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "kaynak": "Gazi Enstitüsü'nde ders, 1930'lar · Oguloncel, CC BY-SA 4.0"
+   }
+  },
+  {
+   "say": "Tevhidi Tedrisat Kanunuyla geldiği anlatılır. Oysa o kanunda bu konuda tek bir satır bile yok.",
+   "caption": "Tevhid-i Tedrisat Kanunu'yla geldiği anlatılır. Oysa o kanunda bu konuda tek bir satır bile yok.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Resmî Gazete 1924, Tevhid-i Tedrisat Kanunu sayfası",
+   "bolumler": [
+    {
+     "start": 4.84,
+     "end": 8.24,
+     "n": 5
+    },
+    {
+     "start": 8.24,
+     "end": 10.24,
+     "n": 5
+    },
+    {
+     "start": 10.24,
+     "end": 12.4,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/175_rg_1924_tevhid.jpg",
+    "hiz": 0.5,
+    "baslik": "Resmî Gazete, 6 Mart 1924, sayı 63, Tevhid-i Tedrisat Kanunu · kamu malı",
+    "lisans": "PD",
+    "yaklas": {
+     "hedef": [
+      0.25,
+      0.82
+     ],
+     "son": 0.4
+    },
+    "fit": "doldur",
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "kaynak": "Resmî Gazete, 6 Mart 1924, sayı 63, Tevhid-i Tedrisat Kanunu · kamu malı"
+   }
+  },
+  {
+   "say": "Hikâye İstanbuldaki Darülfünunda, yani o günün üniversitesinde başladı.",
+   "caption": "Hikâye İstanbul'daki Darülfünun'da, yani o günün üniversitesinde başladı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Şükûfe Nihal portresi",
+   "bolumler": [
+    {
+     "start": 12.4,
+     "end": 15.04,
+     "n": 3
+    },
+    {
+     "start": 15.04,
+     "end": 18.2,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/175_sukufe_nihal.jpg",
+    "odak_y": 0.3,
+    "baslik": "Şükûfe Nihal, Darülfünun'dan mezun olan ilk kadın (1919) · Cumhuriyet 1933, kamu malı",
+    "lisans": "PD",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "kaynak": "Şükûfe Nihal, Darülfünun'dan mezun olan ilk kadın (1919) · Cumhuriyet 1933, kamu malı"
+   }
+  },
+  {
+   "say": "Sabahları erkekler, öğleden sonraları kızlar derse giriyordu. Kız öğrenciler buna karşı çıktı,",
+   "caption": "Sabahları erkekler, öğleden sonraları kızlar derse giriyordu. Kız öğrenciler buna karşı çıktı,",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kandilli kız okulu binası",
+   "bolumler": [
+    {
+     "start": 18.2,
+     "end": 19.66,
+     "n": 2
+    },
+    {
+     "start": 19.66,
+     "end": 22.26,
+     "n": 5
+    },
+    {
+     "start": 22.26,
+     "end": 24.48,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/175_kandilli_inas_sb.jpg",
+    "baslik": "Kandilli İnas Sultanisi (kız okulu), 1911 · Servet-i Fünun, kamu malı",
+    "lisans": "PD",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "kaynak": "Kandilli İnas Sultanisi (kız okulu), 1911 · Servet-i Fünun, kamu malı"
+   }
+  },
+  {
+   "say": "kendi sınıflarını boykot edip erkeklerin derslerine girdi. 1921de karma ders resmen kabul edildi.",
+   "caption": "kendi sınıflarını boykot edip erkeklerin derslerine girdi. 1921'de karma ders resmen kabul edildi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kız öğrenciler spor salonunda",
+   "bolumler": [
+    {
+     "start": 24.48,
+     "end": 26.76,
+     "n": 5
+    },
+    {
+     "start": 26.76,
+     "end": 28.84,
+     "n": 2
+    },
+    {
+     "start": 28.84,
+     "end": 31.5,
+     "n": 5
+    },
+    {
+     "start": 31.5,
+     "end": 32.5,
+     "n": 1
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/175_basketbol.jpg",
+    "baslik": "Çamlıca ve Erenköy kız liseleri öğrencileri (tarih belirsiz) · HalitBaris, CC BY-SA 4.0",
+    "lisans": "CC BY-SA 4.0",
+    "kirp": [
+     0.55,
+     0,
+     1,
+     1
+    ],
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kaynak": "Çamlıca ve Erenköy kız liseleri öğrencileri (tarih belirsiz) · HalitBaris, CC BY-SA 4.0"
+   }
+  },
+  {
+   "say": "Cumhuriyetten sonra 1924te ilkokullar için karar alındı,",
+   "caption": "Cumhuriyetten sonra 1924'te ilkokullar için karar alındı,",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Musiki Muallim Mektebi binası",
+   "bolumler": [
+    {
+     "start": 32.5,
+     "end": 36.12,
+     "n": 5
+    },
+    {
+     "start": 36.12,
+     "end": 37.68,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/175_musiki_bina.jpg",
+    "baslik": "Musiki Muallim Mektebi, Ankara, 1930'lar · Basın Yayın Genel Müdürlüğü",
+    "lisans": "PD",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "kaynak": "Musiki Muallim Mektebi, Ankara, 1930'lar · Basın Yayın Genel Müdürlüğü"
+   }
+  },
+  {
+   "say": "1927de ortaokullarda karma eğitime geçildi. 1930da bir",
+   "caption": "1927'de ortaokullarda karma eğitime geçildi. 1930'da bir",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Mustafa Necati konuşma yaparken",
+   "bolumler": [
+    {
+     "start": 37.68,
+     "end": 42.04,
+     "n": 5
+    },
+    {
+     "start": 42.04,
+     "end": 43.14,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/175_necati_1933.jpg",
+    "odak_y": 0.2,
+    "baslik": "Maarif Vekili Mustafa Necati · Milliyet 1933, kamu malı",
+    "lisans": "PD",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "kaynak": "Maarif Vekili Mustafa Necati · Milliyet 1933, kamu malı"
+   }
+  },
+  {
+   "say": "komisyon liselerde karma eğitime karşı çıktı, ortaokullarda bile bahçelerin ayrılmasını istedi.",
+   "caption": "komisyon liselerde karma eğitime karşı çıktı, ortaokullarda bile bahçelerin ayrılmasını istedi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Gazi Terbiye Enstitüsü binası",
+   "bolumler": [
+    {
+     "start": 43.14,
+     "end": 45.7,
+     "n": 5
+    },
+    {
+     "start": 45.7,
+     "end": 46.56,
+     "n": 1
+    },
+    {
+     "start": 46.56,
+     "end": 50.74,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/175_gazi_bina.jpg",
+    "baslik": "Gazi Terbiye Enstitüsü, Ankara, 1930'lar · Basın Yayın Genel Müdürlüğü",
+    "lisans": "PD",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "kaynak": "Gazi Terbiye Enstitüsü, Ankara, 1930'lar · Basın Yayın Genel Müdürlüğü"
+   }
+  },
+  {
+   "say": "1931de eğitim bakanı Esat Bey, Cumhuriyet gazetesine göre işin öbür yüzünü söyledi:",
+   "caption": "1931'de eğitim bakanı Esat Bey, Cumhuriyet gazetesine göre işin öbür yüzünü söyledi:",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Esat Bey (Sagay) portresi",
+   "bolumler": [
+    {
+     "start": 50.74,
+     "end": 53.34,
+     "n": 5
+    },
+    {
+     "start": 53.34,
+     "end": 55.6,
+     "n": 5
+    },
+    {
+     "start": 55.6,
+     "end": 56.72,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/175_esat_sagay.jpg",
+    "odak_y": 0.25,
+    "baslik": "Maarif Vekili Esat Bey (Sagay) · Wikimedia Commons, kamu malı",
+    "lisans": "PD",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "kaynak": "Maarif Vekili Esat Bey (Sagay) · Wikimedia Commons, kamu malı"
+   }
+  },
+  {
+   "say": "Ortaokula kadar karma eğitim, her şeyden önce mali bir zorunluluktu.",
+   "caption": "Ortaokula kadar karma eğitim, her şeyden önce mali bir zorunluluktu.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Cumhuriyet 25 Mart 1931 sayfası, 'Erkek kız bir arada veya ayrı tedrisat' haberi",
+   "bolumler": [
+    {
+     "start": 56.72,
+     "end": 58.8,
+     "n": 4
+    },
+    {
+     "start": 58.8,
+     "end": 60.48,
+     "n": 5
+    },
+    {
+     "start": 60.48,
+     "end": 61.76,
+     "n": 1
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/175_cumhuriyet_1931_s1.jpg",
+    "hiz": 0.5,
+    "kirp": [
+     0,
+     0.02,
+     0.31,
+     1
+    ],
+    "baslik": "Cumhuriyet, 25 Mart 1931, s.1 · kamu malı",
+    "lisans": "PD",
+    "yaklas": {
+     "hedef": [
+      0.4,
+      0.1
+     ],
+     "son": 0.45
+    },
+    "fit": "doldur",
+    "kaynak": "Cumhuriyet, 25 Mart 1931, s.1 · kamu malı"
+   }
+  },
+  {
+   "say": "Kızlara ve erkeklere ayrı okul açılamayan yerde, tek okul ekonomik bir mecburiyetti.",
+   "caption": "Kızlara ve erkeklere ayrı okul açılamayan yerde, tek okul ekonomik bir mecburiyetti.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Esat Bey, vali ile birlikte bir şenlikte",
+   "bolumler": [
+    {
+     "start": 61.76,
+     "end": 63.46,
+     "n": 5
+    },
+    {
+     "start": 63.46,
+     "end": 64.52,
+     "n": 2
+    },
+    {
+     "start": 64.52,
+     "end": 67.52,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/175_cumhuriyet_1932_esat.jpg",
+    "kirp": [
+     0,
+     0.36,
+     1,
+     0.97
+    ],
+    "baslik": "Maarif Vekili Esat Bey bir şenlikte · Cumhuriyet, 28 Mayıs 1932, kamu malı",
+    "lisans": "PD",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kaynak": "Maarif Vekili Esat Bey bir şenlikte · Cumhuriyet, 28 Mayıs 1932, kamu malı"
+   }
+  },
+  {
+   "say": "Kız lisesi olmayan şehirlerde aileler, kızları okuyabilsin diye erkek liselerine başvuruyordu.",
+   "caption": "Kız lisesi olmayan şehirlerde aileler, kızları okuyabilsin diye erkek liselerine başvuruyordu.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Erenköy Kız Lisesi mezunları toplu fotoğraf",
+   "bolumler": [
+    {
+     "start": 67.52,
+     "end": 70.04,
+     "n": 5
+    },
+    {
+     "start": 70.04,
+     "end": 72.5,
+     "n": 5
+    },
+    {
+     "start": 72.5,
+     "end": 74.02,
+     "n": 1
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/175_erenkoy_kiz.jpg",
+    "kirp": [
+     0,
+     0.08,
+     1,
+     0.74
+    ],
+    "baslik": "Erenköy Kız Lisesi mezunları · Cumhuriyet, 20 Ocak 1933, kamu malı",
+    "lisans": "PD",
+    "hiz": 0.5,
+    "fit": "doldur",
+    "kaynak": "Erenköy Kız Lisesi mezunları · Cumhuriyet, 20 Ocak 1933, kamu malı"
+   }
+  },
+  {
+   "say": "Liselerde karma eğitim, 1930ların ortasında tek lisesi olan on dokuz şehirde başladı. Sizce",
+   "caption": "Liselerde karma eğitim, 1930'ların ortasında tek lisesi olan on dokuz şehirde başladı. Sizce",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Denizli Lisesi önünde öğrenciler",
+   "bolumler": [
+    {
+     "start": 74.02,
+     "end": 75.52,
+     "n": 3
+    },
+    {
+     "start": 75.52,
+     "end": 78.5,
+     "n": 5
+    },
+    {
+     "start": 78.5,
+     "end": 80.76,
+     "n": 4
+    },
+    {
+     "start": 80.76,
+     "end": 81.34,
+     "n": 1
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/175_denizli_lisesi.jpg",
+    "kirp": [
+     0,
+     0,
+     0.75,
+     1
+    ],
+    "baslik": "Denizli Lisesi, 1932 · Wikimedia Commons, kamu malı",
+    "lisans": "PD",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kaynak": "Denizli Lisesi, 1932 · Wikimedia Commons, kamu malı"
+   }
+  },
+  {
+   "say": "bugün kız ve erkek öğrenciler aynı sınıfta mı okumalı, yoksa ayrı sınıflarda ya da ayrı okullarda mı?",
+   "caption": "bugün kız ve erkek öğrenciler aynı sınıfta mı okumalı, yoksa ayrı sınıflarda ya da ayrı okullarda mı?",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kız ve erkek öğrenciler, öğretmenleriyle sınıf fotoğrafı",
+   "bolumler": [
+    {
+     "start": 81.34,
+     "end": 83.36,
+     "n": 5
+    },
+    {
+     "start": 83.36,
+     "end": 84.92,
+     "n": 4
+    },
+    {
+     "start": 84.92,
+     "end": 87.38,
+     "n": 5
+    },
+    {
+     "start": 87.38,
+     "end": 88.98,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/175_bakirkoy_1931_sb.jpg",
+    "baslik": "Bakırköy Birinci İlkokulu beşinci sınıf, 1931 · Yeni Gün, Wikimedia Commons, kamu malı",
+    "lisans": "PD",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "kaynak": "Bakırköy Birinci İlkokulu beşinci sınıf, 1931 · Yeni Gün, Wikimedia Commons, kamu malı"
+   }
+  },
+  {
+   "say": "Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "caption": "Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Arp çalan kız öğrenci",
+   "bolumler": [
+    {
+     "start": 88.98,
+     "end": 91.4,
+     "n": 3
+    },
+    {
+     "start": 91.4,
+     "end": 93.7,
+     "n": 3
+    },
+    {
+     "start": 93.7,
+     "end": 95.84,
+     "n": 5
+    },
+    {
+     "start": 95.84,
+     "end": 96.6,
+     "n": 1
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/175_musiki_arp.jpg",
+    "baslik": "Musiki Muallim Mektebi'nde arp dersi, Ankara, 1930'lar · Basın Yayın Genel Müdürlüğü",
+    "lisans": "PD",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "kaynak": "Musiki Muallim Mektebi'nde arp dersi, Ankara, 1930'lar · Basın Yayın Genel Müdürlüğü"
+   }
+  }
+ ]
+}
