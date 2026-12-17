@@ -1025,3 +1025,4 @@ ONAY 171 görsel tarama: TEK1 23:40 "Taramayı başlat" Hesap: 3
 ONAY 175 kapanış sorusu: TEK1 04:02 "[serious] Sizce bugün kız ve erkek öğrenciler aynı sınıfta mı okumalı..." (Hesap 3)
 ONAY 175 ses+transkript: TEK1 04:03 "Başla" (Hesap 3)
 ONAY 175 video (eldeki görsellerle, 4 temsili sahne, Erenköy kupürü): TEK1 05:04 "Tamam neyse videoyu ayarla başla" (Hesap 3)
+- 17.12 07:07 #174 Doğum kontrolü: YT/TT/FB/IG yayınlandı (Zernio published). TikTok kapanış sorusu kanal adına yazıldı (yorum 7720117392336306950); sabitleme TEK1. #175 video r271 TEK1e gönderildi (TESLİM-175-OK-2d6846), onay bekliyor. (Hesap 3)
