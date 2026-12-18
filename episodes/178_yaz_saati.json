@@ -2,7 +2,7 @@
  "series": "Sıradan Değil",
  "voice": "ana",
  "takip_cagrisi": false,
- "surum": 2,
+ "surum": 3,
  "episode": 178,
  "slug": "yaz_saati",
  "title": "Yaz saati",
@@ -144,9 +144,9 @@
     "fit": "doldur",
     "hiz": 1.0,
     "kirp": [
-     0.58,
+     0.46,
      0,
-     0.96,
+     0.98,
      1
     ],
     "baslik": "İzmit Saat Kulesi ve Kasr-ı Hümayun, 1900'ler, kartpostal (renklendirilmiş) · Wikimedia Commons, kamu malı",
