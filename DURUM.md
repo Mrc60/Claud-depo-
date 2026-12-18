@@ -1080,3 +1080,4 @@ ONAY 177 ses/video hazırlığı: TEK1 12:41 v2 metnin sesini gönderdi (senaryo
 - 178 görsel: TEK1 19:31 "Bu son arama olsun" → tur 2 son tur, yeni tur açılmayacak. Hesap: 3
 - 178 görsel tur 2 sonucu: kullanılabilir 4 + 2 temsili, 6 tekrar, eksik sahneler (ayrıntı arastirma/178_yaz_saati.md). Hesap: 3
 - 18.12.2026 20:07 (Hesap 3) #176 yayında: YT/TT/IG/Pinterest published, FB publishing. TikTok video 7720690676580502790, kapanış sorusu yorumu 7720685671853867796 yazıldı, isHidden=false. Sabitleme TEK1. Hesap: 3
+- ONAY 178 senaryo: TEK1 22:43 seçenekli soruda "Evet, 9 yok; senaryoya geç". Hesap: 3
