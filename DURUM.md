@@ -1078,3 +1078,4 @@ ONAY 177 ses/video hazırlığı: TEK1 12:41 v2 metnin sesini gönderdi (senaryo
 - ONAY 178 doğrulama + görsel tarama: TEK1 19:17 seçenekli soruda "#178 Yaz saati ile devam" (seçenek: raporları doğrular, görselleri tararım). Hesap: 3
 - 178 görsel tur 1 (18.12 19:3x): 68 aday; işe yarar: 11 Dolmabahçe/Hamidiye saat kulesi (Servet-i Fünun, PD), işgal 1919 (28 yedekte, 33, 35), 23/34 Galata TEKRAR (#123). Muvakkithane ve Danıştay fotoğrafları günümüz/renkli. Rapor dosyaları uzantısız ad yüzünden indirilmedi (hata, tur 2de düzeltildi). Hesap: 3
 - 178 görsel: TEK1 19:31 "Bu son arama olsun" → tur 2 son tur, yeni tur açılmayacak. Hesap: 3
+- 178 görsel tur 2 sonucu: kullanılabilir 4 + 2 temsili, 6 tekrar, eksik sahneler (ayrıntı arastirma/178_yaz_saati.md). Hesap: 3

@@ -1,7 +1,7 @@
 # #178 Yaz saati: 1919'dan 2016'ya saatleri ileri-geri almak — araştırma notu (Hesap 3, 18.12.2026 19:3x)
 
 ÖZET: 4 rapor geldi (arastirma/178_raporlar: chatgpt, genspark, manus, superagent). Dört rapor da "Osmanlı'da ilk yaz saati 1916" iddiasının belgesiz olduğunu, ilk uygulamanın 10 Nisan 1919 olduğunu yazıyor. Doğrulama: 10 iddia, 8 okundu, 2 çıkarıldı (tek kaynak). Okunan kaynak: 8 (2 akademik makale tam metin, 1 akademik makale OCR, 1 Yasama Dergisi makalesi, 2 Resmî Gazete, 2 haber + 1 mevzuat kopyası).
-GÖRSEL: taranmadı (tur 1 başlatılıyor); raporlarda 13 Commons dosya adı var (biri Atatürk'lü: Turhal İstasyonu 1930, elenecek). Gereken: ~70 sn senaryo / 5 sn = ~14 görsel; en çok 2 belge.
+GÖRSEL (tur 1+2, son tur; TEK1 19:31 'Bu son arama olsun'): 112 aday; kullanılabilir 4 (Yıldız Hamidiye Saat Kulesi, Servet-i Fünun, PD; 1919 Beyazıt'ta Fransız tankı, işgal; İzmit saat kulesi kartpostal 790 px; RG 2016/9154 sayfası belge) + 2 temsili (Filibe ve Manastır saat kuleleri, bugün Bulgaristan/K.Makedonya); tekrar 6 (148 işgal ×3, 123 Galata, 044 postane, 023 Billodes saat); muvakkithane Hanya 415 px küçük; indirilmemiş aday 2 (Ankara istasyonu 1940'lar DGPI, Boğaz Köprüsü 1970'ler); geri kalan alakasız/renkli günümüz. EKSİK: 1978-84 dönemi, karanlıkta okula giden çocuk, Danıştay (sadece günümüz renkli), 2017 kanun (RG 7061 sayfası belge olabilir). Gereken ~14 görsel.
 FB RİSKİ: 2016 kararı bugünkü hükümet dönemine ait; parti/kişi adı yazılmayacak, karar kurum adıyla (Bakanlar Kurulu, Danıştay) anlatılacak. Yine de FB "siyasi konu" sayabilir; TEK1'e söylenecek.
 
 Ben okudum (18.12 19:2x, PDF indirip metnini okudum):
