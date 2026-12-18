@@ -1,83 +1,36 @@
 {
  "bolum": "178",
- "tur": "2",
+ "tur": "3-indir",
  "min_w": 500,
  "tekrar": 1,
- "sorgular": [
-  "Ankara 1980s street filetype:bitmap",
-  "Kızılay 1980 filetype:bitmap",
-  "Istanbul 1984 filetype:bitmap",
-  "Turkey 1978 filetype:bitmap",
-  "Milliyet 1984 filetype:bitmap",
-  "Turkish students 1970s filetype:bitmap",
-  "village school Turkey 1950s filetype:bitmap",
-  "children going to school Turkey filetype:bitmap",
-  "Turkey winter morning school filetype:bitmap",
-  "Istanbul street clock 1950s filetype:bitmap",
-  "Sirkeci station clock filetype:bitmap",
-  "Haydarpaşa clock 1930s filetype:bitmap",
-  "Ankara railway station 1937 filetype:bitmap",
-  "pocket watch Ottoman 19th century filetype:bitmap",
-  "Turkey in Photographs clock filetype:bitmap",
-  "Turkey in Photographs school filetype:bitmap"
- ],
+ "sorgular": [],
  "incele": [
-  "File:Hamidiye Clock Tower.jpg",
-  "File:Occupation of Constantinople 2.jpg",
-  "File:British occupation troops marching in Beyoglu.jpg",
-  "File:A French Tank, Beyazıt, İstanbul (12967649055).jpg",
-  "File:British occupation troops in Galata.jpg",
-  "File:Ottoman clock tower in Plovdiv on old photo.jpg",
-  "File:Bitolya Clock Tower Ottoman Postcard.jpg",
-  "File:Istanbul general post office 1909.jpg",
-  "File:Izmit Clock Tower and Kasr-ı Hümayun, 1900s.png",
-  "File:Muvakkithane in Khanya, Crete, from Servet-i Fünun 1894.jpg",
-  "File:19th Century Billodes Watch for the Ottoman Army 12.jpg"
+  "File:19 May Square, Ankara Railway Station, Railway Station Club, Building of Directorate General of State Railways, 1940s (16851288402).jpg",
+  "File:19 May Square, Ankara Railway Station, 1940s (16664879068).jpg",
+  "File:Мост в Стамбуле (1).jpg",
+  "File:Danıştay.jpg",
+  "File:Council of State (Turkey).jpg"
  ],
  "indir": [
   {
-   "file": "File:Hamidiye Clock Tower.jpg",
-   "ad": "178_dolmabahce_saat_kulesi.jpg"
+   "file": "File:19 May Square, Ankara Railway Station, Railway Station Club, Building of Directorate General of State Railways, 1940s (16851288402).jpg",
+   "ad": "178_ankara_gar_1940a.jpg"
   },
   {
-   "file": "File:Occupation of Constantinople 2.jpg",
-   "ad": "178_isgal_1919_a.jpg"
+   "file": "File:19 May Square, Ankara Railway Station, 1940s (16664879068).jpg",
+   "ad": "178_ankara_gar_1940b.jpg"
   },
   {
-   "file": "File:British occupation troops marching in Beyoglu.jpg",
-   "ad": "178_isgal_beyoglu.jpg"
+   "file": "File:Мост в Стамбуле (1).jpg",
+   "ad": "178_bogaz_koprusu.jpg"
   },
   {
-   "file": "File:A French Tank, Beyazıt, İstanbul (12967649055).jpg",
-   "ad": "178_isgal_beyazit_tank.jpg"
+   "file": "File:Danıştay.jpg",
+   "ad": "178_danistay_a.jpg"
   },
   {
-   "file": "File:British occupation troops in Galata.jpg",
-   "ad": "178_isgal_galata.jpg"
-  },
-  {
-   "file": "File:Ottoman clock tower in Plovdiv on old photo.jpg",
-   "ad": "178_filibe_saat.jpg"
-  },
-  {
-   "file": "File:Bitolya Clock Tower Ottoman Postcard.jpg",
-   "ad": "178_bitola_saat.jpg"
-  },
-  {
-   "file": "File:Istanbul general post office 1909.jpg",
-   "ad": "178_postane_1909.jpg"
-  },
-  {
-   "file": "File:Izmit Clock Tower and Kasr-ı Hümayun, 1900s.png",
-   "ad": "178_izmit_saat.png"
-  },
-  {
-   "file": "File:Muvakkithane in Khanya, Crete, from Servet-i Fünun 1894.jpg",
-   "ad": "178_muvakkithane_hanya.jpg"
-  },
-  {
-   "file": "File:19th Century Billodes Watch for the Ottoman Army 12.jpg",
-   "ad": "178_ordu_saati.jpg"
+   "file": "File:Council of State (Turkey).jpg",
+   "ad": "178_danistay_b.jpg"
   }
  ],
  "indir_genislik": 2400
