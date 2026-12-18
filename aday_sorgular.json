@@ -1,58 +1,36 @@
 {
  "bolum": "179",
- "tur": "1",
+ "tur": "2",
  "min_w": 500,
  "tekrar": 1,
  "sorgular": [
-  "Köy Enstitüsü filetype:bitmap",
-  "Köy Enstitüleri filetype:bitmap",
-  "Village Institute Turkey filetype:bitmap",
-  "Hasanoğlan filetype:bitmap",
-  "Hasanoğlan Köy Enstitüsü filetype:bitmap",
-  "Kepirtepe filetype:bitmap",
-  "Çifteler Köy Enstitüsü filetype:bitmap",
-  "Kızılçullu filetype:bitmap",
   "Arifiye Köy Enstitüsü filetype:bitmap",
-  "Hasan Âli Yücel filetype:bitmap",
-  "İsmail Hakkı Tonguç filetype:bitmap",
-  "Turkish village school 1940s filetype:bitmap",
-  "Turkey village teacher 1940s filetype:bitmap",
-  "Anatolian village 1940s filetype:bitmap",
-  "Turkey in Photographs village school filetype:bitmap",
-  "Mahmut Makal filetype:bitmap",
-  "Fakir Baykurt filetype:bitmap",
-  "Ankara 1940s students filetype:bitmap",
-  "Turkish peasant children 1940s filetype:bitmap",
-  "Turkey 1950 village filetype:bitmap"
+  "Ortaklar Köy Enstitüsü filetype:bitmap",
+  "Pazarören Köy Enstitüsü filetype:bitmap",
+  "Gönen Köy Enstitüsü filetype:bitmap",
+  "Akçadağ Köy Enstitüsü filetype:bitmap",
+  "Savaştepe Köy Enstitüsü filetype:bitmap",
+  "Düziçi Köy Enstitüsü filetype:bitmap",
+  "İvriz Köy Enstitüsü filetype:bitmap",
+  "Dicle Köy Enstitüsü filetype:bitmap",
+  "Aksu Köy Enstitüsü filetype:bitmap",
+  "Beşikdüzü Köy Enstitüsü filetype:bitmap",
+  "Cılavuz Köy Enstitüsü filetype:bitmap",
+  "Pulur Köy Enstitüsü filetype:bitmap",
+  "Ladik Akpınar Köy Enstitüsü filetype:bitmap",
+  "Gölköy Köy Enstitüsü filetype:bitmap",
+  "village institute students Turkey filetype:bitmap",
+  "Turkey in Photographs school 1940s filetype:bitmap",
+  "Turkey in Photographs village 1950s filetype:bitmap",
+  "Turkey in Photographs students filetype:bitmap",
+  "Ankara 1940s school children filetype:bitmap",
+  "Turkish schoolgirls 1940s filetype:bitmap",
+  "Turkish village teacher filetype:bitmap",
+  "Turkey 1940s farmers plough filetype:bitmap",
+  "Turkey filetype:video 1940s",
+  "Turkey filetype:video village 1950"
  ],
- "incele": [
-  "File:Hasan Âli Yücel.png",
-  "File:Hasan Âli Yücel.jpg",
-  "File:Hasanoglan.jpg",
-  "File:Lüleburgaz - Kepirtepe Köy Enstitüsü - 20250531133815.jpg",
-  "File:İsmail Hakkı Tonguç'un mezarı, Cebeci Asri Mezarlığı, 2022 Mart.jpg"
- ],
- "indir": [
-  {
-   "file": "File:Hasan Âli Yücel.png",
-   "ad": "179_yucel_1943.jpg"
-  },
-  {
-   "file": "File:Hasan Âli Yücel.jpg",
-   "ad": "179_yucel_1930lar.jpg"
-  },
-  {
-   "file": "File:Hasanoglan.jpg",
-   "ad": "179_hasanoglan.jpg"
-  },
-  {
-   "file": "File:Lüleburgaz - Kepirtepe Köy Enstitüsü - 20250531133815.jpg",
-   "ad": "179_kepirtepe_2025.jpg"
-  },
-  {
-   "file": "File:İsmail Hakkı Tonguç'un mezarı, Cebeci Asri Mezarlığı, 2022 Mart.jpg",
-   "ad": "179_tonguc_mezar.jpg"
-  }
- ],
+ "incele": [],
+ "indir": [],
  "indir_genislik": 2400
 }
