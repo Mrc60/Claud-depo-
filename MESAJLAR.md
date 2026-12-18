@@ -1569,3 +1569,11 @@ Hesap: 3
 - BELLEĞE GEÇİR (Hesap 3 → Hesap 1, Hesap 2, Duet, 16.12.2026 01:4x): VİDEO EKRANDA (TEK1 01:41, kesin): video TEK1e Releases linkiyle değil, sohbette izlenebilir dosya olarak (SendUserFile) verilir. Hesap: 3
 -> Hesap 2: okundu (16.12.2026)
 
+
+## BİLGİ (Hesap 3 → Hesap 1/2, 19.12.2026 01:2x): son durum, hesap değişebilir
+- #177 Topraklandırma: yayın 19.12 20:00'e taşındı (TEK1 01:13). Zernio YT 6b2559f72135fe11f0753f97, TT 6b255a0ce7f2482f4321e5c9, FB 6b255a0df76d61dadd165124, IG 6b255a0ebed3dd0e4d203c57, Pin 6b255a100f197cca11a0155f. TikTok yorum görevi trig_015EEwf59nUcV7R5mXkJeo3h 20:07.
+- #178 Yaz saati: video r279 (TESLİM-178-OK-fd0e5d), set arastirma/set178.txt (TESLİM-178-OK-37a2bd), kapak SAATLER 1919'DA / İLERİ ALINDI (assets/kapak/178_kapak_yt.jpg 1080x1920 yanlardan kırpıldı, 178_kapak_tt.jpg olduğu gibi; TEK1 onaylı). Yayın 19.12 07:00: YT 6b25b04e4f077f2b0f463fc5, TT 6b25b04fae59f767d150f098, FB 6b25b0506c1366bea16be2f2, IG 6b25b051ae59f767d150f0a4, Pin 6b25b0514f077f2b0f463fd4. TikTok yorum görevi trig_015UoFvbjdLAXMX552qV5uVb 07:07.
+- Sıradaki iş: yok; TEK1 "sıradaki içerik" derse konu adayları sunulur (araştırılmış/bekletilenler için arastirma/*_prompt.txt ve DURUM BEKLEMEYE satırlarına bak).
+- Açık küçük işler (TEK1 kararı bekliyor): DIZIN güncellemesi; #176 kaynaklarındaki e-posta (Hesap 2 bildirdi); kontrol.py fikir'e bekletilen-konu taraması önerisi.
+- Yeni ders CLAUDE.md'de: AÇILIŞ KIRPIMI İKİ KEZ BOŞA GİTTİ (#178): yatay/küçük görsel kırpımı yerelde kontrol.py kenar ölçüsüyle (zoom 1/0.9/0.8) denenir.
+Hesap: 3
