@@ -1,36 +1,57 @@
 {
- "bolum": "178",
- "tur": "3-indir-b",
+ "bolum": "179",
+ "tur": "1",
  "min_w": 500,
  "tekrar": 1,
- "sorgular": [],
+ "sorgular": [
+  "Köy Enstitüsü filetype:bitmap",
+  "Köy Enstitüleri filetype:bitmap",
+  "Village Institute Turkey filetype:bitmap",
+  "Hasanoğlan filetype:bitmap",
+  "Hasanoğlan Köy Enstitüsü filetype:bitmap",
+  "Kepirtepe filetype:bitmap",
+  "Çifteler Köy Enstitüsü filetype:bitmap",
+  "Kızılçullu filetype:bitmap",
+  "Arifiye Köy Enstitüsü filetype:bitmap",
+  "Hasan Âli Yücel filetype:bitmap",
+  "İsmail Hakkı Tonguç filetype:bitmap",
+  "Turkish village school 1940s filetype:bitmap",
+  "Turkey village teacher 1940s filetype:bitmap",
+  "Anatolian village 1940s filetype:bitmap",
+  "Turkey in Photographs village school filetype:bitmap",
+  "Mahmut Makal filetype:bitmap",
+  "Fakir Baykurt filetype:bitmap",
+  "Ankara 1940s students filetype:bitmap",
+  "Turkish peasant children 1940s filetype:bitmap",
+  "Turkey 1950 village filetype:bitmap"
+ ],
  "incele": [
-  "File:19 May Square, Ankara Railway Station, Railway Station Club, Building of Directorate General of State Railways, 1940s (16851288402).jpg",
-  "File:19 May Square, Ankara Railway Station, 1940s (16664879068).jpg",
-  "File:Мост в Стамбуле (1).jpg",
-  "File:Danıştay.jpg",
-  "File:Council of State (Turkey).jpg"
+  "File:Hasan Âli Yücel.png",
+  "File:Hasan Âli Yücel.jpg",
+  "File:Hasanoglan.jpg",
+  "File:Lüleburgaz - Kepirtepe Köy Enstitüsü - 20250531133815.jpg",
+  "File:İsmail Hakkı Tonguç'un mezarı, Cebeci Asri Mezarlığı, 2022 Mart.jpg"
  ],
  "indir": [
   {
-   "file": "File:19 May Square, Ankara Railway Station, Railway Station Club, Building of Directorate General of State Railways, 1940s (16851288402).jpg",
-   "ad": "178_ankara_gar_1940a.jpg"
+   "file": "File:Hasan Âli Yücel.png",
+   "ad": "179_yucel_1943.jpg"
   },
   {
-   "file": "File:19 May Square, Ankara Railway Station, 1940s (16664879068).jpg",
-   "ad": "178_ankara_gar_1940b.jpg"
+   "file": "File:Hasan Âli Yücel.jpg",
+   "ad": "179_yucel_1930lar.jpg"
   },
   {
-   "file": "File:Мост в Стамбуле (1).jpg",
-   "ad": "178_bogaz_koprusu.jpg"
+   "file": "File:Hasanoglan.jpg",
+   "ad": "179_hasanoglan.jpg"
   },
   {
-   "file": "File:Danıştay.jpg",
-   "ad": "178_danistay_a.jpg"
+   "file": "File:Lüleburgaz - Kepirtepe Köy Enstitüsü - 20250531133815.jpg",
+   "ad": "179_kepirtepe_2025.jpg"
   },
   {
-   "file": "File:Council of State (Turkey).jpg",
-   "ad": "178_danistay_b.jpg"
+   "file": "File:İsmail Hakkı Tonguç'un mezarı, Cebeci Asri Mezarlığı, 2022 Mart.jpg",
+   "ad": "179_tonguc_mezar.jpg"
   }
  ],
  "indir_genislik": 2400
