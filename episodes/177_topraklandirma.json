@@ -1,568 +1,570 @@
 {
- "series": "Sıradan Değil",
- "voice": "ana",
- "takip_cagrisi": false,
- "surum": 1,
- "episode": 177,
- "slug": "topraklandirma",
- "title": "Çiftçiyi Topraklandırma Kanunu",
- "sources": [
-  "Resmî Gazete 15.6.1945/6032",
-  "TBMM Zabıt Ceridesi 11.6.1945",
-  "5618 sayılı Kanun 1950",
-  "Ortak 2023",
-  "Kaya 2015",
-  "Kayıran ve Metintaş 2018",
-  "Balcı ve Karadeniz 2018"
- ],
- "acilis": "TEK RET OYU YOK\n104 VEKİL YOKTU",
- "dis_ses": {
-  "file": "assets/ses/177_topraklandirma.mp3",
-  "kesimler": [
-   [
-    [
-     0.0,
-     9.7
+  "series": "Sıradan Değil",
+  "voice": "ana",
+  "takip_cagrisi": false,
+  "surum": 1,
+  "episode": 177,
+  "slug": "topraklandirma",
+  "title": "Çiftçiyi Topraklandırma Kanunu",
+  "youtube_title": "",
+  "youtube_description": "",
+  "sources": [
+    "Resmî Gazete 15.6.1945/6032",
+    "TBMM Zabıt Ceridesi 11.6.1945",
+    "5618 sayılı Kanun 1950",
+    "Ortak 2023",
+    "Kaya 2015",
+    "Kayıran ve Metintaş 2018",
+    "Balcı ve Karadeniz 2018"
+  ],
+  "acilis": "TEK RET OYU YOK\n104 VEKİL YOKTU",
+  "dis_ses": {
+    "file": "assets/ses/177_topraklandirma.mp3",
+    "kesimler": [
+      [
+        [
+          0.0,
+          9.7
+        ]
+      ],
+      [
+        [
+          9.7,
+          19.0
+        ]
+      ],
+      [
+        [
+          19.0,
+          28.6
+        ]
+      ],
+      [
+        [
+          28.6,
+          37.8
+        ]
+      ],
+      [
+        [
+          37.8,
+          46.4
+        ]
+      ],
+      [
+        [
+          46.4,
+          52.3
+        ]
+      ],
+      [
+        [
+          52.3,
+          58.1
+        ]
+      ],
+      [
+        [
+          58.1,
+          67.3
+        ]
+      ],
+      [
+        [
+          67.3,
+          76.6
+        ]
+      ]
     ]
-   ],
-   [
-    [
-     9.7,
-     19.0
-    ]
-   ],
-   [
-    [
-     19.0,
-     28.6
-    ]
-   ],
-   [
-    [
-     28.6,
-     37.8
-    ]
-   ],
-   [
-    [
-     37.8,
-     46.4
-    ]
-   ],
-   [
-    [
-     46.4,
-     52.3
-    ]
-   ],
-   [
-    [
-     52.3,
-     58.1
-    ]
-   ],
-   [
-    [
-     58.1,
-     67.3
-    ]
-   ],
-   [
-    [
-     67.3,
-     76.6
-    ]
-   ]
+  },
+  "segments": [
+    {
+      "say": "Mecliste haftalarca tartışılan bir kanun. Son oylamada tek bir ret oyu bile almadı. Ama dikkat çekici bir ayrıntı vardı. 104 milletvekili",
+      "caption": "Mecliste haftalarca tartışılan bir kanun. Son oylamada tek bir ret oyu bile almadı. Ama dikkat çekici bir ayrıntı vardı. 104 milletvekili",
+      "key": [],
+      "scene": "photo",
+      "gorunen": "oy cetveli: üye 455, kabul 345, ret 0, katılmayan 104",
+      "bolumler": [
+        {
+          "start": 0.0,
+          "end": 3.2,
+          "n": 5
+        },
+        {
+          "start": 3.2,
+          "end": 4.78,
+          "n": 5
+        },
+        {
+          "start": 4.78,
+          "end": 6.1,
+          "n": 3
+        },
+        {
+          "start": 6.1,
+          "end": 7.64,
+          "n": 5
+        },
+        {
+          "start": 7.64,
+          "end": 8.46,
+          "n": 1
+        },
+        {
+          "start": 8.46,
+          "end": 9.7,
+          "n": 2
+        }
+      ],
+      "image": {
+        "local": "assets/belgeler/177_oy_cetveli.jpg",
+        "fit": "doldur",
+        "hiz": 0.5,
+        "kirp": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "baslik": "Çiftçiyi Topraklandırma Kanunu oy sonucu, TBMM Zabıt Ceridesi, 11 Haziran 1945 · kamu malı",
+        "kaynak": "Çiftçiyi Topraklandırma Kanunu oy sonucu, TBMM Zabıt Ceridesi, 11 Haziran 1945 · kamu malı",
+        "lisans": "PD",
+        "yaklas": {
+          "hedef": [
+            0.45,
+            0.09
+          ],
+          "son": 0.4
+        },
+        "onay": {
+          "sure": "TEK1 18.12 12:5x (Sahneler 9-10 sn olsun)"
+        }
+      }
+    },
+    {
+      "say": "oylamaya katılmamıştı. Yıl 1945. Kanunun adı Çiftçiyi Topraklandırma Kanunu. Tartışmaların merkezinde ise",
+      "caption": "oylamaya katılmamıştı. Yıl 1945. Kanunun adı Çiftçiyi Topraklandırma Kanunu. Tartışmaların merkezinde ise",
+      "key": [],
+      "scene": "photo",
+      "gorunen": "Resmî Gazete sayfası, Çiftçiyi Topraklandırma Kanunu başlığı",
+      "bolumler": [
+        {
+          "start": 9.7,
+          "end": 11.72,
+          "n": 2
+        },
+        {
+          "start": 11.72,
+          "end": 13.76,
+          "n": 2
+        },
+        {
+          "start": 13.76,
+          "end": 17.38,
+          "n": 5
+        },
+        {
+          "start": 17.38,
+          "end": 19.0,
+          "n": 2
+        }
+      ],
+      "image": {
+        "local": "assets/belgeler/177_rg6032_s1.jpg",
+        "fit": "doldur",
+        "hiz": 0.5,
+        "kirp": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "baslik": "Resmî Gazete, 15 Haziran 1945, sayı 6032 · kamu malı",
+        "kaynak": "Resmî Gazete, 15 Haziran 1945, sayı 6032 · kamu malı",
+        "lisans": "PD",
+        "yaklas": {
+          "hedef": [
+            0.25,
+            0.42
+          ],
+          "son": 0.4
+        },
+        "onay": {
+          "benzer": "TEK1 18.12 14:0x (RG 1. sayfa benzer uyarısı: Evet, kullan; farklı sayı 6032)",
+          "tekrar": "TEK1 18.12 14:0x (RG 1. sayfa aynı fotoğraf uyarısı: Evet, kullan; gerçekte farklı sayı 6032, aynı başlık düzeni)",
+          "sure": "TEK1 18.12 12:5x (Sahneler 9-10 sn olsun)"
+        }
+      }
+    },
+    {
+      "say": "bir madde vardı. 17. madde. Bu maddeye göre başkasının toprağını ekip biçen, hasadın bir kısmını toprak sahibine veren ortakçılar,",
+      "caption": "bir madde vardı. 17. madde. Bu maddeye göre başkasının toprağını ekip biçen, hasadın bir kısmını toprak sahibine veren ortakçılar,",
+      "key": [],
+      "scene": "photo",
+      "gorunen": "harmanda çalışan köylü ve öküzler, tablo",
+      "bolumler": [
+        {
+          "start": 19.0,
+          "end": 20.5,
+          "n": 3
+        },
+        {
+          "start": 20.5,
+          "end": 21.14,
+          "n": 1
+        },
+        {
+          "start": 21.14,
+          "end": 21.98,
+          "n": 1
+        },
+        {
+          "start": 21.98,
+          "end": 24.38,
+          "n": 5
+        },
+        {
+          "start": 24.38,
+          "end": 25.48,
+          "n": 2
+        },
+        {
+          "start": 25.48,
+          "end": 27.5,
+          "n": 5
+        },
+        {
+          "start": 27.5,
+          "end": 28.6,
+          "n": 2
+        }
+      ],
+      "image": {
+        "local": "assets/belgeler/177_harman_tablo_1923.jpg",
+        "fit": "doldur",
+        "hiz": 1.0,
+        "kirp": [
+          0.5,
+          0,
+          1,
+          1
+        ],
+        "baslik": "\"Harman\", Namık İsmail, 1923, tablo (İstanbul Resim ve Heykel Müzesi) · kamu malı",
+        "kaynak": "\"Harman\", Namık İsmail, 1923, tablo (İstanbul Resim ve Heykel Müzesi) · kamu malı",
+        "lisans": "PD",
+        "onay": {
+          "renkli": "TEK1 18.12 03:04 (1 3 4 5 6 kullan; 6 = renkli Harman tablosu)",
+          "sure": "TEK1 18.12 12:5x (Sahneler 9-10 sn olsun)"
+        }
+      }
+    },
+    {
+      "say": "işledikleri toprağın sahibi olabilecekti. Ancak 17. madde hiç uygulanmadı ve 1950 yılında kanundan çıkarıldı.",
+      "caption": "işledikleri toprağın sahibi olabilecekti. Ancak 17. madde hiç uygulanmadı ve 1950 yılında kanundan çıkarıldı.",
+      "key": [],
+      "scene": "photo",
+      "gorunen": "Resmî Gazete, 17. madde metni",
+      "bolumler": [
+        {
+          "start": 28.6,
+          "end": 31.78,
+          "n": 4
+        },
+        {
+          "start": 31.78,
+          "end": 32.82,
+          "n": 2
+        },
+        {
+          "start": 32.82,
+          "end": 35.56,
+          "n": 5
+        },
+        {
+          "start": 35.56,
+          "end": 37.8,
+          "n": 3
+        }
+      ],
+      "image": {
+        "local": "assets/belgeler/177_rg6032_s2.jpg",
+        "fit": "doldur",
+        "hiz": 0.5,
+        "kirp": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "baslik": "Resmî Gazete, 15 Haziran 1945, 4753 sayılı Kanun, madde 17 · kamu malı",
+        "kaynak": "Resmî Gazete, 15 Haziran 1945, 4753 sayılı Kanun, madde 17 · kamu malı",
+        "lisans": "PD",
+        "yaklas": {
+          "hedef": [
+            0.62,
+            0.32
+          ],
+          "son": 0.4
+        },
+        "onay": {
+          "belge": "TEK1 18.12 13:4x (4. sahne: RG 2. sayfa, videoda 4 belge)",
+          "sure": "TEK1 18.12 12:5x (Sahneler 9-10 sn olsun)"
+        }
+      }
+    },
+    {
+      "say": "Köylüye toprak dağıtıldı. Ancak dağıtılan topraklar ağırlıklı olarak devletindi. Ve tam da bu tartışmaların yaşandığı günlerde",
+      "caption": "Köylüye toprak dağıtıldı. Ancak dağıtılan topraklar ağırlıklı olarak devletindi. Ve tam da bu tartışmaların yaşandığı günlerde",
+      "key": [],
+      "scene": "photo",
+      "gorunen": "Ulus gazetesi sayfası, tapu kadastro haberi",
+      "bolumler": [
+        {
+          "start": 37.8,
+          "end": 39.64,
+          "n": 3
+        },
+        {
+          "start": 39.64,
+          "end": 42.36,
+          "n": 5
+        },
+        {
+          "start": 42.36,
+          "end": 43.48,
+          "n": 1
+        },
+        {
+          "start": 43.48,
+          "end": 45.22,
+          "n": 5
+        },
+        {
+          "start": 45.22,
+          "end": 46.4,
+          "n": 2
+        }
+      ],
+      "image": {
+        "local": "assets/belgeler/177_ulus_19460525.jpg",
+        "fit": "doldur",
+        "hiz": 0.5,
+        "kirp": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "baslik": "Ulus gazetesi, 25 Mayıs 1946: \"Tapu kadastro işlerimiz modern usullerle yapılacak\" · kamu malı",
+        "kaynak": "Ulus gazetesi, 25 Mayıs 1946: \"Tapu kadastro işlerimiz modern usullerle yapılacak\" · kamu malı",
+        "lisans": "PD",
+        "yaklas": {
+          "hedef": [
+            0.86,
+            0.8
+          ],
+          "son": 0.4
+        },
+        "onay": {
+          "belge": "TEK1 18.12 03:04 (4 = Ulus 1946)",
+          "sure": "TEK1 18.12 12:5x (Sahneler 9-10 sn olsun)"
+        }
+      }
+    },
+    {
+      "say": "siyasette başka bir gelişme yaşandı. Menderes, Bayar, Koraltan ve Köprülü",
+      "caption": "siyasette başka bir gelişme yaşandı. Menderes, Bayar, Koraltan ve Köprülü",
+      "key": [],
+      "scene": "photo",
+      "gorunen": "Adnan Menderes portresi",
+      "bolumler": [
+        {
+          "start": 46.4,
+          "end": 49.3,
+          "n": 5
+        },
+        {
+          "start": 49.3,
+          "end": 50.14,
+          "n": 1
+        },
+        {
+          "start": 50.14,
+          "end": 50.78,
+          "n": 1
+        },
+        {
+          "start": 50.78,
+          "end": 52.3,
+          "n": 3
+        }
+      ],
+      "image": {
+        "local": "assets/belgeler/177_menderes_1939.jpg",
+        "fit": "doldur",
+        "hiz": 1.0,
+        "kirp": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "baslik": "Adnan Menderes, 1939, TBMM Albümü · kamu malı",
+        "kaynak": "Adnan Menderes, 1939, TBMM Albümü · kamu malı",
+        "lisans": "PD",
+        "odak_y": 0.2,
+        "onay": {
+          "tekrar": "TEK1 18.12 14:0x (#096 tekrarı: Tekrar olarak kalsın)"
+        }
+      }
+    },
+    {
+      "say": "parti içinde değişiklik isteyen bir önerge verdi. Ertesi yıl 1946da",
+      "caption": "parti içinde değişiklik isteyen bir önerge verdi. Ertesi yıl 1946'da",
+      "key": [],
+      "scene": "photo",
+      "gorunen": "Refik Koraltan portresi",
+      "bolumler": [
+        {
+          "start": 52.3,
+          "end": 54.42,
+          "n": 5
+        },
+        {
+          "start": 54.42,
+          "end": 55.16,
+          "n": 2
+        },
+        {
+          "start": 55.16,
+          "end": 58.1,
+          "n": 3
+        }
+      ],
+      "image": {
+        "local": "assets/belgeler/177_koraltan_1939.jpg",
+        "fit": "doldur",
+        "hiz": 1.0,
+        "kirp": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "baslik": "Refik Koraltan, 1939, TBMM Albümü · kamu malı",
+        "kaynak": "Refik Koraltan, 1939, TBMM Albümü · kamu malı",
+        "lisans": "PD",
+        "odak_y": 0.2
+      }
+    },
+    {
+      "say": "Demokrat Parti kuruldu. Sizce 17. madde uygulansaydı, Türkiyede toprak düzeni değişir miydi yoksa bu kanun toprak reformu için",
+      "caption": "Demokrat Parti kuruldu. Sizce 17. madde uygulansaydı, Türkiye'de toprak düzeni değişir miydi yoksa bu kanun toprak reformu için",
+      "key": [],
+      "scene": "photo",
+      "gorunen": "Celal Bayar trenden inen araca yaklaşırken, şapkalı",
+      "bolumler": [
+        {
+          "start": 58.1,
+          "end": 60.06,
+          "n": 3
+        },
+        {
+          "start": 60.06,
+          "end": 61.08,
+          "n": 2
+        },
+        {
+          "start": 61.08,
+          "end": 62.6,
+          "n": 2
+        },
+        {
+          "start": 62.6,
+          "end": 64.62,
+          "n": 5
+        },
+        {
+          "start": 64.62,
+          "end": 67.02,
+          "n": 5
+        },
+        {
+          "start": 67.02,
+          "end": 67.3,
+          "n": 1
+        }
+      ],
+      "image": {
+        "local": "assets/belgeler/177_bayar_1954.jpg",
+        "fit": "doldur",
+        "hiz": 1.0,
+        "kirp": [
+          0.12,
+          0,
+          0.62,
+          1
+        ],
+        "baslik": "Celal Bayar, Almanya ziyareti, 1954 · Bundesarchiv B 145 Bild-F005558-0005, CC BY-SA 3.0 de",
+        "kaynak": "Celal Bayar, Almanya ziyareti, 1954 · Bundesarchiv B 145 Bild-F005558-0005, CC BY-SA 3.0 de",
+        "lisans": "Bundesarchiv B 145 Bild-F005558-0005, CC BY-SA 3.0 de",
+        "odak_y": 0.2,
+        "onay": {
+          "sure": "TEK1 18.12 12:5x (Sahneler 9-10 sn olsun)"
+        }
+      }
+    },
+    {
+      "say": "kaçırılmış bir fırsat mıydı? Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+      "caption": "kaçırılmış bir fırsat mıydı? Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+      "key": [],
+      "scene": "photo",
+      "gorunen": "1946 seçim haritası, kırmızı ve mor iller",
+      "bolumler": [
+        {
+          "start": 67.3,
+          "end": 69.44,
+          "n": 4
+        },
+        {
+          "start": 69.44,
+          "end": 71.72,
+          "n": 3
+        },
+        {
+          "start": 71.72,
+          "end": 73.86,
+          "n": 3
+        },
+        {
+          "start": 73.86,
+          "end": 75.9,
+          "n": 5
+        },
+        {
+          "start": 75.9,
+          "end": 76.6,
+          "n": 1
+        }
+      ],
+      "image": {
+        "local": "assets/belgeler/177_secim_haritasi_1946.jpg",
+        "fit": "doldur",
+        "hiz": 0.5,
+        "kirp": [
+          0.05,
+          0.15,
+          0.95,
+          0.9
+        ],
+        "baslik": "1946 milletvekili seçim sonuçları haritası (günümüz grafiği), Wikimedia Commons, CC BY-SA 4.0",
+        "kaynak": "1946 milletvekili seçim sonuçları haritası (günümüz grafiği), Wikimedia Commons, CC BY-SA 4.0",
+        "lisans": "1946 milletvekili seçim sonuçları haritası (günümüz grafiği), Wikimedia Commons, CC BY-SA 4.0",
+        "onay": {
+          "renkli": "TEK1 18.12 03:04 (5 = 1946 seçim haritası, renkli)",
+          "sure": "TEK1 18.12 12:5x (Sahneler 9-10 sn olsun)"
+        }
+      }
+    }
   ]
- },
- "segments": [
-  {
-   "say": "Mecliste haftalarca tartışılan bir kanun. Son oylamada tek bir ret oyu bile almadı. Ama dikkat çekici bir ayrıntı vardı. 104 milletvekili",
-   "caption": "Mecliste haftalarca tartışılan bir kanun. Son oylamada tek bir ret oyu bile almadı. Ama dikkat çekici bir ayrıntı vardı. 104 milletvekili",
-   "key": [],
-   "scene": "photo",
-   "gorunen": "oy cetveli: üye 455, kabul 345, ret 0, katılmayan 104",
-   "bolumler": [
-    {
-     "start": 0.0,
-     "end": 3.2,
-     "n": 5
-    },
-    {
-     "start": 3.2,
-     "end": 4.78,
-     "n": 5
-    },
-    {
-     "start": 4.78,
-     "end": 6.1,
-     "n": 3
-    },
-    {
-     "start": 6.1,
-     "end": 7.64,
-     "n": 5
-    },
-    {
-     "start": 7.64,
-     "end": 8.46,
-     "n": 1
-    },
-    {
-     "start": 8.46,
-     "end": 9.7,
-     "n": 2
-    }
-   ],
-   "image": {
-    "local": "assets/belgeler/177_oy_cetveli.jpg",
-    "fit": "doldur",
-    "hiz": 0.5,
-    "kirp": [
-     0,
-     0,
-     1,
-     1
-    ],
-    "baslik": "Çiftçiyi Topraklandırma Kanunu oy sonucu, TBMM Zabıt Ceridesi, 11 Haziran 1945 · kamu malı",
-    "kaynak": "Çiftçiyi Topraklandırma Kanunu oy sonucu, TBMM Zabıt Ceridesi, 11 Haziran 1945 · kamu malı",
-    "lisans": "PD",
-    "yaklas": {
-     "hedef": [
-      0.45,
-      0.09
-     ],
-     "son": 0.4
-    },
-    "onay": {
-     "sure": "TEK1 18.12 12:5x (Sahneler 9-10 sn olsun)"
-    }
-   }
-  },
-  {
-   "say": "oylamaya katılmamıştı. Yıl 1945. Kanunun adı Çiftçiyi Topraklandırma Kanunu. Tartışmaların merkezinde ise",
-   "caption": "oylamaya katılmamıştı. Yıl 1945. Kanunun adı Çiftçiyi Topraklandırma Kanunu. Tartışmaların merkezinde ise",
-   "key": [],
-   "scene": "photo",
-   "gorunen": "Resmî Gazete sayfası, Çiftçiyi Topraklandırma Kanunu başlığı",
-   "bolumler": [
-    {
-     "start": 9.7,
-     "end": 11.72,
-     "n": 2
-    },
-    {
-     "start": 11.72,
-     "end": 13.76,
-     "n": 2
-    },
-    {
-     "start": 13.76,
-     "end": 17.38,
-     "n": 5
-    },
-    {
-     "start": 17.38,
-     "end": 19.0,
-     "n": 2
-    }
-   ],
-   "image": {
-    "local": "assets/belgeler/177_rg6032_s1.jpg",
-    "fit": "doldur",
-    "hiz": 0.5,
-    "kirp": [
-     0,
-     0,
-     1,
-     1
-    ],
-    "baslik": "Resmî Gazete, 15 Haziran 1945, sayı 6032 · kamu malı",
-    "kaynak": "Resmî Gazete, 15 Haziran 1945, sayı 6032 · kamu malı",
-    "lisans": "PD",
-    "yaklas": {
-     "hedef": [
-      0.25,
-      0.42
-     ],
-     "son": 0.4
-    },
-    "onay": {
-     "benzer": "TEK1 18.12 14:0x (RG 1. sayfa benzer uyarısı: Evet, kullan; farklı sayı 6032)",
-     "tekrar": "TEK1 18.12 14:0x (RG 1. sayfa aynı fotoğraf uyarısı: Evet, kullan; gerçekte farklı sayı 6032, aynı başlık düzeni)",
-     "sure": "TEK1 18.12 12:5x (Sahneler 9-10 sn olsun)"
-    }
-   }
-  },
-  {
-   "say": "bir madde vardı. 17. madde. Bu maddeye göre başkasının toprağını ekip biçen, hasadın bir kısmını toprak sahibine veren ortakçılar,",
-   "caption": "bir madde vardı. 17. madde. Bu maddeye göre başkasının toprağını ekip biçen, hasadın bir kısmını toprak sahibine veren ortakçılar,",
-   "key": [],
-   "scene": "photo",
-   "gorunen": "harmanda çalışan köylü ve öküzler, tablo",
-   "bolumler": [
-    {
-     "start": 19.0,
-     "end": 20.5,
-     "n": 3
-    },
-    {
-     "start": 20.5,
-     "end": 21.14,
-     "n": 1
-    },
-    {
-     "start": 21.14,
-     "end": 21.98,
-     "n": 1
-    },
-    {
-     "start": 21.98,
-     "end": 24.38,
-     "n": 5
-    },
-    {
-     "start": 24.38,
-     "end": 25.48,
-     "n": 2
-    },
-    {
-     "start": 25.48,
-     "end": 27.5,
-     "n": 5
-    },
-    {
-     "start": 27.5,
-     "end": 28.6,
-     "n": 2
-    }
-   ],
-   "image": {
-    "local": "assets/belgeler/177_harman_tablo_1923.jpg",
-    "fit": "doldur",
-    "hiz": 1.0,
-    "kirp": [
-     0.5,
-     0,
-     1,
-     1
-    ],
-    "baslik": "\"Harman\", Namık İsmail, 1923, tablo (İstanbul Resim ve Heykel Müzesi) · kamu malı",
-    "kaynak": "\"Harman\", Namık İsmail, 1923, tablo (İstanbul Resim ve Heykel Müzesi) · kamu malı",
-    "lisans": "PD",
-    "onay": {
-     "renkli": "TEK1 18.12 03:04 (1 3 4 5 6 kullan; 6 = renkli Harman tablosu)",
-     "sure": "TEK1 18.12 12:5x (Sahneler 9-10 sn olsun)"
-    }
-   }
-  },
-  {
-   "say": "işledikleri toprağın sahibi olabilecekti. Ancak 17. madde hiç uygulanmadı ve 1950 yılında kanundan çıkarıldı.",
-   "caption": "işledikleri toprağın sahibi olabilecekti. Ancak 17. madde hiç uygulanmadı ve 1950 yılında kanundan çıkarıldı.",
-   "key": [],
-   "scene": "photo",
-   "gorunen": "Resmî Gazete, 17. madde metni",
-   "bolumler": [
-    {
-     "start": 28.6,
-     "end": 31.78,
-     "n": 4
-    },
-    {
-     "start": 31.78,
-     "end": 32.82,
-     "n": 2
-    },
-    {
-     "start": 32.82,
-     "end": 35.56,
-     "n": 5
-    },
-    {
-     "start": 35.56,
-     "end": 37.8,
-     "n": 3
-    }
-   ],
-   "image": {
-    "local": "assets/belgeler/177_rg6032_s2.jpg",
-    "fit": "doldur",
-    "hiz": 0.5,
-    "kirp": [
-     0,
-     0,
-     1,
-     1
-    ],
-    "baslik": "Resmî Gazete, 15 Haziran 1945, 4753 sayılı Kanun, madde 17 · kamu malı",
-    "kaynak": "Resmî Gazete, 15 Haziran 1945, 4753 sayılı Kanun, madde 17 · kamu malı",
-    "lisans": "PD",
-    "yaklas": {
-     "hedef": [
-      0.62,
-      0.32
-     ],
-     "son": 0.4
-    },
-    "onay": {
-     "belge": "TEK1 18.12 13:4x (4. sahne: RG 2. sayfa, videoda 4 belge)",
-     "sure": "TEK1 18.12 12:5x (Sahneler 9-10 sn olsun)"
-    }
-   }
-  },
-  {
-   "say": "Köylüye toprak dağıtıldı. Ancak dağıtılan topraklar ağırlıklı olarak devletindi. Ve tam da bu tartışmaların yaşandığı günlerde",
-   "caption": "Köylüye toprak dağıtıldı. Ancak dağıtılan topraklar ağırlıklı olarak devletindi. Ve tam da bu tartışmaların yaşandığı günlerde",
-   "key": [],
-   "scene": "photo",
-   "gorunen": "Ulus gazetesi sayfası, tapu kadastro haberi",
-   "bolumler": [
-    {
-     "start": 37.8,
-     "end": 39.64,
-     "n": 3
-    },
-    {
-     "start": 39.64,
-     "end": 42.36,
-     "n": 5
-    },
-    {
-     "start": 42.36,
-     "end": 43.48,
-     "n": 1
-    },
-    {
-     "start": 43.48,
-     "end": 45.22,
-     "n": 5
-    },
-    {
-     "start": 45.22,
-     "end": 46.4,
-     "n": 2
-    }
-   ],
-   "image": {
-    "local": "assets/belgeler/177_ulus_19460525.jpg",
-    "fit": "doldur",
-    "hiz": 0.5,
-    "kirp": [
-     0,
-     0,
-     1,
-     1
-    ],
-    "baslik": "Ulus gazetesi, 25 Mayıs 1946: \"Tapu kadastro işlerimiz modern usullerle yapılacak\" · kamu malı",
-    "kaynak": "Ulus gazetesi, 25 Mayıs 1946: \"Tapu kadastro işlerimiz modern usullerle yapılacak\" · kamu malı",
-    "lisans": "PD",
-    "yaklas": {
-     "hedef": [
-      0.86,
-      0.8
-     ],
-     "son": 0.4
-    },
-    "onay": {
-     "belge": "TEK1 18.12 03:04 (4 = Ulus 1946)",
-     "sure": "TEK1 18.12 12:5x (Sahneler 9-10 sn olsun)"
-    }
-   }
-  },
-  {
-   "say": "siyasette başka bir gelişme yaşandı. Menderes, Bayar, Koraltan ve Köprülü",
-   "caption": "siyasette başka bir gelişme yaşandı. Menderes, Bayar, Koraltan ve Köprülü",
-   "key": [],
-   "scene": "photo",
-   "gorunen": "Adnan Menderes portresi",
-   "bolumler": [
-    {
-     "start": 46.4,
-     "end": 49.3,
-     "n": 5
-    },
-    {
-     "start": 49.3,
-     "end": 50.14,
-     "n": 1
-    },
-    {
-     "start": 50.14,
-     "end": 50.78,
-     "n": 1
-    },
-    {
-     "start": 50.78,
-     "end": 52.3,
-     "n": 3
-    }
-   ],
-   "image": {
-    "local": "assets/belgeler/177_menderes_1939.jpg",
-    "fit": "doldur",
-    "hiz": 1.0,
-    "kirp": [
-     0,
-     0,
-     1,
-     1
-    ],
-    "baslik": "Adnan Menderes, 1939, TBMM Albümü · kamu malı",
-    "kaynak": "Adnan Menderes, 1939, TBMM Albümü · kamu malı",
-    "lisans": "PD",
-    "odak_y": 0.2,
-    "onay": {
-     "tekrar": "TEK1 18.12 14:0x (#096 tekrarı: Tekrar olarak kalsın)"
-    }
-   }
-  },
-  {
-   "say": "parti içinde değişiklik isteyen bir önerge verdi. Ertesi yıl 1946da",
-   "caption": "parti içinde değişiklik isteyen bir önerge verdi. Ertesi yıl 1946'da",
-   "key": [],
-   "scene": "photo",
-   "gorunen": "Refik Koraltan portresi",
-   "bolumler": [
-    {
-     "start": 52.3,
-     "end": 54.42,
-     "n": 5
-    },
-    {
-     "start": 54.42,
-     "end": 55.16,
-     "n": 2
-    },
-    {
-     "start": 55.16,
-     "end": 58.1,
-     "n": 3
-    }
-   ],
-   "image": {
-    "local": "assets/belgeler/177_koraltan_1939.jpg",
-    "fit": "doldur",
-    "hiz": 1.0,
-    "kirp": [
-     0,
-     0,
-     1,
-     1
-    ],
-    "baslik": "Refik Koraltan, 1939, TBMM Albümü · kamu malı",
-    "kaynak": "Refik Koraltan, 1939, TBMM Albümü · kamu malı",
-    "lisans": "PD",
-    "odak_y": 0.2
-   }
-  },
-  {
-   "say": "Demokrat Parti kuruldu. Sizce 17. madde uygulansaydı, Türkiyede toprak düzeni değişir miydi yoksa bu kanun toprak reformu için",
-   "caption": "Demokrat Parti kuruldu. Sizce 17. madde uygulansaydı, Türkiye'de toprak düzeni değişir miydi yoksa bu kanun toprak reformu için",
-   "key": [],
-   "scene": "photo",
-   "gorunen": "Celal Bayar trenden inen araca yaklaşırken, şapkalı",
-   "bolumler": [
-    {
-     "start": 58.1,
-     "end": 60.06,
-     "n": 3
-    },
-    {
-     "start": 60.06,
-     "end": 61.08,
-     "n": 2
-    },
-    {
-     "start": 61.08,
-     "end": 62.6,
-     "n": 2
-    },
-    {
-     "start": 62.6,
-     "end": 64.62,
-     "n": 5
-    },
-    {
-     "start": 64.62,
-     "end": 67.02,
-     "n": 5
-    },
-    {
-     "start": 67.02,
-     "end": 67.3,
-     "n": 1
-    }
-   ],
-   "image": {
-    "local": "assets/belgeler/177_bayar_1954.jpg",
-    "fit": "doldur",
-    "hiz": 1.0,
-    "kirp": [
-     0.12,
-     0,
-     0.62,
-     1
-    ],
-    "baslik": "Celal Bayar, Almanya ziyareti, 1954 · Bundesarchiv B 145 Bild-F005558-0005, CC BY-SA 3.0 de",
-    "kaynak": "Celal Bayar, Almanya ziyareti, 1954 · Bundesarchiv B 145 Bild-F005558-0005, CC BY-SA 3.0 de",
-    "lisans": "Bundesarchiv B 145 Bild-F005558-0005, CC BY-SA 3.0 de",
-    "odak_y": 0.2,
-    "onay": {
-     "sure": "TEK1 18.12 12:5x (Sahneler 9-10 sn olsun)"
-    }
-   }
-  },
-  {
-   "say": "kaçırılmış bir fırsat mıydı? Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
-   "caption": "kaçırılmış bir fırsat mıydı? Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
-   "key": [],
-   "scene": "photo",
-   "gorunen": "1946 seçim haritası, kırmızı ve mor iller",
-   "bolumler": [
-    {
-     "start": 67.3,
-     "end": 69.44,
-     "n": 4
-    },
-    {
-     "start": 69.44,
-     "end": 71.72,
-     "n": 3
-    },
-    {
-     "start": 71.72,
-     "end": 73.86,
-     "n": 3
-    },
-    {
-     "start": 73.86,
-     "end": 75.9,
-     "n": 5
-    },
-    {
-     "start": 75.9,
-     "end": 76.6,
-     "n": 1
-    }
-   ],
-   "image": {
-    "local": "assets/belgeler/177_secim_haritasi_1946.jpg",
-    "fit": "doldur",
-    "hiz": 0.5,
-    "kirp": [
-     0.05,
-     0.15,
-     0.95,
-     0.9
-    ],
-    "baslik": "1946 milletvekili seçim sonuçları haritası (günümüz grafiği), Wikimedia Commons, CC BY-SA 4.0",
-    "kaynak": "1946 milletvekili seçim sonuçları haritası (günümüz grafiği), Wikimedia Commons, CC BY-SA 4.0",
-    "lisans": "1946 milletvekili seçim sonuçları haritası (günümüz grafiği), Wikimedia Commons, CC BY-SA 4.0",
-    "onay": {
-     "renkli": "TEK1 18.12 03:04 (5 = 1946 seçim haritası, renkli)",
-     "sure": "TEK1 18.12 12:5x (Sahneler 9-10 sn olsun)"
-    }
-   }
-  }
- ]
 }
