@@ -1,5 +1,5 @@
 # #177 — 3 KONTROL (Claude ilk taslak) — Hesap 3, 18.12.2026 11:1x
-senaryo_md5: 3e8b346607c53bfc5fdd5f081111505c
+senaryo_md5: 147a18317b2555189272b5a8207b04f7
 
 ## 1. KAYNAK
 - RG 6032, B72, K5618 ve ORT, KAY, KYA, BAL PDF'leri yeniden açıldı; 345/0/104, 17. madde metni, Ek m.9, %1, 153.588/22.313.646, 7 Haziran 1945 ve 7 Ocak 1946 birebir karşılaştırıldı.
@@ -21,4 +21,11 @@ SONUÇ: TEMİZ
 - "hiç uygulanmadı" maddenin kendisi için; kanunun geri kalanı uygulandı → "Köylüye toprak dağıtıldı" cümlesiyle denge kuruldu.
 - Kapanış sorusu videoda cevaplanmış değil: dağıtım vardı (bir taraf), 17. madde uygulanmadı (diğer taraf) → görüşe açık.
 - Terim: "ortakçı" cümle içinde açıklandı.
+SONUÇ: TEMİZ
+
+## v2 — TEK1 metni (12:05) yeniden 3 kontrol
+- KAYNAK: "Bir yıl sonra" YANLIŞ: Dörtlü Takrir 7 Haziran 1945, DP 7 Ocak 1946 (BAL) = 7 ay → "Ertesi yıl, 1946da". "tek bir madde" → "bir madde" (Menderes orta işletme ve kamulaştırma bedeline de itiraz etti, ORT/KAY). "ortakçı = hasadın bir kısmını sahibine veren" terim açıklaması (anlatım). Diğer bilgiler v1 tablosuyla aynı (B72, ORT, RG, KYA, K5618, BAL).
+- HUKUK: kişilere isnat yok; DP kuruluşu edilgen ve tarihle; kanunun DP'yi doğurduğu söylenmiyor. TEMİZ.
+- ANLAM: kapanış sorusu videoda cevaplanmıyor (17. madde uygulanmadı, sonucu bilinmiyor) → görüşe açık. "kaçırılmış fırsat" tek taraf ifadesi ama soru iki seçenekli. TEMİZ.
+- SESLENDİRME: ara soru "Peki, bu düzenleme gerçekten hayata geçti mi?" + "Hayır." çıkarıldı (ARA SORU YOK, 11.12); iki kapanış sorusu tek "Sizce ... mi, yoksa ... mi?" yapıldı; "1946'da/Türkiye'de" → 1946da/Türkiyede; "17." → "on yedinci", "104" → "yüz dört"; kapanış sabit cümleye döndü ("Siz karar verin" çıkarıldı).
 SONUÇ: TEMİZ
