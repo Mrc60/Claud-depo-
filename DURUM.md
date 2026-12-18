@@ -1,3 +1,4 @@
+- 18.12.2026 03:50 (Hesap 2) GECE KONTROLÜ (cuma): 50 kayıt (Hesap 3 49, Hesap 1 1; hepsi etiketli); 3 HATA (DIZIN.md #163'te, 3. kez; #176 kaynak dosyasında kişisel e-posta; ayrıca SORU: main geçmişi yeniden yazılmış, onay kaydı yok), 0 ONAY ihlali; TESLİM-176-OK-692ea0 doğrulandı; ayrıntı MESAJLAR.md. Hesap: 2
 - 17.12.2026 05:21 (Hesap 1) GECE KONTROLÜ: 131 kayıt (15.12 05:20'den beri; yeni denetlenen Hesap 3 ~60, Duet 3, Hesap 2 1); 2 HATA (Hesap 3: etiketsiz kayıt 2. kez, DIZIN.md #163'te kaldı), 0 UYARI, 1 SORU (Duet etiketi, TEK1); #175 JSON'una image.onay.temsili hatırlatması. Ayrıntı MESAJLAR.md. Hesap: 1
 - #171 video v2 r270 TESLİM-171-OK-e59b96 (belge 6/15), TEK1e dosya olarak gönderildi 16.12 23:5x. Bekleyen: TEK1 onayı, sonra set + kapak. Hesap: 3
 - ONAY 171 video v2: TEK1 23:19 "Bu videoda hep belge var" → 23:34 "Depodakilerden de kullanabilirsin" (günümüz TBMM görselleri #150). Belge sahnesi 9 → 6; tutanak 4 → 1. Hesap: 3
