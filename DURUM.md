@@ -1065,3 +1065,4 @@ ONAY 177 ses/video hazırlığı: TEK1 12:41 v2 metnin sesini gönderdi (senaryo
 - 177 4. sahne: TEK1 13:4x seçenekli soruda "RG 2. sayfa (17. madde)" seçti; videoda 4 belge (cetvel, RG s1, RG s2, Ulus) TEK1 onayıyla. Hesap: 3
 - 177 onaylar: TEK1 14:0x Menderes #096 tekrarı "Tekrar olarak kalsın"; RG s1 benzerlik "Evet, kullan". Hesap: 3
 - 18.12.2026 14:1x (Hesap 3) #177 bölüm JSON yazıldı (9 sahne, 8,6-9,7 sn + 5,8/5,9 sn), TESLİM-177-OK-21c66c, video üretimine gönderildi. Hesap: 3
+- 18.12.2026 14:2x #177 video r275 teslim: TESLİM-177-OK-003d22 (r274 KeyError youtube_title, JSON alanları eklendi). Hesap: 3
