@@ -1061,3 +1061,7 @@ ONAY 177 senaryo: TEK1 11:07 "Geç" (soru: "#177 senaryosuna geçeyim mi?") (Hes
 - 18.12.2026 11:2x (Hesap 3) #177 senaryo v1 yazıldı (arastirma/177_senaryo.txt, 114 kelime ~63-67 sn), kaynak tablosu + 3 kontrol; TESLİM-177-OK-852c4c. TEK1 onayı bekleniyor. Hesap: 3
 - 18.12.2026 12:1x (Hesap 3) #177 senaryo v2 (TEK1 12:05 metni + seslendirme düzeltmeleri), v1 arastirma/177_senaryo_v1.txt; TESLİM-177-OK-877374; ~76 sn, 8 görsele yetmez (en fazla ~64 sn). Hesap: 3
 ONAY 177 ses/video hazırlığı: TEK1 12:41 v2 metnin sesini gönderdi (senaryo onayı sayıldı; soru: "Metin bu haliyle onaylı mı?") (Hesap 3)
+- 177 süre kararı: TEK1 12:5x seçenekli soruda "Sahneler 9-10 sn olsun" seçti (8 görsel, ort. 9,6 sn; image.onay.sure). Hesap: 3
+- 177 4. sahne: TEK1 13:4x seçenekli soruda "RG 2. sayfa (17. madde)" seçti; videoda 4 belge (cetvel, RG s1, RG s2, Ulus) TEK1 onayıyla. Hesap: 3
+- 177 onaylar: TEK1 14:0x Menderes #096 tekrarı "Tekrar olarak kalsın"; RG s1 benzerlik "Evet, kullan". Hesap: 3
+- 18.12.2026 14:1x (Hesap 3) #177 bölüm JSON yazıldı (9 sahne, 8,6-9,7 sn + 5,8/5,9 sn), TESLİM-177-OK-21c66c, video üretimine gönderildi. Hesap: 3
