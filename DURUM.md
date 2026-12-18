@@ -1095,3 +1095,4 @@ ONAY 179 doğrulama + görsel tarama: TEK1 01:52 "Başlat" (soru: "Doğrulamayı
 - 19.12.2026 02:2x (Hesap 3) #179 doğrulama bitti: kontrol.py arastirma 179 = 0 hata (14 iddia, 10 okundu, 4 çıkarıldı). Görsel tur 1: 60 aday, konuya ait kullanılabilir 4 (Yücel 2, Kepirtepe 2025 renkli, Tonguç mezar renkli) + 3 belge; 1940'lar enstitü fotoğrafı yok. TEK1 kararı bekleniyor (tur 2 / beklet). Hesap: 3
 ONAY 179 görsel tur 2: TEK1 02:2x seçenekli soru "2. tur ara (Önerilen)". Hesap: 3
 - 19.12.2026 02:1x (Hesap 3) #179 görsel tur 2: 25 aday, konuya ait 0. Toplam 85 aday, kullanılabilir 4 (2 renkli günümüz) + 3 belge. TEK1 kararı bekleniyor (beklet / eldekiyle / başka kaynak). Hesap: 3
+179 BEKLEMEDE: TEK1 02:1x seçenekli soru "Konuyu beklet". Araştırma ve doğrulama depoda (arastirma/179_*; kontrol.py arastirma 0 hata), görsel 2 turda 85 aday, 4 + 3 belge; 1940'lar enstitü fotoğrafı yok. Görsel bulunursa yeniden açılır. Hesap: 3
