@@ -25,3 +25,10 @@ ALO = alomaliye.com 697 sayılı Kanun değişiklik listesi — ben okudum
 | Kalıcı hâle getirmek, verilen yetkiyi aşmaktı. | HUK, NTV | HUK: "süreklilik arz edecek şekilde kullanılması konusunda Bakanlar Kurulu'na bir yetki vermediği tartışmasızdır"; NTV: "yaz saati uygulamasının kalıcı hale getirildiği" |
 | Ancak aynı yıl kanun değiştirildi. Tarih şartı kaldırıldı ve uygulama devam etti. | RG17, ALO | RG17 m.6: "Bakanlar Kurulu bir saati aşmamak kaydıyla ileri saat uygulaması yapmaya yetkilidir" (tarih şartı yok, 5.12.2017); ALO: "7061 / 2 / 5/12/2017"; devam: BAD (2016 sonrası devamlı) |
 | Sizce Türkiye kalıcı ileri saatte mi kalmalı, yoksa kışın saatler yeniden geri mi alınmalı? | anlatım | kapanış sorusu |
+
+## v2 (TEK1 metni) ek satırlar
+| cümle | kaynak | kaynaktaki ifade |
+|---|---|---|
+| Fakat bu karar tartışma yarattı. | HUK, NTV | HUK: uygulamaya tepki olarak sosyal medyada kampanyalar, imza kampanyaları; NTV: veli Danıştaya başvurdu |
+| Yıl 1919… İstanbul işgal altında. | KIR, GUC | KIR: "Mondros Mütarekesi sonrasında İtilâf Devletlerinin emrivakisi"; GUC: "10 Nisan 1919" |
+| Ancak tartışma burada bitmedi. Aradan yıllar geçti. | anlatım | köprü cümleleri |
