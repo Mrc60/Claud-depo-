@@ -1,76 +1,83 @@
 {
  "bolum": "178",
- "tur": "1",
+ "tur": "2",
  "min_w": 500,
  "tekrar": 1,
  "sorgular": [
-  "Ottoman clock tower old photo filetype:bitmap",
-  "saat kulesi eski fotoğraf filetype:bitmap",
-  "Dolmabahçe clock tower 1900 filetype:bitmap",
-  "Tophane clock tower old filetype:bitmap",
-  "muvakkithane filetype:bitmap",
-  "alaturka saat kadranı filetype:bitmap",
-  "Ottoman pocket watch filetype:bitmap",
-  "Istanbul 1919 occupation filetype:bitmap",
-  "Allied occupation of Constantinople filetype:bitmap",
-  "İstanbul 1919 filetype:bitmap",
-  "Haydarpaşa station 1910s filetype:bitmap",
-  "Sirkeci station 1900s filetype:bitmap",
-  "Ankara station 1930s clock filetype:bitmap",
-  "Ankara 1940s street clock filetype:bitmap",
-  "Turkey 1950s clock filetype:bitmap",
-  "İzmir saat kulesi 1900 filetype:bitmap",
-  "Konak clock tower old filetype:bitmap",
-  "coal Istanbul 1919 filetype:bitmap",
-  "Galata 1919 photograph filetype:bitmap",
-  "Bundesarchiv Konstantinopel Uhr filetype:bitmap",
-  "Turkish school children 1930s winter filetype:bitmap",
-  "Turkey schoolchildren 1950s filetype:bitmap",
-  "Danıştay binası filetype:bitmap",
-  "Council of State Turkey building filetype:bitmap"
+  "Ankara 1980s street filetype:bitmap",
+  "Kızılay 1980 filetype:bitmap",
+  "Istanbul 1984 filetype:bitmap",
+  "Turkey 1978 filetype:bitmap",
+  "Milliyet 1984 filetype:bitmap",
+  "Turkish students 1970s filetype:bitmap",
+  "village school Turkey 1950s filetype:bitmap",
+  "children going to school Turkey filetype:bitmap",
+  "Turkey winter morning school filetype:bitmap",
+  "Istanbul street clock 1950s filetype:bitmap",
+  "Sirkeci station clock filetype:bitmap",
+  "Haydarpaşa clock 1930s filetype:bitmap",
+  "Ankara railway station 1937 filetype:bitmap",
+  "pocket watch Ottoman 19th century filetype:bitmap",
+  "Turkey in Photographs clock filetype:bitmap",
+  "Turkey in Photographs school filetype:bitmap"
  ],
  "incele": [
+  "File:Hamidiye Clock Tower.jpg",
+  "File:Occupation of Constantinople 2.jpg",
+  "File:British occupation troops marching in Beyoglu.jpg",
+  "File:A French Tank, Beyazıt, İstanbul (12967649055).jpg",
+  "File:British occupation troops in Galata.jpg",
+  "File:Ottoman clock tower in Plovdiv on old photo.jpg",
   "File:Bitolya Clock Tower Ottoman Postcard.jpg",
   "File:Istanbul general post office 1909.jpg",
   "File:Izmit Clock Tower and Kasr-ı Hümayun, 1900s.png",
   "File:Muvakkithane in Khanya, Crete, from Servet-i Fünun 1894.jpg",
-  "File:Muvakkithane building - prayer timing room, Hagia Sophia.jpg",
-  "File:Ottoman clock tower in Plovdiv on old photo.jpg",
-  "File:19th Century Billodes Watch for the Ottoman Army 12.jpg",
-  "File:Ankara Cer Atölyesi.jpg"
+  "File:19th Century Billodes Watch for the Ottoman Army 12.jpg"
  ],
  "indir": [
   {
-   "file": "File:Bitolya Clock Tower Ottoman Postcard.jpg",
-   "ad": "178_bitola_saat"
+   "file": "File:Hamidiye Clock Tower.jpg",
+   "ad": "178_dolmabahce_saat_kulesi.jpg"
   },
   {
-   "file": "File:Istanbul general post office 1909.jpg",
-   "ad": "178_postane_1909"
+   "file": "File:Occupation of Constantinople 2.jpg",
+   "ad": "178_isgal_1919_a.jpg"
   },
   {
-   "file": "File:Izmit Clock Tower and Kasr-ı Hümayun, 1900s.png",
-   "ad": "178_izmit_saat"
+   "file": "File:British occupation troops marching in Beyoglu.jpg",
+   "ad": "178_isgal_beyoglu.jpg"
   },
   {
-   "file": "File:Muvakkithane in Khanya, Crete, from Servet-i Fünun 1894.jpg",
-   "ad": "178_muvakkithane_hanya"
+   "file": "File:A French Tank, Beyazıt, İstanbul (12967649055).jpg",
+   "ad": "178_isgal_beyazit_tank.jpg"
   },
   {
-   "file": "File:Muvakkithane building - prayer timing room, Hagia Sophia.jpg",
-   "ad": "178_muvakkithane_ayasofya"
+   "file": "File:British occupation troops in Galata.jpg",
+   "ad": "178_isgal_galata.jpg"
   },
   {
    "file": "File:Ottoman clock tower in Plovdiv on old photo.jpg",
-   "ad": "178_filibe_saat"
+   "ad": "178_filibe_saat.jpg"
+  },
+  {
+   "file": "File:Bitolya Clock Tower Ottoman Postcard.jpg",
+   "ad": "178_bitola_saat.jpg"
+  },
+  {
+   "file": "File:Istanbul general post office 1909.jpg",
+   "ad": "178_postane_1909.jpg"
+  },
+  {
+   "file": "File:Izmit Clock Tower and Kasr-ı Hümayun, 1900s.png",
+   "ad": "178_izmit_saat.png"
+  },
+  {
+   "file": "File:Muvakkithane in Khanya, Crete, from Servet-i Fünun 1894.jpg",
+   "ad": "178_muvakkithane_hanya.jpg"
   },
   {
    "file": "File:19th Century Billodes Watch for the Ottoman Army 12.jpg",
-   "ad": "178_ordu_saati"
-  },
-  {
-   "file": "File:Ankara Cer Atölyesi.jpg",
-   "ad": "178_ankara_cer"
+   "ad": "178_ordu_saati.jpg"
   }
  ],
  "indir_genislik": 2400
