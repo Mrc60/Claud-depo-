@@ -1070,3 +1070,5 @@ ONAY 177 ses/video hazırlığı: TEK1 12:41 v2 metnin sesini gönderdi (senaryo
 - 18.12.2026 15:2x #177 görsel tur 5+5b: 64 aday; kullanılabilir 1 (NARA Menderes+Köprülü, PD, 1948-67); TBMM2 1940lar ve bahçe TEKRAR (#147, #134); Haydarpaşa Marshall kaynağı reddit (blog/forum, elendi); Ağrı/Erzincan köy fotoğrafları karanlık manzara, tarih belirsiz, başlıkta etnik ad (elendi). Hesap: 3
 - ONAY 177 video yeniden üretim (yeni dizim): TEK1 15:3x "Evet, bu dizimle üret" (tekrar onayı: 042_koy, 096_bayar, 102_koylu_yasli). Hesap: 3
 - 18.12.2026 15:5x #177 video r276 (yeni dizim) teslim: TESLİM-177-OK-8cdeef. Hesap: 3
+- ONAY 177 set: TEK1 16:43 "Setleri ver". Hesap: 3
+- 18.12.2026 16:4x (Hesap 3) #177 set verildi (arastirma/set177.txt). Kapak görselleri: 1 yaşlı köylü, 2 Sultanhanı köyü, 3 Menderes-Köprülü. Önerilen kapak renk: sürülmüş toprak kahvesi #7A4B2A / kanun mürekkebi mavisi #2B3A4A; ton tozlu bozkır grisi. Başlık TEK1 onayı bekleniyor. Hesap: 3
