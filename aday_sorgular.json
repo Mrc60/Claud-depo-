@@ -1,44 +1,46 @@
 {
  "bolum": "177",
- "tur": "5a",
+ "tur": "5b",
  "min_w": 500,
  "tekrar": 1,
  "sorgular": [
-  "Marshall Plan Turkey filetype:bitmap",
-  "Economic Cooperation Administration Turkey filetype:bitmap",
-  "Turkey tractor 1949 filetype:bitmap",
-  "Turkey tractor 1950 filetype:bitmap",
-  "Turkish farmers 1950 filetype:bitmap",
-  "Turkish peasants 1940s filetype:bitmap",
-  "Anatolia village 1940s filetype:bitmap",
-  "Turkey village 1950 filetype:bitmap",
-  "Turkey harvest 1950 filetype:bitmap",
-  "Türkiye köylü 1950 filetype:bitmap",
-  "köylüler 1940 filetype:bitmap",
-  "Demokrat Parti 1946 filetype:bitmap",
-  "Demokrat Parti kurucuları filetype:bitmap",
-  "Celal Bayar 1946 filetype:bitmap",
-  "Celal Bayar 1950 filetype:bitmap",
-  "Fuat Köprülü filetype:bitmap",
-  "Refik Koraltan 1946 filetype:bitmap",
-  "Dörtlü Takrir filetype:bitmap",
-  "Turkish Grand National Assembly 1946 filetype:bitmap",
-  "TBMM 1945 filetype:bitmap",
-  "Turkey 1946 election filetype:bitmap",
-  "Turkey 1950 election filetype:bitmap",
-  "Tapu kadastro filetype:bitmap",
-  "Ankara 1945 filetype:bitmap",
-  "Turkey wheat 1950 filetype:bitmap",
-  "oxen plough Turkey filetype:bitmap",
-  "Turkish shepherd 1950 filetype:bitmap",
-  "Turkey in Photographs village filetype:bitmap",
-  "Turkey in Photographs farmer filetype:bitmap",
-  "Turkey in Photographs tractor filetype:bitmap",
-  "Bundesarchiv Türkei 1950 filetype:bitmap",
-  "Anefo Turkije filetype:bitmap",
-  "Nationaal Archief Turkije boeren filetype:bitmap"
+  "Köy Enstitüsü filetype:bitmap",
+  "Village Institutes Turkey filetype:bitmap",
+  "Hasanoğlan Köy Enstitüsü filetype:bitmap",
+  "Agriculture in Turkey 1940s filetype:bitmap",
+  "kağnı Anadolu filetype:bitmap",
+  "harman Anadolu eski filetype:bitmap",
+  "Ziraat Bankası 1940 filetype:bitmap",
+  "Turkey 1940s farmers filetype:bitmap",
+  "Turkish village women 1940s filetype:bitmap",
+  "Celal Bayar 1940s filetype:bitmap",
+  "Köprülü Menderes filetype:bitmap",
+  "Menderes 1946 filetype:bitmap",
+  "Democratic Party Turkey 1950 filetype:bitmap"
  ],
- "incele": [],
- "indir": [],
+ "incele": [
+  "File:Turkish Ministers at NATO - DPLA - 1c25089845f29b3af15ee064e284e628.jpg",
+  "File:Marshall Plan, Haydarpaşa railway station.jpg",
+  "File:2nd Turkish Grand National Assembly, late 1940s (16665085570).jpg",
+  "File:The Garden of 2nd Turkish Grand National Assembly, late 1940's (16230096284).jpg"
+ ],
+ "indir": [
+  {
+   "file": "File:Turkish Ministers at NATO - DPLA - 1c25089845f29b3af15ee064e284e628.jpg",
+   "ad": "177_nato_bakanlar.jpg"
+  },
+  {
+   "file": "File:Marshall Plan, Haydarpaşa railway station.jpg",
+   "ad": "177_marshall_haydarpasa.jpg"
+  },
+  {
+   "file": "File:2nd Turkish Grand National Assembly, late 1940s (16665085570).jpg",
+   "ad": "177_tbmm2_1940lar.jpg"
+  },
+  {
+   "file": "File:The Garden of 2nd Turkish Grand National Assembly, late 1940's (16230096284).jpg",
+   "ad": "177_tbmm2_bahce.jpg"
+  }
+ ],
  "indir_genislik": 2400
 }
