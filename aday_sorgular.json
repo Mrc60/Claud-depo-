@@ -1,36 +1,37 @@
 {
  "bolum": "179",
- "tur": "2",
+ "tur": "3-indir",
  "min_w": 500,
  "tekrar": 1,
- "sorgular": [
-  "Arifiye Köy Enstitüsü filetype:bitmap",
-  "Ortaklar Köy Enstitüsü filetype:bitmap",
-  "Pazarören Köy Enstitüsü filetype:bitmap",
-  "Gönen Köy Enstitüsü filetype:bitmap",
-  "Akçadağ Köy Enstitüsü filetype:bitmap",
-  "Savaştepe Köy Enstitüsü filetype:bitmap",
-  "Düziçi Köy Enstitüsü filetype:bitmap",
-  "İvriz Köy Enstitüsü filetype:bitmap",
-  "Dicle Köy Enstitüsü filetype:bitmap",
-  "Aksu Köy Enstitüsü filetype:bitmap",
-  "Beşikdüzü Köy Enstitüsü filetype:bitmap",
-  "Cılavuz Köy Enstitüsü filetype:bitmap",
-  "Pulur Köy Enstitüsü filetype:bitmap",
-  "Ladik Akpınar Köy Enstitüsü filetype:bitmap",
-  "Gölköy Köy Enstitüsü filetype:bitmap",
-  "village institute students Turkey filetype:bitmap",
-  "Turkey in Photographs school 1940s filetype:bitmap",
-  "Turkey in Photographs village 1950s filetype:bitmap",
-  "Turkey in Photographs students filetype:bitmap",
-  "Ankara 1940s school children filetype:bitmap",
-  "Turkish schoolgirls 1940s filetype:bitmap",
-  "Turkish village teacher filetype:bitmap",
-  "Turkey 1940s farmers plough filetype:bitmap",
-  "Turkey filetype:video 1940s",
-  "Turkey filetype:video village 1950"
+ "sorgular": [],
+ "incele": [
+  "File:Lüleburgaz - Kepirtepe Köy Enstitüsü - 20250531133307.jpg",
+  "File:Lüleburgaz - Kepirtepe Köy Enstitüsü - 20250531134609.jpg",
+  "File:Lüleburgaz - Kepirtepe Köy Enstitüsü - 20250531135536.jpg",
+  "File:Lüleburgaz - Kepirtepe Köy Enstitüsü - 20250531133436.jpg",
+  "File:Lüleburgaz - Kepirtepe Köy Enstitüsü - 20250531133648.jpg"
  ],
- "incele": [],
- "indir": [],
+ "indir": [
+  {
+   "file": "File:Lüleburgaz - Kepirtepe Köy Enstitüsü - 20250531133307.jpg",
+   "ad": "179_kepirtepe_1.jpg"
+  },
+  {
+   "file": "File:Lüleburgaz - Kepirtepe Köy Enstitüsü - 20250531134609.jpg",
+   "ad": "179_kepirtepe_8.jpg"
+  },
+  {
+   "file": "File:Lüleburgaz - Kepirtepe Köy Enstitüsü - 20250531135536.jpg",
+   "ad": "179_kepirtepe_12.jpg"
+  },
+  {
+   "file": "File:Lüleburgaz - Kepirtepe Köy Enstitüsü - 20250531133436.jpg",
+   "ad": "179_kepirtepe_25.jpg"
+  },
+  {
+   "file": "File:Lüleburgaz - Kepirtepe Köy Enstitüsü - 20250531133648.jpg",
+   "ad": "179_kepirtepe_26.jpg"
+  }
+ ],
  "indir_genislik": 2400
 }

@@ -7,7 +7,7 @@ FB RİSKİ: komünizm/ahlak suçlamaları ve DP-CHP dönemi. Suçlamalar yalnız
 Ben okudum (19.12 01:5x-02:1x, PDF indirip metnini okudum ya da sayfayı açtım):
 - K3803 = 3803 sayılı Köy Enstitüleri Kanunu, TBMM Kanunlar Külliyatı s.233-236 (kabul 17-IV-1940; RG 22/IV/1940 sayı 4491) — ben okudum
 - K6234 = 6234 sayılı Köy Enstitüleriyle İlköğretmen Okullarının Birleştirilmesi Hakkında Kanun, TBMM Kanunlar Külliyatı s.109-113 (kabul 27.1.1954; RG 4.II.1954 sayı 8625) — ben okudum
-- GZ = TBMM Tutanak Dergisi, Dönem 9, Cilt 10, 6. Birleşim, 19.11.1951 gizli oturum (gcz09010006.pdf) — ben okudum (Sirer konuşması s.35-36)
+- GZ = TBMM Tutanak Dergisi, Dönem 9, Cilt 10, 6. Birleşim, 19.11.1951 gizli oturum (gcz09010006.pdf) — ben okudum (Sirer konuşması s.36)
 - BT = Büyüktolu ve Ateş 2024, "Köy Enstitüleriyle İlgili Mecliste Yapılan Yasal Düzenlemeler (1937-1966)", ÇTTAD 24/48 (DergiPark 3668977) — ben okudum
 - VUR = Mithat K. Vural, "II. Dünya Savaşı Sonrası Anti-Komünist Siyasal İklimin Köy Enstitülerinin Kapatılmasına Etkisi" (DergiPark 757813) — ben okudum
 - MEB = MEB OGM "1941 Hasanoğlan Atatürk Fen Lisesi" (Yüz Tarihi Lise) — ben okudum
@@ -27,8 +27,8 @@ Okunamadı: Resmî Gazete PDF'leri (resmigazete.gov.tr bu oturumdan bağlantı v
 | Kapatılınca öğrenciler başka okullara dağıtıldı | MEB "158 öğrenci başka dengi okullara dağıtılmıştır" | TMA-H "öğrencileri başka yüksekokullara aktarıldı" | okundu |
 | 1950'de karma eğitime son verildi, kız öğrenciler ayrı okullara aktarıldı | BT "1950 yılından itibaren enstitülerde okuyan kız öğrenciler kız öğretmen okullarına aktarılmıştır" | TMA-K "1950 yılında karma eğitime son verildiği" | okundu |
 | 1954'te 6234 sayılı Kanunla köy enstitüleri ilköğretmen okulları adı altında birleştirildi (kabul 27.1.1954, yürürlük 4.2.1954) | K6234 m.1 "Köy enstitüleriyle ilköğretmen okulları, «İlköğretmen okulları» adı altında birleştirilmiştir", m.13 | TMA-K (27 Ocak 1954, "İlköğretmen Okulları" adı altında birleştirildi); BT "4 Şubat 1954 tarihinde yürürlüğe giren 6234 sayılı kanunla köy enstitüleri kapatılmış" | okundu |
-| Eski bakan Sirer 19 Kasım 1951'de Meclis gizli oturumunda: "Tonguç Babayı def ederken hiçbir mukavemetle karşılaşmadım" | GZ s.35 (Sirer konuşması) | VUR dn.70 (aynı söz, Çakmak 2007 aktarımı) | okundu |
-| Sirer aynı oturumda: "500 kişi kadrodan 400 kişiyi ayırırken hiçbir taraftan güçlük görmedim" | GZ s.35 (birincil tutanak, kendim okudum) | GZ s.36 aynı oturumda Sirer'in ikinci konuşması: "enstitülerimizden 400 kişi ayrılmış olduğunu söylemiştim" (ikinci bağımsız kaynak yok; birincil tutanakta iki ayrı konuşma) | okundu |
+| Eski bakan Sirer 19 Kasım 1951'de Meclis gizli oturumunda: "Tonguç Babayı def ederken hiçbir mukavemetle karşılaşmadım" | GZ s.36 (Sirer konuşması) | VUR dn.70 (aynı söz, Çakmak 2007 aktarımı) | okundu |
+| Sirer aynı oturumda: "500 kişi kadrodan 400 kişiyi ayırırken hiçbir taraftan güçlük görmedim" | GZ s.36 (birincil tutanak, kendim okudum) | GZ s.36 aynı oturumda Sirer'in ikinci konuşması: "enstitülerimizden 400 kişi ayrılmış olduğunu söylemiştim" (ikinci bağımsız kaynak yok; birincil tutanakta iki ayrı konuşma) | okundu |
 | Hasanoğlan'a Kepirtepe'den 226 kişi (22'si kız) geldi; 1946'ya kadar 125 binadan 63'ü tamamlandı | MEB | — | çıkarıldı (tek kaynak) |
 | 3803'ün Meclis oylaması (278 kabul, 0 ret / 148 ret) | BT "Red oyunun çıkmadığı" | Kalyoncuoğlu 2010 "148 red oyuna karşılık" (raporda aktarım) | çıkarıldı (çelişki) |
 | Yetişen öğretmen/sağlık memuru sayıları (17.341 / 1.248 / 1.599 / 7.300) | raporlar arasında çelişki | — | çıkarıldı (çelişki; gerekirse TMA-K "17.000'in üzerinde öğretmen" ve kaynak 2 aranır) |
