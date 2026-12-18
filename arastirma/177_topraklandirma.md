@@ -43,8 +43,8 @@ Okunamadı: journals.gen.tr (bu oturumun ağ izninde yok, 403; Kaya aynı makale
 Superagent 9 (tutanakları açtı, 3 metin farkını gösterdi), Genspark 9 (dikkatli, 50 dönüm/oylama düzeltmeleri), ChatGPT 7 (ikincil alıntılar, görsellerde SALT notu iyi), Manus 6 (tutanak açamadı, "oybirliği" ifadesi).
 
 ## Vurucu bilgiler
-- Mecliste aylarca tartışılan kanun son oylamada tek ret oyu almadı ama 104 milletvekili oylamaya katılmadı | anahtar: 104
+- Mecliste haftalarca tartışılan kanun son oylamada tek ret oyu almadı ama 104 milletvekili oylamaya katılmadı | anahtar: yüz dört
 - 17. maddeye göre ortakçının yıllarca işlediği toprak ona verilebilecekti | anahtar: ortakçı
 - O madde hiç uygulanmadı ve 1950'de kaldırıldı | anahtar: 1950
-- Dağıtılan toprak ağırlıkla devletindi; kamulaştırılan arazi dağıtılanın yüzde birinden azdı | anahtar: devlet
+- Dağıtılan toprak ağırlıkla devletindi (kamulaştırılan arazi dağıtılanın yüzde birinden azdı; bu kısım süre için çıkarıldı: TEK1 onayı gerekecek, teslimde sorulacak) | anahtar: devlet
 - en acı gerçek: kanun en çok ortakçıyı anıyordu; ama ortakçının yıllarca işlediği toprağı ona verecek madde hiç uygulanmadı (KYA, KAY, ORT)
