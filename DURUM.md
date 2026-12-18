@@ -1083,3 +1083,4 @@ ONAY 177 ses/video hazırlığı: TEK1 12:41 v2 metnin sesini gönderdi (senaryo
 - ONAY 178 senaryo: TEK1 22:43 seçenekli soruda "Evet, 9 yok; senaryoya geç". Hesap: 3
 - ONAY 178 video: TEK1 23:01 "Başla" (plan: 5 görsel indir, depodan 1978-84 x4 ve işgal 1,3,7 tekrar). Ses assets/ses/178_yaz_saati.mp3 (94,5 sn, dokunulmadı). Hesap: 3
 - 18.12.2026 23:3x (Hesap 3) #178 bölüm JSON (16 sahne, 3 belge sayfası, tekrar: 148_isgal_1919, 102_isgal, 077, 054x3; temsili Filibe/Manastır; renkli İzmit kartpostal, Danıştay günümüz) TESLİM-178-OK-7659f4; video üretime gönderildi. Ankara Garı 1940b #106 tekrarı çıktı, kullanılmadı; Danıştay b (kimliği doğrulanamadı) kullanılmadı. Hesap: 3
+- #178 video r279 hazır (TESLİM-178-OK-fd0e5d); r277/r278 açılış kırpımı yüzünden gönderilmedi. Hesap: 3
