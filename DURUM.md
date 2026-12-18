@@ -1075,3 +1075,4 @@ ONAY 177 ses/video hazırlığı: TEK1 12:41 v2 metnin sesini gönderdi (senaryo
 - 177 kapak: TEK1 18:59 "2" → KÖYLÜYE TOPRAK / 17. MADDE; kapak renk: sürülmüş toprak kahvesi #7A4B2A / kanun mürekkebi mavisi #2B3A4A; ton tozlu bozkır grisi. Hesap: 3
 - 177 kapaklar geldi (TEK1 19:02-19:04): normal assets/kapak/177_kapak_yt.jpg (941x1672), TikTok assets/kapak/177_kapak_tt.jpg (941x1672). Hesap: 3
 - ONAY 177 yayın planı: TEK1 19:05 "Yarın sabah a 07 ye planla". 18.12.2026 19:07 (Hesap 3) #177 Zernio planlandı 19.12 07:00: YT 6b2559f72135fe11f0753f97, TT 6b255a0ce7f2482f4321e5c9, FB 6b255a0df76d61dadd165124 (AI etiketi), IG 6b255a0ebed3dd0e4d203c57, Pinterest 6b255a100f197cca11a0155f. İlk yorum YT/FB/IG firstComment; TikTok yorum görevi trig_015EEwf59nUcV7R5mXkJeo3h (19.12 07:07). Video r276. Hesap: 3
+- ONAY 178 doğrulama + görsel tarama: TEK1 19:17 seçenekli soruda "#178 Yaz saati ile devam" (seçenek: raporları doğrular, görselleri tararım). Hesap: 3

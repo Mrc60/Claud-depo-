@@ -1,45 +1,76 @@
 {
- "bolum": "177",
- "tur": "5b",
+ "bolum": "178",
+ "tur": "1",
  "min_w": 500,
  "tekrar": 1,
  "sorgular": [
-  "Köy Enstitüsü filetype:bitmap",
-  "Village Institutes Turkey filetype:bitmap",
-  "Hasanoğlan Köy Enstitüsü filetype:bitmap",
-  "Agriculture in Turkey 1940s filetype:bitmap",
-  "kağnı Anadolu filetype:bitmap",
-  "harman Anadolu eski filetype:bitmap",
-  "Ziraat Bankası 1940 filetype:bitmap",
-  "Turkey 1940s farmers filetype:bitmap",
-  "Turkish village women 1940s filetype:bitmap",
-  "Celal Bayar 1940s filetype:bitmap",
-  "Köprülü Menderes filetype:bitmap",
-  "Menderes 1946 filetype:bitmap",
-  "Democratic Party Turkey 1950 filetype:bitmap"
+  "Ottoman clock tower old photo filetype:bitmap",
+  "saat kulesi eski fotoğraf filetype:bitmap",
+  "Dolmabahçe clock tower 1900 filetype:bitmap",
+  "Tophane clock tower old filetype:bitmap",
+  "muvakkithane filetype:bitmap",
+  "alaturka saat kadranı filetype:bitmap",
+  "Ottoman pocket watch filetype:bitmap",
+  "Istanbul 1919 occupation filetype:bitmap",
+  "Allied occupation of Constantinople filetype:bitmap",
+  "İstanbul 1919 filetype:bitmap",
+  "Haydarpaşa station 1910s filetype:bitmap",
+  "Sirkeci station 1900s filetype:bitmap",
+  "Ankara station 1930s clock filetype:bitmap",
+  "Ankara 1940s street clock filetype:bitmap",
+  "Turkey 1950s clock filetype:bitmap",
+  "İzmir saat kulesi 1900 filetype:bitmap",
+  "Konak clock tower old filetype:bitmap",
+  "coal Istanbul 1919 filetype:bitmap",
+  "Galata 1919 photograph filetype:bitmap",
+  "Bundesarchiv Konstantinopel Uhr filetype:bitmap",
+  "Turkish school children 1930s winter filetype:bitmap",
+  "Turkey schoolchildren 1950s filetype:bitmap",
+  "Danıştay binası filetype:bitmap",
+  "Council of State Turkey building filetype:bitmap"
  ],
  "incele": [
-  "File:Turkish Ministers at NATO - DPLA - 1c25089845f29b3af15ee064e284e628.jpg",
-  "File:Marshall Plan, Haydarpaşa railway station.jpg",
-  "File:2nd Turkish Grand National Assembly, late 1940s (16665085570).jpg",
-  "File:The Garden of 2nd Turkish Grand National Assembly, late 1940's (16230096284).jpg"
+  "File:Bitolya Clock Tower Ottoman Postcard.jpg",
+  "File:Istanbul general post office 1909.jpg",
+  "File:Izmit Clock Tower and Kasr-ı Hümayun, 1900s.png",
+  "File:Muvakkithane in Khanya, Crete, from Servet-i Fünun 1894.jpg",
+  "File:Muvakkithane building - prayer timing room, Hagia Sophia.jpg",
+  "File:Ottoman clock tower in Plovdiv on old photo.jpg",
+  "File:19th Century Billodes Watch for the Ottoman Army 12.jpg",
+  "File:Ankara Cer Atölyesi.jpg"
  ],
  "indir": [
   {
-   "file": "File:Turkish Ministers at NATO - DPLA - 1c25089845f29b3af15ee064e284e628.jpg",
-   "ad": "177_nato_bakanlar.jpg"
+   "file": "File:Bitolya Clock Tower Ottoman Postcard.jpg",
+   "ad": "178_bitola_saat"
   },
   {
-   "file": "File:Marshall Plan, Haydarpaşa railway station.jpg",
-   "ad": "177_marshall_haydarpasa.jpg"
+   "file": "File:Istanbul general post office 1909.jpg",
+   "ad": "178_postane_1909"
   },
   {
-   "file": "File:2nd Turkish Grand National Assembly, late 1940s (16665085570).jpg",
-   "ad": "177_tbmm2_1940lar.jpg"
+   "file": "File:Izmit Clock Tower and Kasr-ı Hümayun, 1900s.png",
+   "ad": "178_izmit_saat"
   },
   {
-   "file": "File:The Garden of 2nd Turkish Grand National Assembly, late 1940's (16230096284).jpg",
-   "ad": "177_tbmm2_bahce.jpg"
+   "file": "File:Muvakkithane in Khanya, Crete, from Servet-i Fünun 1894.jpg",
+   "ad": "178_muvakkithane_hanya"
+  },
+  {
+   "file": "File:Muvakkithane building - prayer timing room, Hagia Sophia.jpg",
+   "ad": "178_muvakkithane_ayasofya"
+  },
+  {
+   "file": "File:Ottoman clock tower in Plovdiv on old photo.jpg",
+   "ad": "178_filibe_saat"
+  },
+  {
+   "file": "File:19th Century Billodes Watch for the Ottoman Army 12.jpg",
+   "ad": "178_ordu_saati"
+  },
+  {
+   "file": "File:Ankara Cer Atölyesi.jpg",
+   "ad": "178_ankara_cer"
   }
  ],
  "indir_genislik": 2400
