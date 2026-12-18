@@ -1,5 +1,5 @@
 # #179 — 3 KONTROL (Claude ilk taslak) — Hesap 3, 19.12.2026 02:4x
-senaryo_md5: 33f0761debe6d0281d3ffa7b9a4ef2be
+senaryo_md5: 4f5afd4dc4bb6ab56f274ee7ff98d151
 
 ## 1. KAYNAK
 - K3803 ve K6234 metinleri yeniden açıldı: kabul 17-IV-1940; m.3 köy ilkokulu bitirmiş köylü çocuklar seçilerek alınır; m.5 "yirmi sene", "Devlet memuriyetlerine ... tayin edilemezler", "masrafın iki misli"; 6234 m.1 "birleştirilmiştir"; 6234 metninde "kapat" kelimesi yok (grep ile kontrol); m.12 3803'ü kaldırır ve "Köy enstitüleri" tabirini "İlköğretmen okulu" yapar.
@@ -22,3 +22,10 @@ SONUÇ: TEMİZ
 - Sirer'in sözündeki "400 kişi" enstitü kadrosundan ayrılan personel; metin "kadrodan" diyerek öğrenci sanılmasını önlüyor.
 - Terim: "ilköğretmen okulu" anlaşılır; "mevzuat" kelimesi tek; gerekirse "kanunlardan" denebilir.
 SONUÇ: TEMİZ
+
+## v2 (TEK1 metni, 19.12 02:41) — 3 KONTROL yeniden
+- KAYNAK: TEK1 metnindeki her bilgi v1 tablosundaki kaynaklarla aynı (K6234 m.1/m.12, K3803 m.1/m.3/m.5, BT, TMAK, MEB, TMAH, GZ s.35). Yeni bilgi yok.
+- DÜZELTME (KAYNAK/ANLAM): "Dönemin bakanı Reşat Şemsettin Sirer, 1951'de" yanlış: Sirer 1946-1948 arası bakandı (GZ s.36 "1948 senesinde Millî Eğitim Bakanlığından ayrılmam"; BT 1946 ataması); 1951'de milletvekiliydi. → "1946da bakan olan" yapıldı.
+- KURAL: "Peki, bu okulların sonu aslında ne zaman geldi?" ara soru (ARA SORU YOK, 11.12.2026) → çıkarıldı; sonraki "Asıl değişim 1954ten önce başladı" cümlesi geçişi düz yapıyor.
+- SESLENDİRME: kesme işaretleri kaldırıldı (1954te, 1940ta, 1947de, 1950de, 1951de); kapanış sorusundan sonra [short pause] eklendi; kapanış sabit cümlelere döndü ([calm] Düşüncelerinizi ... unutmayalım).
+- HUKUK: değişiklik yok; parti adı, suçlama yok. SONUÇ: TEMİZ
