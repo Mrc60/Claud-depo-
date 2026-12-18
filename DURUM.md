@@ -1073,3 +1073,4 @@ ONAY 177 ses/video hazırlığı: TEK1 12:41 v2 metnin sesini gönderdi (senaryo
 - ONAY 177 set: TEK1 16:43 "Setleri ver". Hesap: 3
 - 18.12.2026 16:4x (Hesap 3) #177 set verildi (arastirma/set177.txt). Kapak görselleri: 1 yaşlı köylü, 2 Sultanhanı köyü, 3 Menderes-Köprülü. Önerilen kapak renk: sürülmüş toprak kahvesi #7A4B2A / kanun mürekkebi mavisi #2B3A4A; ton tozlu bozkır grisi. Başlık TEK1 onayı bekleniyor. Hesap: 3
 - 177 kapak: TEK1 18:59 "2" → KÖYLÜYE TOPRAK / 17. MADDE; kapak renk: sürülmüş toprak kahvesi #7A4B2A / kanun mürekkebi mavisi #2B3A4A; ton tozlu bozkır grisi. Hesap: 3
+- 177 kapaklar geldi (TEK1 19:02-19:04): normal assets/kapak/177_kapak_yt.jpg (941x1672), TikTok assets/kapak/177_kapak_tt.jpg (941x1672). Hesap: 3
