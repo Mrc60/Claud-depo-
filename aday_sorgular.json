@@ -1,37 +1,43 @@
 {
  "bolum": "177",
- "tur": "3",
- "min_w": 500,
+ "tur": "4",
+ "min_w": 400,
  "tekrar": 1,
- "sorgular": [
-  "Bundesarchiv Türkei filetype:bitmap",
-  "Bundesarchiv Ankara filetype:bitmap",
-  "Turkey 1940s filetype:bitmap",
-  "Türkiye 1946 filetype:bitmap",
-  "Ankara 1945 filetype:bitmap",
-  "Köy Enstitüsü filetype:bitmap",
-  "Hasanoğlan Köy Enstitüsü filetype:bitmap",
-  "Turkish village 1950 filetype:bitmap",
-  "Turkish farmer filetype:bitmap",
-  "İsmet İnönü 1946 filetype:bitmap",
-  "Demokrat Parti filetype:bitmap",
-  "Turkish parliament 1946 filetype:bitmap",
-  "Turkey filetype:video 1940",
-  "Türkiye filetype:video",
-  "Turkey newsreel filetype:video",
-  "Turkish village filetype:video"
- ],
+ "sorgular": [],
  "incele": [],
- "pdf_tara": {
-  "sorgular": [
-   "Ulus 1945",
-   "Akşam 1945",
-   "Cumhuriyet 1945",
-   "Vatan 1945"
-  ],
-  "sayfa_gen": 420,
-  "en_fazla_dosya": 8
- },
- "indir": [],
+ "indir": [
+  {
+   "file": "File:Mehmet Fuat Köprülü.jpg",
+   "ad": "177_koprulu_2.jpg"
+  },
+  {
+   "file": "File:Mehmet Emin Sazak.jpg",
+   "ad": "177_sazak_2.jpg"
+  },
+  {
+   "file": "File:İsmet İnönü portresi.jpg",
+   "ad": "177_inonu.jpg"
+  },
+  {
+   "file": "File:1946 05 25 Ulus.jpg",
+   "ad": "177_ulus_19460525.jpg"
+  },
+  {
+   "file": "File:Bundesarchiv B 145 Bild-F005558-0005, Staatsbesuch Präsident der Türkei, Bayar.jpg",
+   "ad": "177_bayar_1954.jpg"
+  },
+  {
+   "file": "File:Adnan Menderes VI. Yasama Dönemi.jpg",
+   "ad": "177_menderes_1939.jpg"
+  },
+  {
+   "file": "File:Refik Koraltan.jpg",
+   "ad": "177_koraltan_1939.jpg"
+  },
+  {
+   "file": "File:Harman-Namık İsmail-1923.jpg",
+   "ad": "177_harman_tablo_1923.jpg"
+  }
+ ],
  "indir_genislik": 2400
 }

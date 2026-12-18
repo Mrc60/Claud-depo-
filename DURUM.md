@@ -1060,3 +1060,4 @@ ONAY 177 görsel tur 3: TEK1 02:4x seçenekli soruda "3. tur: arşiv ve film" se
 ONAY 177 senaryo: TEK1 11:07 "Geç" (soru: "#177 senaryosuna geçeyim mi?") (Hesap 3)
 - 18.12.2026 11:2x (Hesap 3) #177 senaryo v1 yazıldı (arastirma/177_senaryo.txt, 114 kelime ~63-67 sn), kaynak tablosu + 3 kontrol; TESLİM-177-OK-852c4c. TEK1 onayı bekleniyor. Hesap: 3
 - 18.12.2026 12:1x (Hesap 3) #177 senaryo v2 (TEK1 12:05 metni + seslendirme düzeltmeleri), v1 arastirma/177_senaryo_v1.txt; TESLİM-177-OK-877374; ~76 sn, 8 görsele yetmez (en fazla ~64 sn). Hesap: 3
+ONAY 177 ses/video hazırlığı: TEK1 12:41 v2 metnin sesini gönderdi (senaryo onayı sayıldı; soru: "Metin bu haliyle onaylı mı?") (Hesap 3)
