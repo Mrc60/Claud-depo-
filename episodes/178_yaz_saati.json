@@ -1,0 +1,765 @@
+{
+ "series": "Sıradan Değil",
+ "voice": "ana",
+ "takip_cagrisi": false,
+ "surum": 1,
+ "episode": 178,
+ "slug": "yaz_saati",
+ "title": "Yaz saati",
+ "youtube_title": "",
+ "youtube_description": "",
+ "sources": [
+  "Kıranlar 2006",
+  "Güçtekin 2014",
+  "Avrupa Bilim ve Teknoloji Dergisi 2014",
+  "Badak 2025",
+  "Resmî Gazete 8.9.2016/29825",
+  "Resmî Gazete 5.12.2017/30261",
+  "NTV 27.9.2017",
+  "Hukuki Haber 2017"
+ ],
+ "acilis": "İLK İLERİ SAAT\nİŞGALDE 1919",
+ "dis_ses": {
+  "file": "assets/ses/178_yaz_saati.mp3",
+  "kesimler": [
+   [
+    [
+     0.0,
+     5.6
+    ]
+   ],
+   [
+    [
+     5.6,
+     11.3
+    ]
+   ],
+   [
+    [
+     11.3,
+     17.1
+    ]
+   ],
+   [
+    [
+     17.1,
+     22.6
+    ]
+   ],
+   [
+    [
+     22.6,
+     28.2
+    ]
+   ],
+   [
+    [
+     28.2,
+     34.5
+    ]
+   ],
+   [
+    [
+     34.5,
+     40.1
+    ]
+   ],
+   [
+    [
+     40.1,
+     45.5
+    ]
+   ],
+   [
+    [
+     45.5,
+     50.9
+    ]
+   ],
+   [
+    [
+     50.9,
+     55.5
+    ]
+   ],
+   [
+    [
+     55.5,
+     61.8
+    ]
+   ],
+   [
+    [
+     61.8,
+     68.3
+    ]
+   ],
+   [
+    [
+     68.3,
+     73.2
+    ]
+   ],
+   [
+    [
+     73.2,
+     79.3
+    ]
+   ],
+   [
+    [
+     79.3,
+     87.2
+    ]
+   ],
+   [
+    [
+     87.2,
+     94.5
+    ]
+   ]
+  ]
+ },
+ "segments": [
+  {
+   "say": "Türkiyede saatlerin kalıcı olarak ileri alınması 2016da başladı sanıyorsanız",
+   "caption": "Türkiye'de saatlerin kalıcı olarak ileri alınması 2016'da başladı sanıyorsanız",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "İzmit saat kulesi, eski kartpostal",
+   "bolumler": [
+    {
+     "start": 0.0,
+     "end": 2.5,
+     "n": 5
+    },
+    {
+     "start": 2.5,
+     "end": 5.6,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/178_izmit_saat.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "İzmit Saat Kulesi ve Kasr-ı Hümayun, 1900'ler, kartpostal (renklendirilmiş) · Wikimedia Commons, kamu malı",
+    "lisans": "PD",
+    "onay": {
+     "renkli": "TEK1 18.12 23:01 (Başla: plan onaylı) İzmit kartpostalı"
+    },
+    "kaynak": "İzmit Saat Kulesi ve Kasr-ı Hümayun, 1900'ler, kartpostal (renklendirilmiş) · Wikimedia Commons, kamu malı"
+   }
+  },
+  {
+   "say": "aslında hikâye çok daha eskiye dayanıyor. Yıl 1919.",
+   "caption": "aslında hikâye çok daha eskiye dayanıyor. Yıl 1919.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "1919 işgal İstanbul'u, caddede atlı İtilaf askerleri",
+   "bolumler": [
+    {
+     "start": 5.6,
+     "end": 7.66,
+     "n": 5
+    },
+    {
+     "start": 7.66,
+     "end": 8.94,
+     "n": 1
+    },
+    {
+     "start": 8.94,
+     "end": 11.3,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/148_isgal_1919.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.328,
+     0,
+     0.672,
+     1
+    ],
+    "baslik": "İstanbul'da işgal kuvvetlerinin geçişi (1919) · kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 18.12 23:01 (Başla: plan onaylı) depo tekrarı #148"
+    }
+   }
+  },
+  {
+   "say": "İstanbul işgal altında. Saatleri ileri alma teklifi İtilaf Devletlerinin İstanbulda",
+   "caption": "İstanbul işgal altında. Saatleri ileri alma teklifi İtilaf Devletleri'nin İstanbul'da",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Beyazıt meydanında Fransız tankı ve asker",
+   "bolumler": [
+    {
+     "start": 11.3,
+     "end": 13.22,
+     "n": 3
+    },
+    {
+     "start": 13.22,
+     "end": 15.58,
+     "n": 5
+    },
+    {
+     "start": 15.58,
+     "end": 17.1,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/178_isgal_beyazit_tank.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Beyazıt'ta Fransız tankı, işgal dönemi İstanbul · Wikimedia Commons, kamu malı",
+    "lisans": "PD",
+    "kaynak": "Beyazıt'ta Fransız tankı, işgal dönemi İstanbul · Wikimedia Commons, kamu malı"
+   }
+  },
+  {
+   "say": "kurduğu kömür komisyonundan geliyor. Amaç, kömür ve elektrikten tasarruf etmek.",
+   "caption": "kurduğu kömür komisyonundan geliyor. Amaç, kömür ve elektrikten tasarruf etmek.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "işgal İstanbul'u, Tophane önünde yürüyen askerler",
+   "bolumler": [
+    {
+     "start": 17.1,
+     "end": 19.66,
+     "n": 4
+    },
+    {
+     "start": 19.66,
+     "end": 20.32,
+     "n": 1
+    },
+    {
+     "start": 20.32,
+     "end": 22.6,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/102_isgal.jpg",
+    "fit": "doldur",
+    "baslik": "İşgal altındaki İstanbul, 1920 · Library of Congress, kamu malı",
+    "lisans": "",
+    "kaynak": "İşgal altındaki İstanbul, 1920 · Library of Congress, kamu malı",
+    "sayfa": "",
+    "hiz": 1.0,
+    "kirp": [
+     0.3,
+     0.02,
+     0.75,
+     0.98
+    ],
+    "onay": {
+     "tekrar": "TEK1 18.12 23:01 (Başla: plan onaylı) depo tekrarı #102"
+    }
+   }
+  },
+  {
+   "say": "1978 ile 1984 yılları arasında Türkiye tam",
+   "caption": "1978 ile 1984 yılları arasında Türkiye tam",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "İstanbul 1979, Galata Köprüsü yanında seyyar satıcılar",
+   "bolumler": [
+    {
+     "start": 22.6,
+     "end": 26.88,
+     "n": 5
+    },
+    {
+     "start": 26.88,
+     "end": 28.2,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/077_istanbul1979.jpg",
+    "fit": "doldur",
+    "baslik": "İstanbul, Galata Köprüsü yanında seyyar satıcılar, Eylül 1979 · Oxfordian Kissuth / Wikimedia Commons, CC BY-SA 3.0",
+    "lisans": "",
+    "kaynak": "İstanbul, Galata Köprüsü yanında seyyar satıcılar, Eylül 1979 · Oxfordian Kissuth / Wikimedia Commons, CC BY-SA 3.0",
+    "sayfa": "",
+    "hiz": 1.0,
+    "kirp": [
+     0.05,
+     0,
+     0.402,
+     1
+    ],
+    "onay": {
+     "tekrar": "TEK1 18.12 23:01 (Başla: plan onaylı) depo tekrarı #077"
+    }
+   }
+  },
+  {
+   "say": "6 yıl boyunca sürekli ileri saat uygulamasını kullandı. Ancak 1984te",
+   "caption": "6 yıl boyunca sürekli ileri saat uygulamasını kullandı. Ancak 1984'te",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "İstanbul Edirnekapı 1981, sur ve araçlar",
+   "bolumler": [
+    {
+     "start": 28.2,
+     "end": 30.5,
+     "n": 5
+    },
+    {
+     "start": 30.5,
+     "end": 32.42,
+     "n": 3
+    },
+    {
+     "start": 32.42,
+     "end": 34.5,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/054_sokak1981.jpg",
+    "fit": "doldur",
+    "baslik": "İstanbul, Edirnekapı, Ağustos 1981 · Daniel Villafruela / Wikimedia Commons, CC BY 3.0",
+    "lisans": "",
+    "kaynak": "İstanbul, Edirnekapı, Ağustos 1981 · Daniel Villafruela / Wikimedia Commons, CC BY 3.0",
+    "sayfa": "",
+    "kirp": [
+     0.05,
+     0,
+     0.75,
+     1
+    ],
+    "onay": {
+     "tekrar": "TEK1 18.12 23:01 (Başla: plan onaylı) depo tekrarı #054"
+    }
+   }
+  },
+  {
+   "say": "batı ile uyum sağlamak amacıyla eski düzene dönüldü. Aradan yıllar geçti.",
+   "caption": "batı ile uyum sağlamak amacıyla eski düzene dönüldü. Aradan yıllar geçti.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Boğaziçi Köprüsü, siyah-beyaz",
+   "bolumler": [
+    {
+     "start": 34.5,
+     "end": 36.5,
+     "n": 5
+    },
+    {
+     "start": 36.5,
+     "end": 38.34,
+     "n": 3
+    },
+    {
+     "start": 38.34,
+     "end": 40.1,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/178_bogaz_koprusu.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Boğaziçi Köprüsü (siyah-beyaz, tarih belirsiz) · Mitte27, Wikimedia Commons, CC BY-SA 4.0",
+    "lisans": "CC BY-SA 4.0",
+    "kaynak": "Boğaziçi Köprüsü (siyah-beyaz, tarih belirsiz) · Mitte27, Wikimedia Commons, CC BY-SA 4.0"
+   }
+  },
+  {
+   "say": "2016da Bakanlar Kurulu yaz saatini yıl boyunca kalıcı hâle getirdi.",
+   "caption": "2016'da Bakanlar Kurulu yaz saatini yıl boyunca kalıcı hâle getirdi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Resmî Gazete, 2016 kalıcı yaz saati kararı metni",
+   "bolumler": [
+    {
+     "start": 40.1,
+     "end": 43.1,
+     "n": 5
+    },
+    {
+     "start": 43.1,
+     "end": 45.5,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/178_rg_2016_9154.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Resmî Gazete, 8 Eylül 2016, sayı 29825, Bakanlar Kurulu Kararı 2016/9154 · kamu malı",
+    "lisans": "PD",
+    "yaklas": {
+     "hedef": [
+      0.5,
+      0.82
+     ],
+     "son": 0.4
+    },
+    "kaynak": "Resmî Gazete, 8 Eylül 2016, sayı 29825, Bakanlar Kurulu Kararı 2016/9154 · kamu malı"
+   }
+  },
+  {
+   "say": "Fakat bu karar tartışma yarattı. Bir veli dava açtı. Gerekçesi ise",
+   "caption": "Fakat bu karar tartışma yarattı. Bir veli dava açtı. Gerekçesi ise",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Filibe'de eski saat kulesi önünde bir aile",
+   "bolumler": [
+    {
+     "start": 45.5,
+     "end": 47.98,
+     "n": 5
+    },
+    {
+     "start": 47.98,
+     "end": 49.7,
+     "n": 4
+    },
+    {
+     "start": 49.7,
+     "end": 50.9,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/178_filibe_saat.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Filibe saat kulesi, eski fotoğraf (temsili, bugün Bulgaristan) · Wikimedia Commons, kamu malı",
+    "lisans": "PD",
+    "odak_y": 0.3,
+    "onay": {
+     "temsili": "TEK1 18.12 23:01 (Başla: plan onaylı) Filibe temsili"
+    },
+    "kaynak": "Filibe saat kulesi, eski fotoğraf (temsili, bugün Bulgaristan) · Wikimedia Commons, kamu malı"
+   }
+  },
+  {
+   "say": "kışın çocuğunu gün ağarmadan okula göndermek zorunda kalmasıydı.",
+   "caption": "kışın çocuğunu gün ağarmadan okula göndermek zorunda kalmasıydı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Manastır'da saat kulesi ve sokak, kartpostal",
+   "bolumler": [
+    {
+     "start": 50.9,
+     "end": 53.26,
+     "n": 5
+    },
+    {
+     "start": 53.26,
+     "end": 55.5,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/178_bitola_saat.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Manastır saat kulesi, Osmanlı kartpostalı (temsili, bugün Kuzey Makedonya) · Wikimedia Commons, kamu malı",
+    "lisans": "PD",
+    "onay": {
+     "temsili": "TEK1 18.12 23:01 (Başla: plan onaylı) Manastır temsili"
+    },
+    "kaynak": "Manastır saat kulesi, Osmanlı kartpostalı (temsili, bugün Kuzey Makedonya) · Wikimedia Commons, kamu malı"
+   }
+  },
+  {
+   "say": "2017de Danıştay yürütmeyi durdurdu. Gerekçe şuydu. Kanun, ileri saatin ancak",
+   "caption": "2017'de Danıştay yürütmeyi durdurdu. Gerekçe şuydu. Kanun, ileri saatin ancak",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Danıştay binası, üstünde DANIŞTAY yazısı (günümüz, renkli)",
+   "bolumler": [
+    {
+     "start": 55.5,
+     "end": 58.7,
+     "n": 4
+    },
+    {
+     "start": 58.7,
+     "end": 59.92,
+     "n": 2
+    },
+    {
+     "start": 59.92,
+     "end": 60.66,
+     "n": 1
+    },
+    {
+     "start": 60.66,
+     "end": 61.8,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/178_danistay_a.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.25,
+     0,
+     0.75,
+     1
+    ],
+    "baslik": "Danıştay binası, Ankara (günümüz) · Vikiçizer, Wikimedia Commons, CC BY-SA 3.0",
+    "lisans": "CC BY-SA 3.0",
+    "onay": {
+     "renkli": "TEK1 18.12 23:01 (Başla: plan onaylı) Danıştay renkli (günümüz)"
+    },
+    "kaynak": "Danıştay binası, Ankara (günümüz) · Vikiçizer, Wikimedia Commons, CC BY-SA 3.0"
+   }
+  },
+  {
+   "say": "başlangıç ve bitiş tarihleri belirlenerek uygulanmasına izin veriyordu. Kalıcı uygulama ise verilen",
+   "caption": "başlangıç ve bitiş tarihleri belirlenerek uygulanmasına izin veriyordu. Kalıcı uygulama ise verilen",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Ankara Garı ve meydan, yukarıdan, 1940'lar",
+   "bolumler": [
+    {
+     "start": 61.8,
+     "end": 64.38,
+     "n": 5
+    },
+    {
+     "start": 64.38,
+     "end": 66.5,
+     "n": 3
+    },
+    {
+     "start": 66.5,
+     "end": 68.3,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/178_ankara_gar_1940a.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Ankara Garı ve 19 Mayıs Meydanı, 1940'lar · DGPI Arşivi, Turkey in Photographs, kamu malı",
+    "lisans": "PD",
+    "kaynak": "Ankara Garı ve 19 Mayıs Meydanı, 1940'lar · DGPI Arşivi, Turkey in Photographs, kamu malı"
+   }
+  },
+  {
+   "say": "yetkinin aşılması anlamına geliyordu. Ancak tartışma burada bitmedi.",
+   "caption": "yetkinin aşılması anlamına geliyordu. Ancak tartışma burada bitmedi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "İstanbul 1982, sokak ve dükkânlar",
+   "bolumler": [
+    {
+     "start": 68.3,
+     "end": 71.0,
+     "n": 4
+    },
+    {
+     "start": 71.0,
+     "end": 73.2,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/054_ist1982.jpg",
+    "fit": "doldur",
+    "baslik": "İstanbul, 1982 · Mike McBey / Wikimedia Commons, CC BY 2.0",
+    "lisans": "",
+    "kaynak": "İstanbul, 1982 · Mike McBey / Wikimedia Commons, CC BY 2.0",
+    "sayfa": "",
+    "kirp": [
+     0.18,
+     0,
+     0.78,
+     1
+    ],
+    "onay": {
+     "tekrar": "TEK1 18.12 23:01 (Başla: plan onaylı) depo tekrarı #054"
+    }
+   }
+  },
+  {
+   "say": "Aynı yıl kanun değiştirildi. Tarih şartı kaldırıldı ve kalıcı yaz saati uygulaması",
+   "caption": "Aynı yıl kanun değiştirildi. Tarih şartı kaldırıldı ve kalıcı yaz saati uygulaması",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Resmî Gazete, 697 sayılı Kanunu değiştiren 6. madde",
+   "bolumler": [
+    {
+     "start": 73.2,
+     "end": 75.22,
+     "n": 4
+    },
+    {
+     "start": 75.22,
+     "end": 77.9,
+     "n": 5
+    },
+    {
+     "start": 77.9,
+     "end": 79.3,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/178_rg_7061_m6.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Resmî Gazete, 5 Aralık 2017, sayı 30261, 7061 sayılı Kanun madde 6 · kamu malı",
+    "lisans": "PD",
+    "yaklas": {
+     "hedef": [
+      0.5,
+      0.17
+     ],
+     "son": 0.4
+    },
+    "kaynak": "Resmî Gazete, 5 Aralık 2017, sayı 30261, 7061 sayılı Kanun madde 6 · kamu malı"
+   }
+  },
+  {
+   "say": "devam etti. Sizce kalıcı ileri saatte mi kalmalıyız yoksa kışın saatleri yeniden geri mi almalıyız?",
+   "caption": "devam etti. Sizce kalıcı ileri saatte mi kalmalıyız yoksa kışın saatleri yeniden geri mi almalıyız?",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Yeni Cami ve Eminönü, 1980'ler",
+   "bolumler": [
+    {
+     "start": 79.3,
+     "end": 80.7,
+     "n": 2
+    },
+    {
+     "start": 80.7,
+     "end": 82.7,
+     "n": 5
+    },
+    {
+     "start": 82.7,
+     "end": 85.66,
+     "n": 5
+    },
+    {
+     "start": 85.66,
+     "end": 87.2,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/054_eminonu1982.jpg",
+    "fit": "doldur",
+    "baslik": "Yeni Cami ve Eminönü, İstanbul · W. Bulach / Wikimedia Commons, CC BY-SA 4.0",
+    "lisans": "",
+    "kaynak": "Yeni Cami ve Eminönü, İstanbul · W. Bulach / Wikimedia Commons, CC BY-SA 4.0",
+    "sayfa": "",
+    "onay": {
+     "tekrar": "TEK1 18.12 23:01 (Başla: plan onaylı) depo tekrarı #054"
+    }
+   }
+  },
+  {
+   "say": "Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "caption": "Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Hamidiye saat kulesi, dergi sayfası fotoğrafı",
+   "bolumler": [
+    {
+     "start": 87.2,
+     "end": 89.62,
+     "n": 3
+    },
+    {
+     "start": 89.62,
+     "end": 91.74,
+     "n": 3
+    },
+    {
+     "start": 91.74,
+     "end": 93.74,
+     "n": 5
+    },
+    {
+     "start": 93.74,
+     "end": 94.5,
+     "n": 1
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/178_yildiz_saat_kulesi.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0.19,
+     0.09,
+     0.88,
+     0.85
+    ],
+    "baslik": "Yıldız Sarayı yanında Hamidiye Saat Kulesi, Servet-i Fünun (sararmış sayfa siyah-beyaza çevrildi) · kamu malı",
+    "lisans": "PD",
+    "odak_y": 0.3,
+    "kaynak": "Yıldız Sarayı yanında Hamidiye Saat Kulesi, Servet-i Fünun (sararmış sayfa siyah-beyaza çevrildi) · kamu malı"
+   }
+  }
+ ]
+}
