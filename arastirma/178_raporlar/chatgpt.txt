@@ -1,0 +1,1176 @@
+### ChatGPT Derin Araştırma Raporu
+
+Model: GPT-6
+
+18 Aralık 2026 · 02.57 · Araştırma konusu: Osmanlı'dan günümüze Türkiye'de yaz saati uygulaması
+
+Araştırma yöntemi: Öncelik Resmî Gazete, mevzuat, Bakanlar Kurulu kararları, TBMM kayıtları, kamu kurumlarının raporları ve akademik yayınlardır. Kaynağını açıp inceleyemediğim bir belgeyi okunmuş olarak göstermeyeceğim. Birincil belge ile başka bir çalışmada aktarılan bilgi birbirinden ayrılacaktır.
+
+Önemli bir ayrım: Yaz saati uygulaması, saat diliminin değiştirilmesi ve bir saat diliminde kalıcı olarak yaşamak aynı şey değildir. Türkiye'nin tarihini incelerken bu üç konuyu birbirine karıştırmamak gerekiyor.
+
+### 1\. Kısa özet
+
+Osmanlı'da yaz saati uygulaması 1916'da değil, 1919'da başladı.
+
+Bu araştırmanın en önemli bulgusu budur.
+
+1916, Almanya'nın yaz saatine geçtiği yıldır. Osmanlı Devleti'nde ise uygulama, Mondros Mütarekesi sonrasındaki işgal döneminde, 1919'da başladı. Uygulamanın arkasında İtilaf Devletlerinin kömür tasarrufu politikası vardı.
+
+İncelenen tarihî belgeler ve iki akademik çalışma şu kronolojiyi ortaya koyuyor:
+
+* 1919-1922: Osmanlı'da mevsimsel saat değişiklikleri.
+
+* 1923: Yaz saati uygulanmadı.
+
+* 1924-1926: Cumhuriyet'in ilk yıllarında yeniden uygulandı.
+
+* 1926-1940: Yaz saati uygulanmadı; 1926'daki ileri saat 1940'a kadar geri alınmadı.
+
+* 1940-1945: İkinci Dünya Savaşı koşullarında ileri saat uygulandı.
+
+* 1946: Yaz ve kış saati yeniden uygulandı.
+
+* 1947-1951: Avrupa ülkeleriyle ortak takvimde uygulandı.
+
+* 1952-1961: Uygulama kaldırıldı.
+
+* 1962-1964: Elektrik tasarrufu için ileri saat uygulandı.
+
+* 1965-1972: Uygulanmadı.
+
+* 1973-1977: Mevsimsel yaz saati uygulandı.
+
+* 1978-1984: Saat dilimi değişikliği nedeniyle sürekli ileri saat dönemine girildi; 1983'te ayrıca bir saatlik mevsimsel değişiklik yapıldı.
+
+* 1985-2016: Genel olarak her yıl yazın ileri, sonbaharda geri uygulaması yapıldı.
+
+* 2016: Kalıcı yaz saatine geçildi.
+
+* 2018: Kalıcı GMT+3 uygulaması Cumhurbaşkanlığı kararıyla yeniden düzenlendi.
+
+Önemli kaynaklar:
+
+* Nuri Güçtekin, Osmanlı'dan Günümüze Yaz ve Kış Saati Uygulamalarının Tarihçesi (1919-2014), Tarih Dergisi, Sayı 60, 2014/2, s. 123-158. Tam metin açıldı ve okundu.
+
+* Safiye Kıranlar, Uluslararası Saatin Kabul Edilmesi ve İleri Saat Uygulaması Kapsamında Osmanlı'dan Cumhuriyet'e Zaman Kavramının Şekillendirilmesi (1919-1946), Türk Kültürü İncelemeleri Dergisi, Sayı 15, 2006, s. 65-96. Tam metin açıldı ve okundu.
+
+* 697 sayılı Günün Yirmi Dört Saate Taksimine Dair Kanun, 26 Aralık 1925, Resmî Gazete, 2 Ocak 1926, Sayı 260. Mevzuat metni açıldı ve okundu.
+
+Bu iki akademik çalışma birbirinden ayrı araştırmalardır. Ancak Osmanlı dönemindeki arşiv belgelerinin tamamını orijinal arşiv görüntüleri üzerinden bağımsız olarak incelemiş değilim. Bu nedenle aşağıda bu belgeler için ayrıca aktarım notu vereceğim. dergipark.org.tr +2
+
+### 2\. Osmanlı'da ilk uygulama
+
+### 2.1. 1916 iddiası doğru mu?
+
+1919 doğrulandı
+
+1916 yılında Almanya yaz saati uygulamasına geçti. Bu uygulama Avrupa'daki savaşan ülkelerde yayıldı.
+
+Ancak Osmanlı Devleti aynı yıl yaz saati uygulamadı.
+
+Safiye Kıranlar'ın 2006 tarihli akademik araştırması ve Nuri Güçtekin'in 2014 tarihli araştırması bu ayrımı açıkça ortaya koyuyor.
+
+Osmanlı'daki ilk belgelenmiş yaz saati uygulaması:
+
+* Tarih: 10 Nisan 1919.
+
+* Bir gün önceki gece: 9 Nisan'ı 10 Nisan'a bağlayan gece.
+
+* Değişiklik: Saat 23.00'ten 24.00'e alındı.
+
+* Karar sürecinde etkili olan kurumlar: İtilaf Devletlerinin temsilcileri, Beynelitilâf Kömür Komisyonu ve Osmanlı yönetimi.
+
+Neden uygulandı?
+
+Birinci Dünya Savaşı sonrasında İstanbul'da kömür sıkıntısı yaşanıyordu.
+
+Kömür, yalnızca evlerde kullanılan bir yakıt değildi. Demiryolları, elektrik santralleri, vapurlar ve tramvaylar da kömüre ihtiyaç duyuyordu.
+
+Safiye Kıranlar'ın araştırmasında aktarılan kömür komisyonu verileri:
+
+| Kullanım alanı       | Günlük kömür ihtiyacı |
+| -------------------- | --------------------- |
+| Anadolu Demiryolları | 300 ton               |
+| Şark Demiryolları    | 100 ton               |
+| Elektrik santralleri | 150 ton               |
+| Su idareleri         | 75 ton                |
+
+Bu rakamlar araştırmada aktarılan dönemsel komisyon verileridir; bugün bağımsız olarak yeniden ölçülmüş değerler değildir.
+
+Kömür tasarrufu için gece faaliyetlerinin daha erken bitirilmesi düşünülüyordu. Yaz saati bu amaçla devreye sokuldu.
+
+Önemli ayrıntı: Karar, Osmanlı yönetiminin tamamen kendi başına geliştirdiği bir politika değildi. İtilaf Devletlerinin baskısı ve kömür komisyonunun girişimi belirleyiciydi. Dergi15.doc +3
+
+### 2.2. Hangi karar veya irade ile uygulandı?
+
+Burada önemli bir hukuki ayrıntı var.
+
+Safiye Kıranlar'ın araştırmasına göre, 1919'daki yaz saati kararı hazırlanırken Maliye Nezareti usul yönünden itiraz etti. Nezaret, uygulamanın yürürlüğe girmesi için ayrıca bir irade oluşturulması gerektiğini savunuyordu.
+
+Ancak bu çekince dikkate alınmadı ve uygulamanın hızla duyurulması istendi.
+
+Araştırmada kullanılan arşiv kaydı:
+
+* Başbakanlık Osmanlı Arşivi.
+
+* Şûra-yı Devlet.
+
+* Dosya: 2841/43.
+
+* Tarih: 1 Receb 1337 / 1 Nisan 1919.
+
+Araştırmacı Nuri Güçtekin bu belgeyi çalışmasının ekinde de yayımlıyor.
+
+Belge durumu: Arşiv numarası ve belge içeriği akademik çalışmalarda okunarak aktarılmıştır. Orijinal belgenin arşivdeki dijital görüntüsünü bu araştırmada bağımsız olarak açamadım. Bu nedenle doğrudan arşiv belgesi okundu demiyorum. Dergi15.doc +2
+
+### 2.3. Alaturka ve alafranga saat meselesi
+
+Bu konu videoda mutlaka kullanılmalı.
+
+Osmanlı'da iki farklı saat anlayışı vardı.
+
+![Pera Museum | Anatolian Weights and Measures](https://images.openai.com/static-rsc-4/xGugRTseJmmFG8Jq2gGru0hmwST6VwmLzE5Bi6QWC0raE7_Lz57wSzZcHjAjemdLL9Z7p_p-ijPgP2xuyLqrop-NnqOzfQS2Lq9_ACaM7lSXtZ9RABcD2MPMIpxyeE2hlStIO84spaXgGBIShyC5QcGIOk636wpZnEq0lQv4LT2qklXeYRno4IWqXxXnezcT?purpose=fullsize)
+
+Alaturka saat (ezanî saat)
+
+Güneşin batışı saat 12 kabul ediliyordu. Günlük olarak güneşin batışına göre ayarlama gerekiyordu.
+
+![Victorian Fusee Wall Clock 24 Hour Dial, Lovely Condition - LA556452](https://images.openai.com/static-rsc-4/ZYydS9-2TmV5P04i_MMk6SDOouUiViqxPSodWrQ8dkQbZxZ0bkmKOpm84KLLr_lJdJfcMEBPRDTA0VzofblYRoNlrQ6TVpiVKPZBkxcbOuE9D6yVG1d_hgq5KHiKkTD6cDoryFnz5IJkBFLXms82D4hjrI8gTVt3bq8t98FLzObZVEyirmd5Wx16tKGTdE24?purpose=fullsize)
+
+Alafranga saat (vasatî saat)
+
+Gün gece yarısında başlıyor, saat 24 saat üzerinden hesaplanıyordu. Uluslararası ulaşım ve haberleşme açısından daha kullanışlıydı.
+
+1912'de Dahiliye Nezareti, iki saatin birlikte kullanılmasının oluşturduğu sorunlar nedeniyle askerî birliklerde ve resmî dairelerde alafranga saati zorunlu hale getirdi.
+
+Ancak toplumda alaturka saat kullanımı devam etti.
+
+1919'da yaz saati duyurusu özellikle alafranga saat üzerinden yapıldı. Saat 11'de saatlerin 12'ye getirilmesi istendi.
+
+Yani saat değişikliği, zaten iki ayrı zaman sistemini kullanan toplumda yeni bir uyum problemi yarattı.
+
+Bu durumun tarihî dayanağı:
+
+* Safiye Kıranlar, 2006, s. 65-73.
+
+* TDV İslâm Ansiklopedisi, Saat maddesi.
+
+* 1912 tarihli Dahiliye Nezareti tamimi, Kıranlar'ın dipnotlarında arşiv kaydıyla aktarılmıştır.
+
+Dergi15.doc +2
+
+### 2.4. Halk ve gazeteler nasıl karşıladı?
+
+İlk uygulamadan itibaren herkesin bu değişikliği benimsemediği görülüyor.
+
+1919-1922 döneminde İstanbul gazeteleri yaz saati uygulamasını genellikle olumlu karşılamadı. Uygulama, işe yaramaz bir Frenk âdeti olarak nitelendirildi.
+
+1920'de daha somut bir olay yaşandı.
+
+Adliye Nezareti çalışanları saatler ileri alınmasına rağmen eski saate göre işe gelmeye devam etti. Bu davranış mahkemelerin işleyişini aksatınca eski Adliye Nazırı Kâzım Bey müdahale etti.
+
+13 Mart 1920 tarihli Tasvir-i Efkâr gazetesinde çalışanların bu direnişini olumlayan bir yazı yayımlandı.
+
+Gazetenin kullandığı ifade:
+
+> Memleket için lüzumsuz bir bid'atten başka bir şey olmayan ve işlerimizin intizâmını temin değil belki ihlâl eden yaz saati...
+
+Kaynak: Tasvir-i Efkâr, 13 Mart 1920, s. 2; Safiye Kıranlar, 2006, s. 81-82.
+
+Okuma durumu: Gazetenin orijinal sayfasını değil, akademik çalışmada birebir aktarılan metni okudum. Bu nedenle alıntı aktarım yoluyla doğrulanmıştır. Dergi15.doc +1
+
+### 2.5. Osmanlı'da uygulanan yıllar
+
+| Yıl  | Uygulama                             |
+| ---- | ------------------------------------ |
+| 1919 | 10 Nisan yaz saati, 2 Ekim kış saati |
+| 1920 | 1 Mart yaz saati, 1 Kasım kış saati  |
+| 1921 | 15 Mart yaz saati, 1 Kasım kış saati |
+| 1922 | 15 Mart yaz saati, 1 Kasım kış saati |
+| 1923 | Uygulanmadı                          |
+
+1923'te uygulamadan vazgeçilmesinde, yeni Cumhuriyet yönetiminin bunu iç işlerine müdahale olarak değerlendirmesi etkili oldu.
+
+Burada 1916 iddiası ile 1919 uygulaması arasındaki ayrım kesinlikle korunmalı. Dergi15.doc +2
+
+### 3\. Cumhuriyet dönemi yıl yıl
+
+### 3.1. İlk yıllar
+
+1924 yılında yaz saati yeniden uygulandı.
+
+1925 yılında saatler 1 Mayıs'ta ileri, 1 Ekim'de geri alındı.
+
+1926 yılında ise 1 Mayıs'ta saatler yeniden ileri alındı; fakat bu kez 1940'a kadar geri alınmadı.
+
+Bu, Türkiye tarihindeki önemli bir ayrıntıdır: 1926-1940 arasında 14 yıl boyunca mevsimsel saat değişikliği yapılmadı.
+
+### 3.2. 1940 ve İkinci Dünya Savaşı
+
+28 Haziran 1940 tarihli karar, saatlerin 1 Temmuz 1940'tan itibaren bir saat ileri alınmasını öngörüyordu.
+
+Kararın gerekçesi:
+
+* Güneş ışığından daha fazla yararlanmak.
+
+* Aydınlatmada kullanılan yakıttan tasarruf etmek.
+
+* Savaş koşullarında kaynakları verimli kullanmak.
+
+1941'de saatler iki aşamada geri alındı. 1942'de yeniden ileri alındı ve 1945'e kadar ileri saat uygulaması sürdü.
+
+8 Ekim 1945'te normal saate dönüldü.
+
+Bu dönem, doğrudan savaş ekonomisiyle bağlantılıdır. dergipark.org.tr +2
+
+### 3.3. 1946-1952
+
+1946'da yeniden mevsimsel değişiklik yapıldı.
+
+1947'de Avrupa ülkeleriyle ortak tarihlerde yaz saati uygulamasına geçildi.
+
+Bu düzenleme 1951'e kadar sürdü.
+
+3 Mart 1952 tarihinde Bakanlar Kurulu, 5 Aralık 1946 tarihli ve 3/5049 sayılı kararı kaldırdı.
+
+Bunun sonucunda 1962'ye kadar yaz saati uygulanmadı.
+
+Karar numarası: 3/14574.
+
+Karar, akademik çalışmanın ekinde Cumhuriyet Arşivi kaydıyla yayımlanmıştır.
+
+dergipark.org.tr +2
+
+### 3.4. 1962-1978
+
+1962 yılında uygulama bu kez özellikle elektrik tasarrufu için başladı.
+
+10 Temmuz 1962 tarihli Bakanlar Kurulu kararıyla saatler 15 Temmuz'da bir saat ileri alındı.
+
+Burada dikkat çekici bir durum vardı: Kararda yaz saati yerine ileri saat rejimi ifadesi kullanılıyordu.
+
+1963 ve 1964 yıllarında da ileri saat uygulaması devam etti. 1 Ekim 1964'te sona erdi.
+
+1973'te mevsimsel yaz saati yeniden başladı.
+
+1974 petrol krizi ve enerji arzındaki sorunlar, sonraki uygulamaların ekonomik gerekçelerini güçlendirdi.
+
+1975 ve 1976'da elektrik tasarrufu gerekçesi açıkça kullanıldı.
+
+1978'de ise saat dilimiyle ilgili önemli bir değişiklik yapıldı. dergipark.org.tr +2
+
+### 3.5. 1978-2016
+
+1978-1984 dönemi özellikle önemli.
+
+Türkiye, 29 Haziran 1978'de esas alınan boylamı 30 dereceden 45 dereceye taşıdı. Böylece saatler yıl boyunca GMT+3'e karşılık gelen düzene geçti.
+
+1983'te ayrıca mevsimsel olarak bir saat ileri alındı ve sonbaharda geri alındı.
+
+31 Ekim 1984 tarihli KHK/242 ile yeniden 30. meridyen esasına dönüldü. 1 Kasım 1984'te saatler bir saat geri alındı.
+
+1985'ten itibaren yeniden yaz ve kış saati sistemi uygulandı.
+
+1986-2016 arasındaki uygulamaların büyük bölümünde ilkbaharda ileri, sonbaharda geri değişiklik yapıldı. 2011 ve 2014 gibi bazı yıllarda tarih istisnaları görüldü.
+
+2014 tarihli 2014/5883 sayılı karar, 31 Mart'ta ileri ve 26 Ekim'de geri alınmasını düzenledi.
+
+resmigazete.gov.tr +3
+
+### 3.6. Önemli yılların toplu tablosu
+
+| Dönem        | Uygulama                           |
+| ------------ | ---------------------------------- |
+| 1919-1922    | Mevsimsel değişim                  |
+| 1923         | Yok                                |
+| 1924-1925    | Mevsimsel değişim                  |
+| 1926-1939    | Sabit ileri saat                   |
+| 1940-1945    | Savaş dönemi ileri saat            |
+| 1946         | Mevsimsel değişim                  |
+| 1947-1951    | Avrupa ile ortak mevsimsel değişim |
+| 1952-1961    | Yok                                |
+| 1962-1964    | İleri saat rejimi                  |
+| 1965-1972    | Yok                                |
+| 1973-1977    | Mevsimsel değişim                  |
+| 1978-1984    | GMT+3 esaslı sabit saat dönemi     |
+| 1985-2016    | Genel olarak mevsimsel değişim     |
+| 2016 sonrası | Yıl boyunca GMT+3                  |
+
+Not: 1926-1940 ve 1940-1945 dönemleri aynı nitelikte değildir. İlkinde 1926'da ileri alınan saat geri alınmamış, ikincisinde ise savaş döneminde yeni ileri saat kararları alınmıştır.
+
+### 4\. 2016 kararı
+
+Birincil mevzuat açıldı
+
+### 4.1. Kararın tam künyesi
+
+7 Eylül 2016 tarihli ve 2016/9154 sayılı Bakanlar Kurulu Kararı.
+
+* Resmî Gazete: 8 Eylül 2016.
+
+* Sayı: 29825.
+
+* Kararı hazırlayan kurum: Enerji ve Tabii Kaynaklar Bakanlığı.
+
+* Hukuki dayanak: 697 sayılı Kanun, Madde 2.
+
+* Karar tarihi: 7 Eylül 2016.
+
+* Yürürlük: 8 Eylül 2016.
+
+Kararın 1. maddesi, 27 Mart 2016 tarihinde başlatılan yaz saati uygulamasının her yıl boyunca sürdürülmesini öngördü.
+
+2\. madde ise 30 Ekim 2016'da saatlerin geri alınmasını öngören önceki düzenlemeyi kaldırdı.
+
+Resmî metinde kullanılan gerekçe:
+
+Gün ışığından daha fazla yararlanmak.
+
+Enerji tasarrufu da uygulamanın temel politika hedefiydi. LEXPERA +2
+
+### 4.2. 2016 sonrasında alınan kararlar
+
+2017'de 2017/10921 sayılı Bakanlar Kurulu Kararı yayımlandı.
+
+* Resmî Gazete: 28 Ekim 2017.
+
+* Sayı: 30224.
+
+* Karar tarihi: 23 Ekim 2017.
+
+Bu karar, mevcut ileri saat uygulamasının devamını öngörürken 28 Ekim 2018'de saatlerin geri alınmasını da planlıyordu.
+
+Ancak bu plan uygulanmadı.
+
+1 Ekim 2018 tarihli ve 139 sayılı Cumhurbaşkanı Kararı devreye girdi.
+
+* Resmî Gazete: 2 Ekim 2018.
+
+* Sayı: 30553.
+
+* Kabul tarihi: 1 Ekim 2018.
+
+* Yürürlük: 2 Ekim 2018.
+
+Kararın 1. maddesinde mevcut ileri saat uygulamasının, yani bütün yıl yaz saati ve GMT+3 uygulamasının sürdürülmesi açıkça belirtildi.
+
+2017/10921 sayılı karar da yürürlükten kaldırıldı.
+
+Dolayısıyla 2016'dan sonra kalıcı uygulamanın hukuki devamlılığı 2017 ve 2018 düzenlemeleriyle sağlandı. LEXPERA +2
+
+### 4.3. Kış saatine dönüş için resmî başvurular ve yargı süreci
+
+Kalıcı uygulamanın iptali için yargıya başvuruldu.
+
+Danıştay 10. Dairesi:
+
+* Esas: 2018/4936.
+
+* Karar: 2020/742.
+
+* Tarih: 20 Şubat 2020.
+
+Bu davada 2016/9154 sayılı kararın iptali istenmişti.
+
+Ancak 2016 kararı 2017'de yürürlükten kaldırıldığı için dava konusu kalmadığı gerekçesiyle esas hakkında karar verilmesine yer olmadığına hükmedildi.
+
+Danıştay İdari Dava Daireleri Kurulu'nun 2021/2081 sayılı kararı da dosyanın temyiz sürecini gösteriyor.
+
+Burada önemli ayrım şu: Mahkemenin davayı konusuz bırakması, kalıcı yaz saati uygulamasının bilimsel açıdan doğru bulunduğu anlamına gelmiyor.
+
+2026'da da TBMM'ye konuyla ilgili yazılı soru önergesi verildi. 13 Ekim 2026 tarihli bakanlık cevabında GMT+3 uygulamasını savunan mevcut gerekçeler tekrarlandı. karararama.danistay.gov.tr +2
+
+### 5\. Gündelik hayata etkisi
+
+### 5.1. Kışın sabah karanlığı
+
+Kalıcı yaz saatinin en fazla tartışıldığı alanlardan biri sabah saatleridir.
+
+Türkiye kışın GMT+3 kullanmaya devam ettiği için özellikle batı illerinde güneş daha geç doğar.
+
+21 Aralık 2026 için Diyanet'in yayımladığı güneş vakitlerinden iki örnek:
+
+21 Aralık 2026 – Güneş doğuşu
+
+EDİRNE
+
+### 08.30
+
+Diyanet güneş vakti
+
+HAKKÂRİ
+
+### 07.09
+
+Diyanet güneş vakti
+
+Doğu-batı farkı
+
+### 1 saat 21 dk.
+
+Kaynak: Diyanet İşleri Başkanlığı, 21 Aralık 2026 günlük namaz vakitleri. Presidency of Religious Affairs +1
+
+Bu karşılaştırma, aynı ülkenin iki ucunda güneşin farklı saatlerde doğduğunu gösteriyor.
+
+Önemli: Bu iki şehir örneğinden hareketle Türkiye'nin en geç güneş doğan ilinin kesin olarak Edirne olduğunu söylemiyorum. Bunun için 81 ilin aynı tarihli resmî verilerinin birlikte karşılaştırılması gerekir.
+
+### 5.2. Okulların karanlıkta başlaması
+
+Bu konuda önemli bir resmî belge var.
+
+Millî Eğitim Bakanlığının 17 Ekim 2024 tarihli okul ve ders saati genelgesi.
+
+Genelgeye göre:
+
+* İl bazında ders saatlerinin belirlenmesinde valiliklerin yetkisi bulunuyor.
+
+* Gün doğumu ve gün batımı dikkate alınmalı.
+
+* Öğrencilerin gün aydınlanmadan yola çıkmalarına izin verilmemesi gerekiyor.
+
+* Taşımalı eğitim ve özel servis koşulları dikkate alınmalı.
+
+* Öğrencilerin olumsuzluk yaşamaması için gerekli önlemler alınmalı.
+
+Bu genelge, kış saati uygulamasına geçiş anlamına gelmiyor. Mevcut ileri saat düzeninde ders başlangıçlarının yerel koşullara göre düzenlenmesini öngörüyor.
+
+Birincil kaynak: MEB, Okul ve Ders Saati Uygulaması konulu genelge, 17 Ekim 2024, 2 sayfa. PDF açıldı ve okundu. sgb.meb.gov.tr +2
+
+Bugünkü okul başlangıç saati hakkında önemli sınırlama: Hakkâri'de 21 Aralık 2026 tarihinde bütün okulların kaçta başladığını gösteren güncel, il genelini kapsayan resmî bir çizelge bulamadım. Bu nedenle belirli bir saat vermiyorum.
+
+### 5.3. Somut tanık anısı: 1940'ta vapuru kaçıranlar
+
+Akademik kaynakta aktarılmış somut olay
+
+Bu araştırmanın en iyi tarihî anılarından biri, 1940 yaz saati değişikliğinin ilk gününde yaşanıyor.
+
+Cumhuriyet gazetesi yazarı Salahaddin Güngör, 2 Temmuz 1940 tarihli yazısında insanların saatlerini değiştirmeyi unuttuğunu anlatıyor.
+
+Emirgân'da oturan bir arkadaşının başından geçen olay şöyle aktarılıyor:
+
+Arkadaşı, her zamanki gibi dokuz vapuruna yetiştiğini sanıyor. Ancak vapurdaki saatlere baktığında gerçeği anlıyor: Aslında saat on vapuruna yetişmiş.
+
+Aynı yanılgıya düşen çok sayıda yolcu bulunuyor. İki vapurun yolcuları aynı seferde birikmiş.
+
+Bu, saat değişikliğinin gündelik hayatta yarattığı karışıklığa dair somut bir olaydır.
+
+Kaynak künyesi:
+
+Salahaddin Güngör, “Yaz saati tatbikatına başlanınca”, Cumhuriyet, 2 Temmuz 1940, s. 2.
+
+Okuma durumu: Gazetenin orijinal sayfası açılmadı. Olay ve alıntı Safiye Kıranlar'ın 2006 tarihli akademik makalesinden aktarıldı. Dolayısıyla doğrudan gazete okuması değil, akademik aktarım olarak değerlendirilmelidir. Dergi15.doc +1
+
+### 5.4. Sağlık, uyku ve trafik kazaları
+
+Burada iki farklı araştırma sonucunu birbirinden ayırmak gerekiyor.
+
+A. Trafik kazaları – Türkiye'de yapılmış araştırma
+
+Cahit Teke ve arkadaşlarının çalışması:
+
+* Dergi: International Journal of Clinical Practice.
+
+* Yıl: 2021.
+
+* Cilt: 75.
+
+* Sayı: 11.
+
+* Makale: e14798.
+
+* DOI: 10.1111/ijcp.14798.
+
+Araştırmada 710 hasta verisi incelendi.
+
+Mevsimsel yaz saati ve kalıcı yaz saati dönemleri karşılaştırıldığında trafik kazası nedeniyle hastaneye başvuru sayısı, başvuru zamanı, yaralanma ağırlığı ve hasta sonuçları açısından istatistiksel olarak anlamlı fark bulunmadı.
+
+Bu çalışma, kalıcı yaz saatinin trafik kazalarını artırdığı iddiasını doğrulamıyor. Ancak tek hastane ve kısa dönem verisi kullandığından ülkenin tamamı hakkında kesin hüküm vermiyor.
+
+Birincil akademik yayın özeti açıldı ve okundu. PubMed +1
+
+B. Uyku ve biyolojik saat
+
+Kalıcı yaz saati uygulaması, kış sabahlarında güneş ışığının daha geç alınmasına neden oluyor.
+
+2026 tarihli Teyit araştırmasında Prof. Dr. Derya Karadeniz'in değerlendirmesine yer veriliyor. Uzman, kalıcı yaz saatiyle birlikte kış döneminde uyku bozukluğu şikâyetiyle başvuran hastalarda artış gözlemlediğini belirtiyor.
+
+Ancak bu açıklama, Türkiye genelinde kalıcı yaz saatinin uyku bozukluğunu ne kadar artırdığını gösteren kontrollü, ülke çapında bir araştırma değildir.
+
+Bilimsel açıdan önemli nokta, ışığın insanın sirkadiyen ritmini düzenlemesidir. Sabah ışığı ve akşam ışığı aynı biyolojik etkiye sahip değildir.
+
+Sonuç: Türkiye'ye özel trafik araştırması var. Kalıcı yaz saatiyle uyku şikâyetlerine ilişkin uzman değerlendirmesi de var. Ancak bütün toplumda sağlık zararının boyutunu kesinleştiren yeterli bir ulusal araştırma bulamadım. Teyit +2
+
+### 6\. Enerji rakamları ve dünyadan örnekler
+
+### 6.1. Türkiye'de açıklanan enerji tasarrufu rakamları
+
+Bu bölüm videonun tartışma yaratabilecek en güçlü kısmı.
+
+Çünkü resmî açıklamalar ile bağımsız akademik araştırmalar aynı sonucu vermiyor.
+
+| Dönem                  | Açıklanan tasarruf     | Kaynak                                      |
+| ---------------------- | ---------------------- | ------------------------------------------- |
+| 1974                   | 80 milyon kWh          | Enerji Bakanlığı yazısı, akademik aktarım   |
+| 1975                   | 110 milyon kWh         | Enerji Bakanlığı yazısı, akademik aktarım   |
+| 1976                   | 135 milyon kWh         | Beklenen tasarruf                           |
+| 2016 sonrası ilk dönem | 1,308 milyar kWh       | İTÜ değerlendirme raporu üzerinden açıklama |
+| 2016-2023 civarı       | Yaklaşık 10 milyar kWh | Bakanlığın TBMM cevabı                      |
+| Ekim 2016-Mart 2024    | 11,252 milyar kWh      | Bakanlık açıklamasını aktaran yayın         |
+| 2016-Mart 2026         | 14,5 milyar kWh        | 2026 tarihli TBMM cevabı üzerinden aktarım  |
+
+Kaynak ve doğrulama ayrıntıları:
+
+1974: Enerji Bakanlığının Başbakanlığa gönderdiği yazıda yaklaşık 80 milyon kWh tasarruf sağlandığı belirtiliyor.
+
+1975: 22 Mart-2 Kasım 1975 uygulamasında 110 milyon kWh tasarruf edildiği belirtiliyor.
+
+1976: 135 milyon kWh tasarruf bekleniyordu. Bu, gerçekleşmiş tasarruf değil, tahmindir.
+
+Bu üç rakamın dayanağı Cumhuriyet Arşivi belgeleridir. Nuri Güçtekin'in makalesinde belge numaraları verilmiştir. Orijinal yazılar bu araştırmada ayrıca açılmadı. dergipark.org.tr +2
+
+2016 sonrası ilk dönem:
+
+Enerji ve Tabii Kaynaklar Bakanlığının 26 Mart 2019 tarihli açıklamasında ilk uygulama döneminde 1,3 milyar kWh tasarruf hesaplandığı bildirildi.
+
+Ancak bu rakamın temelindeki İTÜ değerlendirme raporunun tam metni kamuya açık değil.
+
+Dolayısıyla açıklanan rakam resmî bir kurum beyanıdır; bağımsız araştırmacıların aynı veriyi ve yöntemi yeniden hesaplayabildiği açık bir rapor değildir. T.C. Enerji ve Tabii Kaynaklar Bakanlığı +1
+
+2023 ve 2024 dönemi:
+
+TBMM'ye verilen yazılı cevaplarda yaklaşık 10 milyar kWh tasarruf iddiası yer aldı.
+
+Ekim 2016-Mart 2024 dönemi için yayımlanan tabloda toplam 11,252 milyar kWh rakamı bulunuyor.
+
+Bu tabloda yıllara göre açıklanan değerler:
+
+| Dönem     | Milyar kWh |
+| --------- | ---------- |
+| 2016-2017 | 1,308      |
+| 2017-2018 | 1,365      |
+| 2018-2019 | 1,345      |
+| 2019-2020 | 1,380      |
+| 2020-2021 | 1,439      |
+| 2021-2022 | 1,513      |
+| 2022-2023 | 1,406      |
+| 2023-2024 | 1,496      |
+| Toplam    | 11,252     |
+
+Bu tabloyu Bakanlığın orijinal yayımlanmış raporunun tamamı olarak değil, Bakanlık açıklamasını aktaran yayındaki tablo olarak değerlendirmek gerekir. Enerji Ekonomisi +2
+
+### 6.2. Bağımsız akademik araştırmalar ne buldu?
+
+Araştırma 1 – 2021
+
+Sinan Küfeoğlu, Şahincan Üçler, Furkan Eskicioğlu, E. Büşra Öztürk ve Hao Chen.
+
+Daylight Saving Time Policy and Energy Consumption.
+
+Energy Reports, Cilt 7, Kasım 2021, s. 5013-5025.
+
+DOI: 10.1016/j.egyr.2021.08.025.
+
+2012-2020 dönemindeki elektrik tüketimi, fiyat ve meteorolojik veriler incelendi.
+
+Sonuç: Kalıcı yaz saati uygulamasının toplam elektrik tüketiminde ölçülebilir bir tasarruf oluşturduğu gösterilemedi.
+
+Tam makalenin açık erişimli sayfası ve özeti açıldı. ScienceDirect +1
+
+Araştırma 2 – 2023
+
+Çağatay Bircan ve Elisa Wirsching.
+
+Daylight Saving All Year Round? Evidence from a National Experiment.
+
+Energy Economics, Cilt 127, Kasım 2023, Makale 107093.
+
+DOI: 10.1016/j.eneco.2023.107093.
+
+Sonuç: Toplam günlük elektrik tüketiminde belirgin bir azalma veya artış bulunmadı.
+
+Ancak tüketimin gün içindeki dağılımı değişti:
+
+* Sabah saat 07.00 civarında elektrik tüketimi arttı.
+
+* Akşam saat 17.00 civarında azaldı.
+
+* Kömür santrallerinden üretim azaldı.
+
+* Hidroelektrik üretiminin payı arttı.
+
+* Elektrik üretiminden kaynaklanan emisyonlar azaldı.
+
+Makale özeti açıldı ve okundu. Ayrıca EBRD'nin 2020 tarihli çalışma raporu incelendi. ScienceDirect +2
+
+İki araştırmanın ortak noktası: Toplam elektrik tüketiminde büyük ve ölçülebilir bir tasarruf gösteremiyorlar.
+
+Fakat bu, üretim türleri ve saatlik tüketim dağılımı üzerinde hiçbir etki olmadığı anlamına gelmiyor.
+
+### 6.3. Enerji tartışmasındaki çelişki
+
+İki tarafın iddialarını doğru biçimde ayırmak gerekiyor.
+
+| Kalıcı uygulamayı savunan yaklaşım                             | Eleştirel yaklaşım                                                 |
+| -------------------------------------------------------------- | ------------------------------------------------------------------ |
+| Akşam aydınlatma ihtiyacı azalıyor.                            | Sabah aydınlatma ihtiyacı artıyor.                                 |
+| Elektrik tüketiminin yoğunlaştığı akşam saatleri dağılıyor.    | Tüketim sabah saatlerine kayıyor.                                  |
+| Saat değişikliğinin yarattığı uyum sorunları ortadan kalkıyor. | Kışın güneş ışığıyla biyolojik saat arasındaki uyum bozulabiliyor. |
+| Bakanlık hesaplamalarında tasarruf gösteriliyor.               | Bağımsız araştırmalarda toplam tüketim tasarrufu ölçülemiyor.      |
+
+Araştırmacıların önemli uyarısı: Ölçülebilir tasarruf bulunamaması, hiçbir tasarruf olmadığı anlamına gelmez. Ancak büyük bir tasarruf sağlandığı iddiasını da tek başına doğrulamaz. Teyit +2
+
+### 6.4. Dünyadan örnekler
+
+![Moscow Kremlin on Red Square during snowfall in winter](https://images.openai.com/static-rsc-4/qXObj8P3LaYnmtZ2oQiaoXDrDEhmHeO88WuZy3xz3pEAsBelcai6Dq_F7DgqB1pt2dus6CAiDU-ita1nvFfj--hZ9kNgHiA8unkhCTAE6a5Sk7j3vPtCoPZffuZcs3BwKm5xmt5o0UUd5WxDFGbYMeOKd79vW3I9khSj13WEtAn1prRtXaX2Bf4RfqcNURxa?purpose=fullsize)
+
+Rusya
+
+2011'de sürekli yaz saatine geçti. 2014'te 248-FZ sayılı kanunla mevsimsel saat değişikliğini kaldırdı ve kalıcı standart saate döndü.
+
+Kanun 21 Temmuz 2014'te kabul edildi; 26 Ekim 2014'te yürürlüğe girdi.
+
+Kaynak: Rusya Federal Kanunu 248-FZ, 21 Temmuz 2014. ГАРАНТ +2
+
+![European Parliament adopts key laws to reach 2030 climate target](https://images.openai.com/static-rsc-4/If6X2URMirfiDznZJKoAiVR7b_YcgnsVQMCR2SREtl27XNCSbqLxbkyV4-Mcs1Qi38N8O8JdNMkXcuxo_2Pkz-oemlBhrNwAfvEBoCBacdwfG5M0oJ1TMhn_2qaHbjJ8boXcx15Mm1hbiwKDCfCy5c8jVMOVu68giEaMYLOjrfeil8RKafr58de3YN9UThlp?purpose=fullsize)
+
+Avrupa Birliği
+
+Avrupa Komisyonu 2018'de mevsimsel saat değişikliklerini kaldırma teklifi sundu.
+
+Avrupa Parlamentosu 26 Mart 2019'da teklifi 410 kabul, 192 ret ve 51 çekimser oyla destekledi.
+
+Ancak Konsey'de ortak karar alınmadı. 2026 itibarıyla AB'de ilkbahar ve sonbahar saat değişiklikleri devam ediyor.
+
+Kaynak: Avrupa Parlamentosu ve AB Konseyi. Consilium +2
+
+Dünyadan çıkarılacak sonuç: Saat değişikliğini kaldırmakla hangi saat diliminde kalınacağını belirlemek iki ayrı karardır. Rusya kış saatini seçti; Türkiye yaz saatinde kaldı; AB ise henüz ortak bir karar veremedi.
+
+### 7\. Sonuç ve bugünle bağ
+
+### 7.1. Bugün Türkiye hangi saati kullanıyor?
+
+GMT+3 – yıl boyunca
+
+18 Aralık 2026 itibarıyla Türkiye'de bütün yıl boyunca UTC+3 (GMT+3) kullanılıyor.
+
+Saatler sonbaharda geri alınmıyor.
+
+Bu düzenin hukuki dayanakları:
+
+* 2016/9154 sayılı Bakanlar Kurulu Kararı.
+
+* 2017/10921 sayılı Bakanlar Kurulu Kararı.
+
+* 1 Ekim 2018 tarihli ve 139 sayılı Cumhurbaşkanı Kararı.
+
+Son düzenlemede 2016'dan beri uygulanan ileri saatin yıl boyunca devam edeceği açıkça belirtiliyor.
+
+2018'den sonra saatlerin kışın geri alınmasını sağlayan yeni bir yürürlükteki düzenleme tespit etmedim. LEXPERA +2
+
+### 7.2. GMT+2 ve GMT+3 değişiminin tarihçesi
+
+Bu bölümde saat dilimi ile yaz saati birbirinden ayrılmalı.
+
+| Tarih           | Düzenleme                       | Sonuç                                         |
+| --------------- | ------------------------------- | --------------------------------------------- |
+| 1926            | 697 sayılı Kanun                | 30. meridyen esas alındı, GMT+2               |
+| 29 Haziran 1978 | 2153 sayılı Kanun               | 45. meridyen esas alındı, GMT+3               |
+| 31 Ekim 1984    | KHK/242                         | 30. meridyen esasına dönüş                    |
+| 15 Aralık 1984  | 3097 sayılı Kanun               | 30. meridyen düzenlemesi kanunla kabul edildi |
+| 2016            | 2016/9154                       | GMT+3 yıl boyunca uygulanmaya başladı         |
+| 2018            | 139 sayılı Cumhurbaşkanı Kararı | GMT+3 yıl boyunca devam ettirildi             |
+
+Burada 1984 tarihli 3097 sayılı Kanunun kabul tarihi değil, Resmî Gazete'de yayımlanma ve yürürlük tarihi 15 Aralık 1984'tür.
+
+1984'teki düzenleme, saat dilimi esasını 30. meridyene döndürdü. Yaz aylarında yine bir saat ileri alınarak GMT+3 kullanıldı.
+
+2016'daki değişiklik ise mevsimsel geri dönüşü kaldırdı.
+
+Birincil belge: Resmî Gazete, 31 Ekim 1984, Sayı 18561, KHK/242.
+
+İkinci belge: 3097 sayılı Kanun, Resmî Gazete, 15 Aralık 1984, Sayı 18606.
+
+Akademik doğrulama: Güçtekin, 2014, s. 137-138. resmigazete.gov.tr +2
+
+### 7.3. 2026'da en geç gün doğumu ve okul başlangıcı
+
+21 Aralık 2026 için Diyanet verileri:
+
+* Edirne: 08.30.
+
+* Hakkâri: 07.09.
+
+Bunlar aynı resmî hesaplama sisteminden alınan şehir örnekleridir. 81 ilin tamamında gün doğumunu karşılaştıran resmî bir sıralama bulamadım.
+
+Hakkâri'deki okul başlangıç saati için de güncel ve il genelini kapsayan doğrulanabilir bir resmî saat çizelgesi bulamadım.
+
+Dolayısıyla videoda şu ifade güvenle kullanılabilir:
+
+"21 Aralık'ta Edirne'de güneş 08.30'da, Hakkâri'de 07.09'da doğuyor. Aynı ülkenin doğusu ile batısı arasında 81 dakikalık fark var."
+
+Ancak "Türkiye'nin en geç güneş doğan ili" ifadesini ayrıca 81 il karşılaştırması yapılmadan kullanmamak gerekiyor. Presidency of Religious Affairs +2
+
+### 8\. Tartışma noktaları: İki taraflı
+
+Bu bölüm, videonun yorumlarda iki farklı görüş oluşturabilecek esas noktalarını içeriyor.
+
+### A. Kalıcı yaz saati enerji tasarrufu sağladı mı?
+
+Savunan görüş:
+
+* Akşam saatlerinde aydınlatma ihtiyacı azalıyor.
+
+* Elektrik tüketiminin akşam yoğunluğu dağılıyor.
+
+* Bakanlık 2016 sonrası önemli miktarda tasarruf hesapladığını açıklıyor.
+
+* 2023 araştırması üretim kaynaklarının dağılımında olumlu değişiklik buluyor.
+
+Eleştirel görüş:
+
+* Sabah elektrik tüketimi artıyor.
+
+* Bağımsız 2021 araştırması ölçülebilir toplam tasarruf bulamadı.
+
+* 2023 araştırması da toplam tüketimde anlamlı azalma tespit etmedi.
+
+* Bakanlığın dayanak gösterdiği İTÜ çalışmasının tam raporu kamuoyuna açık değil.
+
+Tarafsız sonuç: Akşam tüketim profilinin değiştiği bilimsel olarak gösterilmiş durumda. Ancak toplam elektrik tüketiminde büyük tasarruf sağlandığı bağımsız araştırmalarla doğrulanmış değil.
+
+Kaynaklar: Enerji Bakanlığı, 2019 açıklaması; Küfeoğlu ve arkadaşları, 2021; Bircan ve Wirsching, 2023. T.C. Enerji ve Tabii Kaynaklar Bakanlığı +2
+
+### B. Kalıcı yaz saati mi, kalıcı kış saati mi, eski sistem mi?
+
+Kalıcı yaz saati:
+
+* Akşam daha uzun süre aydınlık.
+
+* Akşam faaliyetleri için gün ışığı avantajı.
+
+* Saat değişikliği kaynaklı geçici uyum sorunları yok.
+
+Kalıcı kış saati:
+
+* Kış sabahlarında daha erken gün ışığı.
+
+* Sabah işe ve okula gidenler için avantaj.
+
+* Güneş ışığıyla günlük biyolojik ritmin daha uyumlu olması yönünde gerekçeler.
+
+Eski sistem:
+
+* Yazın akşam gün ışığından yararlanma.
+
+* Kışın sabah saatlerinde güneşin daha erken doğması.
+
+* Ancak yılda iki kez saat değiştirme zorunluluğu.
+
+Burada tek bir bilimsel sonuçtan söz edilemez. Tercih, enerji tüketimi, sağlık, eğitim, çalışma hayatı ve coğrafi konum birlikte değerlendirilerek yapılmalıdır.
+
+### C. Doğu ve batı için tek saat dilimi adil mi?
+
+Tek saat dilimini savunan görüş:
+
+* Ülke genelinde ulaşım, iletişim ve ticaret kolaylaşıyor.
+
+* Kamu hizmetleri ve çalışma saatleri ortak bir standarda bağlanıyor.
+
+* Nüfusun ve ekonomik faaliyetlerin yoğunlaştığı batı bölgelerinde akşam aydınlığından yararlanılabiliyor.
+
+Eleştirel görüş:
+
+* Doğu ve batının güneş zamanları aynı değil.
+
+* Batı illerinde sabah aydınlanması daha geç.
+
+* Özellikle kışın erken saatlerde okula ve işe gidenler farklı koşullarla karşılaşıyor.
+
+Önemli ayrıntı: Tek saat kullanılması, her ilde aynı güneş koşullarının yaşandığı anlamına gelmez.
+
+2016 uygulamasının dayanağında nüfus, kentleşme ve sanayileşmenin batıda yoğunlaşması özellikle vurgulanmıştır.
+
+Bu, politika tercihinin dayanaklarından biridir; coğrafi eşitsizliği ortadan kaldırmaz. Teyit +2
+
+### Videoda kullanılabilecek üç tartışma sorusu
+
+* Elektrik tasarrufu kesin olarak kanıtlanmadıysa kalıcı yaz saatinin devam etmesi doğru mu?
+
+* Kışın sabah karanlığı mı, akşam erken kararması mı daha büyük sorun?
+
+* Türkiye'nin doğusu ve batısı aynı saat dilimini kullanmalı mı?
+
+Bu soruların hiçbirine videoda kesin bir tarafın cevabı verilmemeli. İzleyiciye belgeli gerçekler sunulmalı.
+
+### 9\. Görsel listesi
+
+Görsel seçiminde şu filtreyi uyguladım: Kamu malı veya açıkça izin veren CC lisansı bulunmayan görselleri kullanılabilir listesine almadım. Bir görselin Wikimedia Commons'ta bulunması tek başına kullanım izni olduğu anlamına gelmez.
+
+### 9.1. Osmanlı saat kuleleri
+
+![İstanbul, Tophane (Nusretiye) Saat Kulesi 1880-1893 yılları - PICRYL - Public Domain Media Search Engine Public Domain Search](https://images.openai.com/static-rsc-4/Ra5cW0X2ZDDIFGu6eir4yOeW5oGjHjdMusL65YDXZui3A1mw3VeCRIXIUYYtNabrbFopWWKhLAs_QQTjuNyG1jTXVhGYmGjPhEGBAyb38jGC4MVx_wL_ejQ5e633e3GrtxUq1wyS-gRi5XZG1d7vQPwtt2kvYXrKxXBaNYb6klZlBhlB1Nj1_VlmTWFN0Huy?purpose=fullsize)
+
+İstanbul, Tophane (Nusretiye) Saat Kulesi
+
+* Fotoğraf dönemi: 1880-1893.
+
+* Gösterdiği: Osmanlı saat kulesi.
+
+* Lisans: Kamu malı.
+
+* Kaynak: Library of Congress koleksiyonu.
+
+[Wikimedia Commons dosyası](https://commons.wikimedia.org/wiki/File:İstanbul,_Tophane_\(Nusretiye\)_Saat_Kulesi_1880-1893_yılları.jpg?utm_source=chatgpt.com)Kullanılabilir
+
+![Саат кула | Центар за етнолошки истражувања и применета антропологија](https://images.openai.com/static-rsc-4/TUCZ8U8a6QAWswfZeBaiWZyAwaSjD-N9vfXRbZSknsBduL59BHuSdX6bKLgOI21-2kal4lWrW2xXd2WsVLTUbDqoXqFXlKDBY3CVIOyFRKs3GUPmFVfTZby0Bvqnbz_zPZQKINH6FXd2jjZ4HzR486oe-L5HNWsVlJUY-z7prmAVHWP77aAtkmo19QuPx5Dy?purpose=fullsize)
+
+Manastır (Bitola) Saat Kulesi
+
+* Fotoğraf dönemi: 1904.
+
+* Osmanlı dönemindeki bir saat kulesini gösteriyor.
+
+* Lisans: Kamu malı.
+
+* Kaynak: Wikimedia Commons.
+
+[Wikimedia Commons dosyası](https://commons.wikimedia.org/wiki/File:Bitolya_Clock_Tower_Ottoman_Postcard.jpg?utm_source=chatgpt.com)Kullanılabilir
+
+Wikimedia Commons +1
+
+### 9.2. Alaturka ve alafranga saat kadranları
+
+![le Storie Postali di Laurent Veglio](https://images.openai.com/static-rsc-4/GBL3dnlblg1zKJY5Z7FMv90EeoKUXYTJbsxa0POC_LiYME5E9DQtd7ZGNng1FA1E1lBHj2x5s2fKPWoq_FdpHSa1QuxRHG7qHEG7wlk3bVWm7UJzLsICCNsyUmaq5XP16WDPOIbLdtWlEdz_9i4L12TqTq85nJrMvYqrzpP6d9vr4mW6Y0zr7WZDwuJEBFXD?purpose=fullsize)
+
+İstanbul Büyük Postane – İki saat
+
+1910 dolaylarında çekilmiş kartpostalda alaturka ve alafranga saatler birlikte görülüyor.
+
+Bu, videodaki iki farklı zaman sistemini göstermek için çok değerli bir görsel.
+
+Kullanım için uygun lisans doğrulanamadı.
+
+[Dosya bilgisi](https://commons.wikimedia.org/wiki/File:Istanbul_general_post_office_1909.jpg?utm_source=chatgpt.com)
+
+Karar: Görsel tarih açısından uygun, ancak kaynak ve lisans şartların nedeniyle kullanılabilir görsel listesine almıyorum.
+
+Alaturka ve alafranga kadranlarının ayrı ayrı, açık kamu malı veya uygun CC lisanslı tarihî fotoğrafları bu taramada doğrulanamadı.
+
+### 9.3. Muvakkithaneler
+
+![File:Istanbul, İstanbul, Turkey - panoramio (158) (muvakkithane).jpg - Wikimedia Commons](https://images.openai.com/static-rsc-4/ofZW62dmVuSrThv-Za3dGCKondx5Dm20RgkeA9Meuc48-MDaXyT2wwiNNaRmX6M7txw0fP0aW_cunKcfjoEGmlSyg_tmWxqsn592OPvf9qsm4W8Eeye2lNHOjB_LEoqwVGA5qBE_A6R3tFg76WVY0z9XAqz7d6PQhYv0zojyVNjKaOg05LazjPJBpblp_tGQ?purpose=fullsize)
+
+Ayasofya Muvakkithanesi
+
+* Gösterdiği: Namaz vakitlerinin belirlenmesiyle ilişkili muvakkithane yapısı.
+
+* Fotoğraf tarihi: 18 Şubat 2020.
+
+* Lisans: CC BY-SA 4.0.
+
+[Wikimedia Commons dosyası](https://commons.wikimedia.org/wiki/File:Muvakkithane_building_-_prayer_timing_room,_Hagia_Sophia.jpg?utm_source=chatgpt.com)
+
+![側面に時計がある石造りの建物の写真 – Unsplashの灰色の無料画像](https://images.openai.com/static-rsc-4/K6EdIKenld_S8rAOEd1rouaQkRusPpRpkZkqBCKrPmkFfo9CejpG0jMimeRp3I2XVNXHNbvyWhaXXxnwCb7lwnX1LQ2GWXaFf8nhbZ5oV5bKJzMgzxTDvHf0HAJqOHOutTT1m32kd8iVxo7MI2XkGKoKbB9qOETbayLcjsTW5TWZQhfUUE74NZLy0kNNHpV4?purpose=fullsize)
+
+Kütahya Muvakkithanesi
+
+* Fotoğraf tarihi: 6 Aralık 2014.
+
+* Lisans: CC BY-SA 4.0.
+
+* Günümüzdeki yapıyı gösteriyor; 1919 tarihli bir fotoğraf değildir.
+
+[Wikimedia Commons dosyası](https://commons.wikimedia.org/wiki/File:Muvakkithane_\(4\).JPG?utm_source=chatgpt.com)
+
+Wikimedia Commons +1
+
+### 9.4. Cumhuriyet dönemi istasyon ve meydan saatleri
+
+![Salt Research: Bir Zamanlar Ankara - Once Upon a Time Ankara](https://images.openai.com/static-rsc-4/001FjcwKmVT2YcZjcH0e_X3g3N6gVNjxHYkcYej5Xr0MysXeRweiuN007iWZddaT21ZJS5SDQx54sxMQBlN0lr02KymY1ZOEg0b7kGWOJ8BtlDM8Wuzvi7Nw4ECHWw3gCs2UcbemD0VnSriTXslKQ1Tai2AB878tomFLctohHLVy_G35ci3McNQKh-Aq2SrI?purpose=fullsize)
+
+Ankara Cer Atölyesi / İstasyon çevresi
+
+* Tarih: 1930.
+
+* Lisans: CC BY-SA 2.5.
+
+* Dönemin demiryolu ve ulaşım ortamını gösteriyor.
+
+* Doğrudan saat değişikliğini göstermez.
+
+[Wikimedia Commons dosyası](https://commons.wikimedia.org/wiki/File:Ankara_Cer_At%C3%B6lyesi.jpg?utm_source=chatgpt.com)
+
+![TurhaL](https://images.openai.com/static-rsc-4/g-YOFdxu9dEOpbkMDwE_fCdot2G9zdEJ5IeVjEaYKTprzcuLWxfAcItYYrHDsVYBfW_s3SQ44fafJIW_hIOdFVbCRmx_W0ZPzYAhr07CXAQtBaRopKP1nOjSvubHQryag-gd9XBQAlbx3156znTeX6fHdy7XHaRs-sseuP5mQILV-a358a6n2JZk5lFD72_T?purpose=fullsize)
+
+Mustafa Kemal Atatürk – Turhal İstasyonu
+
+* Tarih: 22 Kasım 1930.
+
+* Kaynak: Kültür ve Turizm Bakanlığının resmî sitesindeki görsel.
+
+* Lisans: Wikimedia Commons sayfasında kamu malı olarak işaretlenmiş.
+
+* Atatürk görünüyor.
+
+[Wikimedia Commons dosyası](https://commons.wikimedia.org/wiki/File:Atat%C3%BCrk_1930_Turhal_%C4%B0stasyonu.jpg?utm_source=chatgpt.com)Kullanılabilir
+
+Wikimedia Commons +1
+
+### 9.5. Görsel taramasında bulunamayanlar
+
+| İstenen görsel                                                              | Sonuç                              |
+| --------------------------------------------------------------------------- | ---------------------------------- |
+| 1919 yaz saati kararını duyuran gazete sayfasının uygun lisanslı taraması   | Bulunamadı                         |
+| 1919'da saatlerini ayarlayan insanların fotoğrafı                           | Bulunamadı                         |
+| 1919-1922 Osmanlı meydan saati ve kalabalık fotoğrafı                       | Uygun lisanslı örnek doğrulanamadı |
+| 1900-1920 muvakkithane içinde çalışan muvakkit fotoğrafı                    | Bulunamadı                         |
+| Alaturka ve alafranga iki kadranın açık lisanslı tarihî fotoğrafı           | Lisans doğrulanamadı               |
+| 1940 yaz saati değişikliğinde vapur iskelesini gösteren fotoğraf            | Bulunamadı                         |
+| 1920-1970 arasında saat ayarlayan insanları gösteren açık lisanslı fotoğraf | Bulunamadı                         |
+
+Görsel kullanım notu: Saat kulesinin bugünkü fotoğrafı, 1919'daki görünüşü olarak sunulmamalı. Atatürk'ün 1930 Turhal fotoğrafı da 1919 veya 1926 uygulamasını temsil eden bir görsel değildir. Tarihî sahnelerde gerçek dönem fotoğrafları kullanılmalı; günümüz fotoğrafları ayrı etiketlenmelidir.
+
+### 10\. Doğrulanamayanlar
+
+Aşağıdaki bilgileri kesin gerçek olarak kullanmamak gerekiyor.
+
+| İddia                                                                   | Araştırma sonucu                                                                     |
+| ----------------------------------------------------------------------- | ------------------------------------------------------------------------------------ |
+| Osmanlı 1916'da yaz saatine geçti.                                      | Yanlış. 1919 ilk belgelenmiş uygulama.                                               |
+| 1919 kararı doğrudan Osmanlı padişahının iradesiyle alındı.             | Bu iddia doğrulanamadı. Akademik kaynakta usul tartışması bulunuyor.                 |
+| 2016'dan sonra elektrik tüketimi kesin olarak 14,5 milyar kWh azaldı.   | Bakanlık tasarruf hesabı olarak aktarıldı; bağımsız ölçüm olarak doğrulanmadı.       |
+| Kalıcı yaz saati trafik kazalarını artırdı.                             | Türkiye'deki 2021 araştırması bunu doğrulamadı.                                      |
+| Kalıcı yaz saati toplum genelinde uyku hastalıklarını artırdı.          | Ülke çapında nedensellik gösteren yeterli araştırma bulunamadı.                      |
+| Türkiye'nin 2026'da en geç güneş doğan ili kesin olarak Edirne'dir.     | 81 ilin resmî karşılaştırması yapılmadı.                                             |
+| Hakkâri'de bütün okullar 21 Aralık'ta belirli bir saatte başlıyor.      | İl genelinde doğrulanmış okul çizelgesi bulunamadı.                                  |
+| 1919'da vapur seferleri saat değişikliği nedeniyle tamamen durdu.       | Böyle bir sonuç bulunamadı.                                                          |
+| 2016 kararının bilimsel dayanağı olan İTÜ raporunun tamamı kamuya açık. | Doğrulanamadı; 2026 araştırmasında raporun tam metninin paylaşılmadığı belirtiliyor. |
+
+Dergi15.doc +5
+
+### Açılış için en şaşırtıcı üç doğrulanmış bilgi
+
+Bence videonun açılışında şu üç bilgi kullanılmalı:
+
+1\. Osmanlı 1916'da değil, 1919'da yaz saatine geçti.
+
+Üstelik uygulama, işgal döneminde İtilaf Devletlerinin kömür tasarrufu politikasıyla bağlantılıydı.
+
+Kaynak: Kıranlar, 2006, s. 77-78; Güçtekin, 2014, s. 123-126.
+
+2\. Türkiye 1926'da saatleri ileri aldı ve 1940'a kadar geri almadı.
+
+Yani Türkiye'de 2016'dan önce de uzun süreli sabit ileri saat dönemi yaşandı.
+
+Kaynak: Güçtekin, 2014, s. 130-132.
+
+3\. 1940'ta saat değişikliğini unutan yolcular iki vapurun yolcusu olarak aynı sefere bindi.
+
+Bu olay Cumhuriyet gazetesinde yayımlanan bir yazarın somut anısına dayanıyor.
+
+Kaynak: Salahaddin Güngör, Cumhuriyet, 2 Temmuz 1940, s. 2; Kıranlar, 2006, s. 90-91.
+
+Üçü de birbirinden farklı tarihî dönemleri gösteriyor ve videonun girişinde merak uyandırabilecek nitelikte.
+
+### En zor gerçek
+
+Araştırmada belgelenen en somut gündelik sorunlardan biri, saat değişikliğinin ulaşım ve mesai düzenini karıştırmasıdır.
+
+1940 vapur olayı bunun en iyi örneği.
+
+1920'de Adliye Nezareti çalışanlarının yeni saate direnmesi de mahkemelerin işleyişini aksatmıştı.
+
+Günümüzde ise MEB'in 2024 genelgesi, öğrencilerin gün aydınlanmadan yola çıkmaması gerektiğini özellikle hatırlatıyor.
+
+Böylece geçmişteki ulaşım ve mesai karışıklığından bugünkü sabah aydınlığı sorununa uzanan belgeli bir çizgi kurulabiliyor. Dergi15.doc +1
+
+### 11\. Kontrol özeti
+
+Kaynak kontrolü tamamlandı
+
+Bu özet, erişilebilen kaynaklar üzerinden yapılan kontrolü ifade eder; bütün Osmanlı ve Cumhuriyet arşivlerinin bağımsız tarandığı anlamına gelmez.
+
+| Kontrol başlığı                | Sonuç                                                        |
+| ------------------------------ | ------------------------------------------------------------ |
+| 1916/1919 ayrımı               | İki akademik çalışmayla doğrulandı                           |
+| Osmanlı saat değişiklikleri    | Akademik çalışmalar ve arşiv aktarımları karşılaştırıldı     |
+| Alaturka/alafranga ayrımı      | Akademik ve ansiklopedik kaynaklarla doğrulandı              |
+| 1925-1926 saat kanunu          | Mevzuat metni açıldı                                         |
+| 1940 savaş dönemi kararı       | Akademik çalışmada arşiv belgesiyle incelendi                |
+| 1947-1952 dönemi               | Karar numaraları ve tarihleri karşılaştırıldı                |
+| 1962-1964 dönemi               | Akademik çalışmada arşiv kayıtlarıyla incelendi              |
+| 1978-1984 meridyen değişikliği | Resmî Gazete ve akademik kaynakla karşılaştırıldı            |
+| 1984 düzenlemesi               | Resmî Gazete metni açıldı                                    |
+| 2016 kararı                    | Resmî Gazete metni açıldı                                    |
+| 2017-2018 kararları            | Mevzuat metinleri açıldı                                     |
+| 2016 sonrası yargı süreci      | Danıştay karar kayıtları incelendi                           |
+| MEB genelgesi                  | Resmî PDF açıldı                                             |
+| Gün doğumu saatleri            | Diyanet kayıtları karşılaştırıldı                            |
+| Enerji tasarrufu               | Bakanlık beyanları ve iki akademik araştırma karşılaştırıldı |
+| Trafik kazaları                | Türkiye'ye özel akademik çalışma incelendi                   |
+| Rusya ve AB                    | Resmî kurum ve mevzuat kaynakları incelendi                  |
+| Tarihî görseller               | Dosya tarihleri ve lisans bilgileri kontrol edildi           |
+
+Kontrolün sınırları:
+
+* Orijinal Osmanlı arşiv belgelerinin tamamı bağımsız açılmadı.
+
+* Dönemin gazetelerinin bütün orijinal sayfaları okunmadı.
+
+* İTÜ'nün kalıcı saat değerlendirme raporunun tam metnine ulaşılamadı.
+
+* 81 ilin tamamı için aynı tarihli resmî güneş doğuşu karşılaştırması yapılmadı.
+
+* Bütün illerin güncel okul başlangıç çizelgeleri bulunamadı.
+
+Bu nedenle bu noktalar doğrulanamayan veya ikincil aktarım olarak belirtilen kısımlarda bırakıldı.
+
+Bağlantılarda durum: Açılan kaynaklar raporda bağlantılarıyla gösterildi. Bazı kaynakların tam metinleri yerine yalnızca özeti veya arama sonucundaki resmî metin görüntülenebildi. Bunlar ayrıca belirtilmiştir.
+
+### 12\. Kaynakça
+
+Aşağıdaki kaynakları açıp inceledim veya açıkça belirttiğim yerlerde başka bir akademik çalışmanın aktarımı üzerinden kullandım.
+
+### A. Akademik çalışmalar
+
+1\. Nuri Güçtekin
+
+Osmanlı'dan Günümüze Yaz ve Kış Saati Uygulamalarının Tarihçesi (1919-2014).
+
+Tarih Dergisi, Sayı 60, 2014/2, İstanbul, s. 123-158.
+
+* Tam metin açıldı ve okundu.
+
+* Osmanlı ve Cumhuriyet kronolojisi.
+
+* Arşiv belge numaraları.
+
+* 1940-1984 uygulamaları.
+
+* Enerji tasarrufu rakamları.
+
+* Dönemin gazetelerinden aktarımlar.
+
+[Makalenin tam metni](https://dergipark.org.tr/tr/download/article-file/102257?utm_source=chatgpt.com)
+
+2\. Safiye Kıranlar
+
+Uluslararası Saatin Kabul Edilmesi ve İleri Saat Uygulaması Kapsamında Osmanlı'dan Cumhuriyet'e Zaman Kavramının Şekillendirilmesi (1919-1946).
+
+Türk Kültürü İncelemeleri Dergisi, Sayı 15, İstanbul, 2006, s. 65-96.
+
+* Tam metin açıldı ve okundu.
+
+* Osmanlı saat sistemi.
+
+* 1919 işgal dönemi.
+
+* 1920 Adliye Nezareti tepkisi.
+
+* 1940 vapur anısı.
+
+* 1940-1946 uygulamaları.
+
+[Makalenin tam metni](https://dergipark.org.tr/en/download/article-file/3172711?utm_source=chatgpt.com)
+
+3\. Sinan Küfeoğlu ve arkadaşları
+
+Daylight Saving Time Policy and Energy Consumption.
+
+Energy Reports, Cilt 7, Kasım 2021, s. 5013-5025.
+
+DOI: 10.1016/j.egyr.2021.08.025.
+
+* Makalenin açık erişimli sayfası ve özeti incelendi.
+
+* Türkiye'de elektrik tüketimi açısından kalıcı yaz saatinin etkisi.
+
+[Akademik makale](https://doi.org/10.1016/j.egyr.2021.08.025?utm_source=chatgpt.com)
+
+4\. Çağatay Bircan ve Elisa Wirsching
+
+Daylight Saving All Year Round? Evidence from a National Experiment.
+
+Energy Economics, Cilt 127, Kasım 2023, Makale 107093.
+
+DOI: 10.1016/j.eneco.2023.107093.
+
+* Makale özeti açıldı ve okundu.
+
+* Toplam tüketim, üretim türleri ve emisyon etkileri.
+
+[Akademik makale](https://doi.org/10.1016/j.eneco.2023.107093?utm_source=chatgpt.com)
+
+5\. Cahit Teke ve arkadaşları
+
+Assessment of the Number of Admissions for Road Traffic Collisions and Severity of Injury in Daylight Saving Time and Permanent Daylight Saving Time Periods.
+
+International Journal of Clinical Practice, 2021, Cilt 75, Sayı 11, e14798.
+
+DOI: 10.1111/ijcp.14798.
+
+\- PubMed'de yayın bilgisi ve tam özet açıldı.
+
+[PubMed kaydı](https://pubmed.ncbi.nlm.nih.gov/34482615/?utm_source=chatgpt.com)
+
+### B. Resmî mevzuat ve belgeler
+
+| Belge                           | Tarih ve sayı         | İnceleme                        |
+| ------------------------------- | --------------------- | ------------------------------- |
+| 697 sayılı Kanun                | 26.12.1925 / RG 260   | Metin okundu                    |
+| 2153 sayılı Kanun               | 22.06.1978            | Akademik ve mevzuat aktarımları |
+| KHK/242                         | 25.10.1984 / RG 18561 | Resmî Gazete okundu             |
+| 3097 sayılı Kanun               | 06.12.1984 / RG 18606 | Mevzuat metni okundu            |
+| 2014/5883                       | 27.01.2014 / RG 28914 | Akademik aktarım                |
+| 2016/9154                       | 07.09.2016 / RG 29825 | Metin okundu                    |
+| 2017/10921                      | 23.10.2017 / RG 30224 | Metin okundu                    |
+| 139 sayılı Cumhurbaşkanı Kararı | 01.10.2018 / RG 30553 | Metin okundu                    |
+| MEB genelgesi                   | 17.10.2024            | Resmî PDF okundu                |
+
+Bağlantılar:
+
+* [2016 Resmî Gazete fihristi](https://www.resmigazete.gov.tr/fihrist?tarih=2016-09-08&utm_source=chatgpt.com)
+
+* [1984 Resmî Gazete, Sayı 18561](https://www.resmigazete.gov.tr/arsiv/18561.pdf?utm_source=chatgpt.com)
+
+* [Mevzuat Bilgi Sistemi](https://www.mevzuat.gov.tr/?utm_source=chatgpt.com)
+
+* [MEB 2024 okul ve ders saati genelgesi](https://sgb.meb.gov.tr/meb_iys_dosyalar/2024_10/18123356_okulvederssaatiuygulamasi.pdf?utm_source=chatgpt.com)
+
+### C. Resmî kurumlar ve diğer araştırmalar
+
+* [Enerji ve Tabii Kaynaklar Bakanlığı – Sıkça Sorulan Sorular](https://www.enerji.gov.tr/sikca-sorulan-sorular?utm_source=chatgpt.com). Açıldı ve okundu.
+
+* [Enerji Bakanlığı – 26 Mart 2019 açıklaması](https://enerji.gov.tr/haber-detay?id=422&utm_source=chatgpt.com). Açıldı ve okundu.
+
+* [TBMM](https://www.tbmm.gov.tr/?utm_source=chatgpt.com). İlgili soru önergelerinin aktarımları incelendi.
+
+* [Danıştay Karar Arama](https://karararama.danistay.gov.tr/?utm_source=chatgpt.com). İlgili karar kaydı incelendi; tam metin görüntülemede teknik sınırlama yaşandı.
+
+* [Avrupa Birliği Konseyi – Mevsimsel saat değişiklikleri](https://www.consilium.europa.eu/en/policies/seasonal-time-changes/?utm_source=chatgpt.com). Açıldı ve okundu.
+
+* [Avrupa Parlamentosu – 2019 kararı](https://www.europarl.europa.eu/news/en/press-room/20190321IPR32107/parliament-backs-proposal-to-end-switch-between-summer-and-winter-time-in-2021?utm_source=chatgpt.com). Açıldı ve okundu.
+
+* [Diyanet – Hakkâri güneş vakitleri](https://namazvakitleri.diyanet.gov.tr/tr-TR/9507?utm_source=chatgpt.com). Açıldı ve okundu.
+
+* [Diyanet – Edirne güneş vakitleri](https://namazvakitleri.diyanet.gov.tr/en-US/9419?utm_source=chatgpt.com). Açıldı ve okundu.
+
+* [Teyit – Kalıcı yaz saati uygulamasının onuncu yılı](https://teyit.org/dosya/onuncu-yilinda-turkiyede-kalici-yaz-saati-uygulamasi?utm_source=chatgpt.com). Açıldı ve okundu. Birincil belge yerine değil, açıklamaları ve tartışmaları karşılaştırmak için kullanıldı.
+
+* [Rusya Federal Kanunu 248-FZ](https://base.garant.ru/70700518/?utm_source=chatgpt.com). Açıldı ve incelendi.
+
+Araştırmanın nihai değerlendirmesi
+
+Bu konu için en güçlü anlatı, Osmanlı'daki 1919 uygulamasından başlayıp 2016 kararına gelmek ve enerji tasarrufu iddiasını iki farklı akademik araştırmayla karşılaştırmaktır.
+
+Videoda özellikle şu üç bilgi korunmalı:
+
+* Osmanlı'da başlangıç 1916 değil, 1919.
+
+* Saat değişikliğinin geçmişte de ulaşım ve çalışma hayatında somut karışıklıklar yarattığı belgeli.
+
+* 2016 sonrasında enerji tasarrufu iddiası ile bağımsız akademik araştırmaların sonuçları arasında önemli bir farklılık bulunuyor.
+
+Böylece video ne kalıcı yaz saatini peşinen savunur ne de peşinen mahkûm eder. İzleyiciye kararın tarihini, gerekçesini ve sonuçlarına ilişkin kanıtları verir.
+
+ChatGPT Derin Araştırma raporu — GPT-6
