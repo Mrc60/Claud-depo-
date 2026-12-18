@@ -1054,3 +1054,4 @@ ONAY 177 görsel taraması: TEK1 02:19 "Başlat" (soru: "#177 için görsel tara
 ONAY 177 görsel tur 3: TEK1 02:4x seçenekli soruda "3. tur: arşiv ve film" seçti (Hesap 3)
 - 18.12.2026 03:0x (Hesap 3) #177 görsel tur 3 bitti: toplam 129 aday, 6 kullanılabilir (3 belge), 2 zayıf, 1 renkli tablo; 1940'lar köy fotoğrafı yok. TEK1 kararı bekleniyor. Hesap: 3
 - 18.12.2026 03:0x (Hesap 3) #178 Yaz saati: 4 rapor arastirma/178_raporlar (genspark, superagent, chatgpt, manus) kaydedildi. TEK1 03:00 "Bunlar dursun sende sonra geçeriz": doğrulama BAŞLAMADI, TEK1 sözü bekleniyor. #177 bekletme/eldekiyle kararı da cevapsız. Hesap: 3
+- 177 görsel kararı: TEK1 03:03-03:04 "1 3 4 5 6 kullan" (seçenekli soruyla netleşti): RG 6032 s.1, B72 oy cetveli, Ulus 25.5.1946 tapu kadastro, 1946 seçim haritası (renkli, TEK1 seçti), Harman tablosu 1923 (renkli tablo, TEK1 seçti) + portreler Menderes 1939, Koraltan 1939, Bayar 1954. Senaryo için ayrıca TEK1 sözü gerekir. Hesap: 3
