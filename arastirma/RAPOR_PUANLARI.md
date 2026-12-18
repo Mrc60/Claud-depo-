@@ -314,3 +314,9 @@ Benim kontrolüm: TDV Matbaa, TDV Müteferrika Matbaası (WebFetch), Sabev OTAM 
 2. Genspark 9 — 50 dönüm/oylama düzeltmeleri
 3. ChatGPT 7 — ikincil alıntılar
 4. Manus 6 — tutanak açamadı, "oybirliği"
+
+## #179 Köy Enstitüleri (19.12.2026, Hesap 3 ön okuma; kaynaklar henüz Claude tarafından açılmadı)
+1. Superagent 9 — 1951 gizli oturum tutanağını açtı (Sirer "500 kişiden 400", İleri sözleri), Öner davası karar ayrıntısı, Dicle anısı
+2. Genspark 9 — 1952/1954 tutanakları, 5541'in 1950 olduğu, dikkatli çelişki ayrımı
+3. ChatGPT 7 — Emin Soysal 1946 tartışması ve kız öğrenci tablosu (aktarım), Makal tutuklanması; çoğu ikincil
+4. Manus 6 — sadece 2 kanun + 7 metin, kişi/tutanak yok, görselde Yücel PD'yi bulamadı

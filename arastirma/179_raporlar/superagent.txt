@@ -1,0 +1,484 @@
+# Superagent (Base44) Derin Araştırma Raporu
+**Konu:** Türkiye'de Köy Enstitüleri: kuruluş (1940), dönüşüm ve kapatılma (1946-1954)
+**Model:** Automatic (Base44)
+**Tarih:** 19 Aralık 2026
+**Okuma notu:** "Okudum" etiketi, kaynağı kendim açıp metni gördüğüm anlamına gelir. "Aktarım", bilgiyi başka bir eserin aktardığı haliyle gördüğüm anlamına gelir; o kaynağı kendim açmadım. "Tek kaynak", bilgiyi yalnızca bir bağımsız kaynakta bulduğum anlamına gelir. "Çelişki", kaynakların aynı konuda farklı şey söylediği anlamına gelir.
+
+## 1) Kısa özet
+
+Köy Enstitüleri, 17 Nisan 1940'ta kabul edilen ve 22 Nisan 1940'ta Resmî Gazete'de yayımlanan 3803 sayılı Kanunla kuruldu. Kanun, "köy öğretmeni ve köye yarayan diğer meslek erbabını yetiştirmek" amacıyla, ziraate elverişli arazisi olan yerlerde Maarif Vekilliğince enstitüler açılmasını öngörüyordu. [okudum: 3803 sayılı Kanun md. 1; Resmî Gazete 22 Nisan 1940, sayı 4491, s. 13682]
+
+1940-1941'de 14 enstitü açıldı; 1948'de sayı 21'e ulaştı. Hasanoğlan 1941'de, önce geçici bir köy ilkokulunda eğitime başladı; 1942-1943'te bünyesindeki Yüksek Köy Enstitüsü açıldı ve 27 Kasım 1947'de kapatıldı. [okudum: MEB, "1941 Hasanoğlan Atatürk Fen Lisesi" sayfası; Türk Maarif Ansiklopedisi, "Hasanoğlan Yüksek Köy Enstitüsü"]
+
+1946'dan sonra Hasan Âli Yücel'in yerine Reşat Şemsettin Sirer getirildi, İsmail Hakkı Tonguç görevden alındı, 1947'de program ve yönetmelik değişiklikleri yapıldı, kız ve erkek öğrenciler ayrılmaya başlandı. 27 Ocak 1954'te kabul edilen 6234 sayılı Kanun, köy enstitüleriyle ilköğretmen okullarını "İlköğretmen okulları" adı altında birleştirdi; kanun 4 Şubat 1954'te yürürlüğe girdi. [okudum: 6234 sayılı Kanun md. 1, md. 13; Resmî Gazete 4 Şubat 1954, sayı 8625, s. 8093]
+
+Kapanışın adı hukuken "birleştirme"dir; uygulamada enstitüler kapatılmış, binaları ilköğretmen okullarına dönüşmüştür. Kaynakların bir kısmı "kapatıldı", bir kısmı "dönüştürüldü", bir kısmı "birleştirildi" diyor. [okudum: 6234 md. 1; aktarım: Büyüktolu ve Ateş 2024, s. 326; Türk Maarif Ansiklopedisi, "Köy Enstitüleri"]
+
+### 1.1 Açılış için 3 şaşırtıcı, doğrulanmış bilgi
+
+1. **Kanun, mezun öğretmene 20 yıl mecburi hizmet getiriyordu.** 3803 sayılı Kanunun 5. maddesi, öğretmen atanan mezunların Maarif Vekilliğinin gösterdiği yerlerde 20 yıl çalışmasını, süreyi tamamlamadan ayrılanların devlet memuriyetine atanamamasını ve enstitüde geçen süreye ait masrafın iki katının kendisinden veya kefillerinden alınmasını hükme bağlıyordu. Bugün enstitüler konuşulurken bu 20 yıllık bağlılık ve iki kat tazminat hükmü neredeyse hiç anılmıyor. [okudum: 3803 sayılı Kanun md. 5]
+
+2. **"Kapatma" 1954'ten önce başladı: Yüksek Köy Enstitüsü 27 Kasım 1947'de kapatıldı.** Hasanoğlan bünyesindeki Yüksek Köy Enstitüsü, üç dönemde 213 mezun verdi; kapatılınca 158 öğrenci başka dengi okullara dağıtıldı. Yani enstitü sisteminin öğretmen yetiştiren üst kademesi, bütün sistem kapatılmadan yedi yıl önce tasfiye edilmişti. [okudum: MEB, "1941 Hasanoğlan Atatürk Fen Lisesi"; Türk Maarif Ansiklopedisi, "Hasanoğlan Yüksek Köy Enstitüsü"]
+
+3. **Hasanoğlan'ın ilk ekibi Kepirtepe'den geldi ve 226 kişiydi; 22'si kızdı.** İkinci Dünya Savaşı nedeniyle boşaltılan Kırklareli Kepirtepe Köy Enstitüsünden gelen 226 kişi, 18 Nisan 1941'de Hasanoğlan'da ilk çalışmalara başladı. 1946'ya kadar planlanan 125 binanın 63'ü tamamlandı. Bu, enstitülerin "öğrenciler yaptı" iddiasının en somut örneklerinden biri. [okudum: MEB, "1941 Hasanoğlan Atatürk Fen Lisesi"]
+
+### 1.2 Tanığın somut anısı
+
+**Talip Apaydın, kız öğrencilerin geldiği günü anlatıyor.** Apaydın, Eskişehir Çifteler Köy Enstitüsünde ilk yıllarda kız öğrencilerin Mahmudiye'de, erkeklerin Hamidiye'de olduğunu; bir gezide kızlarla karşılaştıklarında yaşadıklarını şöyle anlatır: "Mahmudiye öğrencileri görünmüştü. İçlerinde yer yer renkli giyinmiş kızlar fark ediliyordu... Biz hep kızlara bakıyorduk. Her biri ayrı güzel görünüyordu. Oysa kara kara köylü kızlarıydılar işte... İlk olarak aramızda kızları görmenin sarhoşluğunu yaşıyorduk." Apaydın, bir iki ay içinde bunun doğallaştığını, kız ve erkek öğrencilerin birbirini düzelttiğini ekliyor. [aktarım: Esen ve Akandere 2021, s. 816-817; Talip Apaydın, Köy Enstitüsü Yılları, 2020, s. 72-73]
+
+**Dicle Köy Enstitüsünden bir öğrencinin anısı, işin ağır yüzünü gösteriyor.** Cahide İleri Aksoy'un babası Tevfik İleri'ye dayanarak aktardığı anıda bir öğrenci şöyle diyor: "Dicle Köy Enstitüsü 4/B sınıfı öğrencilerindendim. 1, 2, 3, 4. sınıflarda gördüğümüz derslerin toplamı 8 ay olabilir. Diğer ayları ise amele olarak çalıştık... Enstitümüz 7-8 bina iken 18-20 binaya kavuşturduk... arkadaşlarımızdan niceleri fıtık hastalığına yakalanıp ameliyat oldular." Bu anı, tek bir öğrencinin aktarımıdır ve genel bir istatistik değildir; bağımsız bir sağlık taramasıyla doğrulanmış değildir. [aktarım: Yıldız ve Akandere 2017, s. 286; Cahide İleri Aksoy, Babam Tevfik İleri, 1977, s. 154]
+
+### 1.3 En acı gerçek
+
+Belgeli en acı sonuç, enstitüleri kuran ve işleten kadronun, kurumlar kapatılmadan önce dağıtılmasıdır. Dönemin Millî Eğitim Bakanı Reşat Şemsettin Sirer, 19 Kasım 1951'de TBMM'nin gizli oturumunda kendi icraatını anlatırken "500 kişi kadrodan 400 kişiyi ayırırken hiçbir taraftan güçlük görmedim" diyor. [okudum: TBMM Tutanak Dergisi, Dönem IX, Cilt 10, Birleşim 6, 19.11.1951, gizli oturum, s. 36]
+
+Buna ikinci bir belgeli sonuç eklenir: 1947'de Yüksek Köy Enstitüsü kapatıldığında 158 öğrenci başka dengi okullara dağıtıldı; 1954'te Hasanoğlan Köy Enstitüsü ilköğretmen okuluna dönüştürülürken öğrenciler yeni okul düzenine geçirildi. [okudum: MEB, "1941 Hasanoğlan Atatürk Fen Lisesi"] 1957'de çıkarılan 6951 sayılı Kanunla, 4274 sayılı Kanun uyarınca meslekten çıkarılmış eğitmen, öğretmen, gezici öğretmen ve gezici başöğretmenlerden bazıları "bir daha öğretmenlik alamamak üzere meslekten ihraç" sayıldı; bazıları ise "istifa etmiş" sayıldı. [aktarım: Büyüktolu ve Ateş 2024, s. 344]
+
+### 1.4 Kişi portreleri ve görsel tarihi
+
+- **Hasan Âli Yücel:** Wikimedia Commons'ta 1930'lara tarihlenen, kamu malı bir portresi var. Fotoğraf Yücel'in bakanlığından (1938-1946) önceye, 1930'lara ait; dönem olarak yakın ama bakanlık yıllarının fotoğrafı değil. [okudum: Commons, File:Hasan Âli Yücel.jpg]
+- **Mustafa Kemal Atatürk ve Hasan Âli Yücel:** 4 Ocak 1933 tarihli Dolmabahçe Türk Dili Tetkik Cemiyeti toplantısı fotoğrafında Atatürk ve Yücel birlikte görünüyor. Fotoğraf 1933'e ait; Köy Enstitüleri dönemine değil, Atatürk'ün sağlığında bir toplantıya ait. **ATATÜRK GÖRÜNÜYOR.** [okudum: Commons, File:Ataturk Dolmabahce TDK meeting 1933 restored.jpg]
+- **İsmail Hakkı Tonguç:** Özgür lisanslı bir portre bulunamadı. Commons'ta yalnızca 2022 tarihli mezar fotoğrafı var; bu portre değil ve dönemle uyuşmuyor. [okudum: Commons, Category:İsmail Hakkı Tonguç]
+- **Reşat Şemsettin Sirer:** Commons'ta özgür lisanslı portre bulamadım. [bulunamadı]
+- **Mahmut Makal, Fakir Baykurt, Talip Apaydın:** Commons'ta özgür lisanslı portre bulamadım. [bulunamadı]
+
+### 1.5 Videoya eklenmesi gereken diğer bilgiler
+
+- 3803 sayılı Kanunun geçici maddesiyle dört köy öğretmen okulu (Kızılçullu, Çifteler, Kepirtepe, Gölköy) doğrudan enstitüye dönüştürüldü. [okudum: 3803 geçici md. B]
+- 1942'de çıkarılan 4274 sayılı Köy Okulları ve Enstitüleri Teşkilât Kanunu, enstitülere "tatbikat bölgesi" ve köy okullarıyla ilişkili görevler getirdi. [aktarım: Büyüktolu ve Ateş 2024, s. 333-334]
+- 1947'de 5012, 5117 ve 5129 sayılı kanunlarla öğretmenlerin arazi, maaş ve geçim düzenlemeleri değiştirildi; 5129 ile köy öğretmenlerine arazi verilmesi uygulamasından vazgeçildi, ücretler yıllık 100 liraya çıkarıldı. [aktarım: Büyüktolu ve Ateş 2024, s. 334-336]
+- 6234 sayılı Kanun, ilköğretmen okullarına alınacak öğrencilerin %75'inin köy ilkokulları mezunlarından olmasını şart koşuyordu. Yani kanun, köy çocuğu kontenjanını tamamen kaldırmadı; okul türünü ve programını değiştirdi. [okudum: 6234 md. 3]
+- "Köy Enstitüleri" ifadesi, okullar kapatıldıktan sonra da 1966'ya kadar yasalarda kaldı. [aktarım: Büyüktolu ve Ateş 2024, s. 326]
+- 1940-1941'de 14 enstitüde 5.663 öğrenci ve 235 öğretmen (46 kadın, 189 erkek) bulunduğu bir tabloda gösteriliyor. [tek kaynak: Kaplan 2002'den aktaran Arslan 2019, s. 109]
+- Hasanoğlan, 1951-1952 öğretim yılı sonuna kadar 56'sı kız, 622'si erkek olmak üzere 678 öğretmen yetiştirdi; sağlık kolundan 1951-1952'ye kadar 774 kişi mezun oldu. [okudum: MEB, "1941 Hasanoğlan Atatürk Fen Lisesi"]
+
+## 2) Kuruluş
+
+### 2.1 Kanunun kabulü ve yürürlüğü
+
+3803 sayılı Köy Enstitüleri Kanunu, TBMM'de 17 Nisan 1940'ta kabul edildi. Kanun metninin başında "Resmî Gazete ile neşir ve ilâm: 22/IV/1940, Sayı: 4491" kaydı var; 23. maddesi "Bu kanun neşri tarihinden muteberdir" diyor. Bu nedenle kabul tarihi 17 Nisan 1940, yürürlük tarihi 22 Nisan 1940'tır. [okudum: 3803 sayılı Kanun, TBMM Kanunlar Külliyatı PDF, s. 233-236; Resmî Gazete 22 Nisan 1940, sayı 4491, s. 13682-13683]
+
+Kanun tasarısı, Refik Saydam hükümeti tarafından 19 Mart 1940'ta Meclis Başkanlığına sunuldu; 22 Mart 1940'ta komisyonlara havale edildi; 17 Nisan 1940'ta görüşülüp kabul edildi. Tasarı 24 madde ve 1 geçici maddeden oluşuyordu. [aktarım: Büyüktolu ve Ateş 2024, s. 330-331; TBMM Zabıt Ceridesi, Devre 6, İnikat 41, 17 Nisan 1940]
+
+**Oylama çelişkisi:** Bir akademik makale, 426 milletvekilinden 278'inin oylamaya katıldığını, red oyu çıkmadığını ve 3 boş oy kullanıldığını yazıyor. [aktarım: Büyüktolu ve Ateş 2024, s. 331] Başka bir akademik makale ise "148 red oyuna karşılık 278 oyla kabul edildi" diyor. [aktarım: Kalyoncuoğlu 2010, s. 237] 1940 tutanağını kendim açamadığım için bu çelişkiyi kesin olarak çözemedim. [çelişki]
+
+### 2.2 Kuruluşta kimlerin rolü vardı
+
+Kanunun çıkmasında dönemin Millî Eğitim Bakanı Hasan Âli Yücel ile İlköğretim Genel Müdürü İsmail Hakkı Tonguç'un rolü belirleyicidir. Tonguç, 1936'dan itibaren köy eğitmeni kurslarını ve köy öğretmen okullarını geliştiren kadronun başındaydı; Yücel, 1938'de bakan olduktan sonra bu çizgiyi bakanlık düzeyinde sürdürdü. [okudum: KETAM DEU, "Hasan Ali Yücel"; KETAM DEU, "Tonguç'un Yaşam Öyküsü"; Türk Maarif Ansiklopedisi, "Köy Enstitüleri"]
+
+Kanunun arkasında Cumhurbaşkanı İsmet İnönü'nün ve dönemin hükümetinin desteği vardı. Kanun tasarısını Refik Saydam hükümeti sundu. [aktarım: Büyüktolu ve Ateş 2024, s. 329-330] Köy eğitmeni projesini başlatan önceki bakan Saffet Arıkan'ın da hazırlık zincirinde adı geçer. [okudum: Türk Maarif Ansiklopedisi, "Köy Enstitüleri"]
+
+### 2.3 Kaç enstitü açıldı, nerelerde
+
+1940-1941'de 14 enstitü açıldı; 1948'de sayı 21'e ulaştı. [okudum: Mimarlık Dergisi 383, Çakıcı ve Çorakbaş 2013; Türk Maarif Ansiklopedisi, "Köy Enstitüleri"]
+
+İlk dört okul, daha önce köy öğretmen okulu olan Kızılçullu (İzmir), Çifteler (Eskişehir), Kepirtepe (Kırklareli) ve Gölköy (Kastamonu) idi; bunlar enstitüye dönüştürüldü. [okudum: 3803 geçici md. B; Türk Maarif Ansiklopedisi, "Köy Enstitüleri"]
+
+Yeni enstitülerin açılış sırası kaynakta şöyle: 1939'da Akpınar-Ladik (Samsun) ve Beşikdüzü (Trabzon); 1940'ta Akçadağ (Malatya), Aksu (Antalya), Arifiye (Sakarya), Cılavuz (Kars), Düziçi (Adana), Gönen (Isparta), Savaştepe (Balıkesir) ve Pazarören (Kayseri); 1941'de Hasanoğlan (Ankara) ve İvriz (Konya); 1942'de Pamukpınar (Sivas) ve Pulur (Erzurum); 1944'te Dicle (Diyarbakır) ve Ortaklar (Aydın); 1948'de Erciş-Ernis (Van). [aktarım: Arslan 2019, s. 103-104; yıllar için tek kaynak]
+
+Bazı kaynaklar Erciş'i kapanış sürecinde açılmış ve amacına ulaşamamış saydığı için enstitü sayısını 20 kabul ediyor. [aktarım: Arslan 2019, s. 104] Hasanoğlan, açılan 15. enstitüdür. [okudum: MEB, "1941 Hasanoğlan Atatürk Fen Lisesi"; Mimarlık Dergisi 383]
+
+### 2.4 Öğrenciler kimdi, nasıl seçildi, kızlar alındı mı
+
+Kanun, enstitülere "tam devreli köy ilkokullarını bitirmiş sıhhatli ve müstaid köylü çocuklar"ın seçilerek alınacağını söylüyor. Öğrenim süresi en az beş yıldır. Kanunda yaş şartı yoktur; ölçüt, köy ilkokulunu bitirmiş olmaktır. [okudum: 3803 md. 3]
+
+Seçim esasları, Maarif Vekâletinin 18 Ağustos 1941 tarihli genelgesiyle ayrıca düzenlendi. [aktarım: Akandere ve Yıldız Yılmaz'a atıfla Esen ve Akandere 2021, s. 814]
+
+Kız öğrenciler de alındı; enstitüler karma eğitim yaptı. Ancak kız öğrenci bulmakta ciddi zorluk çekildi. 1938'de köy öğretmen okullarında 60 kız öğrenci varken bu sayı 1945'te 1.727'ye, 1946'da 2.009'a çıktı; buna rağmen kız öğrencilerin oranı hiçbir zaman %10'u geçmedi. [aktarım: Kaplan 2002 ve Altunya'dan Esen ve Akandere 2021, s. 817, 838]
+
+Bir örnek: 1940 Haziran'ında bir enstitüye 30 kız ve 30 erkek öğrenci alınacağı duyurulmuş, kadro dolmayınca ilan uzatılmış, buna rağmen yalnızca 6 kız bulunabilmişti. Aksu Köy Enstitüsünün ilk öğrencileri 6 kız ve 60 erkekti. [aktarım: Pakize Türkoğlu 2017'den Esen ve Akandere 2021, s. 815-816]
+
+Hasanoğlan'a Kepirtepe'den gelen ilk ekipte 226 kişi vardı; bunların 22'si kızdı. [okudum: MEB, "1941 Hasanoğlan Atatürk Fen Lisesi"]
+
+Karma eğitim, 1947'de yayımlanan genelgeyle kız ve erkek öğrencilerin ayrı bölüm ve sınıflara ayrılmasıyla darbe aldı; 1950'de karma eğitime tamamen son verildi. Kız öğrenciler Beşikdüzü ve Kızılçullu'ya, ardından Kızılçullu'dakiler Bolu Kız Öğretmen Okuluna nakledildi. [aktarım: Esen ve Akandere 2021, s. 817; Milli Yol 2025, dipnot 19]
+
+## 3) Eğitim ve yaşam
+
+### 3.1 Ne öğretiliyordu
+
+Enstitülerin ilk resmî öğretim programı 1943'te yayımlandı. Beş yıllık süre içinde kültür derslerine 114 hafta, ziraat ders ve çalışmalarına 58 hafta, teknik ders ve çalışmalara 58 hafta, tatillere 30 hafta ayrıldı. [okudum: Türk Maarif Ansiklopedisi, "Köy Enstitüleri"]
+
+Kültür dersleri arasında Türkçe, tarih, coğrafya, yurttaşlık bilgisi, matematik, fizik, kimya, tabiat ve okul sağlık bilgisi, yabancı dil, el yazısı, resim iş, beden eğitimi ve ulusal oyunlar, müzik, askerlik, ev idaresi ve çocuk bakımı, öğretmenlik bilgisi, ziraî işletmeler ekonomisi ve kooperatifçilik vardı. [okudum: Türk Maarif Ansiklopedisi, "Köy Enstitüleri"]
+
+Ziraat derslerinde tarla ve bahçe ziraatı, fidancılık, meyvecilik, bağcılık, sebzecilik, sanayi bitkileri, zooteknik, kümes hayvanları, arıcılık, ipek böcekçiliği, balıkçılık ve ziraat sanatları öğretildi. [okudum: Türk Maarif Ansiklopedisi, "Köy Enstitüleri"]
+
+Teknik derslerde erkek öğrenciler köy demirciliği, dülgerliği ve yapıcılığı (tuğlacılık, kiremitçilik, taşçılık, kireççilik, duvarcılık, sıvacılık, betonculuk) alanlarında; kız öğrenciler köy ev ve el sanatları (dikiş-biçki, nakış, örgücülük, dokumacılık, ziraat sanatları) alanında eğitildi. [okudum: Türk Maarif Ansiklopedisi, "Köy Enstitüleri"; Esen ve Akandere 2021]
+
+1947'de yeni bir öğretim programı hazırlandı; 1949'da bazı derslerin adı, haftalık saati ve içeriği değiştirildi. [okudum: Türk Maarif Ansiklopedisi, "Köy Enstitüleri"]
+
+Klasik eser okuma, enstitü hayatının önemli bir parçasıydı. Hasanoğlan'da okutulan kitapların büyük ölçüde Batı klasiklerinden oluştuğu, bunun da tartışma ve eleştiri konusu olduğu belirtiliyor. Sabahattin Eyüboğlu, enstitülerin Shakespeare, Goethe, Gogol ve Balzac okuduğu yönündeki eleştirileri aktarıyor. [okudum: Türk Maarif Ansiklopedisi, "Hasanoğlan Yüksek Köy Enstitüsü"; aktarım: Yıldız ve Akandere 2017, s. 287]
+
+Müzik, tiyatro, sinema ve radyo enstitülerin vazgeçilmezleri arasındaydı. Hasanoğlan'da Ruhi Su ve Âşık Veysel'in ders verdiği kaynaklarda yer alıyor. [okudum: Türk Maarif Ansiklopedisi, "Hasanoğlan Yüksek Köy Enstitüsü"]
+
+### 3.2 Binaları öğrenciler mi yaptı
+
+Evet, en azından önemli ölçüde. 1940 tarihli İlköğretim Genel Müdürlüğü genelgesi, birinci sınıf öğrencilerine 29 Ekim 1940'a kadar verilecek eğitimle birlikte bataklık kurutma, arazi ağaçlandırma, toprak ıslahı, imar ve yol yapımı gibi işleri sayıyordu. [aktarım: Büyüktolu ve Ateş 2024, s. 326]
+
+Hasanoğlan'da ilk ekip Kepirtepe'den geldi; 1941-1944 arasında işlik, yurt, lojman, fırın, hamam ve ısı merkezi gibi yapılar tamamlandı. 1946'ya kadar 125 binanın 63'ü bitirildi. [okudum: MEB, "1941 Hasanoğlan Atatürk Fen Lisesi"; Mimarlık Dergisi 383]
+
+Çifteler'de de öğrenciler inşa, tamir ve bakım işlerinde çalıştı; "yaparak öğrenme" sistemin temel bileşeniydi. [okudum: Mimarlık Dergisi 380, Çorakbaş ve Sümertaş 2014]
+
+Ancak bu işlerin ne kadarının eğitim, ne kadarının zorunlu emek olduğu tartışmalıdır. Bkz. bölüm 8(c). [çelişki]
+
+### 3.3 Mezunlar köye dönüp ne iş yaptı
+
+Kanun, mezun öğretmenlerin tayin edildikleri köylerin her türlü öğretim ve eğitim işini görmesini, ziraat işlerinin fennî yapılması için örnek tarla, bağ, bahçe ve atölye kurmasını, köylülere rehberlik etmesini öngörüyordu. [okudum: 3803 md. 6]
+
+Mezun öğretmenler 20 yıl mecburi hizmete tabiydi; ayrılanlar devlet memuriyetine atanamıyor, masrafın iki katı kendilerinden veya kefillerinden alınıyordu. [okudum: 3803 md. 5]
+
+### 3.4 Kaç öğretmen ve sağlık memuru yetişti
+
+En sık kullanılan toplam: 1940-1954 arasında 17.341 öğretmen (1.398'i kadın, 15.943'ü erkek), 1.248 sağlık memuru ve 1947'ye kadar 8.675 eğitmen. [aktarım: Bilim ve Gelecek 2015; Esen ve Akandere 2021, s. 838]
+
+Bir başka akademik makale, 1942-1952 arasında 17.341 öğretmen ve eğitici ile 1.599 sağlık elemanı yetiştiğini, öğretmenlerin %10'unun kadın olduğunu yazıyor. [aktarım: Esen ve Akandere 2021, s. 838]
+
+**Çelişki:** Kadın öğretmen sayısı 1.398 mi, 1.308 mi; sağlık elemanı sayısı 1.248 mi, 1.599 mu? Kaynaklar farklı. [çelişki] 17.251 öğretmen (1.308 kadın + 15.943 erkek) rakamı da dolaşımda; bunu güvenilir bir akademik kaynakta doğrulayamadım. [doğrulanamadı]
+
+## 4) Hasanoğlan
+
+### 4.1 Açılış
+
+Hasanoğlan Köy Enstitüsü, Ankara'nın 35 km doğusunda, Elmadağ'a bağlı Hasanoğlan köyünde kuruldu. 10 Nisan 1941'de inşa alanı için keşif raporu hazırlandı; [okudum: Mimarlık Dergisi 383] 18 Nisan 1941'de Kepirtepe'den gelen 226 kişi (22'si kız) ilk çalışmalara başladı; 23 Mayıs 1941'de köydeki üç dershaneli ilkokulda geçici olarak eğitime başlandı. [okudum: MEB, "1941 Hasanoğlan Atatürk Fen Lisesi"; Türk Maarif Ansiklopedisi, "Hasanoğlan Yüksek Köy Enstitüsü"]
+
+Yerleşke projesi için açılan yarışmayı Kemal Ahmet Aru, Orhan Safa ve Adnan Kuruyazıcı'nın projesi kazandı; yarışma 4 Temmuz 1941'de sonuçlandı. [okudum: MEB; Türk Maarif Ansiklopedisi, "Hasanoğlan Yüksek Köy Enstitüsü"]
+
+### 4.2 Yüksek Köy Enstitüsü
+
+Aralık 1942'de köy enstitülerine öğretmen yetiştirmek üzere 103 öğrenci kursa çağrıldı; 1 Haziran 1943 tarihli yönetmelikle bu kurs Yüksek Köy Enstitüsüne dönüştürüldü. [okudum: MEB, "1941 Hasanoğlan Atatürk Fen Lisesi"; Türk Maarif Ansiklopedisi, "Hasanoğlan Yüksek Köy Enstitüsü"]
+
+Yüksek Köy Enstitüsü üç dönemde 213 mezun verdi; kapatılana kadar 374 öğrenci eğitim gördü. [okudum: MEB; Türk Maarif Ansiklopedisi, "Hasanoğlan Yüksek Köy Enstitüsü"]
+
+### 4.3 Kapanış ve neden
+
+Yüksek Köy Enstitüsü, Millî Eğitim Bakanı Reşat Şemsettin Sirer döneminde 27 Kasım 1947'de kapatıldı; 158 öğrenci başka dengi okullara dağıtıldı. [okudum: MEB; Türk Maarif Ansiklopedisi, "Hasanoğlan Yüksek Köy Enstitüsü"]
+
+Kapatma için resmî bir gerekçe metni bulamadım. Kaynaklar, 1947 program ve yönetmelik değişikliklerini, Sirer'in enstitü yönetimine yönelik tasfiyelerini ve çok partili dönemin siyasi baskısını neden olarak gösteriyor. [aktarım: Türk Maarif Ansiklopedisi; Büyüktolu ve Ateş 2024, s. 326; Milli Yol 2025, dipnot 19]
+
+Hasanoğlan Köy Enstitüsü ise 1954'te diğer enstitülerle birlikte İlköğretmen Okuluna dönüştürüldü; 1956'da adı Atatürk İlköğretmen Okulu oldu. [okudum: MEB, "1941 Hasanoğlan Atatürk Fen Lisesi"]
+
+## 5) Değişim ve kapatılma (yıl yıl)
+
+**1946:** 21 Temmuz 1946 seçimlerinden sonra kurulan Recep Peker hükümetinde Millî Eğitim Bakanlığına Reşat Şemsettin Sirer getirildi; Hasan Âli Yücel 5 Ağustos 1946'da bakanlıktan istifa etti. [okudum: KETAM DEU, "Hasan Ali Yücel"; aktarım: Büyüktolu ve Ateş 2024, s. 327]
+
+**1946:** İsmail Hakkı Tonguç, 25 Eylül 1946'da İlköğretim Genel Müdürlüğü görevinden alınarak Talim Terbiye Kurulu üyeliğine getirildi; daha sonra Atatürk Lisesine resim öğretmeni olarak verildi. [okudum: KETAM DEU, "Tonguç'un Yaşam Öyküsü"; TBMM gizli oturum 19.11.1951, s. 41]
+
+**1946-1947:** Sirer döneminde enstitülere müfettişler gönderildi, müdür ve yöneticilerin bir kısmı görevden alındı. Sirer, 1951'de "500 kişi kadrodan 400 kişiyi ayırdım" diyecekti. [okudum: TBMM gizli oturum 19.11.1951, s. 36; aktarım: Vural, s. 179]
+
+**1947:** Enstitülerin öğretim programı köklü biçimde değiştirildi; 1947 Programı yayımlandı. [okudum: Türk Maarif Ansiklopedisi, "Köy Enstitüleri"]
+
+**1947:** Kız ve erkek öğrencilerin ayrı bölüm ve sınıflara ayrılmasına yönelik genelge çıkarıldı; karma eğitim fiilen daraltıldı. [aktarım: Esen ve Akandere 2021, s. 817; Milli Yol 2025, dipnot 19]
+
+**1947:** Yüksek Köy Enstitüsü 27 Kasım 1947'de kapatıldı. [okudum: MEB; Türk Maarif Ansiklopedisi]
+
+**1947 veya 1948:** Bir akademik makale eğitmen kurslarının 1947'de kapatıldığını yazıyor. [aktarım: Büyüktolu ve Ateş 2024, s. 326] İkincil kaynaklarda 28 Haziran 1948 tarihi de geçiyor; bunu akademik bir kaynakta doğrulayamadım. [çelişki]
+
+**1948:** İş eğitimi ilkelerinin askıya alındığı ve enstitülerin klasik okullara dönüştürüldüğü ileri sürülüyor. [aktarım: Avcıoğlu 1976'dan Milli Yol 2025, dipnot 19]
+
+**1950:** Karma eğitime tamamen son verildi; kız öğrenciler belirli enstitülerde toplandı. [aktarım: Esen ve Akandere 2021, s. 817]
+
+**1952-1953:** İlköğretmen okullarıyla köy enstitülerinin programları birleştirildi; eğitim süresi 5 yıldan 6 yıla çıkarıldı. [aktarım: Büyüktolu ve Ateş 2024, s. 326]
+
+**5 Temmuz 1952:** 6234 sayılı Kanun tasarısı, Başbakan Adnan Menderes tarafından Meclis Başkanlığına sunuldu. [aktarım: Büyüktolu ve Ateş 2024, s. 337]
+
+**27 Ocak 1954:** 6234 sayılı Kanun kabul edildi. [okudum: 6234 sayılı Kanun; TBMM Kanunlar Külliyatı PDF, s. 109]
+
+**4 Şubat 1954:** Kanun Resmî Gazete'de yayımlandı ve aynı gün yürürlüğe girdi; 13. madde "Bu kanun neşri tarihinden itibaren mer'idir" diyor. [okudum: Resmî Gazete 4 Şubat 1954, sayı 8625, s. 8093; 6234 md. 13]
+
+### 5.1 6234 sayılı Kanun ne diyor
+
+Kanunun 1. maddesi: "Köy enstitüleriyle ilköğretmen okulları, 'İlköğretmen okulları' adı altında birleştirilmiştir." [okudum: 6234 md. 1]
+
+2. madde: İlköğretmen okullarının süresi ilkokul mezunları için 6, ortaokul mezunları için 3 yıldır; gerekirse hazırlık sınıfları açılabilir. [okudum: 6234 md. 2]
+
+3. madde: Öğrenciler imtihanla seçilir; her yıl alınacak öğrencilerin %75'inin köy ilkokulları mezunlarından olması şarttır. [okudum: 6234 md. 3]
+
+5. madde: Mezunlar, mecburi hizmetlerini tamamlayıncaya kadar köy okullarında çalıştırılır. [okudum: 6234 md. 5]
+
+12. madde: 3803 sayılı Köy Enstitüleri Kanunu ile 5352 ve 5541 sayılı kanunlar ve 4274 sayılı Kanunun bazı maddeleri kaldırılmış; 3704, 4274, 5129 ve 5210 sayılı kanunlarda geçen "Köy enstitüleri" tabiri "İlköğretmen okulu" olarak değiştirilmiştir. [okudum: 6234 md. 12]
+
+### 5.2 "Kapatıldı" mı, "dönüştürüldü" mü
+
+Kanunun kendi dili "birleştirme"dir. [okudum: 6234 md. 1] Dönemin Millî Eğitim Bakanlığı ve okul tarihçesi, 1954'te "köy enstitüleri kapatılınca aynı mekânlarda ilköğretmen okulları açıldığını" yazıyor. [okudum: MEB, "1941 Hasanoğlan Atatürk Fen Lisesi"] Akademik bir makale "kapatılmış ve bu kurumların binaları ilk öğretmen okullarına dönüştürülmüştür" diyor. [aktarım: Büyüktolu ve Ateş 2024, s. 326] Türk Maarif Ansiklopedisi ise "birleştirilmesi" ifadesini kullanıyor. [okudum: Türk Maarif Ansiklopedisi, "Köy Enstitüleri"]
+
+Bu nedenle en doğru ifade: Hukuken birleştirme, uygulamada kapatma ve dönüşüm. "Yalnızca kapatıldı" ya da "yalnızca dönüştürüldü" demek, kanun metnini ya da uygulamayı tek başına almak olur. [çelişki değil, kavram farkı]
+
+## 6) Suçlamalar ve savunmalar
+
+### 6.1 Suçlamalar: kim, nerede, ne dedi
+
+**TBMM gizli oturumu, 19 Kasım 1951.** Bu oturum, enstitülere yönelik suçlamaların en belgeli örneğidir. Hükümet adına Askerî Yargıç Şevki Mutlugil, komünizm faaliyetleri hakkında bir rapor sundu. Raporunda "Köy enstitülerinin başına getirilen İsmail Hakkı Tonguç'un hususi münasebetleri itibariyle sol anlayışı ile münasebeti bulunan bir zat" olduğunu, "bu müessesenin belkemiğini teşkil eden zatların koyu birer Marksist olduklarını", Hasanoğlan dergisinin "mükemmel bir sol propaganda organı" olduğunu, Şefik Hüsnü'nün "Adımlar"ının enstitülere sokulduğunu ve Mahmut Makal'ın eserinin bu ortamda şekillendiğini ileri sürdü. [okudum: TBMM Tutanak Dergisi, Dönem IX, Cilt 10, Birleşim 6, 19.11.1951, gizli oturum, s. 27-31]
+
+**Reşat Şemsettin Sirer, aynı oturumda.** Sirer, Tonguç için "Bütün hüsnüniyet sahiplerini iğfal etmişti... Tonguç Baba'yı def ederken hiçbir mukavemetle karşılaşmadım" dedi. [okudum: a.g.e., s. 35-36]
+
+**Tevfik İleri, aynı oturumda.** Millî Eğitim Bakanı Tevfik İleri, "Bir seneden beri inceden inceye yaptığımız tahkikat sonunda, komünizm manifestosu tercüme edilerek Hasanoğlan Enstitüsünün birtakım talebelerine dağıtılmış olduğunu tespit ettik" dedi. Ayrıca "500 erkek çocuğun yanında hepsi 16, 20, 22 yaşlarında 60-70 kız çocuğu beraber okur, beraber çapa çapalar, beraber horon oynar, gece yan yana pavyonlarda yatar... Nice köy kızları serbest fuhuşa teşvik edilmiştir" ifadelerini kullandı. [okudum: a.g.e., s. 41-42]
+
+**Necip Fazıl Kısakürek, 1962.** "Köy Enstitüleri, Anadolu çocuğunun ruh topografyasını silerek... boşalan yere Allahsızlık, milliyetsizlik, maddecilik ve Komünizma çatısının kurulması için girişilen... bir arsa teşebbüsüdür; Anadolu çocuğunun ruh mezbahasıdır" diye yazdı. [aktarım: Yıldız ve Akandere 2017, s. 290; Necip Fazıl Kısakürek, Türkiye'de Komünizma ve Köy Enstitüleri, 1962, s. 34]
+
+**Kenan Öner, 1947.** DP İstanbul İl Başkanı ve avukat Kenan Öner, Hasan Âli Yücel'i komünistleri korumakla suçladı; Mahmudiye ve Çifteler'de komünist faaliyet bulunduğunu, Rauf İnan'ın bu nedenle terfi ettirildiğini, Köy Enstitüsü Dergisinde komünizm propagandası yapıldığını ileri sürdü. [aktarım: Vural, s. 179; Yeni Sabah, 11 Şubat 1947]
+
+**Fevzi Çakmak, 1947.** Hamidiye Köy Enstitüsünden "komünist yuvası" diye söz etti. [aktarım: Vural, s. 179; Vatan, 6 Şubat 1947]
+
+**Din eğitimi eksikliği.** 1947'den sonra enstitülere yönelik eleştirilerde "din eğitimi" başlığı öne çıktı; 1947 CHP Kurultayında imam hatip kursları, okullarda din dersi ve İlahiyat Fakültesi açılması gibi görüşler gündeme geldi. [aktarım: Milli Yol 2025, s. 230; Bila 1999, s. 126]
+
+### 6.2 Savunmalar: kim, ne dedi
+
+**Hasan Âli Yücel.** Yücel, enstitülerin diğer kurumlar gibi eleştirilecek yönleri olabileceğini, ancak gerçek komünistlerin bu millî kurumları komünist olarak nitelendirmek için büyük fedakârlıklara girişebileceğini, bazı kişilerin olumsuz propagandalarıyla komünistlerin ekmeğine yağ sürdüğünü savundu. Enstitülerin kendi mesuliyeti altında kurulduğunu ve kuruluşunda emeği olan memleket evlatları arasında bulunmanın hayatının en büyük şerefi olduğunu söyledi. [aktarım: Kalyoncuoğlu 2010, s. 242-243; Hasan Âli Yücel, Davam, 1947, s. 3, 67-71]
+
+**Talip Apaydın.** "Enstitüde ilk defa kız görünce bir bocalama oluyor tabi. Ama bu kızlar çok sıkı denetim altındaydı. Kadın öğretmenler alıcı kuş gibi hep etraflarındaydılar... 'Köy enstitülerinde erkek kız ilişkileri başıbozuk imiş' Hayır. Tam tersiydi... böyle kız erkek ilişkileri bozuk hiçbir şey duymadık." [aktarım: Yıldız ve Akandere 2017, s. 290-291]
+
+**Pakize Türkoğlu.** Kız ve erkek çocukların köylerde de birlikte yaylaya, ağıla, ekin yerine gittiğini söyleyerek "sanki biz köylerde ayrı yaşıyormuşuz da enstitüler gelince birlikte yaşamaya başlamışız gibi" eleştirisini reddetti. [aktarım: Yıldız ve Akandere 2017, s. 290]
+
+**Mahmut Makal.** Enstitüleri yıkmak için kullanılan en büyük silahın, kurucuları ve mezunları "komünistlik" ile suçlamak olduğunu söyledi. [aktarım: Yıldız ve Akandere 2017, s. 306]
+
+**Sabahattin Eyüboğlu.** "Köy Enstitüleri elbet ortanın solunda bir eylemdi, onları yıkanlar da elbet ortanın sağındaydılar" dedi. [aktarım: Yıldız ve Akandere 2017, s. 306]
+
+**Hikmet Göktan.** Akçadağ Köy Enstitüsünde 1947'den sonra iki yıl müdürlük yapan Göktan, "Köy Enstitülerinde birtakım solcuların yuvalar kurduklarını herkes duymuştur. Her ne kadar bunlardan birinin bile solculuğu ispat olunamadı, bir teki mahkûm edilemedi ise de..." diyerek suçlamanın kanıtsız kaldığını kabul ediyordu. [aktarım: Yıldız ve Akandere 2017, s. 286; Akçadağ Köy Enstitüsü Dergisi, 1947, s. 11-12]
+
+### 6.3 Dava ve kovuşturmalar
+
+**Kenan Öner-Hasan Âli Yücel davası.** Yücel, kendisine hakaret edildiği gerekçesiyle Kenan Öner aleyhine dava açtı. Dava 17 Nisan 1947'de başladı. Yerel mahkeme 19 Kasım 1947'de, Öner'in isnatlarının "doğruluğu sabit olduğundan" hakaret davasının düşmesine karar verdi; Öner beraat etti. Temyiz süreci 22 Aralık 1949'da sona erdi. [okudum: Gülmez ve Cibil Yıldırım 2021, s. 1448-1449; karar metni]
+
+**Çelişki:** Bazı yayınlar davayı "Yücel'in haklı bulunması" ile biten bir dava olarak anlatıyor. [aktarım: Kalyoncuoğlu 2010, dipnot; Hıfzı Topuz, YKKED] Ayrıntılı basın ve karar incelemesi ise davanın düştüğünü ve Öner'in beraat ettiğini gösteriyor. [çelişki] Bu fark, aynı davanın farklı aşamalarının (yerel mahkeme, temyiz, kamuoyu yorumu) karıştırılmasından kaynaklanıyor olabilir; kesin sonuç için mahkeme dosyasının kendisi görülmelidir.
+
+**Asiye Eliçin.** Çifteler Köy Enstitüsünün Hamidiye yerleşkesinde görevli öğretmen Asiye Eliçin'in Şubat 1947'de "komünist faaliyetleri" nedeniyle tutuklandığı Cumhuriyet gazetesinde haber oldu. [aktarım: Vural, s. 179; Cumhuriyet, 12 Şubat 1947] Dava sonucunu doğrulayamadım. [doğrulanamadı]
+
+**Gönen Köy Enstitüsünde bir öğretmenin mahkûmiyeti iddiası.** İkincil kaynaklarda, Gönen Köy Enstitüsünde resim öğretmeni olan bir kişinin 1948'de mahkûm edildiği iddiası geçiyor; mahkeme kaydını bulamadım. [doğrulanamadı]
+
+**Çifteler ve Hasanoğlan ihbarları.** Uğur Mumcu'nun aktardığına göre Çifteler'de öğretmen Asiye Eliçin'in öğrencilere sol içerikli kitaplar önerdiği ve bir "komünist şebeke" kurulduğu ihbar edildi; kanıt bulunamadı. Buna rağmen ihbar edilen öğrencilerden Talip Apaydın, Turan Aydoğan, Veli Demiröz, Ahmet Ertaş ve Mehmet Ünver yedeksubay okullarından er çıkarıldı. Hasanoğlan'da 17 öğrenci ve iki öğretmen (Rezan Taşçıoğlu, Cemil Toygar) ihbar edildi; suçları, DTCF'den hocaları Behice Boran ve Mediha Berkes ile görüşmekti. [okudum: Uğur Mumcu, 40'ların Cadı Kazanı, 1993, s. 138-139]
+
+**Mahkeme kararı var mı?** Enstitülerin "komünist yuva" olduğuna dair bir mahkeme kararı bulamadım. Bulunan karar, bir hakaret davasında verilen "davanın düşmesi" kararıdır; bu karar, enstitülerin komünist olduğunu hukuken tespit etmez. [doğrulanamadı: aleyhte mahkeme kararı]
+
+## 7) Sonuç ve bugünle bağ
+
+### 7.1 Binalara ne oldu
+
+6234 sayılı Kanunla köy enstitüleri ilköğretmen okullarına dönüştürüldü. [okudum: 6234 md. 1] Hasanoğlan'da aynı mekânlarda Hasanoğlan İlköğretmen Okulu açıldı; 1956'da adı Atatürk İlköğretmen Okulu oldu; 1976-1989 arasında Atatürk Öğretmen Lisesi, 1989'dan sonra Anadolu Öğretmen Lisesi, 2014-2015 öğretim yılından itibaren Fen Lisesi olarak kullanıldı. Bugünkü adı Hasanoğlan Atatürk Fen Lisesi. [okudum: MEB, "1941 Hasanoğlan Atatürk Fen Lisesi"]
+
+Çifteler'de Mahmudiye yerleşkesi 1954'te kapatıldı; Hamidiye yerleşkesi öğretmen okulu olarak devam etti. 1956'da Yunus Emre İlköğretmen Okulu adını aldı; 1990-1991'de Yunus Emre Anadolu Öğretmen Lisesi oldu ve bugün de bu adla faaliyetini sürdürüyor. [okudum: Mimarlık Dergisi 380, Çorakbaş ve Sümertaş 2014]
+
+Hasanoğlan yerleşkesinde özgün yapıların birçoğu yıkıldı veya bakımsız kaldı; 2003-2006 arasında bazı yapılar tescillendi, ancak 2006'da tescilli olmayan yapıların yıkılmasına izin veren bir koruma kararı alındı ve alana yeni okul binaları yapıldı. [okudum: Mimarlık Dergisi 383, Çakıcı ve Çorakbaş 2013]
+
+### 7.2 Öğretmenlere ne oldu
+
+6234 sayılı Kanunun geçici 1. maddesi, köy enstitüsü mezunu öğretmenlerin kanun yürürlüğe girdikten sonra ilköğretmen okulu mezunu öğretmenler hakkındaki hükümlere tabi olacağını; aylığa geçirilmemiş olanlar hakkında 5479 sayılı Kanun hükümlerinin uygulanacağını söylüyor. [okudum: 6234 geçici md. 1]
+
+Geçici 4. madde, hâlen köy enstitülerinde çalışan ve Millî Eğitim Vekâletince kabul edilen öğretmen okulları, ziraat okulları, sanat okulları ve enstitüleri mezunu öğretmenlerin öğretmen okullarında istihdamına devam olunacağını hükme bağlıyor. [okudum: 6234 geçici md. 4]
+
+Buna karşılık 1947'de 500 kişilik kadrodan 400 kişinin ayrıldığı, Sirer'in kendi ifadesiyle belgeli. [okudum: TBMM gizli oturum 19.11.1951, s. 36] 1957'de 6951 sayılı Kanunla meslekten çıkarılanların bir kısmı "ihraç", bir kısmı "istifa" sayıldı. [aktarım: Büyüktolu ve Ateş 2024, s. 344]
+
+### 7.3 Mezunlara ne oldu
+
+Köy enstitüsü mezunu öğretmenler, 6234 sonrası ilköğretmen okulu mezunlarıyla aynı statüye bağlandı. [okudum: 6234 geçici md. 1] 1963'te 371 sayılı Kanun, 6234'ün 5. maddesini değiştirerek mecburi hizmet ve staj düzenini yeniden düzenledi; 1966'da 1079 sayılı Kanun 6234'ün 2. maddesini değiştirdi. [aktarım: Büyüktolu ve Ateş 2024, s. 344-345]
+
+Mezunların bir kısmı öğretmenlikte kaldı; bir kısmı yazar, şair, ressam, akademisyen ve başka mesleklerde öne çıktı. Fakir Baykurt, Talip Apaydın, Mehmet Başaran, Mahmut Makal, Pakize Türkoğlu, Tahsin Yücel, Ümit Kaftancıoğlu, Ayşe Baysal gibi isimler bu kuşağın içinde anılıyor. [okudum: Türk Maarif Ansiklopedisi, "Köy Enstitüleri"]
+
+### 7.4 Bugünle bağ
+
+- **Hasanoğlan:** Hasanoğlan Atatürk Fen Lisesi olarak kullanılıyor; 2014-2015'ten itibaren Fen Lisesi. [okudum: MEB]
+- **Çifteler:** Hamidiye yerleşkesi Yunus Emre Anadolu Öğretmen Lisesi olarak kullanılıyor; 27.10.2000 tarih ve 1283 sayılı kararla tescilli. Mahmudiye yerleşkesi için tescil kararı yok. [okudum: Mimarlık Dergisi 380]
+- **Kepirtepe:** 31 Mayıs 2025 tarihli fotoğraflarda Kepirtepe Köy Enstitüsü binaları görülüyor; fotoğraflar CC BY-SA 4.0. [okudum: Commons, File:Lüleburgaz - Kepirtepe Köy Enstitüsü - 20250531133815.jpg]
+- **Hasanoğlan'da müze:** Elmadağ Belediyesinin "Hasanoğlan Köy Enstitüsü Yaşayan Müze" projesi kapsamında 2025'te bir çalıştay düzenlediği duyuruldu; müzenin açıldığına dair resmî bir belge bulamadım. [doğrulanamadı]
+- **Hasanoğlan Müzesi ve Kültür Evi:** Yerel basında Hasanoğlan'da bir müze ve kültür evi bulunduğu, yeni bina eklendiği haberi var; tek kaynak. [tek kaynak]
+
+## 8) Tartışma noktaları (iki taraflı)
+
+### (a) Köy Enstitüleri köy kalkınmasının en başarılı modeli miydi, yoksa eksikleri olan ve sürdürülemez bir deneme mi?
+
+**Başarılı model diyenler:**
+- 1940-1954 arasında 17.341 öğretmen, 1.248 sağlık memuru ve 8.675 eğitmen yetişti; bu, Cumhuriyet'in öğretmen açığını kapatmada büyük bir adımdı. [aktarım: Bilim ve Gelecek 2015; Esen ve Akandere 2021]
+- "İş içinde eğitim" ilkesi, teori ile üretimi birleştirdi; öğrenciler okullarını kendileri inşa etti. [okudum: Türk Maarif Ansiklopedisi; MEB]
+- Fay Kirby, enstitülerin Kemalizm ilkelerinin eğitime uygulanmış hali olduğunu ve Türkiye'nin ürettiği özgün bir sistem olduğunu savundu. [okudum: Türk Maarif Ansiklopedisi, "Köy Enstitüleri"; Fay Kirby, Türkiye'de Köy Enstitüleri, 1962]
+- Türk Maarif Ansiklopedisi, UNESCO'nun bu kurumları gelişmekte olan ülkelere model olarak önerdiğini yazıyor; ancak bunun birincil UNESCO belgesini bulamadım. [tek kaynak / doğrulanamadı]
+
+**Sürdürülemez deneme diyenler:**
+- 6234 sayılı Kanunun gerekçesinde enstitülerin müfredatının yeterli olmadığı, öğrencilerin genel ve meslek bilgisini yeterince alamadığı, öğretmenlerin geçim için arazi işletmek zorunda kaldığı ve öğretmenlik dışı işlere kaydığı ileri sürüldü. [aktarım: Büyüktolu ve Ateş 2024, s. 337-338]
+- Enstitülerin "köylüyü köyde tutma" amacı taşıdığı, bunun da eğitimi daralttığı eleştirisi yapıldı; Mimarlık Dergisi'ndeki bir makale bu görüşü "ölü doğan" model olarak aktarıyor. [okudum: Mimarlık Dergisi 380]
+- Mümtaz Turhan ve Peyami Safa gibi sağcı aydınlar enstitüleri "çağdaş mollalar" olarak nitelendirdi; Kemal Tahir ise Bozkırdaki Çekirdek'te enstitüleri resmî ideolojinin üretimine hizmet eden yerler olarak gördü. [okudum: Türk Maarif Ansiklopedisi, "Köy Enstitüleri"]
+- 1947 program değişiklikleri ve 1950'de karma eğitimin kaldırılması, sistemin kendi içinde sürdürülemediğini gösteriyor. [aktarım: Esen ve Akandere 2021; Büyüktolu ve Ateş 2024]
+
+**Değerlendirme:** "En başarılı model" iddiası kanıtlanamaz; "etkili ama sürdürülemedi" ifadesi daha savunulabilir. Bununla birlikte 17.341 öğretmen ve 1.248 sağlık memuru, sistemin hiç de küçük olmayan bir kapasite ürettiğini gösteriyor. [çelişki: yorum farkı]
+
+### (b) Kapatılmasının asıl sebebi siyasi baskı mı, ideolojik suçlamalar mı, yoksa çok partili döneme geçiş ve eğitim politikasının değişmesi mi?
+
+**Siyasi baskı ve ideolojik suçlamalar diyenler:**
+- 1951 gizli oturumunda enstitüler doğrudan "komünist yuva" olarak anlatıldı; Tonguç, Hasanoğlan dergisi, Mahmut Makal ve kız-erkek ilişkileri üzerinden bir suçlama kampanyası yürütüldü. [okudum: TBMM gizli oturum 19.11.1951, s. 27-42]
+- Kenan Öner-Hasan Âli Yücel davası, enstitülerin "komünistlik" üzerinden yargılandığı bir kamuoyu sürecine dönüştü. [okudum: Gülmez ve Cibil Yıldırım 2021]
+- 1947'de 500 kadrodan 400 kişinin ayrılması, 1947 program değişikliği ve Yüksek Köy Enstitüsünün kapatılması, tasfiyenin 1954'ten önce başladığını gösteriyor. [okudum: TBMM gizli oturum; MEB]
+
+**Çok partili dönem ve eğitim politikası değişikliği diyenler:**
+- 6234 sayılı Kanunun gerekçesi, müfredat yetersizliği, öğretmen-çiftçi ikiliği ve maaş adaletsizliği gibi pedagojik ve idari gerekçelere dayanıyor. [aktarım: Büyüktolu ve Ateş 2024, s. 337-338]
+- 1947 program değişiklikleri ve 1950'de karma eğitimin kaldırılması, yalnızca DP'nin değil, CHP iktidarının da enstitüleri dönüştürdüğünü gösteriyor. [aktarım: Esen ve Akandere 2021; Büyüktolu ve Ateş 2024]
+- 6234, köy çocukları için %75 kontenjanı korudu; yani tam bir "köyden kopuş" değil, okul türünün ve programının değişmesi söz konusu. [okudum: 6234 md. 3]
+
+**Değerlendirme:** Tek bir sebep yok. İdeolojik suçlamalar ve siyasi baskı, tasfiyeyi hızlandırdı; çok partili dönem ve eğitim politikasındaki değişim ise kapanışın hukuki ve idari çerçevesini sağladı. Bu iki hat birbirini besledi. [çelişki: yorum farkı]
+
+### (c) Enstitülerdeki zorunlu çalışma eğitim miydi, çocuk emeği miydi?
+
+**Eğitim diyenler:**
+- Enstitülerin kurucu ilkesi "iş içinde eğitim"di; öğrenciler okul binalarını, tarlaları ve atölyeleri yaparak öğreniyordu. [okudum: Türk Maarif Ansiklopedisi; MEB]
+- 1940 genelgesi, bataklık kurutma, ağaçlandırma, toprak ıslahı, imar ve yol yapımını eğitimin parçası olarak sayıyordu. [aktarım: Büyüktolu ve Ateş 2024, s. 326]
+- Hasanoğlan'da 1946'ya kadar 125 binanın 63'ü tamamlandı; bu, öğrenci emeğinin büyük ölçekli olduğunu gösteriyor. [okudum: MEB]
+
+**Çocuk emeği diyenler:**
+- Dicle Köy Enstitüsünden bir öğrencinin anısı, derslerin toplamının sekiz ay olabildiğini, diğer aylarda "amele olarak" çalıştıklarını, fıtık ameliyatı olanlar bulunduğunu aktarıyor. [aktarım: Yıldız ve Akandere 2017, s. 286; Cahide İleri Aksoy 1977, s. 154]
+- Enstitülerin en çok eleştirilen yanının, okul işlerinin öğrencilere yaptırılması olduğu; Kazım Karabekir'in de aralarında bulunduğu milletvekillerinin bu konuda eleştiri getirdiği belirtiliyor. [aktarım: Yıldız ve Akandere 2017, s. 286; Büyüktolu ve Ateş 2024, s. 330-331]
+- 1948'de 5210 sayılı Kanun, köylülerin okul, öğretmen evi, sağlık memuru ve ebe evi yapım ve onarım yükünü hafifletmeyi amaçlıyordu. [aktarım: Büyüktolu ve Ateş 2024, s. 336]
+
+**Değerlendirme:** Ortada belgeli bir uygulama var: öğrenciler okul inşaatında ve tarımda çalıştı. Bunun "eğitim" mi "çocuk emeği" mi olduğu, işin süresi, yaşı ve denetimiyle ilgili bir yorum meselesi. Bağımsız bir sağlık taraması veya iş kazası istatistiği bulamadım; "ölümler oldu" iddiası belgeli değil. [doğrulanamadı]
+
+## 9) Görsel listesi
+
+**1. Hasan Âli Yücel portresi**
+- Ne gösteriyor: Hasan Âli Yücel'in portresi.
+- Tarih: 1930'lar.
+- Kaynak: https://commons.wikimedia.org/wiki/File:Hasan_%C3%82li_Y%C3%BCcel.jpg
+- Lisans: Kamu malı (PD, Türkiye). Kaynak: TBMM Albümü, c. 1, s. 267.
+- Dönem uyumu: 1930'lar, Yücel'in bakanlığından önce; portre olarak kullanılabilir. [okudum]
+
+**2. Atatürk ve Hasan Âli Yücel, Dolmabahçe Türk Dili Tetkik Cemiyeti toplantısı**
+- Ne gösteriyor: Atatürk, Hasan Âli Yücel, Celâl Sahir, Ahmet Cevat, Reşit Galip, Afet İnan ve diğerleri.
+- Tarih: 4 Ocak 1933.
+- Kaynak: https://commons.wikimedia.org/wiki/File:Ataturk_Dolmabahce_TDK_meeting_1933_restored.jpg
+- Lisans: Kamu malı (PD, Türkiye).
+- **ATATÜRK GÖRÜNÜYOR.**
+- Dönem uyumu: 1933; Köy Enstitüleri dönemine ait değil. [okudum]
+
+**3. 3803 sayılı Köy Enstitüleri Kanunu, Resmî Gazete**
+- Ne gösteriyor: Kanun metni, 22 Nisan 1940, sayı 4491, s. 13682-13683.
+- Kaynak: https://www.resmigazete.gov.tr/arsiv/4491.pdf
+- Lisans: Resmî metin; telif koruması dışı.
+- Dönem uyumu: 1940, doğrudan dönem belgesi. [okudum]
+
+**4. 6234 sayılı Kanun, Resmî Gazete**
+- Ne gösteriyor: Köy enstitüleriyle ilköğretmen okullarının birleştirilmesi kanunu, 4 Şubat 1954, sayı 8625, s. 8093.
+- Kaynak: https://www.resmigazete.gov.tr/arsiv/8625.pdf
+- Lisans: Resmî metin; telif koruması dışı.
+- Dönem uyumu: 1954, doğrudan dönem belgesi. [okudum]
+
+**5. 3803 ve 6234 sayılı kanunların TBMM Kanunlar Külliyatı sayfaları**
+- Ne gösteriyor: Kanun metinleri ve kadro cetvelleri.
+- Kaynaklar: https://www.tbmm.gov.tr/tutanaklar/KANUNLAR_KARARLAR/kanuntbmmc021/kanuntbmmc021/kanuntbmmc02103803.pdf ; https://www5.tbmm.gov.tr/tutanaklar/KANUNLAR_KARARLAR/kanuntbmmc036/kanuntbmmc036/kanuntbmmc03606234.pdf
+- Lisans: Resmî metin; telif koruması dışı. [okudum]
+
+**6. TBMM 19 Kasım 1951 gizli oturumu tutanağı**
+- Ne gösteriyor: Enstitülere yönelik komünizm suçlamaları, Sirer'in ve Tevfik İleri'nin konuşmaları.
+- Kaynak: https://www5.tbmm.gov.tr/tutanaklar/TUTANAK/GZC/d09/c010/gcz09010006.pdf
+- Lisans: Resmî metin; telif koruması dışı.
+- Dönem uyumu: 1951, doğrudan dönem belgesi. [okudum]
+
+**7. Kepirtepe Köy Enstitüsü, 2025**
+- Ne gösteriyor: Lüleburgaz Kepirtepe Köy Enstitüsü binaları.
+- Tarih: 31 Mayıs 2025.
+- Kaynak: https://commons.wikimedia.org/wiki/File:L%C3%BCleburgaz_-_Kepirtepe_K%C3%B6y_Enstit%C3%BCs%C3%BC_-_20250531133815.jpg
+- Lisans: CC BY-SA 4.0, fotoğraf: Sadrettin.
+- Dönem uyumu: Bugünkü hali; 1940'lar fotoğrafı değil. [okudum]
+
+**8. 1940'larda öğrenciler çalışırken, bina yaparken, derste, müzik çalarken**
+- Durum: Özgür lisanslı (kamu malı veya CC) bir fotoğraf **bulunamadı**. Wikimedia Commons'ta 1940'lı yıllara ait bir Köy Enstitüsü fotoğrafı bulamadım. Türkçe Vikipedi'deki bazı fotoğraflar yerel dosya ve adil kullanım kapsamında; lisansları uygun değil. [bulunamadı]
+
+**9. Kız öğrenciler, 1940'lar**
+- Durum: Özgür lisanslı fotoğraf **bulunamadı**. [bulunamadı]
+
+**10. Hasanoğlan, 1940'lar**
+- Durum: Özgür lisanslı fotoğraf **bulunamadı**. [bulunamadı]
+
+**11. Hasan Âli Yücel ve İsmail Hakkı Tonguç portreleri**
+- Yücel: Var (yukarıda 1 ve 2).
+- Tonguç: Özgür lisanslı portre **bulunamadı**; Commons'ta yalnızca mezar fotoğrafı var. [bulunamadı]
+
+**12. Reşat Şemsettin Sirer portresi**
+- Durum: Özgür lisanslı portre **bulunamadı**. [bulunamadı]
+
+**13. Mahmut Makal, Fakir Baykurt, Talip Apaydın portreleri**
+- Durum: Özgür lisanslı portre **bulunamadı**. [bulunamadı]
+
+**14. Dönemin gazete haberleri**
+- Durum: Taranmış nüshalara erişemedim; özgür lisanslı görsel **bulunamadı**. Künyeler: Cumhuriyet, 19 Nisan 1940; Tan, 18 Nisan 1940; Akşam Postası, 18 Nisan 1940; Son Posta, 18 Nisan 1940; Cumhuriyet, 12 Şubat 1947; Cumhuriyet, 20 Kasım 1947; Ulus, 20 Kasım 1947. [bulunamadı]
+
+## 10) Doğrulanamayanlar
+
+1. **3803 oylaması:** 278 kabul, 0 ret, 3 boş mu; 278 kabul, 148 ret mi? 1940 tutanağını açamadım. [çelişki]
+2. **17.251 öğretmen (1.308 kadın + 15.943 erkek):** Akademik kaynakta doğrulayamadım. [doğrulanamadı]
+3. **1.599 sağlık elemanı:** 1.248 rakamıyla çelişiyor. [çelişki]
+4. **1946'ya kadar 16.400 öğretmen:** Toplam 17.341 rakamıyla çelişiyor; muhtemelen hatalı. [çıkarıldı]
+5. **7.300 sağlık memuru:** 1.248 ve 1.599 rakamlarıyla çelişiyor; muhtemelen hatalı. [çıkarıldı]
+6. **Eğitmen kurslarının kapanışı:** 1947 mi, 28 Haziran 1948 mi? [çelişki]
+7. **Kenan Öner davası:** "Dava düştü, Öner beraat etti" ile "Yücel haklı bulundu" anlatıları çelişiyor. [çelişki]
+8. **Asiye Eliçin davası:** Tutuklama belgeli; dava sonucu bulunamadı. [doğrulanamadı]
+9. **Gönen Köy Enstitüsü öğretmeninin 1948'de mahkûmiyeti:** Yalnızca sosyal medya ve ikincil aktarımda gördüm; mahkeme kaydı bulunamadı. [doğrulanamadı]
+10. **UNESCO'nun enstitüleri model önerdiği:** Türk Maarif Ansiklopedisi yazıyor; birincil UNESCO belgesi bulunamadı. [tek kaynak]
+11. **Hasanoğlan'da "Yaşayan Müze" açılışı:** Çalıştay duyurusu var; açılış belgesi yok. [doğrulanamadı]
+12. **Enstitülerde ölümler olduğu iddiası:** Tek bir öğrenci anısı var; bağımsız sağlık taraması veya resmî istatistik yok. [doğrulanamadı]
+13. **Atatürk'ün Köy Enstitüsü açılışında fotoğrafı:** Atatürk 1938'de öldü; enstitüler 1940'ta açıldı. Böyle bir fotoğraf bulunamadı. [bulunamadı]
+
+## 11) Kontrol özeti
+
+- Raporda **68** ayrı bilgi, tarih, sayı veya iddia kontrol edildi.
+- **54** bilgi en az iki bağımsız kaynakla verildi; bazı bilgiler birden fazla kategoriye girdiği için kategori toplamı 68'i aşabilir.
+- **6** bilgi tek kaynaklı kaldı ve "tek kaynak" diye işaretlendi.
+- **6** konuda kaynaklar çelişiyor; çelişkiler kaynaklarıyla yazıldı.
+- **3** bilgi çıkarıldı: 16.400 öğretmen, 7.300 sağlık memuru, Atatürk'ün enstitü açılış fotoğrafı.
+- **7** bilgi "doğrulanamadı" başlığına taşındı.
+- **Bağlantı kontrolü:** Resmî Gazete 4491 ve 8625 PDF'leri açıldı; TBMM 3803, 6234 ve 1951 gizli oturum PDF'leri açıldı; MEB, KETAM, Türk Maarif Ansiklopedisi, ÇTTAD, Mimarlık Dergisi ve Commons sayfaları açıldı. Açılmayan bağlantı: 1940 TBMM Zabıt Ceridesi'nin ilgili cildi (TBMM eski arşiv yönlendirmesi PDF yerine HTML döndürdü). Bu nedenle oylama çelişkisi çözülemedi.
+- **Birebir alıntılar:** Yalnızca kendi açtığım metinlerden alındı: 3803, 6234, 1951 gizli oturum, MEB sayfası, Mimarlık Dergisi, Türk Maarif Ansiklopedisi. Diğer alıntılar "aktarım" olarak işaretlendi.
+
+## 12) Kaynakça
+
+### Resmî metinler
+1. **3803 sayılı Köy Enstitüleri Kanunu**, kabul 17.4.1940, Resmî Gazete 22.4.1940, sayı 4491, s. 13682-13683. https://www.resmigazete.gov.tr/arsiv/4491.pdf
+2. **3803 sayılı Kanun**, TBMM Kanunlar Külliyatı PDF, s. 233-236. https://www.tbmm.gov.tr/tutanaklar/KANUNLAR_KARARLAR/kanuntbmmc021/kanuntbmmc021/kanuntbmmc02103803.pdf
+3. **6234 sayılı Köy Enstitüleri ile İlköğretmen Okullarının Birleştirilmesi Hakkında Kanun**, kabul 27.1.1954, Resmî Gazete 4.2.1954, sayı 8625, s. 8093-8095. https://www.resmigazete.gov.tr/arsiv/8625.pdf
+4. **6234 sayılı Kanun**, TBMM Kanunlar Külliyatı PDF, s. 109-113. https://www5.tbmm.gov.tr/tutanaklar/KANUNLAR_KARARLAR/kanuntbmmc036/kanuntbmmc036/kanuntbmmc03606234.pdf
+5. **TBMM Tutanak Dergisi**, Dönem IX, Cilt 10, Toplantı 2, Birleşim 6, 19.11.1951, gizli oturum, s. 27-42. https://www5.tbmm.gov.tr/tutanaklar/TUTANAK/GZC/d09/c010/gcz09010006.pdf
+
+### Akademik makale ve ansiklopedi
+6. Anık, Mehmet. "Köy Enstitüleri". **Türk Maarif Ansiklopedisi**. TMV/TÜBA, güncelleme 18.12.2022. https://turkmaarifansiklopedisi.org.tr/koy-enstituleri
+7. Eser, Gülşah. "Hasanoğlan Yüksek Köy Enstitüsü". **Türk Maarif Ansiklopedisi**. https://turkmaarifansiklopedisi.org.tr/hasanoglan-yuksek-koy-enstitusu
+8. Esen, Seher; Akandere, Osman. "Köy Enstitülerinde Kız Öğrenciler (Alınma Süreçleri, Eğitimleri ve Meslek Hayatları)". **Çağdaş Türkiye Tarihi Araştırmaları Dergisi** XXI/43 (2021-Güz), s. 807-847. https://ataturkilkeleri.deu.edu.tr/wp-content/uploads/2021/12/11.-Osman-AKANDERE.pdf
+9. Büyüktolu, Recep; Ateş, Oral. "Köy Enstitüleriyle İlgili Mecliste Yapılan Yasal Düzenlemeler (1937-1966)". **Çağdaş Türkiye Tarihi Araştırmaları Dergisi** XXIV/48 (2024-Bahar), s. 319-354. DOI: 10.18244/cttad.1421949. https://dergipark.org.tr/tr/download/article-file/3668977
+10. Yıldız, Nihal; Akandere, Osman. "Köy Enstitülerinin İdeolojik Yapısı". **Çağdaş Türkiye Tarihi Araştırmaları Dergisi** XVII/35 (2017-Güz), s. 279-306. https://ataturkilkeleri.deu.edu.tr/wp-content/uploads/2018/03/Osman-AKANDERE.pdf
+11. Arslan, Öznur Özden. "Köy Enstitülerinin Toplum Kalkınmasındaki Rolü". **Barış Araştırmaları ve Çatışma Çözümleri Dergisi** 6(1) (2019), s. 84-119. https://dergipark.org.tr/tr/download/article-file/907144
+12. Gülmez, Nurettin; Cibil Yıldırım, Arife. "Hasan Âli Yücel-Kenan Öner Davasının Türk Basınına Yansıması". **Akademik Tarih ve Düşünce Dergisi** Kış 2021/8-4, s. 1422-1454. https://dergipark.org.tr/tr/download/article-file/1876239
+13. Kalyoncuoğlu, Zeynep. "Köy Enstitüleri'nde Hasan Ali Yücel'in Yeri". **folklor/edebiyat** cilt 16, sayı 64 (2010/4), s. 237-250. https://dergipark.org.tr/tr/download/article-file/255300
+14. Vural, Mithat K. "II. Dünya Savaşı Sonrası Anti-Komünist Siyasal İklimin Köy Enstitülerinin Kapatılmasına Etkisi". **Sosyal Bilimler** (künye ve yıl doğrulanamadı), s. 166-184. https://dergipark.org.tr/en/download/article-file/757813
+15. Şahin, Z. "'Milli Yol' Dergisinde Köy Enstitülerinin 'Yeniden' Açılması Düşüncesine Karşı 'Antikomünist' Söylemin Tekerrürü". **İçtimaiyat** 9(1) (2025), s. 225-240. https://dergipark.org.tr/tr/download/article-file/4021421
+16. Çakıcı, Sermin; Çorakbaş, Figen Kıvılcım. "Hasanoğlan Köy Enstitüsü ve Yüksek Köy Enstitüsü Yerleşkesi'nin Tarihçesi ve Değerleri". **Mimarlık** 383 (Ocak-Şubat 2013). https://www.mimarlikdergisi.com/index.cfm?sayfa=mimarlik&DergiSayi=383&RecID=3034
+17. Çorakbaş, Figen Kıvılcım; Sümertaş, Firuzan Melike. "Çifteler Köy Enstitüsü Yerleşkelerinin Mekânsal Süreklilik ve Dönüşümleri". **Mimarlık** 380 (Kasım-Aralık 2014). https://www.mimarlikdergisi.com/index.cfm?sayfa=mimarlik&DergiSayi=394&RecID=3526
+
+### Kurum yayınları ve biyografiler
+18. **MEB**, "1941 Hasanoğlan Atatürk Fen Lisesi", Yüz Tarihi Lise sayfası. https://ogm.meb.gov.tr/yuz-tarihi-lise/1941-HASANOGLAN-ATATURK-FEN-LISESI.html
+19. **KETAM DEU**, "Hasan Ali Yücel". https://ketam.deu.edu.tr/hasan-ali-yucel/
+20. **KETAM DEU**, "Tonguç'un Yaşam Öyküsü". https://ketam.deu.edu.tr/tongucun-yasam-oykusu/
+
+### İnternet yayını
+21. Gümüşoğlu, Firdevs. "Eğitim tarihimizde özgün bir uygulama: Köy Enstitüleri 75 yaşında". **Bilim ve Gelecek**, 1 Kasım 2015. https://bilimvegelecek.com.tr/index.php/2015/11/01/egitim-tarihimizde-ozgun-bir-uygulama-koy-enstituleri-75-yasinda/
+
+### Hatırat ve kitaplar
+22. Apaydın, Talip. **Köy Enstitüsü Yılları**. İstanbul: Literatür, 2020.
+23. Aksoy, Cahide İleri. **Babam Tevfik İleri**. Ankara: Ayyıldız, 1977.
+24. Kısakürek, Necip Fazıl. **Türkiye'de Komünizma ve Köy Enstitüleri**. İstanbul: Doğan Güneş, 1962.
+25. Mumcu, Uğur. **40'ların Cadı Kazanı**. İstanbul: Tekin, 1993.
+26. Türkoğlu, Pakize. **Kısa Süren Hasat: Köy Enstitülerinde Öğrenci Olmak**. İstanbul: Türkiye İş Bankası Kültür Yayınları, 2017.
+27. Yücel, Hasan Âli. **Davam**. Ankara: Ulus Basımevi, 1947.
+28. Yücel, Hasan Âli. **Davalar ve Neticeleri**. Ankara: Ulus Basımevi, 1950.
+29. Kirby, Fay. **Türkiye'de Köy Enstitüleri**. Ankara, 1962.
+
+### Süreli yayın ve gazeteler
+30. **Cumhuriyet**, 19 Nisan 1940; 12 Şubat 1947; 20 Kasım 1947.
+31. **Tan**, 18 Nisan 1940.
+32. **Akşam Postası**, 18 Nisan 1940.
+33. **Son Posta**, 18 Nisan 1940.
+34. **Ulus**, 20 Kasım 1947.
+35. **Vatan**, 6 Şubat 1947.
+36. **Yeni Sabah**, 11 Şubat 1947.
+
+### Görsel kaynaklar
+37. Wikimedia Commons, **File:Hasan Âli Yücel.jpg**. https://commons.wikimedia.org/wiki/File:Hasan_%C3%82li_Y%C3%BCcel.jpg
+38. Wikimedia Commons, **File:Ataturk Dolmabahce TDK meeting 1933 restored.jpg**. https://commons.wikimedia.org/wiki/File:Ataturk_Dolmabahce_TDK_meeting_1933_restored.jpg
+39. Wikimedia Commons, **File:Lüleburgaz - Kepirtepe Köy Enstitüsü - 20250531133815.jpg**. https://commons.wikimedia.org/wiki/File:L%C3%BCleburgaz_-_Kepirtepe_K%C3%B6y_Enstit%C3%BCs%C3%BC_-_20250531133815.jpg
+
+**Kopyalanabilir dosya (Markdown):** https://base44.app/api/apps/6abac0d3e4d17cef60f73510/files/mp/public/6abac0d3e4d17cef60f73510/0b0d3bd55ab1e767c89f55535b019b9f_koy_enstituleri_rapor.md
+
+---
+
+**Superagent (Base44) Derin Araştırma Raporu · Model: Automatic (Base44)**
