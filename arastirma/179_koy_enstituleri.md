@@ -46,5 +46,5 @@ Superagent 9, Genspark 9, ChatGPT 7, Manus 6 (RAPOR_PUANLARI.md).
 - Mezun öğretmen 20 yıl köyde çalışmak zorundaydı; erken ayrılan okul masrafının iki katını öderdi (kanun m.5) | anahtar: yirmi
 - Enstitüler 1954'te "kapatıldı" diye bilinir; kanunun kendi kelimesi "birleştirildi" | anahtar: birleştir
 - Kapanış 1954'te değil 1946'da başladı: kurucu kadro uzaklaştırıldı, 1947'de Yüksek Köy Enstitüsü kapatıldı, 1950'de kızlar ayrıldı | anahtar: 1947
-- Eski bakan Sirer 1951'de Mecliste "500 kişi kadrodan 400 kişiyi ayırırken hiçbir taraftan güçlük görmedim" dedi | anahtar: 400
+- Eski bakan Sirer 1951'de Mecliste "500 kişi kadrodan 400 kişiyi ayırırken hiçbir taraftan güçlük görmedim" dedi | anahtar: dört yüz
 - en acı gerçek: Yüksek Köy Enstitüsü kapatılınca okumakta olan öğrenciler başka okullara dağıtıldı; 1950'de kız öğrenciler kendi okullarından alındı (MEB, TMA-H, BT)
