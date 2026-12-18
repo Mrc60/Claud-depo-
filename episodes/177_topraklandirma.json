@@ -2,7 +2,7 @@
   "series": "Sıradan Değil",
   "voice": "ana",
   "takip_cagrisi": false,
-  "surum": 1,
+  "surum": "1b",
   "episode": 177,
   "slug": "topraklandirma",
   "title": "Çiftçiyi Topraklandırma Kanunu",
@@ -201,7 +201,7 @@
       "caption": "bir madde vardı. 17. madde. Bu maddeye göre başkasının toprağını ekip biçen, hasadın bir kısmını toprak sahibine veren ortakçılar,",
       "key": [],
       "scene": "photo",
-      "gorunen": "harmanda çalışan köylü ve öküzler, tablo",
+      "gorunen": "Resmî Gazete, 17. madde metni",
       "bolumler": [
         {
           "start": 19.0,
@@ -240,53 +240,6 @@
         }
       ],
       "image": {
-        "local": "assets/belgeler/177_harman_tablo_1923.jpg",
-        "fit": "doldur",
-        "hiz": 1.0,
-        "kirp": [
-          0.5,
-          0,
-          1,
-          1
-        ],
-        "baslik": "\"Harman\", Namık İsmail, 1923, tablo (İstanbul Resim ve Heykel Müzesi) · kamu malı",
-        "kaynak": "\"Harman\", Namık İsmail, 1923, tablo (İstanbul Resim ve Heykel Müzesi) · kamu malı",
-        "lisans": "PD",
-        "onay": {
-          "renkli": "TEK1 18.12 03:04 (1 3 4 5 6 kullan; 6 = renkli Harman tablosu)",
-          "sure": "TEK1 18.12 12:5x (Sahneler 9-10 sn olsun)"
-        }
-      }
-    },
-    {
-      "say": "işledikleri toprağın sahibi olabilecekti. Ancak 17. madde hiç uygulanmadı ve 1950 yılında kanundan çıkarıldı.",
-      "caption": "işledikleri toprağın sahibi olabilecekti. Ancak 17. madde hiç uygulanmadı ve 1950 yılında kanundan çıkarıldı.",
-      "key": [],
-      "scene": "photo",
-      "gorunen": "Resmî Gazete, 17. madde metni",
-      "bolumler": [
-        {
-          "start": 28.6,
-          "end": 31.78,
-          "n": 4
-        },
-        {
-          "start": 31.78,
-          "end": 32.82,
-          "n": 2
-        },
-        {
-          "start": 32.82,
-          "end": 35.56,
-          "n": 5
-        },
-        {
-          "start": 35.56,
-          "end": 37.8,
-          "n": 3
-        }
-      ],
-      "image": {
         "local": "assets/belgeler/177_rg6032_s2.jpg",
         "fit": "doldur",
         "hiz": 0.5,
@@ -313,11 +266,58 @@
       }
     },
     {
+      "say": "işledikleri toprağın sahibi olabilecekti. Ancak 17. madde hiç uygulanmadı ve 1950 yılında kanundan çıkarıldı.",
+      "caption": "işledikleri toprağın sahibi olabilecekti. Ancak 17. madde hiç uygulanmadı ve 1950 yılında kanundan çıkarıldı.",
+      "key": [],
+      "scene": "photo",
+      "gorunen": "harmanda çalışan köylü ve öküzler, tablo",
+      "bolumler": [
+        {
+          "start": 28.6,
+          "end": 31.78,
+          "n": 4
+        },
+        {
+          "start": 31.78,
+          "end": 32.82,
+          "n": 2
+        },
+        {
+          "start": 32.82,
+          "end": 35.56,
+          "n": 5
+        },
+        {
+          "start": 35.56,
+          "end": 37.8,
+          "n": 3
+        }
+      ],
+      "image": {
+        "local": "assets/belgeler/177_harman_tablo_1923.jpg",
+        "fit": "doldur",
+        "hiz": 1.0,
+        "kirp": [
+          0.5,
+          0,
+          1,
+          1
+        ],
+        "baslik": "\"Harman\", Namık İsmail, 1923, tablo (İstanbul Resim ve Heykel Müzesi) · kamu malı",
+        "kaynak": "\"Harman\", Namık İsmail, 1923, tablo (İstanbul Resim ve Heykel Müzesi) · kamu malı",
+        "lisans": "PD",
+        "onay": {
+          "renkli": "TEK1 18.12 03:04 (1 3 4 5 6 kullan; 6 = renkli Harman tablosu)",
+          "sure": "TEK1 18.12 12:5x (Sahneler 9-10 sn olsun)"
+        }
+      }
+    },
+    {
       "say": "Köylüye toprak dağıtıldı. Ancak dağıtılan topraklar ağırlıklı olarak devletindi. Ve tam da bu tartışmaların yaşandığı günlerde",
       "caption": "Köylüye toprak dağıtıldı. Ancak dağıtılan topraklar ağırlıklı olarak devletindi. Ve tam da bu tartışmaların yaşandığı günlerde",
       "key": [],
       "scene": "photo",
-      "gorunen": "Ulus gazetesi sayfası, tapu kadastro haberi",
+      "gorunen": "Taş duvarlı köy, toprak yolda yürüyen köylü kadın ve çocuk",
       "bolumler": [
         {
           "start": 37.8,
@@ -346,27 +346,20 @@
         }
       ],
       "image": {
-        "local": "assets/belgeler/177_ulus_19460525.jpg",
+        "local": "assets/belgeler/042_koy.jpg",
         "fit": "doldur",
-        "hiz": 0.5,
+        "hiz": 1.0,
         "kirp": [
-          0,
-          0,
-          1,
-          1
+          0.31,
+          0.04,
+          0.7,
+          0.96
         ],
-        "baslik": "Ulus gazetesi, 25 Mayıs 1946: \"Tapu kadastro işlerimiz modern usullerle yapılacak\" · kamu malı",
-        "kaynak": "Ulus gazetesi, 25 Mayıs 1946: \"Tapu kadastro işlerimiz modern usullerle yapılacak\" · kamu malı",
-        "lisans": "PD",
-        "yaklas": {
-          "hedef": [
-            0.86,
-            0.8
-          ],
-          "son": 0.4
-        },
+        "baslik": "Sultanhanı'nda köy, 1930'lar · Foto: Annemarie Schwarzenbach / İsviçre Ulusal Kütüphanesi",
+        "kaynak": "Sultanhanı. Foto: Annemarie Schwarzenbach / İsviçre Ulusal Kütüphanesi",
+        "lisans": "İsviçre Ulusal Kütüphanesi, Commons",
         "onay": {
-          "belge": "TEK1 18.12 03:04 (4 = Ulus 1946)",
+          "tekrar": "TEK1 18.12 15:3x (Evet, bu dizimle üret) #042",
           "sure": "TEK1 18.12 12:5x (Sahneler 9-10 sn olsun)"
         }
       }
@@ -376,7 +369,7 @@
       "caption": "siyasette başka bir gelişme yaşandı. Menderes, Bayar, Koraltan ve Köprülü",
       "key": [],
       "scene": "photo",
-      "gorunen": "Adnan Menderes portresi",
+      "gorunen": "Fuat Köprülü ve Adnan Menderes yan yana, takım elbiseli",
       "bolumler": [
         {
           "start": 46.4,
@@ -400,22 +393,19 @@
         }
       ],
       "image": {
-        "local": "assets/belgeler/177_menderes_1939.jpg",
+        "local": "assets/belgeler/177_nato_bakanlar.jpg",
         "fit": "doldur",
         "hiz": 1.0,
         "kirp": [
+          0.27,
           0,
-          0,
-          1,
+          0.83,
           1
         ],
-        "baslik": "Adnan Menderes, 1939, TBMM Albümü · kamu malı",
-        "kaynak": "Adnan Menderes, 1939, TBMM Albümü · kamu malı",
-        "lisans": "PD",
         "odak_y": 0.2,
-        "onay": {
-          "tekrar": "TEK1 18.12 14:0x (#096 tekrarı: Tekrar olarak kalsın)"
-        }
+        "baslik": "Fuat Köprülü ve Adnan Menderes, NATO toplantısı (1950'ler) · ABD Ulusal Arşivi, kamu malı",
+        "kaynak": "US National Archives 20002904 (DPLA), Commons",
+        "lisans": "PD"
       }
     },
     {
@@ -462,7 +452,7 @@
       "caption": "Demokrat Parti kuruldu. Sizce 17. madde uygulansaydı, Türkiye'de toprak düzeni değişir miydi yoksa bu kanun toprak reformu için",
       "key": [],
       "scene": "photo",
-      "gorunen": "Celal Bayar trenden inen araca yaklaşırken, şapkalı",
+      "gorunen": "Celal Bayar portresi, gözlüklü, takım elbiseli",
       "bolumler": [
         {
           "start": 58.1,
@@ -496,20 +486,21 @@
         }
       ],
       "image": {
-        "local": "assets/belgeler/177_bayar_1954.jpg",
+        "local": "assets/belgeler/096_bayar.jpg",
         "fit": "doldur",
         "hiz": 1.0,
         "kirp": [
-          0.12,
           0,
-          0.62,
+          0,
+          1,
           1
         ],
-        "baslik": "Celal Bayar, Almanya ziyareti, 1954 · Bundesarchiv B 145 Bild-F005558-0005, CC BY-SA 3.0 de",
-        "kaynak": "Celal Bayar, Almanya ziyareti, 1954 · Bundesarchiv B 145 Bild-F005558-0005, CC BY-SA 3.0 de",
-        "lisans": "Bundesarchiv B 145 Bild-F005558-0005, CC BY-SA 3.0 de",
-        "odak_y": 0.2,
+        "odak_y": 0.15,
+        "baslik": "Celal Bayar · TBMM Arşivi, kamu malı",
+        "kaynak": "Celal Bayar.jpg · Türkiye Büyük Millet Meclisi Arşivi (TBMM), Public domain",
+        "lisans": "PD",
         "onay": {
+          "tekrar": "TEK1 18.12 15:3x (Evet, bu dizimle üret) #096",
           "sure": "TEK1 18.12 12:5x (Sahneler 9-10 sn olsun)"
         }
       }
@@ -519,7 +510,7 @@
       "caption": "kaçırılmış bir fırsat mıydı? Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
       "key": [],
       "scene": "photo",
-      "gorunen": "1946 seçim haritası, kırmızı ve mor iller",
+      "gorunen": "Yaşlı köylü, duvar önünde ayakta",
       "bolumler": [
         {
           "start": 67.3,
@@ -548,20 +539,21 @@
         }
       ],
       "image": {
-        "local": "assets/belgeler/177_secim_haritasi_1946.jpg",
+        "local": "assets/belgeler/102_koylu_yasli.jpg",
         "fit": "doldur",
-        "hiz": 0.5,
+        "hiz": 1.0,
         "kirp": [
-          0.05,
-          0.15,
-          0.95,
-          0.9
+          0.1,
+          0.04,
+          0.86,
+          0.96
         ],
-        "baslik": "1946 milletvekili seçim sonuçları haritası (günümüz grafiği), Wikimedia Commons, CC BY-SA 4.0",
-        "kaynak": "1946 milletvekili seçim sonuçları haritası (günümüz grafiği), Wikimedia Commons, CC BY-SA 4.0",
-        "lisans": "1946 milletvekili seçim sonuçları haritası (günümüz grafiği), Wikimedia Commons, CC BY-SA 4.0",
+        "odak_y": 0.15,
+        "baslik": "Yaşlı bir Türk köylüsü, 1920'ler (renkli, siyah-beyaza çevrildi) · Frédéric Gadmer, Albert Kahn Müzesi, CC BY-SA 4.0",
+        "kaynak": "Frédéric Gadmer, Albert Kahn Müzesi, CC BY-SA 4.0",
+        "lisans": "CC BY-SA 4.0",
         "onay": {
-          "renkli": "TEK1 18.12 03:04 (5 = 1946 seçim haritası, renkli)",
+          "tekrar": "TEK1 18.12 15:3x (Evet, bu dizimle üret) #102",
           "sure": "TEK1 18.12 12:5x (Sahneler 9-10 sn olsun)"
         }
       }

@@ -1068,3 +1068,4 @@ ONAY 177 ses/video hazırlığı: TEK1 12:41 v2 metnin sesini gönderdi (senaryo
 - 18.12.2026 14:2x #177 video r275 teslim: TESLİM-177-OK-003d22 (r274 KeyError youtube_title, JSON alanları eklendi). Hesap: 3
 - ONAY 177 görsel arama tur 5 (ses-görsel uyuşmazlığı): TEK1 15:11 "bu video için görsel araması yap bakalım ne bulacaksın". Hesap: 3
 - 18.12.2026 15:2x #177 görsel tur 5+5b: 64 aday; kullanılabilir 1 (NARA Menderes+Köprülü, PD, 1948-67); TBMM2 1940lar ve bahçe TEKRAR (#147, #134); Haydarpaşa Marshall kaynağı reddit (blog/forum, elendi); Ağrı/Erzincan köy fotoğrafları karanlık manzara, tarih belirsiz, başlıkta etnik ad (elendi). Hesap: 3
+- ONAY 177 video yeniden üretim (yeni dizim): TEK1 15:3x "Evet, bu dizimle üret" (tekrar onayı: 042_koy, 096_bayar, 102_koylu_yasli). Hesap: 3
