@@ -1103,3 +1103,6 @@ ONAY 179 senaryo: TEK1 02:3x seçenekli soru "Evet, senaryoya geç". Hesap: 3
 - 179 ses geldi (TEK1 02:44, ElevenLabs Fatih Yıldırım), assets/ses/179_koy_enstituleri.mp3, sese dokunulmadı; transkript başlatıldı. Hesap: 3
 ONAY 179 video: TEK1 02:54 "Başla" (soru: "Bu planla videoyu başlatayım mı?"). Hesap: 3
 - 19.12.2026 04:14 (Hesap 3) Gece kontrolü: 13.12 04:21'den beri 320 kayıt (Hesap 1/2: 14), 1 HATA (Hesap 3 DIZIN.md #163'te), 2 UYARI (e-posta açık, Zernio eski satırlar), 1 SORU (Duet). Geçmiş yeniden yazılmamış (sığ klon). Hesap: 3
+ONAY 179 set: TEK1 20:37 "179 setleri ver". Hesap: 3
+- 19.12.2026 20:5x (Hesap 3) #179 set verildi (arastirma/set179.txt, kontrol.py set 0 hata, FB/IG 352 bayt; TESLİM-179-OK-8cfb7d). Kapak görselleri: 1 Yücel 1943, 2 1951 gizli oturum tutanağı s.36, 3 Kapadokya köylü kız 1935 (#079 tekrar); kontrol.py gorsel 0 hata. Önerilen kapak renk: başak sarısı #C29A3A / kara tahta grisi #3A4042; ton tozlu sınıf ışığı (son 5 kapakta sarı ailesi yok). Başlık TEK1 onayı bekleniyor. Hesap: 3
+- 179 kapak: TEK1 20:46 "2" → KÖY ENSTİTÜLERİ / KAPATILMADI MI?; kapak renk: başak sarısı #C29A3A / kara tahta grisi #3A4042; ton tozlu sınıf ışığı. Promptlar arastirma/179_kapak_prompt.txt + 179_kapak_tiktok_prompt.txt (kontrol.py kapak 0 hata). Hesap: 3
