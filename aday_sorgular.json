@@ -1,92 +1,34 @@
 {
  "bolum": "180",
- "tur": "2",
+ "tur": "3",
  "min_w": 600,
  "tekrar": 1,
  "sorgular": [
-  "Turkey in Photographs Ankara station",
-  "Haydarpasa terminal old photograph",
-  "Sirkeci gar eski",
-  "Ankara Bahnhof Türkei",
-  "Bundesarchiv Türkei Eisenbahn",
-  "Türkei Eisenbahn 1930",
-  "Anatolian railway train old photograph",
-  "matpc Turkey railway",
-  "pyjama de plage 1930",
-  "pyjama Agence Rol",
-  "Strandpyjama",
-  "beach pajamas 1931",
-  "pyjama 1932 mode",
-  "Prinkipo 1930",
-  "Heybeliada eski fotoğraf",
-  "Büyükada eski fotoğraf",
-  "Ali Çetinkaya",
-  "Nafia Vekaleti",
-  "Cumhuriyet gazetesi 1938",
-  "Son Telgraf gazetesi",
-  "Vakit gazetesi 1941",
-  "train compartment 1930s passengers",
-  "wagon-lit 1930",
-  "Orient Express 1930s"
+  "Bundesarchiv Bild Türkei",
+  "Bundesarchiv Bild Ankara",
+  "Bundesarchiv Bild Istanbul Bahnhof",
+  "Bundesarchiv Türkei 1938",
+  "Bundesarchiv Bild Haydarpascha",
+  "American Colony Photo Dept Turkey",
+  "American Colony Turkey railway",
+  "Haidar Pasha station",
+  "Istanbul 1935 American Colony",
+  "Ankara 1935 American Colony",
+  "Anatolische Bahn",
+  "Bagdadbahn Bahnhof",
+  "Haydarpaşa Garı eski",
+  "Sirkeci Garı eski",
+  "Konya station old",
+  "Istanbul Kadıköy 1930s",
+  "Büyükada 1935",
+  "Princes Islands 1930s",
+  "Istanbul 1930s people street",
+  "Ankara 1930s people",
+  "Turkey 1930s fashion",
+  "Türk kadını 1930lar",
+  "Atatürk dönemi plaj",
+  "Galata Bridge 1930s"
  ],
- "incele": [
-  "File:19 May Square, Ankara Railway Station, Railway Station Club, Building of Directorate General of State Railways, 1940s (16851288402).jpg",
-  "File:19 May Square, Ankara Railway Station, 1940s (16664879068).jpg",
-  "File:SelimSirriTarcan.jpg",
-  "File:Selim Sirri Tarcan.jpg",
-  "File:1950 06 26 Aksam Selim Sirri Tarcan.jpg",
-  "File:1930 03 07 Politika Selim Sirri Bey.jpg",
-  "File:Turkey. Ankara as seeing from train approaching city 1935.jpg",
-  "File:1930 08 03 Son Posta Moda.jpg",
-  "File:StateLibQld 1 197511 Woman posing at the seaside in her beach pyjamas, 1930-1940.jpg",
-  "File:VERA BOREA - Beach Pyjama Jumpsuit - 1935 July.png",
-  "File:Kings Hall HerneBay 1930s 024.jpg"
- ],
- "indir": [
-  {
-   "file": "File:19 May Square, Ankara Railway Station, Railway Station Club, Building of Directorate General of State Railways, 1940s (16851288402).jpg",
-   "ad": "180_ankara_gar_meydan_1940lar.jpg"
-  },
-  {
-   "file": "File:19 May Square, Ankara Railway Station, 1940s (16664879068).jpg",
-   "ad": "180_ankara_gar_fayton_1940lar.jpg"
-  },
-  {
-   "file": "File:SelimSirriTarcan.jpg",
-   "ad": "180_tarcan_portre_fesli.jpg"
-  },
-  {
-   "file": "File:Selim Sirri Tarcan.jpg",
-   "ad": "180_tarcan_portre_oturan.jpg"
-  },
-  {
-   "file": "File:1950 06 26 Aksam Selim Sirri Tarcan.jpg",
-   "ad": "180_tarcan_aksam_1950.jpg"
-  },
-  {
-   "file": "File:1930 03 07 Politika Selim Sirri Bey.jpg",
-   "ad": "180_tarcan_politika_1930.jpg"
-  },
-  {
-   "file": "File:Turkey. Ankara as seeing from train approaching city 1935.jpg",
-   "ad": "180_ankara_trenden_1935.jpg"
-  },
-  {
-   "file": "File:1930 08 03 Son Posta Moda.jpg",
-   "ad": "180_sonposta_moda_1930.jpg"
-  },
-  {
-   "file": "File:StateLibQld 1 197511 Woman posing at the seaside in her beach pyjamas, 1930-1940.jpg",
-   "ad": "180_plaj_pijamasi_qld.jpg"
-  },
-  {
-   "file": "File:VERA BOREA - Beach Pyjama Jumpsuit - 1935 July.png",
-   "ad": "180_plaj_pijamasi_1935.jpg"
-  },
-  {
-   "file": "File:Kings Hall HerneBay 1930s 024.jpg",
-   "ad": "180_kingshall_1930lar.jpg"
-  }
- ],
- "indir_genislik": 2000
+ "incele": [],
+ "indir": []
 }
