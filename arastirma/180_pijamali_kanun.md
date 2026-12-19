@@ -1,13 +1,13 @@
 # #180 Pijamalı Kanun: 1937 kanunu mu, 1938 tren yasağı mı — araştırma notu (Hesap 3, 19.12.2026 23:5x)
 
 ÖZET: 4 rapor geldi (arastirma/180_raporlar: chatgpt, genspark, superagent, manus). Doğrulama: 15 iddia; 5'i iki kaynakla okundu, 6'sı tek kaynak (okudum, sese ya girmez ya da kaynak adıyla girer), 2'si çıkarıldı, 2'si bulunamadı/yok. Ana sonuç: 1937 tarihli "Pijamalı Kanun" bulunamadı; belgeli olan Ekim 1938'de Nafia Vekâletinin trenlerde ve istasyonlarda pijama/gecelikle dolaşmayı yasaklaması. "Pijamalı Kanun" adının kaynağı hiçbir raporda ve okuduğum sayfalarda yok.
-GÖRSEL: tarama henüz yapılmadı (TEK1'in ayrı onayıyla). Aday belge: Vakit 16.8.1941 s.6 (levha metni + Turan Aziz Beler imzası), Son Telgraf 10.10.1938 s.3, Cumhuriyet 11.10.1938 s.2 haberleri; lisans kontrolü yapılmadı.
+GÖRSEL (tur 1-2, 20.12 00:1x): 87 aday (48 Commons sorgusu + 11 indirme + 2 gazete PDF'i). Elimizde kullanılabilir 6 (belge 2: Ulus 14.10.1938 s.5 ve Türk Sözü 16.10.1938 s.2 'Pijama mı, entari mi?' sayfaları; fotoğraf 4: Ankara'ya trenle yaklaşırken 1935 LOC (640 px, küçük), Selim Sırrı Tarcan Politika 1930 / Akşam 1950 / İdman 1914 portreleri). Tekrar: kontrol.py gorsel 13 dosya, 3 tekrar elendi (Ankara Garı 1940'lar a/b = #178, Son Posta Moda 1930 = #130); Commons adı grep 0. Elenen: günümüz istasyon/tren fotoğrafları, Paul Bonatz (konu dışı), yabancı plaj pijaması fotoğrafları (Fransa, Avustralya, İngiltere; temsili), Tarcan oturan portre (künyede 'own work', şüpheli). 1930'lar Türkiye'de tren içi, istasyon ya da pijamalı insan fotoğrafı: 0. Taranmadı: Europeana, Bundesarchiv (doğrudan), Gaste Arşivi sayfa görüntüleri.
 FB RİSKİ: düşük (kıyafet/görgü konusu; din-siyaset çerçevesi yok).
 
 Ben okudum (19.12 23:5x; Gaste Arşivi sayfalarının tam metnini WebFetch ile, Vakit 1941 s.6'yı tarayıcıda sayfa görüntüsünden gözle):
 - ST38 = Son Telgraf, 10.10.1938, s.3, "Yolcular pijama ve gecelik ile ..." — ben okudum (OCR)
 - CU38 = Cumhuriyet, 11.10.1938, s.2, "Trenlerde pijama giymek yasak" — ben okudum (OCR)
-- UL38 = Ulus, 14.10.1938, "Pijama mı, ... entari mi?" (İÜ EKOS PDF) — ben okudum, OCR bozuk; Nafia cümlesi parçalı
+- UL38 = Ulus, 14.10.1938, s.5, "Pijama mı, entari mi?" (İÜ EKOS PDF, belgeler dalı) — ben okudum (pdftotext); Nafia cümlesi okunuyor
 - VK41 = Vakit, 16.8.1941, s.6, "Bir tren yolcusunun müşahedeleri", imza Turan Aziz Beler — ben okudum (sayfa görüntüsü)
 - SP37 = Son Posta, 11.12.1937, s.2, "Sözün Kısası: Pijama" — ben okudum (OCR); yazar adı sayfada bu yazıya bağlanamadı
 - CU38b = Cumhuriyet, 27.6.1938, s.5, "Entariden pijamaya", Yazan: Selim Sırrı Tarcan — ben okudum (OCR)
@@ -22,7 +22,7 @@ Okunmadı: Resmî Gazete/Demiryolları Nizamnamesi metni, Türk Sözü 16.10.193
 ## Doğrulama
 | iddia | kaynak 1 | kaynak 2 | okudum/aktarım | durum |
 |---|---|---|---|---|
-| Ekim 1938'de Nafia Vekâleti yolcuların trende pijama ile dolaşmasını yasakladı | ST38 "pijama ve gecelik ile dolaşmalarını çirkin bulan Nafıa Vekâleti" | CU38 "Nafıa Vekâleti, yolcuların trende pijama ile gezmelerini menetmiştir" (+UL38 parçalı) | okudum | okundu |
+| Ekim 1938'de Nafia Vekâleti yolcuların trende pijama ile dolaşmasını yasakladı | ST38 "pijama ve gecelik ile dolaşmalarını çirkin bulan Nafıa Vekâleti" | CU38 "Nafıa Vekâleti, yolcuların trende pijama ile gezmelerini menetmiştir" + UL38 s.5 "Nafıa Vekaleti trenlerde yolcuların [pi]jama ile gezmelerini yasak etmiş" (PDF metni) | okudum | okundu |
 | Yasak trenleri ve istasyonları kapsıyordu; gecelik de yasaktı | ST38 "trenlerde ve istasyonlarda bu kıyafette dolaşılma[sını]" | VK41 levha: "Trenlerde ve istasyonlarda pijama veya gecelikle bulunmak veya dolaşmak yasaktır" | okudum | okundu |
 | 1941'de vagonlarda bu yasağı yazan levhalar asılıydı ama yolcular saat 21'e doğru bavuldan pijamasını çıkarıp giyiyordu ("Yazıyı okuyan çıkmıyor") | VK41 (Turan Aziz Beler) | — | okudum | tek kaynak (tanıklık; sadece "Vakit'te bir yolcu yazdı" diye, kaynak adıyla girer) |
 | Vakit 1941 yazısının yazarı Turan Aziz Beler; "Vedad Ürfi" aynı sayfadaki sinema ilanında "Film rejisörü" | VK41 sayfa görüntüsü: imza yazının sonunda "Turan Aziz Beler" | VK41 aynı sayfa: "FİLM REJİSÖRÜ VEDAD ÜRFİ" Beyoğlu Halk Sineması ilanı | okudum | okundu (ChatGPT yanlış; çelişki çözüldü) |
