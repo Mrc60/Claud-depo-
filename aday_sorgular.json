@@ -1,37 +1,41 @@
 {
- "bolum": "179",
- "tur": "3-indir",
- "min_w": 500,
+ "bolum": "180",
+ "tur": "1",
+ "min_w": 700,
  "tekrar": 1,
- "sorgular": [],
+ "sorgular": [
+  "Haydarpaşa station 1930s",
+  "Ankara railway station 1937",
+  "Ankara Garı 1930s",
+  "Sirkeci station 1930s",
+  "Turkish State Railways 1930s",
+  "TCDD steam locomotive 1930s",
+  "Turkey train passengers 1930s",
+  "Turkey in Photographs railway",
+  "Ankara Ekspresi",
+  "Turkey railway station 1940s",
+  "Büyükada 1930s",
+  "Büyükada iskele eski",
+  "Selim Sırrı Tarcan",
+  "Ali Çetinkaya Nafia",
+  "beach pyjamas 1930s",
+  "pyjamas 1930s fashion photograph",
+  "sleeping car 1930s train",
+  "Florya plajı 1930s",
+  "Moda plajı 1930s",
+  "Istanbul ferry 1930s",
+  "Ankara 1938 street",
+  "Istanbul street 1938",
+  "İzmit station old",
+  "Eskişehir station old"
+ ],
  "incele": [
-  "File:Lüleburgaz - Kepirtepe Köy Enstitüsü - 20250531133307.jpg",
-  "File:Lüleburgaz - Kepirtepe Köy Enstitüsü - 20250531134609.jpg",
-  "File:Lüleburgaz - Kepirtepe Köy Enstitüsü - 20250531135536.jpg",
-  "File:Lüleburgaz - Kepirtepe Köy Enstitüsü - 20250531133436.jpg",
-  "File:Lüleburgaz - Kepirtepe Köy Enstitüsü - 20250531133648.jpg"
+  "File:Turkey. Ankara as seeing from train approaching city 1935.jpg",
+  "File:1930 08 03 Son Posta Moda.jpg",
+  "File:1936 Türkiye demiryolları haritası.jpg",
+  "File:StateLibQld 1 197511 Woman posing at the seaside in her beach pyjamas, 1930-1940.jpg",
+  "File:VERA BOREA - Beach Pyjama Jumpsuit - 1935 July.png",
+  "File:Kings Hall HerneBay 1930s 024.jpg"
  ],
- "indir": [
-  {
-   "file": "File:Lüleburgaz - Kepirtepe Köy Enstitüsü - 20250531133307.jpg",
-   "ad": "179_kepirtepe_1.jpg"
-  },
-  {
-   "file": "File:Lüleburgaz - Kepirtepe Köy Enstitüsü - 20250531134609.jpg",
-   "ad": "179_kepirtepe_8.jpg"
-  },
-  {
-   "file": "File:Lüleburgaz - Kepirtepe Köy Enstitüsü - 20250531135536.jpg",
-   "ad": "179_kepirtepe_12.jpg"
-  },
-  {
-   "file": "File:Lüleburgaz - Kepirtepe Köy Enstitüsü - 20250531133436.jpg",
-   "ad": "179_kepirtepe_25.jpg"
-  },
-  {
-   "file": "File:Lüleburgaz - Kepirtepe Köy Enstitüsü - 20250531133648.jpg",
-   "ad": "179_kepirtepe_26.jpg"
-  }
- ],
- "indir_genislik": 2400
+ "indir": []
 }

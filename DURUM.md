@@ -1112,3 +1112,4 @@ ONAY 180 konu + araştırma promptu (Pijamalı Kanun 1937): TEK1 21:02 "4" (seç
 - 19.12.2026 21:06 (Hesap 3) #179 TikTok kapanış sorusu yorumu görevi trig_01BQhi4DSdkmN3AiGqeUJNvT (20.12 08:37). Hesap: 3
 ONAY 180 doğrulama: TEK1 23:47 "Doğrulamaya geç". Hesap: 3
 - 19.12.2026 23:5x (Hesap 3) #180 doğrulama bitti: arastirma/180_pijamali_kanun.md (15 iddia: 5 iki kaynakla okundu, 6 tek kaynak, 2 çıkarıldı, 2 bulunamadı/yok); 4 rapor arastirma/180_raporlar/. Vakit 1941 yazarı Turan Aziz Beler (ChatGPT "Vedad Ürfi" yanlış, sinema ilanı). Cumhuriyet 27.6.1938 yazısı Selim Sırrı Tarcan (Superagent yanlış). kontrol.py arastirma 180: 1 hata (görsel taraması yapılmadı; ayrı onay). Senaryo yok. Hesap: 3
+ONAY 180 görsel tarama: TEK1 23:55 "Görsel taramasına geç". Hesap: 3
