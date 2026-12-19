@@ -1,27 +1,18 @@
 {
  "bolum": "180",
- "tur": "3-indir",
+ "tur": "3b",
  "min_w": 600,
  "tekrar": 1,
- "sorgular": [],
- "incele": [
-  "File:Turkey. Ankara. Main boulevard to Yeni Shehir showing government buildings 1935.jpg",
-  "File:Sirkeci Garı, eski.jpg",
-  "File:Sirkeci-gari-sebah-and-joaillier.jpg"
+ "sorgular": [
+  "Fortepan 226650",
+  "Fortepan 165591",
+  "Fortepan 165584",
+  "Fortepan 165582",
+  "Fortepan 226654",
+  "Fortepan Haydarpaşa",
+  "Fortepan Isztambul 1933",
+  "Fortepan Törökország"
  ],
- "indir": [
-  {
-   "file": "File:Turkey. Ankara. Main boulevard to Yeni Shehir showing government buildings 1935.jpg",
-   "ad": "180_ankara_bulvar_1935.jpg"
-  },
-  {
-   "file": "File:Sirkeci Garı, eski.jpg",
-   "ad": "180_sirkeci_gar_eski.jpg"
-  },
-  {
-   "file": "File:Sirkeci-gari-sebah-and-joaillier.jpg",
-   "ad": "180_sirkeci_gar_sebah.jpg"
-  }
- ],
- "indir_genislik": 2000
+ "incele": [],
+ "indir": []
 }
