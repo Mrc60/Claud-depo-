@@ -1,34 +1,27 @@
 {
  "bolum": "180",
- "tur": "3",
+ "tur": "3-indir",
  "min_w": 600,
  "tekrar": 1,
- "sorgular": [
-  "Bundesarchiv Bild Türkei",
-  "Bundesarchiv Bild Ankara",
-  "Bundesarchiv Bild Istanbul Bahnhof",
-  "Bundesarchiv Türkei 1938",
-  "Bundesarchiv Bild Haydarpascha",
-  "American Colony Photo Dept Turkey",
-  "American Colony Turkey railway",
-  "Haidar Pasha station",
-  "Istanbul 1935 American Colony",
-  "Ankara 1935 American Colony",
-  "Anatolische Bahn",
-  "Bagdadbahn Bahnhof",
-  "Haydarpaşa Garı eski",
-  "Sirkeci Garı eski",
-  "Konya station old",
-  "Istanbul Kadıköy 1930s",
-  "Büyükada 1935",
-  "Princes Islands 1930s",
-  "Istanbul 1930s people street",
-  "Ankara 1930s people",
-  "Turkey 1930s fashion",
-  "Türk kadını 1930lar",
-  "Atatürk dönemi plaj",
-  "Galata Bridge 1930s"
+ "sorgular": [],
+ "incele": [
+  "File:Turkey. Ankara. Main boulevard to Yeni Shehir showing government buildings 1935.jpg",
+  "File:Sirkeci Garı, eski.jpg",
+  "File:Sirkeci-gari-sebah-and-joaillier.jpg"
  ],
- "incele": [],
- "indir": []
+ "indir": [
+  {
+   "file": "File:Turkey. Ankara. Main boulevard to Yeni Shehir showing government buildings 1935.jpg",
+   "ad": "180_ankara_bulvar_1935.jpg"
+  },
+  {
+   "file": "File:Sirkeci Garı, eski.jpg",
+   "ad": "180_sirkeci_gar_eski.jpg"
+  },
+  {
+   "file": "File:Sirkeci-gari-sebah-and-joaillier.jpg",
+   "ad": "180_sirkeci_gar_sebah.jpg"
+  }
+ ],
+ "indir_genislik": 2000
 }
