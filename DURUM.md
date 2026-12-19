@@ -1106,3 +1106,4 @@ ONAY 179 video: TEK1 02:54 "Başla" (soru: "Bu planla videoyu başlatayım mı?"
 ONAY 179 set: TEK1 20:37 "179 setleri ver". Hesap: 3
 - 19.12.2026 20:5x (Hesap 3) #179 set verildi (arastirma/set179.txt, kontrol.py set 0 hata, FB/IG 352 bayt; TESLİM-179-OK-8cfb7d). Kapak görselleri: 1 Yücel 1943, 2 1951 gizli oturum tutanağı s.36, 3 Kapadokya köylü kız 1935 (#079 tekrar); kontrol.py gorsel 0 hata. Önerilen kapak renk: başak sarısı #C29A3A / kara tahta grisi #3A4042; ton tozlu sınıf ışığı (son 5 kapakta sarı ailesi yok). Başlık TEK1 onayı bekleniyor. Hesap: 3
 - 179 kapak: TEK1 20:46 "2" → KÖY ENSTİTÜLERİ / KAPATILMADI MI?; kapak renk: başak sarısı #C29A3A / kara tahta grisi #3A4042; ton tozlu sınıf ışığı. Promptlar arastirma/179_kapak_prompt.txt + 179_kapak_tiktok_prompt.txt (kontrol.py kapak 0 hata). Hesap: 3
+ONAY 179 zernio plan: TEK1 20:56 "Sabah 08 30 a planla". Hesap: 3
