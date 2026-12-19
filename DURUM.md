@@ -1120,3 +1120,5 @@ ONAY 180 Fortepan tekrar denemesi: TEK1 00:40 "1" (seçenekli soru: "#180 görse
 - 20.12.2026 00:4x (Hesap 3) #180 BEKLEYEN İŞ: Fortepan sunucusu (mandadb.hu) 00:4x'te yine yanıt vermedi. Sıradaki oturum belgeler.txt'ye şu 5 satırı koyup belge-indir.yml ile dener (adf0c4e'deki liste): Haydarpaşa Garı 1934 (Fortepan 226650), İstanbul 1933 (165591, 165584, 165582), Yüksek Kaldırım 1934 (226654); adresler git show adf0c4e:belgeler.txt. İnince kontrol.py gorsel + grep + panoda göz, Fortepan bağışçı adı künyeye. Elde 7 kullanılabilir görsel: /mnt/project-files/180/gorsel_tur3. Senaryo yok. Hesap: 3
 ONAY 180 Fortepan tekrar denemesi 2: TEK1 01:16 "Fortepan'ı dene". Hesap: 3
 - 20.12.2026 01:1x (Hesap 3) #180 Fortepan 2. deneme: mandadb.hu yine yanıt vermedi (connection timeout). Bekleyen iş aynı (98f944c satırı). Hesap: 3
+ONAY 180 Fortepan tekrar denemesi 3: TEK1 01:39 "Tekrar bak". Hesap: 3
+- 20.12.2026 01:4x (Hesap 3) #180 Fortepan 3. deneme: mandadb.hu yine yanıt vermedi (connection timeout). Bekleyen iş aynı (98f944c satırı). Hesap: 3
