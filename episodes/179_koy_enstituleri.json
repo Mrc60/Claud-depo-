@@ -1,0 +1,735 @@
+{
+ "series": "Sıradan Değil",
+ "voice": "ana",
+ "takip_cagrisi": false,
+ "surum": 1,
+ "episode": 179,
+ "slug": "koy_enstituleri",
+ "title": "Köy Enstitüleri",
+ "youtube_title": "",
+ "youtube_description": "",
+ "sources": [
+  "3803 sayılı Kanun (1940)",
+  "6234 sayılı Kanun (1954)",
+  "TBMM Tutanak Dergisi 19.11.1951",
+  "Büyüktolu ve Ateş 2024",
+  "Türk Maarif Ansiklopedisi",
+  "MEB OGM Hasanoğlan"
+ ],
+ "acilis": "KAPATILDI MI?\nKANUN BAŞKA DİYOR",
+ "dis_ses": {
+  "file": "assets/ses/179_koy_enstituleri.mp3",
+  "kesimler": [
+   [
+    [
+     0.0,
+     4.7
+    ]
+   ],
+   [
+    [
+     4.7,
+     9.3
+    ]
+   ],
+   [
+    [
+     9.3,
+     14.6
+    ]
+   ],
+   [
+    [
+     14.6,
+     19.2
+    ]
+   ],
+   [
+    [
+     19.2,
+     23.7
+    ]
+   ],
+   [
+    [
+     23.7,
+     30.8
+    ]
+   ],
+   [
+    [
+     30.8,
+     35.7
+    ]
+   ],
+   [
+    [
+     35.7,
+     40.2
+    ]
+   ],
+   [
+    [
+     40.2,
+     45.1
+    ]
+   ],
+   [
+    [
+     45.1,
+     50.6
+    ]
+   ],
+   [
+    [
+     50.6,
+     57.1
+    ]
+   ],
+   [
+    [
+     57.1,
+     62.0
+    ]
+   ],
+   [
+    [
+     62.0,
+     66.6
+    ]
+   ],
+   [
+    [
+     66.6,
+     71.3
+    ]
+   ],
+   [
+    [
+     71.3,
+     76.1
+    ]
+   ],
+   [
+    [
+     76.1,
+     81.08
+    ]
+   ]
+  ]
+ },
+ "segments": [
+  {
+   "say": "Köy Enstitüleri 1954te kapatıldı deniyor ama o",
+   "caption": "Köy Enstitüleri 1954'te kapatıldı deniyor ama o",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kepirtepe Köy Enstitüsü binası ve önündeki anıt (günümüz, renkli)",
+   "bolumler": [
+    {
+     "start": 0.0,
+     "end": 3.64,
+     "n": 5
+    },
+    {
+     "start": 3.64,
+     "end": 4.7,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/179_kepirtepe_1.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Kepirtepe Köy Enstitüsü, Lüleburgaz (günümüz, 2025) · Sadrettin, Wikimedia Commons, CC BY-SA 4.0",
+    "lisans": "CC BY-SA 4.0",
+    "onay": {
+     "renkli": "TEK1 19.12 02:54 (Başla: plan onaylı) günümüz renkli"
+    },
+    "kaynak": "Kepirtepe Köy Enstitüsü, Lüleburgaz (günümüz, 2025) · Sadrettin, Wikimedia Commons, CC BY-SA 4.0"
+   }
+  },
+  {
+   "say": "yıl çıkan kanunda kapatıldı kelimesi bile geçmiyor. Hikâye",
+   "caption": "yıl çıkan kanunda kapatıldı kelimesi bile geçmiyor. Hikâye",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "1954 kanunu, 1. madde: ilköğretmen okulları adı altında birleştirilmiştir",
+   "bolumler": [
+    {
+     "start": 4.7,
+     "end": 7.28,
+     "n": 5
+    },
+    {
+     "start": 7.28,
+     "end": 8.82,
+     "n": 2
+    },
+    {
+     "start": 8.82,
+     "end": 9.3,
+     "n": 1
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/179_kanun6234.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "6234 sayılı Kanun, kabul 27.1.1954, Resmî Gazete 4.2.1954 sayı 8625 · TBMM Kanunlar Dergisi, kamu malı",
+    "lisans": "PD",
+    "yaklas": {
+     "hedef": [
+      0.5,
+      0.2
+     ],
+     "son": 0.4
+    },
+    "kaynak": "6234 sayılı Kanun, kabul 27.1.1954, Resmî Gazete 4.2.1954 sayı 8625 · TBMM Kanunlar Dergisi, kamu malı"
+   }
+  },
+  {
+   "say": "1940ta başladı. Amaç, köylere öğretmen yetiştirmekti.",
+   "caption": "1940'ta başladı. Amaç, köylere öğretmen yetiştirmekti.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Gazi Enstitüsü'nde öğretmen adayları derste, 1930'lar",
+   "bolumler": [
+    {
+     "start": 9.3,
+     "end": 11.44,
+     "n": 2
+    },
+    {
+     "start": 11.44,
+     "end": 12.1,
+     "n": 1
+    },
+    {
+     "start": 12.1,
+     "end": 14.6,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/175_gazi_ders.jpg",
+    "baslik": "Gazi Enstitüsü'nde ders, 1930'lar · Oguloncel, CC BY-SA 4.0",
+    "lisans": "CC BY-SA 4.0",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "kaynak": "Gazi Enstitüsü'nde ders, 1930'lar · Oguloncel, CC BY-SA 4.0",
+    "onay": {
+     "tekrar": "TEK1 19.12 02:54 (Başla: plan onaylı) depo tekrarı #175"
+    }
+   }
+  },
+  {
+   "say": "Köy çocukları seçilerek enstitülere alındı. Mezun olan öğretmenler ise",
+   "caption": "Köy çocukları seçilerek enstitülere alındı. Mezun olan öğretmenler ise",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "köyde kadınlar ve çocuklar, 1930'lar",
+   "bolumler": [
+    {
+     "start": 14.6,
+     "end": 17.52,
+     "n": 5
+    },
+    {
+     "start": 17.52,
+     "end": 19.2,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/079_kadincocuk1935.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "baslik": "Kapadokya'da kadınlar ve çocuklar, 1935 · Whiting ve Matson, Library of Congress",
+    "kaynak": "Kapadokya'da kadınlar ve çocuklar, 1935 · Whiting ve Matson, Library of Congress",
+    "lisans": "PD",
+    "kirp": [
+     0,
+     0.0,
+     1.0,
+     1.0
+    ],
+    "onay": {
+     "tekrar": "TEK1 19.12 02:54 (Başla: plan onaylı) depo tekrarı #174"
+    }
+   }
+  },
+  {
+   "say": "bakanlığın gösterdiği yerde yirmi yıl çalışmak zorundaydı. Asıl",
+   "caption": "bakanlığın gösterdiği yerde yirmi yıl çalışmak zorundaydı. Asıl",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Sultanhanı'nda bir köy, 1930'lar",
+   "bolumler": [
+    {
+     "start": 19.2,
+     "end": 21.6,
+     "n": 5
+    },
+    {
+     "start": 21.6,
+     "end": 23.46,
+     "n": 2
+    },
+    {
+     "start": 23.46,
+     "end": 23.7,
+     "n": 1
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/042_koy.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.31,
+     0.04,
+     0.7,
+     0.96
+    ],
+    "baslik": "Sultanhanı'nda köy, 1930'lar · Foto: Annemarie Schwarzenbach / İsviçre Ulusal Kütüphanesi",
+    "kaynak": "Sultanhanı. Foto: Annemarie Schwarzenbach / İsviçre Ulusal Kütüphanesi",
+    "lisans": "İsviçre Ulusal Kütüphanesi, Commons",
+    "onay": {
+     "tekrar": "TEK1 19.12 02:54 (Başla: plan onaylı) depo tekrarı #177"
+    }
+   }
+  },
+  {
+   "say": "değişim 1954ten önce başladı. 1946 seçimlerinden sonra bakan değişti.",
+   "caption": "değişim 1954'ten önce başladı. 1946 seçimlerinden sonra bakan değişti.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Hasan Âli Yücel portresi",
+   "bolumler": [
+    {
+     "start": 23.7,
+     "end": 26.44,
+     "n": 4
+    },
+    {
+     "start": 26.44,
+     "end": 30.8,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/179_yucel_1943.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Hasan Âli Yücel, Millî Eğitim Bakanı 1938-1946 · TBMM Albümü, kamu malı",
+    "lisans": "PD",
+    "odak_y": 0.3,
+    "kaynak": "Hasan Âli Yücel, Millî Eğitim Bakanı 1938-1946 · TBMM Albümü, kamu malı"
+   }
+  },
+  {
+   "say": "İsmail Hakkı Tonguç ve ekibi görevden uzaklaştırıldı. 1947de",
+   "caption": "İsmail Hakkı Tonguç ve ekibi görevden uzaklaştırıldı. 1947'de",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kepirtepe Köy Enstitüsü binası, yan cephe (günümüz, renkli)",
+   "bolumler": [
+    {
+     "start": 30.8,
+     "end": 32.44,
+     "n": 5
+    },
+    {
+     "start": 32.44,
+     "end": 34.88,
+     "n": 2
+    },
+    {
+     "start": 34.88,
+     "end": 35.7,
+     "n": 1
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/179_kepirtepe_26.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Kepirtepe Köy Enstitüsü, Lüleburgaz (günümüz, 2025) · Sadrettin, Wikimedia Commons, CC BY-SA 4.0",
+    "lisans": "CC BY-SA 4.0",
+    "onay": {
+     "renkli": "TEK1 19.12 02:54 (Başla: plan onaylı) günümüz renkli",
+     "temsili": "TEK1 19.12 02:54 (Başla: plan onaylı) Tonguç fotoğrafı yok"
+    },
+    "kaynak": "Kepirtepe Köy Enstitüsü, Lüleburgaz (günümüz, 2025) · Sadrettin, Wikimedia Commons, CC BY-SA 4.0"
+   }
+  },
+  {
+   "say": "Hasanoğlan Yüksek Köy Enstitüsü kapatıldı. 1950de",
+   "caption": "Hasanoğlan Yüksek Köy Enstitüsü kapatıldı. 1950'de",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kepirtepe Köy Enstitüsü, boş koridor (günümüz, renkli)",
+   "bolumler": [
+    {
+     "start": 35.7,
+     "end": 39.36,
+     "n": 5
+    },
+    {
+     "start": 39.36,
+     "end": 40.2,
+     "n": 1
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/179_kepirtepe_8.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Kepirtepe Köy Enstitüsü, Lüleburgaz (günümüz, 2025) · Sadrettin, Wikimedia Commons, CC BY-SA 4.0",
+    "lisans": "CC BY-SA 4.0",
+    "onay": {
+     "renkli": "TEK1 19.12 02:54 (Başla: plan onaylı) günümüz renkli",
+     "temsili": "TEK1 19.12 02:54 (Başla: plan onaylı) Hasanoğlan fotoğrafı yok"
+    },
+    "kaynak": "Kepirtepe Köy Enstitüsü, Lüleburgaz (günümüz, 2025) · Sadrettin, Wikimedia Commons, CC BY-SA 4.0"
+   }
+  },
+  {
+   "say": "kız öğrenciler ayrı okullara gönderildi. 1946da bakan olan",
+   "caption": "kız öğrenciler ayrı okullara gönderildi. 1946'da bakan olan",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Bakırköy'de kız ve erkek öğrencilerin birlikte olduğu sınıf, 1931",
+   "bolumler": [
+    {
+     "start": 40.2,
+     "end": 43.62,
+     "n": 5
+    },
+    {
+     "start": 43.62,
+     "end": 45.1,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/175_bakirkoy_1931_sb.jpg",
+    "baslik": "Bakırköy Birinci İlkokulu beşinci sınıf, 1931 · Yeni Gün, Wikimedia Commons, kamu malı",
+    "lisans": "PD",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "kaynak": "Bakırköy Birinci İlkokulu beşinci sınıf, 1931 · Yeni Gün, Wikimedia Commons, kamu malı",
+    "onay": {
+     "tekrar": "TEK1 19.12 02:54 (Başla: plan onaylı) depo tekrarı #175"
+    }
+   }
+  },
+  {
+   "say": "Reşat Şemsettin Sirer 1951de Meclisin gizli oturumunda şöyle dedi.",
+   "caption": "Reşat Şemsettin Sirer 1951'de Meclisin gizli oturumunda şöyle dedi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "TBMM binası, 1940'lar",
+   "bolumler": [
+    {
+     "start": 45.1,
+     "end": 48.82,
+     "n": 5
+    },
+    {
+     "start": 48.82,
+     "end": 50.6,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/147_tbmm_bina_1940lar.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0.41,
+     0.0,
+     0.83,
+     1.0
+    ],
+    "odak_y": 0.4,
+    "baslik": "TBMM binası, 1940'lar · Basın Yayın Genel Müdürlüğü arşivi",
+    "kaynak": "TBMM Tutanak Dergisi, D.VIII C.17 B.57, 18.3.1949",
+    "lisans": "Kamu malı (resmî tutanak)",
+    "onay": {
+     "tekrar": "TEK1 19.12 02:54 (Başla: plan onaylı) depo tekrarı #147"
+    }
+   }
+  },
+  {
+   "say": "500 kişi kadrodan 400 kişiyi ayırırken hiçbir taraftan güçlük görmedim.",
+   "caption": "500 kişi kadrodan 400 kişiyi ayırırken hiçbir taraftan güçlük görmedim.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "1951 gizli oturum tutanağı, Sirer'in sözü",
+   "bolumler": [
+    {
+     "start": 50.6,
+     "end": 53.42,
+     "n": 5
+    },
+    {
+     "start": 53.42,
+     "end": 57.1,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/179_tutanak_1951_s36.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "TBMM Tutanak Dergisi, 19 Kasım 1951 gizli oturum, s.36 · kamu malı",
+    "lisans": "PD",
+    "yaklas": {
+     "hedef": [
+      0.75,
+      0.07
+     ],
+     "son": 0.4
+    },
+    "kaynak": "TBMM Tutanak Dergisi, 19 Kasım 1951 gizli oturum, s.36 · kamu malı"
+   }
+  },
+  {
+   "say": "1954te ise kanun çıktı. Köy Enstitüleri ilköğretmen okulları ile",
+   "caption": "1954'te ise kanun çıktı. Köy Enstitüleri ilköğretmen okulları ile",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Gazi Terbiye Enstitüsü binası, Ankara, 1930'lar",
+   "bolumler": [
+    {
+     "start": 57.1,
+     "end": 59.42,
+     "n": 3
+    },
+    {
+     "start": 59.42,
+     "end": 62.0,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/175_gazi_bina.jpg",
+    "baslik": "Gazi Terbiye Enstitüsü, Ankara, 1930'lar · Basın Yayın Genel Müdürlüğü",
+    "lisans": "PD",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "kaynak": "Gazi Terbiye Enstitüsü, Ankara, 1930'lar · Basın Yayın Genel Müdürlüğü",
+    "onay": {
+     "tekrar": "TEK1 19.12 02:54 (Başla: plan onaylı) depo tekrarı #175"
+    }
+   }
+  },
+  {
+   "say": "birleştirildi ve isimleri mevzuattan kaldırıldı. Sizce bu",
+   "caption": "birleştirildi ve isimleri mevzuattan kaldırıldı. Sizce bu",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kepirtepe Köy Enstitüsü, harap bir sınıf (günümüz, renkli)",
+   "bolumler": [
+    {
+     "start": 62.0,
+     "end": 65.76,
+     "n": 5
+    },
+    {
+     "start": 65.76,
+     "end": 66.6,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/179_kepirtepe_12.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Kepirtepe Köy Enstitüsü, Lüleburgaz (günümüz, 2025) · Sadrettin, Wikimedia Commons, CC BY-SA 4.0",
+    "lisans": "CC BY-SA 4.0",
+    "onay": {
+     "renkli": "TEK1 19.12 02:54 (Başla: plan onaylı) günümüz renkli"
+    },
+    "kaynak": "Kepirtepe Köy Enstitüsü, Lüleburgaz (günümüz, 2025) · Sadrettin, Wikimedia Commons, CC BY-SA 4.0"
+   }
+  },
+  {
+   "say": "okullar eğitim anlayışını değiştirmek için mi dönüştürüldü yoksa siyasi",
+   "caption": "okullar eğitim anlayışını değiştirmek için mi dönüştürüldü yoksa siyasi",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kapadokya'da genç bir köy kızı, 1935",
+   "bolumler": [
+    {
+     "start": 66.6,
+     "end": 68.94,
+     "n": 5
+    },
+    {
+     "start": 68.94,
+     "end": 71.3,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/079_kiz1935.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0.001,
+     1,
+     0.999
+    ],
+    "baslik": "Genç köylü kız, 1930'lar",
+    "kaynak": "Genç köylü kız, 1930'lar",
+    "lisans": "Kamu malı",
+    "odak_y": 0.05,
+    "onay": {
+     "tekrar": "TEK1 19.12 02:54 (Başla: plan onaylı) depo tekrarı #160"
+    }
+   }
+  },
+  {
+   "say": "tartışmaların kurbanı mı oldu? Düşüncelerinizi yorumlarda paylaşın.",
+   "caption": "tartışmaların kurbanı mı oldu? Düşüncelerinizi yorumlarda paylaşın.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "sokakta oynayan köy çocukları, 1960'lar",
+   "bolumler": [
+    {
+     "start": 71.3,
+     "end": 73.72,
+     "n": 4
+    },
+    {
+     "start": 73.72,
+     "end": 76.1,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/091_cocuklar.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Köy çocukları, Türkiye, 1960'lar · Etnografiska museet (SMVK), CC0",
+    "kaynak": "Etnografiska museet (SMVK), CC0",
+    "lisans": "CC0",
+    "onay": {
+     "tekrar": "TEK1 19.12 02:54 (Başla: plan onaylı) depo tekrarı #160"
+    }
+   }
+  },
+  {
+   "say": "Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "caption": "Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "yaşlı bir köylü, 1920'ler",
+   "bolumler": [
+    {
+     "start": 76.1,
+     "end": 77.84,
+     "n": 3
+    },
+    {
+     "start": 77.84,
+     "end": 80.34,
+     "n": 5
+    },
+    {
+     "start": 80.34,
+     "end": 81.08,
+     "n": 1
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/102_koylu_yasli.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.1,
+     0.04,
+     0.86,
+     0.96
+    ],
+    "odak_y": 0.15,
+    "baslik": "Yaşlı bir Türk köylüsü, 1920'ler (renkli, siyah-beyaza çevrildi) · Frédéric Gadmer, Albert Kahn Müzesi, CC BY-SA 4.0",
+    "kaynak": "Frédéric Gadmer, Albert Kahn Müzesi, CC BY-SA 4.0",
+    "lisans": "CC BY-SA 4.0",
+    "onay": {
+     "tekrar": "TEK1 19.12 02:54 (Başla: plan onaylı) depo tekrarı #177"
+    }
+   }
+  }
+ ]
+}
