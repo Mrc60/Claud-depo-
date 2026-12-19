@@ -1102,3 +1102,4 @@ ONAY 179 senaryo: TEK1 02:3x seçenekli soru "Evet, senaryoya geç". Hesap: 3
 - 19.12.2026 02:4x (Hesap 3) #179 senaryo v2 = TEK1 metni düzeltilmiş (Sirer 'dönemin bakanı' → '1946da bakan olan'; ara soru çıkarıldı; kesmeler; sabit kapanış). 130 kelime ~76 sn. TEK1 onayı bekleniyor. Hesap: 3
 - 179 ses geldi (TEK1 02:44, ElevenLabs Fatih Yıldırım), assets/ses/179_koy_enstituleri.mp3, sese dokunulmadı; transkript başlatıldı. Hesap: 3
 ONAY 179 video: TEK1 02:54 "Başla" (soru: "Bu planla videoyu başlatayım mı?"). Hesap: 3
+- 19.12.2026 04:14 (Hesap 3) Gece kontrolü: 13.12 04:21'den beri 320 kayıt (Hesap 1/2: 14), 1 HATA (Hesap 3 DIZIN.md #163'te), 2 UYARI (e-posta açık, Zernio eski satırlar), 1 SORU (Duet). Geçmiş yeniden yazılmamış (sığ klon). Hesap: 3
