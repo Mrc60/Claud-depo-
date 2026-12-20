@@ -1,30 +1,32 @@
 {
  "bolum": "180",
- "tur": "4",
+ "tur": "5-indir",
  "min_w": 600,
  "tekrar": 1,
- "sorgular": [
-  "Eisenbahn Abteil 1930",
-  "Bundesarchiv Schlafwagen",
-  "Mitropa Schlafwagen",
-  "Speisewagen 1930er",
-  "Taurus Express",
-  "Toros Ekspresi",
-  "Simplon Orient Express Istanbul",
-  "Compagnie Internationale des Wagons-Lits voiture 1930",
-  "Haydarpaşa iskelesi eski",
-  "Kadıköy iskelesi eski",
-  "Istanbul suburban train old",
-  "Gare de Haydar Pacha carte postale",
-  "Ülkü vapuru",
-  "Denizyolları vapur eski",
-  "Gülcemal vapuru",
-  "ship deck passengers 1930s",
-  "Nationaal Archief strandpyjama",
-  "pyjama 1930 Agence Meurisse",
-  "Moda Kadıköy 1930",
-  "Yeşilköy istasyonu eski"
+ "sorgular": [],
+ "incele": [
+  "File:1950 06 26 Aksam Selim Sirri Tarcan.jpg",
+  "File:Bundesarchiv Bild 137-041150, Türkei, Bagdadbahn.jpg",
+  "File:Im Speisewagen - LABW - Staatsarchiv Freiburg W 134 Nr. 003406.jpg",
+  "File:Im Speisewagen - LABW - Staatsarchiv Freiburg W 134 Nr. 003407A.jpg"
  ],
- "incele": [],
- "indir": []
+ "indir": [
+  {
+   "file": "File:1950 06 26 Aksam Selim Sirri Tarcan.jpg",
+   "ad": "180_tarcan_aksam1950.jpg"
+  },
+  {
+   "file": "File:Bundesarchiv Bild 137-041150, Türkei, Bagdadbahn.jpg",
+   "ad": "180_bagdadbahn_turkei.jpg"
+  },
+  {
+   "file": "File:Im Speisewagen - LABW - Staatsarchiv Freiburg W 134 Nr. 003406.jpg",
+   "ad": "180_speisewagen_a.jpg"
+  },
+  {
+   "file": "File:Im Speisewagen - LABW - Staatsarchiv Freiburg W 134 Nr. 003407A.jpg",
+   "ad": "180_speisewagen_b.jpg"
+  }
+ ],
+ "indir_genislik": 2000
 }
