@@ -1130,3 +1130,5 @@ ONAY 180 Fortepan tekrar denemesi 3: TEK1 01:39 "Tekrar bak". Hesap: 3
 - ONAY 180 senaryo: TEK1 16:46 "Senaryoya geç" (soru: "#180 Pijamalı Kanun senaryosuna geçeyim mi?"; kontrol.py arastirma 180: 0 hata). Hesap: 3
 - ONAY 180 tek kaynak: TEK1 16:48 "İkisi de kaynak adıyla girsin" (seçenekli soru: Vakit 1941 levha tanıklığı + Akşam 1952 "kanun maddesine lüzum yoktur"; tek kaynak, kaynak adıyla). Hesap: 3
 - 20.12.2026 16:5x (Hesap 3) #180 senaryo v1 yazıldı (151 kelime, ~89 sn), kaynak tablosu + 3 kontrol temiz, tek kaynak 2 satır (VK41, AK52) ONAY 16:48; TESLİM-180-OK-c9ae1f. TEK1 onayı bekleniyor. Hesap: 3
+- ONAY 180 tek kaynak ek: TEK1 17:01 "1 2 4" (seçenekli listeden: 1 Tarcan "Avrupalıyız..." CT38, 2 dost itirazı AK38, 4 saat 21 VK41; tek kaynak olduğu soruda yazılıydı). Hesap: 3
+- 20.12.2026 17:0x (Hesap 3) #180 senaryo v2: TEK1 '1 2 4' eklendi (Tarcan Avrupalıyız, dost itirazı dolaylı, saat yirmi bire); TESLİM-180-OK-1c0b30. Onay bekleniyor. Hesap: 3

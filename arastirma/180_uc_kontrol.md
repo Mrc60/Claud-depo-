@@ -1,5 +1,5 @@
 # #180 — 3 KONTROL (Claude ilk taslak) — Hesap 3, 20.12.2026 16:5x
-senaryo_md5: b6e1f29e90de2ffa031d8101410d673e
+senaryo_md5: 2b738219480c81693b0d02b5225145dd
 
 ## 1. KAYNAK
 - ST38, CU38, UL38 notlardaki OCR/PDF metinlerinden yeniden karşılaştırıldı: tarih Ekim 1938 (10.10, 11.10, 14.10), yasaklayan Nafıa Vekâleti, kapsam trenler + istasyonlar, pijama + gecelik.
@@ -9,6 +9,8 @@ senaryo_md5: b6e1f29e90de2ffa031d8101410d673e
 - AK52 alıntısı birebir. Tek kaynaklı iki bilgi (VK41 tanıklık, AK52) kaynak adıyla; ONAY 180 tek kaynak TEK1 16:48.
 - 1937 tarihli kanun: bulunamadı; metin "yoktu" demiyor, sadece "söz edilir" diyor.
 - Çıkarılanlar: ceza/gözaltı (hiçbir kaynakta yok), Ülkü vapuru talimatı, 1931 Kilis, Son Posta 1937 (yazar belirsiz), Ceza Talimatnamesi.
+- v2 (17:0x, TEK1 "1 2 4"): Tarcan alıntısı (CT38) ve dost itirazı (AK38) araştırma notundaki okuma kaydından birebir karşılaştırıldı; yazar CT38 sayfasında "Yazan: Selim Sırrı Tarcan" (Superagent'ın Ruscuklu Hakkı atfı yanlış, notta kayıtlı). Saat ayrıntısı VK41 "saat 21'e doğru". KONTROL EDİLEMEDİ: gazete OCR metni bu oturumda yeniden açılamadı (gastearsivi 403); karşılaştırma okuma notuna göre.
+- Zaman: dost itirazının tarihi belirsiz; metin "sorduğunu da yazdı" diyor (ara soru kuralı için dolaylı anlatım; anlam aynı), tarih vermiyor.
 SONUÇ: TEMİZ
 
 ## 2. HUKUK
