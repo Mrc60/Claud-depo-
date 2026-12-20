@@ -1133,3 +1133,4 @@ ONAY 180 Fortepan tekrar denemesi 3: TEK1 01:39 "Tekrar bak". Hesap: 3
 - ONAY 180 tek kaynak ek: TEK1 17:01 "1 2 4" (seçenekli listeden: 1 Tarcan "Avrupalıyız..." CT38, 2 dost itirazı AK38, 4 saat 21 VK41; tek kaynak olduğu soruda yazılıydı). Hesap: 3
 - 20.12.2026 17:0x (Hesap 3) #180 senaryo v2: TEK1 '1 2 4' eklendi (Tarcan Avrupalıyız, dost itirazı dolaylı, saat yirmi bire); TESLİM-180-OK-1c0b30. Onay bekleniyor. Hesap: 3
 - 20.12.2026 17:1x (Hesap 3) #180 senaryo v3: TEK1'in GPT metni kontrol edildi ve düzeltildi (etiket, kesme, ara soru 2, sabit kapanış, dost itirazı Akşam yazısına bağlandı); TESLİM-180-OK-c7667f, ~112 sn. Onay bekleniyor. Hesap: 3
+- ONAY 180 transkript+video: TEK1 17:48 "Evet, ikisini başlat" (seçenekli soru; ses 113 sn, değişiklik yok; senaryo v3 sesle okundu). Hesap: 3
