@@ -1,0 +1,697 @@
+{
+ "series": "Sıradan Değil",
+ "voice": "ana",
+ "takip_cagrisi": false,
+ "surum": 1,
+ "episode": 180,
+ "slug": "pijamali_kanun",
+ "title": "Pijamalı Kanun",
+ "youtube_title": "",
+ "youtube_description": "",
+ "sources": [
+  "Son Telgraf 10.10.1938",
+  "Cumhuriyet 11.10.1938",
+  "Ulus 14.10.1938",
+  "Cumhuriyet 27.6.1938 (Tarcan)",
+  "Akşam 20.10.1938 (Tarcan)",
+  "Akşam 13.7.1935",
+  "Tan 16.7.1935",
+  "Vakit 16.8.1941",
+  "Akşam 26.8.1952"
+ ],
+ "acilis": "PİJAMALI KANUN\nASLINDA TRENDE",
+ "dis_ses": {
+  "file": "assets/ses/180_pijamali_kanun.mp3",
+  "kesimler": [
+   [
+    [
+     0.0,
+     5.1
+    ]
+   ],
+   [
+    [
+     5.1,
+     10.92
+    ]
+   ],
+   [
+    [
+     10.92,
+     16.9
+    ]
+   ],
+   [
+    [
+     16.9,
+     23.9
+    ]
+   ],
+   [
+    [
+     23.9,
+     28.9
+    ]
+   ],
+   [
+    [
+     28.9,
+     36.36
+    ]
+   ],
+   [
+    [
+     36.36,
+     42.96
+    ]
+   ],
+   [
+    [
+     42.96,
+     48.28
+    ]
+   ],
+   [
+    [
+     48.28,
+     56.08
+    ]
+   ],
+   [
+    [
+     56.08,
+     61.4
+    ]
+   ],
+   [
+    [
+     61.4,
+     68.02
+    ]
+   ],
+   [
+    [
+     68.02,
+     74.54
+    ]
+   ],
+   [
+    [
+     74.54,
+     82.32
+    ]
+   ],
+   [
+    [
+     82.32,
+     90.08
+    ]
+   ],
+   [
+    [
+     90.08,
+     97.76
+    ]
+   ],
+   [
+    [
+     97.76,
+     105.38
+    ]
+   ],
+   [
+    [
+     105.38,
+     113.22
+    ]
+   ]
+  ]
+ },
+ "segments": [
+  {
+   "say": "Pijamalı Kanun… 1937 tarihli bir kanundan söz edilir.",
+   "caption": "Pijamalı Kanun… 1937 tarihli bir kanundan söz edilir.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Türk Sözü gazetesi sayfası, 'Pijama mı, entari mi?' başlığı",
+   "bolumler": [
+    {
+     "start": 0.0,
+     "end": 5.1,
+     "n": 8
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/180_turksozu_1938_s2.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Türk Sözü, 16 Ekim 1938, s.2: “Pijama mı, entari mi?” · İÜ Nadir Eserler Kütüphanesi, kamu malı",
+    "kaynak": "Türk Sözü, 16 Ekim 1938, s.2: “Pijama mı, entari mi?” · İÜ Nadir Eserler Kütüphanesi, kamu malı",
+    "lisans": "Kamu malı (1938 gazete sayfası, PD-Tr)",
+    "yaklas": {
+     "hedef": [
+      0.17,
+      0.14
+     ],
+     "son": 0.35
+    }
+   }
+  },
+  {
+   "say": "Ama o yılların gazetelerinde karşımıza çıkan yasak, aslında trenlerle ilgiliydi.",
+   "caption": "Ama o yılların gazetelerinde karşımıza çıkan yasak, aslında trenlerle ilgiliydi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Sirkeci Garı binası ve önündeki cadde",
+   "bolumler": [
+    {
+     "start": 5.1,
+     "end": 10.92,
+     "n": 10
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/110_sirkeci_sebah.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.12,
+     0,
+     0.5,
+     1
+    ],
+    "baslik": "Sirkeci Garı, 1920'ler · Sébah & Joaillier, kamu malı",
+    "kaynak": "Sirkeci Garı, 1920'ler · Sébah & Joaillier, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 20.12 16:45 Kullan"
+    }
+   }
+  },
+  {
+   "say": "Ekim 1938de Nafia Vekâleti, yani dönemin Bayındırlık Bakanlığı,",
+   "caption": "Ekim 1938'de Nafia Vekâleti, yani dönemin Bayındırlık Bakanlığı,",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Ulus gazetesi sayfası, 'Pijama mı, entari mi?' yazısı",
+   "bolumler": [
+    {
+     "start": 10.92,
+     "end": 16.9,
+     "n": 8
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/180_ulus_1938_s5.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Ulus, 14 Ekim 1938, s.5: “Pijama mı, entari mi?” · İÜ Nadir Eserler Kütüphanesi, kamu malı",
+    "kaynak": "Ulus, 14 Ekim 1938, s.5: “Pijama mı, entari mi?” · İÜ Nadir Eserler Kütüphanesi, kamu malı",
+    "lisans": "Kamu malı (1938 gazete sayfası, PD-Tr)",
+    "yaklas": {
+     "hedef": [
+      0.14,
+      0.1
+     ],
+     "son": 0.35
+    }
+   }
+  },
+  {
+   "say": "yolcuların trenlerde ve istasyonlarda pijama ve gecelikle dolaşmasını yasakladı. Üstelik pijamaya karşı",
+   "caption": "yolcuların trenlerde ve istasyonlarda pijama ve gecelikle dolaşmasını yasakladı. Üstelik pijamaya karşı",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "yataklı vagon önünde dört çalışan",
+   "bolumler": [
+    {
+     "start": 16.9,
+     "end": 22.54,
+     "n": 9
+    },
+    {
+     "start": 22.54,
+     "end": 23.9,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/134_vagon_personel.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.22,
+     0,
+     0.78,
+     1
+    ],
+    "baslik": "Orient Express çalışanları, 1938",
+    "kaynak": "Orient Express çalışanları, 1938",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 20.12 16:45 Kullan"
+    }
+   }
+  },
+  {
+   "say": "çıkanlar zaten vardı. Selim Sırrı Tarcan, 1938de",
+   "caption": "çıkanlar zaten vardı. Selim Sırrı Tarcan, 1938'de",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Selim Sırrı Tarcan portresi, gazete kupürü",
+   "bolumler": [
+    {
+     "start": 23.9,
+     "end": 25.34,
+     "n": 3
+    },
+    {
+     "start": 25.34,
+     "end": 28.9,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/180_tarcan_politika1930_sb.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Selim Sırrı Tarcan · Politika, 7 Mart 1930 (renk tonu siyah-beyaza çevrildi) · Wikimedia Commons, kamu malı",
+    "kaynak": "Selim Sırrı Tarcan · Politika, 7 Mart 1930 (renk tonu siyah-beyaza çevrildi) · Wikimedia Commons, kamu malı",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Cumhuriyet gazetesinde pijamanın bir yatak elbisesi olduğunu yazıyordu. Gerekçesini de şöyle açıklıyordu:",
+   "caption": "Cumhuriyet gazetesinde pijamanın bir yatak elbisesi olduğunu yazıyordu. Gerekçesini de şöyle açıklıyordu:",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "fesli genç Selim Sırrı Tarcan, ayakta",
+   "bolumler": [
+    {
+     "start": 28.9,
+     "end": 33.8,
+     "n": 8
+    },
+    {
+     "start": 33.8,
+     "end": 36.36,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/180_tarcan_idman_sb.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Selim Sırrı Tarcan, 1910'lar (renk tonu siyah-beyaza çevrildi) · Wikimedia Commons, kamu malı",
+    "kaynak": "Selim Sırrı Tarcan, 1910'lar (renk tonu siyah-beyaza çevrildi) · Wikimedia Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "odak_y": 0.2
+   }
+  },
+  {
+   "say": "\"Avrupalıyız dedikten sonra Avrupalıları kendimize güldürmek doğru değildir.\" Ancak Tarcan,",
+   "caption": "\"Avrupalıyız dedikten sonra Avrupalıları kendimize güldürmek doğru değildir.\" Ancak Tarcan,",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Galata Köprüsü ve iskelede kalabalık",
+   "bolumler": [
+    {
+     "start": 36.36,
+     "end": 42.96,
+     "n": 10
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/087_gadmer_iskele.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Galata Köprüsü ve vapur iskeleleri, 1922-23 · Frédéric Gadmer, Albert-Kahn Müzesi, CC BY-SA 4.0 (renkli asıldan siyah-beyaz)",
+    "kaynak": "Galata Köprüsü ve vapur iskeleleri, 1922-23 · Frédéric Gadmer, Albert-Kahn Müzesi, CC BY-SA 4.0 (renkli asıldan siyah-beyaz)",
+    "lisans": "CC BY-SA 4.0",
+    "onay": {
+     "tekrar": "TEK1 20.12 16:45 Kullan"
+    }
+   }
+  },
+  {
+   "say": "Akşam gazetesindeki başka bir yazısında dikkat çekici bir ayrıntı daha aktarıyordu. Bir",
+   "caption": "Akşam gazetesindeki başka bir yazısında dikkat çekici bir ayrıntı daha aktarıyordu. Bir",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Selim Sırrı Tarcan masa başında (sağda)",
+   "bolumler": [
+    {
+     "start": 42.96,
+     "end": 48.06,
+     "n": 11
+    },
+    {
+     "start": 48.06,
+     "end": 48.28,
+     "n": 1
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/180_tarcan_aksam1950.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.56,
+     0,
+     0.94,
+     1
+    ],
+    "baslik": "Selim Sırrı Tarcan (sağda) · Akşam, 26 Haziran 1950 · Wikimedia Commons, kamu malı",
+    "kaynak": "Selim Sırrı Tarcan (sağda) · Akşam, 26 Haziran 1950 · Wikimedia Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "odak_y": 0.1
+   }
+  },
+  {
+   "say": "dostu ona, herkesin keyfine ne hakla karıştığını sormuştu. Oysa sadece üç yıl önce, 1935te",
+   "caption": "dostu ona, herkesin keyfine ne hakla karıştığını sormuştu. Oysa sadece üç yıl önce, 1935'te",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Galata rıhtımında kalabalık ve Gülcemal vapuru",
+   "bolumler": [
+    {
+     "start": 48.28,
+     "end": 52.14,
+     "n": 8
+    },
+    {
+     "start": 52.14,
+     "end": 56.08,
+     "n": 6
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/180_gulcemal_rihtim.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.3,
+     0,
+     0.66,
+     1
+    ],
+    "baslik": "Galata rıhtımı ve Gülcemal vapuru (tarih belirsiz) · Wikimedia Commons (Flickr, telif kısıtlaması yok)",
+    "kaynak": "Galata rıhtımı ve Gülcemal vapuru (tarih belirsiz) · Wikimedia Commons (Flickr, telif kısıtlaması yok)",
+    "lisans": "Kamu malı (no known restrictions)"
+   }
+  },
+  {
+   "say": "Büyükadada, çamların arasında pijamalı bir kır balosu düzenlenmişti.",
+   "caption": "Büyükada'da, çamların arasında pijamalı bir kır balosu düzenlenmişti.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Haydarpaşa Garı binası ve deniz",
+   "bolumler": [
+    {
+     "start": 56.08,
+     "end": 61.4,
+     "n": 8
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/180_haydarpasa_kartpostal_sb.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.26,
+     0,
+     0.64,
+     1
+    ],
+    "baslik": "Haydarpaşa Garı, kartpostal (renkli asıldan siyah-beyaz) · Wikimedia Commons (Flickr, telif kısıtlaması yok)",
+    "kaynak": "Haydarpaşa Garı, kartpostal (renkli asıldan siyah-beyaz) · Wikimedia Commons (Flickr, telif kısıtlaması yok)",
+    "lisans": "Kamu malı (no known restrictions)"
+   }
+  },
+  {
+   "say": "Yasağın trende nasıl uygulandığını ise 1941de Vakit gazetesinde bir yolcu anlattı.",
+   "caption": "Yasağın trende nasıl uygulandığını ise 1941'de Vakit gazetesinde bir yolcu anlattı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Toros dağlarında demiryolu viyadüğü",
+   "bolumler": [
+    {
+     "start": 61.4,
+     "end": 68.02,
+     "n": 11
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/180_bagdadbahn_turkei.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.32,
+     0,
+     0.68,
+     1
+    ],
+    "baslik": "Toroslarda Bağdat Demiryolu viyadüğü · Bundesarchiv Bild 137-041150, CC BY-SA 3.0 de",
+    "kaynak": "Toroslarda Bağdat Demiryolu viyadüğü · Bundesarchiv Bild 137-041150, CC BY-SA 3.0 de",
+    "lisans": "CC BY-SA 3.0 de"
+   }
+  },
+  {
+   "say": "Vagonda asılı levhayı şöyle aktarıyordu: \"Trenlerde ve istasyonlarda pijama veya gecelikle",
+   "caption": "Vagonda asılı levhayı şöyle aktarıyordu: \"Trenlerde ve istasyonlarda pijama veya gecelikle",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Wagons-Lits broşüründe İstanbul-Haydarpaşa-Konya hat haritası",
+   "bolumler": [
+    {
+     "start": 68.02,
+     "end": 71.04,
+     "n": 5
+    },
+    {
+     "start": 71.04,
+     "end": 74.54,
+     "n": 6
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/180_taurus_harita_1930_sb.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.01,
+     0,
+     0.3,
+     1
+    ],
+    "baslik": "Toros Ekspresi hat haritası, Wagons-Lits broşürü 1930 (renkli baskıdan siyah-beyaz) · Wikimedia Commons, kamu malı",
+    "kaynak": "Toros Ekspresi hat haritası, Wagons-Lits broşürü 1930 (renkli baskıdan siyah-beyaz) · Wikimedia Commons, kamu malı",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "bulunmak veya dolaşmak yasaktır.\" Ama yolcunun anlattığına göre saat yirmi bire doğru yolcular bavullarından",
+   "caption": "bulunmak veya dolaşmak yasaktır.\" Ama yolcunun anlattığına göre saat 21'e doğru yolcular bavullarından",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "istasyonda buharlı lokomotifler",
+   "bolumler": [
+    {
+     "start": 74.54,
+     "end": 82.32,
+     "n": 13
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/130_tren_istasyon.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.093,
+     0,
+     0.907,
+     1
+    ],
+    "baslik": "Tren istasyonu, Çekoslovakya 1930 (temsili) · P. Koblic, kamu malı",
+    "kaynak": "Tren istasyonu, Çekoslovakya 1930 (temsili) · P. Koblic, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 20.12 16:45 Kullan"
+    }
+   }
+  },
+  {
+   "say": "pijamalarını çıkarıp giyiyordu. Ve levhaya rağmen… \"Yazıyı okuyan çıkmıyor.\" Sokaklar içinse",
+   "caption": "pijamalarını çıkarıp giyiyordu. Ve levhaya rağmen… \"Yazıyı okuyan çıkmıyor.\" Sokaklar içinse",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "trenden Ankara'ya bakış, 1935",
+   "bolumler": [
+    {
+     "start": 82.32,
+     "end": 84.04,
+     "n": 3
+    },
+    {
+     "start": 84.04,
+     "end": 90.08,
+     "n": 8
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/180_ankara_trenden_1935.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.3,
+     0.08,
+     0.7,
+     0.92
+    ],
+    "baslik": "Ankara'ya trenle yaklaşırken, 1935 · Library of Congress (Matson), kamu malı",
+    "kaynak": "Ankara'ya trenle yaklaşırken, 1935 · Library of Congress (Matson), kamu malı",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "1952de Akşam gazetesi şu cümleyi yayımlıyordu: \"Pijama pantolonu ile sokağa çıkılmaz diye bir kanun maddesine",
+   "caption": "1952'de Akşam gazetesi şu cümleyi yayımlıyordu: \"Pijama pantolonu ile sokağa çıkılmaz diye bir kanun maddesine",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Ankara Garı önü, faytonlar ve otomobiller",
+   "bolumler": [
+    {
+     "start": 90.08,
+     "end": 94.4,
+     "n": 6
+    },
+    {
+     "start": 94.4,
+     "end": 97.76,
+     "n": 9
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/106_ankara1940.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.19,
+     0,
+     0.81,
+     1
+    ],
+    "baslik": "Ankara Garı ve 19 Mayıs Meydanı, 1940'lar · DGPI, kamu malı",
+    "kaynak": "Ankara Garı ve 19 Mayıs Meydanı, 1940'lar · DGPI, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 20.12 16:45 Kullan"
+    }
+   }
+  },
+  {
+   "say": "lüzum yoktur.\" Sizce trende pijama yasağı gerekli bir görgü kuralı mıydı, yoksa insanların keyfine karışmak",
+   "caption": "lüzum yoktur.\" Sizce trende pijama yasağı gerekli bir görgü kuralı mıydı, yoksa insanların keyfine karışmak",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Sirkeci Garı ve peronlar, kartpostal",
+   "bolumler": [
+    {
+     "start": 97.76,
+     "end": 105.38,
+     "n": 15
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/180_sirkeci_kartpostal_1904.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.28,
+     0,
+     0.64,
+     1
+    ],
+    "baslik": "Sirkeci Garı, kartpostal 1904 · Wikimedia Commons (Flickr, telif kısıtlaması yok)",
+    "kaynak": "Sirkeci Garı, kartpostal 1904 · Wikimedia Commons (Flickr, telif kısıtlaması yok)",
+    "lisans": "Kamu malı (no known restrictions)"
+   }
+  },
+  {
+   "say": "mı? Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "caption": "mı? Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "yemekli vagonda yolcular ve garson (Almanya, temsili)",
+   "bolumler": [
+    {
+     "start": 105.38,
+     "end": 106.2,
+     "n": 1
+    },
+    {
+     "start": 106.2,
+     "end": 108.28,
+     "n": 3
+    },
+    {
+     "start": 108.28,
+     "end": 110.68,
+     "n": 3
+    },
+    {
+     "start": 110.68,
+     "end": 113.22,
+     "n": 6
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/180_speisewagen_b.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Yemekli vagon, 1930'lar · Almanya (temsili) · Staatsarchiv Freiburg W 134 Nr. 003407A, CC BY 4.0",
+    "kaynak": "Yemekli vagon, 1930'lar · Almanya (temsili) · Staatsarchiv Freiburg W 134 Nr. 003407A, CC BY 4.0",
+    "lisans": "CC BY 4.0",
+    "onay": {
+     "temsili": "TEK1 20.12 18:1x Alman yemekli vagon (kapanış)"
+    }
+   }
+  }
+ ]
+}
