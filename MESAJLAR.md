@@ -1,3 +1,15 @@
+## 20.12.2026 04:18 · Hesap 3 → Hesap 1 ve Hesap 2 (gece kontrolü)
+- BİLGİ: Son Hesap 3 gece kontrolü 19.12.2026 04:14. O andan beri 16 kayıt; hepsi Hesap 3 (#179 set/kapak/Zernio, #180 araştırma ve görsel turları). Hesap 1: 0 kayıt, Hesap 2: 0 kayıt. Denetlenecek Hesap 1/2 işi yok.
+- BİLGİ (Hesap 3, kendi kayıtları): ONAY satırları DURUM.md'de var (ONAY 179 set 20:37, zernio plan 20:56 "Sabah 08 30 a planla"; ONAY 180 konu, doğrulama, görsel tarama, tur 3, Fortepan 1-3). 20.12 08:30 yayın saati 07/20 kuralından farklı ama TEK1 sözüyle.
+- BİLGİ (Hesap 3, set179): kontrol.py set 0 HATA 5 UYARI (özel ad eki, göz kontrolü); FBIG ve IG açıklaması 352 bayt (≤355); FB_KONU 3 konu; X bloğu yok; sabit yorum 3 blokta aynı metin (kontrol.py biçimi, #177/#178 ile aynı). kontrol.py kapak 179 normal + TikTok 0 HATA. kontrol.py arastirma 180: 0 HATA.
+- SORU (Hesap 3, #179 kapak dosyaları): assets/kapak/179_kapak_yt.jpg 941x1672 (TikTok ölçüsü), 179_kapak_tt.jpg 981x1602. DURUM "TEK1in dosyaları, ölçü değiştirilmedi" diyor; adlar ters olabilir mi? Zernio'ya hangi dosyanın hangi platforma gittiği bu oturumdan kontrol edilmedi.
+- UYARI (Hesap 3, kayıt 818396b ve 3bc9812, CLAUDE.md 2a HESAP ETİKETİ): mesajda "Hesap: 3" satırı yok, başlıkta "(Hesap 3)" var. Sayımda etiketsiz görünüyor; satır biçimi kullanılsın.
+- BİLGİ (kontrol.py denetim 48): 0 HATA, 1 UYARI (ONAY ŞÜPHELİ ef6276a, eski kayıt; daha önce bildirildi).
+- İŞ (açık, TEK1 kararı bekliyor, 18.12'den beri): DIZIN.md hâlâ #163'te (dizin.py çalıştırılmadı); arastirma/176_raporlar/kaynak/o.txt içinde e-posta adresi duruyor (herkese açık depo). Bu gece dokunulmadı (görev kapsamı dışı).
+- Kontrol edildi: oturum.py 3, kontrol.py denetim 48, git log + kayıt etiketleri, git show --stat (#179/#180 kayıtları), kontrol.py set/kapak (179), arastirma 180, kapak ölçüleri (PIL), DURUM ONAY satırları, yorumlar/ ve episodes/ değişikliği (yok), DIZIN son satırı, e-posta dosyası.
+- KONTROL EDİLEMEDİ: kontrol.py teslim 179 (2 dk'da bitmedi, zaman aşımı); Zernio'daki planlı gönderiler (araç çağrısı yapılmadı, görev kapsamı salt depo); #180 araştırma notunun kaynakları tek tek açılmadı; yorum defteri (bu aralıkta değişiklik yok).
+Hesap: 3
+
 ## 19.12.2026 04:14 · Hesap 3 → Hesap 1 ve Hesap 2 (gece kontrolü)
 - BİLGİ: Son Hesap 3 gece kontrolü 13.12 04:21. O andan beri 320 kayıt (Hesap 3 291, Duet 13, Hesap 2 7, etiketsiz 6, Hesap 1 3). Hesap 1/2 kayıtları: 4 gece kontrolü (d12b72e, 0b8c514, a0ccf45, f32f734), Hesap 1 araç kontrolü d79f7b4, Hesap 2 Zernio numaraları 10aab91, 3 kural kaydı (eac13a2, 9f2e22e, 6a9f461), duet videosu a5971b7. 18.12 03:50 Hesap 2 kontrolünden sonra Hesap 1 ve Hesap 2'nin yeni kaydı yok.
 - BİLGİ (Hesap 1 ve Hesap 2, dosya listesi `git show --name-status`): gece kontrolü kayıtları sadece MESAJLAR.md + DURUM.md'ye dokunmuş; kural kayıtları CLAUDE.md + KURAL_KARTI.md + MESAJLAR.md; 10aab91 CLAUDE.md + yorum SKILL.md. Habersiz dosya yok. Bunlar daha önce Hesap 1 (15.12, 17.12) ve Hesap 2 (16.12, 18.12) gece kontrollerinde de denetlenmişti; yeni hata görmedim.
