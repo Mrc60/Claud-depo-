@@ -1,5 +1,5 @@
 # #180 — 3 KONTROL (Claude ilk taslak) — Hesap 3, 20.12.2026 16:5x
-senaryo_md5: 2b738219480c81693b0d02b5225145dd
+senaryo_md5: 54d1ddbac51dd6ebb7ffc942cbf10ffd
 
 ## 1. KAYNAK
 - ST38, CU38, UL38 notlardaki OCR/PDF metinlerinden yeniden karşılaştırıldı: tarih Ekim 1938 (10.10, 11.10, 14.10), yasaklayan Nafıa Vekâleti, kapsam trenler + istasyonlar, pijama + gecelik.
@@ -11,6 +11,7 @@ senaryo_md5: 2b738219480c81693b0d02b5225145dd
 - Çıkarılanlar: ceza/gözaltı (hiçbir kaynakta yok), Ülkü vapuru talimatı, 1931 Kilis, Son Posta 1937 (yazar belirsiz), Ceza Talimatnamesi.
 - v2 (17:0x, TEK1 "1 2 4"): Tarcan alıntısı (CT38) ve dost itirazı (AK38) araştırma notundaki okuma kaydından birebir karşılaştırıldı; yazar CT38 sayfasında "Yazan: Selim Sırrı Tarcan" (Superagent'ın Ruscuklu Hakkı atfı yanlış, notta kayıtlı). Saat ayrıntısı VK41 "saat 21'e doğru". KONTROL EDİLEMEDİ: gazete OCR metni bu oturumda yeniden açılamadı (gastearsivi 403); karşılaştırma okuma notuna göre.
 - Zaman: dost itirazının tarihi belirsiz; metin "sorduğunu da yazdı" diyor (ara soru kuralı için dolaylı anlatım; anlam aynı), tarih vermiyor.
+- v3 (17:1x, TEK1'in GPT metni): her cümle tabloyla yeniden eşlendi. DÜZELTİLEN: GPT "Tarcanın yazısında" diyerek dost itirazını Cumhuriyet yazısına bağlıyordu; itiraz AK38'de (Akşam 20.10.1938, ayrı yazı) → "Akşam gazetesindeki başka bir yazısında". Kaynakta olmayan yeni bilgi yok.
 SONUÇ: TEMİZ
 
 ## 2. HUKUK
@@ -21,6 +22,7 @@ SONUÇ: TEMİZ
 SONUÇ: TEMİZ
 
 ## 3. ANLAM
+- v3: "Gerekçesini de şöyle açıklıyordu" CT38 eleştirisinin içindeki cümle, gerekçe sayılması anlamı bozmuyor. "Peki, ... uygulanıyor muydu?" ara sorusu düz cümleye çevrildi.
 - Açılış "Pijamalı Kanun"un yaygın adını söyler, ardından belgede bulunanın tren yasağı olduğunu söyler; "kanun hiç yoktu" iması yok.
 - "Nafia Vekâleti, yani o dönemin Bayındırlık Bakanlığı" terim açıklaması.
 - Levha 1941 tarihli tanıklık; yasak 1938. Metin "1941de" diye ayırıyor, levhanın 1938'de asıldığı söylenmiyor.
