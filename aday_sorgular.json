@@ -1,105 +1,28 @@
 {
  "bolum": "181",
- "tur": "1",
+ "tur": "2",
  "min_w": 500,
  "tekrar": 1,
  "sorgular": [
-  "Uluğ İğdemir",
-  "Şükrü Kaya",
-  "Mehmetçik Abidesi Çanakkale",
-  "Kemalyeri Çanakkale",
-  "Duchess of Richmond 1934 Gallipoli",
-  "Anzac pilgrimage 1934 Gallipoli",
-  "Ari Burnu memorial Ataturk",
-  "Anzac Cove 1915 Australian War Memorial",
-  "Mustafa Kemal Anafarta 1915",
-  "Melbourne 1934 Flinders Street",
-  "Turkish Historical Society Ankara building",
-  "Gallipoli Fountains of Honour Brisbane",
-  "Ataturk Memorial Wellington Tarakena"
+  "Cumhuriyet 28 Ağustos 1931",
+  "Cumhuriyet 1931 Ağustos gazete",
+  "Milliyet 26 Nisan 1934",
+  "Milliyet 1934 gazete sayfası",
+  "Harp Mecmuası 1915 kapak",
+  "Harp Mecmuası",
+  "Anzac Day march Brisbane 1934",
+  "Anzac Day 1934 Brisbane",
+  "Troops row to the beach 25 April 1915",
+  "Mustafa Kemal in Gallipoli 1915",
+  "Mustafa Kemal Gelibolu 16 Temmuz 1915",
+  "Kemalyeri",
+  "Çanakkale şehitlerini ziyaret 1931"
  ],
- "incele": [
-  "File:Ataturks Words wza.jpg",
-  "File:Atatürk Anıtı - panoramio.jpg",
-  "File:Attaturkswords5.jpg",
-  "File:ANZAC Cove (8708681453).jpg",
-  "File:Kemal Atatürk Memorial, ANZAC Parade.jpg",
-  "File:Canberra Kemal Atatürk Memorial 001.JPG",
-  "File:Canberra Kemal Atatürk Memorial Plaque 001.JPG",
-  "File:AS Kemal Ataturk 1.jpg",
-  "File:Anzac Cove.jpg",
-  "File:Anzac Beach 4th Bn landing 8am April 25 1915.jpg",
-  "File:Anzac Beach 1915.jpg",
-  "File:Turkish trenches at Gallipoli.jpg",
-  "File:Mustafa Kemal, Gelibolu, Çanakkale'de, 16 Temmuz 1915.png",
-  "File:Şükrü Kaya, Minister of Interior.jpg",
-  "File:Mehmet Şükrü Kaya.jpg",
-  "File:Oberon Ataturk Memorial 001.JPG"
- ],
+ "incele": [],
  "indir": [
   {
-   "file": "File:Ataturks Words wza.jpg",
-   "ad": "181_ariburnu_tas_2006.jpg"
-  },
-  {
-   "file": "File:Atatürk Anıtı - panoramio.jpg",
-   "ad": "181_ariburnu_tas_2015.jpg"
-  },
-  {
-   "file": "File:Attaturkswords5.jpg",
-   "ad": "181_ataturk_aniti_2005.jpg"
-  },
-  {
-   "file": "File:ANZAC Cove (8708681453).jpg",
-   "ad": "181_anzak_koyu_2012.jpg"
-  },
-  {
-   "file": "File:Kemal Atatürk Memorial, ANZAC Parade.jpg",
-   "ad": "181_canberra_anit.jpg"
-  },
-  {
-   "file": "File:Canberra Kemal Atatürk Memorial 001.JPG",
-   "ad": "181_canberra_genis.jpg"
-  },
-  {
-   "file": "File:Canberra Kemal Atatürk Memorial Plaque 001.JPG",
-   "ad": "181_canberra_plaket.jpg"
-  },
-  {
-   "file": "File:AS Kemal Ataturk 1.jpg",
-   "ad": "181_canberra_2005.jpg"
-  },
-  {
-   "file": "File:Anzac Cove.jpg",
-   "ad": "181_anzak_koyu_1915.jpg"
-  },
-  {
-   "file": "File:Anzac Beach 4th Bn landing 8am April 25 1915.jpg",
-   "ad": "181_anzak_cikarma_1915.jpg"
-  },
-  {
-   "file": "File:Anzac Beach 1915.jpg",
-   "ad": "181_anzak_kiyi_1915.jpg"
-  },
-  {
-   "file": "File:Turkish trenches at Gallipoli.jpg",
-   "ad": "181_mkemal_siper_1915.jpg"
-  },
-  {
    "file": "File:Mustafa Kemal, Gelibolu, Çanakkale'de, 16 Temmuz 1915.png",
-   "ad": "181_mkemal_gelibolu_1915.png"
-  },
-  {
-   "file": "File:Şükrü Kaya, Minister of Interior.jpg",
-   "ad": "181_sukru_kaya_1937.jpg"
-  },
-  {
-   "file": "File:Mehmet Şükrü Kaya.jpg",
-   "ad": "181_sukru_kaya_portre.jpg"
-  },
-  {
-   "file": "File:Oberon Ataturk Memorial 001.JPG",
-   "ad": "181_oberon_anit.jpg"
+   "ad": "181_mkemal_gelibolu_1915.jpg"
   }
  ],
  "indir_genislik": 2000
