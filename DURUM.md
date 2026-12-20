@@ -1145,3 +1145,4 @@ ONAY 180 Fortepan tekrar denemesi 3: TEK1 01:39 "Tekrar bak". Hesap: 3
 - ONAY 181 devir: TEK1 21.12 00:1x "181 video yapılırken kredi bitti sen devral" (Hesap 3 depoya #181 göndermemişti). Hesap: 2
 - 21.12.2026 00:2x (Hesap 2) #181 Coniler/Mehmetler: TEK1 ses (92,6 sn, değişiklik yok) + senaryo verdi → assets/ses/181_coniler_mehmetler.mp3, arastirma/181_senaryo.txt. Araştırma notu, kaynak tablosu, 3 kontrol, görsel YOK; TEK1 Hesap 3 notlarını yapıştıracak. Hesap: 2
 - ONAY 181 video (görsel indirme + transkript + video üretimi, Hesap 3 yarıda kaldı): TEK1 21.12 00:1x "181 video yapılırken kredi bitti sen devral"; 00:5x Hesap 3 raporlarını yapıştırdı. Hesap: 2
+- ONAY 181 konu + araştırma promptu (Johnson Mektubu 1964): TEK1 "1 Johnson Mektubu 1964 (Önerilen)" (seçenekli soru: "Tamamen yeni 3 aday ... Hangisi?"). Prompt arastirma/181_prompt.txt, TEK1 diğer araçlara verecek. Doğrulama, görsel taraması ve senaryo ayrı onayla. Hesap: 3
