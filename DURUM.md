@@ -1123,3 +1123,4 @@ ONAY 180 Fortepan tekrar denemesi 2: TEK1 01:16 "Fortepan'ı dene". Hesap: 3
 ONAY 180 Fortepan tekrar denemesi 3: TEK1 01:39 "Tekrar bak". Hesap: 3
 - 20.12.2026 01:4x (Hesap 3) #180 Fortepan 3. deneme: mandadb.hu yine yanıt vermedi (connection timeout). Bekleyen iş aynı (98f944c satırı). Hesap: 3
 - 20.12.2026 04:18 (Hesap 3) Gece kontrolü: 19.12 04:14'ten beri 16 kayıt (hepsi Hesap 3; Hesap 1/2: 0). 0 HATA, 1 UYARI (2 kayıtta 'Hesap: 3' satırı yok), 1 SORU (#179 kapak dosya ölçüleri/adları), açık işler: DIZIN #163, #176 e-posta. Hesap: 3
+- ONAY 180 görsel (Fortepan bakılmayan 5 + eksikse ek arama): TEK1 16:27 "sadece 180 için bakılmayanlara bak eksik olursa uygun görsel daha bak". Hesap: 3
