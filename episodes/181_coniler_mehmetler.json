@@ -1,0 +1,590 @@
+{
+ "series": "Sıradan Değil",
+ "voice": "ana",
+ "takip_cagrisi": false,
+ "surum": 1,
+ "episode": 181,
+ "slug": "coniler_mehmetler",
+ "title": "Coniler ile Mehmetler",
+ "youtube_title": "Anıttaki o söz ve 1934 imzası #SıradanDeğil 181",
+ "youtube_description": "Anzak Koyu'ndaki yazıtta Atatürk'e atfedilen sözün belge izi. Kaynaklar: Elmacı, Tarih ve Gelecek Dergisi 10/3 (2024); Pym, Johnnies and Mehmets (2015); Stephens, Honest History.",
+ "sources": [
+  "Elmacı 2024, Tarih ve Gelecek Dergisi 10/3",
+  "Pym 2015, Johnnies and Mehmets",
+  "Stephens, Honest History, Tracking Ataturk"
+ ],
+ "acilis": "TAŞTAKİ SÖZ\nKİMİN?",
+ "dis_ses": {
+  "file": "assets/ses/181_coniler_mehmetler.mp3",
+  "kesimler": [
+   [
+    [
+     0.0,
+     5.3
+    ]
+   ],
+   [
+    [
+     5.3,
+     12.4
+    ]
+   ],
+   [
+    [
+     12.4,
+     18.8
+    ]
+   ],
+   [
+    [
+     18.8,
+     24.8
+    ]
+   ],
+   [
+    [
+     24.8,
+     30.8
+    ]
+   ],
+   [
+    [
+     30.8,
+     38.2
+    ]
+   ],
+   [
+    [
+     38.2,
+     44.7
+    ]
+   ],
+   [
+    [
+     44.7,
+     52.4
+    ]
+   ],
+   [
+    [
+     52.4,
+     58.8
+    ]
+   ],
+   [
+    [
+     58.8,
+     63.7
+    ]
+   ],
+   [
+    [
+     63.7,
+     69.2
+    ]
+   ],
+   [
+    [
+     69.2,
+     75.7
+    ]
+   ],
+   [
+    [
+     75.7,
+     81.2
+    ]
+   ],
+   [
+    [
+     81.2,
+     87.8
+    ]
+   ],
+   [
+    [
+     87.8,
+     92.9
+    ]
+   ]
+  ]
+ },
+ "segments": [
+  {
+   "say": "Anzak Koyundaki bir taşta, Atatürke ait olduğu belirtilen şu söz yazıyor:",
+   "caption": "Anzak Koyu'ndaki bir taşta, Atatürk'e ait olduğu belirtilen şu söz yazıyor:",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Anzak Koyu'ndaki yazıtlı taş, deniz kıyısında (günümüz, renkli)",
+   "bolumler": [
+    {
+     "start": 0.0,
+     "end": 5.3,
+     "n": 11
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/181_anzak_koyu_2012.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.43,
+     0,
+     0.81,
+     1
+    ],
+    "baslik": "Arıburnu, Anzak Koyu yazıtı (günümüz, 2012) · Jorge Láscar, CC BY 2.0",
+    "kaynak": "Arıburnu, Anzak Koyu yazıtı (günümüz, 2012) · Jorge Láscar, CC BY 2.0",
+    "lisans": "CC BY 2.0",
+    "onay": {
+     "renkli": "TEK1 21.12 01:3x seçenekli soru: Renkli + (günümüz)"
+    }
+   }
+  },
+  {
+   "say": "\"Coniler ile Mehmetler arasında bizim için fark yoktur.\" İmza: Atatürk. 1934.",
+   "caption": "\"Coniler ile Mehmetler arasında bizim için fark yoktur.\" İmza: Atatürk, 1934.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Yazıtın İngilizce metni; kamera 'ATATÜRK 1934' imzasına yaklaşır",
+   "bolumler": [
+    {
+     "start": 5.3,
+     "end": 12.4,
+     "n": 11
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/181_ataturk_aniti_2005.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Arıburnu yazıtı, İngilizce metin ve 'Atatürk 1934' imzası (günümüz, 2005) · Romtobbi, kamu malı",
+    "kaynak": "Arıburnu yazıtı, İngilizce metin ve 'Atatürk 1934' imzası (günümüz, 2005) · Romtobbi, kamu malı",
+    "lisans": "Kamu malı",
+    "yaklas": {
+     "hedef": [
+      0.76,
+      0.63
+     ],
+     "son": 0.4
+    },
+    "onay": {
+     "renkli": "TEK1 21.12 01:3x seçenekli soru: Renkli + (günümüz)"
+    }
+   }
+  },
+  {
+   "say": "Ancak burada dikkat çekici bir ayrıntı var... Bu sözün bilinen en eski yazılı kaydı, Atatürkün",
+   "caption": "Ancak burada dikkat çekici bir ayrıntı var... Bu sözün bilinen en eski yazılı kaydı, Atatürk'ün",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Yazıtlı taşın Türkçe yüzü, gökyüzü önünde (günümüz, renkli)",
+   "bolumler": [
+    {
+     "start": 12.4,
+     "end": 18.8,
+     "n": 15
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/181_ariburnu_tas_2015.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.29,
+     0,
+     0.71,
+     1
+    ],
+    "baslik": "Arıburnu yazıtı, Türkçe yüz (günümüz, 2015) · Tutku Çetinel, CC BY 3.0",
+    "kaynak": "Arıburnu yazıtı, Türkçe yüz (günümüz, 2015) · Tutku Çetinel, CC BY 3.0",
+    "lisans": "CC BY 3.0",
+    "onay": {
+     "renkli": "TEK1 21.12 01:3x seçenekli soru: Renkli + (günümüz)"
+    }
+   }
+  },
+  {
+   "say": "vefatından tam on beş yıl sonra ortaya çıktı. 1953te eski İçişleri Bakanı",
+   "caption": "vefatından tam on beş yıl sonra ortaya çıktı. 1953'te eski İçişleri Bakanı",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "10 Kasım 1953 töreninde frak giymiş devlet adamları yürüyor",
+   "bolumler": [
+    {
+     "start": 18.8,
+     "end": 24.8,
+     "n": 12
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/128_1953_heyet.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.33,
+     0,
+     0.71,
+     1
+    ],
+    "baslik": "Atatürk'ün naaşının Anıtkabir'e nakil töreni, 10 Kasım 1953 · kamu malı",
+    "kaynak": "Atatürk'ün naaşının Anıtkabir'e nakil töreni, 10 Kasım 1953 · kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 21.12 01:1x seçenekli soru (1953 töreni)"
+    }
+   }
+  },
+  {
+   "say": "Şükrü Kaya, bu sözleri Atatürkün kendisine Çanakkalede okuması için verdiğini anlattı.",
+   "caption": "Şükrü Kaya, bu sözleri Atatürk'ün kendisine Çanakkale'de okuması için verdiğini anlattı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Şükrü Kaya'nın portresi",
+   "bolumler": [
+    {
+     "start": 24.8,
+     "end": 30.8,
+     "n": 11
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/181_sukru_kaya_1937_sb.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.1,
+     0,
+     0.9,
+     1
+    ],
+    "baslik": "İçişleri Bakanı Şükrü Kaya, 1937 (siyah-beyaz) · İçişleri Bakanlığı, kamu malı",
+    "kaynak": "İçişleri Bakanı Şükrü Kaya, 1937 (siyah-beyaz) · İçişleri Bakanlığı, kamu malı",
+    "lisans": "Kamu malı",
+    "odak_y": 0.25
+   }
+  },
+  {
+   "say": "Ama bir ayrıntı eksikti: Tarih vermedi. 1934 tarihi ise sonradan geldi.",
+   "caption": "Ama bir ayrıntı eksikti: Tarih vermedi. 1934 tarihi ise sonradan geldi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Yazıtlı taş; kamera 'ATATÜRK 1934' imzasına yaklaşır (günümüz, renkli)",
+   "bolumler": [
+    {
+     "start": 30.8,
+     "end": 38.2,
+     "n": 11
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/181_ariburnu_tas_2006.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Arıburnu yazıtı, 'Atatürk 1934' imzası (günümüz, 2006) · Winstonza, CC BY-SA 3.0",
+    "kaynak": "Arıburnu yazıtı, 'Atatürk 1934' imzası (günümüz, 2006) · Winstonza, CC BY-SA 3.0",
+    "lisans": "CC BY-SA 3.0",
+    "yaklas": {
+     "hedef": [
+      0.74,
+      0.68
+     ],
+     "son": 0.4
+    },
+    "onay": {
+     "renkli": "TEK1 21.12 01:3x seçenekli soru: Renkli + (günümüz)"
+    }
+   }
+  },
+  {
+   "say": "1978de Uluğ İğdemir, Kayanın o yılki gezisine bakarak bu tarihi belirledi. Oysa Kayanın",
+   "caption": "1978'de Uluğ İğdemir, Kaya'nın o yılki gezisine bakarak bu tarihi belirledi. Oysa Kaya'nın",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Çanakkale şehrinin eski bir genel görünümü",
+   "bolumler": [
+    {
+     "start": 38.2,
+     "end": 44.7,
+     "n": 13
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/098_chanak_sehir.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.32,
+     0.07,
+     0.67,
+     0.93
+    ],
+    "baslik": "Çanakkale, 1922 · Agence Rol, BnF Gallica / Wikimedia Commons, kamu malı",
+    "kaynak": "Çanakkale, 1922 · Agence Rol, BnF Gallica / Wikimedia Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 21.12 01:1x seçenekli soru (Çanakkale 1922)"
+    }
+   }
+  },
+  {
+   "say": "Çanakkalede yaptığı belgeli konuşma 1931 yılına aitti. Üstelik o konuşmada bu cümle yoktu.",
+   "caption": "Çanakkale'de yaptığı belgeli konuşma 1931 yılına aitti. Üstelik o konuşmada bu cümle yoktu.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Boğaz kıyısında haçlı mezarlık ve karşı kıyı",
+   "bolumler": [
+    {
+     "start": 44.7,
+     "end": 52.4,
+     "n": 13
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/098_chanak_bogaz.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.42,
+     0.2,
+     0.69,
+     0.86
+    ],
+    "baslik": "Çanakkale Boğazı kıyısında mezarlık, 1922 · Agence Rol, BnF Gallica / Wikimedia Commons, kamu malı",
+    "kaynak": "Çanakkale Boğazı kıyısında mezarlık, 1922 · Agence Rol, BnF Gallica / Wikimedia Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 21.12 01:1x seçenekli soru (Boğaz mezarlığı)"
+    }
+   }
+  },
+  {
+   "say": "Bir başka önemli ayrıntı daha var... Atatürkün 1934te Avustralyaya gönderdiği belgeli",
+   "caption": "Bir başka önemli ayrıntı daha var... Atatürk'ün 1934'te Avustralya'ya gönderdiği belgeli",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Avustralya, Canberra'da ağaçlar arasında Atatürk anıtı (günümüz, renkli)",
+   "bolumler": [
+    {
+     "start": 52.4,
+     "end": 58.8,
+     "n": 11
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/181_canberra_genis.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.33,
+     0,
+     0.71,
+     1
+    ],
+    "baslik": "Kemal Atatürk Anıtı, Canberra, Avustralya (günümüz, 2014) · Mattinbgn, CC BY 3.0",
+    "kaynak": "Kemal Atatürk Anıtı, Canberra, Avustralya (günümüz, 2014) · Mattinbgn, CC BY 3.0",
+    "lisans": "CC BY 3.0",
+    "onay": {
+     "renkli": "TEK1 21.12 01:3x seçenekli soru: Renkli + (günümüz)"
+    }
+   }
+  },
+  {
+   "say": "Anzak telgrafında ne \"Coni\" ne de \"Mehmet\" ifadesi geçiyordu.",
+   "caption": "Anzak telgrafında ne \"Coni\" ne de \"Mehmet\" ifadesi geçiyordu.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "1915'te Anzak Koyu kıyısında yürüyen Anzak askerleri",
+   "bolumler": [
+    {
+     "start": 58.8,
+     "end": 63.7,
+     "n": 9
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/181_anzak_koyu_1915.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.55,
+     0,
+     0.83,
+     1
+    ],
+    "baslik": "Anzak Koyu, 1915 · IWM Q 13603, kamu malı",
+    "kaynak": "Anzak Koyu, 1915 · IWM Q 13603, kamu malı",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Üstelik sözün Türkçe metninde, taşta yazan \"fark yoktur\" cümlesi de hiç yok.",
+   "caption": "Üstelik sözün Türkçe metninde, taşta yazan \"fark yoktur\" cümlesi de hiç yok.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Siperde Osmanlı piyadeleri (Mehmetçikler)",
+   "bolumler": [
+    {
+     "start": 63.7,
+     "end": 69.2,
+     "n": 12
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/146_siper_piyade.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Siperde Osmanlı piyadeleri, Birinci Dünya Savaşı · kamu malı",
+    "kaynak": "Siperde Osmanlı piyadeleri, Birinci Dünya Savaşı · kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 21.12 01:1x seçenekli soru (siperde piyade)"
+    }
+   }
+  },
+  {
+   "say": "Elbette bütün bunlar, Atatürkün bu sözü hiç söylemediğini kanıtlamıyor. Ama şu soruyu gündeme getiriyor:",
+   "caption": "Elbette bütün bunlar, Atatürk'ün bu sözü hiç söylemediğini kanıtlamıyor. Ama şu soruyu gündeme getiriyor:",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Mustafa Kemal 1915'te Gelibolu siperinde askerlerle",
+   "bolumler": [
+    {
+     "start": 69.2,
+     "end": 75.7,
+     "n": 14
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/181_mkemal_siper_1915.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.05,
+     0,
+     0.8,
+     1
+    ],
+    "baslik": "Mustafa Kemal, Gelibolu siperinde, 1915 · kamu malı",
+    "kaynak": "Mustafa Kemal, Gelibolu siperinde, 1915 · kamu malı",
+    "lisans": "Kamu malı",
+    "odak_y": 0.2
+   }
+  },
+  {
+   "say": "Sizce anıttaki imza olduğu gibi kalmalı mı, yoksa bu sözün kaynağı ve",
+   "caption": "Sizce anıttaki imza olduğu gibi kalmalı mı, yoksa bu sözün kaynağı ve",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Canberra'daki Atatürk anıtının yarım ay duvarı (günümüz, renkli)",
+   "bolumler": [
+    {
+     "start": 75.7,
+     "end": 81.2,
+     "n": 12
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/181_canberra_anit.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.31,
+     0,
+     0.69,
+     1
+    ],
+    "baslik": "Kemal Atatürk Anıtı, ANZAC Parade, Canberra (günümüz) · Shkuru Afshar, CC BY-SA 4.0",
+    "kaynak": "Kemal Atatürk Anıtı, ANZAC Parade, Canberra (günümüz) · Shkuru Afshar, CC BY-SA 4.0",
+    "lisans": "CC BY-SA 4.0",
+    "onay": {
+     "renkli": "TEK1 21.12 01:3x seçenekli soru: Renkli + (günümüz)"
+    }
+   }
+  },
+  {
+   "say": "tarihine ilişkin belirsizlik de ziyaretçilere anlatılmalı mı? Düşüncelerinizi yorumlarda paylaşın.",
+   "caption": "tarihine ilişkin belirsizlik de ziyaretçilere anlatılmalı mı? Düşüncelerinizi yorumlarda paylaşın.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Canberra anıtının ziyaretçi bilgi plaketi (günümüz, renkli)",
+   "bolumler": [
+    {
+     "start": 81.2,
+     "end": 87.8,
+     "n": 10
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/181_canberra_plaket.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Kemal Atatürk Anıtı bilgi plaketi, Canberra (günümüz, 2014) · Mattinbgn, CC BY 3.0",
+    "kaynak": "Kemal Atatürk Anıtı bilgi plaketi, Canberra (günümüz, 2014) · Mattinbgn, CC BY 3.0",
+    "lisans": "CC BY 3.0",
+    "yaklas": {
+     "hedef": [
+      0.5,
+      0.4
+     ],
+     "son": 0.45
+    },
+    "onay": {
+     "renkli": "TEK1 21.12 01:3x seçenekli soru: Renkli + (günümüz)"
+    }
+   }
+  },
+  {
+   "say": "Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "caption": "Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "1915'te Anzak kıyısı, tekneler ve çadırlar",
+   "bolumler": [
+    {
+     "start": 87.8,
+     "end": 92.9,
+     "n": 9
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/181_anzak_kiyi_1915.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.3,
+     0,
+     0.68,
+     1
+    ],
+    "baslik": "Anzak kıyısı, 1915 · Avustralya Ulusal Kütüphanesi, kısıtlama yok",
+    "kaynak": "Anzak kıyısı, 1915 · Avustralya Ulusal Kütüphanesi, kısıtlama yok",
+    "lisans": "Kısıtlama yok (kamu malı)"
+   }
+  }
+ ]
+}

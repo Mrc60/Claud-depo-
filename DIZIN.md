@@ -154,10 +154,28 @@ Yeni konu/görsel seçmeden önce buraya bak: konu tekrarı ve görsel tekrarı.
 | 161 | Einstein'ın mektubu | EINSTEIN'IN MEKTUBU / REDDEDİLDİ | 17 |
 | 162 | Hezarfen uçtu mu? | GALATA'DAN UÇTU MU? / TEK KAYNAK VAR | 21 |
 | 163 | Kanuni'nin kalbi | KANUNİ'NİN KALBİ / BULUNAMADI | 18 |
+| 164 | Türkiye Kore'ye neden asker gönderdi? | KORE'YE ASKER / NATO İÇİN Mİ? | 21 |
+| 165 | Zonguldak'ta zorunlu madencilik | KÖYLÜLER MADENE / ZORLA MI İNDİ? | 12 |
+| 166 | Piri Reis haritası | HARİTAYI SUNDU, / İDAM EDİLDİ | 23 |
+| 167 | Osmanlı'da matbaa yasak mıydı | MATBAA YASAK / MIYDI? | 18 |
+| 168 | Kâzım Karabekir'in kitabı neden toplatıldı | YAKILAN / KİTAP | 15 |
+| 169 | Dolmabahçe Sarayı devleti borca mı soktu | SARAY MI / SAVAŞ MI | 14 |
+| 170 | Osmanlı'da fes neden zorunlu yapıldı | FES NEDEN / SEÇİLDİ | 18 |
+| 171 | Gensoru günü istifa eden bakan: Hilmi İşgüzar | GENSORU GÜNÜ / İSTİFA ETTİ | 12 |
+| 172 | Seyit Onbaşı'nın sonu | SEYİT ONBAŞI / SONRA NE OLDU? | 10 |
+| 174 | Doğum kontrolüne yasak, çok çocuğa madalya | DOĞUM KONTROLÜ / YASAKTI | 8 |
+| 175 | Karma eğitim nasıl geldi | KANUNDA / TEK SATIR YOK | 15 |
+| 176 | Güneş Dil Teorisi | BÜTÜN DİLLER / TEK BİR SESTEN | 16 |
+| 177 | Çiftçiyi Topraklandırma Kanunu | TEK RET OYU YOK / 104 VEKİL YOKTU | 9 |
+| 178 | Yaz saati | İLK İLERİ SAAT / İŞGALDE 1919 | 16 |
+| 179 | Köy Enstitüleri | KAPATILDI MI? / KANUN BAŞKA DİYOR | 16 |
+| 180 | Pijamalı Kanun | PİJAMALI KANUN / ASLINDA TRENDE | 17 |
+| 181 | Coniler ile Mehmetler | TAŞTAKİ SÖZ / KİMİN? | 15 |
 
 ## Birden fazla bölümde kullanılan görseller
 
 - 042_kadin2.jpg: 042, 044
+- 042_koy.jpg: 042, 177, 179
 - 043_alfabe.jpg: 043, 044
 - 043_sinif.jpg: 043, 044
 - 045_aile.jpg: 045, 046, 152
@@ -169,33 +187,48 @@ Yeni konu/görsel seçmeden önce buraya bak: konu tekrarı ve görsel tekrarı.
 - 053_meclis1920.jpg: 053, 055
 - 053_meclis1928.jpg: 053, 055, 094, 137
 - 053_tgna.jpg: 053, 133
+- 054_eminonu1982.jpg: 054, 178
+- 054_ist1982.jpg: 054, 178
+- 054_sokak1981.jpg: 054, 178
 - 056_gelin_hazirlik.jpg: 056, 137
 - 056_kadin_halay.jpg: 056, 137
 - 063_gelin_at.jpg: 063, 137
 - 066_dukkan2.jpg: 066, 122
 - 067_pasaport.jpg: 067, 133
 - 075_tbmm_salon_1922.jpg: 075, 133
+- 077_istanbul1979.jpg: 077, 178
 - 079_kadin1935.jpg: 079, 152
 - 079_kadin1935b.jpg: 079, 152
-- 079_kadincocuk1935.jpg: 079, 137, 160
-- 079_kiz1935.jpg: 079, 137, 160
-- 079_koy1935.jpg: 079, 137
+- 079_kadincocuk1935.jpg: 079, 137, 160, 174, 179
+- 079_kiz1935.jpg: 079, 137, 160, 179
+- 079_koy1935.jpg: 079, 137, 174
 - 084_emirgan_916.jpg: 084, 160
 - 084_uskudar_kiz_916.jpg: 084, 160
+- 087_gadmer_iskele.jpg: 087, 180
 - 087_kadinlar1920.jpg: 087, 136
 - 087_ogrenciler.jpg: 087, 160
 - 087_pera_sokak1913.jpg: 087, 124
 - 087_uc_kadin1914.jpg: 087, 124
+- 090_bakanlik.jpg: 090, 174
+- 090_doktorlar1926.jpg: 090, 174
 - 090_gelin.jpg: 090, 137
+- 090_sutdamlasi.jpg: 090, 174
 - 091_anne_cocuk.jpg: 091, 160
-- 091_cocuklar.jpg: 091, 160
+- 091_cocuklar.jpg: 091, 160, 179
+- 096_bayar.jpg: 096, 177
 - 096_menderes2.jpg: 096, 105
+- 098_chanak_bogaz.jpg: 098, 181
+- 098_chanak_sehir.jpg: 098, 181
 - 102_amasya_koylu.jpg: 102, 122
 - 102_bilecik_cocuk.jpg: 102, 160
 - 102_bilecik_kiz.jpg: 102, 137, 160
+- 102_isgal.jpg: 102, 178
+- 102_koylu_yasli.jpg: 102, 177, 179
 - 102_tbmm_dua.jpg: 102, 158
+- 106_ankara1940.jpg: 106, 180
 - 107_kadin_isciler.jpg: 107, 152
 - 110_galata_hamal.jpg: 110, 122
+- 110_sirkeci_sebah.jpg: 110, 180
 - 113_karakol.jpg: 113, 122
 - 120_carsi_1880.jpg: 120, 122
 - 120_esnaf_dukkani_sebah.jpg: 120, 122
@@ -206,9 +239,21 @@ Yeni konu/görsel seçmeden önce buraya bak: konu tekrarı ve görsel tekrarı.
 - 126_iki_kadin_litografi.jpg: 126, 160
 - 126_koy_kadinlar.jpg: 126, 137, 160
 - 126_noter_nikah_rorbye.jpg: 126, 150, 160
+- 128_1953_heyet.jpg: 128, 181
+- 130_tren_istasyon.jpg: 130, 180
 - 133_meclis2_1926.jpg: 133, 137
+- 134_vagon_personel.jpg: 134, 180
 - 144_ismet_portre.jpg: 144, 149
 - 144_istiklal_heyet.jpg: 144, 149
+- 146_siper_piyade.jpg: 146, 181
+- 147_tbmm_bina_1940lar.jpg: 147, 179
+- 148_isgal_1919.jpg: 148, 178
+- 150_tbmm_bina.jpg: 157, 171
+- 150_tbmm_genelkurul.jpg: 150, 171
+- 150_tbmm_genelkurul2.jpg: 150, 171
+- 175_bakirkoy_1931_sb.jpg: 175, 179
+- 175_gazi_bina.jpg: 175, 179
+- 175_gazi_ders.jpg: 175, 179
 - File:An early Republican family, 1920s. (15001811137).jpg: 026, 028
 - File:Atatürk'ün 993 814 seri numaralı nüfus cüzdanı.jpg: 021, 024
 - File:CH-NB - Türkei, Anatolien- Menschen - Annemarie Schwarzenbach - SLA-Schwarzenbach-A-5-02-189.jpg: 037, 039
@@ -383,3 +428,20 @@ Yeni konu/görsel seçmeden önce buraya bak: konu tekrarı ve görsel tekrarı.
 - **161 Einstein'ın mektubu**: 161_einstein_1933.jpg, 161_einstein_grup_1931.jpg, 161_inonu_leningrad_1932.jpg, 161_kitap_yakma_1933.jpg, 161_einstein_belcika_1933.jpg, 161_ankara_bulvar_1937.jpg, 161_inonu_portre.jpg, 161_newyork_1932.jpg, 161_kitap_yakma_ogrenciler.jpg, 161_ataturk_iu_1933.jpg, 161_rustow_calisma.jpg, 161_auerbach_1930.jpg, 161_inonu_moskova_1932.jpg, 161_beyazit_kapi_1913.jpg, 161_kitap_kamyon_1933.jpg, 161_rustow_es.jpg, 161_onuncu_yil_1933.jpg
 - **162 Hezarfen uçtu mu?**: 162_galata_kule.jpg, 162_galata_gravur.jpg, 162_seyahatname670.jpg, 162_galata_album.jpg, 162_okmeydani_gravur.jpg, 162_galata_sokak.jpg, 162_bogaz_uskudar.jpg, 162_murad_gravur.jpg, 162_murad_ayakta.jpg, 162_cezayir_panorama.jpg, 162_cezayir_mol_cizim.jpg, 162_kizkulesi087.jpg, 162_galata_koprusu.jpg, 162_panorama_halic.jpg, 162_kuleden_uskudar.jpg, 162_ortayli2023.jpg, 162_galata_kule093.jpg, 162_pul1950_kart.jpg, 162_galata_koprusu_af.jpg, 162_kayiklar_halic.jpg, 162_bogaz_gravur.jpg
 - **163 Kanuni'nin kalbi**: 163_turbek_levha.jpg, 163_kazi_duvar.jpg, 163_kale_kus_bakisi.jpg, 163_kusatma_B.jpg, 163_sokullu_yas.jpg, 163_kusatma_oncesi.jpg, 163_naas_belgrad.jpg, 163_spry_kanuni_turbe.jpg, 163_kusatma_A.jpg, 163_ordu_donus_sag_gibi.jpg, 163_hunername_varis.jpg, 163_turbek_plan_1664.jpg, 163_kazi_2017.jpg, 163_kazi_hava.jpg, 163_kale_kapi_1940.jpg, 163_kale_avlu_1940.jpg, 163_szigetvar_16yy.jpg, 163_kale_ic_duvar.jpg
+- **164 Türkiye Kore'ye neden asker gönderdi?**: 164_tugay_bayrak.jpg, 164_tugay_25tumen.jpg, 164_film_k96.jpg, 164_film_k102.jpg, 164_film_k77.jpg, 164_film_k83.jpg, 164_meclis_salon1928.jpg, 164_film_k62.jpg, 164_film_k73.jpg, 164_film_k68.jpg, 164_film_k89.jpg, 164_meclis_bina.jpg, 164_nobet_pyongyang.jpg, 164_turk_asker_rok1.jpg, 164_turk_asker_rok2.jpg, 164_film_k80.jpg, 164_film_k66.jpg, 164_busan_turk_mezarligi.jpg, 164_milburn_yazici.jpg, 164_walker_yazici.jpg, 164_film_k110.jpg
+- **165 Zonguldak'ta zorunlu madencilik**: 165_aksam_1934_maden_kuyusu.jpg, 165_dekovil.jpg, 165_k3780.jpg, 165_servetifunun_1926_sb.jpg, 165_kilinc_kopru_1880ler_k.jpg, 165_rg4444_karar.jpg, 165_egimler_eregli_1880ler_k.jpg, 165_kozlu_egim_1880ler_k.jpg, 165_liman_1925.jpg, 165_catalagzi_1880ler_k.jpg, 165_kok_firinlari_1880ler_k.jpg, 165_tugla_fab_1880ler_k.jpg
+- **166 Piri Reis haritası**: 166_harita1513_b.jpg, 166_kb_walters_istanbul.jpg, 166_1513_t_guney_dogu.jpg, 166_1513_t_guney_bati.jpg, 166_1513_t_not_guney.jpg, 166_1513_t_karayip.jpg, 166_1513_t_guneyamerika.jpg, 166_1513_t_not_bati.jpg, 166_juandelacosa.jpg, 166_1513_t_sag_gemi.jpg, 166_1513_t_dogu.jpg, 166_1513_t_merkez.jpg, 166_kb_avrupa.jpg, 166_topkapi_sebah_k.jpg, 166_topkapi_salon_k.jpg, 166_filo_ust.jpg, 166_filo_alt.jpg, 166_kb_kahire.jpg, 166_kb_marsilya_k.jpg, 166_portekiz_cidde.jpg, 166_kb_istanbul1629.jpg, 166_kb_walters_venedik_k.jpg, 166_harita1528.jpg
+- **167 Osmanlı'da matbaa yasak mıydı**: 167_bayezid2.jpg, 167_vakfiye.jpg, 167_istanbul_rijks.jpg, 167_istanbul1780.jpg, 167_istanbul_18yy.jpg, 167_bust.jpg, 167_hindigarbi.jpg, 167_hat_rasim.jpg, 167_vankulu.jpg, 167_icazet1.jpg, 167_nakkashane.jpg, 167_harita_hint1728.jpg, 167_cihannuma_japonya.jpg, 167_iran_harita.jpg, 167_mezar.jpg, 167_iran_renkli.jpg, 167_cihannuma_cerkes.jpg, 167_mezar_levha.jpg
+- **168 Kâzım Karabekir'in kitabı neden toplatıldı**: 168_uniformali.jpg, 168_odasinda_roportaj.jpg, 168_milliyet_24mart1933.jpg, 168_kalpakli.jpg, 149_karabekir_cnk1924b.jpg, 168_esaslar_ickapak.jpg, 168_oval_portre.jpg, 168_gurbuz_cocuklar.jpg, 168_esaslar_kapak1951.jpg, 168_muze_dis.jpg, 168_meclis_baskani.jpg, 168_muze_masa.jpg, 168_muze_kitaplik.jpg, 168_kiz_ogrenciler.jpg, 168_yetimler_sarikamis.jpg
+- **169 Dolmabahçe Sarayı devleti borca mı soktu**: 169_saltanat_kapisi.jpg, 169_abdulmecid_litho.jpg, 169_abdulmecid_portre.jpg, 169_abdulmecid_wilkie.jpg, 169_kirim_fenton.jpg, 169_dolmabahce_bogaz.jpg, 169_dolmabahce_berggren.jpg, 169_dolmabahce_cami.jpg, 169_abdulmecid_manas.jpg, 169_abdulmecid_taht.jpg, 169_dolmabahce_genel.jpg, 169_harem_alisveris.jpg, 169_ciragan.jpg, 169_dolmabahce_panorama.jpg
+- **170 Osmanlı'da fes neden zorunlu yapıldı**: 170_f25_mahmut1830.jpg, 170_k06_taht.jpg, 170_k11_kavuklu.jpg, 170_neferi.jpg, 170_k01_young.jpg, 170_ertugrul.jpg, 170_seyhulislam.jpg, 170_ulema1878.jpg, 170_mehmetali.jpg, 170_fes_am1.jpg, 170_f03_karantzoulas.jpg, 170_f07_atli.jpg, 170_muhtar.jpg, 170_edhem.jpg, 170_karagoz1908.jpg, 170_fes_am4.jpg, 170_k10_bust.jpg, 170_feshane19.jpg
+- **171 Gensoru günü istifa eden bakan: Hilmi İşgüzar**: 171_tutanak_19790607_s608.jpg, 150_tbmm_bina.jpg, 171_ecevit_bukres_1978.jpg, 150_tbmm_genelkurul.jpg, 171_ssk_zeyrek_gunumuz.jpg, 150_tbmm_genelkurul2.jpg, 171_rg_19800912_evren.jpg, 171_rg_19810205_mgk.jpg, 171_aym_kapak.jpg, 171_evren_1982.jpg, 171_aym_s376.jpg, 171_aym_s377.jpg
+- **172 Seyit Onbaşı'nın sonu**: 172_osmanli_asker_bain.jpg, 172_osmanli_geri_hizmet_1917.jpg, 172_harp_mecmuasi_kapak.jpg, 172_seyit_foto_1915.jpg, 172_osmanli_topcu_1915.jpg, 172_bouvet_devriliyor.jpg, 172_irresistible_terk.jpg, 172_galata_hamal_1923.jpg, 108_mk_portre.jpg, 172_seyit_mezar_tasi_gunumuz.jpg
+- **174 Doğum kontrolüne yasak, çok çocuğa madalya**: 079_kadincocuk1935.jpg, 090_sutdamlasi.jpg, 174_rg1930_kapak.jpg, 090_doktorlar1926.jpg, 090_bakanlik.jpg, 174_okan_ailesi.jpg, 174_rg1930_md156_madalya.jpg, 079_koy1935.jpg
+- **175 Karma eğitim nasıl geldi**: 175_gazi_ders.jpg, 175_rg_1924_tevhid.jpg, 175_sukufe_nihal.jpg, 175_kandilli_inas_sb.jpg, 175_basketbol.jpg, 175_musiki_bina.jpg, 175_necati_1933.jpg, 175_gazi_bina.jpg, 175_esat_sagay.jpg, 175_cumhuriyet_1931_s1.jpg, 175_cumhuriyet_1932_esat.jpg, 175_erenkoy_kiz.jpg, 175_denizli_lisesi.jpg, 175_bakirkoy_1931_sb.jpg, 175_musiki_arp.jpg
+- **176 Güneş Dil Teorisi**: 176_kurultay_1936_1.jpg, 176_aksam29_ust.jpg, 176_aksam27_kursu.jpg, 176_aksam28_kursu.jpg, 176_cemiyet_1933.jpg, 176_aksam27_komisyon.jpg, 176_ulus_19351220_s1.jpg, 176_kurultay_1936_2.jpg, 176_aksam27_ust.jpg, 176_aksam28_ust.jpg, 176_aksam27_sabahat.jpg, 176_kurultay_1936_3.jpg, 176_kurultay_hamit_dilmen.jpg, 176_ross.jpg, 176_giese.jpg, 176_dilacar.jpg
+- **177 Çiftçiyi Topraklandırma Kanunu**: 177_oy_cetveli.jpg, 177_rg6032_s1.jpg, 177_rg6032_s2.jpg, 177_harman_tablo_1923.jpg, 042_koy.jpg, 177_nato_bakanlar.jpg, 177_koraltan_1939.jpg, 096_bayar.jpg, 102_koylu_yasli.jpg
+- **178 Yaz saati**: 178_izmit_saat.jpg, 148_isgal_1919.jpg, 178_isgal_beyazit_tank.jpg, 102_isgal.jpg, 077_istanbul1979.jpg, 054_sokak1981.jpg, 178_bogaz_koprusu.jpg, 178_rg_2016_9154.jpg, 178_filibe_saat.jpg, 178_bitola_saat.jpg, 178_danistay_a.jpg, 178_ankara_gar_1940a.jpg, 054_ist1982.jpg, 178_rg_7061_m6.jpg, 054_eminonu1982.jpg, 178_yildiz_saat_kulesi.jpg
+- **179 Köy Enstitüleri**: 179_kepirtepe_1.jpg, 179_kanun6234.jpg, 175_gazi_ders.jpg, 079_kadincocuk1935.jpg, 042_koy.jpg, 179_yucel_1943.jpg, 179_kepirtepe_26.jpg, 179_kepirtepe_8.jpg, 175_bakirkoy_1931_sb.jpg, 147_tbmm_bina_1940lar.jpg, 179_tutanak_1951_s36.jpg, 175_gazi_bina.jpg, 179_kepirtepe_12.jpg, 079_kiz1935.jpg, 091_cocuklar.jpg, 102_koylu_yasli.jpg
+- **180 Pijamalı Kanun**: 180_turksozu_1938_s2.jpg, 110_sirkeci_sebah.jpg, 180_ulus_1938_s5.jpg, 134_vagon_personel.jpg, 180_tarcan_politika1930_sb.jpg, 180_tarcan_idman_sb.jpg, 087_gadmer_iskele.jpg, 180_tarcan_aksam1950.jpg, 180_gulcemal_rihtim.jpg, 180_haydarpasa_kartpostal_sb.jpg, 180_bagdadbahn_turkei.jpg, 180_taurus_harita_1930_sb.jpg, 130_tren_istasyon.jpg, 180_ankara_trenden_1935.jpg, 106_ankara1940.jpg, 180_sirkeci_kartpostal_1904.jpg, 180_speisewagen_b.jpg
+- **181 Coniler ile Mehmetler**: 181_anzak_koyu_2012.jpg, 181_ataturk_aniti_2005.jpg, 181_ariburnu_tas_2015.jpg, 128_1953_heyet.jpg, 181_sukru_kaya_1937_sb.jpg, 181_ariburnu_tas_2006.jpg, 098_chanak_sehir.jpg, 098_chanak_bogaz.jpg, 181_canberra_genis.jpg, 181_anzak_koyu_1915.jpg, 146_siper_piyade.jpg, 181_mkemal_siper_1915.jpg, 181_canberra_anit.jpg, 181_canberra_plaket.jpg, 181_anzak_kiyi_1915.jpg
