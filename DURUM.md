@@ -1164,3 +1164,4 @@ ONAY 180 Fortepan tekrar denemesi 3: TEK1 01:39 "Tekrar bak". Hesap: 3
 - ONAY 182 görsel tur 2: TEK1 21.12 11:1x "Önce 2. tur arama"
 - 21.12.2026 11:1x (Hesap 3) #182 görsel tur 2: 104 aday; kullanılabilir 8 (LBJ telefon 1964 indirildi, kontrol.py gorsel 0 hata; panoda seçilen 7 indirilmedi: Rusk 1964 x2, NATO Lahey 1964 bakanlar, Ball 1964, Erkin NATO Lahey 1964 x2, İnönü 1964 Eshkol ile), 31 elendi (Başkanlık günlüğü 23.06.1964 s1-2: İnönü geçmiyor, 792 px), 65 bakılmamış (pano 3,5-9; başlıklar alakasız). Toplam: 148 aday, 29 kullanılabilir, 51 elendi, 68 bakılmamış, 0 belge. Tekrar grep: tur 2 adayları episodes/DIZIN/YEDEK'te yok. Hesap: 3
 - ONAY 182 senaryo + 7 görsel indirme: TEK1 21.12 11:2x "Senaryoya geç + 7 görseli indir (Önerilen)"
+- 21.12.2026 11:4x (Hesap 3) #182 senaryo v1 yazıldı (182 kelime, ~107 sn), 3 kontrol + kaynak tablosu; TESLİM-182-OK-b181c5. Tur 3: 7 görsel indirildi. TEK1 onayı bekleniyor. Hesap: 3
