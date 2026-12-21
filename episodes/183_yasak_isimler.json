@@ -1,0 +1,706 @@
+{
+ "series": "Sıradan Değil",
+ "voice": "ana",
+ "takip_cagrisi": false,
+ "surum": 1,
+ "episode": 183,
+ "slug": "yasak_isimler",
+ "title": "Yasak İsimler",
+ "youtube_title": "Türkiye'de çocuğa her ad konabilir miydi? #SıradanDeğil 183",
+ "youtube_description": "Kaynaklar video açıklamasında.",
+ "sources": [
+  "Resmî Gazete 16.5.1972 sayı 14189",
+  "Millet Meclisi Tutanak Dergisi 10.1.1972 B:26",
+  "Resmî Gazete 19.7.2003 sayı 25173",
+  "TBMM Tutanak 16.2.1993 s.456; 1.10.2002 s.467; 19.6.2003",
+  "Anayasa Mahkemesi 2018/33702, RG 22.4.2022"
+ ],
+ "acilis": "ÇOCUĞUNA BU ADI\nKOYAMAZSIN",
+ "dis_ses": {
+  "file": "assets/ses/183_yasak_isimler.mp3",
+  "kesimler": [
+   [
+    [
+     0.0,
+     5.1
+    ]
+   ],
+   [
+    [
+     5.1,
+     9.6
+    ]
+   ],
+   [
+    [
+     9.6,
+     14.8
+    ]
+   ],
+   [
+    [
+     14.8,
+     22.4
+    ]
+   ],
+   [
+    [
+     22.4,
+     28.1
+    ]
+   ],
+   [
+    [
+     28.1,
+     33.0
+    ]
+   ],
+   [
+    [
+     33.0,
+     37.7
+    ]
+   ],
+   [
+    [
+     37.7,
+     42.6
+    ]
+   ],
+   [
+    [
+     42.6,
+     48.8
+    ]
+   ],
+   [
+    [
+     48.8,
+     56.4
+    ]
+   ],
+   [
+    [
+     56.4,
+     61.5
+    ]
+   ],
+   [
+    [
+     61.5,
+     68.3
+    ]
+   ],
+   [
+    [
+     68.3,
+     74.2
+    ]
+   ],
+   [
+    [
+     74.2,
+     79.0
+    ]
+   ],
+   [
+    [
+     79.0,
+     84.0
+    ]
+   ],
+   [
+    [
+     84.0,
+     88.6
+    ]
+   ],
+   [
+    [
+     88.6,
+     95.3
+    ]
+   ],
+   [
+    [
+     95.3,
+     102.69
+    ]
+   ]
+  ]
+ },
+ "segments": [
+  {
+   "say": "Çocuğun adını anne ve baba koyar. Ama devletin hangi adın konulacağına",
+   "caption": "Çocuğun adını anne ve baba koyar. Ama devletin hangi adın konulacağına",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kucağında çocuğuyla köylü bir anne (siyah-beyaz)",
+   "bolumler": [
+    {
+     "start": 0.0,
+     "end": 5.1,
+     "n": 11
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/091_anne_cocuk.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Köylü anne ve çocuğu, Türkiye, 1960'lar (renkli fotoğraf, siyah-beyaza çevrildi) · Etnografiska museet (SMVK), CC0",
+    "kaynak": "Köylü anne ve çocuğu, Türkiye, 1960'lar (renkli fotoğraf, siyah-beyaza çevrildi) · Etnografiska museet (SMVK), CC0",
+    "lisans": "",
+    "onay": {
+     "tekrar": "TEK1 22.12 01:5x 'Evet, 18 görselle devam (Önerilen)' (#183 depo tekrar + renkli günümüz)"
+    }
+   }
+  },
+  {
+   "say": "karışmasının da yasal bir dayanağı oldu. 1972de çıkan",
+   "caption": "karışmasının da yasal bir dayanağı oldu. 1972'de çıkan",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Eski bir nüfus hüviyet cüzdanı",
+   "bolumler": [
+    {
+     "start": 5.1,
+     "end": 9.6,
+     "n": 8
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/058_nufus_cuzdani.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Eski bir nüfus hüviyet cüzdanı · Cobija / Wikimedia Commons, CC BY-SA 3.0",
+    "kaynak": "Eski bir nüfus hüviyet cüzdanı · Cobija / Wikimedia Commons, CC BY-SA 3.0",
+    "lisans": "",
+    "onay": {
+     "tekrar": "TEK1 22.12 01:5x 'Evet, 18 görselle devam (Önerilen)' (#183 depo tekrar + renkli günümüz)"
+    }
+   }
+  },
+  {
+   "say": "Nüfus Kanunu, adlara bir şart getirdi: Ad, millî kültüre,",
+   "caption": "Nüfus Kanunu, adlara bir şart getirdi: Ad, millî kültüre,",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "TBMM binası, Ankara (siyah-beyaz)",
+   "bolumler": [
+    {
+     "start": 9.6,
+     "end": 14.8,
+     "n": 9
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/164_meclis_bina.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "TBMM binası, Ankara, 1940'ların sonu · DGPI arşivi, Wikimedia Commons, kısıtlamasız",
+    "kaynak": "Commons",
+    "lisans": "Kısıtlamasız (DGPI)",
+    "onay": {
+     "tekrar": "TEK1 22.12 01:5x 'Evet, 18 görselle devam (Önerilen)' (#183 depo tekrar + renkli günümüz)"
+    }
+   }
+  },
+  {
+   "say": "ahlâk kurallarına, örf ve âdetlere uygun olacaktı. Ancak bu şart, hükümetin ilk tasarısında yoktu.",
+   "caption": "ahlâk kurallarına, örf ve âdetlere uygun olacaktı. Ancak bu şart, hükümetin ilk tasarısında yoktu.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Resmî Gazete 1972, Nüfus Kanunu 16. madde (belge)",
+   "bolumler": [
+    {
+     "start": 14.8,
+     "end": 22.4,
+     "n": 14
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/183_rg1972_m16.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Resmî Gazete, 16 Mayıs 1972, sayı 14189, 1587 sayılı Nüfus Kanunu m.16 · kamu belgesi",
+    "kaynak": "T.C. Resmî Gazete arşivi",
+    "lisans": "Kamu belgesi",
+    "yaklas": {
+     "hedef": [
+      0.75,
+      0.52
+     ],
+     "son": 0.4
+    }
+   }
+  },
+  {
+   "say": "Tasarıda yalnızca \"çirkin adlar konamaz\" yazıyordu. Bu cümlenin kaldırılması istendi.",
+   "caption": "Tasarıda yalnızca \"çirkin adlar konamaz\" yazıyordu. Bu cümlenin kaldırılması istendi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Pembe nüfus cüzdanı, kişisel bilgiler bulanık (renkli)",
+   "bolumler": [
+    {
+     "start": 22.4,
+     "end": 28.1,
+     "n": 10
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/078_cuzdan_pembe_916.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Pembe nüfus cüzdanı (TC kimlik numaralı sürüm) · kanalın kendi fotoğrafı, kişisel bilgiler bulanık",
+    "kaynak": "Pembe nüfus cüzdanı (TC kimlik numaralı sürüm) · kanalın kendi fotoğrafı, kişisel bilgiler bulanık",
+    "lisans": "",
+    "onay": {
+     "tekrar": "TEK1 22.12 01:5x 'Evet, 18 görselle devam (Önerilen)' (#183 depo tekrar + renkli günümüz)",
+     "renkli": "TEK1 22.12 01:5x 'Evet, 18 görselle devam (Önerilen)' (#183 depo tekrar + renkli günümüz)"
+    }
+   }
+  },
+  {
+   "say": "Komisyon ise maddeyi değiştirerek millî kültür şartını getirdi.",
+   "caption": "Komisyon ise maddeyi değiştirerek millî kültür şartını getirdi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Millet Meclisi tutanağı, 10 Ocak 1972, s.147 (belge)",
+   "bolumler": [
+    {
+     "start": 28.1,
+     "end": 33.0,
+     "n": 8
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/183_mm1972_s147.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Millet Meclisi Tutanak Dergisi, B:26, 10 Ocak 1972, s.147 · kamu belgesi",
+    "kaynak": "TBMM Tutanak Dergisi",
+    "lisans": "Kamu belgesi",
+    "yaklas": {
+     "hedef": [
+      0.78,
+      0.74
+     ],
+     "son": 0.4
+    }
+   }
+  },
+  {
+   "say": "Meclis kabul etti, kanun 1974te yürürlüğe girdi.",
+   "caption": "Meclis kabul etti, kanun 1974'te yürürlüğe girdi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Köy sokağında koşan çocuklar (siyah-beyaz)",
+   "bolumler": [
+    {
+     "start": 33.0,
+     "end": 37.7,
+     "n": 7
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/091_cocuklar.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Sokakta oynayan köy çocukları, Türkiye, 1960'lar (renkli fotoğraf, siyah-beyaza çevrildi) · Etnografiska museet (SMVK), CC0",
+    "kaynak": "Sokakta oynayan köy çocukları, Türkiye, 1960'lar (renkli fotoğraf, siyah-beyaza çevrildi) · Etnografiska museet (SMVK), CC0",
+    "lisans": "",
+    "onay": {
+     "tekrar": "TEK1 22.12 01:5x 'Evet, 18 görselle devam (Önerilen)' (#183 depo tekrar + renkli günümüz)"
+    }
+   }
+  },
+  {
+   "say": "Hangi adların sakıncalı olduğu ise kanunda yazmıyordu. İçişleri Bakanlığı da",
+   "caption": "Hangi adların sakıncalı olduğu ise kanunda yazmıyordu. İçişleri Bakanlığı da",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Eski bir nüfus hüviyet cüzdanı, Samsun Kent Müzesi",
+   "bolumler": [
+    {
+     "start": 37.7,
+     "end": 42.6,
+     "n": 10
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/091_cuzdan_mubadil.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Eski bir nüfus hüviyet cüzdanı, Samsun Kent Müzesi (fotoğraf, siyah-beyaz) · Cobija / Wikimedia Commons, CC BY-SA 3.0",
+    "kaynak": "Eski bir nüfus hüviyet cüzdanı, Samsun Kent Müzesi (fotoğraf, siyah-beyaz) · Cobija / Wikimedia Commons, CC BY-SA 3.0",
+    "lisans": "",
+    "onay": {
+     "tekrar": "TEK1 22.12 01:5x 'Evet, 18 görselle devam (Önerilen)' (#183 depo tekrar + renkli günümüz)"
+    }
+   }
+  },
+  {
+   "say": "2002de sakıncalı ad listesi bulunmadığını açıkladı. Uygulama tartışma yarattı.",
+   "caption": "2002'de sakıncalı ad listesi bulunmadığını açıkladı. Uygulama tartışma yarattı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Eski mavi nüfus cüzdanı, arka yüz (siyah-beyaz)",
+   "bolumler": [
+    {
+     "start": 42.6,
+     "end": 48.8,
+     "n": 9
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/115_cuzdan_mavi.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Eski mavi nüfus cüzdanı, arka yüz",
+    "kaynak": "Kanalın kendi fotoğrafı, kişisel bilgiler bulanık",
+    "lisans": "Kanalın kendi fotoğrafı",
+    "onay": {
+     "tekrar": "TEK1 22.12 01:5x 'Evet, 18 görselle devam (Önerilen)' (#183 depo tekrar + renkli günümüz)"
+    }
+   }
+  },
+  {
+   "say": "1993te bir milletvekili, memurların keyfî davrandığını söyledi ve Muhammed adını koyma hakkını Meclise sordu.",
+   "caption": "1993'te bir milletvekili, memurların keyfî davrandığını söyledi ve Muhammed adını koyma hakkını Meclis'e sordu.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "TBMM Genel Kurulu (günümüz, renkli)",
+   "bolumler": [
+    {
+     "start": 48.8,
+     "end": 56.4,
+     "n": 14
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/150_tbmm_genelkurul2.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "TBMM Genel Kurulu (günümüz) · Yıldız Yazıcıoğlu (VOA), kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 22.12 01:5x 'Evet, 18 görselle devam (Önerilen)' (#183 depo tekrar + renkli günümüz)",
+     "renkli": "TEK1 22.12 01:5x 'Evet, 18 görselle devam (Önerilen)' (#183 depo tekrar + renkli günümüz)"
+    }
+   }
+  },
+  {
+   "say": "2003te başka bir milletvekili, \"Türkçe değil\" ya da \"dinî isim\" denilerek",
+   "caption": "2003'te başka bir milletvekili, \"Türkçe değil\" ya da \"dinî isim\" denilerek",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "TBMM Genel Kurulu (günümüz, renkli)",
+   "bolumler": [
+    {
+     "start": 56.4,
+     "end": 61.5,
+     "n": 11
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/150_tbmm_genelkurul.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "TBMM Genel Kurulu (günümüz) · VOA, kamu malı",
+    "kaynak": "Commons",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 22.12 01:5x 'Evet, 18 görselle devam (Önerilen)' (#183 depo tekrar + renkli günümüz)",
+     "renkli": "TEK1 22.12 01:5x 'Evet, 18 görselle devam (Önerilen)' (#183 depo tekrar + renkli günümüz)"
+    }
+   }
+  },
+  {
+   "say": "adlara itiraz edildiğini anlattı. Aynı yıl millî kültür şartı kanundan çıkarıldı.",
+   "caption": "adlara itiraz edildiğini anlattı. Aynı yıl millî kültür şartı kanundan çıkarıldı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Mavi nüfus cüzdanı, kişisel bilgiler bulanık (renkli)",
+   "bolumler": [
+    {
+     "start": 61.5,
+     "end": 68.3,
+     "n": 11
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/078_cuzdan_mavi_916.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Pembe ve mavi nüfus cüzdanları (TC kimlik numaralı sonraki sürüm) · kanalın kendi fotoğrafı, kişisel bilgiler bulanık",
+    "kaynak": "Pembe ve mavi nüfus cüzdanları (TC kimlik numaralı sonraki sürüm) · kanalın kendi fotoğrafı, kişisel bilgiler bulanık",
+    "lisans": "",
+    "onay": {
+     "tekrar": "TEK1 22.12 01:5x 'Evet, 18 görselle devam (Önerilen)' (#183 depo tekrar + renkli günümüz)",
+     "renkli": "TEK1 22.12 01:5x 'Evet, 18 görselle devam (Önerilen)' (#183 depo tekrar + renkli günümüz)"
+    }
+   }
+  },
+  {
+   "say": "Ama tartışma bitmedi. 2014te İzmirde bir baba, çocuğunu Ciwan adıyla nüfusa",
+   "caption": "Ama tartışma bitmedi. 2014'te İzmir'de bir baba, çocuğunu Ciwan adıyla nüfusa",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Köyde kadınlar ve çocuklar (siyah-beyaz)",
+   "bolumler": [
+    {
+     "start": 68.3,
+     "end": 74.2,
+     "n": 11
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/091_kadinlar.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Köy kadınları ve çocuklar, Türkiye, 1960'lar (renkli fotoğraf, siyah-beyaza çevrildi) · Etnografiska museet (SMVK), CC0",
+    "kaynak": "Köy kadınları ve çocuklar, Türkiye, 1960'lar (renkli fotoğraf, siyah-beyaza çevrildi) · Etnografiska museet (SMVK), CC0",
+    "lisans": "",
+    "onay": {
+     "tekrar": "TEK1 22.12 01:5x 'Evet, 18 görselle devam (Önerilen)' (#183 depo tekrar + renkli günümüz)"
+    }
+   }
+  },
+  {
+   "say": "kaydettirdi. W harfi Türk alfabesinde olmadığı için çocuğa kimlik",
+   "caption": "kaydettirdi. W harfi Türk alfabesinde olmadığı için çocuğa kimlik",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Eski pembe nüfus cüzdanı, arka yüz (siyah-beyaz)",
+   "bolumler": [
+    {
+     "start": 74.2,
+     "end": 79.0,
+     "n": 9
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/115_cuzdan_pembe.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Eski pembe nüfus cüzdanı, arka yüz",
+    "kaynak": "Kanalın kendi fotoğrafı, kişisel bilgiler bulanık",
+    "lisans": "Kanalın kendi fotoğrafı",
+    "onay": {
+     "tekrar": "TEK1 22.12 01:5x 'Evet, 18 görselle devam (Önerilen)' (#183 depo tekrar + renkli günümüz)"
+    }
+   }
+  },
+  {
+   "say": "verilmedi. Savcılığın açtığı davada mahkeme adı Civan olarak değiştirdi.",
+   "caption": "verilmedi. Savcılığın açtığı davada mahkeme adı Civan olarak değiştirdi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Türkiye'de bir mahkeme salonu (günümüz, renkli)",
+   "bolumler": [
+    {
+     "start": 79.0,
+     "end": 84.0,
+     "n": 9
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/150_mahkeme_turkiye_renkli.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Türkiye'de bir mahkeme salonu (günümüz) · Vikiçizer, CC BY-SA 3.0",
+    "kaynak": "Commons",
+    "lisans": "CC BY-SA 3.0",
+    "onay": {
+     "tekrar": "TEK1 22.12 01:5x 'Evet, 18 görselle devam (Önerilen)' (#183 depo tekrar + renkli günümüz)",
+     "renkli": "TEK1 22.12 01:5x 'Evet, 18 görselle devam (Önerilen)' (#183 depo tekrar + renkli günümüz)"
+    }
+   }
+  },
+  {
+   "say": "2022de Anayasa Mahkemesi hak ihlali görmedi.",
+   "caption": "2022'de Anayasa Mahkemesi hak ihlali görmedi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Anayasa Mahkemesi binası, Ankara (günümüz, renkli)",
+   "bolumler": [
+    {
+     "start": 84.0,
+     "end": 88.6,
+     "n": 6
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/058_aym_bina.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Anayasa Mahkemesi binası, Ankara · Murat Karabulut (VOA), kamu malı",
+    "kaynak": "Anayasa Mahkemesi binası, Ankara · Murat Karabulut (VOA), kamu malı",
+    "lisans": "",
+    "onay": {
+     "tekrar": "TEK1 22.12 01:5x 'Evet, 18 görselle devam (Önerilen)' (#183 depo tekrar + renkli günümüz)",
+     "renkli": "TEK1 22.12 01:5x 'Evet, 18 görselle devam (Önerilen)' (#183 depo tekrar + renkli günümüz)"
+    }
+   }
+  },
+  {
+   "say": "Sizce Ciwanın ailesi haksızlığa mı uğradı, yoksa devlet resmî alfabesini korumakta haklı mıydı?",
+   "caption": "Sizce Ciwan'ın ailesi haksızlığa mı uğradı, yoksa devlet resmî alfabesini korumakta haklı mıydı?",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Çocuğunu kucağına alan anne, yakın plan (siyah-beyaz)",
+   "bolumler": [
+    {
+     "start": 88.6,
+     "end": 95.3,
+     "n": 13
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/091_anne_yakin.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Kucağında bebeğiyle köylü anne, Türkiye, 1960'lar (renkli fotoğraf, siyah-beyaza çevrildi) · Etnografiska museet (SMVK), CC0",
+    "kaynak": "Kucağında bebeğiyle köylü anne, Türkiye, 1960'lar (renkli fotoğraf, siyah-beyaza çevrildi) · Etnografiska museet (SMVK), CC0",
+    "lisans": "",
+    "onay": {
+     "tekrar": "TEK1 22.12 01:5x 'Evet, 18 görselle devam (Önerilen)' (#183 depo tekrar + renkli günümüz)"
+    }
+   }
+  },
+  {
+   "say": "Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "caption": "Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Eski nüfus cüzdanı ve aile fotoğrafları, Samsun Kent Müzesi vitrini",
+   "bolumler": [
+    {
+     "start": 95.3,
+     "end": 102.69,
+     "n": 12
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/091_cuzdan_vitrin.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Eski bir nüfus hüviyet cüzdanı ve aile fotoğrafları, Samsun Kent Müzesi (siyah-beyaz) · Cobija / Wikimedia Commons, CC BY-SA 3.0",
+    "kaynak": "Eski bir nüfus hüviyet cüzdanı ve aile fotoğrafları, Samsun Kent Müzesi (siyah-beyaz) · Cobija / Wikimedia Commons, CC BY-SA 3.0",
+    "lisans": "",
+    "onay": {
+     "tekrar": "TEK1 22.12 01:5x 'Evet, 18 görselle devam (Önerilen)' (#183 depo tekrar + renkli günümüz)"
+    }
+   }
+  }
+ ]
+}
