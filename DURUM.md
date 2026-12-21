@@ -1166,3 +1166,5 @@ ONAY 180 Fortepan tekrar denemesi 3: TEK1 01:39 "Tekrar bak". Hesap: 3
 - ONAY 182 senaryo + 7 görsel indirme: TEK1 21.12 11:2x "Senaryoya geç + 7 görseli indir (Önerilen)"
 - 21.12.2026 11:4x (Hesap 3) #182 senaryo v1 yazıldı (182 kelime, ~107 sn), 3 kontrol + kaynak tablosu; TESLİM-182-OK-b181c5. Tur 3: 7 görsel indirildi. TEK1 onayı bekleniyor. Hesap: 3
 - 21.12.2026 19:2x (Hesap 3) #182 DEVİR: TEK1 19:10 'ses bende ... 182 nin diğer hesap a yaptıracağım'. Görseller assets/belgeler/182_* (15), plan arastirma/182_gorsel_plani.md, DEVIR.md yazıldı. Hesap: 3
+- ONAY 182 video: TEK1 21.12 19:27 "Sıradan Değil #182 Johnson Mektubu videosunu sen bitireceksin (Hesap 3'ten devir)" (ses: "sana göndereceğim mp3'ü al, sese dokunma"). Hesap: 3
+- 21.12.2026 19:3x (Hesap 3, devralan oturum) #182 ses alındı: assets/ses/182_johnson_mektubu.mp3, 91,0 sn, mono 44,1 kHz, sese dokunulmadı (sha256 075d5534). Transkript iş akışı başlatıldı. Hesap: 3
