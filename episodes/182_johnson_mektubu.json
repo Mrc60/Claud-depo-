@@ -1,0 +1,743 @@
+{
+ "series": "Sıradan Değil",
+ "voice": "ana",
+ "takip_cagrisi": false,
+ "surum": 1,
+ "episode": 182,
+ "slug": "johnson_mektubu",
+ "title": "Johnson Mektubu",
+ "youtube_title": "",
+ "youtube_description": "",
+ "sources": [
+  "FRUS 1964-68 c.XVI belge 53-55",
+  "Ball 1982, The Past Has Another Pattern",
+  "Raymond Hare söyleşisi, ADST 1987",
+  "Alptekin ve Özer 2020, Akdeniz İletişim",
+  "Şahin 2017, İnsan ve Toplum Bilimleri Araştırmaları Dergisi"
+ ],
+ "acilis": "O SÖZ MEKTUBA\nCEVAP MIYDI?",
+ "dis_ses": {
+  "file": "assets/ses/182_johnson_mektubu.mp3",
+  "kesimler": [
+   [
+    [
+     0.0,
+     5.5
+    ]
+   ],
+   [
+    [
+     5.5,
+     12.35
+    ]
+   ],
+   [
+    [
+     12.35,
+     17.1
+    ]
+   ],
+   [
+    [
+     17.1,
+     21.9
+    ]
+   ],
+   [
+    [
+     21.9,
+     26.5
+    ]
+   ],
+   [
+    [
+     26.5,
+     31.6
+    ]
+   ],
+   [
+    [
+     31.6,
+     37.5
+    ]
+   ],
+   [
+    [
+     37.5,
+     42.3
+    ]
+   ],
+   [
+    [
+     42.3,
+     47.6
+    ]
+   ],
+   [
+    [
+     47.6,
+     53.6
+    ]
+   ],
+   [
+    [
+     53.6,
+     58.55
+    ]
+   ],
+   [
+    [
+     58.55,
+     64.8
+    ]
+   ],
+   [
+    [
+     64.8,
+     69.95
+    ]
+   ],
+   [
+    [
+     69.95,
+     75.3
+    ]
+   ],
+   [
+    [
+     75.3,
+     80.5
+    ]
+   ],
+   [
+    [
+     80.5,
+     85.9
+    ]
+   ],
+   [
+    [
+     85.9,
+     91.01
+    ]
+   ]
+  ]
+ },
+ "segments": [
+  {
+   "say": "İsmet İnönünün \"Yeni bir dünya kurulur, Türkiye de o dünyada yerini alır\" sözü",
+   "caption": "İsmet İnönü'nün \"Yeni bir dünya kurulur, Türkiye de o dünyada yerini alır\" sözü",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "İsmet İnönü portresi (siyah-beyaz)",
+   "bolumler": [
+    {
+     "start": 0.0,
+     "end": 1.94,
+     "n": 4
+    },
+    {
+     "start": 1.94,
+     "end": 3.92,
+     "n": 4
+    },
+    {
+     "start": 3.92,
+     "end": 5.5,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/105_inonu2.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "İsmet İnönü, 1940'lar · kamu malı",
+    "kaynak": "İsmet İnönü, 1940'lar · kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 21.12 19:41 'Onay' (karar 1a: eski görsellerin hepsi)"
+    }
+   }
+  },
+  {
+   "say": "Johnson mektubuna verilmiş bir cevap olarak bilinir. Ancak İnönü bu sözü mektuptan önce",
+   "caption": "Johnson mektubuna verilmiş bir cevap olarak bilinir. Ancak İnönü bu sözü mektuptan önce",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Lyndon Johnson portresi, 1964",
+   "bolumler": [
+    {
+     "start": 5.5,
+     "end": 7.76,
+     "n": 4
+    },
+    {
+     "start": 7.76,
+     "end": 9.88,
+     "n": 4
+    },
+    {
+     "start": 9.88,
+     "end": 12.35,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/182_lbj_beyazsaray_1964_sb.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "ABD Başkanı Lyndon B. Johnson, resmî portre 1964 · Beyaz Saray, kamu malı",
+    "kaynak": "ABD Başkanı Lyndon B. Johnson, resmî portre 1964 · Beyaz Saray, kamu malı",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Nisan 1964te bir dergiye verdiği demeçte söylemişti.",
+   "caption": "Nisan 1964'te bir dergiye verdiği demeçte söylemişti.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "İsmet İnönü yakın portre, 1964",
+   "bolumler": [
+    {
+     "start": 12.35,
+     "end": 15.14,
+     "n": 4
+    },
+    {
+     "start": 15.14,
+     "end": 17.1,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/182_inonu_1964_paris_sb.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "İsmet İnönü, 1964 · Fritz Cohen, kamu malı",
+    "kaynak": "İsmet İnönü, 1964 · Fritz Cohen, kamu malı",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Mektuptan bir gece önce Ankarada askerî harekât kararı verilmişti.",
+   "caption": "Mektuptan bir gece önce Ankara'da askerî harekât kararı verilmişti.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "İnönü kürsüde konuşuyor",
+   "bolumler": [
+    {
+     "start": 17.1,
+     "end": 18.7,
+     "n": 4
+    },
+    {
+     "start": 18.7,
+     "end": 21.9,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/096_inonu.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.25,
+     0,
+     0.75,
+     1
+    ],
+    "baslik": "İsmet İnönü kürsüde, CHP kurultayı · kamu malı",
+    "kaynak": "İsmet İnönü kürsüde, CHP kurultayı · kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 21.12 19:41 'Onay' (karar 1a: eski görsellerin hepsi)"
+    }
+   }
+  },
+  {
+   "say": "Türkiye, Kıbrısa girecekti. Amerikan Büyükelçisi Raymond Hare,",
+   "caption": "Türkiye, Kıbrıs'a girecekti. Amerikan Büyükelçisi Raymond Hare,",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kıbrıs'ta sıra hâlinde BM askerleri, 1964",
+   "bolumler": [
+    {
+     "start": 21.9,
+     "end": 24.86,
+     "n": 4
+    },
+    {
+     "start": 24.86,
+     "end": 26.5,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/182_bm_fin_kibris_1964.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Kıbrıs'ta BM Barış Gücü Finli askerler, 1964 · Pentti Koskinen, CC BY 4.0",
+    "kaynak": "Kıbrıs'ta BM Barış Gücü Finli askerler, 1964 · Pentti Koskinen, CC BY 4.0",
+    "lisans": "CC BY 4.0"
+   }
+  },
+  {
+   "say": "Bakanlar Kurulu yan odada beklerken İnönüden 24 saat süre istedi.",
+   "caption": "Bakanlar Kurulu yan odada beklerken İnönü'den 24 saat süre istedi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "İnönü ayakta (kırpım, sağdaki beyaz saçlı)",
+   "bolumler": [
+    {
+     "start": 26.5,
+     "end": 28.18,
+     "n": 4
+    },
+    {
+     "start": 28.18,
+     "end": 30.66,
+     "n": 4
+    },
+    {
+     "start": 30.66,
+     "end": 31.6,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/182_inonu_eshkol_1964_sb.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.45,
+     0.12,
+     1.0,
+     0.78
+    ],
+    "baslik": "Başbakan İsmet İnönü, 1964 · Fritz Cohen, kamu malı",
+    "kaynak": "Başbakan İsmet İnönü, 1964 · Fritz Cohen, kamu malı",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "İnönü kabul etti. 5 Haziran 1964te Johnsonın mektubu teslim edildi.",
+   "caption": "İnönü kabul etti. 5 Haziran 1964'te Johnson'ın mektubu teslim edildi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Johnson masasında telefonla konuşuyor",
+   "bolumler": [
+    {
+     "start": 31.6,
+     "end": 33.7,
+     "n": 4
+    },
+    {
+     "start": 33.7,
+     "end": 36.68,
+     "n": 4
+    },
+    {
+     "start": 36.68,
+     "end": 37.5,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/182_lbj_telefon_1964.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Lyndon B. Johnson telefonda, Ocak 1964 · Yoichi Okamoto, kamu malı",
+    "kaynak": "Lyndon B. Johnson telefonda, Ocak 1964 · Yoichi Okamoto, kamu malı",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Mesaj açıktı. Türkiyenin müdahalesi Sovyetler Birliğinin tepkisine",
+   "caption": "Mesaj açıktı. Türkiye'nin müdahalesi Sovyetler Birliği'nin tepkisine",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Dean Rusk koltukta (kırpım, sağdaki)",
+   "bolumler": [
+    {
+     "start": 37.5,
+     "end": 40.7,
+     "n": 4
+    },
+    {
+     "start": 40.7,
+     "end": 42.3,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/182_rusk_eshkol_1964_sb.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.58,
+     0,
+     1.0,
+     1.0
+    ],
+    "baslik": "ABD Dışişleri Bakanı Dean Rusk, 1964 · Moshe Pridan, kamu malı",
+    "kaynak": "ABD Dışişleri Bakanı Dean Rusk, 1964 · Moshe Pridan, kamu malı",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "yol açarsa, NATO müttefiklerinin Türkiyeyi koruyup korumayacağı belirsizdi.",
+   "caption": "yol açarsa, NATO müttefiklerinin Türkiye'yi koruyup korumayacağı belirsizdi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "NATO bakanları toplu fotoğraf, 1964",
+   "bolumler": [
+    {
+     "start": 42.3,
+     "end": 44.62,
+     "n": 4
+    },
+    {
+     "start": 44.62,
+     "end": 47.6,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/182_nato_bakanlar_lahey_1964.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "NATO dışişleri bakanları toplantısı, Lahey, Mayıs 1964 · Harry Pot/Anefo, CC0",
+    "kaynak": "NATO dışişleri bakanları toplantısı, Lahey, Mayıs 1964 · Harry Pot/Anefo, CC0",
+    "lisans": "CC0"
+   }
+  },
+  {
+   "say": "Üstelik Amerika, kendi verdiği askerî malzemelerin Kıbrıs harekâtında kullanılmasına izin vermiyordu.",
+   "caption": "Üstelik Amerika, kendi verdiği askerî malzemelerin Kıbrıs harekâtında kullanılmasına izin vermiyordu.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Rusk toplantı masasının yanında",
+   "bolumler": [
+    {
+     "start": 47.6,
+     "end": 49.7,
+     "n": 4
+    },
+    {
+     "start": 49.7,
+     "end": 51.88,
+     "n": 4
+    },
+    {
+     "start": 51.88,
+     "end": 53.6,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/182_rusk_nato_lahey_1964.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Dean Rusk, NATO toplantısı, Lahey, Mayıs 1964 · Harry Pot/Anefo, CC0",
+    "kaynak": "Dean Rusk, NATO toplantısı, Lahey, Mayıs 1964 · Harry Pot/Anefo, CC0",
+    "lisans": "CC0"
+   }
+  },
+  {
+   "say": "Mektubun taslağını gören Dışişleri Bakan Yardımcısı George Ball bile bunu",
+   "caption": "Mektubun taslağını gören Dışişleri Bakan Yardımcısı George Ball bile bunu",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "George Ball ayakta (kırpım, soldaki uzun boylu)",
+   "bolumler": [
+    {
+     "start": 53.6,
+     "end": 56.06,
+     "n": 4
+    },
+    {
+     "start": 56.06,
+     "end": 57.76,
+     "n": 4
+    },
+    {
+     "start": 57.76,
+     "end": 58.55,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/182_ball_eshkol_1964_sb.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.0,
+     0.0,
+     0.55,
+     0.72
+    ],
+    "baslik": "ABD Dışişleri Bakan Yardımcısı George Ball, 1964 · Moshe Pridan, kamu malı",
+    "kaynak": "ABD Dışişleri Bakan Yardımcısı George Ball, 1964 · Moshe Pridan, kamu malı",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "gördüğü en acımasız diplomatik nota olarak nitelemişti. İnönü harekâtı erteledi.",
+   "caption": "gördüğü en acımasız diplomatik nota olarak nitelemişti. İnönü harekâtı erteledi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Gözlüklü Erkin gülümsüyor (sağ taraf)",
+   "bolumler": [
+    {
+     "start": 58.55,
+     "end": 60.84,
+     "n": 4
+    },
+    {
+     "start": 60.84,
+     "end": 63.22,
+     "n": 4
+    },
+    {
+     "start": 63.22,
+     "end": 64.8,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/182_erkin_nato_lahey_1964b.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.35,
+     0,
+     1.0,
+     1.0
+    ],
+    "baslik": "Dışişleri Bakanı Feridun Cemal Erkin (sağda), NATO Lahey, Mayıs 1964 · Harry Pot/Anefo, CC0",
+    "kaynak": "Dışişleri Bakanı Feridun Cemal Erkin (sağda), NATO Lahey, Mayıs 1964 · Harry Pot/Anefo, CC0",
+    "lisans": "CC0"
+   }
+  },
+  {
+   "say": "Şartı, Amerikanın da çözümde etkin rol almasıydı. Türk halkı mektubun",
+   "caption": "Şartı, Amerika'nın da çözümde etkin rol almasıydı. Türk halkı mektubun",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Fazıl Küçük ve heyet bir tablonun önünde",
+   "bolumler": [
+    {
+     "start": 64.8,
+     "end": 67.02,
+     "n": 4
+    },
+    {
+     "start": 67.02,
+     "end": 68.94,
+     "n": 4
+    },
+    {
+     "start": 68.94,
+     "end": 69.95,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/080_kucuk.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Kıbrıs Türk lideri Dr. Fazıl Küçük · Ludwig Wegmann, Bundesarchiv, CC BY-SA 3.0 de",
+    "kaynak": "Kıbrıs Türk lideri Dr. Fazıl Küçük · Ludwig Wegmann, Bundesarchiv, CC BY-SA 3.0 de",
+    "lisans": "CC BY-SA 3.0 de",
+    "onay": {
+     "tekrar": "TEK1 21.12 19:41 'Onay' (karar 1a: eski görsellerin hepsi)"
+    }
+   }
+  },
+  {
+   "say": "tam metnini ancak Ocak 1966da Hürriyet gazetesinden öğrendi.",
+   "caption": "tam metnini ancak Ocak 1966'da Hürriyet gazetesinden öğrendi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Johnson Oval Ofis'te koltukta (sağ taraf)",
+   "bolumler": [
+    {
+     "start": 69.95,
+     "end": 71.72,
+     "n": 4
+    },
+    {
+     "start": 71.72,
+     "end": 75.3,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/182_lbj_oval_1966.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.45,
+     0,
+     1.0,
+     1.0
+    ],
+    "baslik": "Johnson Oval Ofis'te, 1966 · Yoichi Okamoto, kamu malı",
+    "kaynak": "Johnson Oval Ofis'te, 1966 · Yoichi Okamoto, kamu malı",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Peki İnönü doğru mu yaptı? Türkiyeyi büyük bir riskten mi korudu,",
+   "caption": "Peki İnönü doğru mu yaptı? Türkiye'yi büyük bir riskten mi korudu,",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Erkin el sıkışıyor",
+   "bolumler": [
+    {
+     "start": 75.3,
+     "end": 77.1,
+     "n": 4
+    },
+    {
+     "start": 77.1,
+     "end": 79.24,
+     "n": 4
+    },
+    {
+     "start": 79.24,
+     "end": 80.5,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/182_erkin_nato_lahey_1964a.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Feridun Cemal Erkin (ortada), NATO Lahey, Mayıs 1964 · Harry Pot/Anefo, CC0",
+    "kaynak": "Feridun Cemal Erkin (ortada), NATO Lahey, Mayıs 1964 · Harry Pot/Anefo, CC0",
+    "lisans": "CC0"
+   }
+  },
+  {
+   "say": "yoksa mektuba rağmen Kıbrısa mı girmeliydi? Düşüncelerinizi yorumlarda paylaşın.",
+   "caption": "yoksa mektuba rağmen Kıbrıs'a mı girmeliydi? Düşüncelerinizi yorumlarda paylaşın.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "BM askerleri ve teçhizat çantaları, 1964",
+   "bolumler": [
+    {
+     "start": 80.5,
+     "end": 82.44,
+     "n": 4
+    },
+    {
+     "start": 82.44,
+     "end": 85.9,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/182_bm_fin_helsinki_1964.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Kıbrıs'a giden BM Finli askerler, Helsinki, 1964 · Pentti Koskinen, CC BY 4.0",
+    "kaynak": "Kıbrıs'a giden BM Finli askerler, Helsinki, 1964 · Pentti Koskinen, CC BY 4.0",
+    "lisans": "CC BY 4.0"
+   }
+  },
+  {
+   "say": "Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "caption": "Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Makarios cübbesiyle salonda",
+   "bolumler": [
+    {
+     "start": 85.9,
+     "end": 88.7,
+     "n": 4
+    },
+    {
+     "start": 88.7,
+     "end": 91.01,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/182_makarios_1962.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Kıbrıs Cumhurbaşkanı Makarios, Roma, 1962 · kamu malı",
+    "kaynak": "Kıbrıs Cumhurbaşkanı Makarios, Roma, 1962 · kamu malı",
+    "lisans": "Kamu malı"
+   }
+  }
+ ]
+}

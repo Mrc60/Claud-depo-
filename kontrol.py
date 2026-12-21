@@ -104,8 +104,20 @@ def metin_kontrol(yol):
     for m in re.finditer(r"\b(öldü(?:ler)?|ölmüş(?:tü|tür|ler)?)\b", duz, re.I):
         hata(f"'{m.group()}' geçiyor; kişiler için 'hayatını kaybetti' yaz")
     # TEK1 11.12.2026 23:58: "Bu hikâye nereden çıktı? Bunları yazma artık saçma kalıyor" -> kapanış sorusu dışında ara soru yok
+    # TEK1 onaylı istisna (TEK1 21.12.2026 19:40, #182 "Sesi olduğu gibi kullan"): DURUM.md'de "ONAY NNN kapanış soru" satırı varsa ara soru UYARI olur
+    _no_m = re.match(r"(\d{3})", os.path.basename(yol))
+    _soru_onay = None
+    if _no_m:
+        try:
+            _d = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "DURUM.md"), encoding="utf-8").read()
+            _soru_onay = next((L.strip() for L in _d.splitlines() if L.lstrip("- ").startswith(f"ONAY {_no_m.group(1)} kapanış soru")), None)
+        except OSError:
+            pass
     for c in re.findall(r"[^.!?\n…]*\?", duz):
         if not re.search(r"\bsizce\b", c, re.I):
+            if _soru_onay:
+                uyari(f"ara soru: '{c.strip()}'  [TEK1 onaylı: {_soru_onay[:80]}]")
+                continue
             hata(f"ara soru yazılmaz (TEK1 11.12 23:58, 'saçma kalıyor'): '{c.strip()}' -> düz cümleyle geçiş yap; sadece kapanıştaki 'Sizce … ?' kalır")
     # TEK1 02.12.2026 kesin: "Peki neden?" kalıbı yasak
     if re.search(r"peki,?\s+neden\s*\?", duz, re.I):
