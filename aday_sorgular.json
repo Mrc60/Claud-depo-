@@ -1,29 +1,23 @@
 {
  "bolum": "181",
- "tur": "2",
- "min_w": 500,
+ "tur": "3",
+ "min_w": 400,
  "tekrar": 1,
  "sorgular": [
-  "Cumhuriyet 28 Ağustos 1931",
-  "Cumhuriyet 1931 Ağustos gazete",
-  "Milliyet 26 Nisan 1934",
-  "Milliyet 1934 gazete sayfası",
-  "Harp Mecmuası 1915 kapak",
-  "Harp Mecmuası",
-  "Anzac Day march Brisbane 1934",
-  "Anzac Day 1934 Brisbane",
-  "Troops row to the beach 25 April 1915",
-  "Mustafa Kemal in Gallipoli 1915",
-  "Mustafa Kemal Gelibolu 16 Temmuz 1915",
-  "Kemalyeri",
-  "Çanakkale şehitlerini ziyaret 1931"
+  "1931 08 28",
+  "1931 08 27",
+  "1931 08 26 Hakimiyeti Milliye",
+  "Cumhuriyet 1931",
+  "Milliyet 1934",
+  "1934 04 26",
+  "1934 04 25 Milliyet",
+  "Anzac Day Brisbane",
+  "Brisbane Anzac Day march",
+  "Anzac Day 1934",
+  "Şükrü Kaya",
+  "Kemal yeri Çanakkale"
  ],
  "incele": [],
- "indir": [
-  {
-   "file": "File:Mustafa Kemal, Gelibolu, Çanakkale'de, 16 Temmuz 1915.png",
-   "ad": "181_mkemal_gelibolu_1915.jpg"
-  }
- ],
+ "indir": [],
  "indir_genislik": 2000
 }
