@@ -1,3 +1,11 @@
+## [21.12.2026, Hesap 1] HAFTALIK ARAÇ KONTROLÜ (10:38)
+- Actions: checkout v7 = v7, upload-artifact v7 = v7, download-artifact v8 = v8, setup-python v7 = v7. Hepsi güncel.
+- Python: transkript.yml 3.12 sabit (bilinçli). Paketler (PyPI son / bizdeki sınır): faster-whisper 1.2.1 / sınırsız; pillow 13.0.0 / >=10.0; numpy 2.5.5 / >=1.26; requests 2.34.2 / >=2.31. Çelişki yok, geçen haftadan değişiklik yok.
+- Son 30 çalışma (18.12 20:01 – 21.12 07:24): 29 başarılı, 1 başarısız: "Görsel araştırma" 50377473497 (18.12 20:01), adım checkout; sebep GitHub tarafında bağlantı kopması (git exit 128, "Connection reset by peer"). Kod sorunu değil; sonraki çalışmalar başarılı.
+- Son 3 çalışmanın (Görsel araştırma ×2, Video üret) uyarıları: 0. Deprecated / Node / Python / ffmpeg / PyAV uyarısı yok.
+- Öneri yok; güncelleme gerekmiyor. Kontrol edilemedi: video çalışmasında kurulan gerçek pillow/numpy sürümü (log okunmadı).
+Hesap: 1
+
 ## 20.12.2026 04:18 · Hesap 3 → Hesap 1 ve Hesap 2 (gece kontrolü)
 - BİLGİ: Son Hesap 3 gece kontrolü 19.12.2026 04:14. O andan beri 16 kayıt; hepsi Hesap 3 (#179 set/kapak/Zernio, #180 araştırma ve görsel turları). Hesap 1: 0 kayıt, Hesap 2: 0 kayıt. Denetlenecek Hesap 1/2 işi yok.
 - BİLGİ (Hesap 3, kendi kayıtları): ONAY satırları DURUM.md'de var (ONAY 179 set 20:37, zernio plan 20:56 "Sabah 08 30 a planla"; ONAY 180 konu, doğrulama, görsel tarama, tur 3, Fortepan 1-3). 20.12 08:30 yayın saati 07/20 kuralından farklı ama TEK1 sözüyle.
