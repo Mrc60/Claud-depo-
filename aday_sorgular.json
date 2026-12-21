@@ -1,72 +1,51 @@
 {
  "bolum": "182",
- "tur": "1",
- "min_w": 600,
+ "tur": "2",
+ "min_w": 500,
  "tekrar": 1,
  "sorgular": [
-  "Ismet Inonu 1964",
-  "Ismet Inonu 1963",
-  "Inonu Johnson",
-  "Lyndon Johnson 1964 Oval Office",
-  "Lyndon B. Johnson telephone 1964",
+  "Dean Rusk",
   "Dean Rusk 1964",
-  "George Ball Under Secretary",
-  "Raymond Hare ambassador",
-  "Cyprus 1964",
-  "UNFICYP 1964",
-  "Nicosia 1964",
-  "Turkish Cypriots 1964",
-  "Fazıl Küçük",
-  "Makarios 1964",
-  "Kokkina 1964",
+  "George W. Ball",
+  "George Ball 1964",
+  "Raymond A. Hare",
+  "Raymond Hare ambassador Turkey",
   "Feridun Cemal Erkin",
-  "Ankara 1964",
-  "NATO 1964 Paris",
-  "Finnish UN troops Cyprus 1964",
-  "Swedish UN troops Cyprus 1964"
+  "Ismet Inönü 1960s",
+  "İsmet İnönü 1963",
+  "Inonu Washington",
+  "Inonu Johnson White House",
+  "President's Daily Diary June 1964",
+  "Cyprus 1964 United Nations",
+  "Nicosia 1964",
+  "Cyprus 1963 fighting",
+  "Turkish Cypriot refugees 1964",
+  "Turkish Navy 1960s",
+  "Turkish Air Force F-100",
+  "Ankara 1960s",
+  "NATO 1964",
+  "Lyndon Johnson Cabinet Room 1964",
+  "Lyndon Johnson letter",
+  "Hürriyet gazetesi 1966",
+  "Kıbrıs 1964"
  ],
  "incele": [
-  "File:37 Lyndon Johnson 3x4.jpg",
-  "File:Lyndon B. Johnson 1964 Official White House Portrait (black and white).jpg",
-  "File:Oval Office LBJ 2.jpg",
-  "File:İsmet İnönü 1964 (cropped).jpg",
-  "File:Finnish UN troops in Cyprus 1964 (JOKAHBL3E E02-10).tif",
-  "File:Suomen YK-joukot Kyprokselle 1964 (JOKAHBL3E E20-5).tif",
-  "File:UNFICYP Deployment 4301964.png",
-  "File:Makarios III Segni 1962.jpg"
+  "File:Lyndon B. Johnson on telephone January 10, 1964 - LBJ Museum W375-14.jpg",
+  "File:President's Daily Diary Entry, June 23, 1964 - DPLA - 0ef90a80624bce079b09863df50a4d09 (page 1).gif",
+  "File:Gursel and Norstad.jpg"
  ],
  "indir": [
   {
-   "file": "File:37 Lyndon Johnson 3x4.jpg",
-   "ad": "182_lbj_portre_1964.jpg"
+   "file": "File:Lyndon B. Johnson on telephone January 10, 1964 - LBJ Museum W375-14.jpg",
+   "ad": "182_lbj_telefon_1964.jpg"
   },
   {
-   "file": "File:Lyndon B. Johnson 1964 Official White House Portrait (black and white).jpg",
-   "ad": "182_lbj_beyazsaray_1964.jpg"
+   "file": "File:President's Daily Diary Entry, June 23, 1964 - DPLA - 0ef90a80624bce079b09863df50a4d09 (page 1).gif",
+   "ad": "182_gunluk_23haziran1964_s1.jpg"
   },
   {
-   "file": "File:Oval Office LBJ 2.jpg",
-   "ad": "182_lbj_oval_1966.jpg"
-  },
-  {
-   "file": "File:İsmet İnönü 1964 (cropped).jpg",
-   "ad": "182_inonu_1964_paris.jpg"
-  },
-  {
-   "file": "File:Finnish UN troops in Cyprus 1964 (JOKAHBL3E E02-10).tif",
-   "ad": "182_bm_fin_kibris_1964.jpg"
-  },
-  {
-   "file": "File:Suomen YK-joukot Kyprokselle 1964 (JOKAHBL3E E20-5).tif",
-   "ad": "182_bm_fin_helsinki_1964.jpg"
-  },
-  {
-   "file": "File:UNFICYP Deployment 4301964.png",
-   "ad": "182_unficyp_harita_1964.jpg"
-  },
-  {
-   "file": "File:Makarios III Segni 1962.jpg",
-   "ad": "182_makarios_1962.jpg"
+   "file": "File:President's Daily Diary Entry, June 23, 1964 - DPLA - 0ef90a80624bce079b09863df50a4d09 (page 2).gif",
+   "ad": "182_gunluk_23haziran1964_s2.jpg"
   }
  ],
  "indir_genislik": 2000
