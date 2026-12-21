@@ -869,7 +869,7 @@ def damga_kontrol():
 def arastirma_kontrol(no):
     no = str(no).zfill(3); A = os.path.join(KOK, "arastirma")
     notlar = [f for f in glob.glob(os.path.join(A, no + "_*.md"))
-              if not re.search(r"_(kaynak_tablosu|uc_kontrol|gorsel_plan)\.md$", f)]
+              if not re.search(r"_(kaynak_tablosu|uc_kontrol(_v\d+)?|gorsel_plani?|sahne_listesi)\.md$", f)]
     if not notlar:
         hata(f"{no}: araştırma notu yok (arastirma/{no}_<konu>.md: en üstte özet + '## Doğrulama' tablosu)"); return
     t = open(notlar[0], encoding="utf-8").read()
