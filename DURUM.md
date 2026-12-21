@@ -1187,3 +1187,4 @@ ONAY 180 Fortepan tekrar denemesi 3: TEK1 01:39 "Tekrar bak". Hesap: 3
 - ONAY 183 senaryo v1: TEK1 22.12 01:2x "Onaylıyorum (Önerilen)"
 - ONAY 183 görsel tur 2: TEK1 22.12 01:2x "2. tur ara (Önerilen)"
 - 22.12.2026 01:3x (Hesap 3) #183 tur 2: Commons 22 aday, 0 uygun. Depo 2. tarama +12 (7 uygun: TBMM genel kurul günümüz 2, TBMM bina 1940lar, mahkeme salonu günümüz 2, cüzdan arka 2). Videoda kullanılabilir 18, gereken ~21. Hesap: 3
+- ONAY 183 görsel (tekrar + renkli günümüz): TEK1 22.12 01:5x "Evet, 18 görselle devam (Önerilen)". Görseller: belge RG72 m16 + MM72 s147; depo 058_nufus_cuzdani, 078_cuzdan_mavi, 078_cuzdan_pembe, 091_cuzdan_mubadil, 091_anne_cocuk, 091_anne_yakin, 091_cocuklar, 091_kadinlar, 058_aym_bina, 150_tbmm_genelkurul, 150_tbmm_genelkurul2, 164_meclis_bina, 150_mahkeme_turkiye_renkli, 115_cuzdan_mavi, 115_cuzdan_pembe, (150_mahkeme_salon2_renkli: Atatürk portresi, yedek). SIRADA: TEK1 sesi (mp3) gönderecek. Hesap: 3
