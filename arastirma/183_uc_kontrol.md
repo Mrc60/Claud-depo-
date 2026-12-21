@@ -1,5 +1,5 @@
 # #183 — 3 KONTROL (Claude ilk taslak) — Hesap 3, 22.12.2026 02:0x
-senaryo_md5: f2d9142b06c94195fa9a98e14dc68705
+senaryo_md5: 11b36bcf3d5b97f950d0f5f25d623453
 
 ## 1. KAYNAK
 - Her cümle yerel kopyalardan yeniden açıldı: RG 14189 (m.16, m.66), SS 363 (tasarı ve komisyon m.16), MM tutanağı 10.1.1972 s.147-148, RG 25173 (4928 m.5), TBMM 19.6.2003 s.441-443, TBMM 16.2.1993 s.456, TBMM 1.10.2002 s.467, AYM 2018/33702 (RG 31817, OCR), bianet 25.4.2022.
@@ -26,3 +26,10 @@ SONUÇ: TEMİZ (FB orta risk notu ile)
 - 2003 sonrası: harf kuralının (1353 s. Kanun) ayrı bir dayanak olduğu "W harfi Türk alfabesinde olmadığı için" cümlesiyle açık.
 - Kapanış sorusu video tarafından cevaplanmıyor (AYM ihlal yok dedi ama "haksızlık mı" sorusu izleyiciye açık), mağdur (aile) üzerine kurulu.
 SONUÇ: TEMİZ
+
+## v2 (TEK1'in GPT metni, 22.12.2026 02:2x) — 3 kontrol yeniden
+- KAYNAK: "Muhammed isminin konulmasına neden itiraz edildiğini Meclise taşıdı" TB93 s.456'da yok (soru metni: "Muhammed ismini koyma hakkına sahip değil mi?"); "Muhammed adını koyma hakkını Meclise sordu" olarak düzeltildi. "maddeyi değiştirerek" MM72 ile uyumlu (komisyon maddeyi geri alıp yeni metin getirdi). "ilk tasarı" SS363 hükümet tasarısı. Diğer cümleler v1 ile aynı bilgi.
+- HUKUK: değişiklik yok; Muhammed cümlesi düzeltmesiyle kuruma belgesiz itiraz isnadı kalktı.
+- ANLAM: "bir dönem yasal dayanağı vardı" Ciwan (2014, harf kuralı bugün sürüyor) ile çelişiyordu → "yasal bir dayanağı oldu". İki ara soru (Peki devlet...? / Peki hangi isimler...?) ARA SORU YOK kuralı gereği düz cümle yapıldı.
+- SES: kesme işaretleri kaldırıldı (1972de, 1974te, 2002de, 1993te, 2003te, 2014te, İzmirde, 2022de, Ciwanın); soru sonrası [short pause] aynı satırda.
+TEMİZ. Hesap: 3
