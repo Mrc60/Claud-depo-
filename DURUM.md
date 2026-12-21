@@ -1186,3 +1186,4 @@ ONAY 180 Fortepan tekrar denemesi 3: TEK1 01:39 "Tekrar bak". Hesap: 3
 - 22.12.2026 01:1x (Hesap 3) #183 görsel tur 1: Commons 26 aday, 0 uygun (17 sorgu sonuçsuz). Depo 18 (9 uygun, tekrar), belge 6. Kullanılabilir 15 (videoda en fazla 2 belge → 11), gereken ~21. Hesap: 3
 - ONAY 183 senaryo v1: TEK1 22.12 01:2x "Onaylıyorum (Önerilen)"
 - ONAY 183 görsel tur 2: TEK1 22.12 01:2x "2. tur ara (Önerilen)"
+- 22.12.2026 01:3x (Hesap 3) #183 tur 2: Commons 22 aday, 0 uygun. Depo 2. tarama +12 (7 uygun: TBMM genel kurul günümüz 2, TBMM bina 1940lar, mahkeme salonu günümüz 2, cüzdan arka 2). Videoda kullanılabilir 18, gereken ~21. Hesap: 3
