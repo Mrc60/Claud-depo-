@@ -1,51 +1,46 @@
 {
  "bolum": "182",
- "tur": "2",
+ "tur": "3",
  "min_w": 500,
  "tekrar": 1,
- "sorgular": [
-  "Dean Rusk",
-  "Dean Rusk 1964",
-  "George W. Ball",
-  "George Ball 1964",
-  "Raymond A. Hare",
-  "Raymond Hare ambassador Turkey",
-  "Feridun Cemal Erkin",
-  "Ismet Inönü 1960s",
-  "İsmet İnönü 1963",
-  "Inonu Washington",
-  "Inonu Johnson White House",
-  "President's Daily Diary June 1964",
-  "Cyprus 1964 United Nations",
-  "Nicosia 1964",
-  "Cyprus 1963 fighting",
-  "Turkish Cypriot refugees 1964",
-  "Turkish Navy 1960s",
-  "Turkish Air Force F-100",
-  "Ankara 1960s",
-  "NATO 1964",
-  "Lyndon Johnson Cabinet Room 1964",
-  "Lyndon Johnson letter",
-  "Hürriyet gazetesi 1966",
-  "Kıbrıs 1964"
- ],
+ "sorgular": [],
  "incele": [
-  "File:Lyndon B. Johnson on telephone January 10, 1964 - LBJ Museum W375-14.jpg",
-  "File:President's Daily Diary Entry, June 23, 1964 - DPLA - 0ef90a80624bce079b09863df50a4d09 (page 1).gif",
-  "File:Gursel and Norstad.jpg"
+  "File:Levi Eshkol and Dean Rusk 1964.jpg",
+  "File:Opening NATO conferentie te Den Haag , Dean Rusk en Luns, Bestanddeelnr 916-4270.jpg",
+  "File:Opening NATO conferentie Den Haag deelnemers Dean Rusk, Luns, Stikkers, spaak , , Bestanddeelnr 916-4271.jpg",
+  "File:Levi Eshkol and George Ball 1964.jpg",
+  "File:Opening NATO conferentie te Den Haag , begroeting links Schroder, midden Erkin e, Bestanddeelnr 916-4272.jpg",
+  "File:Opening NATO conferentie te Den Haag , Coure de Murville en Erkin, Bestanddeelnr 916-4276.jpg",
+  "File:Levi Eshkol and İsmet İnönü 1964.jpg"
  ],
  "indir": [
   {
-   "file": "File:Lyndon B. Johnson on telephone January 10, 1964 - LBJ Museum W375-14.jpg",
-   "ad": "182_lbj_telefon_1964.jpg"
+   "file": "File:Levi Eshkol and Dean Rusk 1964.jpg",
+   "ad": "182_rusk_eshkol_1964.jpg"
   },
   {
-   "file": "File:President's Daily Diary Entry, June 23, 1964 - DPLA - 0ef90a80624bce079b09863df50a4d09 (page 1).gif",
-   "ad": "182_gunluk_23haziran1964_s1.jpg"
+   "file": "File:Opening NATO conferentie te Den Haag , Dean Rusk en Luns, Bestanddeelnr 916-4270.jpg",
+   "ad": "182_rusk_nato_lahey_1964.jpg"
   },
   {
-   "file": "File:President's Daily Diary Entry, June 23, 1964 - DPLA - 0ef90a80624bce079b09863df50a4d09 (page 2).gif",
-   "ad": "182_gunluk_23haziran1964_s2.jpg"
+   "file": "File:Opening NATO conferentie Den Haag deelnemers Dean Rusk, Luns, Stikkers, spaak , , Bestanddeelnr 916-4271.jpg",
+   "ad": "182_nato_bakanlar_lahey_1964.jpg"
+  },
+  {
+   "file": "File:Levi Eshkol and George Ball 1964.jpg",
+   "ad": "182_ball_eshkol_1964.jpg"
+  },
+  {
+   "file": "File:Opening NATO conferentie te Den Haag , begroeting links Schroder, midden Erkin e, Bestanddeelnr 916-4272.jpg",
+   "ad": "182_erkin_nato_lahey_1964a.jpg"
+  },
+  {
+   "file": "File:Opening NATO conferentie te Den Haag , Coure de Murville en Erkin, Bestanddeelnr 916-4276.jpg",
+   "ad": "182_erkin_nato_lahey_1964b.jpg"
+  },
+  {
+   "file": "File:Levi Eshkol and İsmet İnönü 1964.jpg",
+   "ad": "182_inonu_eshkol_1964.jpg"
   }
  ],
  "indir_genislik": 2000
