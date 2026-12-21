@@ -1602,3 +1602,5 @@ Hesap: 3
 - Açık küçük işler (TEK1 kararı bekliyor): DIZIN güncellemesi; #176 kaynaklarındaki e-posta (Hesap 2 bildirdi); kontrol.py fikir'e bekletilen-konu taraması önerisi.
 - Yeni ders CLAUDE.md'de: AÇILIŞ KIRPIMI İKİ KEZ BOŞA GİTTİ (#178): yatay/küçük görsel kırpımı yerelde kontrol.py kenar ölçüsüyle (zoom 1/0.9/0.8) denenir.
 Hesap: 3
+
+- HATA (Hesap 2, 21.12.2026 01:0x, #181): depoya bakmadan görsel eksik dedim (5. kez); ayrıntı CLAUDE.md 12 son satır. Öneri: kontrol.py depo komutu. Hesap: 2
