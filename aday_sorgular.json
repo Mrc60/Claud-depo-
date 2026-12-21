@@ -1,47 +1,31 @@
 {
- "bolum": "182",
- "tur": "3",
- "min_w": 500,
+ "bolum": "183",
+ "tur": "1",
+ "min_w": 600,
  "tekrar": 1,
- "sorgular": [],
- "incele": [
-  "File:Levi Eshkol and Dean Rusk 1964.jpg",
-  "File:Opening NATO conferentie te Den Haag , Dean Rusk en Luns, Bestanddeelnr 916-4270.jpg",
-  "File:Opening NATO conferentie Den Haag deelnemers Dean Rusk, Luns, Stikkers, spaak , , Bestanddeelnr 916-4271.jpg",
-  "File:Levi Eshkol and George Ball 1964.jpg",
-  "File:Opening NATO conferentie te Den Haag , begroeting links Schroder, midden Erkin e, Bestanddeelnr 916-4272.jpg",
-  "File:Opening NATO conferentie te Den Haag , Coure de Murville en Erkin, Bestanddeelnr 916-4276.jpg",
-  "File:Levi Eshkol and İsmet İnönü 1964.jpg"
+ "sorgular": [
+  "Victor Albert Grigas Ankara 1970 children",
+  "Victor Albert Grigas Turkey 1970 family",
+  "Turkey 1970s children",
+  "Turkish children 1972",
+  "Turkey village children 1970s",
+  "Diyarbakır 1970s",
+  "Ankara 1972",
+  "Grand National Assembly of Turkey 1970s",
+  "Turkish parliament 1972",
+  "Turkey baby 1970s",
+  "mother and baby Turkey 1970s",
+  "Anefo Turkije 1972",
+  "Turkije kinderen 1970",
+  "Etnografiska museet Turkiet barn",
+  "Turkey 1990s children",
+  "Istanbul 1990s",
+  "Izmir 2014",
+  "Turkey identity card old",
+  "Turkish alphabet letters",
+  "Anayasa Mahkemesi binası"
  ],
- "indir": [
-  {
-   "file": "File:Levi Eshkol and Dean Rusk 1964.jpg",
-   "ad": "182_rusk_eshkol_1964.jpg"
-  },
-  {
-   "file": "File:Opening NATO conferentie te Den Haag , Dean Rusk en Luns, Bestanddeelnr 916-4270.jpg",
-   "ad": "182_rusk_nato_lahey_1964.jpg"
-  },
-  {
-   "file": "File:Opening NATO conferentie Den Haag deelnemers Dean Rusk, Luns, Stikkers, spaak , , Bestanddeelnr 916-4271.jpg",
-   "ad": "182_nato_bakanlar_lahey_1964.jpg"
-  },
-  {
-   "file": "File:Levi Eshkol and George Ball 1964.jpg",
-   "ad": "182_ball_eshkol_1964.jpg"
-  },
-  {
-   "file": "File:Opening NATO conferentie te Den Haag , begroeting links Schroder, midden Erkin e, Bestanddeelnr 916-4272.jpg",
-   "ad": "182_erkin_nato_lahey_1964a.jpg"
-  },
-  {
-   "file": "File:Opening NATO conferentie te Den Haag , Coure de Murville en Erkin, Bestanddeelnr 916-4276.jpg",
-   "ad": "182_erkin_nato_lahey_1964b.jpg"
-  },
-  {
-   "file": "File:Levi Eshkol and İsmet İnönü 1964.jpg",
-   "ad": "182_inonu_eshkol_1964.jpg"
-  }
- ],
+ "incele": [],
+ "indir": [],
  "indir_genislik": 2000
 }
