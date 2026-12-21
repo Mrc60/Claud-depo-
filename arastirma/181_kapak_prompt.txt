@@ -22,10 +22,10 @@ KENARLAR YUMUŞAK: Görsellerin birbirine ve kâğıda geçtiği yerlerde DÜZ, 
 DEKOR: Uzakta silik deniz ufku ve kıyı tepelerinin hafif silueti, kâğıt lekeleri ve mürekkep izi eklenebilir, ama sadece 135-760 px arasında. Dekorda insan figürü üretme. Logo ya da arma koyma.
 
 BAŞLIK: 770-1150 px arasında, çok büyük, iki satır:
-"TAŞTAKİ İMZA
-NEREDEN GELDİ?"
-- "TAŞTAKİ İMZA": Gelibolu çam yeşili (#6B8A45) renkli harfler.
-- "NEREDEN GELDİ?": kırık beyaz harfler, arkasında Arıburnu kil kızılı (#8C3B2C) fırça darbesi bant.
+"CONİLER VE
+MEHMETLER"
+- "CONİLER VE": Gelibolu çam yeşili (#6B8A45) renkli harfler.
+- "MEHMETLER": kırık beyaz harfler, arkasında Arıburnu kil kızılı (#8C3B2C) fırça darbesi bant.
 - Yazı tipi: 1930-40'lar Türk gazete manşeti gibi tırnaklı (serif), KALIN ve dolgun, matbaa baskısı harf, hafif mürekkep dokusu. İnce yazı YOK. Tek bir yazı ailesi. Süslü, el yazısı, dekoratif, modern, yuvarlak, sans-serif, parlak, neon, beyaz konturlu ya da üç boyutlu yazı YOK.
 - ÜST SATIR DA ALT SATIR DA AYNI ÖLÇÜDE ÇOK BÜYÜK VE ÇOK KALIN olsun; satırlardan biri küçük ya da ince kalmasın. Harfler ÇOK ESKİ görünsün: yüz yıllık gazete manşeti gibi, eski kurşun harf matbaa baskısı, mürekkebin kâğıda düzensiz işlediği kenarlar, yer yer silik ve aşınmış harf yüzeyleri, hafif mürekkep taşması. Yeni basılmış, temiz, dijital yazı gibi DURMASIN. Ama her harf net okunsun.
 - İki satır arasında belirgin boşluk olsun (en az bir harf yüksekliğinin yarısı kadar); satırlar, harfler ve fırça bandı birbirine değmesin, iç içe girmesin.
