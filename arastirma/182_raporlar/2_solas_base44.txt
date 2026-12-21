@@ -1,0 +1,286 @@
+**Solas (Base44 Superagent) derin araştırma raporu**
+*Not: bu oturumda kullanılan model adı doğrulanamadı; ajan adı Solas, platform Base44 Superagent.*
+
+---
+
+## 0) Açılış: en şaşırtıcı üç doğrulanmış bilgi
+
+**1. "Mektup" aslında bir telgraftır ve Başkan tarafından yazılmamıştır.**
+FRUS'ta belge, "Telegram From the Department of State to the Embassy in Turkey" başlığını taşır: 5 Haziran 1964, saat 00:15 (Washington), 1296 numaralı, "Flash" öncelikli telgraf. Metin "Dear Mr. Prime Minister" diye başlayan bir mektup formatındadır ama Ankara'ya telgraf olarak gitmiştir; altında "Rusk" imzası vardır ve notta "Drafted and approved by Rusk and cleared by Bundy for the White House" yazar. **[okudum: FRUS 1964-1968, Cilt XVI, Belge 54, s. 107-110]** Bizzat metni teslim eden ABD Büyükelçisi Raymond Hare, hatırat-söyleşisinde "Dean Rusk ve Joe Sisco üzerinde çalışmış; Johnson gördü mü yoksa sadece formalite onayı mı verdi bilmiyorum" der. **[okudum: Hare, ADST/LOC söyleşisi, PDF s. 51]** George Ball da taslağı Rusk'un, Harlan Cleveland ve Joseph Sisco'nun hazırladığını, kendisinin uçakta gözden geçirdiğini yazar. **[okudum: Ball, *The Past Has Another Pattern*, s. 350]**
+
+**2. Mektubun en sert cümlesini bir ABD'li yazdı ve "en acımasız diplomatik nota" diye niteledi.**
+Ball, Rusk'un taslağını görünce "That is the most brutal diplomatic note I have ever seen" der ve ekler: "Bu İnönü'yü işgalden vazgeçirebilir ama onu sonra tavandan nasıl indireceğimizi bilmiyorum." **[okudum: Ball, s. 350]** Yani "diplomatik dile uymayan sertlik" iddiası sonradan üretilmiş bir yorum değil, karar alma odasının içinden gelen bir tespittir.
+
+**3. En ünlü söz mektupla ilgili olmayabilir.**
+"Yeni bir dünya kurulur, Türkiye de o dünyada yerini alır" sözünün mektuptan sonra söylendiği yaygın bir anlatıdır. Gazeteci Murat Bardakçı (2019), sözün mektuptan yaklaşık bir buçuk ay **önce**, Milliyet'te 16 Nisan 1964'te yayımlandığını yazdığını aktarır. **[aktarım: Independent Türkçe, 26 Ekim 2019, Bardakçı'nın Habertürk yazısını özetliyor. Milliyet 16 Nisan 1964 nüshasını kendim açamadım.]** Bu nedenle sözü videoda "mektup sonrası" değil, "1964 ilkbaharında Batı ile gerilim döneminde söylenmiş" biçiminde vermek daha güvenli. Ayrıca bir akademik yayın sözü Time dergisinin Orta Doğu muhabirine verilen demeç olarak gösterir: "Müttefiklerimiz bu ittifakı dağıtma gayretlerinde muvaffak olurlarsa yeni şartlarda yeni bir dünya kurulur ve Türkiye de bu yeni dünyada kendisine bir yer bulacaktır." **[aktarım: Alptekin & Özer 2020, s. 289, Yamak 2017, s. 70'e dayanarak]** İki anlatı birbiriyle çelişmiyor ama ikisi de birincil kaynakla kapanmıyor; bu yüzden "kaynağı tartışmalı" etiketi şart.
+
+**Bonus (dördüncü şaşırtıcı nokta):** İnönü'nün resmî cevabında müdahale girişiminin sayısı "üç" değil **"dört"** olarak yazılıdır: "1963 sonundan beri Kıbrıs'ta askeri müdahale ihtiyacı, bu seferle beraber, dördüncü oluyor." **[okudum: İnönü'nün 13 Haziran 1964 tarihli cevabı, tdpkrizleri.org metni]** Literatürdeki "üç kez" ifadesiyle çelişir.
+
+---
+
+## 1) Kısa özet
+
+5 Haziran 1964'te Washington'dan Ankara'ya, Başkan Lyndon B. Johnson imzalı bir telgraf gitti. Türkiye'nin Kıbrıs'a askerî müdahale kararını durdurdu. Metin, NATO içinde savaş riskini, Sovyet müdahalesi hâlinde NATO'nun Türkiye'yi koruma yükümlülüğünün "tartışmaya açık" olduğunu ve ABD'nin verdiği silahların izinsiz kullanılamayacağını hatırlatıyordu. Başbakan İsmet İnönü müdahaleyi erteledi, 13 Haziran'da sert ama hukukî bir cevap yazdı, 22-23 Haziran'da Washington'a gitti. Mektup Türk kamuoyuna ancak 13-16 Ocak 1966'da, Hürriyet'in yayını ve hükümetin resmî açıklamasıyla ulaştı. Etkisi kısa vadede askerî bir fren, uzun vadede Türk dış politikasında çok yönlülük arayışının başlangıcı oldu.
+
+---
+
+## 2) Arka plan
+
+**21 Aralık 1963 ve sonrası.** Lefkoşa'da 20-21 Aralık 1963 gecesi başlayan çatışmalar "Kanlı Noel" olarak anılır. 24 Aralık'ta Lefkoşa'nın Kumsal bölgesindeki saldırıda, Kıbrıs'taki Türk Alayı'nda doktor olarak görevli Binbaşı Nihat İlhan'ın eşi ve üç çocuğu öldürüldü; ev bugün "Barbarlık Müzesi" olarak kullanılıyor. **[okudum: Keser, "21 Aralık 1963 Kanlı Noel, Kumsal Faciası...", CTTAD (DergiPark), olay ve aile ayrıntıları; ayrıca YTB derlemesi]** YTB derlemesine göre ilk saldırılarda yalnız Lefkoşa'da 92 Türk öldü, 146 kişi yaralandı; 103 Türk köyü boşaltıldı. **[okudum: ytb.gov.tr, "Barışın Teminatı: Kıbrıs Barış Harekâtı"]**
+
+**Garanti Antlaşması'nın verdiği hak.** 1960 Zürih ve Londra antlaşmalarıyla kurulan düzende Türkiye, Yunanistan ve İngiltere garantör devlettir. İnönü'nün cevabında antlaşmanın 4. maddesi şöyle yorumlanır: üç garantör devlete, antlaşma düzenini yeniden kurmak amacıyla "müştereken, bu mümkün olmadığı takdirde de münferiden harekete geçmek hakkı" verir. **[okudum: İnönü'nün 13 Haziran 1964 cevabı]** Johnson ise aynı maddeyi farklı okur: müdahale "Ada'nın taksimi" amacı taşıyacaksa bu, antlaşmanın açıkça dışladığı bir çözümdür ve istişare imkânı tükenmemiştir. **[okudum: FRUS Belge 54]**
+
+**Türkiye'nin hazırlığı ve yetki.** TBMM ve Cumhuriyet Senatosu 16 Mart 1964'te gizli bir birleşik toplantı yaptı ve hükümete Kıbrıs'a asker gönderme yetkisi verdi. TBMM'nin resmî sayfası bu tezkereyi "Kıbrıs konusundaki ilk tezkere" olarak kaydeder ve 1961 Anayasası'nın 66. maddesine dayandırır. **[okudum: tbmm.gov.tr, "Yurt Dışına Asker Gönderilmesi" haber sayfası]** Toplantının 5 saat 40 dakika sürdüğü bilgisi gazete kaynaklıdır. **[aktarım: Hürriyet, Ateş Yalazan, 5 Haziran 2022]**
+
+**Haziran 1964 kararı.** 4 Haziran'da Dışişleri Bakanı Feridun Cemal Erkin, Büyükelçi Hare'ye o akşam saat 20:30'da kabinenin karar alacağını söyledi. Hare'nin telgrafı: "Bakanlar Kurulu bu gece 8:30'da (yerel saat) toplanıyor... Müdahale kararı çıkabilir." **[okudum: FRUS Belge 50, Ankara, 4 Haziran 1964, 18:00]** Hare aynı akşam İnönü ile üç saat konuştu; İnönü kararın kesin olduğunu, yalnızca kısmi bir bölgeye girileceğini söyledi ve "sadece Kıbrıs değil, ilişkilerimiz de bu karara bağlı olabilir" dedi. Görüşme saat 23:00'te bitti, cevabı ertesi akşam 21:00'e kadar istediler. **[okudum: FRUS Belge 53, Ankara, 5 Haziran 1964, 01:00]** Ball, Türk Güvenlik Kurulu'nun işgal kararını ve İskenderun bölgesinde yığınak yapıldığını aktarır. **[okudum: Ball, s. 350]** Ball'ın tarih verme biçimi ("2 Haziran Salı") FRUS'un 4 Haziran tarihiyle tam örtüşmüyor; bu bir çelişki olarak not edilmeli.
+
+**BM tarafı.** Güvenlik Konseyi 4 Mart 1964'te 186 sayılı kararla UNFICYP'in kurulmasını kararlaştırdı. **[okudum: BM karar metni S/RES/186 (1964)]**
+
+---
+
+## 3) Mektup: tarih, teslim, birebir alıntılar
+
+### Tarihler ayrı ayrı
+- **Yazıldığı/gönderildiği an:** 5 Haziran 1964, 00:15 Washington saati, Dışişleri Bakanlığı'ndan Ankara Büyükelçiliği'ne 1296 numaralı "Flash" telgraf. **[okudum: FRUS Belge 54]**
+- **Teslim:** 5 Haziran 1964 akşamı Ankara'da, Büyükelçi Raymond Hare tarafından Başbakan İnönü'ye. Hare aynı gün saat 19:00'da "Başkan'ın mektubunu İnönü'ye sundum" diye rapor eder. **[okudum: FRUS Belge 55, Ankara, 5 Haziran 1964, 19:00]** Hare'nin söyleşisi de teslimi doğrular: "Bu mesajı Başbakan'a ben götürdüm, bir kopyasını Erkin'e verdim." **[okudum: Hare, s. 51]**
+- **Kamuoyuna açıklanma:** 13 Ocak 1966 Hürriyet yayını, 16 Ocak 1966 resmî açıklama (bkz. bölüm 5). **[okudum: Alptekin & Özer 2020, s. 301-302; Hürriyet 2022]**
+
+### İngilizce asıl metinden birebir alıntılar (FRUS, Cilt XVI, Belge 54, s. 107-110)
+
+> "I am gravely concerned by the information which I have had through Ambassador Hare from you and your Foreign Minister that the Turkish Government is contemplating a decision to intervene by military force to occupy a portion of Cyprus." (s. 107)
+
+> "I put to you personally whether you really believe that it is appropriate for your Government, in effect, to present an ultimatum to an ally who has demonstrated such staunch support over the years as has the United States for Turkey." (s. 108)
+
+> "Adhesion to NATO, in its very essence, means that NATO countries will not wage war on each other." (s. 108)
+
+> "I hope you will understand that your NATO Allies have not had a chance to consider whether they have an obligation to protect Turkey against the Soviet Union if Turkey takes a step which results in Soviet intervention without the full consent and understanding of its NATO Allies." (s. 108)
+
+> "Under Article IV of the Agreement with Turkey of July 1947, your Government is required to obtain United States consent for the use of military assistance for purposes other than those for which such assistance was furnished. ... I must tell you in all candor that the United States cannot agree to the use of any United States supplied military equipment for a Turkish intervention in Cyprus under present circumstances." (s. 109)
+
+> "such a Turkish move could lead to the slaughter of tens of thousands of Turkish Cypriots on the Island of Cyprus." (s. 109)
+
+> "unless I can have your assurance that you will not take such action without further and fullest consultation I cannot accept your injunction to Ambassador Hare of secrecy and must immediately ask for emergency meetings of the NATO Council and of the United Nations Security Council." (s. 110)
+
+> "You may consider that what I have said is much too severe and that we are disregardful of Turkish interests in the Cyprus situation." (s. 109)
+
+### Türkçe karşılığı
+Resmî Türkçe tercümenin tam metni Cumhurbaşkanlığı Arşivi'nde; Bardakçı 2019'da görüntülerini yayımladı, ben bu metnin tamamını açamadım. **[aktarım: Independent Türkçe, 26 Ekim 2019]** Aşağıdaki çeviri **bana aittir, birebir çeviridir**, resmî tercüme değildir:
+
+- "Türk Hükümeti'nin Kıbrıs'ın bir bölümünü askerî güçle işgal etmek üzere bir müdahale kararı almayı düşündüğü bilgisini Büyükelçi Hare aracılığıyla sizden ve Dışişleri Bakanınızdan aldım ve bundan ciddi biçimde endişeliyim."
+- "Şahsen size soruyorum: Hükümetinizin, yıllar boyunca Türkiye'ye ABD kadar sarsılmaz destek göstermiş bir müttefike fiilen bir ültimatom vermesini gerçekten uygun buluyor musunuz?"
+- "NATO'ya bağlılık, özünde, NATO ülkelerinin birbirleriyle savaşmayacağı anlamına gelir."
+- "NATO müttefiklerinizin, Türkiye'nin tüm NATO müttefiklerinin tam rızası ve mutabakatı olmadan Sovyet müdahalesiyle sonuçlanacak bir adım atması hâlinde Türkiye'yi Sovyetler Birliği'ne karşı koruma yükümlülüğü bulunup bulunmadığını değerlendirme fırsatı bulamadığını anlayacağınızı umuyorum."
+- "Temmuz 1947 Anlaşması'nın IV. maddesi uyarınca Hükümetiniz, askerî yardımın sağlanma amacı dışında kullanılması için ABD'nin onayını almak zorundadır. ... Açık söylemeliyim ki ABD, mevcut şartlarda Kıbrıs'a bir Türk müdahalesi için ABD kaynaklı hiçbir askerî teçhizatın kullanılmasına onay veremez."
+- "Böyle bir Türk harekâtı, adada on binlerce Kıbrıslı Türk'ün katledilmesine yol açabilir."
+- "Bu tür bir harekete daha ileri ve en kapsamlı istişare olmadan girişmeyeceğinize dair bana güvence vermediğiniz sürece, Büyükelçi Hare'e verdiğiniz gizlilik talimatını kabul edemem ve derhal NATO Konseyi ile BM Güvenlik Konseyi'nin acil toplantılarını talep etmek zorunda kalırım."
+- "Söylediklerimin fazla sert olduğunu ve Kıbrıs meselesinde Türk çıkarlarını gözetmediğimizi düşünebilirsiniz."
+
+### "Diplomatik dile uymayan sertlik" iddiası: kim söyledi, belgede ne var
+- **George Ball (dönemin Dışişleri Bakan Yardımcısı):** "That is the most brutal diplomatic note I have ever seen." **[okudum: Ball, s. 350]**
+- **Raymond Hare (Ankara Büyükelçisi):** "The letter was not well drafted, however, and there really was no necessity for its severity." **[okudum: Hare, s. 51]**
+- **Bir Türk üst düzey yetkili (Hare üzerinden, isimsiz):** "Acı bir hap vermenin neden gerekli olmuş olabileceğini anlıyoruz, ama neden ayrıca acı bir kaplama da gerektiğini anlamıyoruz." **[okudum: Ball, s. 353]**
+- **Cüneyt Arcayürek (Hürriyet, 13 Ocak 1966):** "bir esrar, okunulmasından kaçınılan dehşetengiz bir vesika". **[aktarım: Hürriyet, 5 Haziran 2022, Arcayürek'in yazısından alıntı]**
+- **AP Milletvekili Erol Akçal (Meclis, Aralık 1965):** "Yalnız diplomasi teamüllerine aykırıdır." **[aktarım: Alptekin & Özer 2020, s. 301, Cumhuriyet 29 Aralık 1965'ten]**
+
+Belgede sertliği üreten unsurlar somut olarak şunlardır: "ültimatom" kelimesinin doğrudan kullanılması, "in all candor" ve "cannot agree" kalıpları, silah kullanımının reddi, "on binlerce Kıbrıslı Türk'ün katledilmesi" uyarısı ve gizlilik talimatının kaldırılıp NATO ve BM Güvenlik Konseyi'ni toplantıya çağırma tehdidi.
+
+### Tanığın somut anısı
+**Raymond A. Hare**, 22 Temmuz 1987'de Dayton Mak'a verdiği söyleşide o geceyi şöyle anlatır (Library of Congress / ADST, PDF s. 51):
+
+- Sabah toplantısında "bir şeyler farklı" hisseder, "amber" bir telgraf çeker. Öğleden sonra Erkin'i arar; Erkin "Karar bu gece saat sekizde alınacak; Amerikan Hükümeti söyleyecek bir şey söyleyecekse o saate kadar söylesin" der.
+- Hare Dışişleri'ne 19:30 sularında gider, birlikte İnönü'nün odasına geçerler. İnönü birkaç kez kalkmak ister, Hare her seferinde bir şey söyleyip bekletir. Sonunda İnönü: "Büyükelçi Bey, bütün adamlarım yan odada bekliyor, ne istiyorsunuz?"
+- Hare'in o anda özel bir talimatı yoktur; "şüphede kalınca zaman kazan" kuralıyla cevap verir: **"Twenty-four hours, sir" (Yirmi dört saat efendim).** İnönü "Bakacağım, elimden geleni yapacağım; yarın sabah sekizde gitmemiz gerekiyordu" der.
+- Mektubu götürdüğünde Erkin okur ve "Büyükelçi Bey, bundan sonra Türkiye ile ABD arasındaki ilişkiler asla eskisi gibi olmayacak" der. İnönü ise **"Sanırım önce son paragrafı okuyacağım"** der; son paragraf Washington'a davet eden nazik bölümdür. Hare bunu "anında ve hayret verici ölçüde akıllı" bir tepki olarak niteler.
+
+Aynı olayın ikinci tanığı George Ball, 10-11 Haziran 1964 Ankara ziyaretinde İnönü'nün kendisine şunu söylediğini aktarır: mektupta "toplanabilecek bütün hukukî yıldırımlar" (all the juridical thunderbolts) vardı ve "dışişleri bakanlığımız bu yıldırımlara cevap vermek zorunda kalacak." **[okudum: Ball, s. 354]**
+
+---
+
+## 4) İnönü'nün cevabı ve karar
+
+**Karar (5 Haziran 1964 akşamı).** Hare'in raporu: İnönü mektubu okudu, bazı noktalarına katılmadığını söyledi ama son cümleyi kabul etti; yani "tam ve açık görüşme yapılması kaydıyla" harekâtı erteledi ve bunu o gece kabineye götüreceğini, kabul edileceğini varsaydığını belirtti. Sonuç: "GOT agrees forego intervention on condition we take active interest in seeking solution." **[okudum: FRUS Belge 55]**
+
+**Cevap (13 Haziran 1964).** İnönü'nün resmî cevap metninden birebir (metnin tamamını tdpkrizleri.org'da okudum; anahtar paragrafı bağımsız akademik yayında da birebir buldum, bkz. Kaynakça):
+
+> "5 Haziran tarihli mesajınızı Büyükelçi Hare'in delaletiyle almış bulunuyorum. Kıbrıs'ta Garanti Antlaşması gereğince ferdî hareket hakkını kullanma kararını arzunuz veçhile talik ettik."
+
+> "Mesajınız gerek yazılış tarzı, gerek muhtevası bakımından Amerika ile ittifak münasebetlerinde daima ciddi bir dikkat göstermiş olan Türkiye gibi bir müttefikinize karşı hayal kırıcı olmuş, ittifak münasebetlerine değinen muhtelif konularda önemli görüş ayrılıkları belirmiştir."
+
+> "1963 sonundan beri Kıbrıs'ta askeri müdahale ihtiyacı, bu seferle beraber, dördüncü oluyor. Başından beri bu konuda Amerika ile istişare ettik."
+
+> "Sizi en kesin ve açık bir surette temin etmek isterim ki, eğer Türkiye bir gün Kıbrıs'a askeri müdahale ızdırabında bırakılırsa, bu, tamamıyla milletlerarası Antlaşmaların hükümlerine ve gayelerine uygun olarak yapılacaktır."
+
+> "Mesajınızın ... NATO müttefiklerinin Türkiye'yi müdafaa mükellefiyetleri hususunda tereddüt izhar eden kısmı, NATO İttifakının mahiyeti ve temel prensipleri bakımından aramızda büyük görüş farkı olduğu intibaını vermektedir. İtiraf edeyim ki, bu, bizim için büyük bir teessür ve ciddi bir endişe kaynağı olmuştur."
+
+> "NATO'nun bünyesi, mütecavizin iddialarına kapılacak kadar zayıfsa, hakikaten tedaviye muhtaç demektir."
+
+> "kararımızın tehirinin ... Garanti Antlaşması 4 üncü maddesinin Türkiye'ye verdiği haklara hiç bir suretle halel getirmediğini belirtmeme müsaade buyurunuz." *(Çevrimiçi metinde bu cümlede dizgi hatası var; "kararımızın" kelimesini bağlama göre düzelttim.)*
+
+**Neden ertelendi: belgelenen gerekçeler.**
+1. ABD'nin silah kullanımına onay vermeyeceğini açıkça bildirmesi (1947 Anlaşması IV. madde). **[okudum: FRUS Belge 54]**
+2. NATO içinde Yunanistan'la savaş riski ve Sovyet müdahalesi hâlinde koruma güvencesinin belirsizleşmesi. **[okudum: FRUS Belge 54]**
+3. Amfibi harekât kapasitesinin yetersizliği. Hare: "Kıbrıs'a çıkarma yapmak için gerekli teçhizat ve zaman yoktu; hava gücüyle yapılsa sonuç felaket olurdu." **[okudum: Hare, s. 50-51]**
+4. Bir akademik değerlendirme, müdahale girişiminin tamamlanmamasında "askerî donanım yetersizliği ve Johnson Mektubu"nun birlikte etkili olduğunu yazar. **[aktarım: "Türkiye'nin Kıbrıs Politikasında Johnson Mektubu'nun Etkisi", sempozyum.okuokut.org, özet metni]**
+
+**Washington ziyareti (22-23 Haziran 1964).** İnönü 21 Haziran'da ABD'ye vardı, 22 Haziran saat 10:30'da Johnson ile görüştü, 23 Haziran akşamı New York'a geçti. **[okudum: FRUS Belge 71, editör notu]** Ortak bildiride görüşmelerin "mevcut antlaşmaların bugünkü bağlayıcı etkisi" temelinden yürüdüğü belirtildi. **[okudum: Ball, s. 355]** Bir Türk akademik değerlendirmesi ziyaretin "diplomatik açıdan en büyük başarısını", Londra ve Zürih antlaşmalarının yürürlükte olduğunun ABD tarafından da benimsenmesi olarak görür. **[aktarım: Alptekin & Özer 2020, s. 289, Şahin 1987, s. 87'ye dayanarak]** Karşı görüş de belgeli: Papandreu 24-25 Haziran'da ağırlandı ve sonrasında Yunan tarafı antlaşmaların geçersizliğini savunmaya devam etti; SSCB ile yakınlaşma da bu dönemde başladı. **[okudum: "SSCB-Türkiye İlişkilerinde Kıbrıs Sorunu (1964-1979)", s. 229]**
+
+**"Yeni bir dünya kurulur" sözü.** Bkz. bölüm 0/3. Durum: **kaynağı tartışmalı.** İki anlatı var (Nisan 1964 Milliyet / Time muhabirine demeç), ikisi de birincil nüsha ile doğrulanamadı. Videoda "sözün mektupla ilişkilendirilmesi tartışmalıdır" demek en dürüst çözüm.
+
+---
+
+## 5) Mektubun açıklanması ve tepkiler
+
+**Varlığı ne zaman öğrenildi?** 1964'te kamuoyu bir mektup olduğunu biliyordu ama içeriğini bilmiyordu. **[aktarım: Alptekin & Özer 2020, s. 288]** 1965'te iktidar değişti (AP hükümeti, CHP muhalefet).
+
+**Meclis tartışması (28-29 Aralık 1965).** CHP, Johnson mektubu ile İnönü'nün cevabının ve 15 Haziran 1964 tarihli gizli oturum tutanaklarının açıklanması için önerge verdi; AP "hükümetin prestijini sarsar" gerekçesiyle karşı çıktı. **[aktarım: Alptekin & Özer 2020, s. 300-301, Cumhuriyet 28-29 Aralık 1965'ten]**
+
+**13 Ocak 1966: Hürriyet yayını.** Cüneyt Arcayürek imzalı haber, "Hadiseler yaratan mektubun tam metnini açıklıyoruz" sunuşuyla çıktı. **[aktarım: Hürriyet, 5 Haziran 2022]** Savcılık soruşturma açtı, gazetenin sorumlu müdürü Ferhan Devekuşuoğlu ifade verdi. **[aktarım: aynı yazı]**
+
+**14 Ocak 1966:** Cumhuriyet, İnönü'nün cevabını yayımladı. **16 Ocak 1966:** Hükümet iki mektubu resmen açıkladı; aynı gün Beyaz Saray da metinleri yayımladı. **[aktarım: Alptekin & Özer 2020, s. 301-302, Cumhuriyet 14 ve 16 Ocak 1966'dan]** FRUS'un kendi notu da "mektup Ocak 1966'da Beyaz Saray tarafından yayımlandı ve Middle East Journal 20 (1966), s. 386-393'te basıldı" der. **[okudum: FRUS Belge 54, dipnot 5]**
+*Çelişki:* Hürriyet'in 2022 tarihli arşiv yazısı Dışişleri Sözcüsü Oktay İşçen'in basın toplantısını "15 Haziran günü" olarak veriyor; bu büyük olasılıkla "15/16 Ocak" için dizgi hatası. Akademik kaynak resmî açıklamayı 16 Ocak olarak veriyor. İkisini birlikte yazmak gerekiyor.
+
+**Tepkiler (belgeli olanlar).**
+- Basın: üç gazete (Cumhuriyet, Hürriyet, Tercüman) ilk iki dönemde benzer biçimde "hayal kırıklığı" ve "sitem" dili kullandı; üçüncü dönemde çizgiler ayrıştı. **[aktarım: Alptekin & Özer 2020, öz ve s. 302]**
+- Meclis: AP sözcüsü Nihat Erim, "Amerika, Kıbrıs'a yapılacak bütün müdahalelerde bizim karşımıza çıkmıştır" dedi. **[aktarım: Alptekin & Özer 2020, s. 300, Cumhuriyet 28 Aralık 1965'ten]**
+- Dönemin ABD Büyükelçisi Parker Hart, "Kıbrıs'a çıkartma teşebbüsüne Amerika engel olmadı" dedi; gazeteler bunu tartıştı. **[aktarım: aynı makale, Cumhuriyet 4 Ocak 1966'dan]**
+- Dış politikada çok yönlülük: mektup sonrası Türkiye'nin Moskova ile ilişkileri gelişti; 18 Aralık 1965'te BM Genel Kurulu'nun 2077 (XX) sayılı kararında ABD, Türkiye'nin tepkisini hafifletmek için "hayır" oyu kullandı; Kosigin 20-27 Aralık 1966'da Türkiye'ye gitti (bir Sovyet başbakanının Türkiye'ye ilk ziyareti). **[okudum: "SSCB-Türkiye İlişkilerinde Kıbrıs Sorunu", s. 237]**
+- **1966 öğrenci gösterileri / kitlesel ABD karşıtı eylemler:** açtığım kaynaklarda doğrulanamadı. Bkz. bölüm 10.
+
+---
+
+## 6) Sonuç ve 1974'e etkisi
+
+- **Ağustos 1964:** Türkiye yine de güç kullandı. 7 Ağustos 1964'te Türk uçakları adaya hava harekâtı düzenledi; ABD "bu gösteriyi şiddetle onaylamadığını" bildirdi ve "yarın daha ileri hava hareketi büyük talihsizlik olur" uyarısını yaptı. **[okudum: FRUS Belgeler 105 ve 108, 7 Ağustos 1964]** Yani mektup tam çıkarmayı durdurdu, ama sınırlı güç kullanımını tamamen engellemedi. Bu, videonun en güçlü nüanslarından biri.
+- **1964-1967:** Acheson Planları (Temmuz 1964 ve sonrası) sonuç vermedi; Türk tarafına Karpas'ta egemen üs/arazi önerildi, Yunan tarafı "egemen bölge verilmesi söz konusu olamaz" dedi. **[okudum: "SSCB-Türkiye İlişkilerinde Kıbrıs Sorunu", s. 229-230; FRUS Belge 103]**
+- **15 Kasım 1967:** Rum Millî Muhafız Ordusu Geçitkale (Kophinou) ve Boğaziçi köylerine saldırdı; Türkiye'nin girişimiyle Yunan birliği köyleri boşalttı. **[okudum: aynı makale, s. 237-238]** TBMM 17 Kasım 1967'de yeni bir asker gönderme yetkisi verdi. **[okudum: tbmm.gov.tr]**
+- **1974:** 20 Temmuz 1974 harekâtı, 1964 ve 1967 yetkilerine dayanılarak yapıldı. **[okudum: TBMM 20 Temmuz 1974 gizli oturum tutanağı, s. 1 ve 3]**
+- **Mektubun 1974'e etkisi:** Belgelenebilen ölçü, mektubun 1964'te fiilî durumu engellemesi ve sorunun 10 yıl boyunca çözümsüz kalmasıdır. "Mektup olmasaydı 1974 olmazdı" türü nedensellik iddiası belgeyle kurulamaz; bu bir yorumdur ve raporda yorum olarak kalmalı.
+
+### EN ACI GERÇEK: müdahalenin durmasının bedeli (belgeli)
+- BM Genel Sekreteri'nin 10 Eylül 1964 tarihli raporu (S/5950), 190. paragraf: **"yaklaşık 25.000 Kıbrıslı Türk mülteci durumuna düştü"**; Kıbrıs Türk Cemaat Odası verilerine göre Kızılay yardımı alan kişi sayısı **56.000** (25.000 yerinden edilmiş, 23.500 işsiz, 7.500 kayıp/engelli/others bakmakla yükümlü). **[okudum: BM belgesi S/5950, s. 44 civarı, paragraf 190]**
+- **103 Türk köyü** boşaltıldı. **[okudum: ytb.gov.tr]**
+- Ölü sayısında kaynaklar çelişiyor: YTB "1963'te başlayıp 1964'te devam eden olaylarda 364 Türk şehit oldu" der; bir hava kuvvetleri tarihi makalesi Manizade'ye dayanarak "114 şehit, 468 yaralı" verir. **[okudum: her iki metin]** Bu çelişki olduğu gibi verilmelidir.
+- Yerinden edilme ve abluka koşulları 1974'e kadar sürdü; 1967'de Geçitkale/Boğaziçi saldırısı yaşandı. **[okudum: SSCB makalesi; YTB derlemesi]**
+
+---
+
+## 7) Bugünle bağ (belgeli)
+
+- **Garanti Antlaşması hâlâ yürürlükte** ve Türkiye, Yunanistan, İngiltere garantör devlet statüsünü koruyor; müdahale hakkı tartışması bu madde üzerinden yürüyor. **[okudum: İnönü'nün cevabındaki 4. madde yorumu; ayrıca MFA ve KKTC Dışişleri sayfaları]**
+- **UNFICYP 1964'ten beri adada.** Güvenlik Konseyi görev süresini 31 Ocak 2027'ye kadar uzattı (2815 sayılı karar, 2026). **[okudum: BM Güvenlik Konseyi kararı S/RES/2815 (2026) kaydı]**
+- **2004 Annan Planı referandumu:** Türk tarafı yaklaşık %65 "evet", Rum tarafı yaklaşık %76 "hayır" dedi; BM Genel Sekreteri raporu sonucu "üçe bir reddedildi, ikiye bir onaylandı" diye özetler. **[okudum: BM raporu S/2004/437, ilgili paragraf]**
+- **2017 Crans-Montana:** Kıbrıs konferansı anlaşma olmadan kapandı; BM Genel Sekreteri "bir anlaşma mümkün olmadı" açıklamasını yaptı. **[okudum: UN News, 7 Temmuz 2017]**
+- **KKTC 1983'te kuruldu ve yalnızca Türkiye tarafından tanınıyor**; ada fiilen iki bölgeli. **[okudum: MFA "Kıbrıs Meselesinin Tarihçesi" sayfası]**
+
+---
+
+## 8) Tartışma noktaları (iki taraflı)
+
+**(a) İnönü geri adım atmakla doğru mu yaptı?**
+- *Doğru yaptı:* Amfibi kapasite yoktu (Hare); ABD silahına hukuken bağımlıydı (1947 Anlaşması IV. madde); NATO içinde savaş ve Sovyet müdahalesi riski vardı; BM süreci yeni başlamıştı. **[okudum: FRUS Belge 54; Hare s. 50-51]**
+- *Fırsat kaçırıldı:* Türkiye'nin kendi hukukî tezi (Garanti Antlaşması md. 4) müdahaleyi meşru görüyordu ve 1964'te fiilî durum yaratılsaydı 1974'teki maliyet ödenmeyebilirdi. Bu tezin dayanağı İnönü'nün kendi metni ve Ağustos 1964'te hava gücünün Rum kuşatmasını kırmasıdır. **[okudum: İnönü cevabı; FRUS Belge 105-108]** *Değerlendirme kısmı yorumdur.*
+
+**(b) ABD müttefikine bunu yazmakta haklı mıydı?**
+- *Haklıydı:* İki NATO üyesi arasında savaş riski gerçekti; Türkiye istişare taahhüdü vermişti; ABD'nin silah yardımına şart koyma hakkı anlaşmada yazılıydı. **[okudum: FRUS Belge 54]**
+- *Egemenlik müdahalesiydi:* Üslup ültimatom düzeyindeydi (Ball, Hare); İnönü "pacta sunt servanda" ve BM Şartı 51. madde üzerinden karşı çıktı; Türk basını mektubu "dehşetengiz vesika" olarak niteledi. **[okudum: İnönü cevabı; Ball s. 350; Hare s. 51; aktarım: Hürriyet 2022]**
+
+**(c) Mektup, ABD'ye güvenin kırıldığı an mıydı?**
+- *Evet:* Armaoğlu'na atfen "Truman Doktrini ne idiyse Johnson Mektubu da o" deniyor; 1965 sonrası çok yönlü politika, Moskova ile yakınlaşma, Kosigin ziyareti bunu izledi. **[aktarım: Alptekin & Özer 2020, s. 289, Armaoğlu 1983'ten; okudum: SSCB makalesi]**
+- *Abartı:* Şahin'e atfen, eylem düzeyinde çok şey değişmedi: NATO üyeliği sürdü, üsler kapatılmadı, antlaşmalar iptal edilmedi; değişen Türkiye'nin dünyaya bakışı oldu. **[aktarım: Alptekin & Özer 2020, s. 289, Şahin 1987'den]** Ağustos 1964'te ABD'nin iki tarafla birlikte çalışmayı sürdürmesi de bunu destekler. **[okudum: FRUS Belge 105-110]**
+
+---
+
+## 9) Görsel listesi (yalnızca doğruladığım, serbest lisanslı olanlar)
+
+| Ne gösteriyor | Tarih | Kaynak / dosya | Lisans |
+|---|---|---|---|
+| Lyndon B. Johnson, Oval Ofis portresi (Arnold Newman) | 10 Mart 1964 | Wikimedia Commons: `File:37 Lyndon Johnson 3x4.jpg` (LBJ Library) | Kamu malı |
+| İsmet İnönü, Paris'te Bristol Oteli'nde, Fransa ziyareti sırasında | 1 Temmuz 1964 | Commons: `File:İsmet İnönü 1964 (cropped).jpg` (Fritz Cohen / İsrail Hükümet Basın Ofisi) | Kamu malı |
+| Finlandiya'nın BM askerleri Kıbrıs'ta (UNFICYP) | 6 Mayıs 1964 | Commons: `File:Finnish UN troops in Cyprus 1964 (JOKAHBL3E E02-10).tif` (Pentti Koskinen / Finnish Heritage Agency) | CC BY 4.0 |
+| Finlandiya BM birliğinin Kıbrıs'a hareketi, Helsinki havalimanı | 25 Nisan 1964 | Commons: `File:Suomen YK-joukot Kyprokselle 1964 (JOKAHBL3E E20-5).tif` | CC BY 4.0 |
+| Kıbrıs'ta "King's Field" üssünün inşası (İngiliz askerî tesisleri) | 1964 | Commons: `File:Construction of King's Field, Cyprus (1964) 1.jpg` (SOLDIER Magazine, Haziran 1964, s. 13) | Kamu malı |
+| Makarios III, İtalya Cumhurbaşkanı Segni'nin resepsiyonunda | 27 Eylül 1962 | Commons: `File:Makarios III Segni 1962.jpg` (Quirinale arşivi) | Kamu malı |
+
+**Bulunamadı (ücretsiz lisanslı):**
+- Johnson-İnönü 22 Haziran 1964 Washington görüşmesi fotoğrafı: Commons'ta yok, LBJ Library'nin belirli bir kamu malı dosyasını doğrulayamadım. **bulunamadı**
+- Mektubun belge görüntüsü (ABD arşiv nüshası): **bulunamadı** (Habertürk'ün 2019'da yayımladığı resmî tercüme görüntüleri telifli).
+- 1964-66 Türk gazete manşetleri (Hürriyet 13 Ocak 1966 dahil): **bulunamadı** (ücretsiz lisanslı nüsha yok).
+- İstanbul/Ankara gösterileri, 1964-66: **bulunamadı.**
+- 1964 Kıbrıs'ta sivil yerinden edilme/mülteci kampları: **bulunamadı** (bulduğum görseller ölüm/yaralı içeriyor ya da lisansı belirsiz).
+- Atatürk'ün göründüğü görsel: listede **yok** (bu altı görselin hiçbirinde Atatürk görünmüyor).
+
+---
+
+## 10) Doğrulanamayanlar
+
+1. **"Yeni bir dünya kurulur..." sözünün aslı ve tarihi.** İki rakip anlatı var (Nisan 1964 Milliyet / Time muhabiri). Milliyet nüshasını ve Time metnini açamadım. **doğrulanamadı** (tek kaynak zinciri: Bardakçı → Independent Türkçe; Alptekin & Özer → Yamak).
+2. **Mektubun resmî Türkçe tercümesinin tam metni.** Cumhurbaşkanlığı Arşivi'ndeki metni ve Bardakçı'nın Habertürk yazısını açamadım (sayfa yönlendirdi). **doğrulanamadı**.
+3. **1966'da öğrenci gösterileri ve kitlesel ABD karşıtı eylemler.** Açtığım kaynaklarda tarih ve sayı ile belgelenmiş bir eylem bulamadım. **doğrulanamadı** (bu nedenle videoda somut gösteri sahnesi anlatılmamalı).
+4. **1963-64 ölü sayısı.** 364 (YTB) ile 114 (Manizade aktarımı) çelişiyor. **çelişki giderilemedi**.
+5. **Ball'ın verdiği "2 Haziran" tarihi** ile FRUS'un "4 Haziran"ı çelişiyor. **çelişki**.
+6. **Resmî açıklama tarihi:** 16 Ocak 1966 (akademik kaynak) ile "15 Haziran" (Hürriyet 2022, muhtemel dizgi hatası). **çelişki**.
+7. **İnönü'nün 13 Haziran cevabının İngilizce aslı.** Middle East Journal 20 (1966) nüshasına erişemedim. **doğrulanamadı** (Türkçe metin esas alındı).
+8. **"Mektubu Rusk, Cleveland ve Sisco yazdı" iddiasının arşiv belgesiyle kesin kanıtı.** Ball ve Hare bunu söylüyor; FRUS'un notu "Drafted and approved by Rusk" diyor. Üç isimli formülasyon **aktarım**.
+
+---
+
+## 11) Kontrol özeti
+
+- Kontrol edilen bilgi sayısı: **48**
+- Kendi açıp okuduğum birincil/ikincil kaynak sayısı: **17** (FRUS belgeleri 50, 51, 53, 54, 55, 71, 105, 108; İnönü cevabı; Ball hatıratı; Hare söyleşisi; BM S/5950; TBMM 1974 tutanağı; TBMM haber sayfası; BM S/RES/186; UN News 2017; YTB derlemesi)
+- Yalnızca aktarım yoluyla verilen bilgi: **9** (Armaoğlu, Şahin, Yamak, Manizade, Sokullu-Canan alıntıları; Hürriyet 2022'nin Arcayürek alıntıları; Bardakçı/Independent Türkçe; Cumhuriyet 1965-66 haberleri)
+- "Doğrulanamadı"ya taşınan: **8** (bölüm 10)
+- Çelişki olarak işaretlenen: **4** (ölü sayısı, Ball tarihi, resmî açıklama günü, "üç/dört müdahale" ifadesi)
+- Tek kaynaklı kalan bilgiler: **5** (Hare'nin "24 saat" anısı; Erkin'in "ilişkiler asla eskisi gibi olmayacak" sözü; İnönü'nün "önce son paragrafı okuyacağım" sözü; 5 saat 40 dakikalık gizli oturum süresi; Kosigin ziyaretinin "ilk" olması)
+- Rapordan çıkarılan: **3** (1966 öğrenci gösterileri; mektubun belge görüntüsü; Atatürk'lü görsel)
+- Açılmayan bağlantılar: evrakcm.gov.ct.tr (Bozkurt 14 Ocak 1966 nüshası, bağlantı açılmadı), Habertürk Bardakçı yazısı (bağlantı yönlendirdi), NARA katalog sorgusu (sayfa açıldı, içerik alınamadı)
+
+---
+
+## 12) Kaynakça
+
+**Birincil / resmî**
+1. FRUS 1964-1968, Vol. XVI, Cyprus; Greece; Turkey, Belge 50 (Ankara 4 Haziran 1964), https://history.state.gov/historicaldocuments/frus1964-68v16/d50 **[okudum]**
+2. Aynı cilt, Belge 51 (Rusk-Menemencioğlu telefon görüşmesi, 4 Haziran 1964), .../d51 **[okudum]**
+3. Aynı cilt, Belge 53 (Hare-İnönü, 5 Haziran 1964 01:00), .../d53 **[okudum]**
+4. Aynı cilt, Belge 54 (Johnson mesajı, 5 Haziran 1964 00:15, s. 107-110), .../d54 **[okudum]**
+5. Aynı cilt, Belge 55 (Hare, 5 Haziran 1964 19:00), .../d55 **[okudum]**
+6. Aynı cilt, Belge 71 (22-23 Haziran 1964 ziyareti, editör notu), .../d71 **[okudum]**
+7. Aynı cilt, Belgeler 105 ve 108 (7 Ağustos 1964 hava harekâtı), .../d105, .../d108 **[okudum]**
+8. İnönü'nün Johnson'a cevabı, 13 Haziran 1964 (Türkçe tam metin), Türk Dış Politikası Kriz İncelemeleri projesi, https://www.tdpkrizleri.org/t-c-basbakani-ismet-inoenue-nuen-a-b-d-baskani-lydon-b-johnson-a-cevabi/ **[okudum]**
+9. BM Güvenlik Konseyi kararı S/RES/186 (1964), 4 Mart 1964 **[okudum]**
+10. BM Genel Sekreteri raporu S/5950, 10 Eylül 1964, paragraf 190 (25.000 mülteci, 56.000 yardım alan) **[okudum]**
+11. BM Güvenlik Konseyi kararı S/RES/2815 (2026), UNFICYP görev süresinin 31 Ocak 2027'ye uzatılması **[okudum: karar kaydı]**
+12. BM Genel Sekreteri raporu S/2004/437 (Annan Planı referandumu) **[okudum: ilgili paragraf]**
+13. TBMM, 20 Temmuz 1974 gizli oturum tutanağı, https://www5.tbmm.gov.tr/tutanaklar/TUTANAK/GZC/d13/c013/gcz13013003.pdf **[okudum]**
+14. TBMM, "Yurt Dışına Asker Gönderilmesi" (16 Mart 1964 tezkeresi), https://www.tbmm.gov.tr/Haber/Detay?Id=7030d71d-2d5f-477c-9379-22dda64d8dfa **[okudum]**
+15. UN News, "UN chief 'deeply sorry' as Cyprus talks conclude without agreement", 7 Temmuz 2017 **[okudum]**
+
+**Hatırat / tanık**
+16. George W. Ball, *The Past Has Another Pattern: Memoirs*, W. W. Norton, 1982, s. 350-355 (archive.org tam metin) **[okudum]**
+17. Raymond A. Hare, ADST Foreign Affairs Oral History Project söyleşisi (Dayton Mak, 22 Temmuz 1987), Library of Congress, https://tile.loc.gov/storage-services/service/mss/mfdip/2004/2004har03/2004har03.pdf, PDF s. 50-51 **[okudum]**
+
+**Akademik**
+18. Gözde Alptekin & Ömer Özer, "Johnson Mektubu Haberlerinin Cumhuriyet, Hürriyet ve Tercüman Gazetelerindeki Sunumu Üzerine Bir İnceleme", Akdeniz İletişim Dergisi, 2020, s. 283-308, https://dergipark.org.tr/en/download/article-file/985610 **[okudum]**
+19. "SSCB-Türkiye İlişkilerinde Kıbrıs Sorunu (1964-1979)", CANAR dergisi, https://dergipark.org.tr/en/download/article-file/623137 **[okudum]**
+20. "1963-64 Kıbrıs Olaylarının Türk Arşiv Belgelerine Yansımaları", KAİD, https://dergipark.org.tr/tr/download/article-file/3123864 **[okudum]**
+21. Ulvi Keser, "21 Aralık 1963 Kanlı Noel, Kumsal Faciası ve Bugüne Yansımaları", CTTAD, https://dergipark.org.tr/en/download/article-file/233457 **[okudum]**
+22. Gurhan Yellice, "The American Intervention in the 1964 Cyprus Crisis and the Greek Political Reaction", CTTAD XVII/35 (2017), s. 367-401, https://ataturkilkeleri.deu.edu.tr/wp-content/uploads/2018/03/Gurhan-YELLICE-1.pdf **[okudum: ilgili bölümler]**
+
+**Basın (aktarım)**
+23. Hürriyet, Ateş Yalazan, "Johnson mektubunu Hürriyet ortaya çıkarmıştı", 5 Haziran 2022 **[okudum]**
+24. Independent Türkçe, "55 yıl sonra Johnson mektubunun resmi tercümesi...", 26 Ekim 2019 (Bardakçı'yı aktarıyor) **[okudum]**
+25. YTB, "Barışın Teminatı: Kıbrıs Barış Harekâtı", https://ytb.gov.tr/haberler/barisin-teminati-kibris-baris-harekati **[okudum]**
+26. Vikikaynak, "Johnson Mektubu" (2020'lerde yapılmış gönüllü çeviri, resmî tercüme değil) **[okudum, kaynak olarak kullanmadım]**
+
+---
+
+## Videoya eklenmesi gereken üç nokta
+
+1. **Mektup bir ültimatomdu ama tek ültimatom değildi:** Aynı gün ABD, Türk Büyükelçisi Menemencioğlu'na da aynı sertlikte mesaj verdi. **[okudum: FRUS Belge 51]**
+2. **İnönü'nün cevabı, mektuptan daha "kurumsal" bir belgedir:** NATO'nun 5. maddesini, BM Şartı 51. maddeyi ve "pacta sunt servanda"yı açıkça tartışır. Bu, videoda "Paşa diplomatik dille ders verdi" eksenini belgeye dayandırmayı sağlar.
+3. **En güçlü kapanış cümlesi belgeden geliyor:** Johnson'un kendi metnindeki "You may consider that what I have said is much too severe" cümlesi, sertliğin farkında olunduğunun kanıtıdır; yorum katmaya gerek yok.
+
+---
+
+**Solas (Base44 Superagent) derin araştırma raporu**

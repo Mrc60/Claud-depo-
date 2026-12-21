@@ -320,3 +320,9 @@ Benim kontrolüm: TDV Matbaa, TDV Müteferrika Matbaası (WebFetch), Sabev OTAM 
 2. Genspark 9 — 1952/1954 tutanakları, 5541'in 1950 olduğu, dikkatli çelişki ayrımı
 3. ChatGPT 7 — Emin Soysal 1946 tartışması ve kız öğrenci tablosu (aktarım), Makal tutuklanması; çoğu ikincil
 4. Manus 6 — sadece 2 kanun + 7 metin, kişi/tutanak yok, görselde Yücel PD'yi bulamadı
+
+## #182 Johnson Mektubu (21.12.2026, Hesap 3)
+1. Solas (Base44) 9 — Hare söyleşisi (LOC PDF s.51: "Twenty-four hours, sir", İnönü "önce son paragrafı"), Ball s.350 "most brutal", İnönü cevabı Türkçe, BM S/5950 §190, Ağustos 1964 FRUS 105/108, lisanslı 6 görsel
+2. Genspark 8 — dikkatli tarih ayrımı (gönderim/teslim/yayın), MEJ 1966 İngilizce cevap, 1947 anlaşma md. IV, NYT 6.6.1964; görsel zayıf
+3. ChatGPT 7 — Milliyet 16.4.1964 "Yeni bir dünya" (Gaste, okudum diyor), Landau 1978; Ball aktarım; görsellerin çoğu lisanssız
+4. Manus 6 — sağlam ama ince, BM kayıp 483/232; görsel önermedi
