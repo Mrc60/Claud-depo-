@@ -14,6 +14,7 @@
 - AİHM-T = Kemal Taşkın ve Diğerleri/Türkiye 2.2.2010 — okunmadı (hudoc 403); Solas, Genspark, ChatGPT, Manus aktarımı
 - AİHM-E = Güzel Erdagöz/Türkiye 21.10.2008 — okunmadı (hudoc 403); Solas ve ChatGPT aktarımı
 - YRG92 = Yargıtay 18. HD E.1992/411 K.1992/1351 (Rojda→Nefise) — okunmadı (hukuki.net 403); ChatGPT aktarımı
+- BIA = bianet 25.4.2022 "AYM'ye göre 'w' harfi içeren isimlerin yasaklanması ihlal değil" — ben okudum
 - MİL03 = Milliyet "Rodi'nin adı yok" (2003) — okunmadı (aranınca bulunamadı); Genspark aktarımı
 
 ## Doğrulama
@@ -27,7 +28,7 @@
 | İçişleri Bakanlığı 2002: "Bakanlıkça sakıncalı olarak tesbit edilen isim listesi mevcut değildir." | TB02 s.467 birebir | — | tek birincil belge |
 | 2003'te 4928 s. Kanun m.5 ile "millî kültür" ve "örf ve âdet" ölçütü çıktı; ahlâk ve kamuoyunu incitme kaldı | RG03 m.5 birebir | TB03 madde metni + konuşmalar | okundu |
 | 2003 görüşmesinde milletvekilleri: nüfus memurları "keyfî uygulama", "ideolojik, millî değil, dinî, Türkçe değil" gerekçeleriyle itiraz ediyordu; tüm gruplar olumlu | TB03 s.441 Ergün birebir | TB03 s.442-443 Akbulut birebir | okundu |
-| 2014 doğumlu çocuk Ciwan adıyla kaydedildi; nüfus müdürlüğü "w" yüzünden kimlik belgesi düzenlemedi, savcılığa ihbar (4.12.2014), savcılık dava (15.12.2014), mahkeme adı Civan yaptı (21.10.2015), Yargıtay onadı (5.10.2017), karar düzeltme ret (20.9.2018), AYM ihlal yok (15.3.2022) | AYM22 §5-9 ve hüküm | Solas/ChatGPT/Manus aynı karar (aktarım) | tek birincil belge |
+| 2014 doğumlu çocuk Ciwan adıyla kaydedildi; nüfus müdürlüğü "w" yüzünden kimlik belgesi düzenlemedi, savcılığa ihbar (4.12.2014), savcılık dava (15.12.2014), mahkeme adı Civan yaptı (21.10.2015), Yargıtay onadı (5.10.2017), karar düzeltme ret (20.9.2018), AYM ihlal yok (15.3.2022) | AYM22 §5-9 ve hüküm | BIA (bianet 25.4.2022, MA haberi): Çiğli nüfus müdürlüğü, 4.12.2014 ihbar, 15.12.2014 dava, Civan, AYM oybirliği ihlal yok | okundu |
 | Dayanak 1353 s. Türk Harfleri Kanunu (1928) | AYM22 §5-6, §10 | RG03 sonrası metinde harf hükmü yok (4928 harf konusunu değiştirmedi) | okundu |
 | AİHM Kemal Taşkın (2010): q-w-x reddi özel hayata müdahale ama ihlal yok | AYM22 gerekçesinde AİHM kararına atıf | AİHM-T HUDOC 403, rapor aktarımı; AYM22 metninde AİHM'in ihlal bulmadığına atıf (§ OCR "ihlal bulunmadığına karar verilmiştir") | tek birincil belge |
 | Rojda adını mahkeme Nefise yaptı, Yargıtay bozdu (1992) | YRG92 | — | çıkarıldı |

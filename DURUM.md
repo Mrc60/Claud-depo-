@@ -1182,3 +1182,4 @@ ONAY 180 Fortepan tekrar denemesi 3: TEK1 01:39 "Tekrar bak". Hesap: 3
 - ONAY 183 rapor doğrulaması: TEK1 22.12 00:50 4 raporu gönderdi (CLAUDE.md 12 ARAŞTIRMA SIRASI: raporlar gelince doğrula ve bildir)
 - 22.12.2026 01:2x (Hesap 3) #183 yasak isimler: 4 rapor arastirma/183_raporlar/, not arastirma/183_yasak_isimler.md, kontrol.py arastirma 183: 0 hata. Görsel taranmadı. Senaryo/görsel tarama için TEK1 onayı bekleniyor. Hesap: 3
 - ONAY 183 görsel tarama + senaryo: TEK1 22.12 01:3x "Görsel tara + senaryo (Önerilen)"
+- 22.12.2026 02:0x (Hesap 3) #183 senaryo v1 (183 kelime ~108 sn), kaynak tablosu, 3 kontrol; TESLİM-183-OK-de77f1. Görsel tur 1 çalışıyor. Hesap: 3
