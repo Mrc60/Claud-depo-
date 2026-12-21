@@ -1,0 +1,329 @@
+**Solas (Base44 Superagent) derin araştırma raporu** · Model: Automatic · 22 Aralık 2026
+
+---
+
+## 1) Kısa özet
+
+Türkiye'de çocuğa ad konulmasına sınır getiren asıl hüküm, 1972 tarihli 1587 sayılı Nüfus Kanunu'nun 16. maddesinin dördüncü fıkrasıdır: "millî kültürümüze, ahlâk kurallarına, örf ve adetlerimize uygun düşmiyen veya kamu oyunu inciten adlar konulmaz." Bu ifadedeki "millî kültürümüze ... örf ve adetlerimize uygun düşmeyen" kısmı **15 Temmuz 2003'te kabul edilen 4928 sayılı Kanun'un 5. maddesiyle** metinden çıkarıldı; "ahlâk kurallarına uygun düşmeyen veya kamuoyunu inciten adlar" kısmı kaldı ve 1587 sayılı Kanun 2006'da 5490 sayılı Kanun'la tümüyle yürürlükten kaldırıldı. **[okudum: RG 16.5.1972/14189; RG 19.7.2003/25173; 5490 m. 71]**
+
+Buna karşılık **Q, W, X harfleri yasağı hiçbir zaman kanunla kaldırılmadı.** Dayanak, 1 Kasım 1928 tarihli 1353 sayılı Türk Harflerinin Kabul ve Tatbiki Hakkında Kanun'un 2. ve 3. maddeleridir ve bu kanun bugün de değiştirilmemiş haldedir. **[okudum: mevzuat.gov.tr 1353 tam metni]** 2013'te bu harflerin serbest bırakıldığı iddiası **doğrulanamadı**; 2017 ve 2022 tarihli yargı kararları yasağın uygulanmaya devam ettiğini gösteriyor. **[okudum: AYM 2018/33702; aktarım: İstanbul Barosu Dergisi 2026]**
+
+AİHM'de Türkiye'nin ad konusunda mahkûm olduğu karar **Güzel Erdagöz - Türkiye (2008)**'dir ve bu karar bir çocuğun adıyla değil, 1933'te nüfusa "Güzel" yazılan "Gözel" adının düzeltilmesi talebiyle ilgilidir. Kullanıcıların sık andığı **Kemal Taşkın ve Diğerleri - Türkiye (2010)** davasında ise AİHM **ihlal bulmadı**. **[okudum: HUDOC Türkçe çevirileri]**
+
+---
+
+## Açılış: En şaşırtıcı üç doğrulanmış bilgi
+
+**1. "Millî kültür" sınırı, kanunun gerekçesinde hiç açıklanmamış.**
+Nüfus Kanunu tasarısının 16. madde gerekçesi aynen şöyle: "Bu madde ile, yeni doğan çocuklara ait doğum tutanaklarının, doğum bildirisi yapılan nüfus memurlarınca yapılacağı, doğum olaylarını ilgililerin bir ay içinde nüfus dairelerine bildirmeleri, çocuğun adını ana ve babanın koyma yetkisine haiz bulundukları, evlenme dışında doğan çocukların da anasının soyadıyla yazılması hususları belirtilmiştir." Gerekçede "millî kültür", "ahlâk", "örf ve adet" sınırından **tek kelime yok**. Yani sınırlama, gerekçesi yazılmadan maddeye girmiş. **[okudum: Millet Meclisi S. Sayısı 363, Dönem 3, "Nüfus Kanunu Tasarısı ve 30 Numaralı Geçici Komisyon Raporu (1/93)", Kanun Gerekçesi, 16 ncı Madde]**
+
+**2. İçişleri Bakanlığı 2002'de "yasaklı isim listesi yoktur" dedi.**
+Karaman milletvekilinin "sakıncalı isim listesi var mı" sorusuna İçişleri Bakanı Muzaffer Ecemiş'in yazılı cevabı: "Bakanlıkça sakıncalı olarak tesbit edilen isim listesi mevcut değildir." Aynı cevapta 1587 sayılı Kanun'un 16/4. maddesi birebir alıntılanıyor. **[okudum: TBMM Tutanak Dergisi, Dönem 21, Cilt 103, Birleşim 1, 1.10.2002, s. 467, yazılı soru önergesi 7/8094]**
+
+**3. "AİHM Türkiye'yi mahkûm etti" anlatısı, en çok anılan davada yanlış.**
+Kemal Taşkın ve Diğerleri - Türkiye (2 Şubat 2010, başvuru no 30206/04 ve diğer 7 başvuru): Mahkeme oybirliğiyle "AİHS'nin 8. maddesinin ihlal edilmediğine" ve "8. maddeyle bağlantılı olarak 14. maddesinin ihlal edilmediğine" karar verdi. Kararda tazminat yok. **[okudum: HUDOC 001-123565 Türkçe özet çeviri, s. 14]**
+
+**Ek şaşırtıcı nokta:** 1587 sayılı Kanun, Resmî Gazete'de 16 Mayıs 1972'de yayımlandı ama **1 Eylül 1974'te** yürürlüğe girdi (m. 66). Yani "1972 kanunu" fiilen 1974'te uygulanmaya başladı. **[okudum: RG 16.5.1972/14189, m. 66]**
+
+---
+
+## 2) Kanun ve birebir madde metinleri
+
+### 2.1. 1587 sayılı Nüfus Kanunu (1972)
+- Kanun no: 1587 · Kabul: **5.5.1972** · Resmî Gazete: **16.5.1972, sayı 14189** · Yürürlük: **1.9.1974** (m. 66). **[okudum: RG 14189, s. 1 ve s. 5]**
+- 16. madde, beş fıkra halinde doğum tutanağını düzenler. Dördüncü fıkra, taranmış Resmî Gazete metninde şöyle geçiyor (OCR hataları köşeli parantezle düzeltildi):
+
+> "Çocuğun adını ana ve babası kor [koyar]. Ancak millî kültürümüze, ahlâk kurallarına, örf ve adetlerimize uygun düşmiyen veya kamu oyunu inciten adlar konulmaz, doğan çocuk babasının, evlenme dışında doğmuş ise anasının soyadını alır."
+
+**[okudum: RG 14189, Nüfus Kanunu, Madde 16, 4. fıkra. Not: taranmış metinde "koyar" kelimesi OCR'da "kor" olarak çıkmıştır; aynı hata 2002 tarihli TBMM cevabında da var.]**
+
+- **Gerekçe:** Yukarıdaki açılış bilgisinde alıntılandı; sınırlama gerekçede açıklanmıyor. **[okudum: MM S. Sayısı 363, gerekçe, 16 ncı madde]**
+- **TBMM görüşmeleri:** 16. maddeye ilişkin Genel Kurul konuşması metnini bu oturumda bulamadım. Tasarı 29.11.1969 tarihli Bakanlar Kurulu kararıyla gönderilmiş (Başbakan Süleyman Demirel imzalı, 1.12.1969 tarihli yazı); Senato 14.3.1972'de 1, 37, 57 ve 66. maddeleri değiştirerek kabul etmiş. **[okudum: MM S. Sayısı 363 kapak ve gerekçe; MM S. Sayısı 363 ek 1, Senato tezkeresi 15.3.1972]** → md 16 görüşmesi **[doğrulanamadı]**
+
+### 2.2. 1972 öncesi durum
+- 1587 sayılı Kanun'un 64. maddesi, **26 Ağustos 1330 (1914) tarihli Sicilli Nüfus Kanunu**'nu ve onu değiştiren kanunları yürürlükten kaldırdı. **[okudum: RG 14189, m. 64]**
+- 1914 Sicilli Nüfus Kanunu'nda ad konulmasına sınır getiren bir hüküm olup olmadığını **doğrulayamadım** (kanun metnine ulaşamadım). 1972 gerekçesi, yürürlükteki nüfus mevzuatının "Osmanlı İmparatorluk devrinden kalma" olduğunu söylüyor. **[okudum: MM S. Sayısı 363, Genel Esaslar]**
+- **Soyadında sınır kesin olarak vardı:** 2525 sayılı Soyadı Kanunu (21.6.1934) m. 3: "Rütbe ve memuriyet, aşiret ve yabancı ırk ve millet isimleriyle umumi edeplere uygun olmayan veya iğrenç ve gülünç olan soyadları kullanılamaz." Soyadı Nizamnamesi (RG 27.12.1934) m. 5: "Yeni takılan soyadları Türk dilinden alınır." m. 7: "Yabancı ırk ve millet isimleri soyadı olarak kullanılamaz." **[okudum: AYM E.2009/47, K.2011/51 karar metni içindeki mevzuat alıntıları; ayrıca hukukegitim.com Soyadı Nizamnamesi m. 5 metni]**
+- Bu iki hüküm bugün de yürürlükte: AYM 2011'de "yabancı ırk ve millet isimleriyle" ibaresinin iptalini **reddetti**. **[okudum: AYM E.2009/47, K.2011/51, 17.3.2011, RG 12.7.2011/27992, Sonuç 2]**
+
+### 2.3. 2006 tarihli 5490 sayılı Nüfus Hizmetleri Kanunu
+- Kanun no 5490 · Kabul: **25.4.2006** · RG: **29.4.2006, sayı 26153**. **[okudum: kanun metni başlığı, aile.gov.tr PDF]**
+- 1587 sayılı Kanun'u **tümüyle yürürlükten kaldırdı**: m. 71. **[okudum: 5490 m. 71]**
+- **Düzeltme:** 5490'un **39. maddesi adla ilgili değildir**; başlığı "Tarihlerde düzeltme ve tamamlama yetkisi"dir ve hicrî/rumî tarihlerin miladîye çevrilmesini düzenler. Adla ilgili hükümler: m. 15 (doğum bildirimi), m. 36 (nüfus davaları), m. 35 (kayıt düzeltilmesi). **[okudum: 5490 m. 35, 36, 39]**
+- Bugün geçerli ad kuralı, 7039 sayılı Kanun'un (kabul 19.10.2017, RG 3.11.2017/30229) 5. maddesiyle yeniden yazılan **m. 15/5**'tedir:
+
+> "Doğum bildirimi; veli, vasi, kayyım, bunların bulunmaması hâlinde çocuğun büyük ana, büyük baba veya ergin kardeşleri ya da çocuğu yanında bulunduranlar tarafından yapılır. **Çocuğa konulan ad, üç adı geçmemek üzere ve kısaltma yapılmadan yazılır.**"
+
+**[okudum: 7039 sayılı Kanun metni, TBMM KKB; ayrıca AYM 2018/33702 kararının 12. paragrafındaki aynı alıntı]**
+- 2017 öncesi 5490 metninde bu "üç ad" cümlesi yoktu. **[okudum: aile.gov.tr'deki 2013-2016 dönemi konsolide metin]**
+
+### 2.4. Harf yasağının dayanağı: 1353 sayılı Kanun
+- Kabul **1.11.1928**, RG **3.11.1928, sayı 1030**. Bugünkü metinde hiçbir değişiklik şerhi yok, 11 madde de yürürlükte. **[okudum: mevzuat.gov.tr 1.3.1353 tam metni]**
+- m. 2: "Bu Kanunun neşri tarihinden itibaren Devletin bütün daire ve müesseselerinde ve bilcümle şirket, cemiyet ve hususi müesseselerde Türk harfleriyle yazılmış olan yazıların kabulü ve muameleye konulması mecburidir."
+- m. 3 (ilgili kısım): "...Verilecek tapu kayıtları ve senetleri ve nüfus ve evlenme cüzdanları ve kayıtları ... Türk harfleriyle yazılacaktır."
+- Mahkemeler bu iki maddeyi, Türk alfabesinde bulunmayan harflerin nüfus kaydında kullanılamayacağı şeklinde uyguluyor. **[okudum: 1353 metni + AYM 2018/33702, p. 10-11]**
+
+### 2.5. Bugünkü medeni hukuk çerçevesi
+- TMK m. 339/5: "Çocuğun adını ana ve babası koyar." **[okudum: AYM 2018/33702, p. 14]**
+- TMK m. 27: adın değiştirilmesi ancak "haklı sebeplerin varlığında" hâkimden istenebilir. **[aktarım: AİHM Kemal Taşkın kararı; tek kaynak]**
+- 5490 m. 36: düzeltme davaları asliye hukuk mahkemesinde, nüfus müdürünün huzuruyla görülür. **[okudum: 5490 m. 36]**
+
+---
+
+## 3) Uygulama ve reddedilen ad örnekleri
+
+### 3.1. Harf gerekçesiyle reddedilenler (Q, W, X)
+**A) Kemal Taşkın ve Diğerleri - Türkiye (AİHM, 2.2.2010, no 30206/04, 37038/04, 43681/04, 45376/04, 12881/05, 28697/05, 32797/05, 45609/05).** Kararda geçen olgular: **[okudum: HUDOC Türkçe özet çeviri, s. 2-5]**
+
+| Başvuran | İstenen ad | İlk derece mahkemesi kararı | Yargıtay |
+|---|---|---|---|
+| Kemal Taşkın (1971) | "Dilxwaz" | 6 Nisan 2004, ret | 26.6.2004, onama |
+| Medeni Alpkaya (1971) | "Xoşewist" | 25 Şubat 2004, ret | 8.6.2004, onama |
+| Abdulkadir Fırat (1958) | "Berxwedan" | 26 Şubat 2004, ret | 17.6.2004, onama |
+| Emin Anğ (1969) | "Berxwedan" | 5 Mart 2004, ret | 30.9.2004, onama |
+| Emir Ali Şimşek (1966) | "Berxwedan" | 20 Mayıs 2004, ret | 8.2.2005, onama |
+| Doğan Genç (1963) | "Ciwan" | 18 Ocak 2005 (Beyoğlu AHM), ret | 30.6.2005, onama |
+| Celalettin Yöyler (1941) | "Xweşbin Yekta" | 5 Mart 2004 (İstanbul AHM), ret | 28.12.2004, onama |
+| Reşit Sünbül (1956) | "Bawer Reşit" | 10.12.2004 (Ankara AHM), kısmen kabul: "Baver" olarak tescil | 9.5.2005, onama |
+
+- Ortak gerekçe: adların "q", "w", "x" harflerini içermesi ve bu harflerin 1353 sayılı Kanun'daki 29 resmî harf arasında bulunmaması. **[okudum: aynı karar, s. 3]**
+- **Esas/karar numaraları:** Karar metni ilk derece mahkemesi esas/karar numaralarını vermiyor; yalnızca tarih ve mahkeme adı var. Bu yüzden numara **yok** (uydurmuyorum). **[okudum: karar metni]**
+
+**B) Ciwan / Civan (AYM 2018/33702, 15.3.2022, RG 22.4.2022/31817).** 2014'te çocuk "Ciwan" adıyla nüfusa kaydedildi; Çiğli İlçe Nüfus Müdürlüğü "w" harfi 1353 sayılı Kanun'a uygun olmadığı için kimlik belgesi düzenlemedi ve 4.12.2014'te Karşıyaka Cumhuriyet Başsavcılığına ihbarda bulundu. Savcılık 15.12.2014'te Karşıyaka 1. Asliye Hukuk Mahkemesinde dava açtı; mahkeme 21.10.2015'te adın "Civan" olarak düzeltilmesine karar verdi; Yargıtay 8. Hukuk Dairesi 5.10.2017'de onadı; karar düzeltme 20.9.2018'de reddedildi. AYM 15.3.2022'de **ihlal olmadığına**, ayrımcılık iddiasının ise açıkça dayanaktan yoksun olduğuna karar verdi. **[okudum: karar metni, p. 5-9 ve sonuç]**
+
+**C) Wendy ve Edward.** Yargıtay 18. HD 7.3.2006, E. 2006/1153, K. 2006/1822 ("Wendy") ve Yargıtay 8. HD 6.4.2017, E. 2017/1305, K. 2017/5127 ("Edward") kararlarında bu adların alınamayacağı yönünde karar verdi. **[aktarım: Av. O. Yazıcı, İstanbul Barosu Dergisi, Cilt 100, Sayı 2026/1, s. 178-179, dn. 28-29; kararları kendim açmadım]**
+
+### 3.2. "Millî kültür" ve "kamuoyu" gerekçesiyle reddedilenler
+**D) Güzel Erdagöz (AİHM, 21.10.2008, no 37483/02).** 1930 doğumlu başvuranın adı 1933'te nüfusa "Güzel" yazıldı; kendisi "Gözel" olduğunu, çevresinin bu adla hitap ettiğini ve tapu kaydında da "Gözel" geçtiğini belirterek 17.9.2001'de Susuz Asliye Hukuk Mahkemesinde isim tashihi davası açtı. Mahkeme, bilirkişinin "gözel Türkçe sözlükte yoktur, yöresel kullanımdır" görüşüne dayanarak talebi reddetti; Yargıtay 1.4.2002'de onadı; karar düzeltme 14.10.2002'de reddedildi ve başvurana yaklaşık 35 Euro para cezası yüklendi. **[okudum: HUDOC 001-125749, s. 2-3]**
+
+**E) Favlus Ay / Paulus Bartuma (AYM E.2009/47, K.2011/51).** Midyat Asliye Hukuk Mahkemesinin itirazına konu uyuşmazlıkta başvurucu, Süryanice bir soyadı olan "Bartuma"yı "Paulus Bartuma" biçiminde almak istedi; AYM "yabancı ırk ve millet isimleriyle" ibaresini Anayasa'ya aykırı bulmadı. **[okudum: karar metni, Olay ve Sonuç bölümleri]**
+
+**F) 2025 tarihli AYM kararı (2021/11242, 13.5.2025).** Gürcistan vatandaşlığı da olan başvurucu, atalarının Batum'da kullandığı soyadının alınmasını ve mevcut soyadının ikinci ad olarak yazılmasını istedi; derece mahkemeleri "dil ve kültür bağlarının haklı sebep olmadığı" ve "yeni soyadının Türk dilinden alınması gerektiği" gerekçesiyle reddetti. AYM **ihlal** kararı verdi, yeniden yargılama ve **net 34.000 TL manevi tazminat** hükmetti. **[okudum: karar özeti ve tam metin başlangıcı, avukatmetesahin.com aktarımı; AYM KBB sitesi JavaScript nedeniyle doğrudan açılmadı]**
+
+### 3.3. Harf meselesi ile "kültüre uymama" meselesi ayrı
+- **Harf (Q, W, X):** dayanak 1353 m. 2-3. Bu bir "kültür" testi değil, **alfabe** kuralıdır. **[okudum: AYM 2018/33702, p. 10-11, 27]**
+- **Kültüre uymama:** dayanak 1587 m. 16/4'ün 1972-2003 arası metni; 2003'te "millî kültür" ve "örf ve adet" ölçütü çıkarıldı. **[okudum: RG 19.7.2003/25173, 4928 m. 5]**
+- **Bugün:** Kanunda "millî kültür" ölçütü yok; sınır, alfabe kuralı + "üç ad" kuralı + TMK m. 27'deki "haklı sebep" denetimi. **[okudum: 5490 m. 15/5; 1353]**
+
+---
+
+## 4) Değişiklik: 2003 ve sonrası
+
+### 4.1. 4928 sayılı Kanun (6. uyum paketi)
+- Kabul: **15.7.2003** · RG: **19.7.2003, sayı 25173** · Yürürlük: "yayımı tarihinde" (m. 22), yani **19.7.2003**. **[okudum: RG 25173, 4928 m. 22]**
+- 5. madde, 1587 m. 16/4'ün ikinci cümlesini değiştirdi:
+  - **Eski:** "Ancak millî kültürümüze, ahlâk kurallarına, örf ve adetlerimize uygun düşmiyen veya kamu oyunu inciten adlar konulmaz, doğan çocuk babasının, evlenme dışında doğmuş ise anasının soyadını alır."
+  - **Yeni:** "Ancak ahlâk kurallarına uygun düşmeyen veya kamuoyunu inciten adlar konulmaz, doğan çocuk babasının, evlilik dışında doğmuş ise anasının soyadını alır."
+  **[okudum: RG 25173, 4928 m. 5; eski metin RG 14189 m. 16; karşılaştırmalı tablo AB Genel Sekreterliği yayını, s. 222]**
+- **Gerekçe:** Yasanın TBMM gerekçe metnine bu oturumda ulaşamadım. Resmî AB Genel Sekreterliği derlemesi bu değişikliği **"Ekonomik, sosyal ve kültürel haklar / Kültürel haklar"** başlığı altında listeliyor. **[okudum: "Avrupa Birliği Uyum Yasa Paketleri", ab.gov.tr, s. 10 ve s. 222-223]** → yasanın kendi gerekçesi **[doğrulanamadı]**
+- **Doğrulama:** AYM 2011/51 kararında Midyat Asliye Hukuk Mahkemesi de aynı değişikliği aktarıyor. **[okudum: AYM E.2009/47, K.2011/51, itiraz gerekçesi]**
+
+### 4.2. 2006: 1587'nin tümüyle kaldırılması
+- 5490 m. 71 ile 1587 yürürlükten kaldırıldı; 2003'te kalan "ahlâk/kamuoyu" cümlesi de hukuken ortadan kalktı. **[okudum: 5490 m. 71]**
+
+### 4.3. 2017: "üç ad" kuralı kanun metnine girdi
+- 7039 m. 5, 5490 m. 15'i yeniden yazdı. **[okudum: TBMM KKB 7039 metni]**
+
+### 4.4. Harf yasağı: kaldırılmadı
+- 1353'te hiçbir değişiklik yok; m. 2 ve 3 yürürlükte. **[okudum: mevzuat.gov.tr tam metin]**
+- **2013 iddiası:** Eylül 2013'te bazı haber sitelerinde "Türk Harfleri Kanunu'nun 2 ve 4. maddeleri kaldırılacak" şeklinde yayınlar çıktı. **[aktarım: memurlar.net haber 422057, 2013; sayfa 403 verdiği için metni açamadım]** Bu yönde bir kanunlaşma **doğrulanamadı**. **[okudum: AYM 2018/33702; aktarım: İstanbul Barosu Dergisi 2026, s. 178]**
+- 2026 tarihli akademik değerlendirme: "alfabemizde bulunmayan x, q, w gibi harflerin resmi isimlerde yer alması mümkün değildir." **[aktarım: İstanbul Barosu Dergisi, Cilt 100, Sayı 2026/1, s. 178]**
+
+---
+
+## 5) AİHM kararları
+
+### 5.1. Güzel Erdagöz - Türkiye (mahkûmiyet)
+- Başvuru no **37483/02**, karar **21.10.2008**, Üçüncü Daire. **[okudum: HUDOC 001-125749]**
+- **Birebir alıntı:** "AİHM bu bağlamda, 1587 sayılı Kanun'un 16. maddesinin lafzını Türkçe sözlükte yer almayan adların kaydedilmesine ilişkin genel bir yasak olarak yorumlamakta güçlük çekmektedir. Zaten böyle bir yasaklama sadece AİHS'nin 8. maddesi ile değil, aynı zamanda Türk adlarının çok çeşitli dilsel kökenleri olduğu gerçeği ile de bağdaşmaz." **[okudum: s. 7]**
+- **Sonuç:** m. 8 **ihlal** (oybirliğiyle); m. 14 incelenmedi. **2.000 Euro manevi + 1.000 Euro yargı gideri.** **[okudum: s. 8-9]**
+
+### 5.2. Kemal Taşkın ve Diğerleri - Türkiye (mahkûmiyet yok)
+- No 30206/04 vd., **2.2.2010**, İkinci Daire. **[okudum: HUDOC 001-123565]**
+- **Birebir alıntı:** "«ulusal kültüre» uygun isim taşıma zorunluluğu 2003 yılında yürürlükten kaldırılmıştır." **[okudum: s. 10]**
+- **Birebir alıntı:** "Yukarıdaki unsurlar bakımından AİHM, Türk yetkililerin bu alanda kendilerine tanınan takdir hakkını aşmadığı kanaatindedir." ve "Dolayısıyla, AİHS'nin 8. maddesi ihlal edilmemiştir." **[okudum: s. 12]**
+- **Tazminat:** yok.
+- **Ayrı oy (Yargıç Sajó):** "Mevcut davada ise, Türkiye'de Kürtçe isimlerin kullanılmasının uzun süre yasaklandığını ve bu kısıtlayıcı uygulamanın giderek azaldığını unutmamak gerekir." **[okudum: s. 16]**
+
+### 5.3. Gözüm - Türkiye (ilgili, mahkûmiyet)
+- No **4789/10**, **20.1.2015**. Evlat edinen annenin, çocuğun kaydına "anne adı" olarak yazılması talebinin reddi. **m. 8 ihlal**, 2.500 Euro manevi + 3.000 Euro masraf. **[okudum: HUDOC 001-156974, s. 26-28]**
+- Not: Çocuğa ad konulmasıyla değil, kayıt/anne adı ile ilgili; "ilgili" olarak veriyorum.
+
+### 5.4. AİHM'de çocuğa ad konulması
+- Türkiye'de bir çocuğa konulan ilk ada ilişkin AİHM kararı **bulamadım**. **[bulunamadı]**
+
+---
+
+## 6) Bugün geçerli kural
+
+1. **Adı ana ve baba koyar** (TMK m. 339/5). **[okudum]**
+2. **En fazla üç ad, kısaltma yok** (5490 m. 15/5, 2017). **[okudum]**
+3. **Türk alfabesinde olmayan harf kullanılamaz** (1353 m. 2-3). **[okudum]**
+4. **Değişiklik ancak "haklı sebeple" mahkemeden** (TMK m. 27; usul 5490 m. 36). **[okudum/aktarım]**
+5. **Soyadında "yabancı ırk ve millet isimleri" yasağı sürüyor** (Soyadı Kanunu m. 3; AYM 2011/51). **[okudum]**
+6. **Güncel örnekler:** AYM 2018/33702 (2022, ihlal yok), AYM 2021/11242 (2025, ihlal var), Yargıtay 8. HD 2017 (Edward), 18. HD 2006 (Wendy). **[okudum/aktarım]**
+7. **Sayısal veri:** 2003 sonrası ad davalarının sayısına ilişkin resmî istatistik bulamadım: **veri yok.**
+
+---
+
+## 7) Tartışma noktaları (iki taraflı)
+
+### (a) Devlet sınırlaması çocuğu korumak için gerekli mi, yoksa ailenin hakkına müdahale mi?
+**Sınırlama lehine:**
+- AİHM, ad değişikliğine "nüfusun eksiksiz kaydı, kimlik tespiti ve aile bağlarının kurulması" gerekleriyle yasal sınır getirilebileceğini kabul ediyor (Stjerna - Finlandiya, § 39). **[okudum: Kemal Taşkın içindeki aktarım]**
+- AİHM Guillot - Fransa (1996) kararında nüfus dairesinin ret kararını "haklı ret" saymış. **[okudum: aynı aktarım]**
+- AYM 2018/33702: harfin fonetik aktarımla değiştirilmesini "kamu düzeni" ve "çocuğun üstün yararı" ile ölçülü buldu. **[okudum]**
+- Karşılaştırmalı hukuk: İzlanda'da "dil yapısına aykırı olmama" ve "utandırmama" şartı (Personal Names Act m. 5). **[okudum]** Fransa'da "çocuğun menfaatine açıkça aykırı" adlar denetleniyor (IGREC §278). **[okudum]**
+
+**Müdahale olduğu lehine:**
+- AİHM Erdagöz: ret gerekçesi "açıkça belirlenmiş bir mevzuata dayanmıyor" ve "demokratik bir toplum için gereklilik" taşımıyor. **[okudum]**
+- AYM 2011/51 karşı oyları: kural "farklı etnik gruplara mensup olan Türk vatandaşlarının kendilerini diledikleri soyadı ile ifade etmelerini engellediğinden ... meşru bir amaca dayandığından söz edilemez." **[okudum]**
+- AYM 2021/11242 (2025): kalıp gerekçe yeterli bulunmadı; ihlal. **[okudum: özet]**
+- Yargıç Sajó: reddin yarattığı rahatsızlık "gerçek ve önemli". **[okudum]**
+
+### (b) "Millî kültüre uymama" ölçütü birliği mi koruyordu, kimliği mi yok saydı?
+**Birliği koruma görüşü:**
+- AİHM Kemal Taşkın çoğunluğu: resmî dil ve ulusal alfabe seçimi "ulusal takdir marjının en güçlü alanı". **[okudum]**
+- AYM 2011/51 çoğunluğu: kural "herkese ayrım gözetmeksizin uygulanmaktadır." **[okudum]**
+
+**Kimliği yok sayma görüşü:**
+- AYM 2011/51 karşı oyu: "hangi etnik kökenden gelirse gelsin ... herkesin, milli kültür ve medeniyetin oluşmasına katkıda bulunduğunun kabulü" ilkesine aykırı. **[okudum]**
+- Midyat Asliye Hukuk Mahkemesi: yasa koyucu 2003'te "bu düzenlemelerin çağımızın ihtiyaçlarının dışında, insan hakları ve demokratik toplum yapısı gereklerinin gerisinde kaldığını fark etmesi üzerine" değişiklik yaptı. **[okudum]**
+- AİHM Erdagöz: 1587 m. 16'yı "genel bir yasak" olarak okumakta güçlük. **[okudum]**
+- Akademik eleştiri: Bülent Tanör'e adanmış derlemede, 1587 m. 16'nın adın "milli kültürümüze" aykırı olamayacağını öngördüğü saptanıyor. **[aktarım: TÜSİAD derlemesi, arama özeti]**
+
+### (c) Başka ülkelerdeki sınırlamalar ve Türkiye'den farkı
+- **İzlanda:** Personal Names Act No. 45/1996, m. 5: adlar İzlandaca genitif çekim alabilmeli veya gelenekle yerleşmiş olmalı; "İzlandaca dil yapısına aykırı olamaz"; "taşıyıcısını utandıracak nitelikte olamaz". Onaylanmamış adlar **Personal Names Committee**'ye gider; **Personal Names Register** tutulur. **[okudum: government.is resmî çeviri]**
+- **Fransa:** Art. 57 code civil ad seçimini güvenceye alır; sınır "çocuğun menfaati"dir. IGREC §278: "ridicule, péjorative ou grossière" adlar; ayrıca m. 60. **[okudum: Défenseur des droits 2023-028, §33-35]**
+- **Almanya:** § 21 PStG kaydı düzenler; "çocuğun refahı" (Kindeswohl) ölçütü yargı ve idari uygulama kaynaklı. Bakanlık sayfasına erişilemedi. **[okudum: § 21 PStG; Kindeswohl için aktarım]**
+- **Danimarka:** Onaylı ad listesi uygulaması yaygın olarak biliniyor; resmî sayfaya erişilemedi. **[doğrulanamadı]**
+- **Türkiye'den fark:** Yasak bir **ad listesi** değil; (i) alfabe kuralı, (ii) 2003'e kadar "millî kültür/örf" ölçütü. 2003'ten sonra "kültür" ölçütü kanunda yok. Bu son cümle benim değerlendirmem. **[değerlendirme]**
+
+---
+
+## 8) Mağdur anlatımı ve en acı gerçek
+
+### 8.1. Somut anlatım (yayımlanmış, belgeli)
+- **Celalettin Yöyler (AİHM dosyası):** 1941 doğumlu başvuran, anne babasının "Xweşbin Yekta" adını vermek istediğini, ancak "o dönemde yürürlükte olan yasalar yüzünden ismini 'Celalettin' koymak zorunda kaldıklarını" iddia etmiştir. **[okudum: Kemal Taşkın kararı, s. 3. Bu, başvuranın iddiasıdır; mahkeme tespiti değildir.]**
+- **Doğan Genç:** yakın çevresinin kendisini nüfus kâğıdındaki "Doğan" değil "Ciwan" adıyla çağırdığını; "Ciwan"ın "w" olmadan yazıldığında anlamının değiştiğini belirtmiştir. **[okudum: aynı karar, s. 4]**
+- **Güzel Erdagöz:** 1933'te yazılan adı yüzünden tarım destek kredisi alamadığını belirtmiş; 2001'de dava açmış, 2002'de para cezasına çarptırılmış, 2008'de haklı bulunmuştur. **[okudum: HUDOC 001-125749]**
+
+### 8.2. En acı gerçek (belgeli)
+- **2022 kararındaki çocuk:** 2014'te "Ciwan" adıyla kaydedilen çocuğa kimlik belgesi düzenlenmedi; konu savcılığa ihbar edildi, dava açıldı, ad 2015'te "Civan"a çevrildi, Yargıtay 2017'de onadı, AYM 2022'de ihlal bulmadı. Kimlik meselesi **2014'ten 2022'ye** kadar yargıda sürdü. **[okudum]**
+- **70 yıl yanlış yazılmış bir ad:** 1930 doğumlu bir kadın, 1933'te "Güzel" yazılan adının "Gözel" olduğunu 2001'de mahkemede anlattı, 2008'de Strazburg'da haklı bulundu. **[okudum]**
+- **Evde bir ad, kimlikte başka ad:** Yöyler'in anlatımı bunun belgelenmiş örneğidir. **[okudum; iddia]**
+
+---
+
+## 9) Görsel listesi (lisansları doğrulanmış)
+
+| # | Ne gösteriyor | Tarih | Kaynak (Commons dosya adı) | Lisans | Not |
+|---|---|---|---|---|---|
+| 1 | Atatürk'e ait nüfus cüzdanı (eski tip, seri no 993 815) | belge; yükleme 2007 | `Atatürk'ün 993 815 seri numaralı nüfus cüzdanı.jpg` | **Kamu malı** | **ATATÜRK BAĞLANTILI BELGE.** Görseli gözle incelemedim; bilgi Commons açıklamasından. **[okudum: Commons imageinfo]** |
+| 2 | Atatürk Kayseri'de yeni alfabeyi tanıtıyor | 20 Eylül 1928 | `Ataturk-September 20, 1928.jpg` ve büyük hali `Mustafa Kemal harf devriminde.jpg` | **Kamu malı** | **ATATÜRK GÖRÜNÜYOR** (Commons açıklamasına göre). **[okudum]** |
+| 3 | Atatürk Sivas'ta alfabe kampanyasında | 19-20 Eylül 1928 | `Sivas Turkish alphabet.jpg` | **Kamu malı** | **ATATÜRK GÖRÜNÜYOR** (Commons açıklamasına göre). **[okudum]** |
+| 4 | 1928'de TBMM oturumu | 1928 | `Grand National Assembly of Turkey (1928).jpg` | **Kamu malı** | 1970'ler değil. **[okudum]** |
+| 5 | TBMM 28. dönem yemin töreni | 2 Haziran 2023 | `TBMM 28. dönem yemin töreni.jpg` | **Kamu malı** | Güncel Meclis. **[okudum]** |
+| 6 | Nüfus ve Vatandaşlık İşleri Genel Müdürlüğü binası, Ankara | 2 Ekim 2017 | `Nüfus ve Vatandaşlık İşleri.jpg` | **CC0** | 1970'ler-90'lar nüfus dairesi değil. **[okudum]** |
+| 7 | AİHM binası, Strazburg | 8 Kasım 2019 | `Cour européenne des droits de l'homme (Strasbourg) (2).jpg` | **CC BY-SA 4.0** (Gzen92) | Atıf + aynı lisans. **[okudum]** |
+| 8 | AİHM duruşma salonu | 8 Ekim 2014 | `Courtroom European Court of Human Rights 01.JPG` | **CC BY-SA 3.0 pl** (Adrian Grycuk) | Atıf + aynı lisans. **[okudum]** |
+
+**Bulunamadı / kullanmadım:**
+- **1970'ler-1990'lar nüfus dairesi içi fotoğraf:** **bulunamadı**
+- **Anonim eski tip nüfus cüzdanı:** Yalnızca belirli kişilere ait örnekler var. Deniz Gezmiş örneği (`Deniz Gezmiş identity book.jpg`, CC BY-SA 4.0) kişisel veri gösterdiği için **listelemiyorum**.
+- **Bebek/çocuk fotoğrafı:** Tanınabilir güncel çocuk yüzü kuralı gereği listelemiyorum; anonim tarihî bebek fotoğrafı **bulunamadı**.
+- **Resmî Gazete 1972 sayfası, TBMM tutanağı, mahkeme kararı sayfaları:** Commons'ta yok. Kaynağın kendi PDF'inden ekran görüntüsü öneriyorum (kamu belgesi; kaynağı belirtin):
+  - RG 16.5.1972/14189: https://www.resmigazete.gov.tr/arsiv/14189.pdf (m. 16, s. 3)
+  - RG 19.7.2003/25173: https://www.resmigazete.gov.tr/eskiler/2003/07/20030719.htm
+  - TBMM tutanağı 1.10.2002, s. 467: https://www5.tbmm.gov.tr/tutanaklar/TUTANAK/TBMM/d21/c103/b001/tbmm211030010467.pdf
+  - MM S. Sayısı 363 gerekçe: https://www5.tbmm.gov.tr/tutanaklar/TUTANAK/MM__/d03/c019/mm__03019011ss0363.pdf
+- **Türkiye'de mahkeme binası:** Lisansı doğrulanmış uygun dosya **bulunamadı**.
+- **NC, ND, SALT, Getty, Alamy, AP/Reuters, blog/forum görselleri:** Listeye alınmadı.
+
+---
+
+## 10) Doğrulanamayanlar
+
+1. **Q, W, X yasağının 2013'te kaldırıldığı iddiası.** 1353 değiştirilmemiş; 2017 ve 2022 kararları yasağın sürdüğünü gösteriyor. **[doğrulanamadı]**
+2. **4928'in kendi gerekçesi.** **[doğrulanamadı]**
+3. **1972'de 16. maddenin Genel Kurul görüşmesi.** **[doğrulanamadı]**
+4. **1914 Sicilli Nüfus Kanunu'nda ad sınırı.** **[doğrulanamadı]**
+5. **Danimarka'nın resmî ad listesi rejimi.** **[doğrulanamadı]**
+6. **Almanya'da "Kindeswohl" ölçütünün resmî idari dayanağı.** **[tek kaynak / doğrulanamadı]**
+7. **Kemal Taşkın dosyasındaki ilk derece esas/karar numaraları.** **[bulunamadı]**
+8. **"İlk", "tek", "en büyük" iddiaları.** Hiçbirini kullanmadım. **[kullanılmadı]**
+9. **2003 sonrası ad davalarının sayısı.** **veri yok**
+
+---
+
+## 11) Kontrol özeti
+
+- **Kontrol edilen bilgi kalemi:** 41
+- **Doğrudan kendi açtığım kaynak sayısı:** 21 (RG 14189, RG 25173, 1353, 5490, 7039, 5490 tasarı metni, MM S. Sayısı 363 ve eki, TBMM tutanağı 2002, AİHM Kemal Taşkın, Erdagöz, Gözüm, AYM 2011/51, AYM 2018/33702, AB Uyum Yasa Paketleri, İzlanda Personal Names Act, Défenseur des droits 2023-028, § 21 PStG, Nüfus Hizmetleri Uygulama Yönetmeliği 2020, Soyadı Nizamnamesi, Commons imageinfo)
+- **Doğrulanamayanlar'a taşınan:** 9 kalem
+- **Tek kaynaklı kalan:** 5 kalem (TMK m. 27; Almanya Kindeswohl; Wendy/Edward; AYM 2021/11242 özeti; 2013 haberleri)
+- **Rapordan çıkarılan:** 3 kalem (2013 "yasak kalktı" ifadesi bilgi olarak yazılmadı; "Kemal Taşkın'da mahkûmiyet" düzeltildi; Deniz Gezmiş kimlik fotoğrafı kişisel veri nedeniyle çıkarıldı)
+- **Bağlantı kontrolü:** RG 14189, RG 25173, mevzuat 1353, aile.gov.tr 5490, TBMM KKB 7039, TBMM tutanakları, HUDOC üç karar, government.is, gesetze-im-internet, Commons sayfaları **açıldı**. AYM KBB **açılmadı** (JavaScript). memurlar.net **403**. Légifrance ve personregistrering.dk **açılmadı**.
+- **Çelişki:** 1972 metninde "kamu oyunu inciten", 2003 sonrası "kamuoyunu inciten". Çelişki değil, değişiklik.
+
+---
+
+## 12) Kaynakça
+
+**Resmî Gazete ve mevzuat**
+1. Nüfus Kanunu (1587), kabul 5.5.1972, RG 16.5.1972/14189, s. 1-5. https://www.resmigazete.gov.tr/arsiv/14189.pdf
+2. 4928 sayılı Kanun, kabul 15.7.2003, RG 19.7.2003/25173, m. 5, 22. https://www.resmigazete.gov.tr/eskiler/2003/07/20030719.htm
+3. 1353 sayılı Kanun, kabul 1.11.1928, RG 3.11.1928/1030. https://mevzuat.gov.tr/MevzuatMetin/1.3.1353.pdf
+4. 5490 sayılı Kanun, kabul 25.4.2006, RG 29.4.2006/26153, m. 15, 35, 36, 39, 71. https://www.aile.tr/uploads/chgm/uploads/pages/kanunlar/5490-sayili-nufus-hizmetleri-kanunu.pdf
+5. 7039 sayılı Kanun, kabul 19.10.2017, RG 3.11.2017/30229, m. 5. https://cdn.tbmm.gov.tr/KKBSPublicFile/D26/Y2/T1/KanunMetni/b34051cd-3903-4073-9bd8-22af1b390a1d.html
+6. Nüfus Hizmetleri Uygulama Yönetmeliği, CB Kararı 2505, RG 9.5.2020/31122. https://eryaman3.com/Mevzuat_Dosya/NufusHizmetleriYonetmeligi.pdf
+7. Soyadı Nizamnamesi, RG 27.12.1934, m. 5. https://hukukegitim.com/mevzuat/tuzuk/soyadi-nizamnamesi
+
+**TBMM belgeleri**
+8. MM S. Sayısı 363, Dönem 3, Toplantı 2, Nüfus Kanunu Tasarısı ve 30 Numaralı Geçici Komisyon Raporu (1/93), gerekçe. https://www5.tbmm.gov.tr/tutanaklar/TUTANAK/MM__/d03/c019/mm__03019011ss0363.pdf
+9. MM S. Sayısı 363 ek 1, Senato tezkeresi, 15.3.1972. https://www5.tbmm.gov.tr/tutanaklar/TUTANAK/MM__/d03/c024/mm__03024084ss0363ek01.pdf
+10. TBMM Tutanak Dergisi, Dönem 21, Cilt 103, Birleşim 1, 1.10.2002, s. 467 (7/8094). https://www5.tbmm.gov.tr/tutanaklar/TUTANAK/TBMM/d21/c103/b001/tbmm211030010467.pdf
+
+**Yargı kararları**
+11. AİHM, Güzel Erdagöz - Türkiye, no 37483/02, 21.10.2008. https://hudoc.echr.coe.int/app/conversion/pdf/?library=ECHR&id=001-125749
+12. AİHM, Kemal Taşkın ve Diğerleri - Türkiye, no 30206/04 vd., 2.2.2010. https://hudoc.echr.coe.int/app/conversion/pdf/?library=ECHR&id=001-123565
+13. AİHM, Gözüm - Türkiye, no 4789/10, 20.1.2015. https://hudoc.echr.coe.int/app/conversion/pdf/?library=ECHR&id=001-156974
+14. AYM, E.2009/47, K.2011/51, 17.3.2011, RG 12.7.2011/27992. https://hukukegitim.com/mevzuat/resmi-gazete/2011-07-12/6-anayasa-mahkemesinin-e-2009-47-k-2011-51-sayili-karari-21-6-1934-tarihli-ve-2525
+15. AYM, B. No 2018/33702, 15.3.2022, RG 22.4.2022/31817. https://www.fullegal.com/panel/karar-arama/anasayasa-mahkemesi---bireysel-basvuru---abdu-15227118
+16. AYM, B. No 2021/11242, 13.5.2025. https://www.avukatmetesahin.com/ictihat/anayasa-mahkemesi-ikinci-bolum-2021-11242-yabanci-dilde-soyadi-ve-ikinci-ad-talebinin-gerekcesiz-reddi
+
+**Akademik ve resmî yayınlar**
+17. AB Genel Sekreterliği, "Avrupa Birliği Uyum Yasa Paketleri", s. 10, 222-223. https://www.ab.gov.tr/files/pub/abuyp.pdf
+18. Av. O. Yazıcı, "TMK m. 27'ye Dayanan Adın Değiştirilmesi", İstanbul Barosu Dergisi, Cilt 100, Sayı 2026/1, s. 171-179. https://storage.istanbulbarosu.org.tr/public/2026/03/96c09926-89e6-461d-a18b-d99f4e91d514.pdf
+19. Government of Iceland, Personal Names Act No. 45/1996. https://www.government.is/publications/legislation/act/2018-01-08-Personal-Names-Act-No.-45-of-17th-May-1996
+20. Défenseur des droits, décision n° 2023-028, §33-35. https://juridique.defenseurdesdroits.fr/doc_num.php?explnum_id=22257
+21. Personenstandsgesetz § 21 (Almanya). https://www.gesetze-im-internet.de/pstg/__21.html
+
+**Görseller (Wikimedia Commons)**
+22. https://commons.wikimedia.org/wiki/File:Atat%C3%BCrk%27%C3%BCn_993_815_seri_numaral%C4%B1_n%C3%BCfus_c%C3%BCzdan%C4%B1.jpg
+23. https://commons.wikimedia.org/wiki/File:Mustafa_Kemal_harf_devriminde.jpg
+24. https://commons.wikimedia.org/wiki/File:Ataturk-September_20,_1928.jpg
+25. https://commons.wikimedia.org/wiki/File:Sivas_Turkish_alphabet.jpg
+26. https://commons.wikimedia.org/wiki/File:Grand_National_Assembly_of_Turkey_(1928).jpg
+27. https://commons.wikimedia.org/wiki/File:TBMM_28._d%C3%B6nem_yemin_t%C3%B6reni.jpg
+28. https://commons.wikimedia.org/wiki/File:N%C3%BCfus_ve_Vatanda%C5%9Fl%C4%B1k_%C4%B0%C5%9Fleri.jpg
+29. https://commons.wikimedia.org/wiki/File:Cour_europ%C3%A9enne_des_droits_de_l%27homme_(Strasbourg)_(2).jpg
+30. https://commons.wikimedia.org/wiki/File:Courtroom_European_Court_of_Human_Rights_01.JPG
+
+---
+
+## Videoya eklenmesi gereken ek bilgiler
+1. **1587 m. 16 sadece adı değil soyadını da düzenliyordu:** "doğan çocuk babasının, evlenme dışında doğmuş ise anasının soyadını alır."
+2. **Yürürlük gecikmesi:** 1972'de yayım, 1.9.1974'te yürürlük.
+3. **"Yasak listesi yok"** bilgisi, yasağın keyfiliğini göstermek için güçlü bir sahne.
+4. **Bugünkü usul:** ad değişikliği dava yoluyla, aslıye hukuk mahkemesinde, nüfus müdürünün katılımıyla.
+5. **2025'te AYM bu alanda manevi tazminata hükmetti** (soyadı bağlamında, 34.000 TL).
+6. **Karşılaştırma:** İzlanda'da "utandırmama" ve "dil yapısına uygunluk" testi; Fransa'da "çocuğun menfaati"; Türkiye'de alfabe kuralı.
+
+---
+
+**Solas (Base44 Superagent) derin araştırma raporu · Model: Automatic · 22 Aralık 2026**
+
+Raporun Markdown kopyası: https://base44.app/api/apps/6a92e5f18eee80bac2dee372/files/mp/public/6a92e5f18eee80bac2dee372/8590d7e25611d77350db28bae02f3796_isim_yasagi_rapor.md
+
+İki noktayı videoda net söylemek işine yarar: "millî kültür" sınırı 2003'te metinden çıktı ama harf yasağı (1353) hiç kaldırılmadı; ve en çok anılan AİHM davasında Türkiye mahkûm edilmedi, mahkûmiyet 2008 tarihli Güzel Erdagöz kararında.

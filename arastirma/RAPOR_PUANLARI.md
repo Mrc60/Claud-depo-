@@ -326,3 +326,9 @@ Benim kontrolüm: TDV Matbaa, TDV Müteferrika Matbaası (WebFetch), Sabev OTAM 
 2. Genspark 8 — dikkatli tarih ayrımı (gönderim/teslim/yayın), MEJ 1966 İngilizce cevap, 1947 anlaşma md. IV, NYT 6.6.1964; görsel zayıf
 3. ChatGPT 7 — Milliyet 16.4.1964 "Yeni bir dünya" (Gaste, okudum diyor), Landau 1978; Ball aktarım; görsellerin çoğu lisanssız
 4. Manus 6 — sağlam ama ince, BM kayıp 483/232; görsel önermedi
+
+## #183 Yasak isimler (22.12.2026, Hesap 3)
+1. Genspark 9 — 1972 tasarısındaki "çirkin adlar" ile Meclis'te giren "millî kültür" farkını yakaladı (tutanak s.147-148, doğrulandı), 4928 eski/yeni metin birebir, 2003 konuşmaları, Taşkın tablosu; görsel yok
+2. ChatGPT 8 — TBMM 1993 (memura red yetkisi yok, Muhammed sorusu) ve 2003 Akbulut tutanağını buldu (doğrulandı), Rojda 1992 ve Ruken 2003 Yargıtay; 1587 yürürlüğünü bir yerde karıştırdı; Atatürk cüzdanı önerdi
+3. Solas (Base44) 8 — 2002 "sakıncalı isim listesi yok" cevabı (doğrulandı), 1353 harf dayanağı, Ciwan AYM, Erdagöz 2008, 7039 "üç ad" kuralı
+4. Manus 6 — Ciwan doğru ama 1587 m.16 metnini yanlış aktardı ("kanunla yasaklanan"), görsel bulamadı
