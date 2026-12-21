@@ -30,9 +30,10 @@ K={
  'ov':("182_lbj_oval_1966.jpg","Johnson Oval Ofis'te, 1966 · Yoichi Okamoto, kamu malı",PD,"Johnson Oval Ofis'te koltukta (sağ taraf)",[0.45,0,1.0,1.0],None),
  'ea':("182_erkin_nato_lahey_1964a.jpg","Feridun Cemal Erkin (ortada), NATO Lahey, Mayıs 1964 · Harry Pot/Anefo, CC0","CC0","Erkin el sıkışıyor",None,None),
  'bmh':("182_bm_fin_helsinki_1964.jpg","Kıbrıs'a giden BM Finli askerler, Helsinki, 1964 · Pentti Koskinen, CC BY 4.0","CC BY 4.0","BM askerleri ve teçhizat çantaları, 1964",None,None),
+ 'hr':("182_unficyp_harita_1964.jpg","Kıbrıs, BM Barış Gücü yerleşim haritası, 30 Nisan 1964 · Birleşmiş Milletler, CC BY-SA 4.0","CC BY-SA 4.0","Kıbrıs adası haritası, BM birlikleri (Nisan 1964)",[0.3,0.05,0.8,0.75],None),
  'mk':("182_makarios_1962.jpg","Kıbrıs Cumhurbaşkanı Makarios, Roma, 1962 · kamu malı",PD,"Makarios cübbesiyle salonda",None,None),
 }
-S=[(0.0,'i2'),(5.5,'lbj'),(12.35,'ip'),(17.1,'ik'),(21.9,'bmk'),(26.5,'ie'),(31.6,'tel'),(37.5,'re'),(42.3,'nb'),(47.6,'rn'),(53.6,'ball'),(58.55,'eb'),(64.8,'fk'),(69.95,'ov'),(75.3,'ea'),(80.5,'bmh'),(85.9,'mk')]
+S=[(0.0,'i2'),(5.5,'lbj'),(12.35,'ie'),(17.1,'bmk'),(21.9,'hr'),(26.5,'ik'),(31.6,'tel'),(37.5,'re'),(42.3,'nb'),(47.6,'rn'),(53.6,'ball'),(58.55,'eb'),(64.8,'fk'),(69.95,'ov'),(75.3,'ea'),(80.5,'bmh'),(85.9,'mk')]
 segs=[];kes=[]
 for j,(bas,f) in enumerate(S):
     bit=S[j+1][0] if j+1<len(S) else D

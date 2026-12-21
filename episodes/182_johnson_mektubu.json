@@ -208,7 +208,7 @@
    "caption": "Nisan 1964'te bir dergiye verdiği demeçte söylemişti.",
    "key": [],
    "scene": "photo",
-   "gorunen": "İsmet İnönü yakın portre, 1964",
+   "gorunen": "İnönü ayakta (kırpım, sağdaki beyaz saçlı)",
    "bolumler": [
     {
      "start": 12.35,
@@ -222,17 +222,17 @@
     }
    ],
    "image": {
-    "local": "assets/belgeler/182_inonu_1964_paris_sb.jpg",
+    "local": "assets/belgeler/182_inonu_eshkol_1964_sb.jpg",
     "fit": "doldur",
     "hiz": 1.0,
     "kirp": [
-     0,
-     0,
-     1,
-     1
+     0.45,
+     0.12,
+     1.0,
+     0.78
     ],
-    "baslik": "İsmet İnönü, 1964 · Fritz Cohen, kamu malı",
-    "kaynak": "İsmet İnönü, 1964 · Fritz Cohen, kamu malı",
+    "baslik": "Başbakan İsmet İnönü, 1964 · Fritz Cohen, kamu malı",
+    "kaynak": "Başbakan İsmet İnönü, 1964 · Fritz Cohen, kamu malı",
     "lisans": "Kamu malı"
    }
   },
@@ -241,7 +241,7 @@
    "caption": "Mektuptan bir gece önce Ankara'da askerî harekât kararı verilmişti.",
    "key": [],
    "scene": "photo",
-   "gorunen": "İnönü kürsüde konuşuyor",
+   "gorunen": "Kıbrıs'ta sıra hâlinde BM askerleri, 1964",
    "bolumler": [
     {
      "start": 17.1,
@@ -252,42 +252,6 @@
      "start": 18.7,
      "end": 21.9,
      "n": 5
-    }
-   ],
-   "image": {
-    "local": "assets/belgeler/096_inonu.jpg",
-    "fit": "doldur",
-    "hiz": 1.0,
-    "kirp": [
-     0.25,
-     0,
-     0.75,
-     1
-    ],
-    "baslik": "İsmet İnönü kürsüde, CHP kurultayı · kamu malı",
-    "kaynak": "İsmet İnönü kürsüde, CHP kurultayı · kamu malı",
-    "lisans": "Kamu malı",
-    "onay": {
-     "tekrar": "TEK1 21.12 19:41 'Onay' (karar 1a: eski görsellerin hepsi)"
-    }
-   }
-  },
-  {
-   "say": "Türkiye, Kıbrısa girecekti. Amerikan Büyükelçisi Raymond Hare,",
-   "caption": "Türkiye, Kıbrıs'a girecekti. Amerikan Büyükelçisi Raymond Hare,",
-   "key": [],
-   "scene": "photo",
-   "gorunen": "Kıbrıs'ta sıra hâlinde BM askerleri, 1964",
-   "bolumler": [
-    {
-     "start": 21.9,
-     "end": 24.86,
-     "n": 4
-    },
-    {
-     "start": 24.86,
-     "end": 26.5,
-     "n": 3
     }
    ],
    "image": {
@@ -306,11 +270,44 @@
    }
   },
   {
+   "say": "Türkiye, Kıbrısa girecekti. Amerikan Büyükelçisi Raymond Hare,",
+   "caption": "Türkiye, Kıbrıs'a girecekti. Amerikan Büyükelçisi Raymond Hare,",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kıbrıs adası haritası, BM birlikleri (Nisan 1964)",
+   "bolumler": [
+    {
+     "start": 21.9,
+     "end": 24.86,
+     "n": 4
+    },
+    {
+     "start": 24.86,
+     "end": 26.5,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/182_unficyp_harita_1964.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.3,
+     0.05,
+     0.8,
+     0.75
+    ],
+    "baslik": "Kıbrıs, BM Barış Gücü yerleşim haritası, 30 Nisan 1964 · Birleşmiş Milletler, CC BY-SA 4.0",
+    "kaynak": "Kıbrıs, BM Barış Gücü yerleşim haritası, 30 Nisan 1964 · Birleşmiş Milletler, CC BY-SA 4.0",
+    "lisans": "CC BY-SA 4.0"
+   }
+  },
+  {
    "say": "Bakanlar Kurulu yan odada beklerken İnönüden 24 saat süre istedi.",
    "caption": "Bakanlar Kurulu yan odada beklerken İnönü'den 24 saat süre istedi.",
    "key": [],
    "scene": "photo",
-   "gorunen": "İnönü ayakta (kırpım, sağdaki beyaz saçlı)",
+   "gorunen": "İnönü kürsüde konuşuyor",
    "bolumler": [
     {
      "start": 26.5,
@@ -329,18 +326,21 @@
     }
    ],
    "image": {
-    "local": "assets/belgeler/182_inonu_eshkol_1964_sb.jpg",
+    "local": "assets/belgeler/096_inonu.jpg",
     "fit": "doldur",
     "hiz": 1.0,
     "kirp": [
-     0.45,
-     0.12,
-     1.0,
-     0.78
+     0.25,
+     0,
+     0.75,
+     1
     ],
-    "baslik": "Başbakan İsmet İnönü, 1964 · Fritz Cohen, kamu malı",
-    "kaynak": "Başbakan İsmet İnönü, 1964 · Fritz Cohen, kamu malı",
-    "lisans": "Kamu malı"
+    "baslik": "İsmet İnönü kürsüde, CHP kurultayı · kamu malı",
+    "kaynak": "İsmet İnönü kürsüde, CHP kurultayı · kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 21.12 19:41 'Onay' (karar 1a: eski görsellerin hepsi)"
+    }
    }
   },
   {
