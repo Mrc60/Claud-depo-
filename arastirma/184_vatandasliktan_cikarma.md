@@ -7,6 +7,7 @@
 - ERT = Rıfat Erten, "Türk Vatandaşlığının Yeniden Kazanılması", AÜHFD 70(4) 2021, s.899-932 (dn. 1 kanun künyeleri; 25(g) metni; 3808 m.1, geçici m.3 ve 4) — ben okudum
 - ÖZE = Asuman Özer, Ürün Yıldıran Önk, "Suskunluk Sarmalı Kuramı Çerçevesinde Türk Basını: Cem Karaca'nın Vatandaşlıktan Çıkarılışı ve Dönüşü Haberleri", TİAD 38, 2021, s.416-438 — ben okudum
 - BİA = bianet, "Yılmaz Güney kimdir?" (haber 299607) — ben okudum (özet çıktı)
+- BİK = bianet, Haluk Kalafat, "Cem Karaca İçin", 8.2.2012 (6 Ocak 1983 Güney ile aynı gün; 29 Haziran 1987 dönüş) — ben okudum
 - OFP = OFPRA (Fransa mülteci kurumu), "Yilmaz Güney, filmmaker, actor and writer" — ben okudum
 - RG83 = Resmî Gazete 6.1.1983 sayı 17920, BKK 8/5762 — okunmadı (resmigazete.gov.tr bu oturumdan cevap vermedi); Genspark, Solas, ChatGPT aktarımı
 - RG92 = Resmî Gazete 4.6.1992 sayı 21248, 3808 s. Kanun — okunmadı (aynı sebep); metni ERT birebir aktarıyor
