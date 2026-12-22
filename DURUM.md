@@ -1195,3 +1195,4 @@ ONAY 180 Fortepan tekrar denemesi 3: TEK1 01:39 "Tekrar bak". Hesap: 3
 - ONAY 184 araştırma promptu: TEK1 22.12 03:3x "12 Eylül dönemi (Önerilen)" (konu TEK1 önerisi: vatandaşlıktan çıkarma). Prompt arastirma/184_prompt.txt. FB riski orta-yüksek söylendi. Hesap: 3
 - ONAY 184 rapor doğrulaması: TEK1 22.12 04:06 (4 rapor gönderdi: ChatGPT, Genspark, Solas, Manus). arastirma/184_vatandasliktan_cikarma.md, kontrol.py arastirma 184: 0 hata 0 uyarı. Hesap: 3
 - ONAY 184 görsel tarama + senaryo: TEK1 22.12 04:2x "Görsel tara + senaryo (Önerilen)". Tur 1: 20 sorgu + 6 indir; belge-indir: RG 17920, 21248, 17996. Hesap: 3
+- 22.12.2026 04:3x (Hesap 3) #184 tur 1: Commons 51 aday (Karaca heykeli/2005 konser renkli, Demirağ 1985 renkli, Güney mezarı; 1980ler Karaca fotoğrafı YOK), indir listesi çalışmadı; belgeler: rg17920, rg21248, rg17996 indirildi (belgeler dalı). Depo ~10 aday (#054/#077 İstanbul 1979-82, cüzdanlar, TBMM; çoğu #183'te dün kullanıldı). Hesap: 3
