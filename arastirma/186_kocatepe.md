@@ -1,6 +1,6 @@
 # #186 TCG Kocatepe, 21 Temmuz 1974 — araştırma notu (Claude raporu, Hesap 3, 22.12.2026)
 
-**Özet:** Görsel: arama TAMAMLANMADI (Commons araması yoğun; tur 1 18/18 cevapsız, tur 2 sürüyor). Raporlardan adı bilinen 17 aday dosya + depoda 3 tekrar adayı (080_uydu1974, 080_uydu1974b, 138_ecevit_chp1974) var. Açılıp bakılan: 1 (USS Forrest Royal 1967, 664x474, küçük). Elenen: 2 paraşütçü fotoğrafı (Base44: künyede Bettmann/Getty yazıyor), "Turkish invasion of Cyprus. jpg.png" (kaynak zinciri güvenilmez). ~90 sn senaryo için ~18 görsel gerekir. Olayın kendisini (saldırı, batış, kurtarma) gösteren açık lisanslı fotoğrafı 4 rapor da bulamadı. İddia: 15 okundu, 8 çıkarıldı. Okunan kaynak: 11.
+**Özet:** Görsel: 24 aday, 18 kullanılabilir (2 belge), 6 elendi (2 Getty paraşütçü, 1 kaynağı şüpheli, 138_ecevit_chp1974, müze vitrini, Karaoğlanoğlu Şehitliği), bakılmamış 0. Kullanılabilirin 11i siyah-beyaz/dönem, 2si tekrar (080_uydu1974, 080_uydu1974b), 6sı 1990 ve sonrası renkli. Dosyalar assets/belgeler/186_*, künyeler arastirma/186_gorsel_kunyeler.txt. Commons araması tamamlanmadı. ~90 sn için ~18 görsel gerekir. Saldırı, batış, kurtarma anı görseli YOK. DİKKAT: Commonsta Kocatepe jurnali diye geçen dosya aslında TCG ADATEPE şeref defteri (28.8.1974) ve Adatepeye isabet eden şarapnel (müze etiketi okundu). İddia: 15 okundu, 8 çıkarıldı. Okunan kaynak: 11.
 
 ## Ben okudum (KIS = kaynak)
 - KOR = Güneş Şahin, Emre Ahmet Korkmaz, "Kıbrıs Barış Harekatı'nın İkinci Gününde Yunan Konvoyu Meselesi ve TCG Kocatepe'nin Batışı", Yazıt 3(2), 2023, s.242-261, doi 10.59902/yazit.1343693 — ben okudum
@@ -13,6 +13,7 @@
 - JTA = Jewish Telegraphic Agency, 24.7.1974 — ben okudum (araç özeti)
 - DAW = Dawn, 21.7.1974 mahreçli haber (22.7.2024 yeniden yayım) — ben okudum (araç özeti)
 - RNA = Royal Navy, 10.9.2024 (McKechnie madalyaları) — ben okudum (araç özeti)
+- ADA = TCG Adatepe şeref defteri, 28.8.1974, İstanbul Deniz Müzesi env. 3969 (komutanın el yazısı: "yanlışlık sebebiyle" Türk Hava Kuvvetlerinin taarruzuna uğradı; direkt isabet almadı, yakında patlayan bombadan hasar aldı) — ben okudum (fotoğraftan, birincil)
 - BAK = Bakkalbaşıoğlu 2020 kitabı — okunmadı; KOR, SAR aktarımı
 - CUM = Cumhuriyet 22 ve 25.7.1974, 23.7.1993 — okunmadı (site bu oturumun izin listesinde yok); KOR, Genspark, ChatGPT aktarımı
 - NYT = New York Times 25.7.1974 — okunmadı; Genspark aktarımı
