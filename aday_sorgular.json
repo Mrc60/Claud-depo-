@@ -1,44 +1,20 @@
 {
- "bolum": "185",
- "tur": "2",
+ "bolum": "arac-sinama",
+ "tur": "1",
  "min_w": 600,
  "tekrar": 1,
  "sorgular": [
   "Istanbul 1941",
-  "Istanbul 1940s street",
-  "Turkish army 1941",
-  "Turkish soldiers 1940",
   "Haydarpaşa station",
   "Selimiye Barracks",
-  "Turkey road construction",
-  "Anatolia railway station 1930s",
-  "Balat Istanbul",
-  "Beyoğlu 1930s",
-  "Pragher Türkei",
-  "Vitali Hakko"
+  "Balat Istanbul"
  ],
  "incele": [],
  "indir": [
   {
-   "file": "File:MG08 on the minaret of the Ayasofya Museum 1941.jpg",
-   "ad": "185_mg08_ayasofya_1941"
-  },
-  {
-   "file": "File:Meşrutiyet Street and Pera Palas Hotel.png",
-   "ad": "185_mesrutiyet_1941"
-  },
-  {
-   "file": "File:41xt7r29 Turkish Troops Inspect Mk II, Syrian-Turkish border 1941.jpg",
-   "ad": "185_asker_suriye_1941"
-  },
-  {
-   "file": "File:1941 07 13 Ulus Spor.jpg",
-   "ad": "185_ulus_1941"
-  },
-  {
-   "file": "File:Vatan 1940-08-19-0.jpg",
-   "ad": "185_vatan_1940"
+   "file": "MG08 on the minaret of the Ayasofya Museum 1941.jpg",
+   "ad": "sinama_mg08"
   }
  ],
- "indir_genislik": 2000
+ "indir_genislik": 1920
 }

@@ -17,33 +17,51 @@ os.makedirs(OUT, exist_ok=True)
 FONT = ImageFont.truetype("fonts/Inter-SemiBold.otf", 18)
 FONT_B = ImageFont.truetype("fonts/InterDisplay-Black.otf", 34)
 
+CEVAPSIZ = 0
 def api(**p):
     # 14.12.2026 (TEK1 onayı, #170): Wikimedia 429 (hız sınırı) gelince 30-60 sn bekle; her istekten önce 2 sn ara.
     p.update(format="json", formatversion=2)
-    for a in range(5):
-        time.sleep(2)
+    # 22.12.2026 (TEK1 onayı "Konuyu beklet, aracı onar"): 200 koduyla gelen API hatası ve boş cevap artık
+    # "sonuç yok" sanılmaz; sebep kayda yazılır, beklenip yeniden denenir, olmazsa CEVAPSIZ sayılır.
+    global CEVAPSIZ
+    for a in range(4):
+        time.sleep(4)
+        bekle = 15 + 15 * a
         try:
             r = requests.get(API, params=p, headers=HEADERS, timeout=30)
-            if r.status_code == 200: return r.json()
-            if r.status_code == 429:
-                ra = r.headers.get("Retry-After", "")
-                bekle = min(int(ra), 120) if ra.isdigit() else 30 + 15 * a
-                print(f"429 hız sınırı, {bekle} sn bekleniyor ({a + 1}/5)", flush=True)
-                time.sleep(bekle); continue
-        except Exception: pass
-        time.sleep(2 ** a)
-    return {}
+            if r.status_code == 200:
+                j = r.json()
+                if "error" not in j: return j
+                neden = "API hatası: " + str(j["error"].get("code")) + " " + str(j["error"].get("info"))[:120]
+            else:
+                neden = f"HTTP {r.status_code}"
+            ra = r.headers.get("Retry-After", "")
+            if ra.isdigit(): bekle = min(max(int(ra), 5), 120)
+        except Exception as e:
+            neden = f"bağlantı/JSON hatası: {str(e)[:100]}"
+        print(f"  {neden}; {bekle} sn bekleniyor ({a + 1}/4)", flush=True)
+        time.sleep(bekle)
+    CEVAPSIZ += 1
+    return {"_cevapsiz": True}
 
 def strip(s): return re.sub(r"<[^>]+>", "", s or "").strip()
 
 cfg = json.load(open("aday_sorgular.json", encoding="utf-8"))
-seen, cands = set(), []
+seen, cands, cevapsiz_q = set(), [], []
+ust_uste = 0
 for q in cfg["sorgular"]:
+    if ust_uste >= 2:  # site bizi durdurdu: zorlamadan kalanları cevapsız yaz
+        cevapsiz_q.append(q); print("SORULMADI (site cevap vermiyor):", q); continue
     d = api(action="query", list="search", srsearch=q + " filetype:bitmap", srnamespace=6, srlimit=12)
     titles = [h["title"] for h in d.get("query", {}).get("search", []) if h["title"] not in seen]
-    if not titles: print("sonuç yok:", q); continue
-    pages = api(action="query", prop="imageinfo", titles="|".join(titles),
-                iiprop="url|size|mime|extmetadata", iiurlwidth=320).get("query", {}).get("pages", [])
+    if d.get("_cevapsiz"): print("CEVAPSIZ (sonuç bilinmiyor):", q); cevapsiz_q.append(q); ust_uste += 1; continue
+    ust_uste = 0
+    if not titles:
+        print("sonuç yok (site cevap verdi):" if not d.get("query", {}).get("search") else "yeni sonuç yok (hepsi önceki aramada):", q); continue
+    dd = api(action="query", prop="imageinfo", titles="|".join(titles),
+                iiprop="url|size|mime|extmetadata", iiurlwidth=320)
+    if dd.get("_cevapsiz"): print("CEVAPSIZ (künye alınamadı):", q); cevapsiz_q.append(q); ust_uste += 1; continue
+    pages = dd.get("query", {}).get("pages", [])
     for p in pages:
         ii = (p.get("imageinfo") or [{}])[0]
         lic = strip(ii.get("extmetadata", {}).get("LicenseShortName", {}).get("value"))
@@ -53,6 +71,11 @@ for q in cfg["sorgular"]:
         cands.append({"no": len(cands) + 1, "q": q, "title": p["title"], "thumb": ii.get("thumburl"),
                       "license": lic, "w": ii.get("width"), "h": ii.get("height")})
     print(f"{q}: toplam aday {len(cands)}")
+
+if cevapsiz_q:
+    print(f"!!! TARAMA EKSİK: {len(cevapsiz_q)}/{len(cfg['sorgular'])} sorgu cevapsız; 'görsel yok' denemez. Tekrar aranacak: {cevapsiz_q}", flush=True)
+else:
+    print(f"TARAMA TAM: {len(cfg['sorgular'])} sorgunun hepsine cevap geldi", flush=True)
 
 # 4x3 panolar
 TW, TH, COLS, ROWS = 320, 300, 4, 3
@@ -139,6 +162,9 @@ if indir:
     kunye = []
     gen = int(cfg.get("indir_genislik", 1920))
     for it in indir:
+        # 22.12.2026: "File:" ön eki ve dosya uzantısı unutulursa tamamlanır (#184, #185 indirme hatası)
+        if not it["file"].startswith("File:"): it["file"] = "File:" + it["file"]
+        if not re.search(r"\.[A-Za-z0-9]{3,4}$", it["ad"]): it["ad"] += ".jpg"
         try:
             ek_p = {"iiurlparam": f"page{it['sayfa']}-{gen}px"} if it.get("sayfa") else {"iiurlwidth": gen}
             pages = api(action="query", prop="imageinfo", titles=it["file"], iiprop="url|extmetadata",

@@ -180,4 +180,4 @@ Bilgiler henüz doğrulanmadı. Sıra TEK1'in kararı. Görsel: Commons taramas�
 | 148 | Johnson Mektubu 1964: ABD Kıbrıs çıkarmasını durdurdu | SEÇİLDİ #182 (TEK1 21.12); aynı listede: Jüpiter füzeleri 1962, Nezihe Muhiddin (ÖNERİLDİ 21.12, seçilmedi); 20-21.12 sunulup seçilmeyenler: Sarıkamış, terhis 1939-45, Marshall, fotoğraf yasağı, boşanan kadın mal ayrılığı, Ulubatlı Hasan, Evliya Çelebi, Osman Gazi rüyası |
 | 151 | Yasak isimler: çocuğa konulamayan adlar (1587 s. Nüfus K. m.16, 2003 değişikliği, AİHM) | TEK1 22.12 önerdi | SEÇİLDİ #183 |
 | 152 | 12 Eylül sonrası vatandaşlıktan çıkarılanlar, sürgün ve dönüş | SEÇİLDİ #184 (TEK1 22.12.2026 03:3x) |
-| 153 | Yirmi Kura İhtiyatlar (1941-42 gayrimüslim nafıa askerleri) | SEÇİLDİ #185 (TEK1 22.12.2026 17:36) |
+| 153 | Yirmi Kura İhtiyatlar (1941-42 gayrimüslim nafıa askerleri) | BEKLEMEDE #185 (22.12.2026, TEK1: görsel yok; bilgiler arastirma/185_yirmi_kura.md) (TEK1 22.12.2026 17:36) |
