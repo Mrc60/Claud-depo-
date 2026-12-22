@@ -188,5 +188,5 @@ Bilgiler henüz doğrulanmadı. Sıra TEK1'in kararı. Görsel: Commons taramas�
 | 158 | Çernobil çayı 1986: bakan kamera önünde çay içti, sonra çaylar gömüldü | ÖNERİLDİ 22.12.2026 (Hesap 3); kaynak okunmadı, görsel taranmadı |
 | 159 | Bergama Zeus Sunağı Berlin'e nasıl gitti: çalındı mı, izin mi verildi | ÖNERİLDİ 22.12.2026 21:2x (Hesap 3); 2 DergiPark makalesi görünüyor (okunmadı), görsel taranmadı |
 | 160 | 1975 ABD silah ambargosu, Türkiye'nin ABD üslerine el koyması; asıl sebep haşhaş mı Kıbrıs mı | ÖNERİLDİ 22.12.2026 21:2x (Hesap 3); DergiPark + Ford açıklaması + CIA belgesi görünüyor (okunmadı), görsel taranmadı |
-| 161 | Çerkez Ethem: hain mi kahraman mı | ÖNERİLDİ 22.12.2026 21:2x (Hesap 3); TDV + DergiPark görünüyor (okunmadı), görsel taranmadı; etnik kavga riski |
+| 161 | Çerkez Ethem: hain mi kahraman mı | SEÇİLDİ #187 (TEK1 22.12.2026 seçenekli soru); TDV + DergiPark görünüyor (okunmadı), görsel taranmadı; etnik kavga riski |
 | 162 | EMİNSU: 1960'ta emekli edilen 235 general ve 4000'den fazla subay | ÖNERİLDİ 22.12.2026 21:2x (Hesap 3); OMÜ tezi + DergiPark görünüyor (okunmadı), görsel taranmadı; darbe konusu, FB orta risk |
