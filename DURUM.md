@@ -1233,3 +1233,6 @@ ONAY 180 Fortepan tekrar denemesi 3: TEK1 01:39 "Tekrar bak". Hesap: 3
 - 22.12.2026 22:4x (Hesap 3) #187 araştırma notu yazıldı (arastirma/187_ethem.md; 14 iddia okundu, 9 çıkarıldı). Görsel tur 1 (çalışma 775) sürüyor. Hesap: 3
 - 22.12.2026 22:55 (Hesap 3) #187 görsel tur 1 EKSİK: 33/39 sorguya Commons cevap vermedi; 13 aday + 11 indirme bakıldı. Tur 2 başlatıldı (12 sorgu; dayanak: TEK1 kart cevabı "Görsel tara + doğrula"). Hesap: 3
 - 22.12.2026 23:3x (Hesap 3) #187 görsel taraması bitti: 84 aday, 25 kullanılabilir (12 yeni, 11 tekrar, 2 belge). TEK1e soruldu: senaryoya geçilsin mi + tekrar onayı. Senaryo YAZILMADI. Hesap: 3
+- ONAY 187 senaryo: TEK1 23:28 "Senaryoyu yaz (Önerilen)" (soru kartı: "Senaryoya geçeyim mi?")
+- ONAY 187 tekrar görsel: TEK1 23:28 "Evet, ikisini de kullan (Önerilen)" (133_ethem_mk1920, 133_ethem_derekoy) + "Evet, gerekirse kullan (Önerilen)" (diğer 9 eski görsel)
+- 22.12.2026 (Hesap 3) #187 senaryo v1 yazıldı (arastirma/187_senaryo.txt), kaynak tablosu + 3 kontrol tamam, TESLİM-187-OK-e290e9. TEK1 onayı/sesi bekleniyor. Tur 2 görselleri henüz indirilmedi. Hesap: 3

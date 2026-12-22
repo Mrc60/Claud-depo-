@@ -1,6 +1,6 @@
 # #187 Çerkez Ethem (Ethem Bey) — araştırma notu (Claude raporu, Hesap 3, 22.12.2026)
 
-**Özet:** Görsel: 84 aday, 25 kullanılabilir (2 belge: ZAB ve RGZ sayfası), 59 elendi (alakasız, renkli/günümüz, 500 px altı, filigran, dönem dışı, kimliği belirsiz "Anzaur" portresi), bakılmamış 0. Yeni 12, tekrar 11 (TEK1 onayı gerekir; Ethem'in göründüğü iki fotoğraf da #133 tekrarı). Tekrar taraması: 29 aday (kontrol.py gorsel; tur 2 küçük resimle), 7 tekrar + 1 çift. Tarama tam değil: tur 1de 39 sorgudan 33, tur 2de 12 sorgudan 2 (Amman Circassian, Greek army Asia Minor 1921) cevapsız. Eksik sahneler: fidye olayı, 1942 vize yasağı, Ethem'in sürgün/ölüm dönemi (yerine Amman 1933). Doğrulanan iddia 14, çıkarılan 9; okunan kaynak 14. Süre ~100 sn için ~18-20 sahne gerekir.
+**Özet:** Görsel: 84 aday, 25 kullanılabilir (2 belge: ZAB ve RGZ sayfası), 59 elendi (alakasız, renkli/günümüz, 500 px altı, filigran, dönem dışı, kimliği belirsiz "Anzaur" portresi), bakılmamış 0. Yeni 12, tekrar 11 (TEK1 onayı gerekir; Ethem'in göründüğü iki fotoğraf da #133 tekrarı). Tekrar taraması: 29 aday (kontrol.py gorsel; tur 2 küçük resimle), 7 tekrar + 1 çift. Tarama tam değil: tur 1de 39 sorgudan 33, tur 2de 12 sorgudan 2 (Amman Circassian, Greek army Asia Minor 1921) cevapsız. Eksik sahneler: fidye olayı, 1942 vize yasağı, Ethem'in sürgün/ölüm dönemi (yerine Amman 1933). Doğrulanan iddia 15, çıkarılan 12; okunan kaynak 14. Süre ~100 sn için ~18-20 sahne gerekir.
 
 ## Ben okudum (KIS = kaynak)
 - GCZ = TBMM Gizli Celse Zabıtları, D.1, C.1, 125. İnikat, 29.12.1920, s.272-288 — ben okudum (birincil)
@@ -25,7 +25,7 @@
 - 29 Aralık 1920'de, kopuş konuşulurken bile Mustafa Kemal hizmetleri için "fevkalâde" dedi (GCZ s.273); on gün sonra Meclis'te "hain deyiniz" sesi yükseldi (ZAB s.227-228) anahtar: hain deyiniz
 - 9 Mayıs 1921'de gıyabında idama mahkûm edildi (YAM s.69, KAR s.251) anahtar: idam
 - 1923'te İzmir'de ikinci idam kararı: valinin oğlunu 53 bin lira fidye için kaçırmak (GUC s.70-71, HAL s.84) anahtar: fidye
-- en acı gerçek: 1938'de affedildi ama 1942'de konsolosluklara "pasaport ve vize verilmesin" dendi, 1947'deki dönüş isteği de reddedildi; Amman'da hayatını kaybetti (RGZ m.2; HAL s.97-99) anahtar: vize
+- en acı gerçek: 1938'de affedildi ama 1942'de konsolosluklara "pasaport ve vize verilmesin" dendi, 1947 isteği de reddedildi; Amman'da hayatını kaybetti (RGZ m.2; HAL s.97-99; GUL s.88-89 "sakıncalı bulunarak ... kabul edilmemiştir", dipnotu yine Halıcı). DİKKAT: af çıkınca önce kendisi dönmedi, af karşıtı konuştu (GUL s.88). anahtar: şüphe
 
 ## Doğrulama
 | iddia | kaynak 1 | kaynak 2 | durum |
@@ -44,6 +44,10 @@
 | 22.7.1923'te kaçırma ve 53 bin fidyeden ikinci gıyabi idam | GUC s.71 | HAL s.84 | okundu |
 | 1924 Yüzellilikler listesine girdi, 1938 Af Kanunu Yüzellilikleri affetti | RGZ 3961 m.2 | GUL s.84; HAL s.90, 96 | okundu |
 | Tevfik 1.10.1939'da, Reşit 1950'de döndü; Ethem dönmedi, Amman'da hayatını kaybetti | GUL | HAL s.97-100; KUR s.276 | okundu |
+| 1942 ve 1947'de dönmek istedi, sakıncalı bulunup kabul edilmedi | HAL s.97-98 | GUL s.88-89 (Halıcı'ya dayanıyor; bağımsız ikinci kaynak bulunamadı) | okundu |
+| Pasaport/vize talimatının tarihi ve metni (21.4.1942) | HAL s.98, tek kaynak | — | çıkarıldı (senaryoda yok) |
+| Fidye tutarı 53 bin / 50 bin | GUC, HAL dn.31 çelişiyor | — | çıkarıldı ("fidye" denir) |
+| Atatürk para ve pasaport gönderdi, Ethem reddetti | yalnız haber siteleri | — | çıkarıldı |
 | Geçiş günü 26 / 28 Ocak | YAM kendi içinde çelişiyor; HAL 28 | — | çıkarıldı (yerine "Ocak 1921'in sonunda") |
 | Ölüm 21.9.1948 / 7.10.1949 | YAM, HAL 1948 | KUR 1949 | çıkarıldı (yıl verilmez) |
 | 64 / 694 / 700 kişi; 694'ün kime teslim olduğu | raporlar çelişiyor | — | çıkarıldı |
