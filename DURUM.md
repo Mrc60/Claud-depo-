@@ -1218,3 +1218,5 @@ ONAY 180 Fortepan tekrar denemesi 3: TEK1 01:39 "Tekrar bak". Hesap: 3
 - 22.12.2026 19:5x (Hesap 3) #186 senaryo v1 yazıldı: arastirma/186_senaryo.txt (~95 sn), kaynak tablosu + 3 kontrol tamam. TEK1 onayı bekleniyor; ses yok. Hesap: 3
 - 22.12.2026 19:48 (Hesap 3) #186 TEK1 GPT metni verdi; denetlendi, 5 düzeltme (arastirma/186_senaryo.txt, ~114 sn, v1 saklı). Düzeltmelere TEK1 onayı ve ses bekleniyor. Hesap: 3
 - ONAY 186 senaryo + ses + video: TEK1 22.12 19:51 sesi gönderdi (mesajım: "Uygunsa sesi alıp gönder, videoya geçeyim"). Ses: assets/ses/186_kocatepe.mp3, değiştirilmedi. Transkript başlatıldı. Hesap: 3
+- 22.12.2026 19:52 (Hesap 3) TEK1: "video yapılırken bana setleri değil sadece kapak setleri ver" (#186): yükleme seti şimdi YOK, kapak seti (3 görsel + iki prompt) verilir. Hesap: 3
+- 186 kapak: öneri BİZİ / VURMAYIN; kapak renk: alarm lambası kırmızısı #B5302A / derin deniz petrol yeşili #1F4A4D; ton savaş gecesi deniz. Görseller assets/kapak/186/. Hesap: 3
