@@ -1,105 +1,26 @@
 {
  "bolum": "187",
- "tur": "1",
+ "tur": "2",
  "min_w": 500,
  "sorgular": [
-  "Çerkez Ethem",
-  "Ethem the Circassian 1920",
-  "Circassian irregulars Turkey 1920",
-  "Kuva-yi Milliye 1920",
-  "Kuva-yi Milliye cavalry 1919",
-  "Turkish irregulars 1920 Anatolia",
-  "Turkish nationalists 1920 Angora",
-  "Ankara railway station 1920",
-  "Angora 1920",
-  "Angora 1921 Turkish National Assembly",
-  "İsmet Paşa 1921",
-  "Ismet Pasha 1921",
-  "Refet Bele",
-  "Yozgat 1920",
-  "Düzce old photograph",
+  "Amman Circassian",
+  "Amman 1930s",
   "Kütahya 1921",
   "Eskişehir 1921",
   "Greek army Asia Minor 1921",
-  "Greek troops Smyrna 1920",
-  "Greek cavalry Asia Minor 1921",
-  "First Battle of İnönü",
-  "Salihli 1920",
-  "Bandırma 1920",
-  "Rahmi Bey Smyrna governor",
-  "Bornova Smyrna 1919",
-  "Ahmet Anzavur",
-  "Fevzi Çakmak 1920",
-  "İstiklal Mahkemesi 1921",
+  "İsmet Paşa 1921",
+  "Kuva-yi Milliye 1920",
+  "Refet Bele",
+  "Ankara railway station 1920",
+  "Anzavur",
   "Yahya Galip",
-  "Rauf Orbay 1919",
-  "Amman 1930s Matson",
-  "Amman 1940 Matson",
-  "Circassians Amman",
-  "Transjordan Circassian cavalry",
-  "Athens 1922 refugees",
-  "Bad Königstein Sanatorium Kohnstamm",
-  "Turkish prisoners Greek 1921",
-  "Hakimiyet-i Milliye 1921",
-  "Kuşçubaşı Eşref"
+  "Turkish National Assembly 1920"
  ],
  "incele": [
-  "File:Çerkez Ethem, Çerkez savaşçıları ve Mustafa Kemal Atatürk, 06-1920.jpg",
-  "File:Ethem & Eshref at Dereköy.jpg",
-  "File:CerkezEthemPortre.jpg",
-  "File:Kuvva-i Milliye millitias, 1919.png",
-  "File:British officer inspecting Greek troops (Anatolia 1919-1922).jpg",
   "File:Circasianans-1920-jpg.jpg",
+  "File:Ethem & Eshref at Dereköy.jpg",
   "File:Dorylaio.JPG",
-  "File:Aikhmalotoi.JPG",
-  "File:Anadolu hediyesi - Mücahede-i Milliye zamanına ait albüm (page 6 crop).jpg",
-  "File:Mayıs 1920. Mustafa Kemal, Ethem Bey ve savaşçılarını Ankara garında karşılarken.png",
-  "File:Ankara Istiklal Mahkemeleri Üyeleri.jpg"
+  "File:Aikhmalotoi.JPG"
  ],
- "indir": [
-  {
-   "file": "File:Çerkez Ethem, Çerkez savaşçıları ve Mustafa Kemal Atatürk, 06-1920.jpg",
-   "ad": "187_istasyon.jpg"
-  },
-  {
-   "file": "File:Ethem & Eshref at Dereköy.jpg",
-   "ad": "187_derekoy.jpg"
-  },
-  {
-   "file": "File:CerkezEthemPortre.jpg",
-   "ad": "187_portre.jpg"
-  },
-  {
-   "file": "File:Kuvva-i Milliye millitias, 1919.png",
-   "ad": "187_milis1919.png"
-  },
-  {
-   "file": "File:British officer inspecting Greek troops (Anatolia 1919-1922).jpg",
-   "ad": "187_yunan_siper.jpg"
-  },
-  {
-   "file": "File:Circasianans-1920-jpg.jpg",
-   "ad": "187_cerkes_suvari.jpg"
-  },
-  {
-   "file": "File:Dorylaio.JPG",
-   "ad": "187_eskisehir1921.jpg"
-  },
-  {
-   "file": "File:Aikhmalotoi.JPG",
-   "ad": "187_esirler1921.jpg"
-  },
-  {
-   "file": "File:Anadolu hediyesi - Mücahede-i Milliye zamanına ait albüm (page 6 crop).jpg",
-   "ad": "187_ismet_album.jpg"
-  },
-  {
-   "file": "File:Mayıs 1920. Mustafa Kemal, Ethem Bey ve savaşçılarını Ankara garında karşılarken.png",
-   "ad": "187_gar_mayis.png"
-  },
-  {
-   "file": "File:Ankara Istiklal Mahkemeleri Üyeleri.jpg",
-   "ad": "187_mahkeme1925.jpg"
-  }
- ]
+ "indir": []
 }
