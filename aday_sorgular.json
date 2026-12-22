@@ -1,52 +1,101 @@
 {
  "bolum": "186",
- "tur": "2",
+ "tur": "3",
  "min_w": 600,
  "tekrar": 1,
- "sorgular": [
-  "USS Harwood",
-  "TCG Kocatepe",
-  "USS Forrest Royal",
-  "USS Charles H. Roan",
-  "Turkish Air Force F-100",
-  "Turkish Air Force F-104",
-  "Turkish Navy destroyer",
-  "Cyprus 1974",
-  "Bülent Ecevit 1974",
-  "Gearing class destroyer"
- ],
+ "sorgular": [],
  "incele": [
+  "File:USS Harwood (DD-861) at sea in 1945.jpg",
+  "File:USS Harwood (DD-861) underway in August 1965.jpg",
+  "File:Harwood (DDE-861) underway on 3 February 1960 (USN 104728).jpg",
   "File:USS Harwood (DD-861) underway, between 1962 and 1972 (NH 82585).jpg",
-  "File:Turkish Paratroopers Parachuting into Kyrenia, Cyprus (20.07.1974, Peace Operation).jpg",
-  "File:Zypernkonflikt Griechische Armee 1974.png",
-  "File:Zypernkonflikt Griechische Armee 1974(2).png",
-  "File:İstanbul 6120.jpg",
-  "File:Turkish invasion of Cyprus. jpg.png"
+  "File:USS Harwood (DD-861) at the New York Naval Shipyard, circa in December 1961 (24746583).jpg",
+  "File:USS Forrest Royal DD-872 Apr 1967.jpg",
+  "File:USS Forrest Royal (DD-872) underway c1965.jpg",
+  "File:USS Charles H. Roan (DD-853) underway in the Mediterranean Sea on 26 May 1967.jpg",
+  "File:Spy Satellite Image of Cyprus Invasion - July 20, 1974 (Landing Ships) (54771023053).jpg",
+  "File:HMS Andromeda (F57) underway off Liberia 1990.JPEG",
+  "File:MDMK TCG Kocatepe köşesi.JPG",
+  "File:TCG Kocatepe tam gemi modeli.JPG",
+  "File:Ship log book and shrapnel TCG Kocatepe Istanbul Naval Museum 2024.jpg",
+  "File:Kıbrıs Barış Harekâtı Anıtı, Mersin.JPG",
+  "File:Karaoğlanoğlu Şehitliği.jpg",
+  "File:Turkish Air Force, 54-2245, North American F-100D Super Sabre.jpg",
+  "File:Turkish F-104 63-7037 at IAT Fairford 1991.jpg",
+  "File:Joseph J. Sisco in Israel 1970 III.jpg"
  ],
  "indir": [
   {
+   "file": "File:USS Harwood (DD-861) at sea in 1945.jpg",
+   "ad": "186_harwood_1945.jpg"
+  },
+  {
+   "file": "File:USS Harwood (DD-861) underway in August 1965.jpg",
+   "ad": "186_harwood_1965.jpg"
+  },
+  {
+   "file": "File:Harwood (DDE-861) underway on 3 February 1960 (USN 104728).jpg",
+   "ad": "186_harwood_1960.jpg"
+  },
+  {
    "file": "File:USS Harwood (DD-861) underway, between 1962 and 1972 (NH 82585).jpg",
-   "ad": "186_harwood_1962_72.jpg"
+   "ad": "186_harwood_6272.jpg"
   },
   {
-   "file": "File:Turkish Paratroopers Parachuting into Kyrenia, Cyprus (20.07.1974, Peace Operation).jpg",
-   "ad": "186_parasut_girne_1974.jpg"
+   "file": "File:USS Harwood (DD-861) at the New York Naval Shipyard, circa in December 1961 (24746583).jpg",
+   "ad": "186_harwood_1961.jpg"
   },
   {
-   "file": "File:Zypernkonflikt Griechische Armee 1974.png",
-   "ad": "186_yunan_ordu_1974a.jpg"
+   "file": "File:USS Forrest Royal DD-872 Apr 1967.jpg",
+   "ad": "186_forrest_1967.jpg"
   },
   {
-   "file": "File:Zypernkonflikt Griechische Armee 1974(2).png",
-   "ad": "186_yunan_ordu_1974b.jpg"
+   "file": "File:USS Forrest Royal (DD-872) underway c1965.jpg",
+   "ad": "186_forrest_1965.jpg"
   },
   {
-   "file": "File:İstanbul 6120.jpg",
-   "ad": "186_ist6120.jpg"
+   "file": "File:USS Charles H. Roan (DD-853) underway in the Mediterranean Sea on 26 May 1967.jpg",
+   "ad": "186_roan_1967.jpg"
   },
   {
-   "file": "File:Turkish invasion of Cyprus. jpg.png",
-   "ad": "186_harekat_1974.jpg"
+   "file": "File:Spy Satellite Image of Cyprus Invasion - July 20, 1974 (Landing Ships) (54771023053).jpg",
+   "ad": "186_uydu_cikarma.jpg"
+  },
+  {
+   "file": "File:HMS Andromeda (F57) underway off Liberia 1990.JPEG",
+   "ad": "186_andromeda.jpg"
+  },
+  {
+   "file": "File:MDMK TCG Kocatepe köşesi.JPG",
+   "ad": "186_muze_kose.jpg"
+  },
+  {
+   "file": "File:TCG Kocatepe tam gemi modeli.JPG",
+   "ad": "186_muze_maket.jpg"
+  },
+  {
+   "file": "File:Ship log book and shrapnel TCG Kocatepe Istanbul Naval Museum 2024.jpg",
+   "ad": "186_jurnal.jpg"
+  },
+  {
+   "file": "File:Kıbrıs Barış Harekâtı Anıtı, Mersin.JPG",
+   "ad": "186_anit_mersin.jpg"
+  },
+  {
+   "file": "File:Karaoğlanoğlu Şehitliği.jpg",
+   "ad": "186_sehitlik.jpg"
+  },
+  {
+   "file": "File:Turkish Air Force, 54-2245, North American F-100D Super Sabre.jpg",
+   "ad": "186_f100_2020.jpg"
+  },
+  {
+   "file": "File:Turkish F-104 63-7037 at IAT Fairford 1991.jpg",
+   "ad": "186_f104_1991.jpg"
+  },
+  {
+   "file": "File:Joseph J. Sisco in Israel 1970 III.jpg",
+   "ad": "186_sisco_1970.jpg"
   }
  ],
  "indir_genislik": 2000
