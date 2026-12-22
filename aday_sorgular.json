@@ -1,20 +1,63 @@
 {
- "bolum": "arac-sinama",
- "tur": "1",
+ "bolum": "184",
+ "tur": "2",
  "min_w": 600,
  "tekrar": 1,
  "sorgular": [
-  "Istanbul 1941",
-  "Haydarpaşa station",
-  "Selimiye Barracks",
-  "Balat Istanbul"
+  "Cem Karaca",
+  "Cem Karaca 1970",
+  "Moğollar band",
+  "Yılmaz Güney actor",
+  "İsmet Sezgin",
+  "Bülent Ulusu",
+  "Kenan Evren 1983",
+  "Turgut Özal 1987",
+  "Turkey coup 1980",
+  "Türkische Gastarbeiter 1980",
+  "Bundesarchiv Türken Köln",
+  "Turkish parliament 1980s",
+  "TBMM 1992",
+  "Turkish passport",
+  "Atatürk Airport 1980s",
+  "Istanbul 1980s",
+  "Ankara 1983",
+  "Paris 1984",
+  "Köln Hauptbahnhof 1983",
+  "Père Lachaise 1984"
  ],
- "incele": [],
+ "incele": [
+  "File:Cem Karaca 1997.JPG",
+  "File:12. Dünya Gençlik ve Öğrenci Festivalinden 06.jpg",
+  "File:Yılmaz Güney tombe 2024.jpg",
+  "File:Cem Karaca ve Yol Arkadaşları.jpg",
+  "File:Istanbul trolleybus 18 on route 34 in 1981.jpg",
+  "File:Yılmaz Güney.jpg"
+ ],
  "indir": [
   {
-   "file": "MG08 on the minaret of the Ayasofya Museum 1941.jpg",
-   "ad": "sinama_mg08"
+   "file": "File:Cem Karaca 1997.JPG",
+   "ad": "184_karaca_1997.jpg"
+  },
+  {
+   "file": "File:12. Dünya Gençlik ve Öğrenci Festivalinden 06.jpg",
+   "ad": "184_demirag_1985.jpg"
+  },
+  {
+   "file": "File:Yılmaz Güney tombe 2024.jpg",
+   "ad": "184_guney_mezar.jpg"
+  },
+  {
+   "file": "File:Cem Karaca ve Yol Arkadaşları.jpg",
+   "ad": "184_karaca_2005.jpg"
+  },
+  {
+   "file": "File:Istanbul trolleybus 18 on route 34 in 1981.jpg",
+   "ad": "184_troleybus_1981.jpg"
+  },
+  {
+   "file": "File:Yılmaz Güney.jpg",
+   "ad": "184_guney_portre.jpg"
   }
  ],
- "indir_genislik": 1920
+ "indir_genislik": 2000
 }
