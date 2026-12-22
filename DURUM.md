@@ -1242,3 +1242,4 @@ ONAY 180 Fortepan tekrar denemesi 3: TEK1 01:39 "Tekrar bak". Hesap: 3
 - 187 kapak: öneri HAİN Mİ / KAHRAMAN MI; kapak renk: bozkır otu yeşili #8E9F5B / doru at kestanesi #5A3A2A; ton kış bozkırı. Görseller assets/kapak/187/ (3ü de tekrar, Atatürk yok). Promptlar 187_kapak_prompt.txt + 187_kapak_tiktok_prompt.txt (0 hata). Hesap: 3
 - ONAY 187 kapak: TEK1 23.12 00:04 iki kapağı gönderdi (normal + TikTok); assets/kapak/187/kapak_normal.jpg, kapak_tiktok.jpg olduğu gibi. Hesap: 3
 - ONAY 187 yayın planı: TEK1 23.12 00:09 "Bugün ayın 23 ü akşam 19 55 e planla" → 23.12.2026 19:55 (YT, TT, IG, FB, Pinterest; kapaklar assets/kapak/187). Video bitip kontrol edilince Zernio ile planlanacak. Hesap: 3
+- 23.12.2026 00:4x (Hesap 3) #187 bölüm JSON 19 sahne (8 tekrar TEK1 onaylı, 11 yeni, 2 belge); video üretimi başlatıldı. Zayıf eşleşme: sahne 14 (fidye) = İzmir 1919 fotoğrafı. Set: arastirma/set187.txt. Hesap: 3

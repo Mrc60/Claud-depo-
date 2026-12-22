@@ -1,0 +1,919 @@
+{
+ "series": "Sıradan Değil",
+ "voice": "ana",
+ "takip_cagrisi": false,
+ "surum": 1,
+ "episode": 187,
+ "slug": "cerkez_ethem",
+ "title": "Çerkez Ethem",
+ "youtube_title": "",
+ "youtube_description": "",
+ "sources": [
+  "TBMM Gizli Celse Zabıtları 29.12.1920",
+  "TBMM Zabıt Ceridesi 8.1.1921",
+  "TDV İslâm Ansiklopedisi, Çerkez Ethem",
+  "Yamaç 2016, Trakya Üniversitesi",
+  "Uzman ve Karakuş, TÜBA 2022",
+  "Güçlü 2022, Tarih ve Günce",
+  "Halıcı 2018, History Studies",
+  "Gülmez ve Aslan 2024, Vakanüvis",
+  "Resmî Gazete 16.7.1938"
+ ],
+ "acilis": "HAİN Mİ\nKAHRAMAN MI",
+ "dis_ses": {
+  "file": "assets/ses/187_ethem.mp3",
+  "kesimler": [
+   [
+    [
+     0,
+     4.78
+    ]
+   ],
+   [
+    [
+     4.78,
+     9.6
+    ]
+   ],
+   [
+    [
+     9.6,
+     15.0
+    ]
+   ],
+   [
+    [
+     15.0,
+     22.3
+    ]
+   ],
+   [
+    [
+     22.3,
+     27.2
+    ]
+   ],
+   [
+    [
+     27.2,
+     32.7
+    ]
+   ],
+   [
+    [
+     32.7,
+     38.4
+    ]
+   ],
+   [
+    [
+     38.4,
+     43.6
+    ]
+   ],
+   [
+    [
+     43.6,
+     48.65
+    ]
+   ],
+   [
+    [
+     48.65,
+     56.1
+    ]
+   ],
+   [
+    [
+     56.1,
+     63.7
+    ]
+   ],
+   [
+    [
+     63.7,
+     70.3
+    ]
+   ],
+   [
+    [
+     70.3,
+     76.1
+    ]
+   ],
+   [
+    [
+     76.1,
+     83.2
+    ]
+   ],
+   [
+    [
+     83.2,
+     87.73
+    ]
+   ],
+   [
+    [
+     87.73,
+     92.3
+    ]
+   ],
+   [
+    [
+     92.3,
+     97.0
+    ]
+   ],
+   [
+    [
+     97.0,
+     103.6
+    ]
+   ],
+   [
+    [
+     103.6,
+     111.31
+    ]
+   ]
+  ]
+ },
+ "segments": [
+  {
+   "say": "Mustafa Kemal, Çerkez Ethemi Ankara İstasyonunda bizzat karşıladı.",
+   "caption": "Mustafa Kemal, Çerkez Ethem'i Ankara İstasyonu'nda bizzat karşıladı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Mustafa Kemal, Ethem ve savaşçıları istasyonda",
+   "bolumler": [
+    {
+     "start": 0,
+     "end": 2.08,
+     "n": 4
+    },
+    {
+     "start": 2.08,
+     "end": 4.78,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/133_ethem_mk1920.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.42,
+     0,
+     0.774,
+     1
+    ],
+    "baslik": "Çerkez Ethem, savaşçıları ve Mustafa Kemal Ankara İstasyonu'nda, Haziran 1920 · Commons, kamu malı",
+    "kaynak": "Çerkez Ethem, savaşçıları ve Mustafa Kemal Ankara İstasyonu'nda, Haziran 1920 · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "odak_y": 0.1,
+    "onay": {
+     "tekrar": "TEK1 22.12 (Evet, ikisini de kullan / Evet, gerekirse kullan)"
+    }
+   }
+  },
+  {
+   "say": "Bir yıl dolmadan, Ankara İstiklal Mahkemesi onu idama mahkûm etti.",
+   "caption": "Bir yıl dolmadan, Ankara İstiklal Mahkemesi onu idama mahkûm etti.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Ankara, kale ve yol",
+   "bolumler": [
+    {
+     "start": 4.78,
+     "end": 6.48,
+     "n": 4
+    },
+    {
+     "start": 6.48,
+     "end": 8.56,
+     "n": 4
+    },
+    {
+     "start": 8.56,
+     "end": 9.6,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/123_bnf_angora_yol.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.3,
+     0.14,
+     0.614,
+     0.92
+    ],
+    "baslik": "Ankara'ya giden yol, 1920'ler başı · BnF Gallica",
+    "kaynak": "Ankara'ya giden yol, 1920'ler başı · BnF Gallica",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 22.12 (Evet, ikisini de kullan / Evet, gerekirse kullan)"
+    }
+   }
+  },
+  {
+   "say": "Oysa Ethem, Yunan ordusu İzmire çıkınca Salihlide milis kuvveti kurmuş,",
+   "caption": "Oysa Ethem, Yunan ordusu İzmir'e çıkınca Salihli'de milis kuvveti kurmuş,",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "İzmir rıhtımında Yunan askerleri",
+   "bolumler": [
+    {
+     "start": 9.6,
+     "end": 11.52,
+     "n": 4
+    },
+    {
+     "start": 11.52,
+     "end": 13.94,
+     "n": 4
+    },
+    {
+     "start": 13.94,
+     "end": 15.0,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/187_izmir_iskele1919.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.0,
+     0.02,
+     0.44,
+     0.97
+    ],
+    "baslik": "Yunan ordusunun İzmir'e çıkışı, 15 Mayıs 1919 · Imperial War Museum Q 14139, kamu malı",
+    "kaynak": "Yunan ordusunun İzmir'e çıkışı, 15 Mayıs 1919 · Imperial War Museum Q 14139, kamu malı",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "düşmana karşı cephe açmıştı. Ankaranın en zayıf olduğu günlerde Anzavur, Düzce ve Yozgat ayaklanmalarını",
+   "caption": "düşmana karşı cephe açmıştı. Ankara'nın en zayıf olduğu günlerde Anzavur, Düzce ve Yozgat ayaklanmalarını",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Atlı milisler",
+   "bolumler": [
+    {
+     "start": 15.0,
+     "end": 17.16,
+     "n": 4
+    },
+    {
+     "start": 17.16,
+     "end": 18.76,
+     "n": 4
+    },
+    {
+     "start": 18.76,
+     "end": 20.98,
+     "n": 4
+    },
+    {
+     "start": 20.98,
+     "end": 22.3,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/136_milisler_1920.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.33,
+     0,
+     0.745,
+     1
+    ],
+    "baslik": "Kuva-yi Milliye atlı milisleri (1919-1920) · Commons, kamu malı",
+    "kaynak": "Kuva-yi Milliye atlı milisleri (1919-1920) · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 22.12 (Evet, ikisini de kullan / Evet, gerekirse kullan)"
+    }
+   }
+  },
+  {
+   "say": "da onun birlikleri bastırdı. Ama gücü arttıkça Ankarayla arası açıldı.",
+   "caption": "da onun birlikleri bastırdı. Ama gücü arttıkça Ankara'yla arası açıldı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Meclis binası ve kalabalık",
+   "bolumler": [
+    {
+     "start": 22.3,
+     "end": 24.48,
+     "n": 4
+    },
+    {
+     "start": 24.48,
+     "end": 26.52,
+     "n": 4
+    },
+    {
+     "start": 26.52,
+     "end": 27.2,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/158_meclis_1920.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.08,
+     0,
+     0.447,
+     1
+    ],
+    "baslik": "Birinci Meclis binası önü, Ankara, 1920 · Commons, kamu malı",
+    "kaynak": "Birinci Meclis binası önü, Ankara, 1920 · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 22.12 (Evet, ikisini de kullan / Evet, gerekirse kullan)"
+    }
+   }
+  },
+  {
+   "say": "Yozgat ayaklanmasından sorumlu tuttuğu Ankara Valisinin cezalandırılmasını istedi.",
+   "caption": "Yozgat ayaklanmasından sorumlu tuttuğu Ankara Valisi'nin cezalandırılmasını istedi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Yahya Galip Bey (sakallı) ve İnönü",
+   "bolumler": [
+    {
+     "start": 27.2,
+     "end": 29.98,
+     "n": 4
+    },
+    {
+     "start": 29.98,
+     "end": 32.7,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/187_yahya_galip.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.36,
+     0,
+     0.784,
+     1
+    ],
+    "baslik": "İsmet İnönü ve Yahya Galip Bey, 1930'lar · Commons, kamu malı",
+    "kaynak": "İsmet İnönü ve Yahya Galip Bey, 1930'lar · Commons, kamu malı",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Mustafa Kemal buna karşı çıktı. Asıl kopuş ise ordu yüzünden oldu. Ankara,",
+   "caption": "Mustafa Kemal buna karşı çıktı. Asıl kopuş ise ordu yüzünden oldu. Ankara,",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Mustafa Kemal, İsmet Paşa ve düzenli ordu askerleri",
+   "bolumler": [
+    {
+     "start": 32.7,
+     "end": 34.26,
+     "n": 4
+    },
+    {
+     "start": 34.26,
+     "end": 36.46,
+     "n": 5
+    },
+    {
+     "start": 36.46,
+     "end": 38.4,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/187_mk_ismet_teftis.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.36,
+     0,
+     0.735,
+     1
+    ],
+    "baslik": "Mustafa Kemal ve İsmet Paşa birlik teftişinde, 1921 · Commons, kamu malı",
+    "kaynak": "Mustafa Kemal ve İsmet Paşa birlik teftişinde, 1921 · Commons, kamu malı",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "onun kuvvetlerini Batı Cephesi Komutanlığına bağlamak istiyordu. Ethem kabul etmedi.",
+   "caption": "onun kuvvetlerini Batı Cephesi Komutanlığı'na bağlamak istiyordu. Ethem kabul etmedi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Batı Cephesi Komutanı İsmet",
+   "bolumler": [
+    {
+     "start": 38.4,
+     "end": 40.14,
+     "n": 4
+    },
+    {
+     "start": 40.14,
+     "end": 42.52,
+     "n": 4
+    },
+    {
+     "start": 42.52,
+     "end": 43.6,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/187_ismet_album.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.1,
+     0.08,
+     0.834,
+     0.84
+    ],
+    "baslik": "İsmet Paşa, Mücahede-i Milliye albümü, 1920 · Commons, kamu malı",
+    "kaynak": "İsmet Paşa, Mücahede-i Milliye albümü, 1920 · Commons, kamu malı",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Araya giren milletvekilleri de sonuç alamadı. 29 Aralık 1920de",
+   "caption": "Araya giren milletvekilleri de sonuç alamadı. 29 Aralık 1920'de",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Milletvekilleri",
+   "bolumler": [
+    {
+     "start": 43.6,
+     "end": 45.4,
+     "n": 4
+    },
+    {
+     "start": 45.4,
+     "end": 48.65,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/102_tbmm_dua.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.12,
+     0,
+     0.425,
+     1
+    ],
+    "baslik": "Milletvekilleri Meclis önünde, 1920 · Commons, kamu malı",
+    "kaynak": "Milletvekilleri Meclis önünde, 1920 · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "odak_y": 0.1,
+    "onay": {
+     "tekrar": "TEK1 22.12 (Evet, ikisini de kullan / Evet, gerekirse kullan)"
+    }
+   }
+  },
+  {
+   "say": "Mustafa Kemal bu anlaşmazlığı Meclise anlatırken bile Ethem ve kardeşlerinin hizmetleri için \"fevkalâde\" dedi.",
+   "caption": "Mustafa Kemal bu anlaşmazlığı Meclis'e anlatırken bile Ethem ve kardeşlerinin hizmetleri için \"fevkalâde\" dedi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kürsüde konuşma, Meclis salonu",
+   "bolumler": [
+    {
+     "start": 48.65,
+     "end": 50.66,
+     "n": 4
+    },
+    {
+     "start": 50.66,
+     "end": 52.78,
+     "n": 4
+    },
+    {
+     "start": 52.78,
+     "end": 54.72,
+     "n": 4
+    },
+    {
+     "start": 54.72,
+     "end": 56.1,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/123_meclis_1921.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.5,
+     0,
+     0.924,
+     1
+    ],
+    "baslik": "Birinci Meclis'te oturum, 1921 · Commons, kamu malı",
+    "kaynak": "Birinci Meclis'te oturum, 1921 · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 22.12 (Evet, ikisini de kullan / Evet, gerekirse kullan)"
+    }
+   }
+  },
+  {
+   "say": "On gün sonra aynı Mecliste bir milletvekili seslendi: \"Artık bey demeyiniz, hain deyiniz.\"",
+   "caption": "On gün sonra aynı Mecliste bir milletvekili seslendi: \"Artık bey demeyiniz, hain deyiniz.\"",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "\"hain deyiniz\" satırı",
+   "bolumler": [
+    {
+     "start": 56.1,
+     "end": 57.98,
+     "n": 4
+    },
+    {
+     "start": 57.98,
+     "end": 60.54,
+     "n": 4
+    },
+    {
+     "start": 60.54,
+     "end": 63.7,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/187_zabit_1921.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "TBMM Zabıt Ceridesi, 8 Ocak 1921 · TBMM",
+    "kaynak": "TBMM Zabıt Ceridesi, 8 Ocak 1921 · TBMM",
+    "lisans": "Kamu malı",
+    "yaklas": {
+     "hedef": [
+      0.25,
+      0.49
+     ],
+     "son": 0.42
+    }
+   }
+  },
+  {
+   "say": "Çünkü Ethem, Yunan ordusu ilerlerken onunla iş birliği yapmış, Ankaranın birliklerine saldırmıştı.",
+   "caption": "Çünkü Ethem, Yunan ordusu ilerlerken onunla iş birliği yapmış, Ankara'nın birliklerine saldırmıştı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Yunan subayları ve atlılar",
+   "bolumler": [
+    {
+     "start": 63.7,
+     "end": 65.28,
+     "n": 4
+    },
+    {
+     "start": 65.28,
+     "end": 67.22,
+     "n": 4
+    },
+    {
+     "start": 67.22,
+     "end": 70.3,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/187_cerkes_suvari.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.345,
+     0.27,
+     0.622,
+     0.86
+    ],
+    "baslik": "Çerkez süvariler Yunan 11. Tümeni subaylarıyla, 1920 · Commons, kamu malı",
+    "kaynak": "Çerkez süvariler Yunan 11. Tümeni subaylarıyla, 1920 · Commons, kamu malı",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Ocak ayının sonunda da Yunanlılara sığındı. İdam kararı, kendisi yokken verildi.",
+   "caption": "Ocak ayının sonunda da Yunanlılara sığındı. İdam kararı, kendisi yokken verildi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Ethem ve Yunan subayı",
+   "bolumler": [
+    {
+     "start": 70.3,
+     "end": 71.76,
+     "n": 4
+    },
+    {
+     "start": 71.76,
+     "end": 74.32,
+     "n": 4
+    },
+    {
+     "start": 74.32,
+     "end": 76.1,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/187_ethem_derekoy_sb.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.27,
+     0,
+     0.708,
+     1
+    ],
+    "baslik": "Ethem (soldan ikinci) bir Yunan subayıyla, Dereköy, 28 Ocak 1921 · Commons, kamu malı",
+    "kaynak": "Ethem (soldan ikinci) bir Yunan subayıyla, Dereköy, 28 Ocak 1921 · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "odak_y": 0.1,
+    "onay": {
+     "tekrar": "TEK1 22.12 (Evet, ikisini de kullan / Evet, gerekirse kullan)"
+    }
+   }
+  },
+  {
+   "say": "İki yıl sonra ikinci bir idam kararı geldi. Bu kez suçu, eski İzmir valisinin oğlunu fidye için kaçırmaktı.",
+   "caption": "İki yıl sonra ikinci bir idam kararı geldi. Bu kez suçu, eski İzmir valisinin oğlunu fidye için kaçırmaktı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "İşgal altındaki İzmir",
+   "bolumler": [
+    {
+     "start": 76.1,
+     "end": 77.54,
+     "n": 4
+    },
+    {
+     "start": 77.54,
+     "end": 79.3,
+     "n": 4
+    },
+    {
+     "start": 79.3,
+     "end": 80.7,
+     "n": 4
+    },
+    {
+     "start": 80.7,
+     "end": 82.54,
+     "n": 4
+    },
+    {
+     "start": 82.54,
+     "end": 83.2,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/187_izmir1919.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.5,
+     0.14,
+     0.812,
+     1
+    ],
+    "baslik": "İzmir, 15 Mayıs 1919 · Commons, kamu malı",
+    "kaynak": "İzmir, 15 Mayıs 1919 · Commons, kamu malı",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "1938de affedildi, ama dönmedi.",
+   "caption": "1938'de affedildi, ama dönmedi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Yüz elli kişiyi affeden madde",
+   "bolumler": [
+    {
+     "start": 83.2,
+     "end": 87.73,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/187_af_kanunu_1938.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Resmî Gazete, 16 Temmuz 1938, 3527 sayılı Af Kanunu · Commons, kamu malı",
+    "kaynak": "Resmî Gazete, 16 Temmuz 1938, 3527 sayılı Af Kanunu · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "yaklas": {
+     "hedef": [
+      0.5,
+      0.42
+     ],
+     "son": 0.42
+    }
+   }
+  },
+  {
+   "say": "Yıllar sonra dönmek istedi. Türkiye ise aleyhinde çalıştığı şüphesiyle buna",
+   "caption": "Yıllar sonra dönmek istedi. Türkiye ise aleyhinde çalıştığı şüphesiyle buna",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Amman'da otel önü",
+   "bolumler": [
+    {
+     "start": 87.73,
+     "end": 89.78,
+     "n": 4
+    },
+    {
+     "start": 89.78,
+     "end": 91.58,
+     "n": 4
+    },
+    {
+     "start": 91.58,
+     "end": 92.3,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/187_amman_otel.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.08,
+     0,
+     0.448,
+     1
+    ],
+    "baslik": "Amman, 1 Mayıs 1935 · Commons, kamu malı",
+    "kaynak": "Amman, 1 Mayıs 1935 · Commons, kamu malı",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "izin vermedi. Ethem, Ammanda sürgünde hayatını kaybetti.",
+   "caption": "izin vermedi. Ethem, Amman'da sürgünde hayatını kaybetti.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Amman'da kalabalık",
+   "bolumler": [
+    {
+     "start": 92.3,
+     "end": 94.8,
+     "n": 4
+    },
+    {
+     "start": 94.8,
+     "end": 97.0,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/187_amman1933.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1.0,
+     1
+    ],
+    "baslik": "Amman, 1933 (Kral Faysal için yas yürüyüşü) · Commons, kamu malı",
+    "kaynak": "Amman, 1933 (Kral Faysal için yas yürüyüşü) · Commons, kamu malı",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Sizce Çerkez Ethem bir vatan haini miydi, yoksa hizmetleri unutulmuş bir kahraman mıydı?",
+   "caption": "Sizce Çerkez Ethem bir vatan haini miydi, yoksa hizmetleri unutulmuş bir kahraman mıydı?",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Atlı milis birliği",
+   "bolumler": [
+    {
+     "start": 97.0,
+     "end": 98.76,
+     "n": 4
+    },
+    {
+     "start": 98.76,
+     "end": 100.84,
+     "n": 4
+    },
+    {
+     "start": 100.84,
+     "end": 103.6,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/136_kuvayi_milliye_1919.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.42,
+     0.05,
+     0.692,
+     1
+    ],
+    "baslik": "Kuva-yi Milliye süvarileri (1919) · Commons, kamu malı",
+    "kaynak": "Kuva-yi Milliye süvarileri (1919) · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 22.12 (Evet, ikisini de kullan / Evet, gerekirse kullan)"
+    }
+   }
+  },
+  {
+   "say": "Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "caption": "Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Meclis önünde kalabalık",
+   "bolumler": [
+    {
+     "start": 103.6,
+     "end": 106.74,
+     "n": 4
+    },
+    {
+     "start": 106.74,
+     "end": 109.16,
+     "n": 4
+    },
+    {
+     "start": 109.16,
+     "end": 111.31,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/187_meclis_acilis.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.1,
+     0,
+     0.444,
+     1
+    ],
+    "baslik": "Meclisin açılışı, Ankara, 23 Nisan 1920 · CC BY-SA 3.0",
+    "kaynak": "Meclisin açılışı, Ankara, 23 Nisan 1920 · CC BY-SA 3.0",
+    "lisans": "CC BY-SA 3.0"
+   }
+  }
+ ],
+ "notlar": [
+  {
+   "t0": 27.349999999999998,
+   "t1": 32.6,
+   "metin": "Yahya Galip Bey (1930'lar)"
+  },
+  {
+   "t0": 76.25,
+   "t1": 83.1,
+   "metin": "İzmir, 1919"
+  },
+  {
+   "t0": 87.88000000000001,
+   "t1": 92.2,
+   "metin": "Amman, 1935"
+  },
+  {
+   "t0": 92.45,
+   "t1": 96.9,
+   "metin": "Amman, 1933"
+  }
+ ]
+}
