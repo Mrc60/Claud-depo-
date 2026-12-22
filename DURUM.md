@@ -1217,3 +1217,4 @@ ONAY 180 Fortepan tekrar denemesi 3: TEK1 01:39 "Tekrar bak". Hesap: 3
 - ONAY 186 senaryo: TEK1 22.12 19:4x seçenekli soruda "Senaryoyu yaz (Önerilen)" (soru: "#186 Kocatepe: senaryoyu yazayım mı?"). Ses/video onayı YOK. Hesap: 3
 - 22.12.2026 19:5x (Hesap 3) #186 senaryo v1 yazıldı: arastirma/186_senaryo.txt (~95 sn), kaynak tablosu + 3 kontrol tamam. TEK1 onayı bekleniyor; ses yok. Hesap: 3
 - 22.12.2026 19:48 (Hesap 3) #186 TEK1 GPT metni verdi; denetlendi, 5 düzeltme (arastirma/186_senaryo.txt, ~114 sn, v1 saklı). Düzeltmelere TEK1 onayı ve ses bekleniyor. Hesap: 3
+- ONAY 186 senaryo + ses + video: TEK1 22.12 19:51 sesi gönderdi (mesajım: "Uygunsa sesi alıp gönder, videoya geçeyim"). Ses: assets/ses/186_kocatepe.mp3, değiştirilmedi. Transkript başlatıldı. Hesap: 3
