@@ -1,55 +1,42 @@
 {
  "bolum": "185",
- "tur": "1",
+ "tur": "2",
  "min_w": 600,
  "tekrar": 1,
  "sorgular": [
   "Istanbul 1941",
-  "Istanbul 1940",
-  "Istanbul 1942",
-  "Turkey 1941 soldiers",
+  "Istanbul 1940s street",
   "Turkish army 1941",
-  "Türkiye 1941",
-  "Turkey 1942",
-  "Turkish soldiers World War II",
-  "road construction Turkey 1930s",
-  "yol yapımı Türkiye 1940",
-  "Turkey road workers",
-  "Haydarpaşa station 1940s",
-  "Selimiye Kışlası",
-  "Selimiye Barracks Istanbul",
-  "Gençlik Parkı Ankara 1940",
-  "Turkey railway 1940s train",
-  "Vitali Hakko",
-  "Balat Istanbul 1930s",
-  "Beyoğlu 1940",
-  "Istiklal Caddesi 1930s",
-  "Pragher Istanbul 1937",
-  "Turkey in Photographs 1940s Anatolia",
-  "Kandıra",
-  "stone breaking road workers Turkey",
-  "İsmet İnönü 1941"
+  "Turkish soldiers 1940",
+  "Haydarpaşa station",
+  "Selimiye Barracks",
+  "Turkey road construction",
+  "Anatolia railway station 1930s",
+  "Balat Istanbul",
+  "Beyoğlu 1930s",
+  "Pragher Türkei",
+  "Vitali Hakko"
  ],
  "incele": [],
  "indir": [
   {
-   "file": "MG08 on the minaret of the Ayasofya Museum 1941.jpg",
+   "file": "File:MG08 on the minaret of the Ayasofya Museum 1941.jpg",
    "ad": "185_mg08_ayasofya_1941"
   },
   {
-   "file": "Meşrutiyet Street and Pera Palas Hotel.png",
+   "file": "File:Meşrutiyet Street and Pera Palas Hotel.png",
    "ad": "185_mesrutiyet_1941"
   },
   {
-   "file": "41xt7r29 Turkish Troops Inspect Mk II, Syrian-Turkish border 1941.jpg",
+   "file": "File:41xt7r29 Turkish Troops Inspect Mk II, Syrian-Turkish border 1941.jpg",
    "ad": "185_asker_suriye_1941"
   },
   {
-   "file": "1941 07 13 Ulus Spor.jpg",
+   "file": "File:1941 07 13 Ulus Spor.jpg",
    "ad": "185_ulus_1941"
   },
   {
-   "file": "Vatan 1940-08-19-0.jpg",
+   "file": "File:Vatan 1940-08-19-0.jpg",
    "ad": "185_vatan_1940"
   }
  ],
