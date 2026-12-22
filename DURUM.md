@@ -1220,3 +1220,4 @@ ONAY 180 Fortepan tekrar denemesi 3: TEK1 01:39 "Tekrar bak". Hesap: 3
 - ONAY 186 senaryo + ses + video: TEK1 22.12 19:51 sesi gönderdi (mesajım: "Uygunsa sesi alıp gönder, videoya geçeyim"). Ses: assets/ses/186_kocatepe.mp3, değiştirilmedi. Transkript başlatıldı. Hesap: 3
 - 22.12.2026 19:52 (Hesap 3) TEK1: "video yapılırken bana setleri değil sadece kapak setleri ver" (#186): yükleme seti şimdi YOK, kapak seti (3 görsel + iki prompt) verilir. Hesap: 3
 - 186 kapak: öneri BİZİ / VURMAYIN; kapak renk: alarm lambası kırmızısı #B5302A / derin deniz petrol yeşili #1F4A4D; ton savaş gecesi deniz. Görseller assets/kapak/186/. Hesap: 3
+- ONAY 186 video üretimi: TEK1 22.12 seçenekli soruda "Evet, videoyu üret (Önerilen)" (18 sahne; 6 renkli, 2 tekrar). Üretim başlatıldı. Hesap: 3

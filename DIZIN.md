@@ -171,6 +171,9 @@ Yeni konu/görsel seçmeden önce buraya bak: konu tekrarı ve görsel tekrarı.
 | 179 | Köy Enstitüleri | KAPATILDI MI? / KANUN BAŞKA DİYOR | 16 |
 | 180 | Pijamalı Kanun | PİJAMALI KANUN / ASLINDA TRENDE | 17 |
 | 181 | Coniler ile Mehmetler | TAŞTAKİ SÖZ / KİMİN? | 15 |
+| 182 | Johnson Mektubu | O SÖZ MEKTUBA / CEVAP MIYDI? | 17 |
+| 183 | Yasak İsimler | ÇOCUĞUNA BU ADI / KOYAMAZSIN | 18 |
+| 186 | Kocatepe | BİZİ / VURMAYIN | 18 |
 
 ## Birden fazla bölümde kullanılan görseller
 
@@ -192,16 +195,21 @@ Yeni konu/görsel seçmeden önce buraya bak: konu tekrarı ve görsel tekrarı.
 - 054_sokak1981.jpg: 054, 178
 - 056_gelin_hazirlik.jpg: 056, 137
 - 056_kadin_halay.jpg: 056, 137
+- 058_aym_bina.jpg: 058, 183
+- 058_nufus_cuzdani.jpg: 058, 183
 - 063_gelin_at.jpg: 063, 137
 - 066_dukkan2.jpg: 066, 122
 - 067_pasaport.jpg: 067, 133
 - 075_tbmm_salon_1922.jpg: 075, 133
 - 077_istanbul1979.jpg: 077, 178
+- 078_cuzdan_mavi_916.jpg: 078, 183
+- 078_cuzdan_pembe_916.jpg: 078, 183
 - 079_kadin1935.jpg: 079, 152
 - 079_kadin1935b.jpg: 079, 152
 - 079_kadincocuk1935.jpg: 079, 137, 160, 174, 179
 - 079_kiz1935.jpg: 079, 137, 160, 179
 - 079_koy1935.jpg: 079, 137, 174
+- 080_uydu1974b_916.jpg: 080, 186
 - 084_emirgan_916.jpg: 084, 160
 - 084_uskudar_kiz_916.jpg: 084, 160
 - 087_gadmer_iskele.jpg: 087, 180
@@ -213,9 +221,14 @@ Yeni konu/görsel seçmeden önce buraya bak: konu tekrarı ve görsel tekrarı.
 - 090_doktorlar1926.jpg: 090, 174
 - 090_gelin.jpg: 090, 137
 - 090_sutdamlasi.jpg: 090, 174
-- 091_anne_cocuk.jpg: 091, 160
-- 091_cocuklar.jpg: 091, 160, 179
+- 091_anne_cocuk.jpg: 091, 160, 183
+- 091_anne_yakin.jpg: 091, 183
+- 091_cocuklar.jpg: 091, 160, 179, 183
+- 091_cuzdan_mubadil.jpg: 091, 183
+- 091_cuzdan_vitrin.jpg: 091, 183
+- 091_kadinlar.jpg: 091, 183
 - 096_bayar.jpg: 096, 177
+- 096_inonu.jpg: 096, 182
 - 096_menderes2.jpg: 096, 105
 - 098_chanak_bogaz.jpg: 098, 181
 - 098_chanak_sehir.jpg: 098, 181
@@ -225,11 +238,14 @@ Yeni konu/görsel seçmeden önce buraya bak: konu tekrarı ve görsel tekrarı.
 - 102_isgal.jpg: 102, 178
 - 102_koylu_yasli.jpg: 102, 177, 179
 - 102_tbmm_dua.jpg: 102, 158
+- 105_inonu2.jpg: 105, 182
 - 106_ankara1940.jpg: 106, 180
 - 107_kadin_isciler.jpg: 107, 152
 - 110_galata_hamal.jpg: 110, 122
 - 110_sirkeci_sebah.jpg: 110, 180
 - 113_karakol.jpg: 113, 122
+- 115_cuzdan_mavi.jpg: 115, 183
+- 115_cuzdan_pembe.jpg: 115, 183
 - 120_carsi_1880.jpg: 120, 122
 - 120_esnaf_dukkani_sebah.jpg: 120, 122
 - 123_meclis_1921.jpg: 123, 132
@@ -248,9 +264,11 @@ Yeni konu/görsel seçmeden önce buraya bak: konu tekrarı ve görsel tekrarı.
 - 146_siper_piyade.jpg: 146, 181
 - 147_tbmm_bina_1940lar.jpg: 147, 179
 - 148_isgal_1919.jpg: 148, 178
+- 150_mahkeme_turkiye_renkli.jpg: 150, 183
 - 150_tbmm_bina.jpg: 157, 171
-- 150_tbmm_genelkurul.jpg: 150, 171
-- 150_tbmm_genelkurul2.jpg: 150, 171
+- 150_tbmm_genelkurul.jpg: 150, 171, 183
+- 150_tbmm_genelkurul2.jpg: 150, 171, 183
+- 164_meclis_bina.jpg: 164, 183
 - 175_bakirkoy_1931_sb.jpg: 175, 179
 - 175_gazi_bina.jpg: 175, 179
 - 175_gazi_ders.jpg: 175, 179
@@ -445,3 +463,6 @@ Yeni konu/görsel seçmeden önce buraya bak: konu tekrarı ve görsel tekrarı.
 - **179 Köy Enstitüleri**: 179_kepirtepe_1.jpg, 179_kanun6234.jpg, 175_gazi_ders.jpg, 079_kadincocuk1935.jpg, 042_koy.jpg, 179_yucel_1943.jpg, 179_kepirtepe_26.jpg, 179_kepirtepe_8.jpg, 175_bakirkoy_1931_sb.jpg, 147_tbmm_bina_1940lar.jpg, 179_tutanak_1951_s36.jpg, 175_gazi_bina.jpg, 179_kepirtepe_12.jpg, 079_kiz1935.jpg, 091_cocuklar.jpg, 102_koylu_yasli.jpg
 - **180 Pijamalı Kanun**: 180_turksozu_1938_s2.jpg, 110_sirkeci_sebah.jpg, 180_ulus_1938_s5.jpg, 134_vagon_personel.jpg, 180_tarcan_politika1930_sb.jpg, 180_tarcan_idman_sb.jpg, 087_gadmer_iskele.jpg, 180_tarcan_aksam1950.jpg, 180_gulcemal_rihtim.jpg, 180_haydarpasa_kartpostal_sb.jpg, 180_bagdadbahn_turkei.jpg, 180_taurus_harita_1930_sb.jpg, 130_tren_istasyon.jpg, 180_ankara_trenden_1935.jpg, 106_ankara1940.jpg, 180_sirkeci_kartpostal_1904.jpg, 180_speisewagen_b.jpg
 - **181 Coniler ile Mehmetler**: 181_anzak_koyu_2012.jpg, 181_ataturk_aniti_2005.jpg, 181_ariburnu_tas_2015.jpg, 128_1953_heyet.jpg, 181_sukru_kaya_1937_sb.jpg, 181_ariburnu_tas_2006.jpg, 098_chanak_sehir.jpg, 098_chanak_bogaz.jpg, 181_canberra_genis.jpg, 181_anzak_koyu_1915.jpg, 146_siper_piyade.jpg, 181_mkemal_siper_1915.jpg, 181_canberra_anit.jpg, 181_canberra_plaket.jpg, 181_anzak_kiyi_1915.jpg
+- **182 Johnson Mektubu**: 105_inonu2.jpg, 182_lbj_beyazsaray_1964_sb.jpg, 182_inonu_eshkol_1964_sb.jpg, 182_bm_fin_kibris_1964.jpg, 182_unficyp_harita_1964.jpg, 096_inonu.jpg, 182_lbj_telefon_1964.jpg, 182_rusk_eshkol_1964_sb.jpg, 182_nato_bakanlar_lahey_1964.jpg, 182_rusk_nato_lahey_1964.jpg, 182_ball_eshkol_1964_sb.jpg, 182_erkin_nato_lahey_1964b.jpg, 080_kucuk.jpg, 182_lbj_oval_1966.jpg, 182_erkin_nato_lahey_1964a.jpg, 182_bm_fin_helsinki_1964.jpg, 182_makarios_1962.jpg
+- **183 Yasak İsimler**: 091_anne_cocuk.jpg, 058_nufus_cuzdani.jpg, 164_meclis_bina.jpg, 183_rg1972_m16.jpg, 078_cuzdan_pembe_916.jpg, 183_mm1972_s147.jpg, 091_cocuklar.jpg, 091_cuzdan_mubadil.jpg, 115_cuzdan_mavi.jpg, 150_tbmm_genelkurul2.jpg, 150_tbmm_genelkurul.jpg, 078_cuzdan_mavi_916.jpg, 091_kadinlar.jpg, 115_cuzdan_pembe.jpg, 150_mahkeme_turkiye_renkli.jpg, 058_aym_bina.jpg, 091_anne_yakin.jpg, 091_cuzdan_vitrin.jpg
+- **186 Kocatepe**: 186_harwood_1961.jpg, 186_muze_maket.jpg, 080_uydu1974b_916.jpg, 186_forrest_1965.jpg, 186_sisco_1970.jpg, 186_harwood_1960.jpg, 186_f100_2020.jpg, 186_harwood_1965.jpg, 186_f104_1991.jpg, 186_forrest_1967_sb.jpg, 186_adatepe_seref_defteri.jpg, 186_roan_1967.jpg, 186_harwood_1945.jpg, 186_andromeda.jpg, 080_uydu1974.jpg, 186_tbmm_1977_s146.jpg, 186_harwood_6272.jpg, 186_anit_mersin.jpg

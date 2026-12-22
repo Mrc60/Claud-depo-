@@ -1,0 +1,834 @@
+{
+ "series": "Sıradan Değil",
+ "voice": "ana",
+ "takip_cagrisi": false,
+ "surum": 1,
+ "episode": 186,
+ "slug": "kocatepe",
+ "title": "Kocatepe",
+ "youtube_title": "",
+ "youtube_description": "",
+ "sources": [
+  "Millet Meclisi Tutanak Dergisi 18.1.1977 s.146-147",
+  "Şahin ve Korkmaz 2023, Yazıt",
+  "Sarı 2025, Bellek",
+  "Milliyet 21.7.2020",
+  "JTA 24.7.1974"
+ ],
+ "acilis": "BİZİ\nVURMAYIN",
+ "dis_ses": {
+  "file": "assets/ses/186_kocatepe.mp3",
+  "kesimler": [
+   [
+    [
+     0,
+     7.3
+    ]
+   ],
+   [
+    [
+     7.3,
+     13.9
+    ]
+   ],
+   [
+    [
+     13.9,
+     19.3
+    ]
+   ],
+   [
+    [
+     19.3,
+     25.4
+    ]
+   ],
+   [
+    [
+     25.4,
+     30.3
+    ]
+   ],
+   [
+    [
+     30.3,
+     34.85
+    ]
+   ],
+   [
+    [
+     34.85,
+     42.0
+    ]
+   ],
+   [
+    [
+     42.0,
+     49.3
+    ]
+   ],
+   [
+    [
+     49.3,
+     55.3
+    ]
+   ],
+   [
+    [
+     55.3,
+     61.2
+    ]
+   ],
+   [
+    [
+     61.2,
+     67.9
+    ]
+   ],
+   [
+    [
+     67.9,
+     74.4
+    ]
+   ],
+   [
+    [
+     74.4,
+     78.9
+    ]
+   ],
+   [
+    [
+     78.9,
+     83.9
+    ]
+   ],
+   [
+    [
+     83.9,
+     89.1
+    ]
+   ],
+   [
+    [
+     89.1,
+     96.6
+    ]
+   ],
+   [
+    [
+     96.6,
+     102.55
+    ]
+   ],
+   [
+    [
+     102.55,
+     107.07
+    ]
+   ]
+  ]
+ },
+ "segments": [
+  {
+   "say": "Kıbrıs Barış Harekâtında bir Türk savaş gemisi battı. Ama onu batıran düşman değil, kendi uçaklarımızdı.",
+   "caption": "Kıbrıs Barış Harekâtında bir Türk savaş gemisi battı. Ama onu batıran düşman değil, kendi uçaklarımızdı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kocatepe'nin önden görünüşü",
+   "bolumler": [
+    {
+     "start": 0,
+     "end": 1.94,
+     "n": 4
+    },
+    {
+     "start": 1.94,
+     "end": 3.88,
+     "n": 4
+    },
+    {
+     "start": 3.88,
+     "end": 5.04,
+     "n": 4
+    },
+    {
+     "start": 5.04,
+     "end": 7.3,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/186_harwood_1961.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.109,
+     0,
+     0.791,
+     1
+    ],
+    "baslik": "USS Harwood (sonradan TCG Kocatepe), 1961 · ABD Donanması, kamu malı",
+    "kaynak": "USS Harwood (sonradan TCG Kocatepe), 1961 · ABD Donanması, kamu malı",
+    "lisans": "kamu malı"
+   }
+  },
+  {
+   "say": "Üstelik gemide Türk bayrağı dalgalanıyor, denizcilerimiz telsizden Türkçe \"Bizi vurmayın\" diyordu.",
+   "caption": "Üstelik gemide Türk bayrağı dalgalanıyor, denizcilerimiz telsizden Türkçe \"Bizi vurmayın\" diyordu.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Türk bayraklı Kocatepe maketi",
+   "bolumler": [
+    {
+     "start": 7.3,
+     "end": 8.88,
+     "n": 4
+    },
+    {
+     "start": 8.88,
+     "end": 11.78,
+     "n": 4
+    },
+    {
+     "start": 11.78,
+     "end": 13.9,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/186_muze_maket.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.302,
+     0,
+     0.538,
+     1
+    ],
+    "baslik": "TCG Kocatepe maketi, Mersin Deniz Müzesi (günümüz) · Cobija, CC0",
+    "kaynak": "TCG Kocatepe maketi, Mersin Deniz Müzesi (günümüz) · Cobija, CC0",
+    "lisans": "CC0",
+    "onay": {
+     "renkli": "TEK1 22.12 20:1x seçenekli soruda 'Evet, videoyu üret (Önerilen)' (6 renkli + 2 tekrar)"
+    }
+   }
+  },
+  {
+   "say": "Harekâtın ikinci günü bir Yunan konvoyunun Baf Limanına yaklaştığı bildirildi.",
+   "caption": "Harekâtın ikinci günü bir Yunan konvoyunun Baf Limanı'na yaklaştığı bildirildi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kıyı ve açıktaki gemiler, uydudan",
+   "bolumler": [
+    {
+     "start": 13.9,
+     "end": 15.68,
+     "n": 4
+    },
+    {
+     "start": 15.68,
+     "end": 17.52,
+     "n": 4
+    },
+    {
+     "start": 17.52,
+     "end": 19.3,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/080_uydu1974b_916.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Kıbrıs açıklarında gemiler, 20 Temmuz 1974, ABD uydu görüntüsü · kamu malı",
+    "kaynak": "Kıbrıs açıklarında gemiler, 20 Temmuz 1974, ABD uydu görüntüsü · kamu malı",
+    "lisans": "kamu malı",
+    "onay": {
+     "tekrar": "TEK1 22.12 20:1x seçenekli soruda 'Evet, videoyu üret (Önerilen)' (6 renkli + 2 tekrar)"
+    }
+   }
+  },
+  {
+   "say": "Kocatepe, Adatepe ve Mareşal Çakmak gemileri konvoyu durdurmak için bölgeye gönderildi.",
+   "caption": "Kocatepe, Adatepe ve Mareşal Çakmak gemileri konvoyu durdurmak için bölgeye gönderildi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Adatepe denizde",
+   "bolumler": [
+    {
+     "start": 19.3,
+     "end": 21.74,
+     "n": 4
+    },
+    {
+     "start": 21.74,
+     "end": 23.92,
+     "n": 4
+    },
+    {
+     "start": 23.92,
+     "end": 25.4,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/186_forrest_1965.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.442,
+     0,
+     0.758,
+     1
+    ],
+    "baslik": "USS Forrest Royal (sonradan TCG Adatepe), yaklaşık 1965 · ABD Donanması, kamu malı",
+    "kaynak": "USS Forrest Royal (sonradan TCG Adatepe), yaklaşık 1965 · ABD Donanması, kamu malı",
+    "lisans": "kamu malı"
+   }
+  },
+  {
+   "say": "Yunanistan bu iddiayı yalanladı. Ancak Ankara ikna olmadı.",
+   "caption": "Yunanistan bu iddiayı yalanladı. Ancak Ankara ikna olmadı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Joseph Sisco portresi (yanındaki kişi kırpıldı)",
+   "bolumler": [
+    {
+     "start": 25.4,
+     "end": 28.16,
+     "n": 4
+    },
+    {
+     "start": 28.16,
+     "end": 30.3,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/186_sisco_1970.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0,
+     0.03,
+     0.5,
+     0.625
+    ],
+    "baslik": "ABD temsilcisi Joseph Sisco, 1970 · Fritz Cohen, kamu malı",
+    "kaynak": "ABD temsilcisi Joseph Sisco, 1970 · Fritz Cohen, kamu malı",
+    "lisans": "kamu malı"
+   }
+  },
+  {
+   "say": "Üç gemi bölgede konvoy bulamadı ve durumu Ankaraya bildirdi.",
+   "caption": "Üç gemi bölgede konvoy bulamadı ve durumu Ankara'ya bildirdi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kocatepe boş denizde",
+   "bolumler": [
+    {
+     "start": 30.3,
+     "end": 31.88,
+     "n": 4
+    },
+    {
+     "start": 31.88,
+     "end": 34.85,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/186_harwood_1960.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.351,
+     0,
+     0.749,
+     0.99
+    ],
+    "baslik": "USS Harwood (sonradan TCG Kocatepe), 1960 · ABD Donanması, kamu malı",
+    "kaynak": "USS Harwood (sonradan TCG Kocatepe), 1960 · ABD Donanması, kamu malı",
+    "lisans": "kamu malı"
+   }
+  },
+  {
+   "say": "Fakat uçaklarımız çoktan havalanmıştı. Üç Türk gemisi düşman gemileri sanılarak bombalanmaya başlandı.",
+   "caption": "Fakat uçaklarımız çoktan havalanmıştı. Üç Türk gemisi düşman gemileri sanılarak bombalanmaya başlandı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Türk F-100 savaş uçağı",
+   "bolumler": [
+    {
+     "start": 34.85,
+     "end": 37.56,
+     "n": 4
+    },
+    {
+     "start": 37.56,
+     "end": 39.26,
+     "n": 4
+    },
+    {
+     "start": 39.26,
+     "end": 42.0,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/186_f100_2020.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.432,
+     0,
+     0.807,
+     1
+    ],
+    "baslik": "Türk F-100 uçağı, müze (günümüz) · Anna Zvereva, CC BY-SA 2.0",
+    "kaynak": "Türk F-100 uçağı, müze (günümüz) · Anna Zvereva, CC BY-SA 2.0",
+    "lisans": "CC BY-SA 2.0",
+    "onay": {
+     "renkli": "TEK1 22.12 20:1x seçenekli soruda 'Evet, videoyu üret (Önerilen)' (6 renkli + 2 tekrar)"
+    }
+   }
+  },
+  {
+   "say": "Gemiler Türkçe sesleniyordu, ancak parolalar tutmuyordu. Pilotlar bunun bir Yunan aldatmacası olduğunu düşündü.",
+   "caption": "Gemiler Türkçe sesleniyordu, ancak parolalar tutmuyordu. Pilotlar bunun bir Yunan aldatmacası olduğunu düşündü.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kocatepe denizde, antenleri görünüyor",
+   "bolumler": [
+    {
+     "start": 42.0,
+     "end": 44.26,
+     "n": 4
+    },
+    {
+     "start": 44.26,
+     "end": 46.68,
+     "n": 4
+    },
+    {
+     "start": 46.68,
+     "end": 49.3,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/186_harwood_1965.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.208,
+     0,
+     0.632,
+     1
+    ],
+    "baslik": "USS Harwood (sonradan TCG Kocatepe), 1965 · ABD Donanması, kamu malı",
+    "kaynak": "USS Harwood (sonradan TCG Kocatepe), 1965 · ABD Donanması, kamu malı",
+    "lisans": "kamu malı"
+   }
+  },
+  {
+   "say": "Saldırıya katılan pilot Zeki Kılıç, yıllar sonra yaşananları anlattı: Türk bayrağını görmüş,",
+   "caption": "Saldırıya katılan pilot Zeki Kılıç, yıllar sonra yaşananları anlattı: Türk bayrağını görmüş,",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Türk bayraklı F-104 kuyruğu",
+   "bolumler": [
+    {
+     "start": 49.3,
+     "end": 50.92,
+     "n": 4
+    },
+    {
+     "start": 50.92,
+     "end": 52.92,
+     "n": 4
+    },
+    {
+     "start": 52.92,
+     "end": 55.3,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/186_f104_1991.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.275,
+     0,
+     0.672,
+     0.965
+    ],
+    "baslik": "Türk F-104 uçağı, 1991 · Dick Gilbert, CC BY 2.0",
+    "kaynak": "Türk F-104 uçağı, 1991 · Dick Gilbert, CC BY 2.0",
+    "lisans": "CC BY 2.0",
+    "onay": {
+     "renkli": "TEK1 22.12 20:1x seçenekli soruda 'Evet, videoyu üret (Önerilen)' (6 renkli + 2 tekrar)"
+    }
+   }
+  },
+  {
+   "say": "üsse döndüğünde bunu söylemişti. Ancak kendisine verilen cevap, bunların Yunan gemileri olduğuydu.",
+   "caption": "üsse döndüğünde bunu söylemişti. Ancak kendisine verilen cevap, bunların Yunan gemileri olduğuydu.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Adatepe önden",
+   "bolumler": [
+    {
+     "start": 55.3,
+     "end": 57.4,
+     "n": 4
+    },
+    {
+     "start": 57.4,
+     "end": 59.22,
+     "n": 4
+    },
+    {
+     "start": 59.22,
+     "end": 61.2,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/186_forrest_1967_sb.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.179,
+     0,
+     0.581,
+     1
+    ],
+    "baslik": "USS Forrest Royal (sonradan TCG Adatepe), 1967 · Charles Dehnert, kamu malı",
+    "kaynak": "USS Forrest Royal (sonradan TCG Adatepe), 1967 · Charles Dehnert, kamu malı",
+    "lisans": "kamu malı"
+   }
+  },
+  {
+   "say": "Ve yeniden havalandılar. Artık Kocatepe yanıyordu. Kurtulan denizciler sallara binmişti.",
+   "caption": "Ve yeniden havalandılar. Artık Kocatepe yanıyordu. Kurtulan denizciler sallara binmişti.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Şarapnel parçası",
+   "bolumler": [
+    {
+     "start": 61.2,
+     "end": 63.7,
+     "n": 4
+    },
+    {
+     "start": 63.7,
+     "end": 66.46,
+     "n": 4
+    },
+    {
+     "start": 66.46,
+     "end": 67.9,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/186_adatepe_seref_defteri.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.738,
+     0.17,
+     1,
+     0.52
+    ],
+    "baslik": "Adatepe'ye isabet eden şarapnel parçası, İstanbul Deniz Müzesi (günümüz) · Furkan Akkurt, CC BY-SA 4.0",
+    "kaynak": "Adatepe'ye isabet eden şarapnel parçası, İstanbul Deniz Müzesi (günümüz) · Furkan Akkurt, CC BY-SA 4.0",
+    "lisans": "CC BY-SA 4.0",
+    "onay": {
+     "renkli": "TEK1 22.12 20:1x seçenekli soruda 'Evet, videoyu üret (Önerilen)' (6 renkli + 2 tekrar)"
+    }
+   }
+  },
+  {
+   "say": "Mareşal Çakmak gemisi yardıma döndü. Ancak yeniden saldırıya uğrayınca bölgeden uzaklaşmak zorunda kaldı.",
+   "caption": "Mareşal Çakmak gemisi yardıma döndü. Ancak yeniden saldırıya uğrayınca bölgeden uzaklaşmak zorunda kaldı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Mareşal Çakmak gemisi",
+   "bolumler": [
+    {
+     "start": 67.9,
+     "end": 69.46,
+     "n": 4
+    },
+    {
+     "start": 69.46,
+     "end": 71.58,
+     "n": 4
+    },
+    {
+     "start": 71.58,
+     "end": 74.4,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/186_roan_1967.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.222,
+     0,
+     0.678,
+     1
+    ],
+    "baslik": "USS Charles H. Roan (sonradan TCG Mareşal Fevzi Çakmak), 1967 · W.F. Bradshaw, kamu malı",
+    "kaynak": "USS Charles H. Roan (sonradan TCG Mareşal Fevzi Çakmak), 1967 · W.F. Bradshaw, kamu malı",
+    "lisans": "kamu malı"
+   }
+  },
+  {
+   "say": "Kocatepe o gece battı. 54 denizcimiz şehit oldu.",
+   "caption": "Kocatepe o gece battı. 54 denizcimiz şehit oldu.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kocatepe, koyu gövdeli",
+   "bolumler": [
+    {
+     "start": 74.4,
+     "end": 77.06,
+     "n": 4
+    },
+    {
+     "start": 77.06,
+     "end": 78.9,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/186_harwood_1945.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.289,
+     0,
+     0.711,
+     1
+    ],
+    "baslik": "USS Harwood (sonradan TCG Kocatepe), 1945 · ABD Donanması, kamu malı",
+    "kaynak": "USS Harwood (sonradan TCG Kocatepe), 1945 · ABD Donanması, kamu malı",
+    "lisans": "kamu malı"
+   }
+  },
+  {
+   "say": "Sağ kalanların bir kısmı günlerce denizde kurtarılmayı bekledi.",
+   "caption": "Sağ kalanların bir kısmı günlerce denizde kurtarılmayı bekledi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "İngiliz gemisi Andromeda",
+   "bolumler": [
+    {
+     "start": 78.9,
+     "end": 81.12,
+     "n": 4
+    },
+    {
+     "start": 81.12,
+     "end": 83.9,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/186_andromeda.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.303,
+     0,
+     0.737,
+     1
+    ],
+    "baslik": "Kurtarmada yer alan HMS Andromeda, 1990 · ABD Donanması, kamu malı",
+    "kaynak": "Kurtarmada yer alan HMS Andromeda, 1990 · ABD Donanması, kamu malı",
+    "lisans": "kamu malı",
+    "onay": {
+     "renkli": "TEK1 22.12 20:1x seçenekli soruda 'Evet, videoyu üret (Önerilen)' (6 renkli + 2 tekrar)"
+    }
+   }
+  },
+  {
+   "say": "Daha da çarpıcısı, olay günü Bafta Yunan gemilerinin batırıldığı duyuruldu.",
+   "caption": "Daha da çarpıcısı, olay günü Baf'ta Yunan gemilerinin batırıldığı duyuruldu.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kıyıda gemiler, uydudan",
+   "bolumler": [
+    {
+     "start": 83.9,
+     "end": 85.56,
+     "n": 4
+    },
+    {
+     "start": 85.56,
+     "end": 87.4,
+     "n": 4
+    },
+    {
+     "start": 87.4,
+     "end": 89.1,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/080_uydu1974.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.34,
+     0,
+     0.76,
+     1
+    ],
+    "baslik": "Girne kıyısında Türk gemileri, 20 Temmuz 1974, ABD uydu görüntüsü · kamu malı",
+    "kaynak": "Girne kıyısında Türk gemileri, 20 Temmuz 1974, ABD uydu görüntüsü · kamu malı",
+    "lisans": "kamu malı",
+    "onay": {
+     "tekrar": "TEK1 22.12 20:1x seçenekli soruda 'Evet, videoyu üret (Önerilen)' (6 renkli + 2 tekrar)"
+    }
+   }
+  },
+  {
+   "say": "İki yıl sonra askerî savcılık kararını verdi: Kimsenin kusuru yoktu, olayın önlenmesi mümkün değildi.",
+   "caption": "İki yıl sonra askerî savcılık kararını verdi: Kimsenin kusuru yoktu, olayın önlenmesi mümkün değildi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kocatepe soruşturması tutanağı",
+   "bolumler": [
+    {
+     "start": 89.1,
+     "end": 90.54,
+     "n": 4
+    },
+    {
+     "start": 90.54,
+     "end": 92.94,
+     "n": 4
+    },
+    {
+     "start": 92.94,
+     "end": 95.14,
+     "n": 4
+    },
+    {
+     "start": 95.14,
+     "end": 96.6,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/186_tbmm_1977_s146.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Millet Meclisi Tutanağı, 18 Ocak 1977, s.146 · TBMM",
+    "kaynak": "Millet Meclisi Tutanağı, 18 Ocak 1977, s.146 · TBMM",
+    "lisans": "Kamu malı (resmî belge)",
+    "yaklas": {
+     "hedef": [
+      0.72,
+      0.82
+     ],
+     "son": 0.45
+    }
+   }
+  },
+  {
+   "say": "Sizce Kocatepede yaşananlar, savaşın kaçınılmaz bir sonucu muydu, yoksa önlenebilir miydi?",
+   "caption": "Sizce Kocatepe'de yaşananlar, savaşın kaçınılmaz bir sonucu muydu, yoksa önlenebilir miydi?",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kocatepe açık denizde",
+   "bolumler": [
+    {
+     "start": 96.6,
+     "end": 99.0,
+     "n": 4
+    },
+    {
+     "start": 99.0,
+     "end": 100.96,
+     "n": 4
+    },
+    {
+     "start": 100.96,
+     "end": 102.55,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/186_harwood_6272.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.34,
+     0,
+     0.76,
+     1
+    ],
+    "baslik": "USS Harwood (sonradan TCG Kocatepe), 1962-72 · ABD Donanması, kamu malı",
+    "kaynak": "USS Harwood (sonradan TCG Kocatepe), 1962-72 · ABD Donanması, kamu malı",
+    "lisans": "kamu malı"
+   }
+  },
+  {
+   "say": "Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında.",
+   "caption": "Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Barış Harekâtı anıtı",
+   "bolumler": [
+    {
+     "start": 102.55,
+     "end": 105.76,
+     "n": 4
+    },
+    {
+     "start": 105.76,
+     "end": 107.07,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/186_anit_mersin.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.309,
+     0,
+     0.731,
+     1
+    ],
+    "baslik": "Kıbrıs Barış Harekâtı Anıtı, Mersin (günümüz) · Cobija, CC BY-SA 3.0",
+    "kaynak": "Kıbrıs Barış Harekâtı Anıtı, Mersin (günümüz) · Cobija, CC BY-SA 3.0",
+    "lisans": "CC BY-SA 3.0",
+    "onay": {
+     "renkli": "TEK1 22.12 20:1x seçenekli soruda 'Evet, videoyu üret (Önerilen)' (6 renkli + 2 tekrar)"
+    }
+   }
+  }
+ ]
+}
