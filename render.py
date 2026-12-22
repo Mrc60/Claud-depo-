@@ -270,6 +270,18 @@ def draw_alinti(frame, t):
                 d.rectangle([cx, y0 + i * 82 + 26, cx + 40, y0 + i * 82 + 34], fill=with_alpha(AMBER, al))
         frame.alpha_composite(layer)
 
+# ---------- çekim yılı / "günümüz" notu (22.12.2026, #186; TEK1 08.12 "izleyiciyi yanıltma" kuralı) ----------
+# Bölüm JSON'u: "notlar": [{"t0": sn, "t1": sn, "metin": "(günümüz)"}] -> altyazının hemen üstünde küçük yazı
+def draw_notlar(frame, t):
+    for a in EP.get("notlar", []):
+        t0, t1 = float(a["t0"]), float(a["t1"])
+        if not (t0 <= t < t1): continue
+        al = min(1.0, ease((t - t0) / 0.3)) * min(1.0, ease((t1 - t) / 0.3))
+        layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        ImageDraw.Draw(layer).text((W / 2, 1362), a["metin"], font=F_CAP(42), fill=with_alpha(CREAM, al), anchor="mm",
+                                   stroke_width=5, stroke_fill=(5, 10, 18, int(220 * al)))
+        frame.alpha_composite(layer)
+
 def make_daktilo_sfx(path, dur, sr=44100):
     n = int(dur * sr); out = np.zeros(n)
     rng = np.random.default_rng(11)
@@ -889,6 +901,7 @@ def render_frame(t, idx):
     chrome(f, t)
     draw_daktilo(f, t)
     draw_alinti(f, t)
+    draw_notlar(f, t)
     draw_acilis(f, t)
     if TAKIP_T is not None: draw_takip(f, t - TAKIP_T)
     if TAKIP_T2 is not None: draw_takip(f, t - TAKIP_T2)

@@ -24,7 +24,7 @@ S=[(0,'harwood_1961.jpg',[.109,0,.791,1],"USS Harwood (sonradan TCG Kocatepe), 1
 (55.3,'forrest_1967_sb.jpg',[.179,0,.581,1],"USS Forrest Royal (sonradan TCG Adatepe), 1967 · Charles Dehnert, kamu malı","Adatepe önden",0),
 (61.2,'adatepe_seref_defteri.jpg',[.738,.17,1,.52],"Adatepe'ye isabet eden şarapnel parçası, İstanbul Deniz Müzesi (günümüz) · Furkan Akkurt, CC BY-SA 4.0","Şarapnel parçası",R),
 (67.9,'roan_1967.jpg',[.222,0,.678,1],"USS Charles H. Roan (sonradan TCG Mareşal Fevzi Çakmak), 1967 · W.F. Bradshaw, kamu malı","Mareşal Çakmak gemisi",0),
-(74.4,'harwood_1945.jpg',[.289,0,.711,1],"USS Harwood (sonradan TCG Kocatepe), 1945 · ABD Donanması, kamu malı","Kocatepe, koyu gövdeli",0),
+(74.4,'harwood_1945.jpg',[.33,.2,.6675,1],"USS Harwood (sonradan TCG Kocatepe), 1945 · ABD Donanması, kamu malı","Kocatepe, koyu gövdeli",0),
 (78.9,'andromeda.jpg',[.303,0,.737,1],"Kurtarmada yer alan HMS Andromeda, 1990 · ABD Donanması, kamu malı","İngiliz gemisi Andromeda",R),
 (83.9,'!assets/belgeler/080_uydu1974.jpg',[.34,0,.76,1],"Girne kıyısında Türk gemileri, 20 Temmuz 1974, ABD uydu görüntüsü · kamu malı","Kıyıda gemiler, uydudan","tekrar"),
 (89.1,'tbmm_1977_s146.jpg',[0,0,1,1],"Millet Meclisi Tutanağı, 18 Ocak 1977, s.146 · TBMM","Kocatepe soruşturması tutanağı",0),
@@ -44,7 +44,9 @@ for j,(bas,f,kr,bs,gor,o) in enumerate(S):
     if 'tbmm' in f: img["yaklas"]={"hedef":[.72,.82],"son":.45};img["hiz"]=.5;img["lisans"]="Kamu malı (resmî belge)"
     if o and ON: img["onay"]={o:ON}
     segs.append({"say":cap.replace("'",""),"caption":cap,"key":[],"scene":"photo","gorunen":gor,"bolumler":bol,"image":img});kes.append([[round(bas,2),round(bit,2)]])
-ep={"series":"Sıradan Değil","voice":"ana","takip_cagrisi":False,"surum":1,"episode":186,"slug":"kocatepe","title":"Kocatepe","youtube_title":"","youtube_description":"","sources":["Millet Meclisi Tutanak Dergisi 18.1.1977 s.146-147","Şahin ve Korkmaz 2023, Yazıt","Sarı 2025, Bellek","Milliyet 21.7.2020","JTA 24.7.1974"],"acilis":"BİZİ\nVURMAYIN","dis_ses":{"file":"assets/ses/186_kocatepe.mp3","kesimler":kes},"segments":segs}
+ep={"series":"Sıradan Değil","voice":"ana","takip_cagrisi":False,"surum":2,"episode":186,"slug":"kocatepe","title":"Kocatepe","youtube_title":"","youtube_description":"","sources":["Millet Meclisi Tutanak Dergisi 18.1.1977 s.146-147","Şahin ve Korkmaz 2023, Yazıt","Sarı 2025, Bellek","Milliyet 21.7.2020","JTA 24.7.1974"],"acilis":"BİZİ\nVURMAYIN","dis_ses":{"file":"assets/ses/186_kocatepe.mp3","kesimler":kes},"segments":segs}
+NOT={2:"(günümüz)",7:"(günümüz)",9:"(1991)",11:"Adatepe'ye isabet eden şarapnel (günümüz)",14:"HMS Andromeda (1990)",18:"(günümüz)"}
+ep["notlar"]=[{"t0":kes[n-1][0][0]+.15,"t1":kes[n-1][0][1]-.1,"metin":m} for n,m in NOT.items()]
 out=sys.argv[2] if len(sys.argv)>2 else '/tmp/186_kocatepe.json'
 json.dump(ep,open(out,'w'),ensure_ascii=False,indent=1)
 for i,(s,k) in enumerate(zip(segs,kes)):print(i+1,k[0],round(k[0][1]-k[0][0],1),'|',s['gorunen'],'|',s['caption'])

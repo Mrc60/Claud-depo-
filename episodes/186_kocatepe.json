@@ -2,7 +2,7 @@
  "series": "Sıradan Değil",
  "voice": "ana",
  "takip_cagrisi": false,
- "surum": 1,
+ "surum": 2,
  "episode": 186,
  "slug": "kocatepe",
  "title": "Kocatepe",
@@ -619,9 +619,9 @@
     "fit": "doldur",
     "hiz": 1.0,
     "kirp": [
-     0.289,
-     0,
-     0.711,
+     0.33,
+     0.2,
+     0.6675,
      1
     ],
     "baslik": "USS Harwood (sonradan TCG Kocatepe), 1945 · ABD Donanması, kamu malı",
@@ -829,6 +829,38 @@
      "renkli": "TEK1 22.12 20:1x seçenekli soruda 'Evet, videoyu üret (Önerilen)' (6 renkli + 2 tekrar)"
     }
    }
+  }
+ ],
+ "notlar": [
+  {
+   "t0": 7.45,
+   "t1": 13.8,
+   "metin": "(günümüz)"
+  },
+  {
+   "t0": 35.0,
+   "t1": 41.9,
+   "metin": "(günümüz)"
+  },
+  {
+   "t0": 49.449999999999996,
+   "t1": 55.199999999999996,
+   "metin": "(1991)"
+  },
+  {
+   "t0": 61.35,
+   "t1": 67.80000000000001,
+   "metin": "Adatepe'ye isabet eden şarapnel (günümüz)"
+  },
+  {
+   "t0": 79.05000000000001,
+   "t1": 83.80000000000001,
+   "metin": "HMS Andromeda (1990)"
+  },
+  {
+   "t0": 102.7,
+   "t1": 106.97,
+   "metin": "(günümüz)"
   }
  ]
 }
