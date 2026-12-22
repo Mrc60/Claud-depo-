@@ -338,3 +338,9 @@ Benim kontrolüm: TDV Matbaa, TDV Müteferrika Matbaası (WebFetch), Sabev OTAM 
 2. Genspark 9 — 25(g)/26 ayrımı, 3808 geçici 3-4 birebir (Erten ile doğrulandı), 8/5762, 83/6704, 86/10706 karar tabloları, Özgüden-Tuğsavul Komisyon kararı; Karaca dönüş günü çelişkisini yakaladı
 3. Solas (Base44) 7 — 17283 (114 kişi a/ç), 17950 ve 17996 "yurda dön" ilanları, EUDO 227; ama 3808 RG tarihini "4.9.1992" yanlış yazdı, Güney ölümünü "13 Eylül" yazdı (doğrusu 9 Eylül)
 4. Manus 6 — kanun metinleri doğru, kişi ve sayı bulamadı, karar künyesi vermedi
+
+## #185 Yirmi Kura İhtiyatlar (22.12.2026, Hesap 3)
+1. Genspark 9 — Hakko hatıratını sayfasıyla buldu, 2/15642 izi, 13 tertip çelişkisi, "bir gece" iddiasını doğru eledi, lisanssız görsel önermedi
+2. ChatGPT 8 — asıl kararın aktarılan metnini ve künyesini verdi (94.33.17, Zorbacı-Sarısaman ile doğrulandı); kaynakçada bağlantı eksik, kararı kimin aktardığı metinde belirsiz
+3. Solas (Base44) 7 — 18.3.1942 "her yaş" kararını buldu (doğrulandı), Aşkale karışıklığını düzeltti; 27 Temmuz ve casusluk için gösterdiği kaynaklarda o bilgi yok
+4. Manus 6 — asıl kararı bulamadı, "karar gayrimüslimleri adlandırmıyor" dedi (yanlış karara baktı); 27 Temmuz için Alkan'ı gösterdi, orada yok

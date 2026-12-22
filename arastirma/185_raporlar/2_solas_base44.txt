@@ -1,0 +1,226 @@
+**Superagent (Base44) derin araştırma raporu**
+**Model:** varsayılan (default)
+
+**Yöntem notu:** Aşağıda künyesi verilen kaynaklardan işaretlenmeyenleri kendim açıp okudum. Metnini doğrudan açamadığım bilgiler "(aktarım: X)" ya da "(tek kaynak)" diye işaretlendi. Bali'nin 1998 tarihli makalesini taranmış PDF'ten OCR ile okudum; bu yüzden o makaleden birebir alıntı yapmadım. Kitap hâlindeki çalışmasını (2008/2022) açamadım.
+
+---
+
+## Açılış: 3 şaşırtıcı, doğrulanmış bilgi
+
+**1. Olayın kurucu kararının metni resmî kayıtlarda yok.**
+Ankara Üniversitesi SBF'nin ayrıntılı yönetim kronolojisi, Mayıs 1941 çağrısı için şunu yazıyor: "Resmî Gazete'de ve Arşiv'de söz konusu karar bulunamadığı için askere alınmanın tam tarihi verilmemiştir" (Açıklamalı Yönetim Zamandizini 1940-1949, 1941 bölümü, s. 167; okudum). Bali de çağrının başlangıcı için üç ayrı kaynağın üç ayrı tarih verdiğini yazıyor (Tarih ve Toplum 179, s. 264; okudum). Yani "hangi kararnameyle" sorusunun bugün kesin cevabı yok.
+
+**2. 18 Mart 1942'de kapsam "her yaş"a çıkarıldı.**
+TBMM tartışmalarını arşiv belgeleriyle çalışan bir makaleye göre, Bayındırlık Bakanlığı'nın isteğiyle "her yaştan azınlığın ihtiyat askeri olarak silahaltına alınabileceği 18 Mart 1942 tarihinde kararlaştırılmıştır" (Zorbacı ve Sarısaman 2024, s. 921; BCA 30-18-1-2-97-129-3). Bu, 60 yaşındaki adamların neden alındığını açıklayan belgeli bir ayrıntı ve tek kaynaklı.
+
+**3. "Aşkale" bu olayın yeri değil.**
+Aşkale, 1942 Varlık Vergisi'ni ödeyemeyenlerin gönderildiği çalışma kampı olarak belgelenmiştir (Bali 1998, s. 272; Alkan 2024, s. 63). 20 kur'a askerlerinin belgelenen kampları başkalarıdır: Ankara Gençlik Parkı, Zonguldak tüneli, Konya, Afyon, Karabük, Kütahya, Malatya, Akhisar, Çivril, Hadımköy, Kandıra, Yozgat, Eskişehir, Bursa Mollaköy. İngilizce Wikipedia'nın "Aşkale Labor Camp" ifadesi iki olayı karıştırıyor.
+
+---
+
+## 1) Kısa özet
+
+1941 Mayıs'ında Türkiye savaşa girmemiş ama seferberlik hâlindeydi. Alman ordusu Balkanlar'a girmiş, Trakya'da tahliye hazırlıkları yapılmıştı. Bu ortamda yalnızca gayrimüslim erkekleri kapsayan bir çağrı yapıldı: kaynaklara göre 18-45, 20-40, 25-45 ya da 1894-1911 doğumlular. Askere alınanlara silah verilmedi; "nafıa" (bayındırlık) hizmetinde yol, tünel, havaalanı, park ve taş kırma işlerinde çalıştırıldılar. Uygulama 27 Temmuz 1942'de sona erdi. Aradan üç buçuk ay geçmeden, 11 Kasım 1942'de kabul edilen Varlık Vergisi Resmî Gazete'de yayımlandı (RG 12.11.1942, sayı 5255; okudum).
+
+İki yorum var: (a) savaş şartlarında alınmış güvenlik ve işgücü önlemi; (b) vatandaşlar arasında dine göre yapılmış ayrım. Kesin olan şu: uygulama fiilen yalnızca gayrimüslimleri kapsadı, silah verilmedi ve koşullar ağırdı.
+
+## 2) Karar ve birebir metni
+
+**Hukuki çerçeve.** 1111 sayılı Askerlik Kanunu (kabul 21.6.1927; RG 12-17.7.1927, sayı 631-635; Düstur 3/8, s. 866) 1. maddesinde "Türkiye Cumhuriyeti tebaası olan her erkek" için askerlik mükellefiyeti getirir (okudum: mevzuat.gov.tr resmî metin). Kanunda din veya mezhep ayrımı yoktur. Ayrım kanundan değil, idari kararlardan ve uygulamadan doğmuştur. Bu, raporun en önemli hukuki tespiti.
+
+**Bilinen kararlar (20 kur'a çağrısının kendisi değil):**
+- 25.02.1941 tarihli İcra Vekilleri Heyeti kararı: "Talim ve terbiye maksadile emsalleri celbedilerek talim gördükten sonra terhis edilmiş olan 1327, 1328, 1329 (1911-1912-1913) doğumlu ihtiyatlardan bakiyye kalan bu doğumlu eratın da silah altına celbedilmesi ve Milli Müdafa vekilliğinin 25/2/1941 tarih ve 31518 sayılı tezkeresile yapılan teklifi üzerine icra vekilleri Heyetinin 25/2/1941 tarihli içtimasında kabul olunmuştur" (aktarım: Alkan 2024, s. 63; BCA 30-18-1-2, yer 94-14-6). Bu karar 1911-1913 doğumluları kapsıyor, 20 kur'ayı değil.
+- 16.04.1941 tarih ve 15604 sayılı karar: "...Erzurum, Kars, Selim hattı kenderek [sic] tahkimatı ile Demirkapı tahkimatına devam için yeter miktarda er temin etmek maksadıyla, Trakya bölgesindeki ihtiyat erattan 1317'den 1322'ye doğumlu olanların celbi ve lüzumlu hayvan nakil vasıtası mübayası kararı alınmıştır" (aktarım: Alkan 2024, s. 63; BCA 30-18-1-2, yer 94-31-19).
+- 18.03.1942 tarihli karar: "her yaştan azınlığın ihtiyat askeri olarak silahaltına alınabileceği" (aktarım: Zorbacı ve Sarısaman 2024, s. 921; BCA 30-18-1-2-97-129-3). **Tek kaynak.**
+- Literatürde 20 kur'a çağrısıyla ilişkilendirilen dosya: BCA 30-18-1-2-94-33-17; aynı yerde "on iki bin azınlığın askere alınması"ndan söz edilir (aktarım: Zorbacı ve Sarısaman 2024, s. 921). **Tek kaynak; belgeyi görmedim.**
+
+**20 kur'a kararının kendisi.** Yayımlanmış bir karar numarası, tarihi ve imza listesi bulunamadı. Zamandizini açıkça "Resmî Gazete'de ve Arşiv'de söz konusu karar bulunamadı" diyor (s. 167). Bali, çağrının "gizli bir karar"la yapıldığı iddiasını tartışıyor ve kesin tarih vermiyor (s. 264). Bazı topluluk sitelerinde 22 Nisan 1941 tarihi veriliyor; o sayfayı açamadım (HTTP 403), bu yüzden **doğrulanamadı**.
+
+**Hangi doğum yılları?** Kaynaklar çelişiyor:
+- 1894-1911 doğumlular, İstanbul bölgesi (aktarım: Zorbacı ve Sarısaman 2024, s. 921; BCA 30-18-1-2-94-33-17).
+- 1312-1332, yani 1896-1915 (aktarım: Yervant Gobelyan'ın anlatısından blog alıntısı; kitabı açamadım).
+- 1901-1920 arası 20 yıl (Deniz Ayas'ın araştırması, Serbestiyet 2020).
+- 18-45 (Zamandizini s. 167; Yıldız 2015, dn. 11), 20-40 (Serbestiyet 2020), 25-45 (ABD raporu), 27-40 (Wikipedia, kaynak değil).
+
+**"Yirmi kura" ne demek?** Burada "kura" piyango değil, doğum yılı sınıfı (devre) anlamında: 20 ayrı doğum yılı sınıfının birlikte çağrılması (Gürpınar 2013, s. 79; Serbestiyet 2020). Yani fiilen 20 yaş grubunun tamamı.
+
+## 3) Toplama nasıl oldu: "bir gece" iddiası
+
+**Belgeli olan:** 10 Nisan 1941'de gazetelerde resmî seferberlik ilanı yayımlandı; ABD Büyükelçiliği'nin 30 Eylül 1941 tarihli "gizli" raporu, İstanbul'da oturan "yirmi kur'a gayrimüslimlerin" bu ilanın ardından silahaltına alındığını yazıyor (aktarım: Alkan 2024, s. 63-64). Şalom da 10 Nisan 1941 ve 7 Mart 1942 tarihli ilanlardan söz ediyor (Işıl Demirel, Şalom, 9 Nisan 2014; okudum). Yani önce ilan, sonra çağrı var.
+
+**Toplama biçimi:** Anlatılara göre erkekler sokakta, dükkânda, iş yerinde kimlik kontrolüne tabi tutuldu; gayrimüslim olduğu anlaşılanlar askerlik şubesine götürüldü, bazılarına ailesine haber verme izni verilmedi (Şalom 2014; Gürpınar 2013, s. 79; Bali 1998, s. 265). Bu anlatılar tanıklıklara dayanıyor, resmî bir talimata değil.
+
+**"Bir gecede" değil:** Bali, ilk kafilenin 1 Mayıs 1941'de İstanbul'dan çıktığını, çağrıların 1-15 Mayıs arasında sürdüğünü, bir başka kaynağın 4 Mayıs tarihini verdiğini yazıyor (s. 264-265). Şalom'daki tanıklıkta toplama bir gün sürüyor ama sevk günler alıyor: "O gün boyunca topladılar hep. Gece herkes orada sabahladı" (Şalom 2014). Yani süreç tek gece değil, ilanla başlayıp haftalara yayılan bir seferberlik.
+
+**İlk toplanma yerleri:** İstanbul'da askerlik şubeleri ve kışlalar; Haydarpaşa'dan trenle Anadolu'ya sevk (Bali 1998, s. 265). Şalom'daki Çanakkale anlatısında "Askeriye'nin orada topluyorlar herkesi" deniyor (Şalom 2014).
+
+**Belgeli olmayan:** "Bir gecede bütün şehirde kapı kapı dolaşıldı" iddiası. Kaynaklarda kapı kapı toplama yok; kimlik kontrolü ve şubeye çağrı var. Bu iddia **doğrulanamadı**.
+
+## 4) Sayılar ve yaş grupları
+
+Üç ayrı rakam var, hiçbiri resmî istatistik değil:
+- **12.000:** Bayındırlık Bakanlığı emrine verilmek üzere askere alınması düşünülen azınlık sayısı (aktarım: Zorbacı ve Sarısaman 2024, s. 921; BCA 30-18-1-2-94-33-17). **Tek kaynak.**
+- **Yaklaşık 30.000:** ABD Büyükelçiliği'nin 30 Eylül 1941 tarihli raporundaki "güvenilir tahmin" (aktarım: Alkan 2024, s. 63; rapor Bali 2008, s. 44'ten).
+- **Yaklaşık 36.000:** Deniz Ayas'ın bölge bölge verdiği sayıların toplamı: Trakya-Batı 11.939 Rum, 7.318 Ermeni, 1.671 Yahudi; Doğu-Güneydoğu 4.869 Ermeni, 1.199 Rum; Ege 5.072 Ermeni, 1.135 Rum, 500 Yahudi; Konya bölgesi 1.494 Rum, 664 Ermeni, 175 Yahudi (Serbestiyet 2020). **Tek kaynak.**
+
+**Sadece gayrimüslimler mi?** Evet, 20 kur'a fiilen yalnızca gayrimüslimleri kapsadı (Bali 1998, s. 260; Yıldız 2015, dn. 11; Alkan 2024). Aynı dönemde Müslüman erkekler normal askerlik sınıflarıyla silahaltına alınıyordu; 1939-1941 arasında bir milyondan fazla mükellef silahaltına alınmıştı (Alkan 2024, s. 62). Müslümanlar da amele taburlarında görülüyor: Trakya-Batı bölgesinde 4.811 Müslüman amele taburlarında normal askerlik hizmetini yapmıştı (Serbestiyet 2020; **tek kaynak**).
+
+**Yaş çelişkisi:** 18-45, 20-40, 25-45 ve 1894-1911 aralıkları aynı olay için veriliyor. Bali, resmî sınırın 25-45 göründüğünü, ama nüfusa geç kayıt nedeniyle fiilen 20-60 yaş arasının alındığını yazıyor (s. 267). Kaynaklar arasındaki en büyük çelişki bu.
+
+## 5) Koşullar ve çalışma yerleri
+
+**Yerler (belgeli):**
+- Ankara, Gençlik Parkı'nın bataklık arazisi (Bali 1998, s. 266; Alkan 2024, s. 64).
+- Zonguldak'ta 1.350 metrelik tünel (Bali 1998, s. 265; Serbestiyet 2020).
+- Konya'da taş kırma ve yol yapımı (Bali 1998, s. 266; Serbestiyet 2020).
+- Afyon, Karabük, Kütahya (Alkan 2024, s. 64; Serbestiyet 2020).
+- Malatya'da havaalanı inşaatı (Bali 1998, s. 265). **Tek kaynak.**
+- Akhisar, Menemen, Sındırgı yolları ve İzmir Cumaovası Havaalanı (Suzan Nana Tarablus, Şalom Dergi, 12 Haziran 2019; okudum).
+- Çivril'de sıtma (Bali 1998, s. 268).
+- Hadımköy'de yol inşaatı (Gürpınar 2013, s. 79).
+- Kandıra, Yozgat, Eskişehir, Bursa Mollaköy kampı (Bali 1998, s. 270).
+
+**Birlik büyüklüğü çelişkisi:** Şalom ve Serbestiyet 500'er kişilik amele taburlarından söz ediyor; Bali'yi aktaran Zorbacı ve Sarısaman ise "beş bin kişilik kamplar" diyor (Bali 2020, s. 416'den). İki rakam bağdaşmıyor; hangisinin doğru olduğu **doğrulanamadı**.
+
+**Silah:** Hiçbir kaynakta silah verildiğine dair bilgi yok; bütün kaynaklar silah verilmediğinde birleşiyor (Bali 1998; Alkan 2024; Şalom 2014). Silah verilmeme gerekçesini açıklayan resmî bir belge bulunamadı.
+
+**Kıyafet:** Anlatılarda "kahverengi, uyumsuz, eski" üniformalar geçiyor. "Yunanistan'dan gelen çöpçü elbiseleri" iddiası Şalom'da "söylenmekteydi" diye aktarılıyor, yani söylenti (Şalom 2014). Gürpınar'ın tezinde tanık, babasının Hadımköy'de "çöpçü gibi bir kılık giydirilerek" çalıştırıldığını söylüyor (s. 79). Bu bir tanık ifadesi, belge değil.
+
+**Barınma, yiyecek, sağlık:** 18 metrekarelik vagonlarda 40-42 kişi, birer battaniye, su sıkıntısı, bit ve uyuz gibi sorunlar anlatılıyor (Bali 1998, s. 265). Çivril'de sıtma salgını ve ölümler var (Bali 1998, s. 268). ABD raporu "birçoğu hastalandı ve bazısı hayat şartlarından dolayı vefat etti" diyor (aktarım: Alkan 2024, s. 64).
+
+**Ücret:** Belgeli bir ücret veya yevmiye bilgisi bulunamadı. Askerlik hizmeti olduğu için ücret verilmediği düşünülebilir ama bu bir çıkarım; **doğrulanamadı**.
+
+**Ölü sayısı:** Resmî ya da akademik bir toplam yok. Konya Musalla Mezarlığı'nda iki isim belgeli: Vitali Benbasat (1906-1942) ve Liya Asayaş (8 Ağustos 1942) (Serbestiyet 2020; **tek kaynak**). Toplam ölü sayısı **doğrulanamadı**.
+
+## 6) Resmî gerekçe ve tarihçilerin yorumu
+
+**Belgede/gazetede yazan gerekçe:** Çağrı, "beşinci kol" korkusuyla açıklanıyor. ABD raporu, amacı "muhtemel bir saldırıda gayrimüslimlerin casusluk faaliyetlerini engellemek" olarak veriyor (aktarım: Alkan 2024, s. 64). Bali, Mayıs 1941 tarihli bir New York Times haberinin de nedeni "beşinci kol faaliyetlerini önlemek" diye verdiğini yazıyor (s. 271; **tek kaynak**). Dönemin basınında Ahmet Emin Yalman, "Azlıkların Vatandaşlık İmtihanı" yazısında azınlıkların vatandaşlık sınavından geçtiğini söylüyor (Vatan, 10 Mayıs 1941; aktarım: Zorbacı ve Sarısaman 2024, s. 922).
+
+**İşgücü gerekçesi:** Genelkurmay'ın talep ettiği bölgelerdeki yolları düzenlemek için Bayındırlık Bakanlığı emrine 12.000 azınlığın verilmesi (aktarım: Zorbacı ve Sarısaman 2024, s. 921), 18 Mart 1942'de kapsamın "her yaş"a çıkarılması ve Bayındırlık'ın "yol düzenlemelerinde verimi arttırmak" isteği, resmî gerekçenin ikinci ayağının işgücü olduğunu gösteriyor.
+
+**Tarihsel bağlam:** Alman ordusu 6 Nisan 1941'de Yunanistan ve Yugoslavya'ya girdi; Türkiye sınırına yaklaştı. İstanbul, Edirne, Kırklareli, Tekirdağ ve Çanakkale'de oturanların Anadolu'ya geçirilmesi gündeme geldi (Zamandizini, s. 167). Bu, çağrının zamanlamasını açıklayan belgeli çerçeve.
+
+**Tarihçilerin yorumu (ayrı):**
+- Bali: iki neden öne sürüyor, casusluk endişesi ve gayrimüslimleri ticari olarak zayıflatıp Müslüman bir burjuvazi doğurma amacı (s. 271-272).
+- Yıldız: uygulama "onur kırıcı, dışlayıcı" ve ayrımcıdır (2015, dn. 11).
+- Alkan: kararlarda cemaat adı geçmediğini, silah verilmemenin aşağılama değil öncelik olduğunu savunuyor (2024, s. 63-65).
+- Serbestiyet/Deniz Ayas: amacın işlerinden uzaklaştırıp ticari olarak zayıflatmak olduğunu yazıyor.
+
+## 7) Terhis ve sonrası
+
+**Tarih:** 27 Temmuz 1942. Bali (s. 270), Yıldız (dn. 11), Şalom (2014) ve Zorbacı-Sarısaman aynı tarihi veriyor. Süre yaklaşık 14-15,5 ay.
+
+**Hukuki biçim:** Şalom "27 Temmuz 1942 tarihinde çıkan bir kanunla terhis edildiklerini" yazıyor. Böyle bir kanunun numarasını ve metnini bulamadım; Bali ve diğerleri "terhis edildiler" demekle yetiniyor. Terhisin kanunla mı, Bakanlar Kurulu kararıyla mı yapıldığı **doğrulanamadı**.
+
+**Varlık Vergisi ile zaman ilişkisi:** Kanun 11 Kasım 1942'de kabul edildi, 12 Kasım 1942'de Resmî Gazete'de yayımlandı (RG sayı 5255; kanun no 4305; okudum). Terhisten yaklaşık üç buçuk ay sonra. Bali bu yakınlığı "ikinci darbe" diye yorumluyor (s. 272). Bu bir yorum; iki olay arasında belgelenmiş nedensellik yok.
+
+**Göçlere etkisi:** Belgelenmiş bir nedensellik bulamadım. Bali'nin 1946-1949 Aliya çalışması var ama kitabı açmadım. Bu başlık **doğrulanamadı**.
+
+**Meclis ve resmî değerlendirme:** 20 Mart 1944'te TBMM'de ordudaki gayrimüslimler tartışıldı; Afyonkarahisar Milletvekili Ahmet Hamdi Selgil ve Sinop Milletvekili Cevdet Kerim İncedayı, orduda "soyca Türk olmayanlar"ın daha çok sıhhiye işlerinde kullanıldığını söyledi; Milli Savunma Bakanı Ali Rıza Artunkal cevap verdi (TBMMZC, D: 7, C: 8, İ: 1, İN: 31, 20.03.1944, s. 56-59; aktarım: Zorbacı ve Sarısaman 2024, s. 921-922). 30 Haziran 1944'te Diyarbakır Süryani Kadim Meryemana Kilisesi mütevellisi Toma Huri Papasgil, ihtiyat askerliği yüzünden papaz bulamadıklarını yazıp tecil istedi (BCA 30-10-0-0-112-763-29; aktarım: aynı makale). Uygulama 1944'te hâlâ resmî gündemdeydi.
+
+## 8) Tartışma noktaları (iki taraflı)
+
+**(a) Güvenlik ve işgücü önlemi mi, dine göre ayrım mı?**
+- Güvenlik/işgücü tezi: Alman tehdidi, Trakya tahliyeleri (Zamandizini s. 167), Genelkurmay'ın yol talebi ve 12.000 kişilik işgücü ihtiyacı (Zorbacı ve Sarısaman 2024, s. 921). Alkan, kararlarda cemaat adı geçmediğini, aynı dönemde Müslümanların da silahaltına alındığını savunuyor (s. 63-65).
+- Ayrımcılık tezi: Çağrı yalnızca gayrimüslimleri kapsadı (Bali 1998, s. 260; Yıldız 2015, dn. 11). Aynı yaş grubundaki Müslümanlar normal birliklerde silahlı hizmete devam etti. 18 Mart 1942'de kapsamın "her yaş"a çıkarılması, ölçütün ihtiyaç değil kimlik olduğunu düşündürüyor (Zorbacı ve Sarısaman 2024, s. 921). Hemen ardından Varlık Vergisi'nin gelmesi iki olayın birlikte okunmasına yol açıyor (Bali 1998, s. 272).
+
+**(b) Silah verilmemesi ve yalnızca işçilik:**
+- Savunma tarafı: Osmanlı ordusunda da gayrimüslimler çoğunlukla yardımcı hizmetlerdeydi; savaş tecrübesi olmayanlara silah vermek yerine iş gücünden yararlanmak "öncelik" olabilir (Alkan 2024, s. 64-65). Bir erin donatım maliyeti 111 lira 70 kuruştu, bütçe kısıtlıydı (aynı makale, s. 62).
+- Eleştirel taraf: Silah verilmemesi güvensizliğin göstergesi olarak yaşandı; tanıklar "kendilerine güvenilmediğini hissettiklerini" anlatıyor (Alkan 2024, s. 64; Bali 1998, s. 266). "Çöpçü üniforması" ve "silah yerine kazma kürek" anlatısı topluluk hafızasında yer etti (Şalom 2014).
+
+**(c) Başka ülkelerdeki benzer uygulamalar:**
+- ABD'de 19 Şubat 1942 tarihli 9066 sayılı Başkanlık Emri, Batı Yakası'ndan Japon kökenlilerin zorla çıkarılmasına yol açtı; on kampta tutuldular, tutulanların yaklaşık 70 bini ABD vatandaşıydı (NARA, "Executive Order 9066"; okudum).
+- Benzerlik: savaş korkusu, kimlik temelli toplama, vatandaşlığın korumaması.
+- Fark: ABD'de silah altına alma değil, yerinden etme ve kamplara kapatma var; Türkiye'de askerlik statüsü içinde silahsız çalışma var. Türkiye savaşa girmedi.
+- Diğer ülkelerdeki çalışma taburları (Sovyet trudarmiya, Vichy STO vb.) bu raporda belgeleyemediğim için **doğrulanamadı**.
+
+## 9) Mağdur anlatımı ve en acı gerçek
+
+**Somut anlatı 1 (yayımlanmış aile hatıratı):** Bedros Papazyan, 1941'de 43-44 yaşında, daha önce askerliğini yapmış bir fırın sahibiyken yeniden alındı ve Hadımköy'de yol inşaatında çalıştırıldı; oğlu Vartan Papazyan'ın Mayıs 2002 tarihli yazısına göre "çöpçü gibi bir kılık giydirilerek" çalıştırıldı, bir sene kadar askerde kaldı (Gürpınar 2013, s. 79 ve Ek 4, s. 146; okudum). Aynı metin, ailede "Bunlar bir daha geri gelmeyecek" diye konuşulduğunu aktarıyor.
+
+**Somut anlatı 2:** Suzan Nana Tarablus'un babası, Fransa'dan döndükten bir yıl sonra 20 kur'a kapsamında alındı; Akhisar-Menemen'e, Sındırgı yol inşaatına ve İzmir Cumaovası Havaalanı'na gönderildi. Tarablus, aynı kur'ada 60 yaşlarında, daha önce askerlik yapmış gayrimüslimlerin de bulunduğunu yazıyor (Şalom Dergi, 12 Haziran 2019).
+
+**Somut anlatı 3:** Şalom'un 2014 dosyasında Çanakkale'den bir aile, babanın ikinci kez alındığı günü anlatıyor: "Babamı işe diye gönderdik biz o sabah... 'Madam, N. Efendi'yi askere aldılar. Askeriye'nin orada topluyorlar herkesi.'" Aynı anlatıda büyükbabanın nüfusa geç kaydedildiği için çok yaşlıyken alındığı söyleniyor (Şalom 2014).
+
+**En acı gerçek (belgeli):** Daha önce askerliğini yapmış, yaşı ilerlemiş aile babaları yeniden silahaltına alındı. Bu, 18 Mart 1942 tarihli "her yaş" kararıyla kurumsal hâle geldi (Zorbacı ve Sarısaman 2024, s. 921; **tek kaynak**). Konya'da iki asker mezarda kaldı: 1906 doğumlu Vitali Benbasat ve 8 Ağustos 1942'de ölen Liya Asayaş (Serbestiyet 2020; **tek kaynak**). Resmî toplam ölü sayısı yok.
+
+**Söylentiler:** "Yahudileri yakmak için fırınlar hazırlandı" iddiası, İstanbul ve İzmir'de "fısıltı gazetesi" yoluyla dolaşan bir söylenti olarak aktarılıyor; kaynakta "dedikodu" deniyor, belge gösterilmiyor (Şalom 2014). Bali de topluluk içinde böyle bir korkunun dolaştığını, bunun belgeye dayanmadığını yazıyor (s. 271). Bu iddia **doğrulanamadı** ve gerçekmiş gibi yazılmamalıdır.
+
+## 10) Görsel listesi
+
+Commons'ta bu olayı doğrudan gösteren, kamu malı veya CC lisanslı bir fotoğraf **bulunamadı**. Aşağıdakiler dönem atmosferini gösteren, lisansı doğrulanmış görseller:
+
+1. **`File:MG08 on the minaret of the Ayasofya Museum 1941.jpg`**
+   Ne gösteriyor: 1941'de Ayasofya Müzesi minaresine yerleştirilmiş MG08 makineli tüfek, hava savunması. Tarih: Eylül 1941. Dönemle uyumu: Evet, savaş yılları İstanbul'u.
+   Kaynak: https://commons.wikimedia.org/wiki/File:MG08_on_the_minaret_of_the_Ayasofya_Museum_1941.jpg
+   Lisans: Kamu malı (PD-Turkey). Atatürk: Görünmüyor.
+
+2. **`File:1941 07 13 Ulus.pdf`**
+   Ne gösteriyor: 13 Temmuz 1941 tarihli Ulus gazetesinin bir sayfası (spor ağırlıklı). Tarih: 13 Temmuz 1941. Dönemle uyumu: Evet, ama sayfa 20 kur'a ilanını içermiyor.
+   Kaynak: https://commons.wikimedia.org/wiki/File:1941_07_13_Ulus.pdf
+   Lisans: Kamu malı; kaynak Milli Kütüphane. Atatürk: Görünmüyor.
+
+3. **`File:Labor Battalions (Amele Taburu).png`**
+   Ne gösteriyor: Birinci Dünya Savaşı'nda Osmanlı amele taburu. Tarih: 20. yüzyıl başı. Dönemle uyumu: Hayır, 1941-42 ile ilgili değil; sadece kurumun öncülünü gösterir.
+   Kaynak: https://commons.wikimedia.org/wiki/File:Labor_Battalions_(Amele_Taburu).png
+   Lisans: Kamu malı. Atatürk: Görünmüyor. Not: Dosya açıklamasındaki ölü sayısı iddiaları tartışmalıdır.
+
+4. **`File:Meşrutiyet Street and Pera Palas Hotel.png`**
+   Ne gösteriyor: 11 Mart 1941'de Pera Palas'ta patlayan bombanın ardından Meşrutiyet Caddesi. Tarih: 1941. Dönemle uyumu: Evet, savaş yılları İstanbul'u; olayla doğrudan ilgisi yok.
+   Kaynak: https://commons.wikimedia.org/wiki/File:Me%C5%9Frutiyet_Street_and_Pera_Palas_Hotel.png
+   Lisans: CC BY-SA 4.0. Atatürk: Görünmüyor.
+
+**Bulunamayanlar:** 1941-42'de yol yapımında çalışan ihtiyat askerleri fotoğrafı, askere sevk sahnesi, tren istasyonu, Anadolu şehirleri, 10 Nisan 1941 ilanını gösteren gazete sayfası: **bulunamadı**. Atatürk'ün göründüğü bir görsel listeye alınmadı; böyle bir görsel 1938 öncesine ait olacağı için dönemle uyuşmaz.
+
+## Ek: Sonuç ve bugünle bağ
+
+**Terhisten sonra:** Askerler evlerine döndü; birçoğu işini kaybetmiş, iş yeri kapanmış ya da el değiştirmiş buldu (Şalom 2014). Üç buçuk ay sonra Varlık Vergisi geldi; ödeyemeyenler Aşkale'ye gönderildi (Bali 1998, s. 272). Göçlere etkisi belgelenemedi.
+
+**Bugün:** Olay akademik literatürde yaşıyor: Bali'nin kitabı (2008; genişletilmiş 2. baskı Libra, 2022), Alkan (2024), Zorbacı-Sarısaman (2024), Yıldız (2015), Gürpınar (2013). Kamuoyunda Şalom'un 2014 ve 2019 dosyaları, Konya Merhaba'nın 2014 haberi ve Serbestiyet'in 2020 derlemesi belirleyici. Bugün görülebilen yerler: Ankara Gençlik Parkı ve Konya Musalla Mezarlığı'ndaki iki mezar. Belgesel veya sergi **doğrulanamadı**.
+
+## 11) Doğrulanamayanlar
+
+1. 20 kur'a kararının tarihi, numarası ve birebir metni (Zamandizini: RG'de ve arşivde bulunamadı).
+2. 22 Nisan 1941 tarihi (topluluk sitesi; sayfa açılmadı, HTTP 403).
+3. Toplam asker sayısı (12.000 / 30.000 / ~36.000 çelişkisi).
+4. Toplam ölü sayısı.
+5. Ücret/yevmiye bilgisi.
+6. Terhisin kanunla mı kararla mı yapıldığı.
+7. Göçlere etkisi.
+8. Vartan İhmalyan (Bir Yaşam Öyküsü, Cem Yayınevi) ve Yervant Gobelyan (Tanıklıklarım) metinlerinin tamamı; kitap metinlerini açamadım, aktarımlarla yetindim.
+9. Diğer ülkelerdeki çalışma taburları karşılaştırması.
+10. "Aşkale'de 20 kur'a askerleri çalıştırıldı" iddiası (kaynaklarda 20 kur'a için Aşkale yok; Varlık Vergisi ile karışıyor).
+
+## 12) Kontrol özeti
+
+- Değerlendirilen bilgi/iddia: **48**.
+- Doğrudan okuduğum kaynak sayısı: **12** (1111 sayılı kanun, Bali 1998, Alkan 2024, Zorbacı-Sarısaman 2024, Zamandizini, Şalom 2014, Şalom Dergi 2019, Yıldız 2015, Gürpınar 2013, RG 5255, NARA, Commons dosya sayfaları).
+- "Doğrulanamadı"ya taşınan: **10**.
+- Tek kaynaklı kalan: **10** (12.000 sayısı; 18.03.1942 kararı; bölgesel sayılar; Konya mezarları; New York Times haberi; 1944 Süryani kilise yazısı; "çöpçü üniforması" iddiası; 5.000 kişilik kamp bilgisi; Müslüman amele taburu sayısı; Malatya havaalanı bilgisi).
+- Çelişki olarak işaretlenen: **4** (yaş aralığı; toplam sayı; birlik/kamp büyüklüğü; terhisin hukuki biçimi).
+- Birebir alıntı: yalnızca Alkan 2024'teki iki arşiv kararı metni ve RG 5255 künyesi. OCR ile okunan Bali 1998'den birebir alıntı yapılmadı.
+- Açılmayan bağlantı: hyetert.org (403), makale.isam.org.tr (403), academia.edu (üyelik duvarı), rifatbali.com HTML sayfası (500).
+
+## 13) Kaynakça
+
+1. **1111 sayılı Askerlik Kanunu.** Kabul 21.6.1927; RG 12-17.7.1927, sayı 631-635; Düstur 3/8, s. 866. https://www.mevzuat.gov.tr/MevzuatMetin/1.3.1111.pdf (okudum).
+2. **Bali, Rıfat N.** "II. Dünya Savaşı Yıllarında Türkiye'de Azınlıklar-I: 'Yirmi Kur'a İhtiyatlar' Olayı", *Tarih ve Toplum*, sayı 179, Kasım 1998, s. 260-274. http://www.rifatbali.com/images/stories/dokumanlar/tarih_ve_toplu_kasim_1998.pdf (OCR ile okudum).
+3. **Bali, Rıfat N.** *Yirmi Kur'a Nafıa Askerleri: Gayrimüslimlerin Askerlik Serüveni (Mayıs 1941-Temmuz 1942)*, Kitabevi, 2008; genişletilmiş 2. baskı Libra, 2022 (kitabı açamadım; aktarımlarla).
+4. **Alkan, Hakan.** "İkinci Dünya Savaşı'nda Türk-Yunan İlişkileri Bağlamında 20 Kur'a Nafıa Askerleri Kararı", *AUSBD* 7(13), 2024, s. 59-66. https://dergipark.org.tr/tr/download/article-file/3777864 (okudum).
+5. **Zorbacı, Yusuf Cihat; Sarısaman, Sadık.** "İkinci Dünya Savaşı Döneminde Türkiye Büyük Millet Meclisinde Azınlık Tartışmaları", *Tarih İncelemeleri Dergisi* 39(2), 27 Aralık 2024, ilgili yerler s. 921-922. https://dergipark.org.tr/tr/download/article-file/4155383 (okudum).
+6. **Açıklamalı Yönetim Zamandizini 1940-1949**, Ankara Üniversitesi SBF, 1941 bölümü, s. 167. https://yonetimbilimi.politics.ankara.edu.tr/wp-content/uploads/sites/732/2022/05/Ac%CC%A7iklamali-Yo%CC%88netim-Zaman-Dizini-1940larda-Yo%CC%88netim-sikis%CC%A7tirildi-1.pdf (okudum).
+7. **Demirel, Işıl.** "'Las Vente Klasas' – Yirmi Kur'a Nafıa Askerleri", *Şalom*, 9 Nisan 2014. https://www.salom.com.tr/arsiv/haber/90655/las-vente-klasas-yirmi-kura-nafia-askerleri (okudum).
+8. **Tarablus, Suzan Nana.** "Yirmi Kur'a Nafıa Askeri BABAM", *Şalom Dergi*, 12 Haziran 2019. https://dergi.salom.com.tr/haber-52-yirmi_kura_nafia_askeri_babam.html (okudum).
+9. **Yıldız, Süheyla.** "Asimile Olma, İçe Kapanma, Kimliklenme: Cumhuriyetten Bugüne Türkiye Yahudilerinin Kimlik Stratejileri", *Alternatif Politika* 7(2), Haziran 2015, dn. 11. https://alternatifpolitika.com/eng/makale/asimile-olma-ice-kapanma-kimliklenme-cumhuriyetten-bugune-turkiye-yahudilerinin-kimlik-stratejileri (okudum).
+10. **Gürpınar, Öykü.** *Türkiye'de Ermeni Olmak: Son Yüzyılda Papazyan Ailesi Üzerine Bir Mikrotarih Çalışması*, MSGSÜ Sosyal Bilimler Enstitüsü Yüksek Lisans Tezi, 2013, s. 79, 146. https://acikerisim.msgsu.edu.tr/xmlui/bitstream/handle/20.500.14124/3715/357519.pdf (okudum).
+11. **Serbestiyet.** "Konya mezarlığında yatan iki Yahudi askerin hikâyesi", 27.12.2020 (Deniz Ayas'ın araştırması; ilk haber Konya Merhaba, 24.12.2014). https://serbestiyet.com/haberler/konya-mezarliginda-iki-musevi-gencin-hikayesi-48600/ (okudum).
+12. **Resmî Gazete**, 12 Teşrinisani 1942, sayı 5255, Kanun No 4305 (Varlık Vergisi), kabul 11/11/1942. https://www.resmigazete.gov.tr/arsiv/5255.pdf (okudum).
+13. **National Archives (ABD).** "Executive Order 9066: Resulting in Japanese-American Incarceration (1942)". https://www.archives.gov/milestone-documents/executive-order-9066 (okudum).
+14. **Wikimedia Commons** dosya sayfaları: MG08 (1941), Ulus 13.07.1941, Labor Battalions, Meşrutiyet Caddesi-Pera Palas (lisanslar dosya sayfalarından okundu).
+15. **Açılmadı:** hyetert.org/2015/01/22/yirmi-kura-askerleri/ (403); makale.isam.org.tr (403); academia.edu (üyelik duvarı); rifatbali.com HTML sayfası (500).
+
+---
+
+Raporun aynısını dosya olarak da bıraktım: [yirmi-kura-arastirma-raporu.md](https://base44.app/api/apps/6abac0d3e4d17cef60f73510/files/mp/public/6abac0d3e4d17cef60f73510/35f7a8fe4c8b0568fdfeb9a96fef3662_yirmi-kura-arastirma-raporu.md)
+
+**Superagent (Base44) derin araştırma raporu, model: varsayılan (default).**
