@@ -1,6 +1,6 @@
 # #187 Çerkez Ethem (Ethem Bey) — araştırma notu (Claude raporu, Hesap 3, 22.12.2026)
 
-**Özet:** Görsel: internet taraması sürüyor (çalışma 775); depoda 16 aday gözle bakıldı, 10 uygun (tekrar). Doğrulanan iddia 14, çıkarılan 9; okunan kaynak 14. Süre ~100 sn için ~18-20 sahne gerekir.
+**Özet:** 84 aday, 25 kullanılabilir (2 belge: ZAB ve RGZ sayfası), 59 elendi (alakasız, renkli/günümüz, 500 px altı, filigran, dönem dışı, kimliği belirsiz "Anzaur" portresi), bakılmamış 0. Yeni 12, tekrar 11 (TEK1 onayı gerekir; Ethem'in göründüğü iki fotoğraf da #133 tekrarı). Tekrar taraması: 29 aday (kontrol.py gorsel; tur 2 küçük resimle), 7 tekrar + 1 çift. Tarama tam değil: tur 1de 39 sorgudan 33, tur 2de 12 sorgudan 2 (Amman Circassian, Greek army Asia Minor 1921) cevapsız. Eksik sahneler: fidye olayı, 1942 vize yasağı, Ethem'in sürgün/ölüm dönemi (yerine Amman 1933). Doğrulanan iddia 14, çıkarılan 9; okunan kaynak 14. Süre ~100 sn için ~18-20 sahne gerekir.
 
 ## Ben okudum (KIS = kaynak)
 - GCZ = TBMM Gizli Celse Zabıtları, D.1, C.1, 125. İnikat, 29.12.1920, s.272-288 — ben okudum (birincil)
@@ -62,3 +62,8 @@
 
 ## Riskler
 - Topluluk genellemesi yok ("Çerkez" yalnız ad). Bugünkü siyaset yok. Facebook: etnik kavga yorumu riski.
+
+## Görsel listesi (tur 1 + tur 2, Commons adları)
+- Yeni: Circasianans-1920-jpg.jpg (Yunan 11. Tümeni subaylarıyla Çerkez süvariler, ERT logosu kırpılır); Dorylaio.JPG (Eskişehir, Temmuz 1921); Anadolu hediyesi (page 6 crop) (İsmet Paşa 1920); Opening of the Grand National Assembly, 23 April 1920.jpg; Mustafa Kemal Pasha and Refet Pasha at the Ankara Hippodrome in 1921.jpg (LIFE yazısı kırpılır); Kemal Paşa ve İsmet Paşa II. İnönü Muharebesi'nden sonra askerleri teftişte.png; Atatürk Fransız diplomat Franklin Bouillon ve İsmet İnönü ile, Ankara, 13 Haziran 1921.png; Greek Cavalry Asia Minor 1921.jpg; Παπούλας στην Κιουτάχεια.jpg; Eski-Séhir. Une filée du 3ime Corps d' Armée.jpg; Inonu and yahya galip.jpg (geç dönem); King Faisal I mourning procession in Amman's Municipality Square, 1933.jpg (Faysal'ın cenaze alayı; "Amman" dışında bir şey diye sunulmaz)
+- Tekrar: 133_ethem_mk1920, 133_ethem_derekoy, 136_milisler_1920, 136_kuvayi_milliye_1919 (Kilikya), 102_tbmm_dua, 123_meclis_1921, 063_meclis1921, 158_meclis_1920, 123_bnf_angora_yol, 144_refet, 144_ismet_portre
+- Tur 2 dosyaları henüz indirilmedi; indirince tam boyda kontrol.py gorsel yeniden çalışır.
