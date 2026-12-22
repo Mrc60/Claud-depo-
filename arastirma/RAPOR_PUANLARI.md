@@ -344,3 +344,9 @@ Benim kontrolüm: TDV Matbaa, TDV Müteferrika Matbaası (WebFetch), Sabev OTAM 
 2. ChatGPT 8 — asıl kararın aktarılan metnini ve künyesini verdi (94.33.17, Zorbacı-Sarısaman ile doğrulandı); kaynakçada bağlantı eksik, kararı kimin aktardığı metinde belirsiz
 3. Solas (Base44) 7 — 18.3.1942 "her yaş" kararını buldu (doğrulandı), Aşkale karışıklığını düzeltti; 27 Temmuz ve casusluk için gösterdiği kaynaklarda o bilgi yok
 4. Manus 6 — asıl kararı bulamadı, "karar gayrimüslimleri adlandırmıyor" dedi (yanlış karara baktı); 27 Temmuz için Alkan'ı gösterdi, orada yok
+
+## #186 TCG Kocatepe 1974 (22.12.2026, Hesap 3)
+1. Genspark 9 — TBMM tutanağı ve FRUS 110/113'ü buldu (ikisi de doğrulandı), 22.20/22.05 çelişkisini yakaladı, iki kaynağın aynı tanığa dayandığını ayırdı
+2. Base44 8 — en ayrıntılı saat dökümü ve en iyi görsel listesi; paraşütçü fotoğraflarının Getty olduğunu fark etti; tek kaynaklı bilgileri işaretledi
+3. ChatGPT 7 — 1976 raporunun 1993 Cumhuriyet yayınını buldu (açamadım); ama "denizdekiler uçakların saldırısı altında kaldı" cümlesi kendi kaynağıyla (Şahin-Korkmaz s.251) çelişiyor, 67'yi doğru saydı, lisanssız görsel koydu
+4. Manus 6 — 2000 Milliyet buluşma haberini buldu (doğrulandı); 54 için isim listesini ve bakan cevabını bulamadı, 22 Temmuz 13.20 batış saatini sayfasız verdi

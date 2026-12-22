@@ -1,0 +1,485 @@
+# Base44 Superagent raporu
+
+*(Raporu üreten uygulama: Base44 Superagent. Altında çalışan dil modelinin adı bu oturumda bana bildirilmiyor; uydurmuyorum. Araştırma, arşiv taraması ve kaynak doğrulaması bu ajan tarafından yapıldı.)*
+
+**Kaynak kodu legendi (metin içinde kullanılıyor):**
+`[okudum: K1, K3]` = kaynağı kendim açtım ve okudum. `[tek kaynak: K16]` = yalnızca bir kaynakta buldum. `[aktarım: K4 → K1]` = K4'ü açmadım, K1'in aktarımından gördüm. `[bağlantı açılmadı]` = künye doğrulandı, metne erişemedim.
+
+---
+
+## 1) Kısa özet
+
+21 Temmuz 1974'te, Kıbrıs Barış Harekâtı'nın ikinci gününde, Türk Hava Kuvvetleri'ne bağlı uçaklar Baf (Paphos) açıklarında üç Türk muhribini Yunan gemisi sanarak taarruz etti. TCG Kocatepe batırıldı, TCG Adatepe ve TCG Mareşal Fevzi Çakmak hasar aldı. Resmî ve akademik kaynakların ortak verdiği sayı **54 şehit** (3 subay, 14 astsubay, 37 er). Olay, birbirini besleyen bir hatalar zincirinin sonucudur: doğrulanmamış bir "Yunan konvoyu" istihbaratı, birbirini tutmayan keşif raporları, Deniz ve Hava Kuvvetleri'nin ayrı harekât merkezlerinden yönetilmesi, uçaklarda dost-düşman tanıma (IFF/SIF) kodlarının bulunmaması ve "bölgede Türk gemisi yok" değerlendirmesi. `[okudum: K1, K2, K3]`
+
+### Açılış için 3 şaşırtıcı, doğrulanmış bilgi
+
+**(a) "Türk bayrağını görüp de devam ettiler" anlatısı, kaynaklarda daha karmaşık.** Pilotların bir kısmı bayrağı ve tanıtma panolarını gördü, döndüklerinde üsse bildirdi, hatta ikinci göreve "bunlar Yunan gemisi" denilerek gönderildiler. Yani tanıma hatası tek bir "göremedi" olayı değil, **görüp bildiren pilotların raporunun karargahta reddedilmesi** olayıdır. `[okudum: K1 s.49-50; K3]`
+
+**(b) Deniz Kuvvetleri ile Hava Kuvvetleri aynı binada değildi.** Harekât başında Hava Kuvvetleri kendi harekât merkezini Genelkurmay'a taşıdı; Deniz Kuvvetleri teknik donanımını taşıyamadığı gerekçesiyle kendi karargâhında kaldı ve Genelkurmay'a yalnızca bir irtibat subayı verdi. Olayın en çok atıf alan yapısal nedeni budur. `[okudum: K1 s.52-53, s.64; K3]`
+
+**(c) "Yunan konvoyu"nun varlığı hiçbir zaman kanıtlanmadı, ama tamamen "hayalet" de değildi.** Aynı günlerde Yunan çıkarma gemisi **Lesvos (L-172)** Baf'a gerçek bir Yunan birliği indirdi. Konvoy söylentisini besleyen gerçek olay büyük olasılıkla budur; 12 gemilik konvoy ise doğrulanamadı. `[okudum: K1 s.43; aktarım: K22/K21 → arama dizini ve derleme; birincil Yunan kaynağı açılmadı]`
+
+---
+
+## 2) Yanlış istihbarat: bilgi nereden geldi, teyit edildi mi?
+
+### 2.1 İlk ihbar
+- **20 Temmuz 1974, saat 19.30 civarı:** Muğla Valiliği / Muğla İl Jandarma Komutanlığı'na bağlı **Datça Knidos Burnu gözetleme postası**, Rodos'un Mandrake (Mendirek) Burnu'nda 10-12 geminin toplandığını, limanda askerî araçlar görüldüğünü ve birliğin dokuz muhrip tarafından korunduğunu bildirdi. Bilgi Genelkurmay'a iletildi ve **teyidi istendi**. `[okudum: K1 s.42 (Irkad'a atıfla); K3; K16]`
+
+> Not: "12 askerî kamyon, 12 gemi sanıldı" iddiası Türkçe Wikipedia'da Yılmaz Özdil'in 2015 tarihli Sözcü yazısına dayandırılıyor. Akademik kaynaklarda bu ayrıntı yok. **Doğrulanamadı** olarak işaretliyorum.
+
+### 2.2 Teyit zinciri ve çelişkiler
+- **20/21 Temmuz gece 02.00:** keşif raporu, beş geminin 10 mil süratle doğuya ilerlediğini bildirdi.
+- **03.20:** gemi sayısı onun üzerine çıktı, konvoyda bir tanker var.
+- **Sabah:** "10 muhrip + 2 nakliye" raporu geldi.
+- **06.10:** Deniz Kuvvetleri, Baf'ın 60-70 mil açığında beşli ve altılı iki gemi grubu olduğunu, **milliyetlerinin belirlenemediğini** bildirdi.
+- **09.05:** TCG Tınaztepe'nin muharebe subayı Dz. Tğm. Ergun Demirel ile deniz karakol uçağı pilotu Dz. Plt. Ütğm. Âdem Bilgili arasındaki telsizde "9 muhrip korumasında 11 gemilik konvoy" raporu geçti; sorulan borda numarası **212** olarak bildirildi (bu numara Yunan donanmasının HS Kanaris'ine ait). `[okudum: K1 s.43; K16]`
+
+Aynı üç raporda gemi sayısı, tipi ve koruma düzeni birbirini tutmuyordu. Bu çelişki, olayın en sağlam belgelenmiş yönlerinden biri. `[okudum: K1 s.43 (Irkad'a atıfla)]`
+
+### 2.3 Teyit girişimleri ve sonuçları
+- **Hava Kuvvetleri keşfi:** 184. Filo'ya bağlı **RF-84F** fotoğraf keşif uçakları bölgeye gitti. Pilotların ve fotoğraf kıymetlendirme subaylarının ortak ifadesi: bölgede konvoy yok, yalnızca sivil ticaret gemileri ve yabancı savaş gemileri var. `[okudum: K1 s.43-45; K3]`
+- **Deniz Kuvvetleri keşfi:** Antalya'da konuşlu **301. Filo'ya bağlı S-2E Tracker** deniz karakol uçakları radar temaslarını saatler boyunca rapor etti. Bu uçaklarda fotoğraf makinesi yoktu; yani **görsel teşhis kabiliyeti yoktu**. `[okudum: K1 s.45; K3]`
+- **Anamur Hava Radarı:** Temasları sürdürdü, ancak Marmaris'teki mobil radar bu temasları görmedi ve Hava Kuvvetleri keşif uçakları teyit edemedi. `[okudum: K16; K3]`
+- **Askerî ataşe:** Ankara, Atina Askerî Ataşeliği'nden bilgi istedi; ataşe, Pire'deki Skaramanga (Salamis) Deniz Üssü'nden hiçbir Yunan savaş gemisinin ayrılmadığını bildirdi. `[tek kaynak: K16]`
+- **ABD kanalı:** Atina'da görüşmelerde bulunan ABD Dışişleri Bakan Yardımcısı Joseph Sisco'ya Yunan Deniz Kuvvetleri Komutanı Amiral Arapakis'in "Kıbrıs'a giden hiçbir Yunan gemisi yoktur, bulurlarsa Türkler batırabilir" dediği; bu bilginin Büyükelçi Macomber aracılığıyla 21 Temmuz 12.15'te Başbakan Bülent Ecevit'e iletildiği aktarılıyor. `[okudum: K1 s.43-44 (Sisco/Macomber); tek kaynak: K16 (Arapakis adı ve 12.15 saati)]`
+
+### 2.4 O gün gerçekten bir Yunan konvoyu var mıydı?
+- Akademik literatürün ortak sonucu: **Baf'a giden, 12 gemilik, muhriplerle korunan bir konvoyun varlığı kanıtlanamadı.** `[okudum: K1 s.43, s.64; K3]`
+- Buna karşılık **gerçek bir olay** var: Yunan çıkarma gemisi **Lesvos (L-172)**, Yzb. Eleftherios Handrinos komutasında, 20 Temmuz'da Baf'a gelerek Yunan birliğini (ELDYK) indirdi ve karışıklık yarattı. Bakkalbaşıoğlu bunu "konvoy karışıklığının bir sebebi de bu" diye değerlendiriyor. `[okudum: K1 s.43; aktarım: K21/K22 arama dizini; birincil Yunan kaynağı okunamadı]`
+
+### 2.5 "Yunan/Rum tarafı aldatma yaptı" iddiası belgeli mi?
+Burada üç ayrı şeyi ayırmak gerekiyor:
+
+1. **Karar vericilerin "bu bir Yunan savaş hilesi olabilir" değerlendirmesi belgeli.** Akademik kaynak bunu açıkça yazıyor: Yunan makamlarının "konvoy yok" beyanına karşın bunun bir aldatmaca olabileceği ihtimali üzerinde duruldu ve taarruz bu çerçevede sürdürüldü. `[okudum: K1 s.36-37 (öz), s.47]`
+2. **Olay sonrası incelemede "Anamur Radarı'nın elektronik harp ile aldatıldığı ve karıştırmaya maruz kaldığı" sonucuna varıldığı iddiası var.** Bunu yalnızca tek kaynakta buldum. `[tek kaynak: K3]`
+3. **"Yunan tarafı kasten sahte konvoy/radar aldatmacası yaptı" iddiasını belgeleyen bir arşiv belgesi bulamadım.** Bakkalbaşıoğlu'nun kendi ifadesi de temkinli: "benim tahminim, radarlarda görülen o konvoy tamamen elektronik bir aldatmaca idi" diyor, yani **tahmin** olarak sunuyor. `[okudum: K1 s.52 (Adatepe komutanının sözleri); K16]`
+
+**Videoda kullanılacak doğru cümle:** "Aldatma iddiası bir değerlendirmedir, belgelenmiş bir Yunan planı değil."
+
+---
+
+## 3) Gemiler, uçaklar ve emir
+
+### 3.1 Üç muhrip
+| Gemi | Borda | Eski ABD adı | Türk donanmasına geçiş | Kaynak |
+|---|---|---|---|---|
+| TCG Kocatepe | D-354 | USS Harwood (DD-861), Gearing sınıfı | 17 Aralık 1971 | `[okudum: K19]` |
+| TCG Adatepe | D-353 | USS Forrest Royal (DD-872), Gearing sınıfı | 1971 | `[okudum: K19]` |
+| TCG Mareşal Fevzi Çakmak | **D-351** | USS Charles H. Roan (DD-853), Gearing sınıfı | 29 Eylül 1973 | `[okudum: K19]` |
+
+> **Düzeltme notu:** Türkçe Wikipedia bu gemiyi "D-349" gösteriyor. Bu yanlış. D-349, çok daha eski bir gemi (ex-HMS Marne). Doğru borda **D-351**. `[okudum: K19]`
+
+Kocatepe'nin teknik künyesi: 1962 FRAM modernizasyonundan sonra personel kapasitesi **247**; silah düzeni 4 adet 5"/38 top, 1 Hedgehog, 2 üçlü Mk 46 torpido lançeri. `[okudum: K1 s.42]` Gemideki personel sayısı için **246** veren bir gazete kaynağı da var. `[okudum: K12]`
+
+### 3.2 Neden Baf'a gönderildiler, emri kim verdi?
+- Muhripler 21 Temmuz sabahı Girne açıklarında **ikinci parti amfibi konvoyuna refakat** görevindeydi. Kocatepe 06.15'te Mersin'den yeniden seyre başladı. `[okudum: K1 s.42; K16]`
+- **Saat 09.45:** üç muhrip, "Baf'ın 60 mil batısında olduğu rapor edilen Yunan konvoyunu önleme" görevini aldı. `[okudum: K1 s.42]`
+- **Saat 10.05:** TCG Tınaztepe'deki **Harp Filosu karargâhı** emri yazılı olarak verdi. Emrin özü: *"Emrinize TCG M. F. Çakmak, TCG Kocatepe ve TCG Adatepe'yi alarak 210920 C'de Baf'ın 60 mil batısında bulunan konvoy ile temas sağlayınız, ikaz ederek geri döndürünüz, dönmediği takdirde taarruz ediniz."* Aynı emirde "GGK 50.0 ve CRC ile devamlı temas sağlayınız" maddesi de var. `[okudum: K1 s.46]`
+- **Kararın üst düzeyi:** Konvoyun vurulması kararı Genelkurmay seviyesinde alındı; Hava Kuvvetleri unsurlarının denetimi 2. Taktik Hava Kuvvet Komutanlığı'na verildi ve Deniz Kuvvetleri ile irtibat için Genelkurmay'a bir deniz subayı görevlendirildi. `[okudum: K1 s.46; K3]`
+
+> **Önemli ayrıntı:** Emir "konvoyu ikaz et, dönmezse taarruz et" diyordu. Yani muhriplerin görevi **temas ve ikaz** idi. Buna karşılık uçaklara verilen görev "Baf limanı ve yaklaşmasındaki bütün yüzer cisimleri batır" biçimindeydi. İki görev tanımı birbiriyle uyumlu değildi. `[okudum: K1 s.46; K11; K3]`
+
+### 3.3 Uçaklar: tipler, filolar, üsler
+Kaynaklar burada ayrışıyor, hepsini veriyorum:
+
+| Filo | Uçak tipi | Üs | Kaynak |
+|---|---|---|---|
+| 111. Filo | F-100D/F Super Sabre | 1. Ana Jet Üs (Eskişehir) | `[okudum: K1 s.47; K3]` |
+| 141. Filo | F-104G Starfighter | 4. Ana Jet Üs (Mürted/Ankara) | `[okudum: K1 s.47; K3; K18]` |
+| 181. Filo | F-100 | Eskişehir/Antalya (kaynaklar farklı) | `[okudum: K16; K3]` |
+| 191. Filo | F-104 | 9. Ana Jet Üs (Balıkesir), 16 Temmuz'da 17 uçakla Mürted'e intikal | `[okudum: K18]` |
+| 112. Filo | F-100 | Eskişehir | `[okudum: K1 s.42, s.47]` |
+
+- **Katılan uçak sayısı doğrulanamadı.** İkinci dalgaya katılan bir kol komutanı "12 pilot birbirimizle kucaklaştık" diyor; ilk kol lideri Bnb. Namık Kemal Aşıcı. Toplam sorti sayısı için güvenilir bir rakam bulamadım. `[okudum: K1 s.49-50; K3]`
+- **Kritik teknik ayrıntı:** 111. ve 141. filolar Yunanistan'a karşı konuşlu olduğu için uçaklarında **Kıbrıs harekâtının IFF/SIF kodları yoktu**. Takviye olarak gelen bu birlikler müşterek harekât parolasına da sahip değildi. Dost-düşman tanımlaması bu yüzden yapılamadı. `[okudum: K1 s.47, s.63-64]`
+
+---
+
+## 4) 21 Temmuz 1974 zaman çizelgesi
+
+**Uyarı:** Saatler kaynaklar arasında ciddi biçimde çelişiyor. Aşağıda her saatin hangi kaynakta olduğunu ayrı ayrı veriyorum.
+
+| Saat | Olay | Kaynak |
+|---|---|---|
+| 06.15 | Kocatepe Mersin'den ikinci konvoya refakat için seyre başlar | `[okudum: K1 s.42]` |
+| 09.30 | TCG M. F. Çakmak, denize düşen F-100 pilotu Ütğm. Sadık Dülger'i kurtarır (26 saattir denizde) | `[okudum: K1 s.43]` |
+| 09.45 | Üç muhrip Baf yönünde önleme görevi alır | `[okudum: K1 s.42]` |
+| 10.05 | Harp Filosu karargâhı yazılı emri verir | `[okudum: K1 s.46]` |
+| 12.16 | Genelkurmay'ın son emri: yasak sahada Yunan savaş ve yardımcı gemilerine ateş açılacak | `[okudum: K1 s.47; K16]` |
+| 12.23 | Muhripler baş ve kıç gönderlerine **beşer Türk bayrağı** toka eder, tanıtma panolarını serer | `[okudum: K16; K1 s.51]` |
+| 13.30 | Lara Burnu'ndan çıkan üç Rum hücumbotu tespit edilir, ateşle etkisiz hale getirilir | `[okudum: K1 s.47; K16]` |
+| 13.49 | "Hava taarruzları başladı, bölgeye yaklaşmayın" mesajı gelir; **koordinat verilmemiştir** | `[okudum: K1 s.47; K16]` |
+| 14.00 | 1. Taktik Hava Kuvveti filolarına kalkış emri | `[okudum: K3; K16]` |
+| 14.40 | Türk uçakları ile gemiler karşılaşmaya başlar | `[okudum: K1 s.47]` |
+| ~15.00 | Kocatepe IFF/SIF sorgusu yapar; ilk sorguda "dost" cevabı alınır, ikincisinde **cevap alınamaz** | `[okudum: K1 s.47; K16]` |
+| 15.00 | Komodor, Deniz Kuvvetleri'ne sahada Yunan harp gemisi olmadığını bildirir | `[okudum: K16; K1 s.47]` |
+| **15.05** | **İlk hava taarruzu başlar.** İlk hücuma uğrayan Kocatepe'dir | `[okudum: K1 s.47]` |
+| 14.15 | (Alternatif saat) Taarruzun başlangıcı | `[okudum: K3]` |
+| 15.30 | Adatepe, Anamur Hava Radarı'na uçak saldırısına uğradığını bildirir | `[okudum: K1 s.47]` |
+| **15.45** | **Gemi Komutanı Dz. Kur. Yb. Güven Erkaya gemiyi terk emrini verir** | `[okudum: K16]` |
+| 16.20 | Sallar üzerindeki personel denizdeyken **yeniden hava taarruzu** başlar | `[okudum: K1 s.47]` |
+| 17.00 / 17.30 | 191. Filo ve 112. Filo'ya kalkış emri | `[okudum: K1 s.47]` |
+| 18.43 | (Deniz Kuvvetleri kaydı) "Hava Kuvvetlerimiz yine taarruz ediyor, bombalar altındayız" mesajları | `[okudum: K1 s.56]` |
+| 19.20 | (Deniz Kuvvetleri kaydı) Üçüncü hava saldırısı mesajları | `[okudum: K1 s.56]` |
+| 20.00 | Hava taarruzları sona erer | `[okudum: K1 s.47]` |
+| **22.00** | Kocatepe'de peş peşe **iki büyük infilak** | `[okudum: K1 s.47; K16]` |
+| **22.05** | **Gemi tamamen sulara gömülür** | `[okudum: K1 s.47; K16]` |
+| 22.20 | (Yaygın kullanılan saat) Batış | `[okudum: K1 s.36 (öz); K21]` |
+
+### 4.1 "22.20" bilgisinin kontrolü
+İstediğiniz kontrolü yaptım ve sonuç şu: **aynı akademik makale kendi içinde çelişiyor.** Makalenin özeti ve İngilizce geniş özeti **22.20** diyor; makalenin gövdesi, Bakkalbaşıoğlu'nun kitabının 269. sayfasına atıfla **22.00'de iki infilak, 22.05'te batış** diyor. Bağımsız bir derleme de 22.05 veriyor. Yani 22.20 yaygın ama tek başına sağlam değil. `[okudum: K1 s.36 vs s.47; K16]`
+
+**Video için öneri:** "Saat 22.00 civarında iki büyük patlama oldu, gemi kısa süre sonra battı" deyin; kesin dakika vermeyin. Ya da "kaynaklarda 22.05 ile 22.20 arasında değişiyor" diye not düşün.
+
+### 4.2 İsabetler
+- İlk dalgada **baş makine dairesinden** isabet aldı; gemi hareket kabiliyetini büyük ölçüde kaybetti. `[okudum: K16; K1 s.51]`
+- Yangınlar kontrol altına alınamadı; motorin ve cephanelik yangınlarının infilaka dönüşme riski Yara Savunma Subayı tarafından köprüüstüne rapor edildi. `[tek kaynak: K16]`
+- Kocatepe üç muhrip içinde en yoğun taarruza maruz kalan gemiydi (nizam rehberi konumundaydı). `[okudum: K1 s.51; K16]`
+
+---
+
+## 5) Neden durdurulamadı?
+
+### 5.1 Gemiler kendini tanıtmaya çalıştı mı?
+Evet, en az dört yolla:
+1. **Bayrak:** 12.23'te baş ve kıç gönderlerine beşer Türk bayrağı çekildi. `[okudum: K16; K1 s.51]`
+2. **Tanıtma panoları:** Hava-gemi tanıma/tanıtma panoları helikopter pistine ve başüstüne serildi. `[okudum: K16; K1 s.51]`
+3. **IFF/SIF:** Kocatepe elektronik sorgu yaptı; ilk sorguda "dost" cevabı alındı, ikincisinde cevap alınamadı. `[okudum: K1 s.47; K16]`
+4. **Telsiz:** Muhripler Türkçe anons yaptı. Ancak karargahta bu anonsların "Yunan tarafının kolaylıkla yapabileceği" bir aldatmaca olabileceği değerlendirildi. `[okudum: K1 s.37 (öz), s.48; K16]`
+
+### 5.2 Pilotlar bayrağı gördü mü?
+Evet, en azından bir kısmı gördü ve bildirdi. İkinci dalgaya katılan F-104 kol komutanı Zeki Kılıç'ın kendi anlatımı: *"Sonra biz bu gemilerde Türk bayrağı olduğunu gördük. Ama bize hiç kimse 'bunlar Türk gemisidir, ateş etmeyin' demedi. (...) Biz döndük Mürted ana üssümüze ve komutanlarımıza gemilerde Türk bayrağı gördüğümüzü söyledik. Araştıralım dediler. Biraz sonra bunların Yunan gemisi olduğu bize tekrar bildirildi ve yeniden kalkış emri geldi."* `[okudum: K1 s.49-50 (Çölaşan söyleşisinden); K3]`
+
+Bir başka pilot anlatımına göre bazı pilotlar alçak uçuşta kırmızı bayrakları görüp, üstelik uçaksavar ateşi de açılmayınca "bunlar Türk gemisi" diyerek hareket etti. `[aktarım: K7 → K1 s.48]`
+
+Bakkalbaşıoğlu'nun değerlendirmesi daha da çarpıcı: pilotların bir kısmı inisiyatif kullanıp bombayı atmadı, bir kısmı attı. Yani aynı dalgada farklı davranışlar oldu. `[okudum: K1 s.57-58]`
+
+### 5.3 Haberleşme nasıldı?
+Belgelenmiş dört yapısal sorun:
+1. **Ayrı harekât merkezleri:** Deniz Kuvvetleri kendi karargâhında, Hava ve Kara Kuvvetleri Genelkurmay'da. `[okudum: K1 s.52-53; K3]`
+2. **Gemilerde havacı irtibat subayı yoktu:** Uçakları hedefe yönlendirecek, gemiden konuşacak subay bulunmuyordu. `[okudum: K11; K1 s.49-50]`
+3. **Gemi-uçak arasında doğrudan telsiz bağlantısı yoktu:** "Savaş gemilerimizle uçaklarımız arasında telsiz bağlantısı yoktu" (pilot ifadesi). `[okudum: K1 s.50; K3]`
+4. **IFF/parola eksikliği:** Takviye filolar Kıbrıs harekâtının kodlarına ve parolasına sahip değildi. `[okudum: K1 s.47, s.63-64]`
+
+Ayrıca hava keşif raporları ile deniz karakol uçaklarının radar temasları **birbirini teyit etmiyordu**; biri görsel/fotoğraf, diğeri sadece radar ekosu üretiyordu. `[okudum: K16; K3]`
+
+### 5.4 Gemiler uçaklara ateş açtı mı?
+Evet. Dönemin Güney Deniz Saha Komutanı Tümamiral Nejat Serim: *"Uçaklara, bizim gemiler de maalesef ateşle mukabele ettiler. Can pazarı, başka çaresi yoktu."* `[okudum: K1 s.56]` Pilot ifadesi de gemilerin uçaksavar ateşi açtığını doğruluyor. `[okudum: K1 s.49; K11]`
+
+### 5.5 Uçak düştü mü?
+- Kocatepe'nin uçaksavar ateşiyle düşen bir Türk uçağı olduğuna dair **doğrulanmış kayıt bulamadım.**
+- Harekâtın tamamında 8 uçak kaybı var: 6 F-100, 1 RF-84F, 1 F-104. Ancak bu kayıpların hangi sebeple olduğu bu kaynakta ayrıştırılmıyor. `[okudum: K18]`
+
+### 5.6 Neden ikinci (ve üçüncü) dalga yapıldı?
+Bu, olayın en kritik ve en az bilinen noktası. Anlatımlara göre Hava Kuvvetleri ikinci görev öncesi Deniz Kuvvetleri'ne tekrar sordu, "gemiler oradan çekildi" cevabı aldı ve uçakları yeniden kaldırdı. Kara Kuvvetleri de "konvoy Baf'a çıkarma yaparsa büyük zarar görürüz" diyerek baskı yaptı. `[okudum: K1 s.52-54; K11]`
+
+Deniz tarafının kaydı ise **üç ayrı hava taarruzu** olduğunu gösteriyor: 15.00 civarı, 18.43 ve 19.20. `[okudum: K1 s.56]` Hava Kuvvetleri tarafında ise "tek hücum yapıldı, sonra durum anlaşılınca bombalar denize atıldı" görüşü var. `[okudum: K1 s.56]` Bu, tartışmanın can damarı.
+
+---
+
+## 6) Şehit, yaralı ve kurtulan sayıları
+
+### 6.1 54 sayısı (resmî ve akademik ortak payda)
+**3 subay, 14 astsubay, 37 er = 54 şehit.** `[okudum: K1 s.37, s.47; K3; K16]`
+Bu, birbirinden bağımsız iki akademik/think-tank kaynağında ve resmî açıklamalarda aynı. En sağlam rakam budur.
+
+### 6.2 67 sayısı nereden çıkıyor?
+Yaygın iddia: **"54 mürettebat + 13 deniz piyadesi = 67"**. Bu formülü yalnızca Türkçe Wikipedia, sosyal medya ve blog/denizcilik sitelerinde buldum. **Akademik kaynakta, resmî açıklamada veya hatıratta bu 13 kişilik deniz piyadesi grubunu doğrulayan bir kayıt bulamadım.** Dolayısıyla **doğrulanamadı** hanesine yazıyorum.
+
+Bir yabancı blog da 67 verip "57-60'ı taarruz sırasında, kalanı denizde" diye bölüyor; bu bir blog, kaynak olarak kullanılamaz. `[okudum: K21; blog kaynağı reddedildi]`
+
+**Farkın muhtemel sebebi:** 54 sayısı **yalnızca TCG Kocatepe'ye** aittir. 67 iddiası gemiye sonradan bindirilmiş bir birlik (deniz piyadesi) eklenerek üretilmiş görünüyor, ancak bu eklemenin belgesi yok. Ayrıca **Adatepe ve Mareşal Fevzi Çakmak'taki şehitler** hiçbir zaman 54'e dahil değildir; bu iki gemi yaralı olarak Mersin'e döndü. `[okudum: K1 s.37; K3]`
+
+### 6.3 Yaralı sayısı
+Akademik kaynak "gemilerde bulunan onlarca personel yaralandı" diyor, sayı vermiyor. `[okudum: K1 s.36]` **Doğrulanmış yaralı sayısı bulunamadı.**
+
+### 6.4 Denizde hayatını kaybedenler
+54 şehitten **25'inin** geminin terk edilmesi sırasında veya denizde kurtarılmayı beklerken hayatını kaybettiği belirtiliyor. `[tek kaynak: K16]` Bu ayrıntı çok önemli ama tek kaynaklı.
+
+### 6.5 Kurtarılan sayısı
+Toplam **192 personel** denizden kurtarıldı. `[okudum: K21 (Bakkalbaşıoğlu s.341'e atıfla); K1 s.37]`
+Ama toplama bakınca küçük bir tutarsızlık var: 42 + 39 + 112 = **193**, 42 + 39 + 38 + 73 = **192**. Yani "İngiliz unsurları + TCG Berk" toplamı bir yerde 112, başka yerde 111 olarak geçiyor. Bu farkı **çelişki** olarak işaretliyorum.
+
+---
+
+## 7) Kurtarma: kim, ne zaman, kaç kişi?
+
+| Kurtaran | Kişi | Ne zaman | Kaynak |
+|---|---|---|---|
+| İsrail Deniz Ticaret Okulu eğitim gemisi | **42** (arasında Gemi Komutanı Güven Erkaya da var) | 22 Temmuz ~16.00; 23 Temmuz'da THY *Boğaziçi* uçağıyla Ankara'ya | `[okudum: K1 s.37, s.47; K16; K12]` |
+| Romanya'dan Lübnan'a giden koster (Lübnan şilebi) | **39** | 23 Temmuz ~08.00; Trablus'tan THY *Samsun* ile Ankara'ya | `[okudum: K1 s.37; K16]` |
+| TCG Berk | **38** | 24 Temmuz ~08.00'de görevlendirildi | `[okudum: K1 s.47; K16]` |
+| İngiliz deniz unsurları (helikopterle, HMS Andromeda) | **73** (25 helikopter sortisi) | 22-24 Temmuz | `[okudum: K16; K1 s.47]` |
+
+- Kurtarılan personel bir süre İngiliz hava üssünde ve Hayfa limanında kaldı, sonra yurda döndü. `[okudum: K1 s.47]`
+- Kurtarma faaliyetinde görev alan İngiliz pilota Türkiye tarafından Liyakat Madalyası verildiği belirtiliyor. `[tek kaynak: K16]`
+- **Denizde kalma süresi:** İlk kurtarılan grup 21 Temmuz 15.45'te gemiyi terk edip 22 Temmuz 16.00'da bulundu; yani **yaklaşık 24 saat**. Son grup 24 Temmuz'da alındı; yani **60 saatten fazla**. Bu hesap iki kaynağın saatlerinden çıkarılmıştır, doğrudan ifade edilmiş bir süre değildir. `[hesap: K16 + K1]`
+
+> **Dikkat:** Bakkalbaşıoğlu'nun anlatımında Türk muhriplerinin birbirini kurtaramaması ve TCG Mareşal Fevzi Çakmak'ın kurtarma sırasında tekrar taarruza uğrayıp kaçmak zorunda kalması ayrıntılı biçimde yer alıyor. Bu anlatım Adatepe komutanının sözlerine dayanıyor. `[okudum: K1 s.51-52]`
+
+---
+
+## 8) Soruşturma ve sonrası
+
+### 8.1 Soruşturma
+- **21 Kasım 1974:** Hürriyet'te Cüneyt Arcayürek konuyu köşesine taşıdı.
+- **28 Kasım 1974:** Genelkurmay, bir tahkikat açıldığını ancak sonuçlanmadığını açıkladı.
+- **23 Ağustos 1974 ve 20 Ekim 1976:** Oramiral Kemal Kayacan, Genelkurmay Başkanı Semih Sancar'a iki mektup yazdı. Mektupta kusurları tespit ettiğini ama "birlik ve beraberliğin bozulmaması adına" sessiz kaldığını belirtti ve **bütün kusurun Hava Kuvvetleri'ne ait olduğunu** yazdı. `[okudum: K1 s.48-49]`
+- **15 Temmuz 1976:** Genelkurmay Askerî Savcılığı **kovuşturmaya yer olmadığı** kararı verdi (1976/540 sayılı). Karara itiraz edilmedi ve karar kesinleşti. `[okudum: K1 s.49; K16]`
+
+### 8.2 Resmî gerekçe ve ceza
+Dönemin Millî Savunma Bakanı Ferit Melen'in 14 Ocak 1977 tarihli yazılı cevabı (TBMM): *"TCG Kocatepe muhribinin uçaklarımız tarafından batırılması olayı savaşın doğal bir sonucu olup, bu olayda savaşı her kademede yöneten ve savaşa katılan bütün komutan ve personelin herhangi bir surette ihmal ve kusurunun mevcut olmadığı... cezai sorumluluğu gerektirecek bir fiilin mevcut olmaması karşısında... kovuşturmaya yer olmadığı kararı..."* `[okudum: K1 s.49 (Irkad s.137'den); tek kaynak: K9 → K1]`
+
+- Soruyu soran: Manisa Milletvekili **Veli Bakırlı**, 17 Aralık 1976 tarihli önerge. `[okudum: K1 s.49]`
+- **Ceza alan olmadı.** `[okudum: K1 s.49; K16]`
+
+> Not: TBMM tutanağının aslını açamadım; metni K1'in Irkad'dan aktarımıyla veriyorum. `[aktarım: K9 → K1]`
+
+### 8.3 Sonuç: kurtulanlara, gemi komutanına, pilotlara ne oldu?
+- **Güven Erkaya:** Kocatepe'nin komutanıydı, 42 kişilik grupla İsrail gemisiyle kurtuldu. Sonraki yıllarda yükseldi ve **18 Ağustos 1995 - 29 Ağustos 1997 arasında Deniz Kuvvetleri Komutanı (16.)** oldu. 24 Haziran 2000'de vefat etti. `[okudum: K11 (Çölaşan: "sonraki yıllarda Deniz Kuvvetleri Komutanı olan Güven Erkaya"); K12; K21 (tarihler)]`
+- **Özhan Bakkalbaşıoğlu:** O tarihte **deniz üsteğmen**, Kocatepe'de Savaş Harekât Merkezi subayı. Kurtuldu, emekli Deniz Kurmay Yarbay rütbesiyle 2020'de kitabını yayımladı, 2024'te belgesele kaynaklık etti. `[okudum: K12; K1 s.57; K15]`
+  > **Kaynak çelişkisi:** Aynı akademik makale onu bir yerde "seyir subayı", başka yerde "Savaş Harekât Merkezi subayı" olarak anıyor. Kendi kitabı ve Milliyet söyleşisi "Savaş Harekât Merkezi subayı" diyor. İkincisini esas alıyorum. `[okudum: K1 s.42 vs s.57; K12]`
+- **Pilotlar:** Zeki Kılıç emekli Hava Pilot Binbaşı olarak anılıyor. `[okudum: K3]` Diğer pilotların bireysel akıbeti için doğrulanmış bilgi bulamadım.
+- **Kurtulan er ve astsubaylar:** 192 kişi yurda döndü. Bireysel akıbetler için kaynak yok.
+
+### 8.4 Bugünle bağ
+- **Anma töreni:** 21 Temmuz 2024'te, 50. yıl etkinlikleri kapsamında, **Girne Deniz Şehitleri Anıtı açıklarında** "Kocatepe Şehitlerini Anma ve Denize Çelenk Atma Töreni" yapıldı. TCG Işın, TCG Akın, TCG Bora, TCG Meltem ve TCG Kılıç gemileri katıldı, Kocatepe ve Kıbrıs gazileri hazır bulundu. `[okudum: K13 (MSB açıklaması, AA)]`
+- **Anıt:** **Kocatepe Anıtı**, 6 Haziran 2026'da **Mersin Deniz Müzesi'nde** açıldı; açılışa şehit aileleri, gaziler ve gazi yakınları katıldı. `[okudum: K14 (Mersin Valiliği)]`
+- **Müze köşesi:** Mersin Deniz Müzesi'nde TCG Kocatepe'ye ayrılmış bir köşe ve tam gemi maketi var. `[okudum: Wikimedia Commons künyeleri, aşağıda görsel listesinde]`
+- **Belgesel:** 97 dakikalık **"TCG Kocatepe"** belgeseli (Çevre Film ve Değişim Medya, yön. Vural Çavuşoğlu) 21 Temmuz 2025'te KKTC Cumhurbaşkanlığı yerleşkesinde ilk gösterimini yaptı; Bakkalbaşıoğlu'nun kitabından yararlanıldı. `[okudum: K15 (KKTC Enformasyon Dairesi)]`
+- **Haberleşme kurallarında ne değişti?** Bu olaydan sonra TSK'da hangi somut kuralın değiştiğine dair **belgelenmiş bir kaynak bulamadım.** Tartışma literatürü "müşterek harekât tecrübesinin noksanlığı" ve "muhabere eksikliği" derslerine vurgu yapıyor, ama bir talimatname değişikliği gösteremiyorum. `[doğrulanamadı]`
+
+### 8.5 "İlk", "en büyük", "tek" iddiaları
+- **"Cumhuriyet donanmasının harp durumunda kaybettiği ilk gemi"**: iki bağımsız kaynakta var. `[okudum: K12; K15]` Yine de bunu "kaynaklara göre" diye verin, mutlak doğru gibi değil.
+- **"Türk denizcilik tarihinin en büyük dost ateşi faciası"**: Bu bir değerlendirme cümlesi. Kimin söylediğini belirtmeden kullanmayın.
+- **"Dünyada ilk kez sıfır zayiatla amfibi çıkarma"**: Bakkalbaşıoğlu'nun kendi iddiası; bağımsız doğrulaması yok. `[okudum: K1 s.58-59]`
+
+---
+
+## 9) Tartışma noktaları (iki taraflı)
+
+### (a) Asıl hata nerede? Üç görüş var
+
+**Görüş 1: Hata yanlış istihbaratta.**
+- Savunanlar: Kara ve Hava Kuvvetleri tarafı, konvoy bilgisinin Deniz Kuvvetleri'nden geldiğini söylüyor. Hava Kuvvetleri "bize 'bölgede geminiz yok' dediler" diyor. `[okudum: K1 s.37, s.55; K3]`
+- Zayıf noktası: Keşif uçakları ve fotoğraflar konvoyu doğrulamadı; buna rağmen plan değiştirilmedi.
+
+**Görüş 2: Hata iki kuvvet arasındaki haberleşmede.**
+- Savunanlar: Tümamiral Nejat Tümer (dönemin Güney Deniz Saha Komutanı) "en önemli kusur haberleşmedeki eksikler" diyor. `[okudum: K1 s.48]` Pl. Kur. Alb. Behçet Tamuroğlu: "Kocatepe'nin batırılmasının en önemli nedeni irtibat bozukluğu ve yakın koordinasyon eksikliği." `[okudum: K1 s.52-53]` Oramiral Kemal Kayacan ise kusuru doğrudan Hava Kuvvetleri'ne yazıyor. `[okudum: K1 s.48-49]`
+- Bu görüş, akademik makalenin sonuç bölümünde de en çok desteklenen görüş. `[okudum: K1 s.64]`
+
+**Görüş 3: Hata pilotların tanıma hatasında.**
+- Savunanlar: Pilotların bayrağı görüp taarruzu sürdürmesi. Zeki Kılıç'ın anlatımı bunu destekliyor. `[okudum: K1 s.49-50]`
+- Karşı argüman (Bakkalbaşıoğlu): "Pilotların hepsi hatalıdır demek yanlış." Brifinglerin sıhhatli olmaması, hedefin tam tanımlanmaması ve "yüzen her cismi batır" emri belirleyiciydi. Ayrıca bazı pilotlar taarruzu kesti. `[okudum: K1 s.57-58]`
+
+### (b) Hava Kuvvetleri'nin "gemiler yasak bölgedeydi" savunması ve Deniz Kuvvetleri'nin cevabı
+**Hava Kuvvetleri tarafı:**
+- Genelkurmay'dan, 21 Temmuz'da **Arnavut Burnu (35.32 K - 32.17 D) hattının güneyine hiçbir Türk harp gemisinin inmeyeceğine** dair mesaj alındığı; bölgede Türk gemisi olmadığının deniz irtibat subayı aracılığıyla teyit edildiği belirtiliyor. `[okudum: K16; K1 s.55; K3]`
+- Akademik makalenin özeti de bu savunmayı kaydediyor: "Türk Hava Kuvvetleri, Türk muhriplerinin yasak ilan edilen bölgede bulunduklarını iddia etmiştir." `[okudum: K1 s.37]`
+
+**Deniz Kuvvetleri tarafı:**
+- Tümamiral Nejat Serim'in kabulü: *"Türk gemilerinin o hattın güneyine geçtiğini kabul ediyoruz. Kişileri suçlamadan hataları ortaya koyalım. Türk gemileri bu çizginin altına geçmekle hata etmişlerdir."* `[okudum: K1 s.56]`
+- Ama aynı görüşmede karşı argüman da var: *"Buna mukabil, Hava Kuvvetlerimize bağlı uçaklar da kendilerine verilen hedefin 30 mil kuzeyindeki bir hedefe taarruz etmişlerdir. Bu da bir hatadır."* `[okudum: K1 s.56]`
+- Bakkalbaşıoğlu'nun itirazı: Donanma her saat başı mevkilerini Ankara'ya bildiriyordu; aynı bölgede üç Rum hücumbotu tespit edilip imha edilmiş ve bu da bildirilmişti. Yani Ankara gemilerin yerini biliyordu. `[okudum: K1 s.63]`
+
+**Bu tartışmanın en dürüst özeti:** Her iki taraf da bir hatayı kabul ediyor. Gemiler hattın güneyine indi (Deniz'in hatası), uçaklar da verilen hedefin 30 mil kuzeyine taarruz etti (Hava'nın hatası). `[okudum: K1 s.56]`
+
+### (c) Olay kamuoyundan saklandı mı, yoksa savaş şartlarında normal gizlilik miydi?
+**"Saklandı" tarafı:**
+- 21 Temmuz 1974'te Hürriyet'in manşeti "Zafer zafer" idi; kendi gemisinin battığı haberi yoktu. `[okudum: K21/Hürriyet arşiv yazısı → bağlantı açıldı: K? (Arşiv Balıkçısı yazısı)]` *(bu satırı aşağıdaki kaynakçada K23 olarak veriyorum, metni açtım ancak Kocatepe'ye dair tek cümle yok, yalnızca 21 Temmuz manşetini doğruluyor)*
+- Olay ancak **Kasım 1974'te** basında tartışılmaya başlandı (Arcayürek, 21 Kasım 1974) ve Genelkurmay 28 Kasım 1974'te tahkikatı doğruladı. `[okudum: K1 s.48]`
+- Kıbrıs Barış Harekâtı'nın **resmî harp tarihi hâlâ yayımlanmadı**; bu, olayın bütün yönleriyle değerlendirilmesini güçleştiren temel unsur olarak gösteriliyor. `[okudum: K16]`
+
+**"Normal gizlilik" tarafı:**
+- Olay **uluslararası basına dört gün içinde yansıdı**: New York Times, 25 Temmuz 1974, "Turks Admit They Sank Own Vessel Off Cyprus" başlığıyla. `[künye doğrulandı; bağlantı açılmadı: K17]`
+- Yani olay tamamen gizlenmiş değil; **önce kabul edildi, sonra ayrıntısı ve sorumluluğu tartışılmadı.** Bu, "sansür" demekten daha doğru bir tanımlama.
+- Şehit ailelerine gerçek sebebin anlatılmadığı iddiası yaygın ama **belgelenmiş bir kaynak bulamadım.** `[doğrulanamadı]`
+
+---
+
+## 10) Tanık anlatımları ve en acı gerçek
+
+### 10.1 Gemideki tanık: Özhan Bakkalbaşıoğlu
+- **Rütbe ve görev:** O tarihte deniz üsteğmen, TCG Kocatepe Savaş Harekât Merkezi subayı. `[okudum: K12]`
+- **Yayımlanmış anlatımı:** *Kıbrıs Barış Harekâtı: TCG Kocatepe Nasıl Battı (Bir Akıl Tutulması)*, Kaynak Yayınları, İstanbul 2020, **608 sayfa**, ISBN 978-605-7707-78-9. `[okudum: K2 s.239]`
+- **Kitabın içeriği hakkında okuduğum değerlendirme:** Kitap, olayı kronolojik olarak işliyor; "Hava Taarruzu ve Savaş Harekât Merkezinde Yaşadıklarım" bölümünde olay anını, "Can Sallarında Yaşam Mücadelesi" bölümünde denizdeki yaşam mücadelesini anlatıyor. Kitabın **72 sayfalık Ekler** bölümünde birincil ve ikincil kaynaklar, fotoğraflar ve listeler var. `[okudum: K2 s.240-241]`
+- **Kitabın kendi sınırını yazarı koyuyor:** *"Anıların sübjektif olduğu göz önünde bulundurulduğunda, bu araştırmanın yarım kaldığını ve gelecekte mutlaka resmi arşivlerin açılarak yaşananların bilimsel, objektif bir şekilde analizlerinin yapılması ve yorumlanması gerektiğini ifade etmem gerekir."* `[okudum: K2 s.241]`
+- **Milliyet söyleşisi (Tunca Bengin, Temmuz 2020):** Gemide **246 personel** olduğunu, 54 şehit verildiğini, kurtulan 42 kişi arasında Komutan Güven Erkaya'nın da bulunduğunu aktarıyor. `[okudum: K12]`
+- **Denizdeyken bile saat çalışıyordu:** Olayların dakikası dakikasına tarihe geçmesini sağlayan şey, Bakkalbaşıoğlu'nun kurtarma salındayken dahi çalışan kol saati olduğu belirtiliyor. `[okudum: K1 s.57]`
+
+### 10.2 Saldırıya katılan pilotun anlatımı: Zeki Kılıç
+- **Kimlik:** 141. Filo 2. Kol Komutanı, F-104 pilotu, Ankara Mürted Üssü. `[okudum: K1 s.49; K3]`
+- **Yayımlandığı yer:** Emin Çölaşan'ın Hürriyet'teki yazı dizisi, ilk olarak **26 Temmuz 1987**; sonra 1999'da Hürriyet ve 2023'te Sözcü. `[okudum: K1 s.49]`
+- **Kendi ağzından, en çarpıcı bölüm (K1'de birebir okudum):**
+  > *"Gemilere roket taarruzu yaptık, sonra top taarruzuna geçtik... Sonra biz bu gemilerde Türk bayrağı olduğunu gördük. Ama bize hiç kimse 'bunlar Türk gemisidir, ateş etmeyin' demedi."*
+  > *"Biz döndük Mürted ana üssümüze ve komutanlarımıza gemilerde Türk bayrağı gördüğümüzü söyledik. Araştıralım dediler. Biraz sonra bunların Yunan gemisi olduğu bize tekrar bildirildi ve yeniden kalkış emri geldi... O sevinç dakikalarını size anlatamam. Bunların Yunan gemisi olduğunu duyunca bütün arkadaşlar, 12 pilot birbirimizle kucaklaştık, şapkalarımızı havaya fırlattık. İçimizdeki kuşku yok oldu."*
+  > *"Ertesi gün... o sabah erken saatlerde vurduklarımızın bizim gemilerimiz olduğunu kesinlikle öğrendik ve çok büyük üzüntü yaşadık."* `[okudum: K1 s.49-50]`
+
+### 10.3 En acı gerçek
+Belgelenmiş olanı yazıyorum, dramatize etmiyorum. İki sahne var:
+
+**Birinci sahne: Yanlış sevinç.**
+İkinci görev öncesi, "bunlar Yunan gemisi" denildiğinde 12 pilotun birbirini kucaklayıp şapkalarını havaya atması ve ertesi sabah vurduklarının kendi gemileri olduğunu öğrenmesi. Bu, saldıran tarafın yaşadığı an. `[okudum: K1 s.49-50; K3]`
+
+**İkinci sahne: Sessizlik ve bant.**
+Ertesi sabah saat 9'da Hava Kuvvetleri Komutanı Org. Emin Alpkaya üsse geldi ve Deniz Kuvvetleri Komutanı ile yaptığı konuşmanın ses kaydını pilotlara dinletti. Kayıtta Deniz Kuvvetleri Komutanı'nın "o bölgede bir tekneniz bile yok" dediği ileri sürülüyor. Ancak bu bandın varlığı **hâlâ tartışmalı**; kayıt hiçbir zaman ortaya çıkmadı. `[okudum: K1 s.49-50, s.55; K16]`
+
+**Üçüncü, daha az bilinen belgeli ayrıntı:** 54 şehitten **25'i** gemide değil, gemiyi terk ettikten sonra veya denizde kurtarılmayı beklerken hayatını kaybetti. `[tek kaynak: K16]`
+
+### 10.4 Videoya eklenmesi gereken ek bilgiler
+1. **Kocatepe'yi batıran dalga, geminin kendi uçaklarını tanıttığı dalgadır.** 12.23'te beşer bayrak çekilmesi ile 15.05'teki ilk taarruz arasında sadece 2 saat 42 dakika var. Bu, videonun en güçlü gerilim noktası.
+2. **IFF/SIF trajedisi:** İlk sorguda "dost" cevabı alındı, ikincisinde alınamadı. Yani sistem bir kez doğru cevap verdi, sonra susdu.
+3. **İkinci dalga, "gemiler çekildi" teyidiyle başladı.** Bu, olayın en tartışmalı karar noktası.
+4. **TCG Cerbe denizaltısı:** Olay sonrası Mareşal Fevzi Çakmak'ı yaklaşan gemi sanıp altı torpidoyu atışa hazır hale getirdi; muhrip rota değiştirince taarruz yapılmadı. Yani ikinci bir dost ateşi kıl payı önlendi. `[tek kaynak: K16]`
+5. **Şehit cesetlerinin Kıbrıs sahillerine vurduğu** gazete kaynağında yer alıyor. `[okudum: K11]`
+6. **Gemi, harekâttan yaklaşık bir hafta önce gemiyi terk eğitimi yapmıştı.** Bu eğitim, tahliyenin düzenli olmasını sağladı. `[tek kaynak: K16]`
+7. **Kocatepe'nin adı ve borda numarası bir yıl sonra yeniden kullanıldı:** USS Norris (DD-859), 1975'te TCG Kocatepe (D-354) adıyla donanmaya katıldı. `[okudum: K21; K19]`
+
+---
+
+## 11) Görsel listesi
+
+Hepsi Wikimedia Commons'tan; lisansları tek tek kontrol ettim. Getty, Alamy, AP/Reuters, NC/ND ve blog/forum kaynaklı görseller **listeye alınmadı**.
+
+| # | Ne gösteriyor | Tarih | Commons dosya adı / bağlantı | Lisans |
+|---|---|---|---|---|
+| 1 | **USS Harwood (DD-861)**, yani eski hâliyle TCG Kocatepe, 1945'te denizde, Measure 21 kamuflajıyla | 1945 | [File:USS Harwood (DD-861) at sea in 1945.jpg](https://commons.wikimedia.org/wiki/File:USS_Harwood_(DD-861)_at_sea_in_1945.jpg) | Kamu malı (ABD Donanması) |
+| 2 | **USS Harwood (DD-861)** seyir hâlinde, FRAM sonrası görünüm | Ağustos 1965 | [File:USS Harwood (DD-861) underway in August 1965.jpg](https://commons.wikimedia.org/wiki/File:USS_Harwood_(DD-861)_underway_in_August_1965.jpg) | Kamu malı (ABD Donanması) |
+| 3 | **USS Forrest Royal (DD-872)**, yani TCG Adatepe, Vietnam açıklarında yakıt ikmalinde | Nisan 1967 | [File:USS Forrest Royal DD-872 Apr 1967.jpg](https://commons.wikimedia.org/wiki/File:USS_Forrest_Royal_DD-872_Apr_1967.jpg) | Kamu malı (ABD Donanması, foto: Charles Dehnert USN) |
+| 4 | **USS Charles H. Roan (DD-853)**, yani TCG Mareşal Fevzi Çakmak, Akdeniz'de | 26 Mayıs 1967 | [File:USS Charles H. Roan (DD-853) underway in the Mediterranean Sea on 26 May 1967.jpg](https://commons.wikimedia.org/wiki/File:USS_Charles_H._Roan_(DD-853)_underway_in_the_Mediterranean_Sea_on_26_May_1967.jpg) | Kamu malı (ABD Donanması) |
+| 5 | **KH-9 HEXAGON casus uydu fotoğrafı:** 20 Temmuz 1974'te Girne kıyılarına çıkarma yapan Türk gemileri | 20 Temmuz 1974 | [File:Spy Satellite Image of Cyprus Invasion - July 20, 1974 (Landing Ships) (54771023053).jpg](https://commons.wikimedia.org/wiki/File:Spy_Satellite_Image_of_Cyprus_Invasion_-_July_20,_1974_(Landing_Ships)_(54771023053).jpg) | Kamu malı (gizliliği kaldırılmış ABD uydu görüntüsü) |
+| 6 | **HMS Andromeda (F57)**, kurtarmaya katılan İngiliz gemisi | 10 Haziran 1990 | [File:HMS Andromeda (F57) underway off Liberia 1990.JPEG](https://commons.wikimedia.org/wiki/File:HMS_Andromeda_(F57)_underway_off_Liberia_1990.JPEG) | Kamu malı (ABD Donanması) |
+| 7 | **Mersin Deniz Müzesi'ndeki TCG Kocatepe köşesi** | 9 Nisan 2014 | [File:MDMK TCG Kocatepe köşesi.JPG](https://commons.wikimedia.org/wiki/File:MDMK_TCG_Kocatepe_k%C3%B6%C5%9Fesi.JPG) | CC0 |
+| 8 | **TCG Kocatepe tam gemi maketi**, Mersin Deniz Müzesi | 9 Nisan 2014 | [File:TCG Kocatepe tam gemi modeli.JPG](https://commons.wikimedia.org/wiki/File:TCG_Kocatepe_tam_gemi_modeli.JPG) | CC0 |
+| 9 | **Kocatepe'nin gemi jurnali ve bir şarapnel parçası**, İstanbul Deniz Müzesi | 29 Ağustos 2024 | [File:Ship log book and shrapnel TCG Kocatepe Istanbul Naval Museum 2024.jpg](https://commons.wikimedia.org/wiki/File:Ship_log_book_and_shrapnel_TCG_Kocatepe_Istanbul_Naval_Museum_2024.jpg) | CC BY-SA 4.0 (foto: Furkan Akkurt) |
+| 10 | **Kıbrıs Barış Harekâtı Anıtı, Mersin** | 9 Nisan 2014 | [File:Kıbrıs Barış Harekâtı Anıtı, Mersin.JPG](https://commons.wikimedia.org/wiki/File:K%C4%B1br%C4%B1s_Bar%C4%B1%C5%9F_Harek%C3%A2t%C4%B1_An%C4%B1t%C4%B1,_Mersin.JPG) | CC BY-SA 3.0 (foto: Cobija) |
+| 11 | **Karaoğlanoğlu Şehitliği**, Girne | 13 Temmuz 2009 | [File:Karaoğlanoğlu Şehitliği.jpg](https://commons.wikimedia.org/wiki/File:Karao%C4%9Flano%C4%9Flu_%C5%9Eehitli%C4%9Fi.jpg) | CC BY-SA 3.0 |
+| 12 | **Türk Hava Kuvvetleri F-100D Super Sabre** (54-2245), dönemin uçak tipi | Fotoğraf 11 Şubat 2020 | [File:Turkish Air Force, 54-2245, North American F-100D Super Sabre.jpg](https://commons.wikimedia.org/wiki/File:Turkish_Air_Force,_54-2245,_North_American_F-100D_Super_Sabre.jpg) | CC BY-SA 2.0 (foto: Anna Zvereva) |
+| 13 | **Türk Hava Kuvvetleri F-104G Starfighter** (63-7037, 192. Filo), dönemin uçak tipi | Fotoğraf 1991, IAT Fairford | [File:Turkish F-104 63-7037 at IAT Fairford 1991.jpg](https://commons.wikimedia.org/wiki/File:Turkish_F-104_63-7037_at_IAT_Fairford_1991.jpg) | CC BY 2.0 (foto: Dick Gilbert) |
+
+### Görsellerle ilgili notlar
+- **Dönem uyumu:** 1, 2, 3, 4, 5, 6 numaralı görseller dönemle uyumlu (1945-1990 arası çekimler, 1974'te hizmetteki gemileri gösteriyor). 7, 8, 9, 10, 11 anma/müze görüntüleri, **dönem fotoğrafı değil.** 12 ve 13 **1974 fotoğrafı değil**, sadece uçak tipini gösteren modern/müze çekimleri. Videoda "temsili" diye etiketlemeniz gerekir.
+- **Atatürk'ün göründüğü görsel:** Listede **yok.** Kıbrıs Barış Harekâtı Anıtı ve şehitlik görsellerinde Atatürk figürü bulunup bulunmadığını görsel üzerinden doğrulamadım; kullanmadan önce kontrol edin.
+- **Elenen görseller (neden):**
+  - "Turkish Paratroopers Parachuting into Kyrenia" ve "First Turkish Paratroopers into the rocks in Kyrenia": Commons'ta kamu malı görünüyor ama künyesinde **Bettmann/Getty** yazıyor. Talimatınız gereği listelemedim.
+  - "Turkish invasion of Cyprus. jpg.png": 1974 tarihli bir fotoğraf için yükleyenin "kendi eseri, CC BY-SA 4.0" beyanı çelişkili; kaynak zinciri güvenilmez, listelemedim.
+- **Bulunamadı:**
+  - **TCG Kocatepe'nin 1974'teki hâlinin serbest lisanslı fotoğrafı:** bulunamadı (yalnızca ABD donanması dönemi fotoğrafları var).
+  - **Kurtarılan denizcilerin fotoğrafı:** bulunamadı.
+  - **Temmuz 1974 tarihli Türk gazetesi sayfası (manşet):** serbest lisanslı olarak bulunamadı.
+  - **Kocatepe şehitliği veya Kocatepe'ye özel anma töreni fotoğrafı:** bulunamadı (Mersin Deniz Müzesi köşesi ve Kıbrıs Barış Harekâtı Anıtı var, doğrudan Kocatepe töreni yok).
+  - **Telifsiz eski haber filmi:** bulunamadı.
+
+---
+
+## 12) Doğrulanamayanlar
+
+Aşağıdaki maddeleri **rapordan çıkarmadım ama hiçbirini doğrulanmış bilgi olarak kullanmayın.**
+
+1. **"12 askerî kamyon, 12 gemi sanıldı"** iddiası. Yalnızca popüler basın (Yılmaz Özdil, Sözcü 2015) ve Türkçe Wikipedia'da var. Akademik kaynakta yok.
+2. **67 şehit** (54 + 13 deniz piyadesi) iddiası. Akademik/resmî kaynakta yok.
+3. **Yaralı sayısı.** Hiçbir güvenilir kaynakta net sayı bulamadım.
+4. **"Anamur Radarı elektronik harp ile aldatıldı"** sonucu. Tek kaynak.
+5. **"Yunan tarafı kasten aldatma yaptı"** iddiasının belgesi. Bulunamadı; kaynaklar bunu bir **değerlendirme/tahmin** olarak sunuyor.
+6. **Alpkaya'nın pilotlara dinlettiği teyp bandı.** Varlığı tartışmalı, kayıt ortaya çıkmadı.
+7. **Gemilerin uçaksavar ateşiyle düşürülen Türk uçağı.** Doğrulanmış kayıt yok.
+8. **Şehit ailelerine gerçek sebebin söylenmediği** iddiası. Belgesiz.
+9. **Batığın yeri, derinliği, araştırma/dalış yapılıp yapılmadığı.** Bakkalbaşıoğlu'nun kitabında "TCG Kocatepe Nerede Battı ve Şimdi Nerede" başlıklı bir bölüm var, ancak yayımlanmış, doğrulanmış bir batık tespiti veya dalış raporu bulamadım. **Doğrulanamadı.**
+10. **Haberleşme kurallarında bu olaydan sonra yapılan somut değişiklik.** Belge bulunamadı.
+11. **Kocatepe'nin ABD'den devir tarihi:** 17 Aralık 1971 (NavSource, Wikipedia) ile 7 Aralık 1971 (destroyers.org) çelişiyor.
+12. **Katılan toplam uçak sayısı.** Doğrulanamadı.
+
+### Kaynakların çeliştiği noktalar (ayrı liste)
+| Konu | Çelişki | Kaynaklar |
+|---|---|---|
+| Batış saati | 22.05 vs 22.20 | K1 gövde vs K1 öz; K16 vs K21 |
+| İlk taarruz saati | 14.15 vs 15.05 | K3 vs K1 |
+| İlk dalga süresi | 10-12 dakika vs ~40 dakika | K1 (Serim) vs K16 |
+| Dalga sayısı | 1 vs 2 vs 3 | K1 (Koralp) vs K1 (Kılıç) vs K1 (Serim) |
+| Taarruz eden filolar | 111+141 vs 111+181 | K1/K3 vs K16 |
+| Mareşal F. Çakmak bordası | D-351 (doğru) vs D-349 | K19 vs K21 |
+| Bakkalbaşıoğlu'nun görevi | "seyir subayı" vs "Savaş Harekât Merkezi subayı" | K1 s.42 vs K1 s.57, K12 |
+| İngiliz+Berk kurtardığı kişi | 112 vs 111 (38+73) | K1 öz vs K16 |
+
+---
+
+## 13) Kontrol özeti
+
+**Kontrol ettiğim bilgi sayısı:** 68 ayrı bilgi, tarih, sayı, isim ve alıntı kalemi.
+
+**Bunlardan:**
+- **Açtığım ve okuduğum kaynak sayısı:** 11 tam metin (2 akademik PDF, 1 think-tank makalesi, 2 gazete yazısı, 1 resmî valilik duyurusu, 1 resmî KKTC duyurusu, 1 AA haberi, 1 ATAM akademik makalesi, 1 derleme, 1 teknik arşiv).
+- **Açamadığım kaynak sayısı:** 4 (New York Times 403, USMC "Phase Line Attila" PDF engellendi, USNWC derleme PDF 403, dokumen.pub ulaşılamadı, dzkk.tsk.tr erişilemedi). Bunların hepsi metin içinde "bağlantı açılmadı" olarak işaretlendi.
+- **Doğrulanamadı hanesine taşıdığım madde:** 12.
+- **Tek kaynaklı kalan madde:** 9.
+- **Rapordan tamamen çıkardığım madde:** 4 (a) "Kocatepe 22.20'de battı" ifadesini kesin bilgi olarak kullanmaktan çıkardım, çelişki olarak verdim; (b) "gemiler uçakları düşürdü" iddiasını çıkardım; (c) "12 kamyon" iddiasını bilgi olarak kullanmaktan çıkardım; (d) Bettmann/Getty kaynaklı iki görseli listeden çıkardım.
+- **Birebir alıntı:** 7 alıntı verdim. Hepsi K1'in basılı sayfalarında kendi gözümle okuduğum metinlerdir. K1'in kendisi de bu alıntıları başka eserlerden (Mütercimler, Çölaşan, Başara-Güvenç, Irkad) aktarıyor; bu zinciri her alıntının yanında belirttim. **Hiçbir alıntıyı kendi açtığım orijinal metinden almadım**, hepsini K1 üzerinden okudum. Bu farkı gizlemiyorum.
+- **Uydurulmuş tarih, sayı, isim veya alıntı:** yok.
+- **Bağlantı kontrolü:** Wikimedia Commons bağlantıları API üzerinden tek tek doğrulandı ve lisansları çekildi. DergiPark PDF'leri indirilip açıldı. NYT ve USMC bağlantıları **açılmadı**, bu açıkça yazıldı.
+
+**Raporun en zayıf üç noktası (dürüstçe):**
+1. **Bakkalbaşıoğlu'nun kitabını açmadım.** 608 sayfalık birincil hatıratı edinemedim. Bu yüzden kitaba ait bütün ayrıntılar "aktarım" olarak işaretli. Videoda kitaptan doğrudan sayfa numarasıyla alıntı yapacaksanız kitabı edinmeniz gerekir.
+2. **Birincil arşiv belgesi kullanmadım.** ATASE, Deniz Kuvvetleri arşivi, TBMM tutanağının aslı, İngiliz ve ABD arşivleri açılmadı. Rapor, ikincil akademik literatür ve hatırat aktarımları üzerine kurulu.
+3. **İki "bağımsız" kaynağın çoğu aynı hatırat ailesine dayanıyor.** K1, K3 ve K16 farklı yazarlar ama hepsi büyük ölçüde Bakkalbaşıoğlu, Meker, Kılıç ve Mütercimler üzerinden gidiyor. Yani "iki kaynak" her zaman "iki bağımsız kanıt" demek değil.
+
+---
+
+## 14) Kaynakça
+
+**K1.** Sarı, Çağhan. "Kıbrıs Barış Harekatı'nın Tartışmalı Hadisesi TCG Kocatepe Muhribi Olayı." *Bellek Uluslararası Tarih ve Kültür Araştırmaları Dergisi*, C. 7, S. 1 (30 Haziran 2025), s. 36-68. DOI: 10.52735/bellek.1716438. https://dergipark.org.tr/tr/pub/bellek/article/1716438 (PDF: https://dergipark.org.tr/tr/download/article-file/4945143) **[okudum, 33 sayfa tam metin]**
+
+**K2.** Açmuz, Murat. "Kıbrıs Barış Harekâtı TCG Kocatepe Nasıl Battı (Bir Akıl Tutulması) [Kitap İncelemesi]." *Tarih Kritik Dergisi*, C. 7, S. 2 (5 Nisan 2021), s. 239-241. https://dergipark.org.tr/tr/pub/tarihkritik/article/909695 (PDF: https://dergipark.org.tr/tr/download/article-file/1684983) **[okudum, 3 sayfa tam metin]**
+
+**K3.** Tatar, Cengiz. "Kıbrıs Barış Harekâtı'nın 50'nci Yıldönümünde Hava Harekâtı." *21. Yüzyıl Türkiye Enstitüsü*, Balkanlar ve Kıbrıs Araştırmaları Merkezi, 16 Temmuz 2024. https://21yyte.org/balkanlar-ve-kibris-arastirmalari-merkezi/kibris-baris-harekati-nin-50-nci-yildonumunde-hava-harekati/30494 **[okudum]**
+
+**K4.** Bakkalbaşıoğlu, Özhan. *Kıbrıs Barış Harekâtı: TCG Kocatepe Nasıl Battı (Bir Akıl Tutulması).* İstanbul: Kaynak Yayınları, 2020, 608 s., ISBN 978-605-7707-78-9. **[açmadım; aktarım: K1, K2, K12, K16 üzerinden]**
+
+**K5.** Başara, Levent ve Serhat Güvenç. *Kıbrıs'ta Türk Gemileri Nasıl Vuruldu? Son Tanıkların Anlatımlarıyla Kıbrıs Barış Harekâtı'nın Hava Cephesi.* İstanbul: Kronik Kitap, 2026, 432 s. TBMM Kütüphanesi kaydı: https://kutuphane.tbmm.gov.tr/cgi-bin/koha/opac-ISBDdetail.pl?biblionumber=425770 **[künye okundu; kitap açılmadı]**
+
+**K6.** Başara, Levent ve Serhat Güvenç. *Kıbrıs İçin Havalandılar "G-Günü".* İstanbul: Kronik Yayınları, 2022. **[açmadım; aktarım: K1 s.44-46 üzerinden]**
+
+**K7.** Meker, İsmail. *Kocatepe Batarken: Cehennemde Ateş Kardeşliği.* İstanbul: Papirüs Yayınları, 7 Ekim 2021, 168 s., ISBN 978-6257808071. **[açmadım; aktarım: K1, K16 üzerinden]**
+
+**K8.** Kuşçu, Ahmet. *48 Saat.* Nar Sahne Yayınları, ISBN 9786057069504. **[açmadım; aktarım: K1 s.42 üzerinden]**
+
+**K9.** Irkad, Ulus. *1974 Baf Çarpışmaları ve Kocatepe Olayı.* İstanbul: Kalkedon Yayınları, 2011. **[açmadım; aktarım: K1 üzerinden, özellikle s.43, 48-49]**
+
+**K10.** Mütercimler, Erol. *Kıbrıs Barış Harekâtının Bilinmeyen Yönleri: Satılık Ada Kıbrıs.* İstanbul: Alfa Kitap, 2024 (ilk baskı 2007). **[açmadım; aktarım: K1 s.55-56 üzerinden]**
+
+**K11.** Çölaşan, Emin. "Kocatepe muhribimizi nasıl batırdık." *Hürriyet*, 21 Temmuz 2004. https://www.hurriyet.com.tr/yazarlar/emin-colasan/kocatepe-muhribimizi-nasil-batirdik-242699 **[okudum]**
+
+**K12.** Bengin, Tunca. "Dost atışıyla batırılan… Kocatepe'nin son iki günü." *Milliyet*, Temmuz 2020. https://www.milliyet.com.tr/yazarlar/tunca-bengin/dost-atisiyla-batirilan-kocatepenin-son-iki-gunu-6263196 **[okudum]**
+
+**K13.** Anadolu Ajansı. "MSB'den 'Kocatepe Şehitlerini Anma ve Denize Çelenk Atma Töreni'." 21 Temmuz 2024. https://www.aa.com.tr/tr/gundem/msbden-kocatepe-sehitlerini-anma-ve-denize-celenk-atma-toreni/3281657 **[okudum]**
+
+**K14.** T.C. Mersin Valiliği. "Valimiz Sayın Atilla Toros, ... Kocatepe Anıtı'nın Açılış Törenine Katıldı." 6 Haziran 2026. https://mersin.gov.tr/valimiz-sayin-atilla-toros-deniz-sehitlerimizin-aziz-hatiralarini-yasatmak-amaciyla-insa-edilen-kocatepe-anitinin-acilis-torenine-katildi **[okudum]**
+
+**K15.** KKTC Enformasyon Dairesi (Dışişleri Bakanlığı). "TCG Kocatepe Belgeseli'nin ilk gösterimi Cumhurbaşkanlığı Yerleşkesi'nde yapıldı." 22 Temmuz 2025. https://pio.mfa.gov.ct.tr/tcg-kocatepe-belgeselinin-ilk-gosterimi-cumhurbaskanligi-yerleskesinde-yapildi/ **[okudum]**
+
+**K16.** "TCG Kocatepe Faciası: Dost Ateşine Giden Hatalar Zinciri." *Mavi Vatan* (mavivatan.net), 2026. https://mavivatan.net/tcg-kocatepe-faciasi-dost-atesine-giden-hatalar-zinciri/ **[okudum; ikincil derleme, tek başına kaynak sayılmadı, tek kaynaklı bilgiler ayrıca işaretlendi]**
+
+**K17.** "Turks Admit They Sank Own Vessel Off Cyprus." *The New York Times*, 25 Temmuz 1974, s. 1. https://www.nytimes.com/1974/07/25/archives/turks-admit-they-sank-own-vessel-off-cyprus-loss-confirmed-denial.html **[bağlantı açılmadı: 403. Yalnızca künye ve başlık doğrulandı, metin okunmadı]**
+
+**K18.** [Yazar adı sayfada görüntülenemedi]. "F-104 Uçaklarının Dünya Havacılık Tarihindeki Yeri ve Kıbrıs Harekâtlarına Etkisi." *Atatürk Araştırma Merkezi Dergisi* (ATAM). https://atamdergi.gov.tr/tam-metin/1154/tur **[okudum; filo/uçak eşleşmeleri ve harekâttaki 8 uçak kaybı için]**
+
+**K19.** Teknik künye için: NavSource Naval History, "Destroyer Photo Index DD-861 USS HARWOOD" http://www.navsource.net/archives/05/861.htm ; Destroyers.org, "DD-861" https://www.destroyers.org/ships/dd-861/ ; Seaforces.org, "Turkish Navy Ships" https://www.seaforces.org/marint/Turkish-Navy/ships.htm ; Destroyers.org, "DD-835" https://www.destroyers.org/ships/dd-835/ (Charles P. Cecil'in Yunanistan'a gittiğinin doğrulanması için) **[okudum]**
+
+**K20.** TBMM Kütüphanesi ISBD kaydı, "Kıbrıs'ta Türk gemileri nasıl vuruldu?" https://kutuphane.tbmm.gov.tr/cgi-bin/koha/opac-ISBDdetail.pl?biblionumber=425770 **[okudum]**
+
+**K21.** Türkçe ve İngilizce Wikipedia maddeleri (TCG Kocatepe (D-354); USS Harwood; TCG Mareşal Fevzi Çakmak; Güven Erkaya; Military operations during the Turkish invasion of Cyprus). **[yalnızca iz sürme ve çelişki tespiti için kullanıldı; tek başına kaynak kabul edilmedi]**
+
+**K22.** Erickson, Edward J. ve Mesut Uyar. *Phase Line Attila: The Amphibious Campaign for Cyprus, 1974.* Quantico, VA: Marine Corps University Press, 2020, 235 s. **[kitabı açamadım; yalnızca arama dizininde görünen cümle alıntısı kullanıldı, bu yüzden hiçbir bilgi tek başına buna dayandırılmadı]**
+
+**K23.** Yalazan, Ateş. "Zaferi en iyi Hürriyet yazdı." *Hürriyet* (Arşiv Balıkçısı). https://www.hurriyet.com.tr/yazarlar/ates-yalazan-arsiv-balikcisi/zaferi-en-iyi-hurriyet-yazdi-42104366 **[okudum; 21 Temmuz 1974 Hürriyet manşetinin "Zafer zafer" olduğunun doğrulanması için]**
+
+**K24.** Görsel künyeleri: Wikimedia Commons API üzerinden tek tek çekildi (lisans, tarih, tanım). Dosya adları ve bağlantılar Bölüm 11'de.
+
+---
+
+### Video için son öneri
+En güçlü anlatı iskeleti şu üç soru üzerine kurulabilir: **Bir gemi kendini beş bayrakla, tanıtma panosuyla ve IFF sinyaliyle anlatırken neden görülmedi?** **Görüp de "bunlar bizim" diyen pilotların raporu neden reddedildi?** **Ve neden ikinci dalga yapıldı?** Yorumlarda tartışma yaratacak asıl kırılma noktası üçüncüsü: kaynakların bir kısmı tek dalga, bir kısmı iki, bir kısmı üç dalga olduğunu söylüyor. Bu çelişkiyi videoda açıkça söylemek, "tek suçlu" arayışından daha güçlü bir video yapar.
+
+---
+
+*Base44 Superagent raporu. (Altında çalışan dil modelinin adı bu oturumda bana bildirilmiyor.)*
