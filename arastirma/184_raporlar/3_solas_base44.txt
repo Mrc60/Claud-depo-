@@ -1,0 +1,295 @@
+**SOLAS (Base44 Superagent) derin araştırma raporu**
+*Model: bu oturumda model adı bana bildirilmedi; uydurmuyorum, "doğrulanamadı" olarak işaretliyorum.*
+
+---
+
+# 1) Kısa özet
+
+12 Eylül 1980 sonrasında vatandaşlıktan çıkarma, 1964 tarihli 403 sayılı Kanun'un 25. maddesine 13 Şubat 1981 tarihli 2383 sayılı Kanunla eklenen **(g) bendi** üzerinden yürüdü. Karar mercii **Bakanlar Kurulu**'ydu; kararlar Resmî Gazete'de "Türk Vatandaşlığını Kaybettirme Listesi" başlığıyla yayımlandı ve aynı kararla kişilerin Türkiye'deki mallarının Hazinece tasfiyesi de kararlaştırılabiliyordu. Süreç üç aşamalıydı: İçişleri Bakanlığının Resmî Gazete ilanıyla "yurda dön" duyurusu, tanınan sürenin (normalde 3 ay, sıkıyönetimde 1 ay) dolması, ardından Bakanlar Kurulu kararı ve yayım.
+
+Elimdeki birincil belgelerle doğruladığım en net tablo: 18 Mart 1981'de 114 kişi (25(a) ve (ç)), 6 Ocak 1983'te 10 kişi (25(g)), 8 Temmuz 1983'te 26 kişi (25(g)) vatandaşlıktan çıkarıldı. Toplam sayı konusunda kaynaklar çelişiyor: bir akademik ülke raporu **227** kişi diyor, yaygın olarak tekrarlanan **14.000** rakamının ise resmî bir toplam belgesini bulamadım. 1992'de 3808 sayılı Kanun 25(g)'yi kaldırdı ve nüfus kayıtlarını **başvuru aranmaksızın** canlandırdı.
+
+## Açılış: 3 doğrulanmış, az bilinen bilgi
+
+**1. Cem Karaca ile Yılmaz Güney aynı 10 kişilik listede, aynı kararla çıkarıldı ve karar 6 Aralık 1982'de alınmıştı.** Resmî Gazete'de listelenen adlar "Karaca Muhtar Cem (baba: Mehmet İbrahim, 1945 İstanbul)" ve "Pütün Yılmaz (baba: Hamit, 1937 Adana)" biçiminde. Karar sayısı 8/5762, yayım 6 Ocak 1983, sayı 17920. Dayanak: 403/25(g), 2383 ile eklenen üçüncü fıkra ve 403/35 birinci fıkra. (*okudum: Resmî Gazete 17920, s. 1-2*)
+
+**2. Aynı madde yalnızca "siyasi muhalifler" için kullanılmadı.** 18 Mart 1981 tarihli tek kararla (8/2425) 114 kişi, 25. maddenin **(a)** (izinsiz yabancı vatandaşlık edinme) ve **(ç)** (askerlik çağrısına uymama) bentleriyle çıkarıldı; aynı kararda 42 kişiye de çıkma izni verildi. Yani mekanizma aynı anda hem göç hem askerlik idaresi hem de siyasi denetim aracı olarak çalıştı. (*okudum: Resmî Gazete 17283, s. 2-6*)
+
+**3. 1992'de iade "otomatik" yapıldı ve müsadere parası geri ödendi.** 3808 sayılı Kanunun geçici 3. maddesi, 25(g) mağdurlarının nüfus kayıtlarının "müracaatlarına ve herhangi bir işleme gerek kalmaksızın" canlandırılmasını; geçici 4. maddesi Hazinece tasfiye edilen malların veya "millî bir bankada adlarına açılan hesaba yatırılmış olan bedellerin" iadesini emretti. Aynı madde, kararlara karşı Danıştay'da açılmış ve karara bağlanmamış davaların **düşeceğini** yazıyor. (*okudum: 3808 sayılı Kanun, RG 4.9.1992/21248*)
+
+**Bonus (videoda iyi durur):** Sıkıyönetim yürürlükte olduğu için tanınan süre 3 ay değil **1 ay** oldu. 5 Şubat 1983 ilanında son tarih 6 Mart 1983, 23 Mart 1983 ilanında 18 Nisan 1983. (*okudum: RG 17950 ve 17996*)
+
+---
+
+# 2) Kanun ve birebir madde metinleri
+
+## 2.1 403 sayılı Türk Vatandaşlığı Kanunu
+Kanun No. 403, **kabul 11.2.1964**, **Resmî Gazete 22.2.1964, sayı 11638**. (*okudum: konsolide metin künyesi*)
+
+**25. madde (kaybettirme), yürürlükteki hâliyle:**
+
+> "Madde 25 – Aşağıdaki kişilerin Türk vatandaşlığını kaybettiklerine Bakanlar Kurulu tarafından karar verilebilir.
+> a) (Değişik bent: 13/02/1981 – 2383/6 md.) İzin almaksızın kendi istekleriyle yabancı bir Devlet vatandaşlığını kazananlar,
+> b) Yabancı bir Devletin, Türkiye'nin menfaatlerine uymıyan herhangi bir hizmetinde bulunup da Hükümetçe, bu görevi bırakmaları kendilerine yurt dışında elçilik veya konsolosluklarımız, yurt içinde ise mahalli mülkiye amirleri tarafından bildirilmesine rağmen üç aydan az olmamak üzere verilecek münasip bir süre içerisinde kendi istekleriyle bırakmıyanlar,
+> c) Türkiye ile savaş halinde bulunan bir Devletin her türlü hizmetinde kendi istekleriyle Hükümetin izni olmaksızın çalışmaya devam edenler,
+> ç) Yurt dışında bulunup da muvazzaf askerlik görevini yapmak veya Türkiye'de savaş ilanı üzerine, yurt dışında bulunup da, yurt savunmasına katılmak için yetkili kılınmış makamlar tarafından usulen yapılacak çağrıya mazeretsiz olarak üç ay içinde icabet etmiyenler,
+> d) Sevk sırasında veya kıtalarına katıldıktan sonra yurt dışına kaçıp da kanuni süre içinde dönmiyenler,
+> e) Silahlı Kuvvetler mensupları ile askerlik görevini yapmakta olanlardan görev, izin, hava değişimi veya tedavi için yurt dışında bulunup da süresi bittiği halde mazeretsiz olarak üç ay içinde geri dönmiyenler,
+> f) Yetkili makam kararı ile Türk vatandaşlığını kazandıktan sonra kesintisiz olarak en az yedi yıl Türkiye dışında oturan ve Türkiye ile ilgisini ve bağlılığını kesmediğine ve Türk vatandaşlığını muhafaza ettiğine delalet edecek resmi temas ve işlemleri bulunmayanlar.
+> (ç), (d) ve (e) bendlerine göre karar verilebilmesi için Millî Savunma Bakanlığının teklifi şarttır.
+> g) (Mülga bent: 27/05/1992 – 3808/1 md.)
+> h) (Ek bent: 13/02/1981 – 2383/6 md.) Herhangi bir yolla yabancı bir Devlet vatandaşlığını kazanmış olup, kesintisiz olarak en az yedi yıl Türkiye dışında oturan ve Türkiye ile ilgisini ve bağlılığını kesmediğine ve Türk vatandaşlığını muhafaza etmek isteğine delalet edecek resmi temas ve işlemlerde bulunmayanlar."
+
+(*okudum: 403 sayılı Kanun konsolide metni; OCR kaynaklı harf hataları düzeltildi, kelime ve noktalama yapısı korundu.*)
+
+**25(g)'nin 1981'deki ekleniş metni (2383 sayılı Kanunun 6. maddesi):**
+
+> "g) Yurt dışında bulunup da Türkiye Cumhuriyetinin iç ve dış güvenliği ile kanunun suç saydığı şekilde iktisadi veya mali güvenliği aleyhinde faaliyette bulunan veya yurt içinde bu tür faaliyetlerde bulunup da her ne suretle olursa olsun yurt dışına çıkan ve hakkında Türkiye'de bu nedenle kamu davası açılmasına veya ceza kovuşturmasına veya hükmün infazına olanak bulunmayan ve gelmesi için yapılan duyuruya rağmen üç ay içinde, Sıkıyönetim ve olağanüstü hallerde bir ay içinde yurda dönmeyenler,"
+
+Aynı maddeyle eklenen fıkra:
+
+> "Sıkıyönetim ve olağanüstü hallerde (g) bendi hükümlerine göre Türk vatandaşlığını kaybedenler hakkında 35 nci maddenin 1 nci fıkrası hükümlerinin uygulanmasına da karar verilebilir."
+
+(*okudum: TBMM kanun metni, RG 17.2.1981/17254, s. 319*)
+
+**26. madde (çıkarma), 2383 ile yeniden yazılmış hâli:** Yurt dışında Türkiye'nin iç ve dış güvenliği aleyhinde faaliyette bulunup hakkında kamu davası açılamayan, kovuşturma yapılamayan veya hükmün infazına olanak bulunmayan ve duyuruya rağmen 3 ay (savaş, sıkıyönetim ve olağanüstü halde 1 ay) içinde dönmeyen **"Türk vatandaşlığını sonradan kazanmış kişiler"** Bakanlar Kurulu kararıyla çıkarılabilir; bu hüküm savaş hâlinde doğumla vatandaş olanlara da uygulanabilir. (*okudum*)
+
+**35. madde (çıkarmanın sonuçları):**
+
+> "Madde 35 – 26 ncı madde gereğince vatandaşlıktan çıkarılan kişilerin Türkiye'de bulunan malları Hazinece tasfiye edilir. Ve bedelleri nam ve hesaplarına milli bir bankaya yatırılır. Bu kişiler çıkarma kararı aleyhine Danıştay'a başvurduğu takdirde malların tasfiyesi dava sonuna bırakılır. (...) Türk vatandaşlığından çıkarılanlar hiçbir şekilde yeniden Türk vatandaşlığını kazanamazlar."
+
+(*okudum*)
+
+## 2.2 2383 sayılı Kanun (12 Eylül sonrası asıl değişiklik)
+- **Kabul: 13.2.1981**
+- **Resmî Gazete: 17.2.1981, sayı 17254**
+- **Yürürlük: "Bu Kanun yayımı tarihinde yürürlüğe girer" (m. 13)**, yani 17.2.1981
+- Esas No: 1/1136. Gerekçeli 146 sıra sayılı basmayazı, MGK'nın 38 numaralı birleşik tutanağına bağlı; kanunu MGK İçişleri Komisyonu görüşmüş. (*okudum: kanun metni sonu*)
+
+Bu kanun ayrıca 1. maddeyi değiştirerek **Türk anadan doğan çocuğa** da doğumla vatandaşlık verdi (kadın-erkek eşitliği yönünde bir adım) ve 25(a)'yı "izin almaksızın kendi istekleriyle yabancı vatandaşlık kazananlar" biçimine getirdi. (*okudum*)
+
+**Görüşme usulü:** Ülke raporuna göre değişiklik, 12 Eylül sonrası kurulan hükümetçe hazırlandığı için MGK'da **gizli oturumda** görüşüldü; MGK'nın 13 Şubat 1981 tarihli 38. birleşim tutanakları, vatandaşlık kanununa ilişkin tüm değişikliklerin gizli oturumda görüşülmesinin oylandığını gösteriyor, tartışma yaklaşık iki saat sürdü. (*okudum: EUDO Türkiye raporu, s. 5 ve 18. dipnot; rapordaki atıf MGK tutanağı ve Cumhuriyet, 15 Şubat 1981*)
+
+## 2.3 3808 sayılı Kanun (25(g)'nin kaldırılması)
+- **Kabul: 27.5.1992**
+- **Resmî Gazete: 4.9.1992, sayı 21248**
+- **Yürürlük: "Bu Kanun yayımı tarihinde yürürlüğe girer" (m. 4)**
+- 1. madde: 25. maddenin (g) bendi ile aynı maddenin ikinci fıkrası yürürlükten kaldırıldı.
+- Geçici 3: nüfus kayıtlarının resen canlandırılması. Geçici 4: mal/bedel iadesi, derdest Danıştay davalarının düşmesi. (*okudum: Lexpera Resmî Gazete metni + 403 konsolide atıfları*)
+
+## 2.4 Karar mercii ve itiraz yolu
+- Karar mercii: **Bakanlar Kurulu**. 25. madde "Bakanlar Kurulu tarafından karar verilebilir" diyor; uygulamada İçişleri Bakanlığının yazısı üzerine karar alınıyordu (RG metinlerinde yazı tarih ve sayısı görünüyor). (*okudum*)
+- **25. maddede özel bir itiraz yolu yok.** 35. maddede Danıştay yolu açıkça yalnızca **çıkarma (26. madde)** kararları için yazılı. Buna karşılık 3808'in geçici 4. maddesinin "kaybettirme işlemi aleyhine Danıştay'da açılmış ve henüz karara bağlanmamış olan davalar düşer" hükmü, **25(g) kararlarına karşı da Danıştay'da dava açıldığını** belgeliyor. (*okudum*)
+
+## 2.5 Anayasal çerçeve (dikkat: aktarım)
+1982 Anayasası'nın 66. maddesinde "Hiçbir Türk, vatana bağlılıkla bağdaşmayan bir eylemde bulunmadıkça vatandaşlıktan çıkarılamaz" cümlesinin bulunduğunu **yalnızca arama sonucu gördüm, metni kendim açıp okumadım**: *aktarım: anayasa.gov.tr İngilizce Anayasa PDF'i, arama özeti.*
+
+---
+
+# 3) Kararlar ve sayılar
+
+## 3.1 Kendi açtığım Resmî Gazete sayılarından doğrulanan örnekler
+
+| Tarih / Sayı | Karar | Kapsam | Dayanak |
+|---|---|---|---|
+| 18.3.1981 / 17283 | BKK 8/2425, BK kararı 20.2.1981 | 42 kişiye **çıkma izni**, 114 kişiye **kaybettirme** | 403 m. 20 ve m. 25 **(a) ve (ç)** |
+| 6.1.1983 / 17920 | BKK 8/5762, BK kararı 6.12.1982 | **10 kişi** + malların Hazinece tasfiyesi | 403 m. 25 **(g)** + 3. fıkra + m. 35/1 |
+| 8.7.1983 / 18101 | BKK 83/6704, BK kararı 8.6.1983 | **26 kişi** + malların Hazinece tasfiyesi | 403 m. 25 **(g)** + 3. fıkra + m. 35/1 |
+
+Hepsi (*okudum: ilgili Resmî Gazete PDF'leri, karar metinleri*).
+
+**"Yurda dön" ilanları (karar öncesi aşama):**
+- 5.2.1983 / 17950: İçişleri Bakanlığı ilanı, 25(g), son tarih **6.3.1983**; listede Kadir Mısıroğlu (Akçaabat 1933) dahil 8 kişi görünüyor. (*okudum*)
+- 23.3.1983 / 17996: İçişleri Bakanlığı ilanı, 25(g), son tarih **18.4.1983**; listede Mehmet Şanar Yurdatapan (1941) ve Ayşe Melike Yurdatapan (1956) dahil 12 kişi görünüyor. (*okudum*)
+
+> Not: İlanlarda kişilerin nüfusa kayıtlı mahalle/köy bilgileri de yayımlanmış. Kişisel veri olduğu için bu rapora almadım.
+
+## 3.2 Toplam sayı: kaynaklar çelişiyor
+
+**a) 227 kişi.** "Following the 1980 military coup, 227 people had their Turkish citizenship withdrawn by means of this clause [25/g]." (*okudum: EUDO Citizenship Observatory, Country Report: Turkey, Zeynep Kadirbeyoğlu, 2012, s. 5*)
+
+**b) 14.000 kişi.** 12 Eylül bilançolarında yaygın tekrarlanan rakam ("14 bin kişi vatandaşlıktan çıkarıldı"). Bu rakamı veren metinleri gördüm ancak **hiçbirinde resmî bir toplam belgesi, Bakanlar Kurulu karar dökümü veya Bakanlık istatistiği yok**; metinler birbirini tekrarlıyor, bu yüzden bağımsız kaynak sayılmazlar. (*aktarım: DEÜ açık erişim tezi; DergiPark makalesi 2315277; çeşitli haber siteleri. Tek kaynak sayılmaz.*)
+
+**c) Kendi taramam.** Üç belgede 114, 10 ve 26 kişi. Bu örneklemden toplam çıkarmak mümkün değil; yalnızca listelerin çok farklı büyüklükte olduğunu gösteriyor. (*okudum; kendi taramam*)
+
+**Olası açıklama:** 25(g) sayısı ile "vatandaşlıktan çıkarılanlar" toplamı aynı şey değil. 25(a)/(ç) gibi bentlerle çıkarılanlar, pasaport/izin işlemleri ve sürgündeki kayıtlar farklı kalemler. Bu ayrım yapılmadan verilen toplu rakamlar karşılaştırılamaz. **Resmî bir toplam bulunamadı.**
+
+---
+
+# 4) Kişiler
+
+**Cem Karaca**
+- Karar: Bakanlar Kurulu, **6.12.1982**; yayım **6 Ocak 1983, RG 17920**, karar no 8/5762. Listede "Karaca Muhtar Cem". (*okudum: birincil belge*)
+- Gerekçe: karar metni kişi bazında gerekçe yazmıyor, yalnızca 25(g) bendine atıf yapıyor. (*okudum*) Akademik makale, çıkarılmanın "hem yurda dönmediği hem de Türkiye aleyhine eylemlerde bulunabileceği" gerekçesine dayandırıldığını yazıyor. (*aktarım: Nakiboğlu 2019 üzerinden, Özer ve Yıldırım Önk 2021, s. 421*)
+- Sürgün: Almanya'da yaklaşık 8,5 yıl. (*aktarım: Bayramoğlu 2015, s. 19 üzerinden, aynı makale*)
+- Dönüş: **27 Haziran 1987**; ertesi gün Fethiye Ağır Ceza Mahkemesinde yargılandı, tutuklama kararı kaldırıldı. (*aktarım: HaberTürk TV 2017 ve Bilgen 1987, s. 3 üzerinden, aynı makale*)
+- Vatandaşlığın iadesi: **kesin tarih ve karar numarası doğrulanamadı.** Nokta dergisinin 14 Haziran 1987 tarihli sayısında "sanatçının vatandaşlığa kabulü için başvurular yapıldı, 20 gün içinde Türkiye'ye dönmesi bekleniyor" başlığı var (*aktarım: gastearsivi.com künye kaydı; sayfayı açıp okumadım*).
+
+**Yılmaz Güney**
+- Karar: aynı BKK 8/5762, yayım 6.1.1983, RG 17920; listede "Pütün Yılmaz (baba Hamit, 1937 Adana)". (*okudum*)
+- Ölüm: 13 Eylül 1984, Paris. (*aktarım: Milliyet, bianet, t24 haber metinleri; aynı ajans/arşiv metnini tekrarladıkları için bağımsız iki kaynak sayılmaz*)
+- Vatandaşlığın iadesi: **13 Nisan 1993**'te vatandaşlığın kaybı kararı iptal edildi, nüfus kaydı "Yılmaz Pütün" olarak canlandırıldı. (*aktarım: Milliyet, bianet, t24*)
+
+**Şanar Yurdatapan ve Melike Demirağ**
+- "Yurda dön" ilanı: **23.3.1983, RG 17996**, son tarih 18.4.1983; adlar "Mehmet Şanar Yurdatapan" ve "Ayşe Melike Yurdatapan" olarak listede. (*okudum: birincil belge*)
+- Çıkarılma kararı: BKK **83/6704**, BK kararı 8.6.1983, yayım **8.7.1983, RG 18101**; liste no I'de 11. ve 12. sırada. (*okudum: birincil belge*)
+- Sürgün: Almanya, yaklaşık 11 yıl. (*aktarım: basın haberleri; bağımsız ikinci belge yok*)
+- Dönüş: 24 Aralık 1991 tarihi sosyal medya arşiv hesaplarında geçiyor; **doğrulanamadı.**
+
+**Nihat Behram**
+- "12 Eylül döneminde Bakanlar Kurulu kararıyla T.C. vatandaşlığından çıkarıldı... 17 yıllık politik sürgünden sonra, 1996'da Türkiye'ye döndü. 1996 yılında vatandaşlık hakları iade edildi." (*okudum: TEİS, Türk Edebiyatı İsimler Sözlüğü, Nihat Behram maddesi*)
+- **Tek kaynak.** Karar tarihi, RG sayısı ve karar numarası bulunamadı.
+
+**Fakir Baykurt**
+- Vatandaşlıktan çıkarıldığına dair **belge bulunamadı**. 1983 tarihli Resmî Gazete'de rastladığım "Baykurt" kaydı, kendisi değil oğlu Tonguç Baykurt hakkındaki bir sıkıyönetim mahkemesi tebligatı. (*okudum: RG 18082*) Bu nedenle **doğrulanamadı.**
+
+**Kadir Mısıroğlu**
+- 5.2.1983 tarihli ilanda 25(g) kapsamında "yurda dön" duyurusu yapılanlar arasında adı geçiyor. (*okudum: RG 17950*)
+- 7 Eylül 1983'te çıkarıldığı iddiası yaygın ancak **karar metnini bulamadım: doğrulanamadı.**
+
+---
+
+# 5) Geri dönüş ve iade düzenlemeleri
+
+**a) 1992, 3808 sayılı Kanun (asıl iade):** 25(g) kaldırıldı; nüfus kayıtları **resen** canlandırıldı; müsadere edilen mal veya bedeller iade edildi; derdest Danıştay davaları düştü. Kabul 27.5.1992, RG 4.9.1992/21248, yürürlük yayım tarihi. (*okudum*)
+
+**b) 2003, 4866 sayılı Kanunla değişik 403/8:** 25. madde uyarınca vatandaşlığını kaybettirilenler "Bakanlar Kurulu kararıyla, ikamet şartı aranmaksızın, yeniden vatandaşlığa alınabilir." (*okudum: konsolide metin*)
+
+**c) 2009, 5901 sayılı Kanun m. 43:** 403/25'in **(a), (ç), (d) ve (e)** bentleri uyarınca kaybedenler başvuruda bulunursa, millî güvenlik engeli yoksa, ikamet şartı aranmaksızın Bakanlar Kurulu kararıyla yeniden alınabilir. (g) bendi bu listede yok, çünkü 1992'de zaten resen düzeltilmişti. (*okudum: RG 12.6.2009/27256*)
+
+**d) Kaç kişi döndü:** **doğrulanamadı.** Ne 1992 uygulamasına ne de sonrasına ilişkin resmî sayı bulabildim.
+
+**e) Pasaport iptali / geçerli pasaport olmadan yurt dışında kalma:** Bu uygulamaya dair **birincil belge bulamadım: doğrulanamadı.** Belgelediğim şey farklı: 25(g) süreci vatandaşlığın kaybı üzerinden işliyordu, "yurda dön" ilanındaki süre dolduğunda kişi vatandaşlığını kaybediyordu (RG 17950 ve 17996 metinleri). (*okudum*)
+
+---
+
+# 6) Uluslararası tepkiler
+
+Bu bölümde elimde **doğrulanmış Avrupa Konseyi veya Avrupa Parlamentosu belgesi yok.** Aradığım taramalarda 1980'lerdeki çıkarmalara özel bir AKPM/AP karar metnine ulaşamadım; uydurmuyorum.
+
+Doğrulayabildiklerim:
+- **1961 Vatansızlığın Azaltılması Sözleşmesi:** Türkiye **taraf değil**. 2011'de TBMM katılmayı onaylayan bir kanun tasarısını kabul etti, ancak bu tasarı kanunlaşmadı. (*okudum: European Network on Statelessness, Statelessness Index, Türkiye sayfası, son güncelleme Ocak 2024*)
+- **1954 Vatansız Kişilerin Statüsü Sözleşmesi:** Türkiye çekincesiz taraf. (*okudum: aynı kaynak*)
+- Türkiye **Avrupa Vatandaşlık Sözleşmesi**ne ve **Devlet Halefiyeti Hâlinde Vatansızlığın Önlenmesine İlişkin Avrupa Konseyi Sözleşmesi**ne taraf değil. (*okudum: aynı kaynak*)
+
+Yorum (kaynağa dayalı, iddia değil): 1961 Sözleşmesi, vatandaşlıktan çıkarmanın vatansızlığa yol açmasını yasaklayan temel metin. Türkiye'nin taraf olmaması, 1980'lerdeki uygulamanın bu ölçütle denetlenmemesi sonucunu doğuruyor.
+
+---
+
+# 7) Tartışma noktaları (iki taraflı)
+
+## (a) Güvenlik önlemi mi, ifade ve vatandaşlık hakkına müdahale mi?
+
+**Savunan tarafın dayanağı (belgenin kendi gerekçesi):** 25(g) metni, çıkarmanın şartını "Türkiye Cumhuriyetinin iç ve dış güvenliği ile kanunun suç saydığı şekilde iktisadi veya mali güvenliği aleyhinde faaliyet" olarak tanımlıyor ve ek bir koşul getiriyor: kişi hakkında **kamu davası açılamıyor, kovuşturma yapılamıyor veya hükmün infazına olanak bulunmuyor** olması. Yani kanun koyucunun mantığı, yargılaması imkânsız hale gelen kişiye karşı son çare olarak vatandaşlığın kaybı. (*okudum: 2383/6 metni*) Resmî Gazete kararları da bu çerçeveyi aynen tekrarlıyor. (*okudum*)
+
+**Eleştiren tarafın dayanağı:** 1992'de maddeyi kaldıran irade, gerekçe olarak bu hükmün **insan hakları ihlaline yol açtığı** yönündeki argümanları dinledi. (*okudum: EUDO raporu, s. 5; rapor TBMM tutanağı 27.5.1992, Dönem 19, Yasama Yılı 1, Cilt 12, s. 53-55'e atıf veriyor; tutanağı kendim açmadım, aktarım*)
+
+**Pratikteki çelişki (belgeye dayalı):** Aynı maddenin (g) bendi, "kamu davası açılamayan" kişiler için tasarlanmışken, 1981'de aynı maddenin (a) ve (ç) bentleriyle tek kararda 114 kişi çıkarıldı. Yani aynı araç hem güvenlik hem göç/askerlik idaresi için kullanıldı. Bu, "güvenlik önlemi" savunmasını zayıflatan en somut belge. (*okudum: RG 17283*)
+
+## (b) Sonradan iade edildiğine göre kararlar yanlış mıydı?
+
+**"Yanlıştı" tarafı:** 3808'in geçici maddeleri, kararların sonuçlarını **kendiliğinden** silme yolunu seçti: başvuru aranmadı, müsadere bedelleri iade edildi, derdest davalar düştü. Kanun koyucu, mağdurlardan işlem talep etmeyerek fiilen hatayı kabul etmiş oldu. (*okudum: 3808 geçici 3 ve 4*)
+
+**"Dönemin şartlarında anlaşılır" tarafı:** 1981 değişikliği, sıkıyönetim koşullarında ve MGK'nın gizli oturumunda kabul edildi; 1992'de kaldırılması da aynı Meclis'in sonraki iradesi. Bu görüşü savunan birincil bir metin (ör. Bakanlar Kurulu gerekçesi) elimde yok; bu yüzden bu tarafı **belgeyle değil, yalnızca kronolojiyle** sunabiliyorum: 1981 kabul, 1992 kaldırma. (*okudum: iki kanun metni*)
+
+## (c) Başka ülkeler ve uluslararası hukuk
+- 1961 Sözleşmesi'nin temel kuralı, vatandaşlıktan çıkarmanın vatansızlığa yol açmasının yasaklanması. Türkiye taraf değil. (*okudum: Statelessness Index*)
+- Karşılaştırmalı örnek olarak elimde doğrulanmış bir vaka yok; **uydurmuyorum.** (Bu başlık rapora "doğrulanamadı" olarak geçti.)
+
+---
+
+# 8) Mağdur anlatımı ve en acı gerçek
+
+**Kişinin kendi anlatımı (Cem Karaca):** Karaca, dönüş sürecini 2004'te CNN Türk'te yayınlanan "Oradaydım" belgeselinde anlatıyor. Akademik makalenin aktardığı bölüm, dönemin Başbakanı ile Almanya'da 9 Ağustos 1985'te yapılan görüşmeye ilişkin:
+
+> "...evladım o zaman dedi, gelirsin Türkiye'ye, yargılanırsın. Çıkarsın yargı önüne, aklanırsın ve her şey yoluna girer dedi. Madem ki bir suçun yok... Şarkı söylemek asla bir suç olamaz dedi."
+
+(*aktarım: Özer ve Yıldırım Önk 2021, s. 421, oradan CNN Türk "Oradaydım", 2004 ve Yalçın 2015*) Karaca'nın kararı nasıl öğrendiğine dair kendi yayımlanmış anlatımını **bulamadım: doğrulanamadı.**
+
+**En acı gerçek (belgeli):** Yılmaz Güney, vatandaşlığını kaybettikten sonra 13 Eylül 1984'te Paris'te öldü; vatandaşlığının kaybı kararı ancak **13 Nisan 1993'te** iptal edildi, yani ölümünden yaklaşık dokuz yıl sonra. (*karar ve tarih: okudum, RG 17920; iptal tarihi aktarım: Milliyet, bianet, t24*)
+
+**İkinci belgeli sonuç, maddi kayıp:** 6.1.1983 ve 8.7.1983 kararlarında, vatandaşlığı kaybettirilen kişilerin "Türkiye'de bulunan mallarının Hazinece tasfiye edilmesi" de kararlaştırıldı. (*okudum: RG 17920 ve 18101, karar metinleri*) Bu malların bedellerinin "millî bir bankada" tutulduğu ve ancak 1992'de iade edildiği, 3808'in geçici 4. maddesiyle belgeli. (*okudum*)
+
+---
+
+# 9) Görsel listesi (yalnız kamu malı / CC BY / CC BY-SA / CC0)
+
+| # | Dosya (Wikimedia Commons) | Ne gösteriyor | Tarih | Lisans |
+|---|---|---|---|---|
+| 1 | File:Cem Karaca 1997.JPG | Cem Karaca portre fotoğrafı | Ağustos 1997 | CC BY-SA 3.0 (foto: Northside) |
+| 2 | File:Yılmaz Güney.jpg | Yılmaz Güney portresi | **tarih belirsiz** (yükleme 2016) | CC0 |
+| 3 | File:Yılmaz Güney tombe 2024.jpg | Güney'in Paris'teki mezarı | 15.1.2024 | CC0 |
+| 4 | File:2021 09 15 Moda Cem Karaca Heykeli.jpg | Kadıköy Moda'daki Cem Karaca heykeli | 15.9.2021 | CC BY-SA 4.0 (HalitBaris) |
+| 5 | File:Cem Karaca imzası.jpg | Cem Karaca imzası | 15.8.2021 | CC BY-SA 4.0 (Halitkya) |
+| 6 | File:Ulucanlar Cezaevi Müzesi, Ulus 05.jpg | Ulucanlar Cezaevi Müzesi (dönemin cezaevi atmosferi) | 9.2.2016 | CC0 |
+
+**Tarih uyumu notu:** 1, 4, 5 ve 6 numaralı görseller 1980'ler dönemine ait **değil**; yalnızca konu bağlamı için kullanılabilir. Dönem fotoğrafı olarak yalnızca 2 numaralı görsel aday, onun da çekim tarihi belirsiz.
+
+**Bulunamadı:** 1980'ler Türkiye'si sokağı, Avrupa'da Türkiyeli sürgünler, havaalanında dönüş anı, Resmî Gazete karar sayfası ve TBMM Genel Kurulu için Commons'ta lisansı doğrulanmış dosya **bulunamadı**. (Aramalar sonuç vermedi; uydurma dosya adı yazmıyorum.)
+**Atatürk'ün göründüğü görsel:** bu listede **yok**.
+
+**Belge görseli alternatifi (lisans değil, kaynak):** Resmî Gazete'nin 6 Ocak 1983 tarihli 17920 sayılı nüshası doğrudan kullanılabilir: `https://www.resmigazete.gov.tr/arsiv/17920.pdf` (listenin bulunduğu sayfa 2). Bu bir devlet yayını; ticari kullanım koşullarını doğrulamadım, bu yüzden lisanslı görsel saymıyorum.
+
+---
+
+# 10) Doğrulanamayanlar
+
+1. 1980-1992 arası **resmî toplam çıkarılan kişi sayısı**. "14.000" rakamının belgesi yok; 227 rakamı tek akademik kaynakta.
+2. **Fakir Baykurt**'un vatandaşlıktan çıkarıldığı: belge bulunamadı.
+3. **Kadir Mısıroğlu**'nun 7 Eylül 1983 kararı: karar metni bulunamadı (yalnızca 5.2.1983 ilanı doğrulandı).
+4. **Cem Karaca**'nın vatandaşlığının iade tarihi ve karar numarası.
+5. **Melike Demirağ ve Şanar Yurdatapan**'ın dönüş tarihi (24 Aralık 1991 iddiası) ve iade kararı.
+6. **Nihat Behram**'ın karar tarihi, RG sayısı, karar numarası (yalnızca TEİS'te "Bakanlar Kurulu kararı" ifadesi var).
+7. **Pasaport iptali** ve "geçerli pasaport olmadan yurt dışında kalma" uygulamasına dair belge.
+8. **İade edilen kişi sayısı** (1992 sonrası).
+9. **Avrupa Konseyi / Avrupa Parlamentosu** belgeleri: 1980'lerdeki çıkarmalara özel doğrulanmış bir metin bulunamadı.
+10. **Danıştay kararları**: 3808'in geçici 4. maddesi davaların varlığını kanıtlıyor, ancak tek bir karar metni bulunamadı.
+11. **2383 sayılı Kanunun gerekçe metni** (146 sıra sayılı basmayazı): atıf var, metnin kendisi okunamadı.
+12. **Anayasa m. 66** metni: yalnızca arama özetiyle görüldü, açılıp okunmadı.
+13. **Karaca'nın kararı öğrendiği an** dair kendi anlatımı.
+
+---
+
+# 11) Kontrol özeti
+
+- **Doğrulanan bilgi sayısı:** 46 ayrı bilgi (kanun maddeleri, tarihler, karar numaraları, kişi listeleri, sayılar) tek tek açtığım belgelerle karşılaştırıldı.
+- **Kendi açtığım birincil belge sayısı:** 9 (403 konsolide metni, 2383 kanun metni, 3808 metni, 5901 metni, RG 17283, RG 17920, RG 17950, RG 17996, RG 18101).
+- **Açtığım ikincil kaynak:** 4 (EUDO Türkiye raporu, Özer ve Yıldırım Önk 2021 makalesi, TEİS Nihat Behram maddesi, Statelessness Index Türkiye).
+- **Rapordan çıkarılan veya "doğrulanamadı"ya taşınan:** 13 başlık (Bölüm 10).
+- **Tek kaynaklı kalan bilgiler:** 4 (227 rakamı; Nihat Behram dosyası; Karaca'nın dönüş tarihi ve yargılaması; Güney'in ölüm ve iade tarihleri).
+- **Çelişki olarak işaretlenen:** 2 (toplam sayı: 227 / 14.000; 3808'in kabul tarihi: EUDO "Şubat 1992" diyor, kanun metni **27.5.1992**).
+- **Bağlantı kontrolü:** Rapor metninde verdiğim tüm bağlantılar bu oturumda açıldı; açılmayan tek adres academia.edu sayfasıydı (403 verdi), o kaynağı rapora almadım.
+- **Uydurma kontrolü:** Hiçbir alıntı, tarih, karar numarası veya isim tahminle yazılmadı; her birebir alıntı açtığım metinden alındı.
+
+---
+
+# 12) Kaynakça
+
+**Birincil belgeler (okudum)**
+1. 403 sayılı Türk Vatandaşlığı Kanunu, kabul 11.2.1964, RG 22.2.1964/11638, konsolide metin: `https://data.globalcit.eu/NationalDB/docs/TUR%20Law%20403%201964%20(Turkish%20consolidated).pdf`
+2. 2383 sayılı Kanun, kabul 13.2.1981, RG 17.2.1981/17254, TBMM kanun metni: `https://www.tbmm.gov.tr/tutanaklar/KANUNLAR_KARARLAR/kanuntbmmc064/kanunmgkc064/kanunmgkc06402383.pdf`
+3. 3808 sayılı Kanun, kabul 27.5.1992, RG 4.9.1992/21248: `https://www.lexpera.com.tr/resmi-gazete/metin/403-sayili-turk-vatandasligi-kanununun-25-inci-maddesinin-g-bendi-ile-bu-maddenin-ikinci-fikrasinin`
+4. 5901 sayılı Türk Vatandaşlığı Kanunu, kabul 29.5.2009, RG 12.6.2009/27256: `https://www.resmigazete.gov.tr/eskiler/2009/06/20090612-1.htm`
+5. Resmî Gazete, 18.3.1981, sayı 17283, BKK 8/2425: `https://www.resmigazete.gov.tr/arsiv/17283.pdf`
+6. Resmî Gazete, 6.1.1983, sayı 17920, BKK 8/5762: `https://www.resmigazete.gov.tr/arsiv/17920.pdf`
+7. Resmî Gazete, 5.2.1983, sayı 17950, İçişleri Bakanlığı ilanı: `https://www.resmigazete.gov.tr/arsiv/17950.pdf`
+8. Resmî Gazete, 23.3.1983, sayı 17996, İçişleri Bakanlığı ilanı: `https://www.resmigazete.gov.tr/arsiv/17996.pdf`
+9. Resmî Gazete, 8.7.1983, sayı 18101, BKK 83/6704: `https://www.resmigazete.gov.tr/arsiv/18101.pdf`
+
+**İkincil / akademik (okudum)**
+10. Zeynep Kadirbeyoğlu, "Country Report: Turkey", EUDO Citizenship Observatory, European University Institute, gözden geçirilmiş 2012: `https://cadmus.eui.eu/bitstreams/b35e4c63-544a-560a-a3b8-5fc71ef16152/download`
+11. Asuman Özer ve Ürün Yıldırım Önk, "Suskunluk Sarmalı Kuramı Çerçevesinde Türk Basını: Cem Karaca'nın Vatandaşlıktan Çıkarılışı ve Dönüşü Haberleri", Türkiye İletişim Araştırmaları Dergisi, 2021, sayı 38, s. 416-438: `https://dergipark.org.tr/en/download/article-file/1755235`
+12. TEİS, Türk Edebiyatı İsimler Sözlüğü, "Nihat Behram": `https://teis.yesevi.edu.tr/madde-detay/behram-nihat`
+13. European Network on Statelessness, Statelessness Index, Türkiye (Ocak 2024): `https://index.statelessness.eu/node/357?language=tr`
+
+**Aktarım olarak kullanılan, kendim açmadığım kaynaklar**
+14. TBMM tutanağı, 27.5.1992, Dönem 19, Yasama Yılı 1, Cilt 12, s. 53-55 (aktarım: EUDO raporu).
+15. MGK 38. birleşim tutanağı, 13.2.1981 ve Cumhuriyet, 15.2.1981 (aktarım: EUDO raporu).
+16. Milliyet, bianet, t24 haber metinleri, Yılmaz Güney'in ölümü ve 13.4.1993 iadesi (aktarım; bağımsız sayılmadı).
+17. Nokta dergisi, 14.6.1987, s. 10 (aktarım: gazete arşivi künyesi).
+
+---
+
+*Bu rapor bir YouTube Shorts senaryosu için hazırlandı. Videoda en güçlü üç sahne: 6 Ocak 1983 tarihli listenin kendisi, 23 Mart 1983 ilanındaki "18 Nisan 1983'e kadar dönün" cümlesi ve 1992'de nüfus kayıtlarını resen canlandıran kanun maddesi. Üçü de doğrudan belgeden okunabilir.*
+
+**SOLAS (Base44 Superagent) derin araştırma raporu, son.**

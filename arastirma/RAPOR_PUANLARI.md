@@ -332,3 +332,9 @@ Benim kontrolüm: TDV Matbaa, TDV Müteferrika Matbaası (WebFetch), Sabev OTAM 
 2. ChatGPT 8 — TBMM 1993 (memura red yetkisi yok, Muhammed sorusu) ve 2003 Akbulut tutanağını buldu (doğrulandı), Rojda 1992 ve Ruken 2003 Yargıtay; 1587 yürürlüğünü bir yerde karıştırdı; Atatürk cüzdanı önerdi
 3. Solas (Base44) 8 — 2002 "sakıncalı isim listesi yok" cevabı (doğrulandı), 1353 harf dayanağı, Ciwan AYM, Erdagöz 2008, 7039 "üç ad" kuralı
 4. Manus 6 — Ciwan doğru ama 1587 m.16 metnini yanlış aktardı ("kanunla yasaklanan"), görsel bulamadı
+
+## #184 12 Eylül vatandaşlıktan çıkarma (22.12.2026, Hesap 3)
+1. ChatGPT 9 — TBMM 12.2.1992 Ziya Halis/Sezgin cevabını buldu ("45 bin değil 227", 32/9/5/18 — doğrulandı), 1987 tablosu 13.530/(g) 201 ve 2004 tablosu (aktarım), Fakir Baykurt'un çıkarılmadığı, Danıştay 1988 Yurdatapan-Demirağ; görselde lisanssız önizlemeler de koydu
+2. Genspark 9 — 25(g)/26 ayrımı, 3808 geçici 3-4 birebir (Erten ile doğrulandı), 8/5762, 83/6704, 86/10706 karar tabloları, Özgüden-Tuğsavul Komisyon kararı; Karaca dönüş günü çelişkisini yakaladı
+3. Solas (Base44) 7 — 17283 (114 kişi a/ç), 17950 ve 17996 "yurda dön" ilanları, EUDO 227; ama 3808 RG tarihini "4.9.1992" yanlış yazdı, Güney ölümünü "13 Eylül" yazdı (doğrusu 9 Eylül)
+4. Manus 6 — kanun metinleri doğru, kişi ve sayı bulamadı, karar künyesi vermedi
