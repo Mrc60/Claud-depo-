@@ -22,11 +22,10 @@
 ## Vurucu bilgiler
 - Kocatepe'yi 21 Temmuz 1974'te kendi uçaklarımız batırdı (TBM, JTA) anahtar: uçaklarımız
 - Aranan Yunan konvoyu yoktu; bölgede sadece ticaret gemileri görüldü (KOR, SAR) anahtar: konvoy
-- Pilot Zeki Kılıç gemilerde Türk bayrağı gördüklerini ve üsse bildirdiklerini anlattı; "Yunan gemisi" cevabıyla yeniden havalandılar (SAR s.50; MIL00'da pilot "aldığımız emri uyguladık" diyor) anahtar: bayrak
+- Pilot Zeki Kılıç gemilerde Türk bayrağı gördüklerini ve üsse bildirdiklerini anlattı; "Yunan gemisi" cevabıyla yeniden havalandılar (SAR s.50; MIL00'da pilot "aldığımız emri uyguladık" diyor) anahtar: bayrağ
 - O gün dünyaya "üç Yunan gemisini batırdık" diye duyuruldu (DAW; KOR s.252 Cumhuriyet 22.7.1974) anahtar: duyuruldu
 - Soruşturma: kimsenin ihmali ve kusuru yok, kovuşturmaya yer olmadığı kararı (TBM, SAR) anahtar: kusur
 - en acı gerçek: gemiden sağ çıkanlar sallarda kurtarılmayı beklerken uçaklar geri geldi; yardıma dönen Mareşal Çakmak kaçmak zorunda kaldı, denizdekiler günlerce kurtarılmayı bekledi (KOR s.251, SAR s.47 ve 52, MIL20) anahtar: sal
-- Pilot, 26 yıl sonra kurtulan Mustafa Sarıtaş'tan özür diledi (sadece MIL00; tek kaynak, kullanılacaksa gazeteye dayandır)
 
 ## Doğrulama
 | iddia | kaynak 1 | kaynak 2 | durum |
@@ -61,3 +60,7 @@
 
 ## Hukuk notu
 Resmî karar "kusur yok". Videoda hiçbir pilot ya da komutana suç yüklenmez; pilot sözü pilota dayandırılır. Şehitli video kapanışı: beğeni/takip isteği yok.
+
+
+## Tek kaynaklı, senaryoya girmedi
+- Pilot, 26 yıl sonra kurtulan Mustafa Sarıtaş'tan özür diledi (sadece MIL00; tek kaynak, kullanılacaksa gazeteye dayandır)
