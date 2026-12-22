@@ -1236,3 +1236,4 @@ ONAY 180 Fortepan tekrar denemesi 3: TEK1 01:39 "Tekrar bak". Hesap: 3
 - ONAY 187 senaryo: TEK1 23:28 "Senaryoyu yaz (Önerilen)" (soru kartı: "Senaryoya geçeyim mi?")
 - ONAY 187 tekrar görsel: TEK1 23:28 "Evet, ikisini de kullan (Önerilen)" (133_ethem_mk1920, 133_ethem_derekoy) + "Evet, gerekirse kullan (Önerilen)" (diğer 9 eski görsel)
 - 22.12.2026 (Hesap 3) #187 senaryo v1 yazıldı (arastirma/187_senaryo.txt), kaynak tablosu + 3 kontrol tamam, TESLİM-187-OK-e290e9. TEK1 onayı/sesi bekleniyor. Tur 2 görselleri henüz indirilmedi. Hesap: 3
+- ONAY 187 ses/transkript: TEK1 22.12.2026 23:44 ses dosyasını sözsüz gönderdi (senaryo teslimindeki "Onaylarsan sesi alıp gönderebilirsin" üzerine). Ses olduğu gibi kondu, işlem yok. Video üretimi için ayrıca sorulacak. Hesap: 3
