@@ -182,7 +182,7 @@ Bilgiler henüz doğrulanmadı. Sıra TEK1'in kararı. Görsel: Commons taramas�
 | 152 | 12 Eylül sonrası vatandaşlıktan çıkarılanlar, sürgün ve dönüş | BEKLEMEDE #184 (TEK1 22.12 18:53 "Bence başka güçlü içerik bulalım"; senaryo v1 ve bilgiler arastirma/184_*) |
 | 153 | Yirmi Kura İhtiyatlar (1941-42 gayrimüslim nafıa askerleri) | BEKLEMEDE #185 (22.12.2026, TEK1: görsel yok; bilgiler arastirma/185_yirmi_kura.md) (TEK1 22.12.2026 17:36) |
 | 154 | Muavenet 1992: NATO tatbikatında ABD uçak gemisinin füzeleri Türk muhribini vurdu, 5 şehit | ÖNERİLDİ 22.12.2026 (Hesap 3); kaynak okunmadı, görsel taranmadı |
-| 155 | Kocatepe 1974: Türk uçakları kendi muhribimizi batırdı, 54 şehit (bir kaynakta 67) | ÖNERİLDİ 22.12.2026 (Hesap 3); kaynak okunmadı, görsel taranmadı |
+| 155 | Kocatepe 1974: Türk uçakları kendi muhribimizi batırdı, 54 şehit (bir kaynakta 67) | SEÇİLDİ #186 (TEK1 22.12.2026 19:00); kaynak okunmadı, görsel taranmadı |
 | 156 | Nusret mayın gemisi: 1962 satıldı, kuru yük gemisi, 1989 Mersin açıklarında battı | ÖNERİLDİ 22.12.2026 (Hesap 3); kaynak okunmadı, görsel taranmadı |
 | 157 | Yavuz zırhlısı 1973 hurdaya; Almanya satın almak istemişti | ÖNERİLDİ 22.12.2026 (Hesap 3); kaynak okunmadı, görsel taranmadı |
 | 158 | Çernobil çayı 1986: bakan kamera önünde çay içti, sonra çaylar gömüldü | ÖNERİLDİ 22.12.2026 (Hesap 3); kaynak okunmadı, görsel taranmadı |
