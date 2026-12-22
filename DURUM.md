@@ -1239,3 +1239,4 @@ ONAY 180 Fortepan tekrar denemesi 3: TEK1 01:39 "Tekrar bak". Hesap: 3
 - ONAY 187 video üretimi: TEK1 22.12 23:5x seçenekli soruda "Kalsın, videoyu üret" (kapanış sorusu eski hâliyle kalıyor).
 - ONAY 187 ses/transkript: TEK1 22.12.2026 23:44 ses dosyasını sözsüz gönderdi (senaryo teslimindeki "Onaylarsan sesi alıp gönderebilirsin" üzerine). Ses olduğu gibi kondu, işlem yok. Video üretimi için ayrıca sorulacak. Hesap: 3
 - 22.12.2026 23:5x (Hesap 3) #187 ses 111,3 sn, transkript 161 tamam; ses v1 metniyle aynı, ESKİ kapanış sorusu (hain mi / kahraman mı) okunmuş. "Salihlide" 2x. sn telaffuzu TEK1e dinletilecek. TEK1e soruldu: bu sesle video mu, kapanış yeniden mi. Hesap: 3
+- 187 kapak: öneri HAİN Mİ / KAHRAMAN MI; kapak renk: bozkır otu yeşili #8E9F5B / doru at kestanesi #5A3A2A; ton kış bozkırı. Görseller assets/kapak/187/ (3ü de tekrar, Atatürk yok). Promptlar 187_kapak_prompt.txt + 187_kapak_tiktok_prompt.txt (0 hata). Hesap: 3
