@@ -1225,3 +1225,4 @@ ONAY 180 Fortepan tekrar denemesi 3: TEK1 01:39 "Tekrar bak". Hesap: 3
 - 22.12.2026 20:27 (Hesap 3) #186 TikTok kapağı TEK1 verdi: assets/kapak/186/kapak_tiktok.jpg (olduğu gibi). Hesap: 3
 - 22.12.2026 20:4x (Hesap 3) #186 r286 TEK1e GÖNDERİLMEDİ: "günümüz" yazıları ekranda yok + sahne 13 boş gökyüzü (kontrol.py HATA). Düzeltildi (render.py draw_notlar, kırpım), v2 üretimde. Hesap: 3
 - 22.12.2026 20:5x (Hesap 3) #186 v2 video r287 TEK1e gönderildi (TESLİM-186-OK-25ce9b); onay + yayın günü/saati bekleniyor. Yükleme seti TEK1 isteyince. Hesap: 3
+- ONAY 186 yayın planı: TEK1 22.12 21:00 "Yarın sabah 07 ye planla" (#186 video onayı + 23.12 07:00; YouTube, TikTok, IG, FB, Pinterest; kapaklar TEK1in verdiği). Hesap: 3
