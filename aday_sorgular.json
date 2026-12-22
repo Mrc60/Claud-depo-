@@ -1,66 +1,24 @@
 {
  "bolum": "187",
- "tur": "3 (indirme)",
- "min_w": 600,
+ "tur": "4 (indirme)",
+ "min_w": 900,
  "sorgular": [
-  "Salihli",
-  "Yozgat 1920",
-  "Greek landing Smyrna 1919"
+  "Smyrna quay 1910",
+  "Rahmi Bey Smyrna",
+  "Amman 1940s"
  ],
  "incele": [
-  "File:Greek Cavalry Asia Minor 1921.jpg",
-  "File:Παπούλας στην Κιουτάχεια.jpg",
-  "File:King Faisal I mourning procession in Amman's Municipality Square, 1933.jpg",
-  "File:Kemal Paşa ve İsmet Paşa II. İnönü Muharebesi'nden sonra askerleri teftişte.png",
-  "File:Atatürk Fransız diplomat Franklin Bouillon ve İsmet İnönü ile, Ankara, 13 Haziran 1921.png",
-  "File:Inonu and yahya galip.jpg",
-  "File:Opening of the Grand National Assembly, 23 April 1920.jpg",
-  "File:Philadelphia Hotel in Amman, Emirate of Transjordan 1.jpg"
+  "File:Izmir15Mayis1919.jpg",
+  "File:Greek landing in Smyrna, 15th May 1919.jpg"
  ],
  "indir": [
   {
-   "file": "File:Opening of the Grand National Assembly, 23 April 1920.jpg",
-   "ad": "187_meclis_acilis"
+   "file": "File:Izmir15Mayis1919.jpg",
+   "ad": "187_izmir1919"
   },
   {
-   "file": "File:Mustafa Kemal Pasha and Refet Pasha at the Ankara Hippodrome in 1921.jpg",
-   "ad": "187_mk_refet"
-  },
-  {
-   "file": "File:Kemal Paşa ve İsmet Paşa II. İnönü Muharebesi'nden sonra askerleri teftişte.png",
-   "ad": "187_mk_ismet_teftis"
-  },
-  {
-   "file": "File:Atatürk Fransız diplomat Franklin Bouillon ve İsmet İnönü ile, Ankara, 13 Haziran 1921.png",
-   "ad": "187_mk_ankara1921"
-  },
-  {
-   "file": "File:Greek Cavalry Asia Minor 1921.jpg",
-   "ad": "187_yunan_suvari"
-  },
-  {
-   "file": "File:Παπούλας στην Κιουτάχεια.jpg",
-   "ad": "187_papulas"
-  },
-  {
-   "file": "File:Eski-Séhir. Une filée du 3ime Corps d' Armée.jpg",
-   "ad": "187_eskisehir_gecit"
-  },
-  {
-   "file": "File:Inonu and yahya galip.jpg",
-   "ad": "187_yahya_galip"
-  },
-  {
-   "file": "File:King Faisal I mourning procession in Amman's Municipality Square, 1933.jpg",
-   "ad": "187_amman1933"
-  },
-  {
-   "file": "File:Philadelphia Hotel in Amman, Emirate of Transjordan 1.jpg",
-   "ad": "187_amman_otel"
-  },
-  {
-   "file": "File:Greek soldiers at Afyon Karahisar, 1922.jpg",
-   "ad": "187_yunan_siper1922"
+   "file": "File:Greek landing in Smyrna, 15th May 1919.jpg",
+   "ad": "187_izmir_iskele1919"
   }
  ]
 }
