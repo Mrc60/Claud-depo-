@@ -1222,3 +1222,4 @@ ONAY 180 Fortepan tekrar denemesi 3: TEK1 01:39 "Tekrar bak". Hesap: 3
 - 186 kapak: öneri BİZİ / VURMAYIN; kapak renk: alarm lambası kırmızısı #B5302A / derin deniz petrol yeşili #1F4A4D; ton savaş gecesi deniz. Görseller assets/kapak/186/. Hesap: 3
 - ONAY 186 video üretimi: TEK1 22.12 seçenekli soruda "Evet, videoyu üret (Önerilen)" (18 sahne; 6 renkli, 2 tekrar). Üretim başlatıldı. Hesap: 3
 - 22.12.2026 20:27 (Hesap 3) #186 YT/FB/IG kapağı TEK1 verdi: assets/kapak/186/kapak_yt_fb_ig.jpg (olduğu gibi kullanılacak). TikTok kapağı ve yayın saati bekleniyor. Hesap: 3
+- 22.12.2026 20:27 (Hesap 3) #186 TikTok kapağı TEK1 verdi: assets/kapak/186/kapak_tiktok.jpg (olduğu gibi). Hesap: 3
