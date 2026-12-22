@@ -350,3 +350,9 @@ Benim kontrolüm: TDV Matbaa, TDV Müteferrika Matbaası (WebFetch), Sabev OTAM 
 2. Base44 8 — en ayrıntılı saat dökümü ve en iyi görsel listesi; paraşütçü fotoğraflarının Getty olduğunu fark etti; tek kaynaklı bilgileri işaretledi
 3. ChatGPT 7 — 1976 raporunun 1993 Cumhuriyet yayınını buldu (açamadım); ama "denizdekiler uçakların saldırısı altında kaldı" cümlesi kendi kaynağıyla (Şahin-Korkmaz s.251) çelişiyor, 67'yi doğru saydı, lisanssız görsel koydu
 4. Manus 6 — 2000 Milliyet buluşma haberini buldu (doğrulandı); 54 için isim listesini ve bakan cevabını bulamadı, 22 Temmuz 13.20 batış saatini sayfasız verdi
+
+## #187 Çerkez Ethem (22.12.2026, Hesap 3; kısmî kontrol, puan doğrulama bitince değişebilir)
+1. Genspark 9 — TBMM gizli celse s.273 ve mahkeme karar defterini (573/292, s.671-675) buldu, 1942 pasaport/vize yasağı yazışmasını (Halıcı) buldu; 26/28 Ocak iç çelişkisini yakaladı
+2. Base44 8 — en ayrıntılı gün gün döküm; 1923 İzmir ikinci idam kararını buldu (Güçlü'de doğrulandı); Kaplan Naci telgrafı; görsellerin kimlik/lisans sorununu işaretledi
+3. ChatGPT 6 — Halil Efendi'nin idamı ve 7 Ocak protokol tarihini ekledi (kaynak doğrulanmadı); görsellerin çoğu lisanssız site bağlantısı
+4. Manus 5 — aynı makaleyi iki kaynak diye saydı ([3] ve [4]), Yamaç'ın sadece ilk sayfalarını okudu, Kuvâ-yı Seyyâre maddesini açamadı

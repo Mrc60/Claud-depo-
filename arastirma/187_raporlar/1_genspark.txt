@@ -1,0 +1,185 @@
+Genspark araştırma raporu — OpenAI dil modeli; model sürümü belirtilmemiştir.
+
+Ayrı Derin Araştırma projesi bu sohbetten başlatılmadı; bu özellik ücretli üyelik gerektiriyor. Ücretli üyeliğe geçerek burada başlatabilir veya Derin Araştırma sayfasındaki üyelik adımlarını izleyebilirsiniz. Aşağıdaki kopyalanabilir raporu, bu sohbet içinde açıp incelediğim kaynaklardan hazırladım.
+
+1) Kısa özet
+
+Çerkez Ethem’in kuvvetleri, 1919–1920’de hem Yunan ilerleyişine karşı Batı Anadolu’da savaştı hem Ankara’ya karşı çıkan ayaklanmaların bastırılmasında görev aldı. Haziran 1920’de Ankara’da karşılanan Ethem’in hizmetlerini Mustafa Kemal, kopuş sırasında bile Meclis’te teslim etti. Ancak yıl sonunda, Ethem’in kuvvetlerinin kimin emrinde olacağı konusunda uzlaşma sağlanamadı. TBMM kuvvetleriyle silahlı çatışma yaşandı; Ethem ve kardeşleri Yunan işgal bölgesine geçti. Ankara İstiklâl Mahkemesi, 9 Mayıs 1921’de 573 sayılı kararla üçünü de gıyaben idama mahkûm etti. Karar özetinin gerekçesi yalnızca Yunan tarafına kaçmaları değil, mahkemeye göre silahla TBMM hükûmetini devirmeye yönelik eylemde bulunmaları ve ardından düşman tarafına kaçmalarıydı. TBMM, Gizli Celse Zabıtları, s. 273–288 — okudum · TBMM, karar defteri, s. 671–675 — okudum · Kurşun, s. 275–276 — okudum
+
+Açılış için üç az bilinen, doğrulanmış bilgi:
+
+1. Hizmetlerini takdir eden konuşma, kopuştan önce değil, kopuş görüşülürken yapıldı. Mustafa Kemal, 29 Aralık 1920 gizli oturumunda Anzavur, Düzce ve Yozgat’ı saydıktan sonra “fevkalâde denecek hizmetleri sebketmiştir” dedi. Bu, karşılama töreninden bir alıntı değil. Gizli Celse Zabıtları, s. 273 — okudum; bu sözün birincil kaynağı
+2. Mahkeme kararı ile Meclis kararı ayrıydı. 8 Ocak’ta Meclis, Saruhan mebusu Reşit’in üyeliğini düşürdü. Ethem, Reşit ve Tevfik hakkındaki idam hükmü ise 9 Mayıs’ta mahkemeden çıktı. Karar özetinde malların haczi ve hükûmetçe idaresi de var. TBMM, açık oturum, s. 225–228 — okudum · TBMM, karar defteri, s. 673–675 — okudum · Atatürk Ansiklopedisi, “Reşit Bey” — okudum)
+3. “Affedildi ama dönmek istemedi” anlatısı eksik. 1938 genel affı gerçek; ama Halıcı’nın aktardığı 21 Nisan 1942 tarihli yazışmaya göre konsolosluklara Ethem ve Reşit’e pasaport ve vize verilmemesi bildirildi. Halıcı, Ethem’in 1947’deki girişiminin de reddedildiğini yazıyor. Resmî Gazete, 16 Temmuz 1938, sayı 3961, md. 2 — okudum · Halıcı, s. 98, dn. 134 ve 140 — okudum; EGM belgeleri Halıcı üzerinden
+
+60–90 saniyelik seslendirme metni
+
+Haziran 1920. Çerkez Ethem, Yozgat ayaklanmasını bastırmak üzere Ankara’ya geldiğinde Mustafa Kemal onu istasyonda karşıladı. Birkaç ay sonra Meclis’te aynı komutanın adı bu kez silahlı bir kopuşla anıldı. Üstelik Mustafa Kemal, o tartışmada bile Ethem ve kardeşlerinin hizmetlerini inkâr etmedi.
+Peki ne değişti? Ankara, milis kuvvetlerini düzenli ordunun emrine almak istiyordu. Ethem ve kardeşleri cephe komutasına itiraz etti. Uzlaşma heyetleri sonuç alamadı. Ocak 1921’de Ethem’in kuvvetleri TBMM birlikleriyle çatıştı; Ethem ve kardeşleri Yunan işgal bölgesine geçti. Kaynaklar, Ethem’in geçiş günü için bile 26 ve 28 Ocak diye ayrılıyor.
+9 Mayıs’ta Ankara İstiklâl Mahkemesi, silahla hükûmeti devirmeye yöneldikleri ve düşman tarafına kaçtıkları gerekçesiyle üç kardeşi gıyaben idama mahkûm etti. Ethem ise hatıratında Ankara’nın kendisine karşı harekete geçtiğini savundu.
+Sizce kırılma noktası hangisiydi: Komuta emrine itiraz mı, Ankara birlikleriyle çatışma mı, Yunan tarafına geçiş mi? Verdiğiniz kararı hangi belge değiştirirdi?
+
+Kurgu notu: Ekranda şu üç ayrımı gösterin: 29 Aralık 1920 — Meclis konuşması / Ocak 1921 — çatışma ve geçiş / 9 Mayıs 1921 — mahkeme hükmü. Böylece izleyici bir konuşmayı mahkeme kararıyla, bir fotoğrafı da ortak muharebe kanıtıyla karıştırmaz.
+
+2) Kimdi
+
+Doğum ve aile. TDV maddesi doğum yılı için 1884 ve 1886 seçeneklerini birlikte verir; Atatürk Ansiklopedisi madde başlığında 1886 kullanır. Nüfus kaydını görmeden yılı kesinleştirmiyorum. Ethem, Bandırma–Mihaliç çevresindeki Emreköy’de çiftçilik ve değirmencilik yapan Ali Bey’in beş oğlunun en küçüğüydü. Ağabeylerinden Reşit, Birinci Meclis’te Saruhan mebusu; Tevfik ise Kuvâ-yi Seyyâre’de kumandan yardımcısıydı. Kurşun, s. 275 — okudum · Atatürk Ansiklopedisi, “Çerkes Ethem” ve “Reşit Bey” — okudum) · TBMM, karar defteri, s. 671 — okudum
+
+Askerliği. Kurşun’a göre 1905’te İstanbul’a gitti, Bakırköy Süvari Küçük Zâbit Mektebi’nde okudu, Balkan Harbi’nde yaralandı ve Birinci Dünya Savaşı sırasında Teşkîlât-ı Mahsûsa’da görev aldı. Okul, yıl ve yaralanma ayrıntıları bu raporda tek kaynaklı; askerlik sicilini açıp karşılaştıramadım. Kurşun, s. 275 — okudum
+
+Rahmi Bey’in oğlunun kaçırılması. Kurşun, eski İzmir Valisi Rahmi Bey’in oğlunun fidye amacıyla kaçırılmasını 13 Şubat 1919’a tarihler. Sina Akşin çocuğun adını Alpaslan olarak verir ve Ethem’in hatıratında 50 bin lira aldığını söylediğini aktarır; ayrıca 53 bin liranın da söylendiğini belirtir. Dolayısıyla kaçırılma iki çalışmada yer alıyor; ödemenin gerçekleştiği ise burada Ethem’in sonradan yayımlanan anlatımına dayanıyor. Ödeme belgesi, makbuz veya olayı aynı tarihte kayda geçiren bağımsız bir belgeyi doğrulayamadım. Fidyenin direniş için harcandığını da kesin olgu olarak kullanmayın. Kurşun, s. 275 — okudum · Akşin, s. 28, dn. 11, s. 36 — okudum; ödeme aktarımı: Çerkez Ethem’in Hatıraları, s. 12, Akşin üzerinden
+
+3) Yükseliş ve bastırdığı isyanlar
+
+Salihli’de yerel bir kuvvetin toplanmasıyla Kuvâ-yi Seyyâre adının resmen kullanılması aynı olay değil. Kurşun, İzmir’in işgalinden sonra Salihli çevresinde milis oluşturma görevini Rauf Bey’in verdiğini yazar. Atatürk Ansiklopedisi Salihli Cephesi’nin kurulmasını 22 Haziran 1919’a, Ethem’in Kuvâ-yı Seyyare Komutanı unvanını kullanmasını Ocak 1920’ye tarihler. 22 Haziran ve Ocak ayrıntıları tek kaynaklı. Kaynaklar, Salihli’de Yunan kuvvetlerine karşı bir cephe örgütlendiği konusunda örtüşür. Kurşun, s. 275 — okudum · Atatürk Ansiklopedisi, “Kuvâ-yı Seyyare” — okudum · Yamaç, s. 58–59 — okudum
+
+| Harekât | Kaynakların desteklediği anlatım |
+|---|---|
+| Anzavur, 1920 ilkbaharı | Ethem ve Tevfik’in Anzavur’a karşı başarıyla görev yaptığını Mustafa Kemal Meclis’te de söyledi. ATAM maddesi 15 Nisan’daki harekâtı ve 21 Nisan’da Bandırma’nın alınmasını kaydeder; günler bu raporda tek kaynaklı. TBMM, s. 273 — okudum · ATAM — okudum |
+| Düzce–Adapazarı, Nisan–Mayıs 1920 | Ethem’in kuvvetleri, başka birliklerle birlikte bastırma harekâtına katıldı. ATAM, 23 Mayıs Sapanca–Adapazarı–Hendek harekâtını, 26 Mayıs Düzce’ye girişi ve 31 Mayıs ilk dalganın sonunu verir. Bunu Ağustos–Eylül’deki ikinci Düzce ayaklanmasıyla birleştirmeyin. TBMM, s. 273 — okudum · Yamaç, s. 59–60 — okudum; Rahmi Apak aktarımı · ATAM — okudum |
+| Yozgat, Haziran 1920 | Kurşun ve ATAM’a göre birlik 20 Haziran’da Ankara’dan hareket etti. Şehre giriş için Yamaç 21 Haziran, ATAM 23 Haziran der. Koç, Çolak İbrahim’in 2. Kuvâ-yi Seyyâresi ile Refet Bey’in kuvvetlerinin de harekâta katıldığını gösterir. Videoda “Haziran 1920’de” demek daha sağlam. Kurşun — okudum · Yamaç, s. 60 — okudum · ATAM — okudum · Koç — okudum |
+
+Kaç kişiydi? İlk kuruluş mevcudu doğrulanamadı. ATAM maddesi Yozgat harekâtındaki Kuvâ-yi Tedibiye için 3.470; 22 Aralık 1920’de Birinci Kuvâ-yi Seyyâre için 2.326 verir. Bunlar farklı tarihlerde, farklı kapsamda sayılar; biri diğerinin alternatifi değil. İlgili asıl mevcut cetvellerini açamadığım için ikisi de tek kaynaklı. Atatürk Ansiklopedisi, “Kuvâ-yı Seyyare” — okudum
+
+4) Ankara’da karşılanma
+
+Haziran 1920, Ankara istasyonu: Kurşun, Mustafa Kemal’in Ethem’i bizzat istasyonda karşıladığını yazar. Yamaç da Mustafa Kemal’i karşılayanlar arasında gösterir; dayanağı Falih Rıfkı Atay’ın Çankaya’sıdır. Halide Edib’in anlatımında halk sokaklara çıkar, Mustafa Kemal otomobilini Ethem’e verir ve Ethem Meclis’e geldiğinde alkışlanır. İstasyondaki karşılama, Meclis’teki alkış ve istasyon önündeki grup fotoğrafı üç ayrı kanıttır. Törenin programını, tam gününü, karşılayanların eksiksiz listesini ve Haziran’daki alkışı belgeleyen bir zabıt sayfasını bulamadım. Kurşun, s. 275 — okudum · Yamaç, s. 60, dn. 18 — okudum; aktarım: Atay, Çankaya, Pozitif, 2009, s. 249 · Koç — okudum; aktarım: Adıvar, Türk’ün Ateşle İmtihanı, İstanbul, 2007, s. 163
+
+Doğrudan tutanaktan, birebir: Mustafa Kemal Paşa, Anzavur, Düzce ve Yozgat’tan söz ederken Ethem ve Tevfik için “fevkalâde denecek hizmetleri sebketmiştir” der. 29 Aralık 1920, 125. İnikat, Gizli Celse Zabıtları, c. 1, basılı s. 273. Ekranda alıntının yanına mutlaka tarihi koyun. TBMM — okudum, metni yeniden karşılaştırdım
+
+5) Kopuş
+
+Yozgat sonrasında yetki sorunu. Ethem, Ankara Valisi Yahya Galip’i Yozgat olaylarında ihmalle suçladı ve yargılanmasını istedi. Mustafa Kemal buna karşı çıktı; Yahya Galip Ethem’in kurduğu divana gönderilmedi. Bu, düzenli ordu krizinden önce de bir askerî kumandanın bir mülkî amir üzerinde ne yetkisi olduğu konusunda anlaşmazlık bulunduğunu gösterir. Kurşun, s. 275–276 — okudum · Koç — okudum
+
+Yeşil Ordu ve gazete. Kurşun, Ethem’in ağabeyi Reşit aracılığıyla Yeşil Ordu’ya katıldığını ve Eskişehir’de yayımlanan Seyyâre-i Yeni Dünya ile ilişkisini yazar. Ali Fuat Cebesoy da hatıratında kardeşlerin cemiyete katıldığını ileri sürer. Buna karşılık, Cemal Kutay’ın yayımladığı anlatımda Ethem ilişkiyi reddeder. Bu yüzden “ilişkisi vardı diyen kaynaklar ve açık bir inkâr var” demek, tartışmasız üyelik kaydı varmış gibi konuşmaktan daha doğru. Mahkeme defteri, Yeni Dünya gazetesinin sahibi ve başyazarı olarak Arif Oruç’u kaydeder; Ethem’i gazetenin sahibi diye tanıtmayın. Kurşun — okudum · Ökte, s. 75–76 ve 90–91 — okudum; aktarımlar: Kutay ve Cebesoy üzerinden · TBMM, karar defteri, s. 673–675 — okudum
+
+Taraflar ne istiyordu? Ankara, Birinci Kuvâ-yi Seyyâre’nin TBMM hükûmetinin emirlerine ve askerî disipline koşulsuz uymasını istiyordu. Ethem’in itirazı yalnızca “düzenli ordu istemiyorum” cümlesine indirgenemez: gizli celsede aktarılan görüşünde Batı Cephesi’nin tek komuta altında kalmasını istedi ve Refet Bey’e güvenmediğini söyledi. İsmet Bey’in Batı Cephesi’nin kuzey kesimindeki komutası altında, Ethem’in kuvvetlerinin bağımsız hareket edip edemeyeceği fiilî anlaşmazlıktı. Ekim sonundaki Gediz taarruzunun sonucunu ve sorumluluğunu da taraflar farklı anlattı. TBMM, s. 275–276, 279–280, 285 — okudum · Ökte — okudum · Yamaç, s. 63–66 — okudum
+
+Uzlaşma heyetleri. Aralık başında Kâzım Bey aracılık etti. Kaynaklarda 5 Aralık görüşmeye gidiş, 7 Aralık Kütahya görüşmesi olarak geçer; aynı aşamayı tarihlendiriyor olmayabilirler. Aralık sonundaki nasihat heyetinin çekirdeğinde Celâl, Kılıç Ali, Eyüp Sabri, Vehbi ve Reşit adları geçer; listeler tamamen örtüşmez. Hükûmetin itaat şartı ile Ethem tarafının cephe komutanlarına ilişkin talepleri uzlaştırılamadı; heyet 27 Aralık’ta geri çağrıldı. Ökte, s. 89–90, 105 — okudum; Ethem ve Kâzım’ın hatıratları Ökte üzerinden · ATAM — okudum · Yamaç, s. 66 — okudum
+
+6) Yunan tarafına geçiş (gün gün)
+
+Yalnızca bir kaynağın olay bağladığı günler listelendi. Tarih verilemeyen günlere olay eklenmedi.
+
+| Tarih | Ne oldu, kaynak ne kadar ileri gidiyor? |
+|---|---|
+| 22–27 Aralık 1920 | Son uzlaşma girişimi sonuçsuz kaldı. 27 Aralık hükûmet kararı, Birinci Kuvâ-yi Seyyâre’nin koşulsuz itaat etmesi gerektiğini bildirdi ve askerî müdahalenin yolunu açtı. TBMM, s. 284–285 — okudum · Yamaç, s. 66 — okudum · ATAM — okudum |
+| 29 Aralık | Ethem’in telgrafı ve kopuş Meclis’in gizli oturumunda görüşüldü; Mustafa Kemal, Genelkurmayın Ethem’in komutadan alınmasını ve hakkında kanunî takibat yapılmasını emrettiğini söyledi. TBMM, s. 272–288 — okudum · Yamaç, s. 67 — okudum; iki oy ayrıntısı teyit edilmedi |
+| 29–31 Aralık | Uzman, Ethem’in 29’unda Kütahya’dan Gediz’e çekildiğini ve TBMM ordusunun 30’unda Kütahya’ya girdiğini yazar. ATAM ve Yamaç 31 Aralık’taki askerî harekâtı ve son bildirimleri öne çıkarır. Tek bir “ilk çatışma günü” çıkarmıyorum. Uzman, s. 263 — okudum · ATAM — okudum · Yamaç, s. 67 — okudum |
+| 2 Ocak 1921 | ATAM maddesi Ethem’in Yunan kuvvetleriyle bir ateşkes yaptığını kaydeder. Tek kaynaklı ayrıntı. Bunu ay sonundaki teslim/sığınma protokolüyle özdeşleştirmeyin. ATAM — okudum |
+| 5–6 Ocak | ATAM’a göre 5 Ocak’ta düzenli birlikler Gediz’e girdi; 6 Ocak’ta Yunan taarruzu başlarken Ethem’in kuvvetleri 61. Tümenin süvarisine saldırdı ve Gediz’i geri aldı. Bu sıra, aynı gün harekât iddiasını destekler; aynı emir-komuta altında savaşı tek başına kanıtlamaz. ATAM — okudum; gün ve birlik ayrıntısı tek kaynaklı |
+| 8 Ocak | Meclis, Saruhan mebusu Reşit’i üyelikten çıkardı. Tutanakta oylama, düşmanla birlikte hareket ettiği suçlamasıyla sunulur. Bu, mahkemenin Mayıs hükmü değildir. TBMM, c. 7, 131. birleşim, s. 225–228 — okudum · ATAM, “Reşit Bey” — okudum) |
+| 9–12 Ocak | İnönü’de 9–10 Ocak’ta çatışmalar yaşandı. Uzman, 11 Ocak’ta Ethem’in Yunan kuvvetleriyle iş birliği yaparak Kütahya’ya yaklaştığını ve şehri topa tuttuğunu, 12 Ocak’ta Refet’in süvarilerinin yardıma geldiğini yazar. Bu, tarihçinin anlatımıdır; ortak Yunan–Ethem harekât emrini görmedim. Yamaç, s. 67 — okudum · Uzman, s. 263 — okudum · Kurşun — okudum; iş birliğini genel olarak kaydeder |
+| 14–19 Ocak | ATAM, Refet’in 14 Ocak ilerleyişini, 16 Ocak Gediz’e yeniden girişi ve Ethem’in 19 Ocak Demirci’den ayrılışını anlatır. Yamaç, 17 Ocak’ta Ethem’e hükûmete sığınma önerisi gönderildiğini ve Ethem’in olumlu cevap vermediğini yazar. Tarih ayrıntıları ayrı ayrı tek kaynaklı. ATAM — okudum · Yamaç, s. 68 — okudum; aktarım: İnönü, Hatıralar, s. 232 |
+| 22–23 Ocak | Yamaç’a göre ağabeyleri 22 Ocak’ta Yunan tarafına geçti. Aynı sayfada dağılma için bir yerde “22 Ocak 1920” basılmış; olay dizisi 1921’e ait, bu yüzden hatalı satırı kesin tarih kanıtı saymadım. ATAM 23 Ocak’ta 694 kişinin teslim olduğunu bildirir; bu Ankara kuvvetlerine teslim olanlar için verilen sayıdır. Yamaç, s. 68 — okudum · ATAM — okudum; 694 sayısı tek kaynaklı |
+| 26 veya 28 Ocak | Yamaç’ın özeti 26 Ocak, aynı makalenin s. 68’deki ana metni 28 Ocak der. Ana metin, Susurluk’ta Ethem’in yanında 64 kişi bulunduğunu Cilasun’dan aktarır. ATAM maddesinde yakın bir anlatım “26 Aralık” biçiminde geçiyor; Ocak olayları arasındaki bu yazımı bağımsız bir 26 Ocak teyidi saymadım. Güvenli ifade: Ocak 1921’in son günlerinde. Yamaç, s. 54, 68–69 — okudum; 64 kişi aktarımı: Cilasun, 2009, s. 210 · ATAM — okudum |
+
+Protokolün metni var mı? Yamaç, 28 Ocak tarihli bir protokolün hükümlerini özetler: silahların teslimi, iaşenin Yunan hükûmetince sağlanması, subay maaşlarının ödenmesi ve kötü muamele yapılmaması. Yamaç’ın kaynağı Kenan Esengin, *Millî Mücadelede Ayaklanmalar*, Kumsaati, 2011, s. 254. Kurşun da Ethem’in geçişi protokol yaparak açıkladığını aktarır. İmzalı metni, Yunanca nüshayı ve belgenin ilk tam yayımını doğrulayamadım. Yamaç’ı protokolün aslını yayımlayan kişi diye takdim etmeyin. Yamaç, s. 68, dn. 54 — okudum; Esengin üzerinden · Kurşun — okudum; Ethem’in anlatımının aktarımı
+
+Birlikte savaştı mı, yalnızca sığındı mı? Yunan işgal bölgesine geçiş ve TBMM birlikleriyle çatışma ayrı ayrı belgelenebiliyor. Kurşun ve Uzman iş birliği olduğunu yazar; ATAM Ocak başında ateşkes ve eşzamanlı harekât bildirir. Yamaç, geçişten sonra Ethem’in Yunan uçaklarından atılmak üzere bildiriler imzaladığını ve buna zorlandığını yazar; bu son niteleme Yamaç’a aittir. Ethem’in şahsen bir Yunan birliğiyle aynı muharebede, ortak emir altında ateş ettiğini bağımsız bir Yunan harekât belgesiyle doğrulayamadım. Bu eksik, TBMM kuvvetleriyle çatışmayı yok saymaya da izin vermez. Kurşun — okudum · Uzman, s. 263 — okudum · Yamaç, s. 68–69 — okudum
+
+Gidenler ve kalanlar: 64, Yamaç’ın aktardığı belirli sığınma grubudur. 694, ATAM’ın Ankara’ya teslim olanlar için verdiği sayıdır. Yamaç’taki 700, Dinamo’dan gelen daha geniş geçiş tahminidir; bağımsız bir listeyle doğrulanmadığı için toplam sayım olarak kullanmadım. Bu sayıları birbirinden çıkararak “kalanların” sayısı hesaplanamaz. Yamaç, s. 68, dn. 52–53 — okudum; Dinamo ve Cilasun üzerinden · ATAM — okudum
+
+7) Hüküm
+
+8 Ocak 1921 — Meclis. Saruhan Mebusu Reşit Bey’in üyelikten çıkarılması çoğunlukla kabul edildi. Zabıt kaydındaki alkış bu oylamanın ardından gelir; Haziran’daki karşılama alkışı değildir. TBMM, c. 7, 131. birleşim, s. 225–228 — okudum · Atatürk Ansiklopedisi, “Reşit Bey”, 88 sayılı karar — okudum)
+
+9 Mayıs 1921 — Ankara İstiklâl Mahkemesi. Karar 573, esas 292. Karar defterinin s. 671’inde Ethem, Tevfik ve Reşit’in adları; s. 673–675’te hüküm var. Mahkeme suçlamayı, TBMM hükûmetini devirmeye ve milletin arzusuna aykırı hükûmet kurmaya yönelmek olarak tarif eder. Hüküm özetindeki ifade: “müsellahan işbu taklib-i hükûmet cürmünü irtikabları ve ba’dehu düşman tarafına firarları”. Modern Türkçeyle: silahla hükûmeti devirme suçunu işledikleri ve ardından düşman tarafına kaçtıkları. Defterde tarih “9 Mayıs 37”. Aynı kararda başka sanıklar için başka hükümler de var; onlara ilişkin madde numaralarını üç kardeşin hükmüne taşımadım. Bu belge hükmü ve mahkemenin gerekçesini doğrular; tek başına muharebenin bütün ayrıntılarını doğrulamaz. TBMM, Birinci Dönem Ankara İstiklal Mahkemesi, c. 8/1, Ankara 2023, s. 671–675 — okudum · Yamaç, s. 69 — okudum · Kurşun — okudum
+
+Yüzellilikler. 1 Haziran 1924 tarihli 544 sayılı kararnameyle kesinleşen listede Ethem 57, Reşit 58, Tevfik 59. Listedeki 62. kişi “Küçük Ethem”, ayrı bir kişidir. Arşiv künyesi: BCA, 9-27-1, s. 12–16; Dâhiliye Vekâleti tezkeresi 13304/1791. Reşit maddesi listelenmeyi ve 58. sırayı ayrıca doğruluyor; üç sıra numarasının birlikte dayanağı açabildiğim kaynaklarda Gülmez–Aslan’ın aynı arşiv belgesi. Gülmez–Aslan, s. 84, dn. 178–179 — okudum; BCA belgesi makale üzerinden · Atatürk Ansiklopedisi, “Reşit Bey” — okudum)
+
+8) Sürgün ve ölüm
+
+Güzergâh ve yaşam koşulları. TDV maddesi, Salihli’den Atina’ya, oradan Suriye’ye ve sonunda Amman’a uzanan bir güzergâh verir. Yamaç, Fransız belgelerine dayanan Cilasun üzerinden Nisan 1921’de Atina’da tedavi altında bulunduğunu, daha sonra Almanya’da tedavi gördüğünü aktarır. TDV’nin Atina’ya kesin gidişi İzmir’in kurtuluşu öncesine yerleştiren anlatımıyla Nisan 1921 kaydı birebir örtüşmez; arada gidip geldiğini ispatlayan tam seyahat kaydını görmedim. Yamaç’ın s. 74’te ek olarak yayımladığı 20 Ağustos 1930, no. 194 Fransız konsolosluk belgesi, Ethem’i Irak’ta kaydeder; Atina’da verilmiş 12 Mart 1925, no. 179 seyahat belgesi ile Ürdün’e gitmek için aldığı Britanya vizesini zikreder. Ev, gelir ve geçim biçimi hakkında kesin ayrıntı vermek için kanıt yetersiz. Kurşun, s. 276 — okudum · Yamaç, s. 69–74 — okudum; Fransız notunun makale ekindeki sürümü incelendi, diğer seyahat ve tedavi ayrıntıları Cilasun ve Hiçyılmaz üzerinden
+
+Af ve dönmeyişi. 3527 sayılı Af Kanunu, 29 Haziran 1938’de kabul edildi; 16 Temmuz 1938 tarih ve 3961 sayılı Resmî Gazete’de yayımlandı. İkinci madde Yüzellilikleri kapsar. Halıcı’ya göre Ethem ile Reşit, dönmeme gerekçesi sorulduğunda resmî tebligat yapılmadığını ve aftan haberleri olmadığını söylediler. Halıcı bunu tek başına açıklayıcı bulmaz; ayrıca 1942’de pasaport ve vize verilmemesi yönündeki yazışmayı ve 1947’de Ethem’in yeniden yaptığı başvurunun reddini kaydeder. Dolayısıyla “gururundan dönmedi” de “1938’den itibaren her durumda dönmesi yasaktı” da eldeki belgeleri aşar. Resmî Gazete, md. 2 — okudum · Halıcı, s. 97–98, dn. 129, 134, 140 — okudum; EGM kayıtları Halıcı üzerinden · Gülmez–Aslan — okudum; dönüş girişimlerinde Halıcı’dan bağımsız ikinci kanıt sayılmadı
+
+Ölüm tarihi neden farklı? 21 Eylül 1948’i Halıcı verir; Yamaç aynı tarihi Cemal Kutay, *Çerkez Ethem Dosyası*, c. II, 1973, s. 305 üzerinden verir. 7 Ekim 1949, Kurşun’un TDV maddesinde yer alır; orada bu cümleye bağlı, tarih farkını açıklayan ayrı bir ölüm kaydı gösterilmez. Atatürk Ansiklopedisi başlığında 1948 bulunur. Amman’da öldüğü ortak bilgi; 21 Eylül 1948 daha iyi desteklenen tarih. Ürdün ölüm sicili veya çağdaş defin kaydı olmadan 1949 kaydının nasıl ortaya çıktığını söylemek mümkün değil. Halıcı, s. 99 — okudum · Yamaç, s. 70, dn. 62 — okudum; Kutay üzerinden · Kurşun, s. 276 — okudum · Atatürk Ansiklopedisi, “Çerkes Ethem” — madde başlığı okundu)
+
+Mezar ve nakil. Halıcı, Amman’da Çerkes Kabartay Mezarlığı’na defnedildiğini ve cenazesinin Türkiye’ye getirilmediğini yazar. Atıf yaptığı 25 Mayıs 1933 tarihli EGM kaydı, Yüzelliliklerin cenazelerinin nakline ilişkin genel tutumdur; Ethem’in ölümünden sonra ona özel verilmiş bir ret kararı değildir. Mezarın tam yerini gösteren bir sicil veya daha sonraki resmî nakil başvurusunu doğrulayamadım. Halıcı, s. 99, dn. 145 — okudum; EGM, DN 12221-1, BN 2/B-5 üzerinden; tek kaynak
+
+9) Tartışma noktaları (iki taraflı)
+
+| Soru | İki okuma ve kanıtın sınırı |
+|---|---|
+| Sığınma mı, ihanet mi? | Mahkemenin okuması: Silahlı olarak hükûmeti devirmeye yönelme ve ardından düşman tarafına kaçış; bazı tarihçiler ayrıca Ocak’taki iş birliğine işaret eder. Ethem’in okuması: Hatıratında kendisini düşman karşısındayken Ankara tarafından arkadan vurulma tehlikesine karşı savunan taraf olarak anlatır; daha sonra Yunan tarafına başvurduğunu ve sığındığını da anlatır. Bu, onun savunmasıdır; “başka hiçbir yol yoktu” sonucunu kanıtlamaz. Karar defteri, s. 673–675 — okudum · Ökte, s. 90, dn. 77–79 — okudum; Ethem’in hatıratı üzerinden |
+| Düzenli orduya itaatsizlik mi, tasfiye mi? | Ankara açısından: Emirlerin birleştirilmesi ve silahlı kuvvetin hükûmete bağlılığı. Ethem açısından: Cephe komutanlarına güvenmiyordu; gönderilen son heyeti gerçek bir uzlaşmadan çok kendisini oyalama girişimi olarak yorumladı. Divan yetkisi, Gediz, Yeşil Ordu ve cephe komutasına ilişkin çatışmalar da vardı. Belge, azil emrini gösteriyor; Ankara’nın en başından beri gizli bir tasfiye planı olduğu sonucunu göstermiyor. TBMM, s. 275–288 — okudum · Ökte, s. 89–90 — okudum; hatırat aktarımı |
+| İsyanları bastırırken yargısız ceza verdi mi? | Yamaç ve Koç, Yozgat’ta 12 kişinin asıldığını bildirir; Koç, kararların şehir alındığı gün kurulan Divan-ı Harp tarafından verildiğini yazar. Dolayısıyla “12 kişi hiçbir yargılama olmadan asıldı” demek kaynakların söylediği değil. Öte yandan bir divanın varlığı, yetki, savunma ve usul güvencelerini ispatlamaz. Ethem’e atfedilen hatırat da idam ve haraç suçlamalarına kendi gözünden cevap verir; her kişi için karar ve infaz belgeleri doğrulanamadı. Yamaç, s. 60 — okudum · Koç — okudum · Hatırat önizlemesi — yalnızca görünen bölüm okundu |
+| Hatırat güvenilir mi? | Değeri: Ankara anlatısına karşı Ethem’e atfedilen gerekçeleri sunar. Ökte’nin incelediği baskı: Çerkes Ethem’in Hatıraları, Dünya Yayınları, İstanbul, 1962. Sınırı: Şevket Süreyya Aydemir, kendisine gösterilen üç eski harfli kopya defterde farklı el veya üslup ve tarih çelişkileri bulunduğunu belirtir. Bu, yazım ve aktarım zinciri hakkında bir itirazdır; belirli bir sayfanın sonradan değiştirildiğinin kanıtı değildir. 1993 Berfin baskısının künye sayfasını ve ilk baskıyla satır satır farklarını doğrulayamadım. Ökte, s. 105, dn. 101 ve kaynakça — okudum; Aydemir, Tek Adam, c. II, Remzi, 2009, s. 292 üzerinden |
+
+Bugünle bağ. Bulduğum MEB Tarih 1 materyalinin arama dizininde olay “Çerkez Ethem (Kuvay-ı Seyyare) ve Demirci Mehmet Efe Ayaklanması” diye sınıflandırılıyor. PDF’nin ilgili sayfasını tam açamadığım için bunu ders kitabından doğrulanmış birebir alıntı veya bütün güncel kitapların ortak dili olarak kullanmadım. Tarih yazımında Ökte, Nutuk merkezli olarak komuta krizine ağırlık verir; Halıcı’nın arşiv çalışması ise özellikle af sonrası dönüşün engellenmesi konusunda daha fazla ayrıntı gösterir. 2017’de aileden Güner Kuban’ın MEB’e dava açtığı Milliyet’ten aktarılan haberde yer alıyor; bu bir başvurudur, resmî itibar iadesi veya 1921 hükmünün kaldırılması değildir. Başvurunun resmî sonucu ve verilmiş bir iade kararı doğrulanamadı. MEB, Tarih 1 — bağlantı bu incelemede tam açılmadı.pdf) · Ökte — okudum · Halıcı — okudum · KAFFED, 1 Şubat 2017 — okudum; Milliyet aktarımı, tek haber
+
+10) Kendi sözü, tanık ve en acı gerçek
+
+Kendi savunması. Ethem, Kâzım Bey’le görüşmesini anlatırken Yunan karşısındaki birliklerini çekmek istemediğini, Ankara tarafının kendisini arkadan vurabileceğini düşündüğünü ve böyle bir durumda kendisini savunacağını ileri sürer. Yunan tarafına başvurması ve sığınması, hatıratın sonraki bölümündedir. 1962 baskısının o sayfalarını doğrudan açamadığım için Ethem’in ağzından tırnak içinde bir sığınma savunması vermiyorum. Ökte, s. 90, dn. 77–79 — okudum; aktarım: Çerkes Ethem’in Hatıraları, Dünya Yayınları, 1962, s. 147 ve 150–202
+
+Onu tanıyan iki kişi. Halide Edib, Ankara’daki kalabalığı ve Meclis’teki alkışı anlatır. Batı Cephesi’nin eski komutanı Ali Fuat Cebesoy ise Ethem’in Millî Mücadele’ye hizmetini kabul eder, fakat daha sonra siyasi çevrelerce yanlış yönlendirildiğini düşünür. Biri karşılanmayı, diğeri geriye dönük bir sorumluluk yorumunu anlatır. İkisini de özgün baskıdan alıntı gibi sunmadım. Koç — okudum; Adıvar, Türk’ün Ateşle İmtihanı, 2007, s. 163 üzerinden · Ökte, s. 90–91, dn. 80 — okudum; Cebesoy, Millî Mücadele Hatıraları, Temel, 2010, s. 515–516 üzerinden
+
+En acı somut an: Genel aftan yaklaşık dört yıl sonra, 21 Nisan 1942’de, Ethem ve Reşit’e pasaport ve vize verilmemesi konsolosluklara bildirildi. Halıcı’nın makalesinde 8 Eylül 1932 tarihli bir arşiv kaydından aktarılan sözlerinde Ethem, gurbeti kimsesizlikle birlikte anlatır. Dönüşün engellenmesi belgeli; hangi duyguyla öldüğü hakkında çıkarım yapmaya gerek yok. Halıcı, s. 98–99, dn. 134 ve 144 — okudum; EGM, DN 12222-57/5, BN 11/E-1 ve DN 12222-57/2, BN 7/C-10, Halıcı üzerinden
+
+Sonuç — kardeşler ve askerler. Tevfik ailesiyle 1 Ekim 1939’da Türkiye’ye döndü. Reşit 1950’de döndü; 10 Eylül 1951’de Bandırma’da öldü. Tevfik’in dönüşü için ikinci yayın Halıcı’ya dayandığından bunu iki bağımsız kanıt saymadım. Ethem’in birliğinin akıbeti tek tip değildi: bir kısmı teslim oldu, bir kısmı Yunan sahasına geçti. ATAM, Eskişehir İstiklâl Mahkemesi’nde yargılananların çoğunun beraat edip birliklere gönderildiğini bildirir; Ankara karar defteri de farklı yargılamanın içinden, eski Kuvâ-yi Seyyâre mensubu Sabri’nin beraatini doğrudan kaydeder. Sabri’nin kararı, Eskişehir’deki toplamı doğrulamaz; ama bütün mensupların aynı cezayı almadığını gösterir. Halıcı, s. 97–99 — okudum · Gülmez–Aslan — okudum · ATAM, “Kuvâ-yı Seyyare” — okudum · TBMM, karar defteri, s. 675 — okudum
+
+11) Görsel listesi
+
+Kullanılabilir adaylar. Lisans sütunu, açtığım dosya sayfasındaki beyanı gösterir. Atatürk var işareti, katalog veya fotoğraf açıklamasındaki teşhise dayanır.
+
+| Görsel ve bağlantı | Tarih, teşhis ve kullanım notu | Statü |
+|---|---|---|
+| Ethem ve Mustafa Kemal, istasyon karargâhı önü — Commons | Haziran 1920, Ankara; dönemle uyumlu. Atatürk var. Ethem teşhisi, Commons açıklamasının dışında, aynı kareyi Hüseyin Tosun’un hazırladığı Gazi Mustafa Kemal’in Hayatı, s. 208’e dayandıran fotoğraf kaydında da yer alıyor. Tosun’un sayfası doğrudan açılmadı; çağdaş negatif veya ilk baskı görülmedi. Karşılamanın gerçekleştiği an olarak etiketlemeyin. | Commons: kamu malı, Osmanlı dönemi etiketi. |
+| Birinci Meclis önünde dua — Commons | 23 Nisan 1920, Ankara; dönemle uyumlu. Atatürk var — Commons kataloglamasına göre. Kaynak Kâzım Karabekir Vakfı. Ethem teşhisi yok; Haziran’daki karşılama değildir. | Commons: kamu malı, Osmanlı dönemi etiketi. |
+| Veliaht Georgios’un İzmir’e gelişi — Commons | 1921, İzmir; dönemle uyumlu. Yunan işgali için bağlam. Başlıkta birliklerin karaya çıkması yazsa da katalog açıklaması Georgios’un gelişini tanımlar. Ethem veya Atatürk teşhisi yok; Susurluk ya da I. İnönü değildir. | Commons: kamu malı, Public Domain Mark 1.0. |
+| Amman’da Emir Talal’ın düğün alayı — Commons | 1934, Amman çevresi; sürgün dönemiyle uyumlu. John D. Whiting albümü, Library of Congress, LOT 13836/13837. Dönem ve yer görüntüsüdür; Ethem’i, evini ya da mezarını göstermez. Atatürk teşhisi yok. | Commons: kamu malı, Ürdün ve ABD beyanı. |
+| Kuvâ-yi Milliye arşiv filmi, 7,3 sn — Commons | Katalog tarihi 1921; gün ve yer belirsiz. Dosya Türk hükûmeti/elçilik koleksiyonunu kaynak gösteriyor. Kuvâ-yi Seyyâre, Ethem veya Atatürk teşhis edilmemiş. Yalnızca genel arşiv görüntüsü olarak etiketleyin. Bir haber filmi yapımcısı veya özgün haber bülteni doğrulanmadı. | Commons: Türkiye’de kamu malı, PD-Turkey. |
+
+Bulunamadı — istenen lisans ve teşhis ölçütleriyle: Ethem’in bağımsız arşiv kaydına dayanan tekli portresi; Reşit ve Tevfik’le birlikte bir kare; Ethem’in Kuvâ-yi Seyyâre atlıları olduğu doğrulanmış kare; Yozgat, Düzce, Salihli cephesi ve Kütahya–Gediz harekât görüntüleri; 1920–21 İsmet Bey portresi; I. İnönü muharebesi sırasında çekildiği belgelenmiş kare; ilgili Ankara İstiklâl Mahkemesi heyet fotoğrafı; Hâkimiyet-i Milliye ve Seyyâre-i Yeni Dünya için döneme uygun, yeniden kullanım koşulları doğrulanmış nüsha; Ethem’e özgü telifsiz haber filmi.
+
+Özellikle kullanmadığım iki aday: Dereköy’de Ethem ve Kuşçubaşı Eşref’i gösterdiği belirtilen fotoğrafın Commons açıklaması, Türkiye’de ilk yayımı 2004 olarak veriyor; lisans etiketi ise Osmanlı dönemindeki ilk yayıma dayanıyor. Bu çelişkiyi çözmeden listeye almadım. Ayrıca Kuşçubaşı Eşref, Reşit veya Tevfik değildir. I. İnönü adıyla dolaşan diğer bir kare ise açıklamasına göre 14 Şubat 1921’deki Bozüyük incelemesi; muharebe anı değil ve dosyada belirtilen GPL, istediğiniz lisanslar arasında değil. Dereköy dosya kaydı — okudum, kullanıma önermiyorum · Bozüyük dosya kaydı — okudum, kullanıma önermiyorum
+
+12) Doğrulanamayanlar
+
+Aşağıdakileri kesin olgu olarak videoya almayın:
+
+1. Ethem’in kesin doğum yılı: 1884 / 1886.
+2. Fidyenin bağımsız ödeme belgesi, 50 bin / 53 bin farkı ve paranın sonradan nereye harcandığı.
+3. Kuvâ-yi Seyyâre’nin ilk kuruluş günündeki kesin mevcudu.
+4. Haziran karşılamasının tam günü, resmî programı, tam katılımcı listesi ve alkışı belgeleyen Haziran zabıt sayfası.
+5. Yozgat’a girişte 21 / 23 Haziran farkının kesin çözümü.
+6. Ethem’in Yunan tarafına geçtiği kesin gün: 26 / 28 Ocak.
+7. İmzalı protokolün tam metni, ilk tam yayımı ve bağımsız Yunan arşiv künyesi.
+8. Ethem’in Yunan askerleriyle aynı birlik veya ortak emir altında şahsen savaştığı iddiası.
+9. İşgal alanına geçen, Ankara’ya teslim olan ve kendi başına dağılan bütün askerlerin kesin sayısı.
+10. 29–30 Aralık oturumlarına atfedilen “iki oy fark” iddiası. 30 Aralık gizli celse bağlantısı açılmadı; 29 Aralık zabtında ilgili bir oylama tespit etmedim. 30 Aralık dosyası
+11. Anılarım’ın 1993 baskısının editoryal zinciri, sonradan müdahale edildiği iddia edilen belirli pasajlar ve sığınma bölümünden doğrudan alıntı. İncelenen sayfa açıldı, tam metin görünmedi
+12. Ölüm günü için Ürdün sicili, kesin mezar parseli ve Ethem’e özel resmî nakil işlemi.
+13. Güncel ders kitaplarının tamamına ilişkin genelleme, 2017’de bildirilen davanın sonucu ve resmî itibar iadesi.
+
+13) Kontrol özeti
+
+İkinci kontrolde 26 kritik bilgi kümesini kaynaklarla karşılaştırdım. Sayımda aynı bilginin özet, kronoloji ve seslendirmedeki tekrarlarını ayrı saymadım.
+
+- 13 küme yukarıdaki Doğrulanamayanlar bölümüne taşındı veya seslendirmeden çıkarıldı.
+- 6 ayrıntı kümesi tek belgeye ya da tek kaynak zincirine bağlı kaldı: okul ve askerlik ayrıntıları; Salihli’nin kesin kuruluş günü ve unvanın başlangıç ayı; birlik mevcutları; 2 Ocak ateşkesi; 64 ve 694 sayılarının kendi kaynak zincirleri; mezarlığın adı ve nakle ilişkin genel tutum. Bunlar metinde ihtiyatla verildi.
+- 7 çekirdek küme çapraz kaynakla desteklendi: karşılamanın genel olgusu; Anzavur–Düzce–Yozgat’taki hizmet; komuta anlaşmazlığı ve uzlaşmanın çökmesi; TBMM birlikleriyle çatışma ve Yunan sahasına geçiş; Reşit’in üyeliğinin düşmesi ve 9 Mayıs mahkeme hükmünün ayrı işlemler oluşu; Yüzellilikler ve 1938 affı; Amman’da ölüm ve Reşit’in daha sonra ülkeye dönüşü.
+
+Birebir alıntı denetimi: 29 Aralık’taki hizmet ifadesini TBMM zabtının basılı s. 273’ünde; hüküm ifadesini, 573 sayılı kararın basılı s. 675’inde yeniden karşılaştırdım. Hatıratın veya mektupların kendisini açamadığım yerde tırnak içinde Ethem repliği yazmadım. Bir akademik metnin dipnotunda gördüğüm arşiv belgesini, aslına ulaşmışım gibi göstermedim.
+
+14) Kaynakça
+
+| Kaynak | Kullanılan yer ve erişim |
+|---|---|
+| TBMM, *Gizli Celse Zabıtları*, Devre I, c. 1, 125. İnikat, 29 Kânunuevvel 1336 / 29 Aralık 1920, s. 272–288. | Hizmetler s. 273; Gediz s. 275–276; komuta s. 279–280, 284–288. Resmî tutanak — okudum |
+| TBMM, *Zabıt Ceridesi*, Devre I, c. 7, 131. Birleşim, 8 Kânunusani 1337 / 8 Ocak 1921, s. 225–228. | Mustafa Kemal’in beyanı ve Reşit’in mebusluktan çıkarılması. Resmî tutanak — okudum |
+| TBMM, *Birinci Dönem Ankara İstiklal Mahkemesi (1920–1922)*, c. 8/1, Ankara: TBMM Basımevi, 2023, s. 671–675. | 537 numaralı defter, karar 573, esas 292, 9 Mayıs 1921. Karar defteri — okudum |
+| T.C. Resmî Gazete, 16 Temmuz 1938, sayı 3961, PDF s. 1; 3527 sayılı *Af Kanunu*, kabul 29 Haziran 1938, md. 2. | Yüzellilikleri kapsayan af. Resmî Gazete — okudum |
+| Zekeriya Kurşun, “Çerkez Ethem”, *TDV İslâm Ansiklopedisi*, c. 8, İstanbul, 1993, s. 275–276. | Biyografi, yükseliş, kopuş, 1949 ölüm tarihi. Madde — okudum |
+| Atatürk Ansiklopedisi / Atatürk Araştırma Merkezi, “Kuvâ-yı Seyyare”; “Çerkes Ethem (1886–1948)”; “Reşit Bey (1877–1951)”. | Çevrimiçi maddeler, sabit sayfa numarası yok. Kuvâ-yı Seyyare — okudum · Çerkes Ethem — başlık ve kaynakça erişildi) · Reşit Bey — okudum) |
+| Müzehher Yamaç, “Çerkez Ethem Olayı”, *Trakya Üniversitesi İİBF E-Dergi*, c. 5, sayı 2, Temmuz 2016, s. 54–74. | Özellikle s. 54, 60, 66–70 ve 74; 26/28 Ocak iç çelişkisi, protokol aktarımı ve Fransız belge eki. Makale — okudum |
+| Sezai Kürşat Ökte, “Çerkes Ethem Hadisesinin Nutuk Temelli İncelenmesi”, *Atatürk Yolu Dergisi*, sayı 56, Bahar 2015, s. 61–111. | Özellikle s. 75–76, 89–91, 105; Ethem, Cebesoy ve Aydemir aktarımları. Makale — okudum |
+| Şaduman Halıcı, “İstihbarat Raporları Işığında Saruhan Mebusu, Yüzellilik Reşit Bey’in Sürgün Yılları”, *History Studies*, c. 10, sayı 3, Nisan 2018, s. 79–105. DOI: 10.9737/hist.2018.596. | Özellikle s. 97–99, dn. 128–151. Makale — okudum; EGM belgeleri makale üzerinden |
+| Nurettin Gülmez ve Kübra Aslan, “Yüzellilikler İçinde Manisa’da Görevli İsimler”, *Vakanüvis*, c. 9, sayı 1, 2024, s. 53–109. | S. 84, dn. 178–179 ve devamı. Makale — okudum; BCA 9-27-1 üzerinden |
+| Nurgün Koç, “Millî Mücadele’de Yozgat (Çapanoğulları) Ayaklanması ve Çerkez Ethem Güçleri Tarafından Bastırılması”, *I. Uluslararası Bozok Sempozyumu Bildiri Kitabı*, c. II, 5–7 Mayıs 2016, s. 219–244. | Yozgat ve Adıvar aktarımı. Bildiri metni — okudum |
+| Sina Akşin, “Çerkez Ethem Nasıl Hain Olabildi?”, *Kuva-yı Milliye’nin 90. Yılında İzmir ve Batı Anadolu*, c. I, İzmir Büyükşehir Belediyesi, Haziran 2010, s. 28 ve 36, dn. 11. | Kaçırılma ve fidye miktarları; ödeme kaydı değil, hatırat aktarımı. Bildiri — ilgili sayfalar okundu |
+| Nasrullah Uzman, “Millî Mücadele Döneminde Kütahya”, *Millî Mücadele’nin Yerel Tarihi 1918–1923*, TÜBA, bölüm 6, s. 245–273, özellikle s. 263. DOI: 10.53478/TUBA.978-625-8352-63-4.ch06. | Aralık sonu çekilme, Kütahya ve Ocak çatışmaları. Bölüm — okudum |
+| “MEB’e Çerkes Ethem davası”, KAFFED, 1 Şubat 2017. | Milliyet’ten yeniden yayım; dava başvurusuna ilişkin haber, sonuç belgesi değil. Haber — okudum |
+
+Genspark araştırma raporu — OpenAI dil modeli; model sürümü belirtilmemiştir.
