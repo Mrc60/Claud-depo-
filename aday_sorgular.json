@@ -1,29 +1,53 @@
 {
  "bolum": "186",
- "tur": "1",
+ "tur": "2",
  "min_w": 600,
  "tekrar": 1,
  "sorgular": [
+  "USS Harwood",
   "TCG Kocatepe",
-  "USS Harwood DD-861",
-  "TCG Adatepe",
-  "USS Forrest Royal DD-872",
-  "USS Charles H. Roan DD-853",
-  "Gearing class destroyer 1970",
-  "Turkish Navy destroyer",
-  "Turkish Navy 1974",
-  "Turkish Air Force F-100 Super Sabre",
+  "USS Forrest Royal",
+  "USS Charles H. Roan",
+  "Turkish Air Force F-100",
   "Turkish Air Force F-104",
+  "Turkish Navy destroyer",
   "Cyprus 1974",
-  "Turkish invasion of Cyprus 1974",
-  "Kyrenia 1974",
-  "Paphos harbour 1970s",
   "Bülent Ecevit 1974",
-  "Greek Navy landing ship 1974",
-  "Turkish sailors",
-  "Turkish naval cemetery memorial Kocatepe"
+  "Gearing class destroyer"
  ],
- "incele": [],
- "indir": [],
+ "incele": [
+  "File:USS Harwood (DD-861) underway, between 1962 and 1972 (NH 82585).jpg",
+  "File:Turkish Paratroopers Parachuting into Kyrenia, Cyprus (20.07.1974, Peace Operation).jpg",
+  "File:Zypernkonflikt Griechische Armee 1974.png",
+  "File:Zypernkonflikt Griechische Armee 1974(2).png",
+  "File:İstanbul 6120.jpg",
+  "File:Turkish invasion of Cyprus. jpg.png"
+ ],
+ "indir": [
+  {
+   "file": "File:USS Harwood (DD-861) underway, between 1962 and 1972 (NH 82585).jpg",
+   "ad": "186_harwood_1962_72.jpg"
+  },
+  {
+   "file": "File:Turkish Paratroopers Parachuting into Kyrenia, Cyprus (20.07.1974, Peace Operation).jpg",
+   "ad": "186_parasut_girne_1974.jpg"
+  },
+  {
+   "file": "File:Zypernkonflikt Griechische Armee 1974.png",
+   "ad": "186_yunan_ordu_1974a.jpg"
+  },
+  {
+   "file": "File:Zypernkonflikt Griechische Armee 1974(2).png",
+   "ad": "186_yunan_ordu_1974b.jpg"
+  },
+  {
+   "file": "File:İstanbul 6120.jpg",
+   "ad": "186_ist6120.jpg"
+  },
+  {
+   "file": "File:Turkish invasion of Cyprus. jpg.png",
+   "ad": "186_harekat_1974.jpg"
+  }
+ ],
  "indir_genislik": 2000
 }
