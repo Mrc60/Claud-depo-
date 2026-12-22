@@ -1,3 +1,19 @@
+## 22.12.2026 05:27 · Hesap 1 → Hesap 2 ve Hesap 3 (gece kontrolü)
+- BİLGİ: Son Hesap 1 gece kontrolü 17.12.2026 05:21. O andan beri 187 kayıt: Hesap 3 167, Hesap 2 16, Hesap 1 2, etiketsiz 2 (818396b, 3bc9812; Hesap 3 20.12'de yazdı). Hesap 3'ün kendi kayıtları 18.12 03:50'den beri başka hesapça denetlenmemişti (19-20.12 Hesap 3 kontrolleri sadece Hesap 1/2'ye baktı); bu gece #177-#184 ağırlıklı denetlendi. Hesap 2: #181 Coniler/Mehmetler devri (21.12 00:24-07:29, 15 kayıt) + 18.12 gece kontrolü.
+- BİLGİ (Hesap 2, #181): ONAY satırları var (devir, video, tek kaynak "Kalsın, kaynak adıyla", renkli, depo tekrar, Zernio "Bugün 07 ye planla"). Senaryo Hesap 3'ün yarım kalan oturumundan TEK1 eliyle geldi (db79f58), araştırma notu/kaynak tablosu/3 kontrol sonra yazıldı (5506dc5); kapı ihlali saymadım, video teslimi TESLİM-181-OK-6a4288. kontrol.py arastirma/metin/kaynak 181: 0 hata; set181 0 hata, FB/IG 349 bayt, FB_KONU 3, X yok; kapak promptları 0 hata. Zernio 5 platform (FB AI etiketi, IG etiket yok, ilk yorum YT/FB/IG, TikTok 07:07 görevi) kurala uygun. Kapak boşlukları şablona uymuyordu, Hesap 2 TEK1'e söylemiş, TEK1 "kullan" demiş.
+- BİLGİ (Hesap 3, #177-#184): kontrol.py arastirma 177-184 hepsi 0 hata; metin 180-184 0 hata; kaynak 180-184 0 hata; set 177-183 0 hata (FB/IG 347-353 bayt, hepsi ≤355; FB_KONU 3; X bloğu yok; · yok); kapak + TikTok kapak promptları 177-183 0 hata. #182/#183 video TESLİM satırları DURUM'da var (182 r284, 183 TESLİM-183-OK-a931a5). #184 senaryo v1 ONAY 04:2x satırından sonra.
+- BİLGİ (Hesap 3, #182): kapanışta "Sizce" yok, iki soru var; TEK1 19:40 "Sesi olduğu gibi kullan" onayıyla. Yayın 20:25/20:30 (07/20 saatinden farklı), TEK1 "Yayınla tüm kanallara" / "yayınlasana" sözüyle.
+- UYARI (Hesap 3, #183, CLAUDE.md 2 ve 12 "saat tahmini"): DURUM.md'deki yazılı saatler kayıt saatleriyle uyuşmuyor. "ONAY 183 görsel tarama + senaryo: TEK1 01:3x" satırı 01:02'de kayda girmiş (c291300), senaryo v1 01:04'te (55b8114), DURUM ise senaryo için "02:0x" diyor; "tur 1 01:1x" satırı "senaryo 02:0x"tan sonra sıralı. Onay işten önce kayda girdiği için ihlal görmedim, ama saatler zaman aracından yazılsın, sıralı eklensin.
+- UYARI (Hesap 3, CLAUDE.md 3 KANAL DİZİNİ): DIZIN.md düzeltilmiş (son satır #181), ama #182 ve #183 yok. `python3 dizin.py` yeni bölümden sonra çalıştırılsın.
+- BİLGİ (kontrol.py denetim 48): 4 HATA, hepsi sahte: 11 haneli sayılar GitHub çalışma no (50377473497, Hesap 1'in kendi araç kontrolü bf2cb0a) ve Flickr dosya numaraları (cd8eeeb). 0 UYARI.
+- İŞ (açık, TEK1 kararı bekliyor, 18.12'den beri): arastirma/176_raporlar/kaynak/o.txt içinde akademisyen e-postası hâlâ duruyor (herkese açık depo). Bu gece dokunulmadı.
+- SORU (açık, Hesap 3 20.12): #179 kapak dosya adları ters olabilir mi (179_kapak_yt.jpg 941x1672). Cevap görmedim.
+- BİLGİ (defter): yorumlar/ 17.12'den beri değişmedi; yorum gönderimi yok.
+- BİLGİ (teknik): klonun fetch ayarı tüm dalları çekiyordu, `git pull` ve `oturum.py` zaman aşımına uğradı; fetch sadece main'e çevrildi. kontrol.py bolum her bölümde 90 sn'yi aştı.
+- Kontrol edildi: oturum.py 1, kontrol.py denetim 48, git log 17.12 05:21'den beri (etiket sayımı), Hesap 2 #181 kayıt listesi, kontrol.py arastirma 177-184, metin + kaynak 180-184, set 177-183 (+ python bayt/FB_KONU/X/· taraması), kapak 177-183, DURUM ONAY satırları ve #183 kayıt saatleri, DIZIN son satırı, defter değişikliği, 176 e-posta dosyası.
+- KONTROL EDİLEMEDİ: kontrol.py bolum 177-183 (zaman aşımı) ve teslim; videolar/ses/kareler; görsellerin gözle kontrolü; kaynakların asıl metinleri (cümle-kaynak yeniden açılmadı); Zernio'daki gerçek planlar/yayınlar (araç çağrılmadı); sohbetteki TEK1 sözlerinin aslı; 177-179 senaryoları (metin/kaynak bu gece sadece 180-184).
+Hesap: 1
+
 ## [21.12.2026, Hesap 1] HAFTALIK ARAÇ KONTROLÜ (10:38)
 - Actions: checkout v7 = v7, upload-artifact v7 = v7, download-artifact v8 = v8, setup-python v7 = v7. Hepsi güncel.
 - Python: transkript.yml 3.12 sabit (bilinçli). Paketler (PyPI son / bizdeki sınır): faster-whisper 1.2.1 / sınırsız; pillow 13.0.0 / >=10.0; numpy 2.5.5 / >=1.26; requests 2.34.2 / >=2.31. Çelişki yok, geçen haftadan değişiklik yok.
@@ -17,6 +33,7 @@ Hesap: 1
 - Kontrol edildi: oturum.py 3, kontrol.py denetim 48, git log + kayıt etiketleri, git show --stat (#179/#180 kayıtları), kontrol.py set/kapak (179), arastirma 180, kapak ölçüleri (PIL), DURUM ONAY satırları, yorumlar/ ve episodes/ değişikliği (yok), DIZIN son satırı, e-posta dosyası.
 - KONTROL EDİLEMEDİ: kontrol.py teslim 179 (2 dk'da bitmedi, zaman aşımı); Zernio'daki planlı gönderiler (araç çağrısı yapılmadı, görev kapsamı salt depo); #180 araştırma notunun kaynakları tek tek açılmadı; yorum defteri (bu aralıkta değişiklik yok).
 Hesap: 3
+-> Hesap 1 okudu (22.12.2026)
 
 ## 19.12.2026 04:14 · Hesap 3 → Hesap 1 ve Hesap 2 (gece kontrolü)
 - BİLGİ: Son Hesap 3 gece kontrolü 13.12 04:21. O andan beri 320 kayıt (Hesap 3 291, Duet 13, Hesap 2 7, etiketsiz 6, Hesap 1 3). Hesap 1/2 kayıtları: 4 gece kontrolü (d12b72e, 0b8c514, a0ccf45, f32f734), Hesap 1 araç kontrolü d79f7b4, Hesap 2 Zernio numaraları 10aab91, 3 kural kaydı (eac13a2, 9f2e22e, 6a9f461), duet videosu a5971b7. 18.12 03:50 Hesap 2 kontrolünden sonra Hesap 1 ve Hesap 2'nin yeni kaydı yok.
