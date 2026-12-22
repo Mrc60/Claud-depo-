@@ -1,32 +1,56 @@
 {
- "bolum": "183",
- "tur": "2",
+ "bolum": "184",
+ "tur": "1",
  "min_w": 600,
  "tekrar": 1,
- "sorgu_not": "Meclis 1970-2000, mahkeme, İzmir, çocuk",
  "sorgular": [
-  "Türkiye Büyük Millet Meclisi 1970",
-  "TBMM genel kurul 1990",
-  "TBMM genel kurul 2003",
-  "Turkish Grand National Assembly session",
-  "Turkish parliament 1990s",
-  "Anefo Turkse parlement",
-  "Ankara parliament building 1970s",
-  "Turkish court hearing",
-  "Yargıtay binası",
-  "Izmir 1970s",
-  "Izmir Konak 1990",
-  "Turkish newborn baby",
-  "Turkish family 1970s",
-  "Turkey 1970s school children",
-  "Nationaal Archief Turkije kinderen",
-  "Ankara 1974 street",
-  "Turkey 1970s village woman baby",
-  "Istanbul 1993",
-  "Anayasa Mahkemesi",
-  "Ankara Kızılay 1970s"
+  "Cem Karaca",
+  "Melike Demirağ",
+  "Şanar Yurdatapan",
+  "Yılmaz Güney",
+  "Turkey 1980 coup",
+  "Kenan Evren 1980",
+  "Turkish migrants Germany 1980s",
+  "Türkische Gastarbeiter 1980",
+  "Istanbul Atatürk Airport 1980s",
+  "Yeşilköy airport 1980s",
+  "Turkish passport",
+  "Istanbul 1983",
+  "Ankara 1983",
+  "Bundesarchiv Türken 1983",
+  "Anefo Turkse 1981",
+  "Köln Türken 1980",
+  "Grand National Assembly of Turkey 1980s",
+  "Turkish army 1980",
+  "Turkey martial law 1980",
+  "Paris Père Lachaise Güney"
  ],
  "incele": [],
- "indir": [],
+ "indir": [
+  {
+   "file": "Cem Karaca 1997.JPG",
+   "ad": "184_karaca_1997"
+  },
+  {
+   "file": "12. Dünya Gençlik ve Öğrenci Festivalinden 06.jpg",
+   "ad": "184_demirag_1985"
+  },
+  {
+   "file": "Yılmaz Güney tombe 2024.jpg",
+   "ad": "184_guney_mezar"
+  },
+  {
+   "file": "Cem Karaca ve Yol Arkadaşları.jpg",
+   "ad": "184_karaca_2005"
+  },
+  {
+   "file": "Istanbul trolleybus 18 on route 34 in 1981.jpg",
+   "ad": "184_ist_1981"
+  },
+  {
+   "file": "Yılmaz Güney.jpg",
+   "ad": "184_guney_portre"
+  }
+ ],
  "indir_genislik": 2000
 }
