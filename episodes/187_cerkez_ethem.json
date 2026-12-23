@@ -2,7 +2,7 @@
  "series": "Sıradan Değil",
  "voice": "ana",
  "takip_cagrisi": false,
- "surum": 1,
+ "surum": 2,
  "episode": 187,
  "slug": "cerkez_ethem",
  "title": "Çerkez Ethem",
@@ -665,7 +665,7 @@
    "caption": "İki yıl sonra ikinci bir idam kararı geldi. Bu kez suçu, eski İzmir valisinin oğlunu fidye için kaçırmaktı.",
    "key": [],
    "scene": "photo",
-   "gorunen": "İşgal altındaki İzmir",
+   "gorunen": "İzmir şehri ve körfez",
    "bolumler": [
     {
      "start": 76.1,
@@ -694,18 +694,21 @@
     }
    ],
    "image": {
-    "local": "assets/belgeler/187_izmir1919.jpg",
+    "local": "assets/belgeler/158_izmir_genel.jpg",
     "fit": "doldur",
     "hiz": 1.0,
     "kirp": [
-     0.5,
-     0.14,
-     0.812,
-     1
+     0.31,
+     0.03,
+     0.68,
+     0.925
     ],
-    "baslik": "İzmir, 15 Mayıs 1919 · Commons, kamu malı",
-    "kaynak": "İzmir, 15 Mayıs 1919 · Commons, kamu malı",
-    "lisans": "Kamu malı"
+    "baslik": "İzmir, genel görünüm, eski fotoğraf · Library of Congress, Commons, kamu malı",
+    "kaynak": "İzmir, genel görünüm, eski fotoğraf · Library of Congress, Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 23.12 (İkisini de değiştir: #63 Meclis 1921 ve #158 İzmir manzarası, ikisi de tekrar)"
+    }
    }
   },
   {
@@ -860,7 +863,7 @@
    "caption": "Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
    "key": [],
    "scene": "photo",
-   "gorunen": "Meclis önünde kalabalık",
+   "gorunen": "Meclis salonunda milletvekilleri",
    "bolumler": [
     {
      "start": 103.6,
@@ -879,18 +882,21 @@
     }
    ],
    "image": {
-    "local": "assets/belgeler/187_meclis_acilis.jpg",
+    "local": "assets/belgeler/063_meclis1921.jpg",
     "fit": "doldur",
     "hiz": 1.0,
     "kirp": [
-     0.1,
-     0,
-     0.444,
-     1
+     0.13,
+     0.15,
+     0.9,
+     0.92
     ],
-    "baslik": "Meclisin açılışı, Ankara, 23 Nisan 1920 · CC BY-SA 3.0",
-    "kaynak": "Meclisin açılışı, Ankara, 23 Nisan 1920 · CC BY-SA 3.0",
-    "lisans": "CC BY-SA 3.0"
+    "baslik": "Türkiye Büyük Millet Meclisi, Ankara, 1921 · Library of Congress, kamu malı",
+    "kaynak": "Türkiye Büyük Millet Meclisi, Ankara, 1921 · Library of Congress, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 23.12 (İkisini de değiştir: #63 Meclis 1921 ve #158 İzmir manzarası, ikisi de tekrar)"
+    }
    }
   }
  ],
@@ -903,7 +909,7 @@
   {
    "t0": 76.25,
    "t1": 83.1,
-   "metin": "İzmir, 1919"
+   "metin": "İzmir (eski fotoğraf)"
   },
   {
    "t0": 87.88000000000001,
