@@ -1,3 +1,5 @@
+- ONAY 188 yayın: TEK1 23.12 21:2x soru kartında "24 Aralık sabah 07:00 (Önerilen)" (beş platform).
+- ONAY 189 doğrulama: TEK1 23.12 21:2x soru kartında "Doğrula (Önerilen)" (senaryo ayrıca sorulacak). Hesap: 3
 - 188 video r290 kontrol edildi (kontrol.py video 0 hata, panolar gözle açıldı, TESLİM-188-OK-58b2da), TEK1e gönderildi 23.12 21:2x. Kapaklar TEK1 21:16: assets/kapak/188/kapak_normal.png, kapak_tiktok.png. Video onayı + yayın saati soruldu. 189: 5 rapor geldi (21:13), görsel tur 3 sürüyor. Hesap: 3
 - 188 kapak: TEK1 23.12 21:1x soru kartında "MEDRESELERİ / KİM KAPATTI? (Önerilen)"; kapak renk: medrese çinisi firuzesi #4FB3C8 / kandil isi grisi #33363B; ton is karası ve soğuk taş grisi. Görseller assets/kapak/188/. Hesap: 3
 - ONAY 188 video üretimi + 5 tekrar görsel (sahne 3,11,14,15,18): TEK1 23.12 20:49 "Videoya geç" (soru: panodaki 18 sahneyle, 5 tekrar görsel, üreteyim mi). Hesap: 3
