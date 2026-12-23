@@ -1,3 +1,4 @@
+- ONAY 188 ses: TEK1 23.12 20:21 mp3 gönderdi (105,2 sn, dokunulmadı); transkript başlatıldı. Video üretimi için ayrıca sorulacak. Hesap: 3
 - ONAY 188 senaryo v4 + yeni ses kuralı: TEK1 23.12 20:15 "senaryoya bir daha böyle etiketler eklenmesin" (bağırma). Yeni ses bekleniyor. Hesap: 3
 - 23.12.2026 20:02 (Hesap 3) #187 r289 YAYINLANDI: YT jv1qO6tFiqI (ilk yorum görüldü), TT 7722544190760045831 (kapanış sorusu yazıldı, yorum 7722532924842754837, sabitleme TEK1), IG DhTG3FoCnM9, FB 1124290593911191. Pinterest 20:05te yayınlandı: pin/278097345738911507 (20:19 kontrol). Hesap: 3
 - ONAY 188 senaryo v3: TEK1 23.12 19:35 kendi düzenlediği metni gönderdi; 2 küçük düzeltmeyle arastirma/188_senaryo.txt. Ses bekleniyor. Hesap: 3
