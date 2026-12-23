@@ -1,9 +1,9 @@
 # #189 Sarıkamış: 90 bin asker tek kurşun atmadan mı donarak şehit oldu? — araştırma notu (Claude raporu, Hesap 3, 23.12.2026)
 
-Görsel özeti: 89 aday (5 tur, tekrar çıkanlar dahil; tarama TAM, bakılmamış 0); 16 kullanılabilir (12 eski fotoğraf, 1 çizim, 1 harita, 2 günümüz), 73 elendi (konu dışı, çok küçük, 1918 olayları, cenaze/ceset, blog kaynaklı, tekrar çıkan). Gereken 14-16 sahne.
+Görsel özeti: 89 aday (5 tur, tekrar çıkanlar dahil; tarama TAM, bakılmamış 0); 15 kullanılabilir (11 eski fotoğraf, 1 çizim, 1 harita, 2 günümüz), 74 elendi (konu dışı, çok küçük, 1918 olayları, cenaze/ceset, blog kaynaklı, tekrar çıkan). Gereken 14-16 sahne.
 - Eski fotoğraf 9: 189_kislik, 189_top_kar (küçük), 189_rus_1915, 189_rus_siper, 189_enver_portre, 189_enver_bnf, 189_hafizhakki_b, 189_guse, 189_esirler_kars (Kars, 29.12.1914). Çizim: 189_bardiz_cizim. Harita: 189_harita37.
 - Günümüz (renkli kalır, TEK1 onayı gerekir): 189_sehitlik, 189_allahuekber (kayak pisti gibi görünüyor, zayıf).
-- Tur 5: 189_erzurum_kar (karlı Erzurum, Bruckmann), 189_times_silah, 189_times_subay (The Times History of the War, cilt 10; künyeleri kullanmadan önce kitap sayfasıyla kesinleşir). 189_erzurum_halk elendi: Commons kaynağı blog, 1915 sonrası sivil göçmenler.
+- Tur 5: 189_erzurum_kar (karlı Erzurum, Bruckmann), 189_times_silah (The Times History of the War, cilt 10; künyesi kullanmadan önce kitap sayfasıyla kesinleşir). 189_times_subay elendi: Posselt Paşa ve Erzurum'daki Alman görevliler, konuyla bağı zayıf. 189_erzurum_halk elendi: Commons kaynağı blog, 1915 sonrası sivil göçmenler.
 - Depo tekrar adayları: 047_kars, 076_askale_kar (günümüz), 091_koy1905, 146_* Osmanlı askerleri, 147_enver_ahmet_nuri_1909, 172_osmanli_asker_bain, 172_osmanli_geri_hizmet_1917.
 - EKSİK: Allahuekber geçişinin gerçek fotoğrafı, un taşıyan çocuklar, dönem gazetesi.
 - 189_rus_1915: siperin içinde seçilemeyen yığın var, ceset olabilir; kullanılırsa yalnız üst kısım (kar üstündeki askerler) kadraja alınır.
