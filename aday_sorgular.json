@@ -2,47 +2,20 @@
  "bolum": "188",
  "tur": "4 (arama + indirme)",
  "min_w": 500,
- "sorgular": [
-  "Medrese Turkey 1910s",
-  "Çifte Minareli Medrese",
-  "Gök Medrese Sivas",
-  "Turkish school 1920s",
-  "Quran reading Istanbul 1900",
-  "Darülfünun Istanbul"
- ],
+ "sorgular": [],
  "incele": [],
  "indir": [
   {
-   "file": "File:Hüseyin Vasıf Çınar .jpg",
-   "ad": "188_vasif_portre"
+   "file": "File:Sivas Gök Medrese Front 1710.jpg",
+   "ad": "188_gok_medrese_on"
   },
   {
-   "file": "File:1923 12 22 Resimli Gazete Vasif Bey.jpg",
-   "ad": "188_vasif_1923"
+   "file": "File:Çifte Minareli Medrese (Erzurum) Exterior front side in 2006 3278 straightened.jpg",
+   "ad": "188_cifte_minareli"
   },
   {
-   "file": "File:Vasıf Çınar ve Altay.jpg",
-   "ad": "188_vasif_altay"
-  },
-  {
-   "file": "File:John Henry Haynes. Konya's Ince Minareli Medrese. 1901.jpg",
-   "ad": "188_ince_minareli_1901"
-  },
-  {
-   "file": "File:Softa - De Amicis Edmondo - 1883.jpg",
-   "ad": "188_softa1"
-  },
-  {
-   "file": "File:Softa (2) - De Amicis Edmondo - 1883.jpg",
-   "ad": "188_softa2"
-  },
-  {
-   "file": "File:Studio portrait of models wearing traditional clothing from the province of Selanik (Salonica), Ottoman Empire LCCN2004666987.jpg",
-   "ad": "188_hoca_1873"
-  },
-  {
-   "file": "File:Süleymaniye Complex (14226985102).jpg",
-   "ad": "188_suleymaniye_ic"
+   "file": "File:Sivas Gök Medrese display 1692.jpg",
+   "ad": "188_gok_medrese_detay"
   }
  ]
 }
