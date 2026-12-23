@@ -1,5 +1,5 @@
 # #188 Medreseler — 3 KONTROL (senaryo v4, bağırma düzeltmesi) — Hesap 3, 23.12.2026
-senaryo_md5: 5e17b5f3d07f5222250ed7db04c47246
+senaryo_md5: a7deb71d7e56976a307b1fa7ed75c579
 
 ## 1. KAYNAK
 - Kanun, iki Meclis tutanağı ve tamim metni yeniden açıldı; "hayır, hayır", 479, 30-40 sene, harap/izbe, "hiçbir kayıt" birebir var.
@@ -10,6 +10,7 @@ senaryo_md5: 5e17b5f3d07f5222250ed7db04c47246
 - v2 (TEK1 19:23 "Kısalt vurucu ve önemli yerleri kaybetme"): çıkanlar Kâmil Efendi'nin önerisi, İmam ve Hatip'e dönüşen medreseler, 3 Mart'ta kimsenin söz almaması, Hafız İbrahim'in adı ve bütçe ayrıntısı. Kalan cümleler kaynakla yeniden karşılaştırıldı. Tutanaktaki sıra korundu: harap yer, yetki, 'hayır' sesleri (s.820), Ziyaettin Efendi (s.827), teklifin reddi (s.829).
 - v3 (TEK1 19:35 metni): cümleler yeniden karşılaştırıldı. 'Bir gün' çıkarıldı (kaynakta an yok), ara soru çıkarıldı (kural). Medrese kapısı: ZCS s.806 'müderrisler medreseye giremiyorlar'. 'Bazılarında yalnızca bir hoca': ZCS s.820 'muhtelif yerlerinde... bir tek müderris'.
 - v4 (TEK1 20:15): "Hayır, hayır!" düz cümle oldu; ZCS s.820 '(Hayır, hayır sesleri.)' ile uyumlu. Duygu etiketleri çıktı, diğer cümleler aynı.
+- v5 (TEK1 20:18 "yine bağırıyor hayır hayır diye"): cümle "Fakat salondaki vekiller bu sözlere itiraz etti." oldu, 'hayır' kelimesi metinden çıktı. KAYNAK: ZCS s.820 '(Hayır, hayır sesleri.)' ve DOG s.234 mebusların muhalefeti ile uyumlu. HUKUK: kişi adı/isnat yok. ANLAM: 'bu sözler' = hemen önceki yetki savunması. Diğer cümleler aynı.
 SONUÇ: TEMİZ
 
 ## 2. HUKUK

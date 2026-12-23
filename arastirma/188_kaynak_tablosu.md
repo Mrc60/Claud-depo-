@@ -25,7 +25,7 @@ Not: Milletvekillerinin sözleri için birincil kaynak ZCS'dir. YAN ve DOG aynı
 | Sonuç: Dört yüz yetmiş dokuz medrese kapatıldı. | TMT, DOG, ZCS | TMT "479 ilmiye medresesi kapatıldığı"; DOG "479 tane de medaris-i ilmiye"; ZCS s.827 "479 medrese" |
 | Ancak asıl tartışma bundan sonra başladı. | YAN, DOG | YAN "17 Nisan 1924'te ... sert eleştirilere konu olmuştur"; DOG "şiddetli münakaşalara sebep oldu" (11 Mart - 17 Nisan) |
 | Kapatma yetkisinin de kendisine kanunla verildiğini savundu. | ZCS, YAN | ZCS s.820 "Tevhidi Tedrisat Kanunudur, ki bana bu salâhiyeti vermiştir"; YAN "Kanunu'nun verdiği hakka dayanarak kapattığını" |
-| Fakat salondakiler buna hayır diyerek itiraz etti. | ZCS, DOG | ZCS s.820 "(Hayır, hayır sesleri.)"; DOG s.234 mebusların muhalefeti |
+| Fakat salondaki vekiller bu sözlere itiraz etti. | ZCS, DOG | ZCS s.820 "(Hayır, hayır sesleri.)"; DOG s.234 mebusların muhalefeti |
 | Mecliste söz alan Vasıf Bey, bu medreselerin harap yerlerde bulunduğunu, bazılarında yalnızca bir hocanın ders verdiğini anlattı. | ZCS, YAN | ZCS s.820 "gayet harap, izbe köşeler içerisinde bir tek müderris tarafından"; YAN aynı ifade |
 | Erzurum milletvekili Ziyaettin Efendi ise çok açık konuştu: Kanunda medreselerin kapatılmasına dair hiçbir kayıt yoktu. | ZCS, DOG | ZCS s.827 "medarisin seddine dair kanunda hiçbir kayıt mevcut olmadığı halde 479 medrese sededilmiş"; DOG s.234 "kanunun medreseleri kapatma hakkını vermediğini dile getirmişlerdir" |
 | Kapatmanın düzeltilmesi için verilen teklif ise reddedildi. | ZCS, YAN | ZCS s.828-829 Hafız İbrahim takriri "Bu gayri kanunî hareketin tashihi lâzımdır... bütçenin ... iadesini teklif eylerim"; "Kabul edilmemiştir efendim"; YAN aynı bütçe görüşmesi |
