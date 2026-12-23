@@ -49,5 +49,5 @@ Tamim metninde tuhaflık: "programları mevcut ve muayyen OLAN" yazıyor (ÖCAL 
 - Kanunda kapatma yazmıyor, "devir" yazıyor. anahtar: devred
 - Kanunu teklif eden Vasıf Bey, kapatma emrini veren de Vasıf Bey. anahtar: Vasıf
 - Emir kanundan sekiz gün sonra geldi. anahtar: sekiz gün
-- Mecliste "Bu yetkiyi bana kanun verdi" / "kanunda hiçbir kayıt yok" karşılaşması. anahtar: yetkiyi
-- En acı gerçek: 30-40 yıl ders veren müderris kendi dershanesine alınmıyor (Mustafa Feyzi'nin sözü). anahtar: dershane
+- Mecliste "Bu yetkiyi bana kanun verdi" / "kanunda hiçbir kayıt yok" karşılaşması. anahtar: yetkisi
+- En acı gerçek: 30-40 yıl ders veren müderris kendi dershanesine alınmıyor (Mustafa Feyzi'nin sözü). anahtar: kapısından
