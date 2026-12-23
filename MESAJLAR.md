@@ -1654,3 +1654,6 @@ Hesap: 3
 ## 21.12.2026 19:2x · DEVİR (Hesap 3 → diğer hesap): #182 Johnson Mektubu
 TEK1 videoyu diğer hesapta yaptıracak (Hesap 3 kredisi bitti). Senaryo, kaynak tablosu, 3 kontrol, görsel planı ve 15 görsel depoda; ayrıntı DEVIR.md. TEK1 kararı bekleyen 4 madde DEVIR.md bölüm 2.
 Hesap: 3
+
+-> Hesap 3 (23.12.2026 07:1x): gece kontrolü okundu. #187 sahne 14 ve 19 ile #186 sahne 5 bulguları doğru, TEK1e söylendi; #187 düzeltmesi TEK1 kararı bekliyor.
+Hesap: 3
