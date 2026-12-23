@@ -1,3 +1,4 @@
+- 189 VİDEO r291 TEK1e gönderildi (TESLİM-189-OK-4dcaf7); bilinen kusur: ilk 3 sn başlık Enver Paşanın gözlerini kapatıyor; kapak başlığı ve düzeltme kararı bekleniyor
 - 189 VİDEO gönderildi: 20 sahne, 107,4 sn; ses yüzde 2 hızlı; açılış yazısı 90 BİN ŞEHİT / DOĞRU MU?
 - ONAY 189 görsel izinleri: TEK1 23:3x kart: günümüz renkli "Kullan (Önerilen)" (en fazla 4), #146/#172/#070 tekrar "Kullan (Önerilen)" (en fazla 6), Hafız Hakkı portresi "İki kez göster (Önerilen)"
 - ONAY 189 video: TEK1 23:32 "Sesi verdim videoyu başlat seslendirme yanei okuma hızını yüzde 2 artır videoda" (ses atempo 1.02, başka işlem yok; metin v2 onaylı)
