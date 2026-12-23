@@ -356,3 +356,9 @@ Benim kontrolüm: TDV Matbaa, TDV Müteferrika Matbaası (WebFetch), Sabev OTAM 
 2. Base44 8 — en ayrıntılı gün gün döküm; 1923 İzmir ikinci idam kararını buldu (Güçlü'de doğrulandı); Kaplan Naci telgrafı; görsellerin kimlik/lisans sorununu işaretledi
 3. ChatGPT 6 — Halil Efendi'nin idamı ve 7 Ocak protokol tarihini ekledi (kaynak doğrulanmadı); görsellerin çoğu lisanssız site bağlantısı
 4. Manus 5 — aynı makaleyi iki kaynak diye saydı ([3] ve [4]), Yamaç'ın sadece ilk sayfalarını okudu, Kuvâ-yı Seyyâre maddesini açamadı
+
+## #188 Medreseler / Tevhid-i Tedrisat (23.12.2026, Hesap 3; raporlar kendi aralarında karşılaştırıldı, kaynaklar henüz açılmadı, puan doğrulama bitince değişebilir)
+1. Solas (Base44) 9 — 17 Nisan 1924 tutanağından iki tarafın sözlerini sayfasıyla verdi (ZC C.8, s.804-828: Mustafa Feyzi, Hafız İbrahim, Kâmil Efendi, Vasıf Bey); askerlik iddiasının sahibini buldu. EKSİK: dosyanın başı kesik geldi (1-6. bölümler yok)
+2. Manus 8 — kanunun 7 maddesi, 3 Mart tutanağı (C.7) ve 11 Mart tamiminin madde madde metni (Öcal s.178-181); 477/624 numara ve 10/11/13 Mart çelişkisini ayırdı; dönem görseli bulamadı
+3. Perplexity 6 — tamimin iki aktarımı arasındaki "muayyen olan / olmayan" çelişkisini yakaladı, 1901 İnce Minareli ve Vasıf Bey portresini buldu; ama "medrese sadece 2. maddede" diyor (3. maddede "medaris" var), tutanağı yanlış cilt verdi (C.6), askerlik iddiasının sahibini bulamadı, tanık için popüler siteler kullandı
+4. ChatGPT 4 — çok kısa, bağlantı ve birebir alıntı yok; tek katkısı Konyada Mehmed Aşçıgil ipucu (kaynağı belirsiz)
