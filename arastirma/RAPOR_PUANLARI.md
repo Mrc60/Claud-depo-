@@ -362,3 +362,10 @@ Benim kontrolüm: TDV Matbaa, TDV Müteferrika Matbaası (WebFetch), Sabev OTAM 
 2. Manus 8 — kanunun 7 maddesi, 3 Mart tutanağı (C.7) ve 11 Mart tamiminin madde madde metni (Öcal s.178-181); 477/624 numara ve 10/11/13 Mart çelişkisini ayırdı; dönem görseli bulamadı
 3. Perplexity 6 — tamimin iki aktarımı arasındaki "muayyen olan / olmayan" çelişkisini yakaladı, 1901 İnce Minareli ve Vasıf Bey portresini buldu; ama "medrese sadece 2. maddede" diyor (3. maddede "medaris" var), tutanağı yanlış cilt verdi (C.6), askerlik iddiasının sahibini bulamadı, tanık için popüler siteler kullandı
 4. ChatGPT 4 — çok kısa, bağlantı ve birebir alıntı yok; tek katkısı Konyada Mehmed Aşçıgil ipucu (kaynağı belirsiz)
+
+## #189 Sarıkamış (23.12.2026, Hesap 3; raporlar kendi aralarında karşılaştırıldı, kaynaklar henüz açılmadı, puan doğrulama bitince değişebilir)
+1. Genspark 9 — en ayrıntılı kayıp tablosu, 90 binin üç ayrı anlamını (mevcut / kayıp / ölü) ayırdı; İlter 1934 özgün baskısını okudu (-13 derece, un taşıyan çocuklar); 12 künyeli görsel
+2. Grok 7 — gemi yük listesinde 100 bin takım olmadığını tablodan gösterdi, Genelkurmay s.536 dökümünü ve 14 Kasım 1918 Âti haberini buldu; TDV ikinci denemede açılmadı
+3. ChatGPT 7 — Harp Encümeni 57 bin dökümü (SERKA), 4 Ocak 1915 Tanin haberi, 7 Ağustos 1914 sansür belgesi, donmuş toprak sahnesi; 9 görsel
+4. Manus 7 — TDV'ye sadık, temkinli; ama tek kaynağa (TDV) dayanıyor, görseller doğrulanmadı
+5. Perplexity 4 — "90 bin toplam kayıptır" hükmünü valilik sayfasına dayandırdı, "Sarıkamış'a girilemedi" dedi (TDV sokak çarpışması yazıyor), Çakmak'ı 40 bin verdi (diğerleri 60 bin), Onedio/köşe yazısı kaynak

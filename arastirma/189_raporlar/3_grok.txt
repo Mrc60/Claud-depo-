@@ -1,0 +1,195 @@
+Grok Derin Araştırma raporu — Grok (xAI), 23 Aralık 2026
+
+Raporun tamamı kopyalanabilir dosyada. Aşağıdaki metin onunla aynıdır. Hüküm yok: “suçlu / haklı” yazılmadı. “Okudum” bu araştırmada açılan sayfa veya PDF, “aktarım” asıl kitabı açmadan başka eserin içinden görülen alıntıdır.
+
+[sarikamis-harekat-raporu.md](/workspace/artifacts/sarikamis-harekat-raporu.md)
+
+---
+
+**Az bilinen 3 fark**
+
+1. **“90 bin” tek bir şehit listesi değil.** Kanal’ın aktardığı Larcher (1926) 90.000 ölü ve ayrıca 40.000–50.000 esir yazar. Aynı makale Guze’yi 30.000 ölü + 7.000 esir, Erickson üzerinden “resmî kayıt”ı 23.000 ölü + 10.000 hastanede ölen + 7.000 esir + 10.000 yaralı = 50.000 kayıp diye verir. Fevzi Çakmak’ın 22 Ocak 1935 konferansı 60.000 der. Taarruz tüfeği, yine Kanal’ın Erickson’dan aktardığına göre 75.660’tır. Kaynak: Hümmet Kanal, DTCF Dergisi, 54/2, 2014, s. 110-111 (PDF okundu; Larcher, Guze, Çakmak ve Erickson asılları açılmadı).
+
+2. **“Tek kurşun atmadan” açılan hatıratla çatışıyor.** 23 Aralık 1914’te Oltu yönünde 31. ve 32. fırkalar sis yüzünden birbirine ateş açıyor. Aynı yürüyüşte bir Rus miralayı, 750 nefer, 5 mitralyöz ve top alındığı anlatılıyor (Kanal 2014, s. 100, Aksun 2005 s. 204; tek hatırat zinciri). Fevzi Çakmak ve Guze, 26 Aralık’ta Sarıkamış alınsaydı Rusların ertesi gün geri alamayacağını yazar (Kanal s. 92, Çakmak 2011 s. 80; aktarım).
+
+3. **Üç geminin açılan yük listesinde 100 bin kat kışlık elbise yok.** Erdoğan 2023, s. 77-78 tablosu: 28 sandık kayış ve kalpak, 20 sandık peksimet torbası, uçak malzemesi, benzin ve hintyağı. Personel kadrosu 63 + 63 + 76. “3.000 asker gemide boğuldu” bu PDF’te yok.
+
+---
+
+**1) Kısa özet**
+
+Harekât 22 Aralık 1914’te başladı. Kanal ve Eyyüpoğlu bitişi 5 Ocak 1915’e bağlar. Türkman 2020 başlığı 10 Ocak, Commons kategori sayfası 17 Ocak der. Üç tarih çelişir.
+
+Amaç, Aras vadisindeki Rus kuvvetini cepheden tespit edip kuzeyden Sarıkamış’ı alarak kuşatmaktı. Hasan İzzet Paşa mesuliyeti kabul etmedi veya görevden alındı; komutayı Enver Paşa üstlendi. 9. Kolordu İhsan Paşa, 10. Kolordu Hafız Hakkı, 11. Kolordu Galip Paşa (Kanal 2014, s. 110). Bronsart karargâhtaydı; Liman von Sanders’in çekincesi de yazılı (Eyyüpoğlu 2006, s. 97-98).
+
+Kayıp büyüktü. 90.000’in tamamının “tek kurşun atmadan donduğu” açılan belgelerle doğrulanmıyor. Şehit, esir, yaralı, hastanede ölen, firar ve dağılma ayrı kalemlerdir.
+
+**2) Plan**
+
+Eyyüpoğlu 2006, s. 96-97: Avrupa’da savaş mevziye dönünce Enver, Doğu’da kuşatıcı imha taarruzuna karar verdi. Örnek, 26-28 Ağustos 1914 Tannenberg’di. Plan İstanbul’da hazırlandı.
+
+Hafız Hakkı, Aziz Samih’e “ilkbaharda barış olabilir; barış masasına hangi başarımızla oturacağız” demiş (Aziz Samih 1934, s. 9; Kanal s. 91, aktarım). Galip Paşa’ya göre “Hamursuza yetişememekten korktuk” sözü, savaş ilkbahara kalmadan bitebilir, eli boş çıkılmasın demekti (Güngör 1937, s. 67; tek zincir).
+
+Mevcut üç farklı sayım. Aynı şeyi saymıyorlar.
+
+| Ne | Sayı | Nerede |
+|---|---|---|
+| 22 Aralık birlik toplamı | 118.174 | Kanal s. 110, Taşyürek 2007 s. 263. 9. Kolordu 36.784; 10. Kolordu 48.943; 11. Kolordu 27.019; 2. Süvari 5.428 |
+| Tüfek / makineli / top | 75.660 / 73 / 218 | Kanal s. 110, Erickson 2011 s. 83 |
+| Kanal’ın personel cümlesi | yaklaşık 150.000; bir kısmı Erzurum Kalesi’nde | Kanal s. 110 |
+| TDV, seferberlik savaşçısı | 96.550, ATASE Kls. 2, Dos. 8-B | Tek okuma. Fiş açılmadı. Sayfa sonra 403 verdi |
+| Kasım başı III. Ordu | 189.562 insan | Eyyüpoğlu s. 95, Görgülü 1993 s. 101. Aralık taarruz mevcudu değil |
+
+Rus tarafı için Eyyüpoğlu, Belen 1973 s. 217 üzerinden genel tabur karşılaştırması verir; “hemen karşıda 65.000 kişi” cümlesi değildir. 65.000, TDV’de Nikolski s. 13 ve 16 diye göründü. Nikolski açılmadı. Kilitlenmedi.
+
+İaşe: altı ay için 88.000 ton hububat gerekirken ambarda 1.250 ton (Eyyüpoğlu s. 95, Aydemir 1978 s. 100; tek zincir). İkmal yaklaşık 700 km: Ulukışla–Toroslar–Kayseri–Sivas–Erzincan–Erzurum.
+
+**3) İtiraz edenler**
+
+İki anlatım birden duruyor. Aziz Samih 1934, s. 40-41 (Kanal s. 91-92): Hasan İzzet, 4-5 Kânunuevvel gecesi telgrafla taarruz mesuliyetini kabul etmeyeceğini bildirmiş; Enver kumandayı üstlenmiş. 4-5 Kânunuevvel Rumi = 17-18 Aralık 1914. Telgrafın tam metni bu PDF’te yok. Eyyüpoğlu s. 97: Enver, baharı öneren Hasan İzzet’i görevinden alıp komutayı kendi üzerine aldı. Biri “istifa”, biri “alma” diyor.
+
+Galip Paşa, Güngör 1937 s. 64 (Kanal s. 92): “Yol yok. Kar fazla. İklim arızalı. Muharebe vasıtasından mahrumuz. Askerin iaşesi yolunda değil. Hele giyim hiç yok. Menzil işlemiyor. Harekâtın yaza tehiri münasip olurdu.”
+
+Şerif İlden, Köprüköy’de Rus kolordusu çökertilseydi iki felaketin ortamı kalmazdı; ikincisini “Enver Paşa’nın ve Hafız Hakkı Bey’in 3. Ordu’nun başına koşmaları” diye yazar (İlden 2003, s. 87-88; Kanal s. 91).
+
+Almanlar: Eyyüpoğlu, kuşatmaya Alman desteği ve Avrupa cephesini rahatlatma etkisini yazar; aynı yerde plan üzerinde fikir birliği olmadığını ve Liman von Sanders’in çekincesini yazar. Bronsart, Guze, Feldman ve Poselt harekât karargâhındaydı (Kanal s. 110). Liman’ın “bu mevsim intihardır” cümlesi açılan metinlerde yok.
+
+“Hocam olmasaydın seni idam ettirirdim” yalnız Özata 2009 s. 80 üzerinden (Kanal s. 91). Tek zincir. Tutanak açılmadı.
+
+**4) Gün gün**
+
+Tam kurmay günlüğü açılmadı. Tarihi olan cümleler:
+
+- 1 Kasım 1914: Ruslar sınırı geçti.
+- Kasım: Köprüköy, sonra Azap. Kısmi başarı, tam imha yok, geri çekilme.
+- 22 Aralık: taarruz başladı. İki makale.
+- 23 Aralık: 31. ve 32. fırkalar birbirine ateş açtı. Kanal 2.000 şehit der; dayanak zabit anlatısı, yoklama değil. Anıdaki “10 Kânunuevvel” Rumi’dir, 23 Aralık’a denk gelir. Aynı anlatıda Rus miralayı, 750 nefer, 5 mitralyöz ve top alınmış; yanlışlık anlaşılınca ateş kesilmiş.
+- 24 Aralık: 83. Alay gece bir taburunun irtibatını kaybetti. Ziya Yergök, Önal 2005 s. 90.
+- 25/26 Aralık: Bardız’da birlikler var, “Sarıkamış’a yaklaşılmıştı” (Eyyüpoğlu, Belen s. 222-224). Kasaba elde tutulmuş değil.
+- 26 Aralık: Çakmak durmayı hata sayar. Guze: o gün alınsaydı Ruslar geri alamazdı.
+- 5 Ocak 1915: Kanal ve Eyyüpoğlu bitiş tarihi.
+- 8 Ocak: Dr. Kuntman, Çıtak, Allahuekber yüksekliğinde bir yayla.
+
+Hava istasyonu cetveli yok. Yergök bir yürüyüş için eksi 15-20 derece der (çantalar 30-35 kg, kar bir metreden fazla). Kuntman 8 Ocak için “-30’dan yukarı değildi” der. Bu doktor tahminidir. Eksi 40 doğrulanamadı.
+
+Allahuekber’e emir dışı sapmanın emir metni açılmadı. Türkman 2020’nin yalnızca özeti görüldü.
+
+**5) Kıyafet ve yiyecek**
+
+Enver’in beyannamesi, Şerif 1998 s. 160 üzerinden (Eyyüpoğlu s. 98); Kanal, Aksun 2005 s. 196 ile küçük farkla tekrarlar:
+
+“Askerler hepinizi ziyaret ettim. Ayağınızda çarığınız, sırtınızda paltonuz olmadığını da gördüm. Lakin karşımızdaki düşman sizden korkuyor. Yakın zamanda taarruz ederek Kafkasya’ya gireceğiz.”
+
+Bu, herkesin çarıkla sayıldığını gösteren yoklama değil. Eksikliği görüp yürüyüşü sürdüren bir hitap.
+
+Yazlık: İrfanoğlu İsmail (Rize), Erzincan’da yalnızca kaput ve başlık verildiğini, kendi ayakkabıyla dolaştıklarını, Suriye tarafındakilerin bir kısmının yazlık ve beyaz elbiseyle geldiğini, bir kısmına kaput bile verilmediğini yazar (İrfanoğlu 2004, s. 21-22; Kanal s. 101-102). Bütün ordu “yalnızca yazlık” değildir. Iğdırlı Ali Çavuş, Yemen’den gelen iki alay için yün içlik, çorap ve palto vaadini anlatır (Taşyürek 2007, s. 111). Müderrisoğlu’nun “buzdan mengene” çarık anlatımı 2006 kitabıdır, 1914 belgesi diye sunulmamalı.
+
+Gemiler gerçektir. Erdoğan 2023 (Karadeniz dergisi, sayı 57, s. 69-80, PDF okundu) yük tablosunda 100.000 takım yoktur. Makale batışı bir yerde 24 Ekim, günlük ve İkdam alıntısında Kasım başı diye yazar. Rumi ihtimali: 24 Teşrinievvel ≈ 6 Kasım 1914. İkdam, 13 Kasım 1914: üç vapur “geçen hafta perşembe” Trabzon’a çıkmış, varmamış; Zonguldak bombardımanı yüzünden Rus hücumu ihtimali artmış. Gazete nüshası açılmadı. “7 Kasım, saat 07.45, 3.000 asker” bu PDF’te yok. TDV’de “100.000 takım, Guse s. 43” bir kez göründü; Guse açılmadı, tablo doğrulamıyor. Çelişki.
+
+**6) Kayıp tablosu**
+
+Kayıp = ölen + yaralı + esir + hastanede ölen + bazen firar. Yaralı ve esir şehit değildir. Gömülen naaşın nedeni (kurşun, donma, hastalık) tabeladan otomatik çıkmaz.
+
+| Kaynak | Ne diyor | Esir | Not |
+|---|---|---|---|
+| Larcher 1926, Kanal s. 110-111 | 90.000 ölü | 40-50 bin ayrı | Tüfek ve mevcutla birlikte okununca şişmiş tahmin |
+| Belen 1973 s. 227, Eyyüpoğlu s. 101 | Rus karargâhı 90.000 kaybı dünyaya yaydı. Ayrıca Türk 50.000, Rus 30.000. Kar kalkınca 25.000 ceset | 9. Kolordu esir edildi diye duyurulmuş | 25.000 ile aşağıdaki 23.000 çelişir |
+| Guze raporları, Kanal s. 111 | 30.000 ölü | 7.000 | Unvanı başkan / yardımcı diye iki türlü yazılı |
+| Erickson 2011 s. 87, 309 | 23.000 ölü + 10.000 hastanede ölen + 10.000 yaralı = 50.000 kayıp | 7.000 | Yaralı şehit değil |
+| Çakmak, 22 Ocak 1935 | 60.000 | ayırmaz | İki makale aktarır. Kitap açılmadı |
+| Genelkurmay Kafkas Cephesi c. I, s. 536 | Ruslar 23.000 ölü gömdü; “aynen kabul”. 11. Kolordu bölgesinde 10.000, geride donma ve hastalıkla 20.000 daha “sanıldığından” toplam 60.000 | 7.000 | 20.000 tahmin. 23.000 yalnız donma değil |
+| Müderrisoğlu / Taşyürek | kayıp 109.274 | ayırmaz | 118.174’ten çıkarılırsa kalan yaklaşık 8.900. Bu “hepsi şehit” demek değildir. Sönmez, Cumhuriyet 22 Aralık 2023, 8.900’ü Aziz Samih’e bağlar. Sayfa açılmadı |
+| Öğün, Yeni Şafak, 15 Aralık 2019 | şehit yaklaşık 30.000; 90.000 kanıtsız | yaklaşık 20.000, bunun yaklaşık 200’ü subay | Röportaj okundu. 7.000 ile çelişir. Öğün, 20.000’in çoğunu ricattaki hasta, yaralı ve ayakları donmuşların toplanmasıyla açıklar |
+| Sabis, Eyyüpoğlu s. 101 | 100.000 kişi iki haftada 15.000’e düştü | yazmıyor | 100.000, diğer mevcutlarla aynı birim değil |
+
+Rus kaybı, aynı Genelkurmay aktarımı: savaşta 20.000, donma 9.000; Türklerin aldığı 2.000–3.000 esirle yaklaşık 32.000. Van YYU 2025, sayı 67 paragrafı (tam PDF inmedi): Yudeniç 26.000, Maslovski 20.000’den fazla ölü-yaralı-hasta ve 9.000’den fazla donma, toplam 29.000. Donma / kurşun / hastalığın üç ayrı kesin sütunu açılan hiçbir resmî tabloda yok.
+
+**7) “Tek kurşun atmadan”**
+
+1914 emri veya yoklama değil. 23 Aralık’ta esir ve mitralyöz alınmış, iki Türk fırkası birbirine ateş açmış. Ruslar da muharebe kaybı yazmış. Donma da gerçektir. Şerif İlden: tipi, dağılan kol, karı dişleriyle kemiren er, sonra “belki on bin kişiden çok insanı bir günde karların altında bıraktık” (İlden 2003, s. 238; Kanal s. 103-104). “Belki” ve “bir günde” var. Bu cümle 90.000 değildir.
+
+Kasabaya girilip tutulduğu cümlesi yok. “Yaklaşıldı” ve “26 Aralık’ta alınabilirdi” var.
+
+**8) Sansür**
+
+Öğün (Yeni Şafak, 15 Aralık 2019): kamuoyu faciayı 14 Kasım 1918 tarihli Âti’de, emekli topçu binbaşı Osman Sıddık’ın “Sarıkamış Hezimeti” yazısıyla öğrendi; yazı kaybı 60.000 bildiriyormuş. Öğün “4 yıl sonra, 6 yıl sonra değil” der. Âti nüshası açılmadı. Tek kaynak bu röportaj.
+
+7 Ağustos 1914 basın sansürü ve 1 Kasım 1914 askerî yayın sınırı, Yedikıta sayfasının görünen kısmında var. Sarıkamış’a özel karar metni okunamadı; sayfa paywall ardında. Tanin “zafer” manşeti, havai fişek ve “nasıl olsa öleceklerdi” açılmadı. Doğrulanamadı. Rapora alınmadı.
+
+**9) Esirler**
+
+7.000 (Guze, Erickson özeti, Genelkurmay aktarımı) ile yaklaşık 20.000 (Öğün) çelişir. Öğün ikincisini ricattaki yürüyemeyenlerin toplanmasıyla ayırır. İkisi de arşiv fişiyle doğrulanmadı.
+
+DergiPark künyesi 175600’ün özeti (tam PDF inmedi): 5 Ocak’ta 7.200 esir; Kafkas cephesi boyunca 15.000. Yusuf Akçura’nın 60.000’i Rusya’daki bütün Osmanlı esirleridir, yalnız Sarıkamış değildir. Özette kamplar: Omsk, Tomsk, Irkutsk, Uralsk, Samara, Kazan, Nijniy Novgorod, Harkov, Bakü ve Bakü karşısında Nargin. Kaç Sarıkamış esirinin döndüğü yazılmıyor.
+
+**10) İki taraf**
+
+**(a)** Karar: Hasan İzzet ve Galip kışı ve iaşeyi yazmış, Enver çarığı görüp yürüyüşü sürdürmüş. Uygulama: Çakmak ve Guze 26 Aralık’ta durmayı fırsat kaçırmak sayar; Şerif asıl fırsatı Köprüköy’e bağlar; Hafız Hakkı da “yine de taarruz” demiş. Allahuekber emrinin metni açılmadı. 23 Aralık dost ateşi plan dışı bir kayıptır; 2.000 tek anıdır.
+
+**(b)** Eyyüpoğlu hem Alman desteğini hem Liman’ın çekincesini hem Enver’in ısrarını yazar. Beyannamede hedef Kafkasya’dır. “Yalnız Almanlar istedi” de “Almanlar tamamen karşıydı” da açılan metne uymaz.
+
+**(c)** “Olabilirdi”: 26 Aralık cümleleri. “Çok zayıftı”: 1.250 tona karşı 88.000 ton, 700 km ikmal, giyim, Galip’un itirazı. İkisi birden duruyor.
+
+**(d)** 90.000, donarak şehitlerin kesin listesi olarak doğrulanmıyor. Yüksek rakamlar kayıp ve yitiktir; içinde esir, yaralı, hastane ve firar vardır. Düşük rakamlar da gömülemeyen naaşı dışarıda bırakabilir. Videoda sayı, kimin kalemi olduğu söylenerek verilmeli.
+
+**11) Tanık ve en acı gerçek**
+
+Şerif’in karı kemiren eri; Yergök’ün eksi 15-20 derecede, tüfeği bacaklarının arasında donup kalan “yüzlerce er”i (kendi ihtiyatı: “mübalağa olmasın”); Baytın’ın kar suyu; Dr. Şehidullah Fikri’nin biten peksimeti. Rus subay günlüğünün sayfası açılmadı. Birebir Rus cümlesi yazılmadı.
+
+En acı iki an, ceset tarifine girmeden:
+
+Aziz Samih 1934, s. 11 (Kanal s. 108): 11. Kolordu erzakı bitmiş. Vali 150.000 kilo erzağı halk sırtına almış. “Otuz kiloluk torbalar yaptırıldı. Mektep çocuklarının sırtlarında un torbaları ile hükümet konağı önünde hareket etmeleri herkesi ağlattı.” Erzurum unu Nebi Han’a taşımış. Hasankale günde ancak 700 kişi yollayabiliyormuş. Müderrisoğlu 2006 s. 276 aynı hatıratı tekrarlıyor; bağımsız ikinci belge değil.
+
+8 Ocak 1915, Çıtak. Dr. Kuntman (Özata 2009, s. 93-94): subay ve erler ahıra sığınmış. Dışarıda Yüzbaşı Ali Rıza’nın çadırındaki nöbetçiler, çadıra giremedikleri için başlarını çadırın eteğine sokmuş. Sabah yüzbaşı yalnız kalmış, donmamak için sabaha kadar ateş yakmış. Kuntman: “Oysa ortada ne harp kalmıştı, ne düşman. Asıl düşman doğaydı.” Tek hatırat. Resmî yoklama diye sunulmamalı.
+
+**12) Sonuç ve bugün**
+
+Geriye kalan için tek sayı yok. Sabis aktarımı 15.000. 118.174 eksi 109.274 yaklaşık 8.900; bu “hepsi şehit” değildir. Erickson özeti 50.000 kaybın içinde yaralı ve esir de vardır. Kanal’ın kendi sınırı: kayıp 30.000’in üzerinde, kesin rakam yok.
+
+Eyyüpoğlu s. 102: mağlubiyetten sonra Doğu Anadolu Rus ilerleyişine açık hale gelmiş. Bunu yazar hükmü diye okuyun. Tifüs, Kanal ve Tevfik Sağlam aktarımında kaybı muharebeden sonra da şişirir. Hafız Hakkı’nın tifüsten, Erzurum’da, 3. Ordu komutanıyken öldüğü iki makalede var. Gün (12 veya 15 Şubat 1915) kilitlenmedi.
+
+Enver’in 1915’te görevde kaldığı, Tonguç anısının Eyyüpoğlu’daki aktarımıdır (s. 27). 1922’deki ölümü için madde açılmadı. Yazılmadı.
+
+Güncel MEB ders kitabı PDF’i açılamadı. Kars İl Millî Eğitim, 22 Aralık 2021 sayfası ders kitabı değildir ve kendi içinde tutmaz: “60 bini donarak olmak üzere 78 bin”, aynı sayfada “60 bin donarak” ve yine “78 bin”. Arşiv dökümü değildir.
+
+**60-90 saniye iskeleti**
+
+“22 Aralık 1914. 3. Ordu Sarıkamış’ı kuşatmak için kara çıktı. Enver Paşa ‘çarığını ve paltonu gördüm’ dedi, yürüyüş yine başladı. Tüfek bir sayımda 75.660, toplam mevcut başka tabloda 118.174. 23 Aralık’ta iki Türk fırkası siste birbirine ateş açtı; aynı yürüyüşte Rus esiri ve mitralyöz de alındı. 26 Aralık’ta kurmaylar ‘bugün girilseydi Rus tutamazdı’ diye yazdı. Sonra tipi, açlık, donma, esir. Ruslar da donma kaybı yazdı: bir aktarımda 9.000. Gömülen naaş için 23.000, Guze için 30.000 ölü, Çakmak için 60.000 kayıp, Larcher için 90.000 ölü var. 90.000, hiç kurşun atmadan donanların listesi olarak bu kâğıtlarda yok. Erzurum’da mektep çocukları 30 kiloluk un çuvalını sırta vurdu. Hafız Hakkı Paşa tifüsten öldü. Sayıyı büyütmek şehidi çoğaltmıyor. Saymayı doğru yapmak da onları silmiyor.”
+
+**13) Görseller**
+
+Kullanılabilir, ceset yok:
+
+- [Enver ve Feldmann teftişi](https://commons.wikimedia.org/wiki/File:Battle_of_Sarikamis_Enver_Feldmann_inspection_1914.png). PD-Ottoman. Tarih etiketi “Aralık-Kasım 1914”, gün belirsiz. Kaynak eski TSK sayfası. Atatürk yok.
+- [Hafız Hakkı portresi](https://commons.wikimedia.org/wiki/File:Hafiz_Hakki.png). PD-Ottoman. Muharebe anı değil. Portre günü belirsiz.
+- [Sarikam.jpg](https://commons.wikimedia.org/wiki/File:Sarikam.jpg). Commons: “Sarıkamış ormanlarında Rus siperleri.” Çekim günü yazılmamış. Kaynak 1984 ansiklopedisi, IWM fişi yok. Lisans sayfada CC BY-SA 3.0 ve kamu malı iddiası birlikte duruyor. “Commons’a göre” denmeli.
+
+Bulunamadı: Hasan İzzet portresi, dönem gazetesi taraması, 1914-15 manzara fişi, Nargin veya Sibirya esir kampı, telifsiz haber filmi. Ataturk-1916-Bitlis.jpg 1916 Bitlis’tir; Sarıkamış karesi diye kullanılmamalı. Açılan komuta listesinde Mustafa Kemal yok.
+
+**14) Doğrulanamayanlar**
+
+100.000 kat elbise; gemide 3.000 asker; 7 Kasım saat 07.45; eksi 40 derece; Hafız Hakkı’nın ölüm günü; “idam ettirirdim”in tutanakta olduğu; Allahuekber emrinin metni; kasabanın tutulduğu; 90.000’in ilk kez İlden’de yazıldığı; Âti nüshası; Tanin manşeti ve havai fişek; kaç esirin döndüğü; güncel ders kitabı maddesi; Enver’in 1922 ölümü; TDV’deki ATASE fişlerinin aslı; Rus mevcudunun tam 65.000 olduğu; dost ateşinde tam 2.000 şehit; Abdülkerim’in bu taarruzda 11. Kolordu komutanı olduğu. Kanal komutanı Galip Paşa diye yazar.
+
+**15) Kontrol özeti**
+
+46 bilgi kümesi kontrol edildi. 16’sı çıkarıldı veya doğrulanamadıya taşındı. 11’i tek hatırat zinciri diye işaretli kaldı. İki açılmış akademik metnin örtüştüğü çekirdek: 22 Aralık başlangıcı, Enver’in komutayı alması, Hasan İzzet’in kış taarruzuna karşı olması, üç kolorduluk kuşatma, çarık-palto beyannamesi, Çakmak’ın 60.000’i, 90.000’in tartışmalı olduğu, Hafız Hakkı’nın tifüsten öldüğü, Rus kaybının da on binlerce ve bir kısmının donma olduğu.
+
+Açılmayanlar: TDV ikinci deneme 403. Yedikıta tam metin. Van YYU PDF’nin tamamı. Nargin makalesinin tamamı. Âti, İkdam, Larcher, Guze, Çakmak, Şerif, Aziz Samih, Yergök, Baytın, Sabis ve Genelkurmay cildinin kendi sayfaları. Uydurulan alıntı yok.
+
+**16) Kaynakça (okunanlar)**
+
+Hümmet Kanal, DTCF Dergisi, 54/2, 2014, s. 87-114. https://dergipark.org.tr/tr/download/article-file/2153413
+
+İsmail Eyyüpoğlu, Türkiyat Araştırmaları Enstitüsü Dergisi, sayı 31, 2006, s. 93-103. https://dergipark.org.tr/en/download/article-file/32989
+
+Mehmet Ferhat Erdoğan, Karadeniz Uluslararası Bilimsel Dergi, sayı 57, 2023, s. 69-80. DOI: 10.17498/kdeniz.1241495
+
+Tuncay Öğün röportajı, Yeni Şafak, 15 Aralık 2019. https://www.yenisafak.com/hayat/30-bin-sehidin-haberi4-yil-sonra-geldi-3518088
+
+Kars İl MEM, 22 Aralık 2021. https://kars.meb.gov.tr/www/sarikamis-sehitleri-sarikamis-sehitleri-hikayesi/icerik/2412
+
+TDV, Tuncay Öğün, “Sarıkamış Harekâtı” (tek okuma, sonra 403). https://islamansiklopedisi.org.tr/sarikamis-harekati
+
+Commons dosyaları yukarıda. Aktarım eserlerinin tam künyesi dosyada, 13-27. maddelerdedir.
+
+Grok Derin Araştırma raporu — Grok (xAI), 23 Aralık 2026

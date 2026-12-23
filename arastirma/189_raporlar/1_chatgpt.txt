@@ -1,0 +1,637 @@
+7m 5s düşündü
+
+20:55 | ChatGPT Derin Araştırma Raporu — GPT-6 Konu: Sarıkamış Harekâtı (22 Aralık 1914 – Ocak 1915)
+
+Araştırma notu: “Okudum” ibaresi, ilgili makale, rapor veya arşiv yayınının metnini açıp incelediğimi gösterir. “Aktarım” ibaresi ise bir hatıratın, günlüğün veya arşiv belgesinin başka bir araştırmacı tarafından aktarıldığını; orijinalini ayrıca açıp doğrulayamadığımı gösterir. Bu ayrımı özellikle korudum. Birbirinden alıntı yapan iki araştırmayı, iki bağımsız kanıt gibi saymadım.
+
+### 1) Kısa özet
+
+Sarıkamış Harekâtı için kullanılan “90 bin asker tek kurşun atmadan donarak şehit oldu” cümlesi tarihî kayıtlarla doğrulanmıyor. Hem “90 bin şehit” hem de “tek kurşun atmadan” ifadeleri ciddi biçimde sorunlu.
+
+Erişilebilen araştırmalarda öne çıkan sayılar şöyle:
+
+* Genelkurmay kayıtlarına dayandırılan bir dökümde 23 bin asker muharebe sahasında, 10 bin asker cephe gerisindeki hastanelerde hayatını kaybetmiş; 7 bin asker esir düşmüş, 10 bin asker yaralanmış olarak veriliyor. Bu döküm toplam zayiatı yaklaşık 50 bin olarak hesaplıyor. \[OKUDUM: Kanal 2014; ATAM 2024\]【turn314836search72】【turn581255view7】
+
+* SERKA’nın 2011 tarihli çalışması, Genelkurmay Harp Encümeni raporunu aktararak 23 bin muharebe sahasında, 10 bin cephe gerisinde olmak üzere 33 bin şehit; 7 bin esir; 17 bin hasta ve yaralı bildiriyor. Toplam zayiat bu hesapta 57 bin. \[OKUDUM: SERKA raporu; asıl Harp Encümeni belgesi ayrıca açılmadı\]【turn343663search93】
+
+* Alman subay Felix Guse’ye atfedilen tahmin, yaklaşık 30 bin şehit ve 7 bin esir şeklinde. \[AKTARIM: Guse, TDV İslâm Ansiklopedisi üzerinden\]【turn874124view2】
+
+* Rus askerî makamlarının raporunda, Osmanlı askerlerine ait 23 bin naaşın gömüldüğü aktarılıyor. Bunun yaklaşık 18 bininin Sarıkamış çevresinde olduğu belirtiliyor. Bu, bir defin kaydıdır; bütün kayıpları kapsayan kesin bir ölüm sayımı değildir. \[AKTARIM: Rus askerî raporu, TDV üzerinden\]【turn874124view3】
+
+En önemli sonuç: Soğuktan, doğrudan muharebede ve hastalık nedeniyle ölen askerlerin kesin sayılarını birbirinden ayıran, eksiksiz ve karşılaştırılabilir bir kayıt bulamadım. “23 bin muharebe sahasında ölen” sayısı da “23 bin kurşunla öldü” veya “23 bin donarak öldü” anlamına gelmiyor.
+
+### Açılış için en şaşırtıcı üç doğrulanmış bilgi
+
+1\. Osmanlı askerleri Sarıkamış’ın içine kadar girdi. 25 Aralık’ta öncü birlikler Sarıkamış yakınlarındaki Bardız geçidine ulaştı. Sonraki çatışmalarda Osmanlı askerleri kasabanın sokaklarında Rus birlikleriyle savaştı. Dolayısıyla “tek kurşun atmadan öldüler” sözü doğru değil. \[OKUDUM: TDV; Kanal\]【turn874124view1】【turn874124view3】
+
+2\. “90 bin şehit” ile “90 bin kayıp” aynı şey değil. Larcher’in 1926 tarihli eserine atfedilen 90 binlik sayı, sonraki araştırmalarda farklı biçimlerde yorumlanıyor. ATAM’ın 2024 tarihli çalışması bu rakamı kayıp/zayiat bağlamında ele alıyor; başka yayınlarda ise 90 bin şehit olarak aktarılıyor. Orijinal Larcher kitabını açamadığım için, onun tam olarak hangi kategoriyi kastettiğini kesinleştiremiyorum. \[OKUDUM: ATAM; Kanal\]【turn581255view7】【turn314836search72】
+
+3\. Harekât sırasında donarak ölenlerin gömülmesi bile zorlaştı. Aziz Samih İlter’in hatıratından aktarılan bir olayda, donmuş toprağa kazma işlemediği ve mezar açabilmek için önce odun yakılarak toprağın yumuşatılması gerektiği anlatılıyor. Bu, hatırat aktarımıdır; olayın geçtiği yer ve tarih için ayrıca bağımsız bir arşiv kaydı bulamadım. \[AKTARIM: Aziz Samih İlter, Kanal 2014 üzerinden\]【turn278518view7】
+
+### 2) Plan
+
+### Harekâtın amacı
+
+Osmanlı yönetiminin başlıca askerî hedefleri şunlardı:
+
+* 1877–1878 Osmanlı-Rus Savaşı’nda kaybedilen Kars, Ardahan ve Batum’u geri almak.
+
+* Rus kuvvetlerinin bir bölümünü kuşatarak imha etmek.
+
+* Kafkasya yönünde ilerleyebilecek bir askerî başarı kazanmak.
+
+* Rusların Kafkas Cephesi’ndeki kuvvetlerini başka cephelere kaydırmasını engellemek.
+
+Alman askerî heyeti açısından da Rus kuvvetlerinin Kafkasya’da tutulması, Almanya’nın doğudaki savaş yükünü hafifletebilecek bir gelişmeydi. Ancak bu durum, harekâtın doğrudan Almanya tarafından emredildiğini tek başına kanıtlamaz. \[OKUDUM: Sayım Türkman 2020; TDV\]【turn744636view0】【turn874124view0】
+
+### Kim hazırladı?
+
+Harekâtın üst düzey karar ve komutasında Enver Paşa belirleyiciydi. Alman Genelkurmay Başkanı Bronsart von Schellendorf kuşatma fikrini destekleyen isimler arasındaydı. 3. Ordu karargâhında Alman subaylar da görev yapıyordu.
+
+Harekâtın ana fikri, 11. Kolordu’nun Rus birliklerini cepheden tutması; 9. ve 10. Kolorduların da dağlık araziden dolaşarak Rus kuvvetlerinin gerisine geçmesiydi. Bu planın uygulanması için Enver Paşa 3. Ordu’nun başına geçti. \[OKUDUM: TDV; Kanal\]【turn874124view0】【turn874124view4】
+
+### Hangi birlikler katıldı?
+
+Ana taarruz kuvvetleri:
+
+| Birlik           | Komutanlık      |
+| ---------------- | --------------- |
+| 9. Kolordu       | İhsan Paşa      |
+| 10. Kolordu      | Hafız Hakkı Bey |
+| 11. Kolordu      | Galip Paşa      |
+| 2. Süvari Tümeni | 3. Ordu emrinde |
+
+Bir akademik çalışmada, bu birliklerin harekât öncesi mevcudu toplam 118.174 kişi olarak veriliyor. Bunun 75.660’ı tüfekli asker sayısıdır. 3. Ordu’nun toplam mevcudunu 150 bin civarında veren kaynaklar da var; fakat bu toplam, taarruz birlikleri dışında kalan birlik ve hizmet personelini de kapsıyor. Bu nedenle 118 bin ile 150 bin rakamları aynı kuvvet grubunu anlatmıyor. \[OKUDUM: 2023 tarihli kuvvet tablosu; TDV\]【turn259287view7】【turn874124view0】
+
+### Rus kuvvetleri kaç kişiydi?
+
+Kaynaklar aynı coğrafi alanı ve aynı birlikleri saymıyor:
+
+* TDV’de Sarıkamış-Kars bölgesindeki Rus kuvvetleri yaklaşık 65 bin olarak aktarılıyor.
+
+* Sayım Türkman’ın 2020 tarihli makalesinde, daha geniş Rus kuvveti için 100 bin piyade ve 15 bin süvari rakamı veriliyor. Bu sayı, Karal’ın eserine dayandırılıyor.
+
+Bu rakamları “Osmanlı’nın karşısında tam olarak şu kadar asker vardı” diye tek sayıya indirmek doğru olmaz. Biri belirli bir Rus kuvvet grubunu, diğeri daha geniş kuvveti anlatıyor olabilir. \[OKUDUM: TDV; Türkman\]【turn343663search0】【turn744636view0】
+
+### 3) İtiraz edenler
+
+### Hasan İzzet Paşa neden ayrıldı?
+
+3\. Ordu Komutanı Hasan İzzet Paşa, kış şartlarında büyük bir taarruzun başarı ihtimalini düşük görüyordu. Kaynaklarda öne çıkan itirazları şunlardı:
+
+* Birliklerin kışlık donanımı yetersizdi.
+
+* İaşe ve ikmal düzeni aksıyordu.
+
+* Yollar ve ulaşım imkânları yetersizdi.
+
+* Dağlık arazide kış taarruzu, birliklerin birbirinden kopmasına yol açabilirdi.
+
+* Mevsim şartları nedeniyle taarruzun bahara bırakılmasını daha uygun görüyordu.
+
+Enver Paşa’nın taarruz kararında ısrar etmesinin ardından Hasan İzzet Paşa 18 Aralık 1914’te görevinden ayrıldı. Enver Paşa 3. Ordu’nun komutasını üstlendi. \[OKUDUM: TDV; Kanal\]【turn874124view0】【turn774835view3】
+
+Hasan İzzet Paşa’nın kendi imzasıyla yazılmış istifa belgesini bu araştırmada açıp okuyamadım. Bu nedenle ona ait olduğu söylenen uzun doğrudan alıntıları kullanmıyorum.
+
+### Kış şartlarına kim itiraz etti?
+
+Galip Paşa’nın itirazı, Hümmet Kanal’ın makalesinde 1937 tarihli bir hatırat çalışmasından aktarılıyor:
+
+> “Yol yok. Kar fazla. ... Askerin iaşesi yolunda değil. Hele giyim hiç yok.”
+
+Bu sözler Hasan İzzet Paşa’nın değil, Galip Paşa’ya atfedilen itirazın aktarımıdır. Orijinal hatırat metnini ayrıca açmadım. \[AKTARIM: Güngör 1937, Kanal 2014 üzerinden, s.64\]【turn774835view3】
+
+### Alman subayların rolü
+
+Bronsart von Schellendorf: 3. Ordu’nun Alman Genelkurmay Başkanıydı. TDV’de kuşatma planını destekleyen isimlerden biri olarak anlatılıyor. Bronsart’ın kendi ağzından, sayfası doğrulanmış bir doğrudan itiraz veya destek cümlesi bulamadım. \[OKUDUM: TDV\]【turn874124view0】
+
+Felix Guse: 3. Ordu karargâhında görev yapan Alman subaylardandı. Daha sonra harekâtın kayıplarına ilişkin değerlendirmeleri Guse’ye atfedildi. Özellikle yaklaşık 30 bin şehit tahmini önem taşıyor. Ancak Guse’nin orijinal eserini açıp ilgili sayfayı doğrudan okuyamadım. \[AKTARIM: Guse, TDV üzerinden\]【turn874124view2】
+
+Liman von Sanders: Sarıkamış Harekâtı’nın sahadaki komutanı değildi. Alman askerî heyetinin başındaki isimlerden biriydi. Liman’ın Türkiye’de Beş Yıl adlı eserinde Enver Paşa’nın planı kendisine anlattığına ilişkin bilgi, 2022 tarihli bir doktora çalışmasında aktarılıyor. Orijinal Liman kitabındaki sayfayı bu araştırmada açamadım. Bu nedenle Liman’ın “şöyle dediği” şeklinde doğrudan alıntı vermiyorum. \[AKTARIM: Kirömeroğlu’nun doktora çalışması üzerinden\]【turn581255view1】
+
+### Hafız Hakkı Bey’in rolü
+
+Hafız Hakkı Bey, Enver Paşa’nın gönderdiği değerlendirme görevi sırasında planın uygulanabilir olduğunu savunan isimlerden biri olarak aktarılıyor. Ancak harekât başlayınca 10. Kolordu’nun iki tümenini, Rusların çekilen Oltu kuvvetlerini takip etmek için Allahuekber Dağları yönüne çevirdi. Bu karar, kuşatma kolunun zamanında Sarıkamış’a ulaşmasını zorlaştırdı.
+
+Hafız Hakkı’nın bu kararının harekâtın başarısızlığındaki etkisi tartışmalıdır. Fakat 10. Kolordu’nun planlanan güzergâhtan uzaklaşmasının ve gecikmesinin önemli bir askerî sonuç doğurduğu açıktır. \[OKUDUM: TDV; Türkman\]【turn278518view1】【turn744636view0】
+
+### 4) Gün gün harekât
+
+Tarihçiler harekâtın bitiş gününü aynı şekilde tanımlamıyor. TDV ana taarruz ve geri çekilmenin başlangıcını 4 Ocak’a kadar izliyor; başka araştırmalar 5, 10 veya 15 Ocak’a kadar olan çatışmaları da harekâtın parçası sayıyor. Aşağıdaki kronoloji, doğrulanabilen ana safhaları gösteriyor.
+
+| Tarih              | Gelişme                                                                                                                                                                                     |
+| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 22 Aralık 1914     | Osmanlı taarruzu başladı. 11. Kolordu cepheden baskı kurarken 9. ve 10. Kolordular kuşatma manevrasına girişti.                                                                             |
+| 23–24 Aralık       | Birlikler kar, yol ve ulaşım sorunlarıyla karşılaştı. 9. Kolordu’nun güzergâhında değişiklikler yaşandı. Oltu çevresinde Rus birlikleriyle çatışmalar oldu.                                 |
+| 25 Aralık          | 9. Kolordu öncüleri Bardız geçidine ulaştı. Sarıkamış’a birkaç kilometre kala Rus birlikleriyle saatler süren çatışma yaşandı.                                                              |
+| 26 Aralık          | 10. Kolordu’nun güzergâhı değişti. Hafız Hakkı Bey’in kararıyla birliklerin bir bölümü Allahuekber Dağları’nın kuzey yamaçlarına yöneldi.                                                   |
+| 27–30 Aralık       | Sarıkamış çevresinde çatışmalar sürdü. 9. Kolordu kasabaya yaklaşırken birlikler yorgunluk ve kayıplar nedeniyle zayıfladı. 10. Kolordu’nun parçalanmış ilerleyişi kuşatma planını aksattı. |
+| 31 Aralık – 1 Ocak | Sarıkamış çevresindeki saldırılar devam etti. Rus birlikleri takviye aldı ve karşı taarruza geçti.                                                                                          |
+| 2–3 Ocak 1915      | Osmanlı birliklerinin durumu ağırlaştı. Enver Paşa cepheden ayrılarak komutayı Hafız Hakkı Paşa’ya bıraktı.                                                                                 |
+| 4 Ocak             | Geri çekilme emri verildi. Ana taarruz sona erdi.                                                                                                                                           |
+| 5–10 Ocak          | Geri çekilen birliklerin çevresinde ve çeşitli noktalarda çatışmalar sürdü. Bazı araştırmalar harekâtın bitişini 10 Ocak kabul ediyor.                                                      |
+| 15 Ocak’a kadar    | Geniş anlamda cephe hareketlerini ve artçı çatışmaları kapsayan bazı anlatımlarda harekâtın son tarihi 15 Ocak’a kadar uzatılıyor.                                                          |
+
+\[OKUDUM: TDV; Kanal; Türkman\]【turn874124view1】【turn874124view3】【turn744636view0】
+
+### Hava kaç dereceydi?
+
+Ziya Yergök’ün anılarından aktarılan bilgiye göre, askerlerin ilerlediği sırada hava yaklaşık eksi 15 ila eksi 20 derece olarak anlatılıyor. Bu, bir askerin hatıratına dayanan gözlem aktarımıdır; meteoroloji istasyonu ölçümü değildir. \[AKTARIM: Ziya Yergök, 2005 baskısı, s.100; Kanal 2014 üzerinden\]【turn347104view4】
+
+Bazı internet yayınlarında geçen “eksi 39 derece” iddiasını, harekâtın ilgili gününe ait bağımsız bir meteoroloji kaydıyla doğrulayamadım. Bu nedenle videoda kesin hava sıcaklığı olarak kullanmanı önermiyorum.
+
+### 5) Kıyafet ve yiyecek
+
+### Askerlerin kıyafetleri nasıldı?
+
+Kaynaklar, bütün askerlerin aynı kıyafetle savaştığını göstermiyor. Bazı birliklerde kışlık kıyafet bulunurken bazılarında palto, eldiven, sağlam ayakkabı ve çorap eksikliği vardı.
+
+Ziya Yergök’ün hatıratından aktarılan anlatımda askerlerin bir bölümünde eldiven bulunmadığı, ayakkabıların sağlam olmadığı ve çorapların yırtık olduğu belirtiliyor. \[AKTARIM: Yergök, s.100; Kanal 2014 üzerinden\]【turn347104view4】
+
+İrfanoğlu’nun anılarından yapılan aktarımda ise bazı birliklerin yazlık, beyaz veya mahallî kıyafetlerle geldiği anlatılıyor. Bu anlatım, bütün 3. Ordu’nun yazlık kıyafetle savaşa sokulduğunu kanıtlamaz. \[AKTARIM: İrfanoğlu 2004, s.22; Kanal 2014 üzerinden\]【turn278518view5】
+
+“Askerlerin hepsi çarık giyiyordu” iddiasını da genelleyici biçimde doğrulayacak bir teçhizat dökümü bulamadım. Ayakkabı yetersizliği belgeleniyor; fakat bütün askerlerin çarık giydiği kanıtlanmıyor.
+
+### Yiyecek ve ikmal
+
+İaşe ve ikmal düzeninin yetersiz olduğu hem asker hatıratında hem de akademik çalışmalarda anlatılıyor. Uzak mesafeli ikmal, hayvan ve taşıma aracı eksikliği, karla kapanan yollar ve dağlık arazi ordunun beslenmesini zorlaştırdı.
+
+Arif Baytın’ın anılarından aktarılan anlatımda, açlık nedeniyle askerlerin vücut sıcaklığını korumakta zorlandığı ve donma vakalarının arttığı belirtiliyor. Aynı anlatımda hayvanların kar altında yiyecek aradığı, su ihtiyacının kimi zaman kar eritilerek karşılandığı da aktarılıyor. \[AKTARIM: Arif Baytın’ın anıları, Aksun 2005, s.215 üzerinden; Kanal 2014\]【turn259287view4】
+
+### Bezm-i Âlem, Bahr-i Ahmer ve Mithat Paşa gemileri
+
+Kasım 1914’te Karadeniz’de batırılan Bezm-i Âlem, Bahr-i Ahmer ve Mithat Paşa gemileri, Kafkas Cephesi’ne gönderilen nakliye yükleriyle ilgili tartışmanın önemli bir parçası.
+
+2023 tarihli akademik makale, gemilerin askerî malzeme, yiyecek ve kışlık giysi taşıdığını bildiriyor. TDV’de de Guse’ye dayanılarak Kafkas Cephesi’ne gönderilen yaklaşık 100 bin kışlık giysi takımının gemilerle kaybedildiği aktarılıyor. \[OKUDUM: Erdoğan 2023; TDV\]【turn744636view1】【turn347104view1】
+
+Ancak önemli bir sınır var: Bu araştırmada üç geminin ayrı ayrı yük manifestolarını, her gemideki giysi miktarını ve yükün tamamının kesin olarak Sarıkamış birliklerine tahsis edildiğini gösteren orijinal belgeleri açamadım. Bu yüzden “üç gemide tam olarak 100 bin takım vardı” demek doğru olmaz. 100 bin sayısı Guse’ye atfedilen bir toplam tahmindir.
+
+### 6) Kayıp sayısı tablosu
+
+Bu araştırmanın en önemli bölümü burası. Kaynaklardaki rakamları karşılaştırırken “şehit”, “yaralı”, “hasta”, “esir” ve “mevcut farkı” kavramlarını birbirinden ayırmak gerekiyor.
+
+| Kaynak                                     | Sayfa / tarih                         | Toplam kayıp veya zayiat                 | Şehit / ölü                                      | Donma           | Hastalık                                                  | Esir                                              |
+| ------------------------------------------ | ------------------------------------- | ---------------------------------------- | ------------------------------------------------ | --------------- | --------------------------------------------------------- | ------------------------------------------------- |
+| Genelkurmay kayıtlarına dayandırılan döküm | Erickson 2011; Kanal 2014’te aktarım  | Yaklaşık 50.000 zayiat                   | 23.000 muharebe sahasında; 10.000 hastanede      | Ayrı sayı yok   | Hastane ölümleri var; hastalık ve yaralı ayrımı net değil | 7.000                                             |
+| Harp Encümeni raporu                       | SERKA 2011’de aktarım                 | Yaklaşık 57.000                          | 23.000 cephede + 10.000 cephe gerisinde = 33.000 | Ayrı sayı yok   | 17.000 hasta/yaralı                                       | 7.000                                             |
+| Felix Guse’ye atfedilen tahmin             | Guse 1940, s.41; TDV üzerinden        | Yaklaşık 37.000: 30.000 ölü + 7.000 esir | Yaklaşık 30.000                                  | Ayrı sayı yok   | Ayrı sayı yok                                             | 7.000                                             |
+| Rus askerî makamlarının defin kaydı        | TDV üzerinden aktarılan rapor         | Toplam zayiat değil                      | 23.000 naaş gömüldü                              | Ayrı sayı yok   | Ayrı sayı yok                                             | Bu kayıt esirleri kapsamaz                        |
+| Larcher                                    | 1926, s.85; ATAM ve Kanal üzerinden   | 90.000 olarak aktarılan sayı             | Yorumu çelişkili                                 | Ayrı sayı yok   | Ayrı sayı yok                                             | Bazı aktarımlarda ayrıca veriliyor; doğrulanamadı |
+| Fevzi Çakmak                               | 1935 konferansı; Kanal 2014 üzerinden | Yaklaşık 60.000 zayiat                   | Kesin ayrım yok                                  | Kesin ayrım yok | Kesin ayrım yok                                           | Ayrı sayı yok                                     |
+| Müderrisoğlu’na atfedilen mevcut farkı     | 2023 tarihli kuvvet tablosu           | 109.274 mevcut farkı                     | Ölü sayısı olarak kullanılamaz                   | Ayrı sayı yok   | Ayrı sayı yok                                             | Ayrı sayı yok                                     |
+
+Kaynak notları:
+
+* 50 binlik dökümde 23 bin muharebe sahasında hayatını kaybeden, 10 bin hastanelerde hayatını kaybeden, 7 bin esir ve 10 bin yaralı veriliyor. Bu, 90 bin şehit iddiasıyla aynı şey değil. \[OKUDUM: Kanal; ATAM\]【turn314836search72】【turn581255view7】
+
+* SERKA’nın 57 binlik tablosunda 17 bin hasta/yaralı bulunuyor. Bu nedenle 50 binlik dökümle aradaki farkın tamamını “ölü” diye yorumlamak yanlış olur. \[OKUDUM: SERKA\]【turn343663search93】
+
+* Guse’nin 30 bin şehit tahmini TDV’de aktarılıyor; Guse’nin orijinal kitabını açıp ilgili sayfayı kendim okuyamadım. \[AKTARIM\]【turn874124view2】
+
+* Rusların 23 bin naaşı gömmesi, Rus askerî makamlarının raporundan aktarılan bir defin sayısıdır; eksiksiz Osmanlı ölüm istatistiği değildir. \[AKTARIM\]【turn874124view3】
+
+* 109.274 rakamı, taarruz kuvvetlerinin 22 Aralık’taki mevcudu ile 18 Ocak’ta kaydedilen mevcut arasındaki farktan elde ediliyor. Bu sayı; şehit, esir, yaralı, hastanede bulunan, dağılan veya birliğine ulaşamayan askerleri birlikte kapsayabilir. Bu nedenle “109.274 şehit” denemez. \[OKUDUM: 2023 tarihli kuvvet tablosu\]【turn259287view7】
+
+### Peki 90 bin sayısı ilk nerede çıktı?
+
+Bu soruya kesin bir cevap veremiyorum.
+
+İncelenen yayınlarda iki önemli iz var:
+
+* Köprülü Şerif / Şerif İlden: 1921’de Akşam gazetesinde yayımlanan yazı dizisi ve 1922’de basılan kitabı, Sarıkamış yenilgisinin kamuoyunda anlatılmasında önemli bir yer tutuyor. 90 bin sayısının ilk kez burada kullanıldığı iddiası, 2025 tarihli bir okul dergisinde aktarılıyor. Ancak 1921 tarihli Akşam nüshalarını açıp rakamı bizzat kontrol edemedim. \[AKTARIM: okul dergisi üzerinden\]【turn581255view3】【turn581255view4】
+
+* Larcher: 1926 tarihli eserinde 90 binlik sayı yer alıyor. ATAM’ın 2024 tarihli çalışması, bu rakamın daha sonraki araştırmalarda nasıl aktarıldığına dikkat çekiyor. Fakat Larcher’in orijinal kitabını açamadım. \[AKTARIM: ATAM ve Kanal\]【turn581255view7】【turn314836search72】
+
+Ayrıca 14 Kasım 1918 tarihli Âtî gazetesinde “Sarıkamış Hezimeti” başlıklı bir haber yayımlandığı, 2026 tarihli akademik bir makalede aktarılıyor. Bu haber, yenilginin kamuoyuna duyurulması açısından önemli; fakat 90 bin sayısını içerdiğini doğrulayamadım. \[AKTARIM: Oskay 2026 üzerinden\]【turn484404view2】
+
+Sonuç: 90 bin rakamının ilk kez nerede ve kim tarafından yazıldığını, ilk gazete nüshası veya ilk baskı üzerinden kesinleştiremedim. “Kesin olarak Şerif İlden ortaya attı” demek bu araştırmanın kanıt düzeyini aşar.
+
+### Soğuktan kaç kişi öldü?
+
+Kesin sayı doğrulanamadı.
+
+Kaynaklarda 23 bin muharebe sahasında ölen, 10 bin hastanede ölen ve yaklaşık 30 bin toplam şehit tahminleri var. Ancak bu kayıtlar ölümleri “kurşun, süngü, donma, tifüs, diğer hastalıklar” şeklinde eksiksiz ve birbirini dışlayan kategorilere ayırmıyor.
+
+Bu yüzden videoda “tam olarak şu kadar asker donarak öldü” denmemeli.
+
+### Rusların kaybı ne kadardı?
+
+TDV’de Rus kaynaklarına dayandırılan tahminlerde:
+
+* Yudenich’e atfedilen değerlendirmede yaklaşık 26 bin kayıp,
+
+* Maslofski’ye atfedilen değerlendirmede 20 binden fazla ölü, yaralı ve hasta,
+
+* Yaklaşık 9 bin donma ölümü,
+
+* Osmanlı birliklerince esir alınan 2 binden fazla Rus askeri
+
+bilgileri aktarılıyor. Toplam Rus zayiatı için yaklaşık 30–32 bin tahmini veriliyor. Bu rakamlar farklı kategorileri kapsadığından birbirine eklenerek yeni bir toplam oluşturulmamalı. \[AKTARIM: Yudenich ve Maslofski, TDV üzerinden\]【turn874124view2】【turn343663search93】
+
+### 7) “Tek kurşun atmadan” sözü
+
+Yanlış.
+
+Sarıkamış Harekâtı sırasında Oltu, Bardız geçidi ve Sarıkamış çevresinde çatışmalar yaşandı. 25 Aralık’ta Bardız yönündeki Osmanlı öncü birlikleri Rus kuvvetleriyle savaştı. Sarıkamış kasabasına ulaşan Osmanlı birlikleri sokak çatışmalarına ve süngü muharebelerine girdi.
+
+TDV’de, Sarıkamış’taki çarpışmalarda Rus Albay Kravçenko’nun öldürüldüğü de aktarılıyor. Bu bilgi dahi kasabada gerçek bir muharebe yaşandığını gösteriyor. \[OKUDUM: TDV; Kanal\]【turn874124view1】【turn874124view3】
+
+Doğru ifade şu olmalı:
+
+“Sarıkamış’ta yalnızca soğukla değil, Rus birlikleriyle de savaşıldı. Fakat soğuk, açlık, ikmal sorunları ve yanlış kararlar kayıpları büyüttü.”
+
+### 8) Sansür
+
+### Basına yasak kondu mu?
+
+Evet. Osmanlı arşiv belgelerinin yayımlandığı Osmanlı Belgelerinde Birinci Dünya Harbi adlı eserin 31. sayfasında, 25 Temmuz 1330 / 7 Ağustos 1914 tarihinden itibaren savaş haberlerine sansür uygulanacağını bildiren belge bulunuyor.
+
+Belgede gazete, dergi ve telgraf haberlerinin denetlenmesi; kurallara uymayan yayın organlarının kapatılabilmesi ve sorumlular hakkında işlem yapılabilmesi yer alıyor. Bu, yalnızca Sarıkamış’a özgü değil, genel savaş sansürünün parçasıydı. \[OKUDUM: Devlet Arşivleri yayını, 2013, cilt I, s.31\]【turn259287view2】
+
+### Sarıkamış yenilgisi halka nasıl anlatıldı?
+
+Ekin Enacar’ın 1914–1918 Online’da yayımlanan çalışmasında, geri çekilme sürerken 4 Ocak 1915 tarihli Tanin gazetesinin “Büyük Bir Muvaffakiyet” başlığıyla Ruslardan 2.400 esir alındığını duyurduğu aktarılıyor.
+
+Aynı çalışmaya göre, yaklaşık bir hafta sonra Tanin, Rus basınında yer alan yenilgi haberlerini yalanlayan resmî bir bildiriyi yayımladı. Bu haber metinlerini Tanin nüshalarından bizzat açmadım; Karaman’ın 2016 tarihli araştırması üzerinden aktarılıyor. \[OKUDUM: Enacar 2018; gazete haberleri için AKTARIM\]【turn520406view6】【turn520406view7】
+
+### Halk gerçeği ne zaman öğrendi?
+
+14 Kasım 1918’de Âtî gazetesinde “Sarıkamış Hezimeti” başlıklı bir haber yayımlandığı, 2026 tarihli akademik bir çalışmada aktarılıyor. Ardından Şerif İlden’in 1921’de Akşam gazetesindeki yazı dizisi ve 1922’deki kitabı yenilginin kamuoyunda daha geniş biçimde konuşulmasına katkı sağladı.
+
+Orijinal Âtî ve Akşam nüshalarını bu araştırmada açamadığım için tarih ve başlıkları ikincil kaynak üzerinden aktarıyorum. \[AKTARIM: Oskay 2026; okul dergisi 2025\]【turn484404view2】【turn581255view3】
+
+### Enver Paşa dönüşte ne söyledi?
+
+Sayım Türkman’ın 2020 tarihli makalesinde Enver Paşa’nın Talat Paşa’ya gönderdiği telgraftan şu ifade aktarılıyor:
+
+> “Rus ordusu tamamı ile mağlup edilmemiş se de huduttan dışarı atılmıştır.”
+
+Aynı telgraf aktarımında Enver Paşa, ordunun dinlendirilerek yeni harekâta hazırlanacağını söylediğini ve İstanbul’a döneceğini bildirdiğini belirtiyor. Ayrıca bu bilginin gizli tutulmasını istediği aktarılıyor.
+
+Bu ifade, Enver Paşa’nın harekâtın sonucunu Talat Paşa’ya nasıl bildirdiğine ilişkin önemli bir belge aktarımıdır. Ancak telgrafın orijinal arşiv nüshasını kendim açmadım. \[AKTARIM: Türkman 2020’de yayımlanan belge aktarımı\]【turn874124search0】
+
+### 9) Esirler
+
+### Kaç Osmanlı askeri esir düştü?
+
+Bingür Sönmez’in 2010 tarihli makalesinde, Sarıkamış Harekâtı sonunda yaklaşık 7.200 askerin esir düştüğü belirtiliyor. Aynı makalede Kafkas Cephesi’nin tamamındaki esir sayısı 15 bin olarak veriliyor. \[OKUDUM: Sönmez 2010, s.9\]【turn994124view0】
+
+TDV’de ise Yudenich’in günlüğüne atfedilen yaklaşık 20 bin esir bilgisi aktarılıyor. Rus resmî raporlarının 9. Kolordu için verdiği sayı yaklaşık 6 bin asker ve 200’den fazla subay. Bu farklı rakamlar, kapsam ve tarih farkları nedeniyle aynı istatistik gibi ele alınmamalı. \[AKTARIM: Yudenich ve Rus raporları, TDV üzerinden\]【turn874124view3】
+
+### Nereye götürüldüler?
+
+Esirler farklı bölgelere gönderildi. Sönmez’in çalışmasında şu yerler sayılıyor:
+
+* Nargin Adası ve Bakü çevresi
+
+* Omsk
+
+* Tomsk
+
+* İrkutsk
+
+* Uralsk
+
+* Samara
+
+* Kazan
+
+* Nijni Novgorod
+
+* Harkov
+
+Çalışmada, 1 Ocak 1915’te 1.283 Osmanlı esirinin Bakü’ye ulaştığı; bunlardan 46’sının hasta olduğu ve diğerlerinin Sibirya yönüne sevk edildiği aktarılıyor. \[OKUDUM: Sönmez 2010, s.12\]【turn994124view1】
+
+### Nargin Adası
+
+Nargin’deki esir kampında sağlık, temizlik ve barınma koşullarının kötü olduğu anlatılıyor. Makaleye göre 1917 Kasımında adada yaklaşık 9 bin esir bulunduğu, bunların 3.990’ının Türk olduğu yönünde kayıt aktarılıyor. Bu sayı yalnızca Sarıkamış esirlerini değil, farklı tarihlerde Rusların eline düşen esirleri kapsıyor. \[OKUDUM: Sönmez 2010, s.13–14\]【turn822149view0】【turn822149view1】
+
+### Kaçı geri döndü?
+
+Sarıkamış’ta esir düşen askerlerin kaçının sağ olarak geri döndüğünü gösteren, kapsamı belli ve güvenilir bir toplam sayı bulamadım.
+
+Bazı esirlerin 1917 Devrimi sonrasında serbest kaldığı veya geri dönebildiği belirtiliyor. Fakat bunu bütün Sarıkamış esirlerine uygulanabilecek bir oran olarak vermek doğru olmaz.
+
+### 10) Tartışma noktaları — iki taraflı
+
+### A) Felaketin sorumlusu Enver Paşa mıydı, Hafız Hakkı’nın kararları mı?
+
+Enver Paşa’nın kararını öne çıkaran görüş:
+
+* Kış şartları, ikmal ve kıyafet yetersizliği biliniyordu.
+
+* Hasan İzzet Paşa taarruzun ertelenmesini istemişti.
+
+* Enver Paşa 18 Aralık’ta komutayı devralarak taarruz emrini verdi.
+
+* Büyük kuşatma harekâtının başlaması ve yönetim sorumluluğu en üst komutanlıktaydı.
+
+\[OKUDUM: TDV; Kanal\]【turn874124view0】【turn774835view3】
+
+Hafız Hakkı ve birliklerin hareketlerini öne çıkaran görüş:
+
+* * Kolordu’nun iki tümeni planlanan kuşatma güzergâhından ayrıldı.
+
+* Allahuekber Dağları üzerinden yapılan yürüyüş, birliklerin Sarıkamış’a ulaşmasını geciktirdi.
+
+* * Kolordu’nun gece saldırısına devam etmeyip dinlenmesi de bazı askerî değerlendirmelerde fırsat kaybı olarak yorumlandı.
+
+\[OKUDUM: TDV; Kanal\]【turn278518view1】【turn874124view7】
+
+Değerlendirme: Harekâtın başlangıç kararını Enver Paşa verdi; ancak sahadaki kararlar ve gecikmeler de sonucu etkiledi. Bunlardan birini tek başına bütün felaketin açıklaması gibi sunmak eksik kalır.
+
+### B) Harekât Almanya’nın isteği miydi, Osmanlı’nın kendi planı mıydı?
+
+Alman etkisini öne çıkaran görüş:
+
+* Alman askerî yönetimi Rus kuvvetlerinin Kafkasya’da tutulmasını istiyordu.
+
+* Bronsart kuşatma planını destekleyen isimler arasındaydı.
+
+* Alman subaylar 3. Ordu karargâhında etkili görevlerdeydi.
+
+Osmanlı kararını öne çıkaran görüş:
+
+* Kars, Ardahan ve Batum’u geri almak Osmanlı’nın kendi askerî hedefiydi.
+
+* Enver Paşa harekâtın komutasını bizzat üstlendi.
+
+* Almanların genel stratejik çıkarı, harekâtı doğrudan onların emrettiği anlamına gelmez.
+
+\[OKUDUM: TDV; Türkman\]【turn874124view0】【turn744636view0】
+
+Değerlendirme: Alman askerî etkisi ve stratejik beklentisi vardı. Ancak mevcut kanıtlarla “Almanya emretti, Osmanlı uyguladı” hükmünü doğrulayamıyorum.
+
+### C) Başarı ihtimali var mıydı?
+
+Başarı ihtimalini savunan görüş:
+
+* Osmanlı 9. Kolordusu Sarıkamış’a kadar ilerleyebildi.
+
+* Rus kuvvetleri bir süre baskı altında kaldı.
+
+* Fevzi Çakmak’a atfedilen değerlendirmede, taarruzun gecikmeden sürdürülmesi hâlinde sonucun farklı olabileceği anlatılıyor.
+
+* Guse’ye atfedilen bir değerlendirmede, Sarıkamış 26 Aralık’ta alınabilseydi Rusların ertesi gün geri almasının zor olacağı belirtiliyor.
+
+\[AKTARIM: Fevzi Çakmak 2011, s.80; Kanal üzerinden\]【turn874124view7】
+
+Başarı ihtimalini zayıf gören görüş:
+
+* İkmal altyapısı yetersizdi.
+
+* Kışlık kıyafet, yiyecek ve ulaşım sorunları vardı.
+
+* Birlikler birbirinden koptu.
+
+* Rus kuvvetleri demiryolu ve takviyeler sayesinde toparlanabildi.
+
+* Karar ve haberleşme zincirinde ciddi aksaklıklar yaşandı.
+
+\[OKUDUM: TDV; Kanal\]【turn874124view0】【turn347104view4】
+
+Değerlendirme: İlk günlerde bazı Osmanlı birliklerinin elde ettiği ilerleme, harekâtın mutlaka başarıya ulaşacağını kanıtlamıyor. Aynı şekilde başarının imkânsız olduğunu da tek başına kanıtlamıyor. İhtimalin, mevcut ikmal ve hava şartlarında ne kadar gerçekçi olduğu tartışmalıdır.
+
+### D) 90 bin sayısı abartı mı?
+
+90 bin rakamını savunan anlatım: Larcher’in 1926 tarihli eseri ve Şerif İlden’in 1921’deki yazı dizisi, bu sayının tarih yazımında yayılmasında etkili olmuş olabilir. Ancak ilk baskıları açıp sayfaları doğrulayamadım.
+
+90 bin şehit rakamını eleştiren görüş: Genelkurmay kayıtlarına dayandırılan 50 binlik zayiat hesabı, SERKA’nın aktardığı 57 binlik hesap ve Guse’ye atfedilen 30 bin şehit tahmini bu rakamdan farklıdır.
+
+\[OKUDUM: ATAM; SERKA; Kanal\]【turn581255view7】【turn343663search93】【turn314836search72】
+
+Değerlendirme: 90 binin “şehit sayısı” olarak kesin biçimde sunulması doğrulanmıyor. Fakat bu, 90 bin rakamının hangi kayıp kategorisi için kullanıldığını araştırmadan tamamen yok saymak anlamına da gelmez.
+
+### 11) Tanık ve en acı gerçek
+
+Aşağıdaki alıntılarda özellikle bir ayrım yaptım: Hatıratın ilgili sayfasını aktaran akademik makaleyi okudum; fakat hatıratların bütününü ve ilgili ilk baskıları kendim açmadım.
+
+### Ziya Yergök
+
+Eser: Tuğgeneral Ziya Yergök’ün Anıları: Sarıkamış’tan Esarete (1915–1920), hazırlayan Sami Önal, Remzi Kitabevi, 2005, s.100.
+
+Kanal’ın aktardığı hatırat bölümünde hava sıcaklığı eksi 15–20 derece olarak anlatılıyor. Askerlerin bir kısmında eldiven bulunmadığı, ayakkabıların sağlam olmadığı, çorapların yırtık olduğu belirtiliyor. \[AKTARIM: Kanal 2014, Yergök s.100\]【turn347104view4】
+
+### Arif Baytın
+
+Arif Baytın’ın hatıralarından aktarılan bölümde yiyecek eksikliği, askerlerin vücut sıcaklığını kaybetmesi, hayvanların kar altında ot araması ve suyun kar eritilerek sağlanması anlatılıyor.
+
+Kaynak zinciri: Arif Baytın’ın anıları → Aksun 2005, s.215 → Kanal 2014. Orijinal hatıratın ilgili sayfasını açamadım. \[AKTARIM\]【turn259287view4】
+
+### Aziz Samih İlter
+
+Eser: Büyük Harpte Kafkas Cephesi Hatıraları, 1934.
+
+Harekâtın neden başlatıldığına ilişkin anlatımında Hafız Hakkı’ya atfedilen şu düşünce aktarılıyor:
+
+> “İlkbaharda barış olma ihtimali vardır.”
+
+Bu söz, Hafız Hakkı’nın harekâtı geciktirmemek gerektiğini savunduğu bir açıklama olarak Aziz Samih’in hatıratından aktarılıyor. \[AKTARIM: Aziz Samih İlter 1934, s.9; Kanal üzerinden\]【turn774835view3】
+
+Aynı hatıratın başka bir bölümünde, donmuş toprağa kazma işlemediği ve mezar açmak için önce odun yakılarak toprağın yumuşatıldığı anlatılıyor. \[AKTARIM: Aziz Samih İlter 1934, s.79; Kanal üzerinden\]【turn278518view7】
+
+### Şerif İlden
+
+Şerif İlden’in hatıratının 1921’de Akşam gazetesinde yayımlanan yazı dizisiyle kamuoyunda etkili olduğu anlaşılıyor. Kitabın ilk baskısını doğrudan açamadığım için sayfa numarası ve birebir alıntı vermiyorum. \[AKTARIM: Oskay 2026; Kanal\]【turn484404view2】【turn314836search72】
+
+### Ali İhsan Sabis
+
+Ali İhsan Sabis’in eserinde Hafız Hakkı’nın kuşatma planının uygulanabilirliği hakkındaki görüşlerine yer verildiği TDV tarafından aktarılıyor. İlgili hatıratın orijinal sayfasını açamadım. Bu nedenle doğrudan alıntı vermiyorum. \[AKTARIM: TDV’de Ali İhsan Sabis, cilt II, s.268 atfı\]【turn874124view0】
+
+### Rus subaylar
+
+Yudenich’in günlüğü ve Rus askerî raporları, Osmanlı esirlerinin ve gömülen askerlerin sayıları için önemli kaynaklar olarak kullanılıyor. Ancak Yudenich’in günlüklerinin orijinal metnini ve Rus raporlarının arşiv nüshalarını bu çalışmada doğrudan açamadım. Bu nedenle sayılar TDV ve SERKA üzerinden aktarılmıştır. \[AKTARIM\]【turn874124view3】【turn343663search93】
+
+### En acı gerçek
+
+Askerlerin yaşadığı en ağır sorun yalnızca soğuk değildi. Açlık, susuzluk, ayakların ve ellerin donması, yırtık ayakkabılar ve hayvanların yiyecek bulamaması birbirini ağırlaştırıyordu.
+
+Bir köyde toprağın donması nedeniyle şehitlerin defnedilebilmesi için önce odun yakılarak toprağın yumuşatılmasının gerektiği, Aziz Samih İlter’in anılarından aktarılıyor. Bu sahne, harekâtın insanî boyutunu gösteren somut bir hatırat anlatımıdır. \[AKTARIM: Kanal 2014\]【turn278518view7】
+
+### 12) Sonuç ve bugün
+
+### 3\. Ordu’dan geriye kaç kişi kaldı?
+
+Sık kullanılan kuvvet tablosuna göre, 22 Aralık’ta 118.174 kişilik taarruz kuvvetinin 18 Ocak’ta kayıtlı mevcudu 8.900’e inmişti. Bu iki sayı arasındaki fark 109.274’tür.
+
+Ancak bu, 3\. Ordu’nun tamamından yalnızca 8.900 kişi sağ kaldı demek değildir. Tablo, belirli taarruz birliklerinin mevcutlarını karşılaştırıyor. Cephede bulunmayan, yaralı, hastanede, esir, dağılan veya başka göreve ayrılan personel bu farkın içinde olabilir. \[OKUDUM: 2023 tarihli kuvvet tablosu\]【turn259287view7】
+
+### Doğu Cephesi için sonucu
+
+Harekât, Kars ve Sarıkamış hedeflerine ulaşamadı. Osmanlı 3. Ordusu büyük ölçüde zayıfladı; birliklerin yeniden düzenlenmesi ve başka bölgelerden takviye yapılması gerekti. Başarısızlık, Rusların Doğu Anadolu’ya yönelik askerî baskısını artırdı. \[OKUDUM: TDV; Türkman\]【turn874124view3】【turn744636view0】
+
+### Enver Paşa’ya ne oldu?
+
+Enver Paşa harekât sırasında komutayı üstlendi; ardından İstanbul’a döndü. Talat Paşa’ya gönderdiği telgrafta Rus ordusunun tamamen imha edilmediğini, ancak sınır dışına atıldığını bildirdiği aktarılıyor. Bu telgrafın orijinal nüshasını değil, akademik makalede yayımlanan aktarımını okudum. \[AKTARIM: Türkman 2020\]【turn874124search0】
+
+### Hafız Hakkı’ya ne oldu?
+
+Hafız Hakkı Paşa, geri çekilme sonrasında 3. Ordu komutasını üstlendi. 12 Şubat 1915’te Erzurum’da tifüsten hayatını kaybetti. \[OKUDUM: TDV\]【turn874124view3】
+
+### Bugün hangi sayı kullanılıyor?
+
+Resmî kurumların yayımladığı anma metinlerinde 90 bin sayısının hâlâ kullanıldığı örnek var. Örneğin Kars Denetimli Serbestlik Müdürlüğünün 5 Ocak 2026 tarihli anma duyurusunda “90 bin şehit” ifadesi kullanılmış. Bu, tarihî sayım belgesi değil, güncel anma dilidir. \[OKUDUM: kurum duyurusu\]【turn413858view3】
+
+2018 tarihli TBMM tutanağında ise 90 bin sayısı tartışmaya açılmış; bir milletvekili bu sayının tarihî kayıtlarla uyuşmadığını ileri sürmüştür. Bu, meclis konuşmasıdır; tek başına resmî askerî istatistik yerine geçmez. 【turn343663search6】
+
+Güncel ders kitaplarında hangi rakamın kullanıldığını kesin söyleyemiyorum. Bu araştırmada Millî Eğitim Bakanlığının yürürlükteki bütün ders kitaplarını baskı ve sayfa sayfa taramadım. MEB’in Sarıkamış konulu internet sayfasını inceledim; bu sayfada 90 bin sayısını doğrulayan bir metin bulamadım. 【turn581255view6】
+
+### 13) Görsel listesi
+
+Aşağıdaki listeye yalnızca Commons sayfasında kamu malı veya uygun lisans gösterilen, ceset ya da yaralı içermeyen görselleri aldım. Fotoğrafın olayla ilişkisi konusunda kesin olmayan yerleri ayrıca belirttim.
+
+| Görsel                                                                                  | Tarih / ne gösteriyor?                                                                                      | Sarıkamış bağlantısı                                                                                                 | Lisans / kaynak                                                                                                                                                                       |
+| --------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Battle of Sarikamis Enver Feldmann inspection 1914.png                                  | Enver Paşa ve Alman subay Feldmann’ın askerleri denetlediği fotoğraf. 1914; kesin gün belirsiz.             | Dosya adı ve kaynak tanımı Sarıkamış’la ilişkilendiriyor; fotoğrafın çekildiği kesin nokta ayrıca belgelenmiş değil. | Public Domain Mark / PD-Ottoman. Commons dosyası【turn205620view0】                                                                                                                     |
+| Battle Sarikamis winter gear.png                                                        | Kışlık kıyafetli Osmanlı askerleri. 1914; kesin gün belirsiz.                                               | Sarıkamış harekâtıyla ilişkilendiriliyor; fotoğraftaki askerlerin birliğini kesin tanımlayamıyorum.                  | Public Domain Mark / PD-Ottoman. Commons dosyası【turn205620view1】                                                                                                                     |
+| Battle of Sarikamis mountain passes.png                                                 | Dağ geçidinde top ve askerlerin ilerleyişi. 1914; kesin gün belirsiz.                                       | Kafkas dağ geçitleriyle ilişkili; Allahuekber Dağları olduğu kesinleştirilmemiş.                                     | PD-Ottoman. Commons dosyası【turn307432view0】                                                                                                                                          |
+| Ottoman prisoners of war in Kars during Battle of Sarikamish (29 December 1914)         | Rus askerlerinin gözetimindeki Osmanlı esirleri. Fotoğraf arkasındaki yazı 29 Aralık 1914 tarihini veriyor. | Kars’ta esir alınan Osmanlı askerlerini gösteriyor; esirlerin hangi birlikten olduğu ayrıca belirlenmemiş.           | Kamu malı olarak işaretlenmiş eski fotoğraf taraması. Commons dosyası【turn307432view1】【turn446484view7】                                                                               |
+| Imperial Russian soldiers at the Headquarters of Kars Fortress                          | Rus askerleri, Kars Kalesi karargâhında. 1914–1916 aralığı; kesin gün belirsiz.                             | Kars bölgesini gösteriyor; Sarıkamış muharebesinin kendisi olduğu kanıtlanmış değil.                                 | Kamu malı eski fotoğraf taraması. Commons dosyası【turn307432view2】                                                                                                                    |
+| Seven Imperial Russian soldiers before mountain bridge and wire fence on Caucasus Front | Dağlık bölgede Rus askerleri. 1914–1916; kesin gün ve yer belirsiz.                                         | Kafkas Cephesi olarak tanımlanıyor; Sarıkamış olduğu kanıtlanmamış.                                                  | Kamu malı eski fotoğraf taraması. Commons dosyası【turn307432view3】                                                                                                                    |
+| HAFIZ HAKKI PASHA.jpg                                                                   | Hafız Hakkı Paşa portresi. 1915 öncesi; kesin tarih belirsiz.                                               | Kişi portresi; harekât sırasında çekildiği kanıtlanmış değil.                                                        | PD-Ottoman. Commons dosyası【turn307432view4】                                                                                                                                          |
+| Enverpasa.jpg                                                                           | Enver Paşa portresi. Yaklaşık 1910.                                                                         | Harekâttan önceki dönem; biyografi görseli olarak kullanılabilir.                                                    | Fotoğrafçı Carl Pietzner 1927’de öldüğü için kamu malı. Commons dosyası【turn307432view5】                                                                                              |
+| Hasan İzzet Pasha.jpg                                                                   | Hasan İzzet Paşa portresi. 1915 öncesi; kesin tarih belirsiz.                                               | Kişi portresi; Sarıkamış sırasında çekilmiş değil.                                                                   | Commons’ta kamu malı işaretli; kaynak zinciri müze/askerî arşiv yerine ticari katalog üzerinden olduğundan kullanmadan önce ayrıca kontrol edilmeli. Commons dosyası【turn307432view6】 |
+
+Bulunamadı / kullanım için doğrulanamadı:
+
+* Sarıkamış kasabasının 1914–1915 dönemine ait, yeri ve tarihi kesinleşmiş, kamu malı veya CC BY/CC BY-SA lisanslı fotoğrafı.
+
+* Allahuekber Dağları geçişini kesin olarak gösteren ve lisansı uygun tarihî fotoğraf.
+
+* Erzurum’un 1914–1915 döneminden, tarihi ve yeri doğrulanmış uygun lisanslı fotoğrafı.
+
+* Arif Baytın, Ziya Yergök, Aziz Samih İlter, Şerif İlden ve Ali İhsan Sabis’in bu araştırmada lisansı ve kaynak zinciri doğrulanmış portreleri.
+
+* Bronsart ve Guse’nin harekâtla ilişkilendirilebilir, uygun lisanslı portreleri.
+
+* Sarıkamış’a ait, ücretsiz yeniden kullanım koşulları açıkça doğrulanmış dönem haritası.
+
+* Kamu malı veya uygun CC lisansı doğrulanmış haber filmi.
+
+Atatürk: İncelediğim ve lisans koşullarını karşılayan fotoğraflar arasında Atatürk’ün göründüğü bir görsel tespit etmedim. Atatürk’ün Sarıkamış Harekâtı’nda görev yaptığı izlenimini verecek bir görsel kullanılmamalı.
+
+Not: Fotoğrafların Commons’ta kamu malı olarak işaretlenmesi, açıklamadaki tarih ve yer bilgilerinin tümünün bağımsız arşiv belgesiyle doğrulandığı anlamına gelmez. Bu nedenle Sarıkamış’ta çekildiği kesin olmayan kareleri videoda “Sarıkamış’tan fotoğraf” diye etiketlememek gerekir.
+
+### 14) Doğrulanamayanlar
+
+Aşağıdaki iddiaları kesin bilgi olarak kullanmanı önermiyorum:
+
+* 90 bin sayısının ilk kez hangi gazete veya kitapta geçtiği: 1921 Şerif İlden yazı dizisi ve 1926 Larcher eseri önemli izler; ancak ilk baskılar doğrudan doğrulanamadı.
+
+* Donarak ölen askerlerin kesin sayısı: Ayrı ve eksiksiz bir resmî tasnif bulunamadı.
+
+* Kurşun ve süngüyle ölenlerin kesin sayısı: 23 binlik muharebe sahası ölümü bu ayrımı yapmıyor.
+
+* Hastalık nedeniyle ölenlerin kesin sayısı: 10 bin hastane ölümü var; bunun ne kadarının tifüs, ne kadarının yaralanma ve diğer hastalıklar olduğu ayrıştırılamadı.
+
+* Her günün kesin hava sıcaklığı: Hatıratlarda eksi 15–20 derece aktarımı var; günlük meteoroloji ölçümü doğrulanamadı.
+
+* Bütün askerlerin yazlık kıyafetle ve çarıkla savaşa gönderildiği: Birlikler arasında teçhizat farklılıkları var.
+
+* Üç nakliye gemisindeki her bir malzemenin ve miktarının kesin dökümü: Gemilerin yük manifestoları doğrudan açılmadı.
+
+* Sarıkamış esirlerinin kaçının geri döndüğü: Sarıkamış’a özgü güvenilir toplam bulunamadı.
+
+* 109.274 sayısının ölen asker sayısı olduğu: Bu bir mevcut farkı; doğrudan ölüm sayısı değil.
+
+* Enver Paşa’nın dönüşte söylediği bütün sözlerin birebir metni: Telgraf aktarımı bulundu; orijinal arşiv nüshası ayrıca açılmadı.
+
+### 15) Kontrol özeti
+
+* Kullanıcının istediği 16 ana başlığın tamamı ele alındı.
+
+* TDV İslâm Ansiklopedisi, Kanal 2014, ATAM 2024, SERKA 2011, Türkman 2020, Sönmez 2010, Enacar 2018, Devlet Arşivleri yayını, Erdoğan 2023 ve Oskay 2026 dâhil olmak üzere 10 ana kaynak metni açılıp okundu.
+
+* Şerif İlden, Guse, Liman von Sanders, Yudenich, Maslofski ve bazı hatıratların ilgili bölümleri orijinal baskılarından değil, başka araştırmacıların aktarımlarından incelendi. Bu durum ilgili bölümlerde açıkça işaretlendi.
+
+* 10 ayrıntı doğrulanamadı başlığına taşındı.
+
+* İlk 90 bin iddiası, kesin hava ölçümü, gemilerin ayrı ayrı yük manifestoları, esirlerin geri dönüş toplamı ve nedenlere göre ölüm dağılımı gibi başlıklarda kesin hüküm verilmedi.
+
+* Tek kaynağa veya tek aktarım zincirine bağlı kalan bilgiler özellikle işaretlendi. Bunlar arasında 1921’deki 90 bin iddiasının ilk kez geçtiği savı, Enver Paşa’nın Talat Paşa’ya telgrafının tam metni ve bazı hatırat alıntıları bulunuyor.
+
+* Sayıların farklı çıkmasının nedenleri; ölüm, yaralı, hasta, esir, kayıp ve mevcut farkı kategorilerinin birbirine karıştırılması olarak değerlendirildi.
+
+* Görsellerde lisans ve tarih bilgisi ayrıca kontrol edildi. Tarihî fotoğrafın Sarıkamış’ta çekildiği kanıtlanamıyorsa bu açıkça belirtildi.
+
+### 16) Kaynakça
+
+Aşağıdaki kaynaklarda “OKUDUM” ibaresi metnin açılıp incelendiğini, “AKTARIM” ibaresi ise ilgili tarihî kaynağın başka bir yayın üzerinden görüldüğünü belirtir.
+
+Doğrudan açılıp okunan kaynaklar
+
+* Öğün, Tuncay. “Sarıkamış Harekâtı.” TDV İslâm Ansiklopedisi, 2019. [Makale bağlantısı](https://islamansiklopedisi.org.tr/sarikamis-harekati?utm_source=chatgpt.com). \[OKUDUM\]【turn874124view0】【turn874124view3】
+
+* Kanal, Hümmet. “Sarıkamış Harekâtı Esnasında Cephede Yaşananlar ve Anadolu’ya Etkileri.” Ankara Üniversitesi Dil ve Tarih-Coğrafya Fakültesi Dergisi, 54/2, 2014, s.87–114. [PDF](https://dergipark.org.tr/tr/download/article-file/2153413?utm_source=chatgpt.com). \[OKUDUM\]【turn529266view1】
+
+* Türkman, Sayım. “Birinci Dünya Savaşı’nda Sarıkamış Muharebeleri (22 Aralık 1914–10 Ocak 1915).” Atatürk Yolu Dergisi, sayı 67, 2020, s.533–574. DOI: 10.46955/ankuayd.850867. [Makale](https://dergipark.org.tr/tr/pub/ankuayd?utm_source=chatgpt.com). \[OKUDUM\]【turn744636view0】
+
+* Ayaydın, Damla. Şehitler: Birinci Dünya Savaşı’nın ve Millî Mücadele’nin Kayıpları. Atatürk Araştırma Merkezi Yayını, no.594, Ankara, 2024. ISBN 978-975-17-6011-1. [PDF](https://atam.gov.tr/wp-content/uploads/2024/10/SEHITLER.pdf?utm_source=chatgpt.com). \[OKUDUM\]【turn529266view3】【turn581255view7】
+
+* Serhat Kalkınma Ajansı. Türk Halkının Sarıkamış Algısı. Aralık 2011. [Rapor kaydı](https://www.serka.gov.tr/?utm_source=chatgpt.com). \[OKUDUM\]【turn529266view2】【turn343663search93】
+
+* Sönmez, Bingür. “Bakü Halkının 1915–1917 Sarıkamış Esirlerine Kardeş Kömeği.” Karadeniz Uluslararası Bilimsel Dergi, sayı 6, 2010, s.9–23. [PDF](https://dergipark.org.tr/?utm_source=chatgpt.com). \[OKUDUM\]【turn520406view3】【turn744636view3】
+
+* Enacar, Ekin. “Press/Journalism (Ottoman Empire).” 1914–1918 Online: International Encyclopedia of the First World War, 11 Temmuz 2018. [Encyclopedia](https://encyclopedia.1914-1918-online.net/?utm_source=chatgpt.com). \[OKUDUM\]【turn413858view6】【turn520406view7】
+
+* T.C. Başbakanlık Devlet Arşivleri Genel Müdürlüğü. Osmanlı Belgelerinde Birinci Dünya Harbi, cilt I, İstanbul, 2013, s.31. [Arşiv yayını](https://www.devletarsivleri.gov.tr/?utm_source=chatgpt.com). \[OKUDUM: yayımlanmış belge metni\]【turn259287view2】
+
+* Erdoğan, M. Ferhat. “Bahr-i Ahmer, Bezm-i Âlem ve Mithatpaşa Vapurlarının Karadeniz’de Batırılması ve Kafkas Cephesine Yansımaları.” Karadeniz Uluslararası Bilimsel Dergi, sayı 57, 2023, s.69–80. DOI: 10.17498/kdeniz.1241495. [Makale](https://dergipark.org.tr/?utm_source=chatgpt.com). \[OKUDUM\]【turn744636view1】
+
+* Oskay, Hüseyin Bülent. “Kuyuya Atılan Taş: ‘Harb-i Mukaddes’ – Tevfik Fikret’e Atfedilen Faili Meçhul Şiir.” Ege Sosyal Bilimler Dergisi, 7/1, 2026, s.1–33. DOI: 10.70029/esbd.1902411. [Makale](https://dergipark.org.tr/?utm_source=chatgpt.com). \[OKUDUM\]【turn484404view2】
+
+Orijinali açılmadan başka yayınlardan aktarılan eserler
+
+* Guse, Felix. Die Kaukasusfront im Weltkrieg. Leipzig, 1940. Özellikle s.41 ve 43’e yapılan atıflar TDV üzerinden aktarıldı. \[ORİJİNALİ AÇILMADI\]
+
+* Larcher. La Guerre Turque dans la Guerre Mondiale. 1926, s.85’e yapılan atıflar ATAM ve Kanal üzerinden aktarıldı. \[ORİJİNALİ AÇILMADI\]
+
+* Yergök, Ziya. Tuğgeneral Ziya Yergök’ün Anıları: Sarıkamış’tan Esarete (1915–1920). Haz. Sami Önal, Remzi Kitabevi, 2005, s.90 ve 100. Alıntılar Kanal üzerinden aktarıldı. \[ORİJİNALİ AÇILMADI\]
+
+* İlter, Aziz Samih. Büyük Harpte Kafkas Cephesi Hatıraları. 1934, s.9 ve 79. Alıntılar Kanal üzerinden aktarıldı. \[ORİJİNALİ AÇILMADI\]
+
+* Çakmak, Fevzi. Birinci Dünya Savaşı’nda Doğu Cephesi. s.80’e yapılan atıflar Kanal üzerinden aktarıldı. \[ORİJİNALİ AÇILMADI\]
+
+* Sanders, Liman von. Türkiye’de Beş Yıl. s.59’a yapılan atıf Kirömeroğlu’nun doktora çalışması üzerinden aktarıldı. \[ORİJİNALİ AÇILMADI\]
+
+* İlden, Köprülü Şerif. Sarıkamış. 1922 baskısı ve 1921 Akşam yazı dizisi hakkındaki bilgiler ikincil kaynaklardan aktarıldı. \[ORİJİNALİ AÇILMADI\]
+
+* Yudenich ve Maslofski’nin Rus askerî kayıtları ve günlüklerine yapılan atıflar TDV ve SERKA üzerinden aktarıldı. \[ORİJİNALİ AÇILMADI\]
+
+Video için önerdiğim ana yaklaşım
+
+En sağlam ve tartışma doğurabilecek soru şu:
+
+“Sarıkamış’ta 90 bin asker mi şehit oldu, yoksa yıllardır kayıp sayıları birbirine mi karıştırılıyor?”
+
+Bu yaklaşım, Enver Paşa’yı peşinen suçlu veya haklı ilan etmeden üç konuyu aynı anda tartışmaya açar: kararın zamanlaması, sahadaki komuta hataları ve 90 bin sayısının hangi kayıptan söz ettiği.
+
+60–90 saniyelik senaryo taslağı:
+
+```text
+Sarıkamış’ta 90 bin asker, tek kurşun atmadan donarak mı şehit oldu?
+
+Belgeler, bu anlatımın doğru olmadığını gösteriyor.
+
+Osmanlı askerleri Sarıkamış’a kadar ilerledi. Kasabanın sokaklarında Rus birlikleriyle çatıştı. Yani burada tek kurşun atılmadı demek mümkün değil.
+
+Asıl tartışma kayıp sayısında.
+
+Genelkurmay kayıtlarına dayandırılan bir hesapta 23 bin asker muharebe sahasında, 10 bin asker hastanelerde hayatını kaybetmiş; 7 bin asker esir düşmüş, 10 bin asker yaralanmış olarak veriliyor.
+
+Başka bir raporda toplam zayiat 57 bin.
+
+Peki 90 bin nereden çıktı?
+
+Larcher’in 1926 tarihli eserinde bu rakam geçiyor. Ancak sonraki kaynaklar 90 bini bazen toplam kayıp, bazen şehit sayısı olarak aktarıyor. İlk kez kimin yazdığı ise henüz kesinleşmiş değil.
+
+Bir başka soru da şu:
+
+Bu felaketin sorumluluğu Enver Paşa’nın kış taarruzu kararında mıydı, yoksa Hafız Hakkı’nın dağlardaki güzergâh değişikliği ve sahadaki gecikmelerde mi?
+
+Belki de asıl gerçek, bu iki sorunun birbirinden ayrılamamasında.
+
+Peki sizce Sarıkamış’ın en büyük hatası neydi?
+```
+
+ChatGPT Derin Araştırma Raporu — GPT-6
