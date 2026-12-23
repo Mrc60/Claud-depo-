@@ -1,29 +1,36 @@
 {
  "bolum": "189",
- "tur": "5",
+ "tur": "6",
  "min_w": 400,
- "sorgular": [
-  "Caucasus campaign 1914 Ottoman"
- ],
+ "sorgular": [],
  "incele": [
-  "File:Muslims-Erzurum.jpg"
+  "File:Retreat of the Russians after the Turkish ary captured their positions on the Karadagh near Olty in the Caucasus, 23 June 1915.png",
+  "File:Enver Bey, le ministre de la guerre turc - btv1b69324970.jpg"
  ],
  "indir": [
   {
-   "file": "File:Erzurum. Die Kaukasusfront. Grosser Bilderatlas des Weltkrieges, Bruckmann.jpg",
-   "ad": "189_erzurum_kar"
+   "file": "File:Retreat of the Russians after the Turkish ary captured their positions on the Karadagh near Olty in the Caucasus, 23 June 1915.png",
+   "ad": "189_oltu_cizim"
   },
   {
-   "file": "File:Muslims-Erzurum.jpg",
-   "ad": "189_erzurum_halk"
+   "file": "File:Sarıkamış batı kışla şehitliği.jpg",
+   "ad": "189_bati_kisla"
   },
   {
-   "file": "File:The Times history of the war (1914) (14578032477).jpg",
-   "ad": "189_times_silah"
+   "file": "File:Sarıkamış divik köyü-kırklar şehitliği.jpg",
+   "ad": "189_divik"
   },
   {
-   "file": "File:The Times history of the war (1914) (14761331471).jpg",
-   "ad": "189_times_subay"
+   "file": "File:Sarıkamış ormanlarında anma yürüyüşü.jpg",
+   "ad": "189_orman_kar"
+  },
+  {
+   "file": "File:Enver Bey, le ministre de la guerre turc - btv1b69324970.jpg",
+   "ad": "189_enver_bnf2"
+  },
+  {
+   "file": "File:Der türkische Kriegsminister Enver Pascha (Pasa) zu Besuch in Chodoriw (Chorodow) (BildID 15550223).jpg",
+   "ad": "189_enver_araba"
   }
  ]
 }
