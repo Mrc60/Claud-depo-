@@ -1,3 +1,4 @@
+- 23.12.2026 19:1x (Hesap 3) #188 görsel taraması bitti (124 aday, 16 kullanılabilir), araştırma notu 0 hata. TEK1e soruldu: senaryo + tekrar/günümüz görsel onayı. Senaryo YAZILMADI. Hesap: 3
 - 23.12.2026 18:53 (Hesap 3) #187 v2 r289 TESLİM-187-OK-7d18da; TEK1 18:46 "Tamam devam et videoya" üzerine Zernio postu 6b2af2c6e688e70c8a2cab61 r289 ile güncellendi (saat 19:55, 5 platform, kapaklar aynı, arastiralim.net atfı çıktı), cevapta doğrulandı. Video TEK1e sohbette gönderildi. Hesap: 3
 - ONAY 187 görsel değişikliği: TEK1 23.12 18:15 soru kartında "İkisini de değiştir (Önerilen)" (sahne 14 → 158_izmir_genel, sahne 19 → 063_meclis1921; video yenilenir, Zernio planı güncellenir, saat 19:55 aynı). Hesap: 3
 - ONAY 188 görsel tarama + kaynak doğrulama: TEK1 23.12 18:15 soru kartında "Görsel tara + doğrula (Önerilen)" (senaryo ayrıca sorulacak). Hesap: 3

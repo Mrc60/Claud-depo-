@@ -1,6 +1,12 @@
 # #188 Medreseler 1924 Kanunuyla mı Kapatıldı? — araştırma notu (Claude raporu, Hesap 3, 23.12.2026)
 
-Görsel özeti: tarama sürüyor (tur 1'de Commons 18 sorgunun 17'sine cevap vermedi; "görsel yok" DENEMEZ). İnen: 188_vasif (180x233, çok küçük), 188_ince_minareli_1901 (750x476), 188_eski_darulfunun (462x328, küçük). Gereken ~14-16 sahne. Depo adayları: 175_rg_1924_tevhid, 063_meclis1921, 133_meclis2_1926, 149_sebil, 134_darulfunun_kapi, 134_meclis_bahce, 127_suleymaniye_kulliye (hepsi tekrar, TEK1 onayı gerekir).
+Görsel özeti: 124 aday (4 tur, tarama TAM; bakılmamış 0), 16 kullanılabilir (2 belge), 108 elendi (günümüz/renkli, konu dışı, SALT, lisansı şüpheli, küçük). Gereken 14-16 sahne.
+- Yeni eski görsel 6: 188_vasif_1923 (Resimli Gazete 22.12.1923, çizim), 188_vasif_altay (CC0), 188_ince_minareli_1901 (Haynes), 188_softa1/2 (De Amicis 1883, çizim), 188_hoca_1873 (Sébah, LCCN2004666987; stüdyo, model). kontrol.py gorsel 0 hata; oniz_036_265 ile gözle karşılaştırıldı, farklı fotoğraf.
+- Belge 2: ZC8 s.820 (yeni), 175_rg_1924_tevhid (tekrar).
+- Tekrar 5: 133_meclis2_1926, 134_meclis_bahce, 134_darulfunun_kapi, 105_suleymaniye_loc, 127_suleymaniye_kulliye (zayıf: cami yan cephesi).
+- Günümüz 3 (renkli kalır, "(günümüz)" yazılır; TEK1 onayı gerekir, henüz indirilmedi): Sivas Gök Medrese Front 1710.jpg, Çifte Minareli Medrese (Erzurum) Exterior front side in 2006 3278 straightened.jpg, Sivas Gök Medrese display 1692.jpg (hücre) — hepsi CC BY-SA 4.0.
+- Elendi: 188_suleymaniye_ic (Artist: SALTOnline), Hüseyin Vasıf Çınar .jpg (yükleyenin kendi eseri gibi CC BY-SA, asıl fotoğrafçı belirsiz).
+- EKSİK: medresede ders gören öğrenciler, 1924 fotoğrafı yok.
 
 Kaynak kısaltmaları:
 - KAN = 430 sayılı Kanun, mevzuat.gov.tr PDF (RG 6.3.1340/63) — ben okudum
