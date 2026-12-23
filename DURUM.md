@@ -1,3 +1,4 @@
+- ONAY 188 senaryo v4 + yeni ses kuralı: TEK1 23.12 20:15 "senaryoya bir daha böyle etiketler eklenmesin" (bağırma). Yeni ses bekleniyor. Hesap: 3
 - 23.12.2026 20:02 (Hesap 3) #187 r289 YAYINLANDI: YT jv1qO6tFiqI (ilk yorum görüldü), TT 7722544190760045831 (kapanış sorusu yazıldı, yorum 7722532924842754837, sabitleme TEK1), IG DhTG3FoCnM9, FB 1124290593911191. Pinterest pending, Zernio yeniden deniyor; 20:18 kontrol. Hesap: 3
 - ONAY 188 senaryo v3: TEK1 23.12 19:35 kendi düzenlediği metni gönderdi; 2 küçük düzeltmeyle arastirma/188_senaryo.txt. Ses bekleniyor. Hesap: 3
 - ONAY 188 senaryo kısaltma: TEK1 23.12 19:23 "Kısalt vurucu ve önemli yerleri kaybetme" → v2. Hesap: 3

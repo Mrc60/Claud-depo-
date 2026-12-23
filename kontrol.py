@@ -75,6 +75,14 @@ def metin_kontrol(yol):
     for et in re.findall(r"\[([^\]]+)\]", t):
         if et.strip().lower() not in ETIKETLER:
             hata(f"izinsiz ElevenLabs etiketi: [{et}]")
+    # SESTE BAĞIRMA YOK (TEK1 23.12.2026 20:15, #188'den itibaren)
+    bn = re.match(r"(\d{3})", os.path.basename(yol))
+    if not bn or int(bn.group(1)) >= 188:
+        for et in re.findall(r"\[([^\]]+)\]", t):
+            if et.strip().lower() in {"serious", "thoughtful", "sad", "laughs"}:
+                hata(f"duygu etiketi yasak: [{et}] (sadece [short pause], [long pause], kapanışta [calm])")
+        if "!" in t:
+            hata("ses metninde ünlem (!) var; ElevenLabs bağırarak okuyor, düz cümle yaz")
     kesme_isareti(t, "metin")
     # TAHMİN YOK (TEK1 10.12.2026): belgesiz tahmin dili senaryoya girmez
     for k in re.findall(r"\b(muhtemelen|galiba|sanırım|tahminen|herhalde|büyük ihtimalle|belki de|söylenir ki|denir ki|rivayete göre)\b", t, flags=re.I):

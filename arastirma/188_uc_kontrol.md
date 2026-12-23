@@ -1,5 +1,5 @@
-# #188 Medreseler — 3 KONTROL (senaryo v3, TEK1 metni) — Hesap 3, 23.12.2026
-senaryo_md5: 4f935a13b15d91c55c8fcba62d6b478f
+# #188 Medreseler — 3 KONTROL (senaryo v4, bağırma düzeltmesi) — Hesap 3, 23.12.2026
+senaryo_md5: 5e17b5f3d07f5222250ed7db04c47246
 
 ## 1. KAYNAK
 - Kanun, iki Meclis tutanağı ve tamim metni yeniden açıldı; "hayır, hayır", 479, 30-40 sene, harap/izbe, "hiçbir kayıt" birebir var.
@@ -9,6 +9,7 @@ senaryo_md5: 4f935a13b15d91c55c8fcba62d6b478f
 - Çıkanlar: 18 bin / 6 bin talebe ve askerlikten kaçma iddiası (Vasıf Bey'in sözü; Yıldız ve Öcal itiraz ediyor), "ocağını söndürdüm" sözü (basından naklen), maaş durumu, İmam ve Hatip mekteplerinin kapanışı.
 - v2 (TEK1 19:23 "Kısalt vurucu ve önemli yerleri kaybetme"): çıkanlar Kâmil Efendi'nin önerisi, İmam ve Hatip'e dönüşen medreseler, 3 Mart'ta kimsenin söz almaması, Hafız İbrahim'in adı ve bütçe ayrıntısı. Kalan cümleler kaynakla yeniden karşılaştırıldı. Tutanaktaki sıra korundu: harap yer, yetki, 'hayır' sesleri (s.820), Ziyaettin Efendi (s.827), teklifin reddi (s.829).
 - v3 (TEK1 19:35 metni): cümleler yeniden karşılaştırıldı. 'Bir gün' çıkarıldı (kaynakta an yok), ara soru çıkarıldı (kural). Medrese kapısı: ZCS s.806 'müderrisler medreseye giremiyorlar'. 'Bazılarında yalnızca bir hoca': ZCS s.820 'muhtelif yerlerinde... bir tek müderris'.
+- v4 (TEK1 20:15): "Hayır, hayır!" düz cümle oldu; ZCS s.820 '(Hayır, hayır sesleri.)' ile uyumlu. Duygu etiketleri çıktı, diğer cümleler aynı.
 SONUÇ: TEMİZ
 
 ## 2. HUKUK

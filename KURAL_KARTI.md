@@ -41,7 +41,7 @@ Yeni kural gelince: ayrıntı dosyasına + bu karta (tek satır) + MESAJLAR.md "
 - Mağdurlu hikâyede giriş mağdurla açılır, kapanış sorusu mağdurun yaşadığını sorar; ağır konuda hafif soru yok; kapanış sorusu akıştan çıkar, taraf tutmaz; öfke kurgusunda söz/hak bozulması belgeyle.
 - Tahmin dili yok; vurucu bilgiler atlanmaz (çıkarmak TEK1 onayıyla). Bağlaçlarla akan tam cümle, terim cümle içinde açıklanır, sonuç açık.
 - Cümle–kaynak tablosu (her cümleye 2 kaynak) TEK1'e göndermeden ÖNCE; tek kaynaklı cümle sese girmez. 3 KONTROL (kaynak, hukuk, anlam) → arastirma/NNN_uc_kontrol.md.
-- Ses metni: ekler kesmesiz bitişik, okunduğu gibi; etiketler tek kelime ([serious] [thoughtful] [calm] [sad] [laughs] [short pause] [long pause]); sorudan sonra [short pause]; "öldü" değil "hayatını kaybetti"; şehide "ölü" denmez.
+- Ses metni: ekler kesmesiz bitişik, okunduğu gibi; etiket sadece [short pause] [long pause] ve kapanışta [calm]; duygu etiketi, ünlem ve tırnaklı bağırma YOK (TEK1 23.12 20:15); sorudan sonra [short pause]; "öldü" değil "hayatını kaybetti"; şehide "ölü" denmez.
 - Kapanış: konuya özel soru + "[calm] Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım."
 - Süre ~60-65 sn hedef; uzunsa bir cümleyle söyle, karar TEK1'in. TEK1 onaylamadan ses yok; gelen ses hızlandırılmaz.
 
