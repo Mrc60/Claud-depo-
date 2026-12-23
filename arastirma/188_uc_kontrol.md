@@ -1,5 +1,5 @@
-# #188 Medreseler — 3 KONTROL (senaryo v1) — Hesap 3, 23.12.2026
-senaryo_md5: 291d7f613d5a39a65d6c5dfca0bef504
+# #188 Medreseler — 3 KONTROL (senaryo v2, kısaltılmış) — Hesap 3, 23.12.2026
+senaryo_md5: 06c110abdccb73e87956d56783f744be
 
 ## 1. KAYNAK
 - Kanun, iki Meclis tutanağı ve tamim metni yeniden açıldı; "hayır, hayır", 479, 30-40 sene, harap/izbe, "hiçbir kayıt" birebir var.
@@ -7,6 +7,7 @@ senaryo_md5: 291d7f613d5a39a65d6c5dfca0bef504
 - "Sekiz gün": 3 Mart - 11 Mart (Öcal, Doğan). TMV 10 Mart diyor; gün metinde yazılmadı, "sekiz gün" TMT'nin ifadesi.
 - "Yaklaşık bir ay": 11 Mart - 17 Nisan (37 gün). Vasıf'ın vekillik günü çelişkili (6/8 Mart), "birkaç gün" yazıldı.
 - Çıkanlar: 18 bin / 6 bin talebe ve askerlikten kaçma iddiası (Vasıf Bey'in sözü; Yıldız ve Öcal itiraz ediyor), "ocağını söndürdüm" sözü (basından naklen), maaş durumu, İmam ve Hatip mekteplerinin kapanışı.
+- v2 (TEK1 19:23 "Kısalt vurucu ve önemli yerleri kaybetme"): çıkanlar Kâmil Efendi'nin önerisi, İmam ve Hatip'e dönüşen medreseler, 3 Mart'ta kimsenin söz almaması, Hafız İbrahim'in adı ve bütçe ayrıntısı. Kalan cümleler kaynakla yeniden karşılaştırıldı. Tutanaktaki sıra korundu: harap yer, yetki, 'hayır' sesleri (s.820), Ziyaettin Efendi (s.827), teklifin reddi (s.829).
 SONUÇ: TEMİZ
 
 ## 2. HUKUK
@@ -17,8 +18,8 @@ SONUÇ: TEMİZ
 
 ## 3. ANLAM
 - "Öğrenciler köylerine gönderilmişti" Mustafa Feyzi'nin anlatımı; hemen ardından adı veriliyor.
-- İki tarafa da yer var: Vasıf Bey'in gerekçesi (yetki, harap yer, tek hoca) ile üç milletvekilinin itirazı.
-- Hafız İbrahim'in teklifi bütçenin iadesiydi; "Meclis kapatmayı onayladı" iması yok.
-- 479 ilmiye medresesi ile dönüştürülen medreseler ayrı; "bir kısım medrese ise" ile ayrıldı.
+- İki tarafa da yer var: Vasıf Bey'in gerekçesi (yetki, harap yer, tek hoca) ile iki milletvekilinin sözü.
+- Reddedilen teklif, düzeltme için bütçenin iadesini istiyordu; "Meclis kapatmayı onayladı" iması yok.
+- 479 yalnız ilmiye medreseleri; "bütün medreseler" denmiyor.
 - Terimler açık: Tevhid-i Tedrisat, Maarif Vekâleti. Ara soru yok, "öldü" yok. Açılış #175'ten farklı (olayla başlıyor).
 SONUÇ: TEMİZ
