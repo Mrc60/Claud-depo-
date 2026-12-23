@@ -1,12 +1,12 @@
 # #189 Sarıkamış: 90 bin asker tek kurşun atmadan mı donarak şehit oldu? — araştırma notu (Claude raporu, Hesap 3, 23.12.2026)
 
-Görsel özeti: ara durum, tarama sürüyor (tur 4 bekleniyor). 3 turda 57 aday; indirilen 14 görselin 2'si elendi (Hasan İzzet Paşa 150x190, Enver teftiş 317x200: çok küçük).
-- Eldeki eski görsel: 189_kislik, 189_top_kar (küçük), 189_rus_1915, 189_rus_siper, 189_enver_portre, 189_enver_bnf, 189_hafizhakki_b, 189_guse. Belge/harita: 189_harita37 (Zayonçkovski).
+Görsel özeti: 77 aday (4 tur, tekrar çıkanlar dahil, bütün panolara bakıldı); 13 kullanılabilir indirildi (1 harita, 1 çizim, 2 günümüz), 4 aday daha indiriliyor (tur 5), 60 elendi (konu dışı, çok küçük, renkli afiş ve yerde yatan asker, tekrar çıkan). Gereken 14-16 sahne. Taramada 1 sorgu cevapsız kaldı, tur 5'te yeniden soruluyor.
+- Eski fotoğraf 9: 189_kislik, 189_top_kar (küçük), 189_rus_1915, 189_rus_siper, 189_enver_portre, 189_enver_bnf, 189_hafizhakki_b, 189_guse, 189_esirler_kars (Kars, 29.12.1914). Çizim: 189_bardiz_cizim. Harita: 189_harita37.
 - Günümüz (renkli kalır, TEK1 onayı gerekir): 189_sehitlik, 189_allahuekber (kayak pisti gibi görünüyor, zayıf).
-- 189_rus_1915: siperin içinde seçilemeyen yığın var, ceset olabilir; kullanılırsa yalnız üst kısım (kar üstündeki askerler) kadraja alınır.
-- Tur 4'te istenen: Kars'taki Osmanlı esirleri (29 Aralık 1914), Bardız çizimi.
+- Tur 5'te indirilen: 189_erzurum_kar (karlı Erzurum), 189_erzurum_halk (künyesi doğrulanacak), 189_times_silah, 189_times_subay.
 - Depo tekrar adayları: 047_kars, 076_askale_kar (günümüz), 091_koy1905, 146_* Osmanlı askerleri, 147_enver_ahmet_nuri_1909, 172_osmanli_asker_bain, 172_osmanli_geri_hizmet_1917.
 - EKSİK: Allahuekber geçişinin gerçek fotoğrafı, un taşıyan çocuklar, dönem gazetesi.
+- 189_rus_1915: siperin içinde seçilemeyen yığın var, ceset olabilir; kullanılırsa yalnız üst kısım (kar üstündeki askerler) kadraja alınır.
 
 Kaynak kısaltmaları:
 - TDV = Tuncay Öğün, "Sarıkamış Harekâtı", TDV İslâm Ansiklopedisi, 2019 — sayfayı WebFetch ile açtım, özet olarak okudum; doğrudan indirme 429 verdi, bu yüzden TDV'den birebir alıntı YAPILMAZ

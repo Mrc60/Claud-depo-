@@ -1,27 +1,29 @@
 {
  "bolum": "189",
- "tur": "4",
+ "tur": "5",
  "min_w": 400,
  "sorgular": [
-  "Caucasus campaign 1914 Ottoman",
-  "Kaukasusfront 1915 türkische",
-  "Erzurum 1915",
-  "Russian Caucasus Army 1914 Sarikamish",
-  "Ottoman Third Army 1914"
+  "Caucasus campaign 1914 Ottoman"
  ],
- "incele": [],
+ "incele": [
+  "File:Muslims-Erzurum.jpg"
+ ],
  "indir": [
   {
-   "file": "File:Ottoman prisoners of war in Kars during Battle of Sarikamish (29 December 1914) - Gomel Palace Museum.jpg",
-   "ad": "189_esirler_kars"
+   "file": "File:Erzurum. Die Kaukasusfront. Grosser Bilderatlas des Weltkrieges, Bruckmann.jpg",
+   "ad": "189_erzurum_kar"
   },
   {
-   "file": "File:Russian attacks against Bardus fail due to the stubborn resistance of the Turks at Mount Chilchorus.png",
-   "ad": "189_bardiz_cizim"
+   "file": "File:Muslims-Erzurum.jpg",
+   "ad": "189_erzurum_halk"
   },
   {
-   "file": "File:Russian propaganda battle of sarikamish 1915.jpg",
-   "ad": "189_rus_afis"
+   "file": "File:The Times history of the war (1914) (14578032477).jpg",
+   "ad": "189_times_silah"
+  },
+  {
+   "file": "File:The Times history of the war (1914) (14761331471).jpg",
+   "ad": "189_times_subay"
   }
  ]
 }
