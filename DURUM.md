@@ -1,3 +1,6 @@
+- ONAY 189 konu + araştırma promptu (Sarıkamış): TEK1 23.12 20:31 "Sarı kamış yapalım bunlardan da seçtiğim 4". Prompt arastirma/189_prompt.txt; görsel tur 1 başlatıldı (konu seçilince prompt + görsel birlikte). Senaryo onayı YOK. Hesap: 3
+- ONAY 190 konu (Şakir Zümre, bomba fabrikası → soba): TEK1 23.12 20:31 "bunlardan da seçtiğim 4". Prompt Sarıkamış'tan sonra. Hesap: 3
+- 188 ses metinle birebir uyuyor (178 kelime). Sahne panosu TEK1'e gönderildi (arastirma/188_sahne.py, 188_kirp.json). İkinci Meclis binası görselleri (133_meclis2_1926, 134_meclis_bahce) ÇIKTI: Meclis 15 Ekim 1924'e kadar birinci binada, olay Nisan 1924. Yeni tekrarlar 3, 11, 14, 15, 18 için onay bekleniyor; video üretimi onayı YOK. Hesap: 3
 - ONAY 188 ses: TEK1 23.12 20:21 mp3 gönderdi (105,2 sn, dokunulmadı); transkript başlatıldı. Video üretimi için ayrıca sorulacak. Hesap: 3
 - ONAY 188 senaryo v4 + yeni ses kuralı: TEK1 23.12 20:15 "senaryoya bir daha böyle etiketler eklenmesin" (bağırma). Yeni ses bekleniyor. Hesap: 3
 - 23.12.2026 20:02 (Hesap 3) #187 r289 YAYINLANDI: YT jv1qO6tFiqI (ilk yorum görüldü), TT 7722544190760045831 (kapanış sorusu yazıldı, yorum 7722532924842754837, sabitleme TEK1), IG DhTG3FoCnM9, FB 1124290593911191. Pinterest 20:05te yayınlandı: pin/278097345738911507 (20:19 kontrol). Hesap: 3

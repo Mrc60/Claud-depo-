@@ -1,21 +1,16 @@
 {
- "bolum": "188",
- "tur": "4 (arama + indirme)",
+ "bolum": "189",
+ "tur": "1",
  "min_w": 500,
- "sorgular": [],
+ "sorgular": [
+  "Battle of Sarikamish",
+  "Caucasus campaign 1914",
+  "Ottoman soldiers winter 1915",
+  "Sarıkamış",
+  "Hafız Hakkı Pasha",
+  "Enver Pasha 1914",
+  "Ottoman Third Army"
+ ],
  "incele": [],
- "indir": [
-  {
-   "file": "File:Sivas Gök Medrese Front 1710.jpg",
-   "ad": "188_gok_medrese_on"
-  },
-  {
-   "file": "File:Çifte Minareli Medrese (Erzurum) Exterior front side in 2006 3278 straightened.jpg",
-   "ad": "188_cifte_minareli"
-  },
-  {
-   "file": "File:Sivas Gök Medrese display 1692.jpg",
-   "ad": "188_gok_medrese_detay"
-  }
- ]
+ "indir": []
 }

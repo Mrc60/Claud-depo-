@@ -78,7 +78,7 @@ Hiçbir fikrin bilgisi doğrulanmadı; görsel taraması yapılmadı. Sıra TEK1
 | # | Konu | Yayın günü | Hatırlatma | Durum |
 |---|---|---|---|---|
 | 60 | Öğretmenler Günü / Başöğretmen | 24 Kasım | 22 Kasım 09:00 (Hesap 2'de kurulu) | AÇIK; 035_unvan ile tekrar kontrolü yapılacak |
-| 61 | Sarıkamış Harekâtı | 21-22 Aralık | 19 Aralık (Hesap 1'de kurulu, CLAUDE.md 11) | AÇIK |
+| 61 | Sarıkamış Harekâtı | 21-22 Aralık | 19 Aralık (Hesap 1'de kurulu, CLAUDE.md 11) | SEÇİLDİ #189 (TEK1 23.12.2026 20:31) |
 | 62 | 1939 Erzincan depremi (27 Aralık 1939) | 26-27 Aralık | 24 Aralık (Hesap 1'de kurulu) | AÇIK |
 | 63 | 17 Ağustos 1999 Marmara depremi | 17 Ağustos 2027 | yok, kurulmadı | AÇIK; 1999 fotoğrafları ajans/gazete telifli, serbest lisanslı görsel aranmalı |
 
@@ -192,4 +192,4 @@ Bilgiler henüz doğrulanmadı. Sıra TEK1'in kararı. Görsel: Commons taramas�
 | 162 | EMİNSU: 1960'ta emekli edilen 235 general ve 4000'den fazla subay | ÖNERİLDİ 22.12.2026 21:2x (Hesap 3); OMÜ tezi + DergiPark görünüyor (okunmadı), görsel taranmadı; darbe konusu, FB orta risk |
 | 163 | Refah faciası 1941: 200 kişilik askerî kafile, torpil, 168 kayıp; şehit sayılma kanunu 1951 (5795) | ÖNERİLDİ 23.12.2026 20:3x (Hesap 3, #186 benzeri); AAMD + DergiPark özetleri görüldü (tam metin okunmadı), görsel taranmadı |
 | 164 | Dumlupınar denizaltısı 1953: 81 şehit; Türk komutana kaptandan ağır ceza iddiası (tek haber kaynağı) | ÖNERİLDİ 23.12.2026 20:3x (Hesap 3); okunmadı, görsel taranmadı |
-| 165 | Şakir Zümre: bomba fabrikası soba fabrikasına döndü (#99, #130, #141 ile aynı tür, konu ayrı) | ÖNERİLDİ 23.12.2026 20:3x (Hesap 3); okunmadı, görsel taranmadı |
+| 165 | Şakir Zümre: bomba fabrikası soba fabrikasına döndü (#99, #130, #141 ile aynı tür, konu ayrı) | SEÇİLDİ #190 (TEK1 23.12.2026 20:31); ÖNERİLDİ 23.12 (Hesap 3); okunmadı, görsel taranmadı |
