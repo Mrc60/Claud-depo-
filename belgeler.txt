@@ -1,7 +1,15 @@
-# #187 Çerkez Ethem kaynakları (Hesap 3, 22.12.2026)
-atam_ethem.pdf https://ataturkansiklopedisi.gov.tr/bilgi/ethem-1886-1948/?pdf=3672
-atam_seyyare.html https://ataturkansiklopedisi.gov.tr/bilgi/kuva-yi-seyyare/
-uzman.pdf https://www.tuba.gov.tr/files/yayinlar/tarih-serisi/TUBA-978-625-8352-63-4_ch06.pdf
-mahkeme.pdf https://www.tuba.gov.tr/files/yayinlar/tarih-serisi/TUBA-978-625-8352-74-0_ch06.pdf
-marmara.pdf https://www.tuba.gov.tr/files/yayinlar/tarih-serisi/TUBA-978-625-8352-65-8_ch06.pdf
-akincilar.pdf https://www.ttk.gov.tr/karekod/DEMIRCIAKINCILARI.pdf
+# #188 Medreseler kaynakları (Hesap 3, 23.12.2026)
+zc_c7_3mart.pdf https://www5.tbmm.gov.tr/tutanaklar/TUTANAK/TBMM/d02/c007/tbmm02007002.pdf
+zc_c8_40.pdf https://www5.tbmm.gov.tr/tutanaklar/TUTANAK/TBMM/d02/c008/tbmm02008040.pdf
+kanun430.pdf https://www.mevzuat.gov.tr/mevzuatmetin/1.3.430.pdf
+ocal_kunye.pdf https://dergipark.org.tr/tr/download/article-file/143730
+ocal_medrese.pdf https://isamveri.org/pdfdrg/D220885/2013/2013_OCALM.pdf
+yanardag.pdf https://dergipark.org.tr/tr/download/article-file/20494
+yildiz.pdf https://dergipark.org.tr/tr/download/article-file/1196119
+kiranlar.pdf https://dergipark.org.tr/tr/download/article-file/386641
+ergun.pdf https://dergipark.org.tr/tr/download/article-file/77429
+dogan.pdf https://isamveri.org/pdfdrg/D073540/1999/1999_DOGAN.pdf
+nehir.pdf https://nehrreview.com/api/articles/2a20d071-5fa3-408a-9597-215295bd10c0/pdf?download=1
+tma_tevhid.html https://turkmaarifansiklopedisi.org.tr/tevhid-i-tedrisat-kanunu
+tma_vasif.html https://turkmaarifansiklopedisi.org.tr/vasif-cinar
+dia_imamhatip.html https://islamansiklopedisi.org.tr/imam-hatip-lisesi

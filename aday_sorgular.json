@@ -1,24 +1,40 @@
 {
- "bolum": "187",
- "tur": "4 (indirme)",
- "min_w": 900,
+ "bolum": "188",
+ "tur": "1",
+ "min_w": 500,
  "sorgular": [
-  "Smyrna quay 1910",
-  "Rahmi Bey Smyrna",
-  "Amman 1940s"
+  "Medrese 1900",
+  "Madrasa Turkey 1890s",
+  "Medrese Konya 1901",
+  "Ince Minareli Medrese old photograph",
+  "Sivas medrese 1900",
+  "Erzurum Çifte Minareli Medrese 1900",
+  "Ottoman madrasa students",
+  "softa Constantinople",
+  "Ottoman hodja teacher",
+  "imam Turkey 1920s",
+  "ulema Ottoman 1900",
+  "Vasıf Çınar",
+  "Vasıf Bey Maarif",
+  "Ankara 1924",
+  "Sebilürreşad",
+  "Fatih medrese Istanbul 1900",
+  "Darülfünun 1920s",
+  "Koran school Ottoman"
  ],
- "incele": [
-  "File:Izmir15Mayis1919.jpg",
-  "File:Greek landing in Smyrna, 15th May 1919.jpg"
- ],
+ "incele": [],
  "indir": [
   {
-   "file": "File:Izmir15Mayis1919.jpg",
-   "ad": "187_izmir1919"
+   "file": "File:Hüseyin Vâsıf Bey.jpg",
+   "ad": "188_vasif"
   },
   {
-   "file": "File:Greek landing in Smyrna, 15th May 1919.jpg",
-   "ad": "187_izmir_iskele1919"
+   "file": "File:John Henry Haynes. Konya's Ince Minareli Medrese. 1901.jpg",
+   "ad": "188_ince_minareli_1901"
+  },
+  {
+   "file": "File:Eski Darülfünun binası.jpg",
+   "ad": "188_eski_darulfunun"
   }
  ]
 }
