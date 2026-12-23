@@ -181,7 +181,7 @@ Bilgiler henüz doğrulanmadı. Sıra TEK1'in kararı. Görsel: Commons taramas�
 | 151 | Yasak isimler: çocuğa konulamayan adlar (1587 s. Nüfus K. m.16, 2003 değişikliği, AİHM) | TEK1 22.12 önerdi | SEÇİLDİ #183 |
 | 152 | 12 Eylül sonrası vatandaşlıktan çıkarılanlar, sürgün ve dönüş | BEKLEMEDE #184 (TEK1 22.12 18:53 "Bence başka güçlü içerik bulalım"; senaryo v1 ve bilgiler arastirma/184_*) |
 | 153 | Yirmi Kura İhtiyatlar (1941-42 gayrimüslim nafıa askerleri) | BEKLEMEDE #185 (22.12.2026, TEK1: görsel yok; bilgiler arastirma/185_yirmi_kura.md) (TEK1 22.12.2026 17:36) |
-| 154 | Muavenet 1992: NATO tatbikatında ABD uçak gemisinin füzeleri Türk muhribini vurdu, 5 şehit | ÖNERİLDİ 22.12.2026 (Hesap 3); kaynak okunmadı, görsel taranmadı |
+| 154 | Muavenet 1992: NATO tatbikatında ABD uçak gemisinin füzeleri Türk muhribini vurdu, 5 şehit | ÖNERİLDİ 22.12 ve 23.12.2026 (Hesap 3); kaynak okunmadı, görsel taranmadı |
 | 155 | Kocatepe 1974: Türk uçakları kendi muhribimizi batırdı, 54 şehit (bir kaynakta 67) | SEÇİLDİ #186 (TEK1 22.12.2026 19:00); kaynak okunmadı, görsel taranmadı |
 | 156 | Nusret mayın gemisi: 1962 satıldı, kuru yük gemisi, 1989 Mersin açıklarında battı | ÖNERİLDİ 22.12.2026 (Hesap 3); kaynak okunmadı, görsel taranmadı |
 | 157 | Yavuz zırhlısı 1973 hurdaya; Almanya satın almak istemişti | ÖNERİLDİ 22.12.2026 (Hesap 3); kaynak okunmadı, görsel taranmadı |
@@ -190,3 +190,6 @@ Bilgiler henüz doğrulanmadı. Sıra TEK1'in kararı. Görsel: Commons taramas�
 | 160 | 1975 ABD silah ambargosu, Türkiye'nin ABD üslerine el koyması; asıl sebep haşhaş mı Kıbrıs mı | ÖNERİLDİ 22.12.2026 21:2x (Hesap 3); DergiPark + Ford açıklaması + CIA belgesi görünüyor (okunmadı), görsel taranmadı |
 | 161 | Çerkez Ethem: hain mi kahraman mı | SEÇİLDİ #187 (TEK1 22.12.2026 seçenekli soru); TDV + DergiPark görünüyor (okunmadı), görsel taranmadı; etnik kavga riski |
 | 162 | EMİNSU: 1960'ta emekli edilen 235 general ve 4000'den fazla subay | ÖNERİLDİ 22.12.2026 21:2x (Hesap 3); OMÜ tezi + DergiPark görünüyor (okunmadı), görsel taranmadı; darbe konusu, FB orta risk |
+| 163 | Refah faciası 1941: 200 kişilik askerî kafile, torpil, 168 kayıp; şehit sayılma kanunu 1951 (5795) | ÖNERİLDİ 23.12.2026 20:3x (Hesap 3, #186 benzeri); AAMD + DergiPark özetleri görüldü (tam metin okunmadı), görsel taranmadı |
+| 164 | Dumlupınar denizaltısı 1953: 81 şehit; Türk komutana kaptandan ağır ceza iddiası (tek haber kaynağı) | ÖNERİLDİ 23.12.2026 20:3x (Hesap 3); okunmadı, görsel taranmadı |
+| 165 | Şakir Zümre: bomba fabrikası soba fabrikasına döndü (#99, #130, #141 ile aynı tür, konu ayrı) | ÖNERİLDİ 23.12.2026 20:3x (Hesap 3); okunmadı, görsel taranmadı |
