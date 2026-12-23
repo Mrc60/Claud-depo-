@@ -1,3 +1,7 @@
+- ONAY 188 senaryo: TEK1 23.12 19:1x soru kartında "Senaryoyu yaz (Önerilen)". Hesap: 3
+- ONAY 188 tekrar görsel: TEK1 23.12 19:1x "Evet, gerekirse kullan (Önerilen)" (pano 8-13). Hesap: 3
+- ONAY 188 günümüz renkli medrese görselleri: TEK1 23.12 19:1x "Kullan günümüz yazmana gerek yok" (pano 14-16; bu videoda "(günümüz)" yazısı KONMAZ, renkli kalır). Hesap: 3
+- 23.12.2026 19:20 (Hesap 3) #188 senaryo v1 TESLİM-188-OK-6f52aa, TEK1e verildi; onay/ses bekleniyor. Hesap: 3
 - 23.12.2026 19:1x (Hesap 3) #188 görsel taraması bitti (124 aday, 16 kullanılabilir), araştırma notu 0 hata. TEK1e soruldu: senaryo + tekrar/günümüz görsel onayı. Senaryo YAZILMADI. Hesap: 3
 - 23.12.2026 18:53 (Hesap 3) #187 v2 r289 TESLİM-187-OK-7d18da; TEK1 18:46 "Tamam devam et videoya" üzerine Zernio postu 6b2af2c6e688e70c8a2cab61 r289 ile güncellendi (saat 19:55, 5 platform, kapaklar aynı, arastiralim.net atfı çıktı), cevapta doğrulandı. Video TEK1e sohbette gönderildi. Hesap: 3
 - ONAY 187 görsel değişikliği: TEK1 23.12 18:15 soru kartında "İkisini de değiştir (Önerilen)" (sahne 14 → 158_izmir_genel, sahne 19 → 063_meclis1921; video yenilenir, Zernio planı güncellenir, saat 19:55 aynı). Hesap: 3

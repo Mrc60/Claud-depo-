@@ -13,7 +13,7 @@ Kaynak kısaltmaları:
 - ZC7 = TBMM Zabıt Ceridesi, Devre II, cilt 7, 3 Mart 1340, s.24-27 — ben okudum
 - ZC8 = TBMM Zabıt Ceridesi, Devre II, cilt 8, 40. içtima, 17 Nisan 1340, s.804-829 — ben okudum
 - ÖCAL = Mustafa Öcal, Künye Defterleri'ne Göre İstanbul İmam ve Hatip Mektebi, s.179-180 (tamim metni) — ben okudum
-- DOĞ = İsmail Doğan, Türkiye'de Din Eğitimi ve Öğretimi, 1999, s.235-237 (tamim metni, BCA 051.V05 2-1-31, Bulut'tan naklen) — ben okudum
+- DOĞ = Recai Doğan, Türkiye'de Din Eğitimi ve Öğretimi, 1999, s.235-237 (tamim metni, BCA 051.V05 2-1-31, Bulut'tan naklen) — ben okudum
 - TMA-T = Türk Maarif Ansiklopedisi, Tevhîd-i Tedrisat Kanunu — ben okudum
 - TMA-V = Türk Maarif Ansiklopedisi, Vasıf Çınar (Betül Batır) — ben okudum
 
@@ -46,8 +46,8 @@ Not: Hafız İbrahim'in takriri aynı oturumda oylandı, "Kabul edilmemiştir" (
 Tamim metninde tuhaflık: "programları mevcut ve muayyen OLAN" yazıyor (ÖCAL ve DOĞ aynı), ama Vasıf Bey'in gerekçesi kadrosu ve programı OLMAYAN medreseler. Metne "programı olmayan" diye yazılmaz.
 
 ## Vurucu bilgiler
-- Kanunda kapatma yazmıyor, "devir" yazıyor. anahtar: devr
+- Kanunda kapatma yazmıyor, "devir" yazıyor. anahtar: devred
 - Kanunu teklif eden Vasıf Bey, kapatma emrini veren de Vasıf Bey. anahtar: Vasıf
 - Emir kanundan sekiz gün sonra geldi. anahtar: sekiz gün
-- Mecliste "Bu yetkiyi bana kanun verdi" / "kanunda hiçbir kayıt yok" karşılaşması. anahtar: yetki
+- Mecliste "Bu yetkiyi bana kanun verdi" / "kanunda hiçbir kayıt yok" karşılaşması. anahtar: yetkiyi
 - En acı gerçek: 30-40 yıl ders veren müderris kendi dershanesine alınmıyor (Mustafa Feyzi'nin sözü). anahtar: dershane
