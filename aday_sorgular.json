@@ -1,20 +1,16 @@
 {
  "bolum": "188",
- "tur": "2",
+ "tur": "3",
  "min_w": 500,
  "sorgular": [
   "Vasıf Çınar",
-  "Ottoman madrasa students",
-  "Sivas medrese 1900",
   "Ince Minareli Medrese",
-  "Ottoman hodja",
-  "Ankara 1924"
+  "Ankara 1924",
+  "Ottoman ulema",
+  "softas Constantinople",
+  "mosque school Turkey",
+  "Sebilürreşad"
  ],
  "incele": [],
- "indir": [
-  {
-   "file": "File:Old Erzurum.JPG",
-   "ad": "188_erzurum_eski"
-  }
- ]
+ "indir": []
 }
