@@ -1,0 +1,939 @@
+{
+ "series": "Sıradan Değil",
+ "voice": "ana",
+ "takip_cagrisi": false,
+ "surum": 1,
+ "episode": 189,
+ "slug": "sarikamis",
+ "title": "Sarıkamış'ta 90 bin şehit doğru mu?",
+ "youtube_title": "",
+ "youtube_description": "",
+ "sources": [
+  "Öğün (TDV)",
+  "Kanal 2014",
+  "Türkman 2020",
+  "Sadıgov 2019",
+  "Eyyüpoğlu 2006",
+  "ATAM 2024"
+ ],
+ "acilis": "90 BİN ŞEHİT\nDOĞRU MU?",
+ "dis_ses": {
+  "file": "assets/ses/189_sarikamis.mp3",
+  "kesimler": [
+   [
+    [
+     0,
+     5.14
+    ]
+   ],
+   [
+    [
+     5.14,
+     11.18
+    ]
+   ],
+   [
+    [
+     11.18,
+     16.04
+    ]
+   ],
+   [
+    [
+     16.04,
+     21.88
+    ]
+   ],
+   [
+    [
+     21.88,
+     29.75
+    ]
+   ],
+   [
+    [
+     29.75,
+     34.26
+    ]
+   ],
+   [
+    [
+     34.26,
+     38.77
+    ]
+   ],
+   [
+    [
+     38.77,
+     43.28
+    ]
+   ],
+   [
+    [
+     43.28,
+     47.8
+    ]
+   ],
+   [
+    [
+     47.8,
+     52.8
+    ]
+   ],
+   [
+    [
+     52.8,
+     57.74
+    ]
+   ],
+   [
+    [
+     57.74,
+     62.36
+    ]
+   ],
+   [
+    [
+     62.36,
+     68.3
+    ]
+   ],
+   [
+    [
+     68.3,
+     74.28
+    ]
+   ],
+   [
+    [
+     74.28,
+     79.04
+    ]
+   ],
+   [
+    [
+     79.04,
+     86.72
+    ]
+   ],
+   [
+    [
+     86.72,
+     93.4
+    ]
+   ],
+   [
+    [
+     93.4,
+     98.3
+    ]
+   ],
+   [
+    [
+     98.3,
+     102.82
+    ]
+   ],
+   [
+    [
+     102.82,
+     107.36
+    ]
+   ]
+  ]
+ },
+ "segments": [
+  {
+   "say": "Enver Paşa, askerlerine şöyle seslendi: Ayağınızda çarığınızın,",
+   "caption": "Enver Paşa, askerlerine şöyle seslendi: \"Ayağınızda çarığınızın,",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Enver Paşa portresi",
+   "bolumler": [
+    {
+     "start": 0,
+     "end": 2.26,
+     "n": 4
+    },
+    {
+     "start": 2.26,
+     "end": 5.14,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/189_enver_portre.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.1494,
+     0.02,
+     0.8506,
+     0.92
+    ],
+    "baslik": "Enver Paşa (Nicola Perscheid) · Commons, kamu malı",
+    "kaynak": "Enver Paşa (Nicola Perscheid) · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "odak_y": 0.08
+   }
+  },
+  {
+   "say": "sırtınızda paltonuzun olmadığını gördüm. Ardından taarruz emrini verdi.",
+   "caption": "sırtınızda paltonuzun olmadığını gördüm.\" Ardından taarruz emrini verdi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Yerde oturan yorgun Osmanlı askerleri, paltosuz",
+   "bolumler": [
+    {
+     "start": 5.14,
+     "end": 8.06,
+     "n": 4
+    },
+    {
+     "start": 8.06,
+     "end": 10.72,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/172_osmanli_asker_bain.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.4524,
+     0.08,
+     0.7876,
+     0.88
+    ],
+    "baslik": "Silahlı Osmanlı askerleri, Bain News Service (LOC) · Commons, kamu malı",
+    "kaynak": "Silahlı Osmanlı askerleri, Bain News Service (LOC) · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 23.12 23:3x kart (Kullan: eski bölümlerden tekrar)"
+    }
+   }
+  },
+  {
+   "say": "Çoğumuz Sarıkamışı, doksan bin askerin tek kurşun atmadan donarak",
+   "caption": "Çoğumuz Sarıkamış'ı, doksan bin askerin tek kurşun atmadan donarak",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Uzun asker sıraları",
+   "bolumler": [
+    {
+     "start": 11.18,
+     "end": 14.06,
+     "n": 5
+    },
+    {
+     "start": 14.06,
+     "end": 16.04,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/146_gecit_toreni.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.271,
+     0.06,
+     0.629,
+     0.92
+    ],
+    "baslik": "Osmanlı askerleri toplu halde, Birinci Dünya Savaşı · Commons, kamu malı",
+    "kaynak": "Osmanlı askerleri toplu halde, Birinci Dünya Savaşı · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 23.12 23:3x kart (Kullan: eski bölümlerden tekrar)"
+    }
+   }
+  },
+  {
+   "say": "şehit olduğu yer olarak biliriz. Ancak kaynaklar farklı bir hikâye anlatıyor.",
+   "caption": "şehit olduğu yer olarak biliriz. Ancak kaynaklar farklı bir hikâye anlatıyor.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Sarıkamış harekâtı haritası",
+   "bolumler": [
+    {
+     "start": 16.04,
+     "end": 17.34,
+     "n": 4
+    },
+    {
+     "start": 17.34,
+     "end": 20.0,
+     "n": 4
+    },
+    {
+     "start": 20.0,
+     "end": 21.82,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/189_harita37.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Sarıkamış ve Erzurum harekâtları haritası, A. M. Zayonçkovski · Commons, kamu malı",
+    "kaynak": "Sarıkamış ve Erzurum harekâtları haritası, A. M. Zayonçkovski · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "yaklas": {
+     "hedef": [
+      0.35,
+      0.59
+     ],
+     "son": 0.42
+    },
+    "onay": {
+     "renkli": "TEK1 03.12 kuralı (aslı renkli dönem baskısı renkli kalır)"
+    }
+   }
+  },
+  {
+   "say": "1914 yılının Aralık ayıydı. Ordu Komutanı Hasan İzzet Paşa, taarruzun bahara bırakılmasını istedi. Fakat",
+   "caption": "1914 yılının Aralık ayıydı. Ordu Komutanı Hasan İzzet Paşa, taarruzun bahara bırakılmasını istedi. Fakat",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Karlı Erzurum, 3. Ordu'nun karargâh şehri",
+   "bolumler": [
+    {
+     "start": 21.88,
+     "end": 24.68,
+     "n": 4
+    },
+    {
+     "start": 24.68,
+     "end": 26.14,
+     "n": 4
+    },
+    {
+     "start": 26.14,
+     "end": 28.48,
+     "n": 4
+    },
+    {
+     "start": 28.48,
+     "end": 29.75,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/189_erzurum_kar.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.2207,
+     0,
+     0.6193,
+     0.93
+    ],
+    "baslik": "Karlı Erzurum, Grosser Bilderatlas des Weltkrieges, Bruckmann · Commons, kamu malı",
+    "kaynak": "Karlı Erzurum, Grosser Bilderatlas des Weltkrieges, Bruckmann · Commons, kamu malı",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "sözü dinlenmedi. Komutayı Enver Paşa kendi üzerine aldı.",
+   "caption": "sözü dinlenmedi. Komutayı Enver Paşa kendi üzerine aldı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Enver Paşa otomobilde, yanında Alman subay",
+   "bolumler": [
+    {
+     "start": 29.75,
+     "end": 32.44,
+     "n": 4
+    },
+    {
+     "start": 32.44,
+     "end": 34.26,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/189_enver_araba.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.5867,
+     0.12,
+     0.8133,
+     0.7
+    ],
+    "baslik": "Enver Paşa'nın Chodorow ziyareti, Birinci Dünya Savaşı (K.u.k. Kriegspressequartier) · Commons, kamu malı",
+    "kaynak": "Enver Paşa'nın Chodorow ziyareti, Birinci Dünya Savaşı (K.u.k. Kriegspressequartier) · Commons, kamu malı",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Askerler karın içinde yürüdü. Bir ara Sarıkamışın sokaklarına",
+   "caption": "Askerler karın içinde yürüdü. Bir ara Sarıkamış'ın sokaklarına",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Karda yürüyen askerler",
+   "bolumler": [
+    {
+     "start": 34.26,
+     "end": 36.64,
+     "n": 4
+    },
+    {
+     "start": 36.64,
+     "end": 38.77,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/189_kislik.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.0065,
+     0.02,
+     0.7135,
+     0.98
+    ],
+    "baslik": "Karda Osmanlı askerleri, Kafkas Cephesi · Commons, kamu malı",
+    "kaynak": "Karda Osmanlı askerleri, Kafkas Cephesi · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "odak_y": 0.08
+   }
+  },
+  {
+   "say": "kadar girdiler ve Ruslarla göğüs göğüse çarpıştılar. Ancak",
+   "caption": "kadar girdiler ve Ruslarla göğüs göğüse çarpıştılar. Ancak",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Göğüs göğüse çarpışma (çizim)",
+   "bolumler": [
+    {
+     "start": 38.77,
+     "end": 40.72,
+     "n": 4
+    },
+    {
+     "start": 40.72,
+     "end": 43.28,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/189_bardiz_cizim.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0.1737,
+     0.05,
+     0.7263,
+     0.81
+    ],
+    "baslik": "Bardız çevresinde Rus taarruzu, İngiliz dergi çizimi · Commons, kamu malı",
+    "kaynak": "Bardız çevresinde Rus taarruzu, İngiliz dergi çizimi · Commons, kamu malı",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "kolordu komutanı Hafız Hakkı Bey planın dışına çıkmış, iki tümenini",
+   "caption": "kolordu komutanı Hafız Hakkı Bey planın dışına çıkmış, iki tümenini",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Hafız Hakkı portresi",
+   "bolumler": [
+    {
+     "start": 43.28,
+     "end": 45.04,
+     "n": 4
+    },
+    {
+     "start": 45.04,
+     "end": 47.04,
+     "n": 4
+    },
+    {
+     "start": 47.04,
+     "end": 47.8,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/189_hafizhakki_b.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.0998,
+     0.01,
+     0.9002,
+     0.98
+    ],
+    "baslik": "Hafız Hakkı Paşa · Commons, kamu malı",
+    "kaynak": "Hafız Hakkı Paşa · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "odak_y": 0.08
+   }
+  },
+  {
+   "say": "Allahuekber Dağlarına sürmüştü. O yoldan geçen bir subay,",
+   "caption": "Allahuekber Dağları'na sürmüştü. O yoldan geçen bir subay,",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Karlı Allahuekber Dağları",
+   "bolumler": [
+    {
+     "start": 47.8,
+     "end": 51.08,
+     "n": 4
+    },
+    {
+     "start": 51.08,
+     "end": 52.8,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/189_allahuekber.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.325,
+     0.18,
+     0.775,
+     0.78
+    ],
+    "baslik": "Allahuekber Dağları (günümüz) · Nurseva, Commons, CC BY-SA 4.0",
+    "kaynak": "Allahuekber Dağları (günümüz) · Nurseva, Commons, CC BY-SA 4.0",
+    "lisans": "CC BY-SA 4.0",
+    "onay": {
+     "renkli": "TEK1 23.12 23:3x kart (Kullan: günümüz renkli)"
+    }
+   }
+  },
+  {
+   "say": "silahları kucağında kıvrılıp yatan askerleri, karın bir kefen gibi örttüğünü yazdı.",
+   "caption": "silahları kucağında kıvrılıp yatan askerleri, karın bir kefen gibi örttüğünü yazdı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Karla kaplı Sarıkamış ormanı",
+   "bolumler": [
+    {
+     "start": 52.8,
+     "end": 54.46,
+     "n": 4
+    },
+    {
+     "start": 54.46,
+     "end": 56.48,
+     "n": 4
+    },
+    {
+     "start": 56.48,
+     "end": 57.74,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/189_orman_kar.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.1191,
+     0,
+     0.5409,
+     1
+    ],
+    "baslik": "Sarıkamış ormanları (günümüz) · Karagozerkan, Commons, CC BY-SA 4.0",
+    "kaynak": "Sarıkamış ormanları (günümüz) · Karagozerkan, Commons, CC BY-SA 4.0",
+    "lisans": "CC BY-SA 4.0",
+    "onay": {
+     "renkli": "TEK1 23.12 23:3x kart (Kullan: günümüz renkli)"
+    }
+   }
+  },
+  {
+   "say": "Binlercesi o dağlarda donarak şehit oldu. Dağı aşıp",
+   "caption": "Binlercesi o dağlarda donarak şehit oldu. Dağı aşıp",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kırklar Şehitliği anıtı",
+   "bolumler": [
+    {
+     "start": 57.74,
+     "end": 60.44,
+     "n": 4
+    },
+    {
+     "start": 60.44,
+     "end": 62.36,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/189_divik.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.1903,
+     0.03,
+     0.7897,
+     0.83
+    ],
+    "baslik": "Kırklar Şehitliği, Divik köyü, Sarıkamış (günümüz) · Gürsoy Solmaz, Commons, CC BY-SA 4.0",
+    "kaynak": "Kırklar Şehitliği, Divik köyü, Sarıkamış (günümüz) · Gürsoy Solmaz, Commons, CC BY-SA 4.0",
+    "lisans": "CC BY-SA 4.0",
+    "odak_y": 0.08,
+    "onay": {
+     "renkli": "TEK1 23.12 23:3x kart (Kullan: günümüz renkli)"
+    }
+   }
+  },
+  {
+   "say": "Sarıkamışa ulaşabilenler, yalnızca üç bin kişiydi. Ordu geri çekildi.",
+   "caption": "Sarıkamış'a ulaşabilenler, yalnızca üç bin kişiydi. Ordu geri çekildi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kars'ta Sarıkamış'tan gelen Osmanlı askerleri (esir)",
+   "bolumler": [
+    {
+     "start": 62.36,
+     "end": 65.08,
+     "n": 4
+    },
+    {
+     "start": 65.08,
+     "end": 68.3,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/189_esirler_kars.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.5535,
+     0.02,
+     0.8865,
+     0.96
+    ],
+    "baslik": "Kars'ta Osmanlı esirleri, 29 Aralık 1914, Gomel Sarayı Müzesi · Commons, kamu malı",
+    "kaynak": "Kars'ta Osmanlı esirleri, 29 Aralık 1914, Gomel Sarayı Müzesi · Commons, kamu malı",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "İstanbulda ise gazeteler zafer haberi yazıyordu. Yenilgi halktan gizlendi.",
+   "caption": "İstanbul'da ise gazeteler zafer haberi yazıyordu. Yenilgi halktan gizlendi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "İstanbul, Galata kalabalığı",
+   "bolumler": [
+    {
+     "start": 68.3,
+     "end": 70.42,
+     "n": 4
+    },
+    {
+     "start": 70.42,
+     "end": 74.28,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/070_galata1913.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.3072,
+     0.02,
+     0.6928,
+     0.96
+    ],
+    "baslik": "Galata, İstanbul, 1913 · Underwood & Underwood, Commons, kamu malı",
+    "kaynak": "Galata, İstanbul, 1913 · Underwood & Underwood, Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 23.12 23:3x kart (Kullan: eski bölümlerden tekrar)"
+    }
+   }
+  },
+  {
+   "say": "Bildiğimiz doksan bin şehit sayısını ise birçok tarihçi doğru bulmuyor.",
+   "caption": "Bildiğimiz doksan bin şehit sayısını ise birçok tarihçi doğru bulmuyor.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Şehit mezarları",
+   "bolumler": [
+    {
+     "start": 74.28,
+     "end": 76.3,
+     "n": 5
+    },
+    {
+     "start": 76.3,
+     "end": 79.04,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/189_bati_kisla.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.3196,
+     0,
+     0.7204,
+     0.95
+    ],
+    "baslik": "Sarıkamış Batı Kışla Şehitliği (günümüz) · Gürsoy Solmaz, Commons, CC BY-SA 4.0",
+    "kaynak": "Sarıkamış Batı Kışla Şehitliği (günümüz) · Gürsoy Solmaz, Commons, CC BY-SA 4.0",
+    "lisans": "CC BY-SA 4.0",
+    "onay": {
+     "renkli": "TEK1 23.12 23:3x kart (Kullan: günümüz renkli)"
+    }
+   }
+  },
+  {
+   "say": "Kimi kaynak otuz bin diyor, kimi altmış bin. Kesin sayı bugün hâlâ bilinmiyor. Ama bilinen bir şey var:",
+   "caption": "Kimi kaynak otuz bin diyor, kimi altmış bin. Kesin sayı bugün hâlâ bilinmiyor. Ama bilinen bir şey var:",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Sıra sıra Osmanlı askerleri",
+   "bolumler": [
+    {
+     "start": 79.04,
+     "end": 81.02,
+     "n": 5
+    },
+    {
+     "start": 81.02,
+     "end": 83.34,
+     "n": 5
+    },
+    {
+     "start": 83.34,
+     "end": 85.62,
+     "n": 4
+    },
+    {
+     "start": 85.62,
+     "end": 86.72,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/146_ordu_fesli.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.333,
+     0.1,
+     0.627,
+     0.82
+    ],
+    "baslik": "Osmanlı askerleri (tarihsiz) · Bain News Service, LOC, kamu malı",
+    "kaynak": "Osmanlı askerleri (tarihsiz) · Bain News Service, LOC, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 23.12 23:3x kart (Kullan: eski bölümlerden tekrar)"
+    }
+   }
+  },
+  {
+   "say": "O askerler, sırtlarında palto olmadan hem düşmanla hem kışla savaştı.",
+   "caption": "O askerler, sırtlarında palto olmadan hem düşmanla hem kışla savaştı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Siperde paltosuz Osmanlı askerleri",
+   "bolumler": [
+    {
+     "start": 86.72,
+     "end": 89.38,
+     "n": 4
+    },
+    {
+     "start": 89.38,
+     "end": 91.66,
+     "n": 4
+    },
+    {
+     "start": 91.66,
+     "end": 93.4,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/146_siper_sag_kanat.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.1948,
+     0.12,
+     0.6052,
+     0.98
+    ],
+    "baslik": "Siperde Osmanlı askerleri, Çanakkale, 1915 · Commons, kamu malı",
+    "kaynak": "Siperde Osmanlı askerleri, Çanakkale, 1915 · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 23.12 23:3x kart (Kullan: eski bölümlerden tekrar)"
+    }
+   }
+  },
+  {
+   "say": "Sizce bu felaketin asıl sorumlusu taarruz emrini veren Enver Paşa mıydı,",
+   "caption": "Sizce bu felaketin asıl sorumlusu taarruz emrini veren Enver Paşa mıydı,",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Enver Paşa",
+   "bolumler": [
+    {
+     "start": 93.4,
+     "end": 95.18,
+     "n": 4
+    },
+    {
+     "start": 95.18,
+     "end": 97.18,
+     "n": 4
+    },
+    {
+     "start": 97.18,
+     "end": 98.3,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/189_enver_bnf.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.1823,
+     0.06,
+     0.8377,
+     0.9
+    ],
+    "baslik": "Yarbay Enver Bey, Agence Rol (BnF) · Commons, kamu malı",
+    "kaynak": "Yarbay Enver Bey, Agence Rol (BnF) · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "odak_y": 0.08
+   }
+  },
+  {
+   "say": "yoksa planın dışına çıkan Hafız Hakkı Bey miydi?",
+   "caption": "yoksa planın dışına çıkan Hafız Hakkı Bey miydi?",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Hafız Hakkı portresi",
+   "bolumler": [
+    {
+     "start": 98.3,
+     "end": 100.46,
+     "n": 4
+    },
+    {
+     "start": 100.46,
+     "end": 102.4,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/189_hafizhakki_b.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.17,
+     0.0,
+     0.83,
+     0.8
+    ],
+    "baslik": "Hafız Hakkı Paşa · Commons, kamu malı",
+    "kaynak": "Hafız Hakkı Paşa · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "odak_y": 0.08,
+    "onay": {
+     "tekrar": "TEK1 23.12 23:3x kart (İki kez göster)",
+     "benzer": "TEK1 23.12 23:3x kart (İki kez göster)"
+    }
+   }
+  },
+  {
+   "say": "Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında.",
+   "caption": "Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Toplu halde oturan Osmanlı askerleri",
+   "bolumler": [
+    {
+     "start": 102.82,
+     "end": 106.06,
+     "n": 4
+    },
+    {
+     "start": 106.06,
+     "end": 107.36,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/146_galicya1916.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.2392,
+     0.1,
+     0.6008,
+     0.96
+    ],
+    "baslik": "XV. Osmanlı Kolordusu askerleri, Galiçya, 15 Ağustos 1916 · Commons, kamu malı",
+    "kaynak": "XV. Osmanlı Kolordusu askerleri, Galiçya, 15 Ağustos 1916 · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 23.12 23:3x kart (Kullan: eski bölümlerden tekrar)"
+    }
+   }
+  }
+ ],
+ "notlar": [
+  {
+   "t0": 16.19,
+   "t1": 21.78,
+   "metin": "Sarıkamış harekâtı haritası"
+  },
+  {
+   "t0": 38.92,
+   "t1": 43.18,
+   "metin": "(çizim)"
+  },
+  {
+   "t0": 47.95,
+   "t1": 52.7,
+   "metin": "Allahuekber Dağları (günümüz)"
+  },
+  {
+   "t0": 52.95,
+   "t1": 57.64,
+   "metin": "Sarıkamış (günümüz)"
+  },
+  {
+   "t0": 57.89,
+   "t1": 62.26,
+   "metin": "Kırklar Şehitliği (günümüz)"
+  },
+  {
+   "t0": 62.51,
+   "t1": 68.2,
+   "metin": "Kars, 29 Aralık 1914"
+  },
+  {
+   "t0": 74.43,
+   "t1": 78.94,
+   "metin": "Sarıkamış Batı Kışla Şehitliği (günümüz)"
+  }
+ ]
+}

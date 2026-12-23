@@ -1,3 +1,5 @@
+- 189 VİDEO gönderildi: 20 sahne, 107,4 sn; ses yüzde 2 hızlı; açılış yazısı 90 BİN ŞEHİT / DOĞRU MU?
+- ONAY 189 görsel izinleri: TEK1 23:3x kart: günümüz renkli "Kullan (Önerilen)" (en fazla 4), #146/#172/#070 tekrar "Kullan (Önerilen)" (en fazla 6), Hafız Hakkı portresi "İki kez göster (Önerilen)"
 - ONAY 189 video: TEK1 23:32 "Sesi verdim videoyu başlat seslendirme yanei okuma hızını yüzde 2 artır videoda" (ses atempo 1.02, başka işlem yok; metin v2 onaylı)
 - ONAY 189 senaryo: TEK1 22:15 "Yaz" (soru: Sarıkamış #189 senaryosunu yazayım mı)
 - 188 PLANLANDI: Zernio 6b2c1184463f5a0d963e87d6, 24.12.2026 07:00, YT+TT+IG+FB+Pinterest, video r290, set arastirma/set188.txt (kontrol.py set 0 hata). TikTok kapanış sorusu 07:07 görevi kuruldu. Hesap: 3
