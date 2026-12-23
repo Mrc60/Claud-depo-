@@ -1,3 +1,4 @@
+- ONAY 189 senaryo: TEK1 22:15 "Yaz" (soru: Sarıkamış #189 senaryosunu yazayım mı)
 - 188 PLANLANDI: Zernio 6b2c1184463f5a0d963e87d6, 24.12.2026 07:00, YT+TT+IG+FB+Pinterest, video r290, set arastirma/set188.txt (kontrol.py set 0 hata). TikTok kapanış sorusu 07:07 görevi kuruldu. Hesap: 3
 - ONAY 188 yayın: TEK1 23.12 21:2x soru kartında "24 Aralık sabah 07:00 (Önerilen)" (beş platform).
 - ONAY 189 doğrulama: TEK1 23.12 21:2x soru kartında "Doğrula (Önerilen)" (senaryo ayrıca sorulacak). Hesap: 3

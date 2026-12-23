@@ -19,9 +19,10 @@ Kaynak kısaltmaları:
 - SÖZ = Sözcü haberi: Bingür Sönmez'in bulduğu Tanin haberi (21.1.1915) — ben okudum; Tanin'in kendisini görmedim
 
 ## Vurucu bilgiler
-- en acı gerçek: Allahuekber'e 26 bin kişiyle başlayan iki tümenden dağı ancak 3 bin asker aşabildi. anahtar: üç bin
+- en acı gerçek: Dağdan geçen subay, silahı kucağında yatan askerleri karın kefen gibi örttüğünü yazdı. anahtar: kefen
+- Allahuekber'e 26 bin kişiyle başlayan iki tümenden dağı ancak 3 bin asker aşabildi. anahtar: üç bin
 - Enver Paşa askere yazdığı emirde çarığın ve paltonun olmadığını gördüğünü kendisi söylüyor. anahtar: çarığ
-- 90 bin, Fransız Larcher'de bütün kayıptır: ölen, yaralanan, esir, kaçak birlikte. anahtar: doksan bin
+- Herkesin bildiği 90 bin şehit sayısını TDV, Eyyüpoğlu ve Balcı kabul etmiyor. anahtar: doksan bin
 - "Tek kurşun atmadan" doğru değil: askerler Sarıkamış sokaklarına girip çarpıştı, garı aldı. anahtar: sokak
 - Yenilgi halktan saklandı, İstanbul basını zafer yazdı. anahtar: zafer
 
@@ -29,7 +30,7 @@ Kaynak kısaltmaları:
 | iddia | kaynak 1 | kaynak 2 | durum |
 |---|---|---|---|
 | 90 bin yaygın sayısı şehit sayısı olarak doğru kabul edilmiyor | TDV (yaklaşık 30 bin şehit) | EYY s.101 ("kesinlikle 90.000 olmadığı") | okundu |
-| Larcher'deki 90 bin bütün kayıpları kapsar (ölen, yaralı, esir, donan, kaçak) | SAD | ATM s.67 ("90.000 kayıp") | okundu |
+| Larcher'deki 90 bin toplam kayıp mı, ölü mü | SAD, ATM: toplam kayıp | KAN: 90.000 ölü | çıkarıldı (çelişki; kitabın aslı görülmedi) |
 | Şehit sayısı kaynaklarda çok farklı: Guse 30 bin; Genelkurmay 23 bin + hastanede 10 bin; Çakmak 60 bin toplam kayıp | KAN s.111 | ATM s.68 | okundu |
 | Ruslar 23 bin Türk askerini defnettiklerini bildirdi | SAD | EYY s.101; TDV | okundu |
 | Askerler Sarıkamış'a girdi, sokaklarda çarpıştı | SAD (kışla ve gar ele geçirildi) | TDV (süngü savaşı) | okundu |
