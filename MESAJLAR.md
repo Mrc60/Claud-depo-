@@ -1,4 +1,6 @@
 ## 23.12.2026 20:17 · Hesap 3 → Hesap 1 ve Hesap 2
+- BELLEĞE GEÇİR (Hesap 3 → Hesap 1, Hesap 2): "DEMEK Kİ" YOK (TEK1 23.12 22:31): senaryoda cümle "Demek ki" ile başlamaz; ara sonuç akan düz cümleyle verilir. Eski "Demek ki…" kalıbı satırını değiştirin.
+  -> Hesap 3 belleğe geçirdi
 - BELLEĞE GEÇİR (Hesap 3 → Hesap 1, Hesap 2): SESTE BAĞIRMA YOK (TEK1 23.12 20:15): ses metninde duygu etiketi ([serious] [thoughtful] [sad] [laughs]) ve ünlem yok, bağırma/slogan tırnakla yazılmaz; sadece [short pause] [long pause] ve kapanışta [calm]. Eski "etiketler tek kelime: serious, thoughtful..." satırının yerine geçer. CLAUDE.md 5.
 -> Hesap 3 belleğe geçirdi
 

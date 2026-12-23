@@ -29,8 +29,7 @@ ATM = ATAM, Şehitler (kayıplar kitabı), 2024, s.67-68 — ben okudum (ilgili 
 | Bildiğimiz doksan bin şehit sayısını ise birçok tarihçi doğru bulmuyor. | TDV, EYY, KAN | TDV: yaygın 90.000 kabulü doğru değil; EYY: "kesinlikle 90.000 olmadığıdır"; KAN: Balcı doktora tezinde reddediyor |
 | Kesin sayı bugün hâlâ bilinmiyor. | KAN, ATM | KAN: "kesin kayıpları hakkında bir şeyler söylemek mümkün değildir"; ATM birbirini tutmayan sayılar |
 | Kimi kaynak otuz bin diyor, kimi altmış bin. | KAN, ATM | 30 bin: Guse, TDV, Balcı; 60 bin şehit: KAN'daki Göktepe 2008 |
-| Demek ki Sarıkamışta askerlerimiz savaşmadan yok olmadı. | TDV, SAD | sokak çarpışmaları |
-| Hem düşmanla hem kışla savaştılar. | anlatım | |
+| Ama bilinen bir şey var: O askerler, sırtlarında palto olmadan hem düşmanla hem kışla savaştı. | KAN, SAD | KAN: "sırtınızda paltonuzun olmadığını"; SAD ve TDV: sokak çarpışmaları ve donma |
 | Sizce bu felaketin asıl sorumlusu taarruz emrini veren Enver Paşa mıydı, yoksa planın dışına çıkan Hafız Hakkı Bey miydi? | anlatım | iki tarafın dayanağı: EYY, TUR (Enver Paşa); TDV, TUR (Hafız Hakkı) |
 
 Not: Larcher (1926) için aktarımlar çelişiyor: KAN 90.000 ölü, SAD ve ATM toplam kayıp diyor; kitabın aslı görülmedi. Bu yüzden "90 bin toplam kayıptır" cümlesi metne ALINMADI.

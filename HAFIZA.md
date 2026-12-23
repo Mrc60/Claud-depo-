@@ -146,7 +146,7 @@
 
 - [04.12.2026, TEK1] Araştırma promptlarına 'kaynağı kendin oku, okumadığını okunmuş gösterme, alıntı uydurma' satırları her zaman eklenir (CLAUDE.md bölüm 2).
 
-- [05.12.2026, TEK1] Senaryolar #146 Onbeşliler akışıyla yazılır: bilineni söyleyen açılış (10.12.2026: "size … söylesem?" hitabı İPTAL, yazılmaz), bölüm başında soru → cevap, "Demek ki" ara sonuç, denge cümlesi, kapanışta "Peki, asıl soru şu:" + iki yorum arasında seçim. Ayrıntı CLAUDE.md 5 SORU-CEVAP AKIŞI.
+- [05.12.2026, TEK1] Senaryolar #146 Onbeşliler akışıyla yazılır: bilineni söyleyen açılış (10.12.2026: "size … söylesem?" hitabı İPTAL, yazılmaz), bölüm başında soru → cevap, "düz cümleyle ara sonuç ('Demek ki' ile başlanmaz, TEK1 23.12.2026)" ara sonuç, denge cümlesi, kapanışta "Peki, asıl soru şu:" + iki yorum arasında seçim. Ayrıntı CLAUDE.md 5 SORU-CEVAP AKIŞI.
 
 - [05.12.2026, TEK1, kesin] Senaryo TEK1'e gitmeden önce 3 KONTROL (1 KAYNAK, 2 HUKUK, 3 ANLAM) → arastirma/NNN_uc_kontrol.md (senaryo_md5 ile). Atlama yok; hassas konu, dava/uyarı riski. kontrol.py metin zorunlu tutar. Ayrıntı CLAUDE.md bölüm 5.
 - [05.12.2026, TEK1] Senaryo önce Claude (3 kontrol, güzel akış); TEK1 beğenmezse GPT'ye yazdırır, Claude GPT metnini 3 kontrol + seslendirme uygunluğu + kontrol.py ile denetler, değişiklikleri satır satır gösterir. Ayrıntı CLAUDE.md 5.

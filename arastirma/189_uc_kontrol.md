@@ -1,5 +1,5 @@
-# #189 Sarıkamış — 3 KONTROL (senaryo v1) — Hesap 3, 23.12.2026
-senaryo_md5: 887df6d85604b76b738711897bf167dc
+# #189 Sarıkamış — 3 KONTROL (senaryo v2) — Hesap 3, 23.12.2026
+senaryo_md5: f5b0bdaa68416868825d858ac9e02f46
 
 ## 1. KAYNAK
 - KAN, TUR, SAD, EYY, ATM metinlerinin ilgili yerleri ve TDV yeniden açıldı; çarık/palto emri, bahar önerisi, sokak çarpışması, 3 bin, sansür, 90 bine itiraz karşılaştırıldı.
@@ -8,6 +8,8 @@ senaryo_md5: 887df6d85604b76b738711897bf167dc
 - Subayın kefen gözlemi tek tanık (93. Alay subayı, TUR aktarımı); metinde "bir subay yazdı" diye sahibine dayandırıldı, donma olayı TDV ve SAD ile doğrulanıyor.
 - TDV WebFetch özetiyle okundu; birebir alıntı yok.
 SONUÇ: TEMİZ
+
+- v2 (TEK1 22:31): "Demek ki..." cümleleri çıktı; yeni cümle palto emri (KAN, EYY) ve çarpışma (SAD, TDV) ile uyumlu, diğer cümleler aynı.
 
 ## 2. HUKUK
 - Sorumluluk hükmü verilmiyor; iki adın geçtiği yer kapanış sorusu, ikisinin dayanağı belgeli. Yaşayan kişi yok, hakaret yok.
