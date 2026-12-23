@@ -1,3 +1,4 @@
+- ONAY 188 senaryo v3: TEK1 23.12 19:35 kendi düzenlediği metni gönderdi; 2 küçük düzeltmeyle arastirma/188_senaryo.txt. Ses bekleniyor. Hesap: 3
 - ONAY 188 senaryo kısaltma: TEK1 23.12 19:23 "Kısalt vurucu ve önemli yerleri kaybetme" → v2. Hesap: 3
 - ONAY 188 senaryo: TEK1 23.12 19:1x soru kartında "Senaryoyu yaz (Önerilen)". Hesap: 3
 - ONAY 188 tekrar görsel: TEK1 23.12 19:1x "Evet, gerekirse kullan (Önerilen)" (pano 8-13). Hesap: 3

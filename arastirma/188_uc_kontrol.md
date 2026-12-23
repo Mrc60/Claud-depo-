@@ -1,5 +1,5 @@
-# #188 Medreseler — 3 KONTROL (senaryo v2, kısaltılmış) — Hesap 3, 23.12.2026
-senaryo_md5: 06c110abdccb73e87956d56783f744be
+# #188 Medreseler — 3 KONTROL (senaryo v3, TEK1 metni) — Hesap 3, 23.12.2026
+senaryo_md5: 4f935a13b15d91c55c8fcba62d6b478f
 
 ## 1. KAYNAK
 - Kanun, iki Meclis tutanağı ve tamim metni yeniden açıldı; "hayır, hayır", 479, 30-40 sene, harap/izbe, "hiçbir kayıt" birebir var.
@@ -8,6 +8,7 @@ senaryo_md5: 06c110abdccb73e87956d56783f744be
 - "Yaklaşık bir ay": 11 Mart - 17 Nisan (37 gün). Vasıf'ın vekillik günü çelişkili (6/8 Mart), "birkaç gün" yazıldı.
 - Çıkanlar: 18 bin / 6 bin talebe ve askerlikten kaçma iddiası (Vasıf Bey'in sözü; Yıldız ve Öcal itiraz ediyor), "ocağını söndürdüm" sözü (basından naklen), maaş durumu, İmam ve Hatip mekteplerinin kapanışı.
 - v2 (TEK1 19:23 "Kısalt vurucu ve önemli yerleri kaybetme"): çıkanlar Kâmil Efendi'nin önerisi, İmam ve Hatip'e dönüşen medreseler, 3 Mart'ta kimsenin söz almaması, Hafız İbrahim'in adı ve bütçe ayrıntısı. Kalan cümleler kaynakla yeniden karşılaştırıldı. Tutanaktaki sıra korundu: harap yer, yetki, 'hayır' sesleri (s.820), Ziyaettin Efendi (s.827), teklifin reddi (s.829).
+- v3 (TEK1 19:35 metni): cümleler yeniden karşılaştırıldı. 'Bir gün' çıkarıldı (kaynakta an yok), ara soru çıkarıldı (kural). Medrese kapısı: ZCS s.806 'müderrisler medreseye giremiyorlar'. 'Bazılarında yalnızca bir hoca': ZCS s.820 'muhtelif yerlerinde... bir tek müderris'.
 SONUÇ: TEMİZ
 
 ## 2. HUKUK
