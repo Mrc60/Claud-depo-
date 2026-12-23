@@ -1,69 +1,27 @@
 {
  "bolum": "189",
- "tur": "3",
+ "tur": "4",
  "min_w": 400,
  "sorgular": [
-  "Battle of Sarikamish",
-  "Sarikamish 1914 soldiers",
-  "Kars 1914 Ottoman prisoners"
+  "Caucasus campaign 1914 Ottoman",
+  "Kaukasusfront 1915 türkische",
+  "Erzurum 1915",
+  "Russian Caucasus Army 1914 Sarikamish",
+  "Ottoman Third Army 1914"
  ],
  "incele": [],
  "indir": [
   {
-   "file": "File:Battle of Sarikamis mountain passes.png",
-   "ad": "189_top_kar"
+   "file": "File:Ottoman prisoners of war in Kars during Battle of Sarikamish (29 December 1914) - Gomel Palace Museum.jpg",
+   "ad": "189_esirler_kars"
   },
   {
-   "file": "File:Русские под Сарыкамышем.jpg",
-   "ad": "189_rus_1915"
+   "file": "File:Russian attacks against Bardus fail due to the stubborn resistance of the Turks at Mount Chilchorus.png",
+   "ad": "189_bardiz_cizim"
   },
   {
-   "file": "File:Battle of Sarikamis Enver Feldmann inspection 1914.png",
-   "ad": "189_enver_teftis"
-  },
-  {
-   "file": "File:Battle Sarikamis winter gear.png",
-   "ad": "189_kislik"
-  },
-  {
-   "file": "File:Sarikam.jpg",
-   "ad": "189_rus_siper"
-  },
-  {
-   "file": "File:Zayonchkovsky map37.png",
-   "ad": "189_harita37"
-  },
-  {
-   "file": "File:Hafiz Hakki.png",
-   "ad": "189_hafizhakki_a"
-  },
-  {
-   "file": "File:Hafiz Hakki Pasha.jpg",
-   "ad": "189_hafizhakki_b"
-  },
-  {
-   "file": "File:Hasan-Izzet-Pasa.jpg",
-   "ad": "189_hasanizzet"
-  },
-  {
-   "file": "File:ENPER PASHA WARMINISTER.jpg",
-   "ad": "189_enver_portre"
-  },
-  {
-   "file": "File:Le colonel Enver Bey (portrait) - btv1b6931576v.jpg",
-   "ad": "189_enver_bnf"
-  },
-  {
-   "file": "File:Lieutenant Colonel Guse (X), Chief of the General Staff of the Third Ottoman Army, and Major Paulcke (XX), instructor and commander of the ski and high mountain troops (c. 1916).png",
-   "ad": "189_guse"
-  },
-  {
-   "file": "File:Allahuekber mountain.jpg",
-   "ad": "189_allahuekber"
-  },
-  {
-   "file": "File:Sarıkamış-istasyon şehitliği.jpg",
-   "ad": "189_sehitlik"
+   "file": "File:Russian propaganda battle of sarikamish 1915.jpg",
+   "ad": "189_rus_afis"
   }
  ]
 }

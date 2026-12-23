@@ -1,0 +1,49 @@
+# #189 Sarıkamış: 90 bin asker tek kurşun atmadan mı donarak şehit oldu? — araştırma notu (Claude raporu, Hesap 3, 23.12.2026)
+
+Görsel özeti: ara durum, tarama sürüyor (tur 4 bekleniyor). 3 turda 57 aday; indirilen 14 görselin 2'si elendi (Hasan İzzet Paşa 150x190, Enver teftiş 317x200: çok küçük).
+- Eldeki eski görsel: 189_kislik, 189_top_kar (küçük), 189_rus_1915, 189_rus_siper, 189_enver_portre, 189_enver_bnf, 189_hafizhakki_b, 189_guse. Belge/harita: 189_harita37 (Zayonçkovski).
+- Günümüz (renkli kalır, TEK1 onayı gerekir): 189_sehitlik, 189_allahuekber (kayak pisti gibi görünüyor, zayıf).
+- 189_rus_1915: siperin içinde seçilemeyen yığın var, ceset olabilir; kullanılırsa yalnız üst kısım (kar üstündeki askerler) kadraja alınır.
+- Tur 4'te istenen: Kars'taki Osmanlı esirleri (29 Aralık 1914), Bardız çizimi.
+- Depo tekrar adayları: 047_kars, 076_askale_kar (günümüz), 091_koy1905, 146_* Osmanlı askerleri, 147_enver_ahmet_nuri_1909, 172_osmanli_asker_bain, 172_osmanli_geri_hizmet_1917.
+- EKSİK: Allahuekber geçişinin gerçek fotoğrafı, un taşıyan çocuklar, dönem gazetesi.
+
+Kaynak kısaltmaları:
+- TDV = Tuncay Öğün, "Sarıkamış Harekâtı", TDV İslâm Ansiklopedisi, 2019 — sayfayı WebFetch ile açtım, özet olarak okudum; doğrudan indirme 429 verdi, bu yüzden TDV'den birebir alıntı YAPILMAZ
+- KAN = Hümmet Kanal 2014, DergiPark 2153413 — ben okudum (ilgili bölümler)
+- TÜR = Sayim Türkman 2020, DergiPark 1479857 — ben okudum (ilgili bölümler)
+- SAD = Sadıgov 2019, SUTAD 46, DergiPark 837450 — ben okudum (ilgili bölümler)
+- EYY = İ. Eyyüpoğlu 2006, TAED 31, DergiPark 32989 — ben okudum (ilgili bölümler)
+- ERD = Erdoğan 2023 — ben okudum (ilgili bölümler)
+- ATM = ATAM 2024, Şehitler (kayıplar kitabı), s.67-68 — ben okudum (ilgili bölümler)
+- SÖZ = Sözcü haberi: Bingür Sönmez'in bulduğu Tanin haberi (21.1.1915) — ben okudum; Tanin'in kendisini görmedim
+
+## Vurucu bilgiler
+- en acı gerçek: Allahuekber'e 26 bin kişiyle başlayan iki tümenden dağı ancak 3 bin asker aşabildi. anahtar: üç bin
+- Enver Paşa askere yazdığı emirde çarığın ve paltonun olmadığını gördüğünü kendisi söylüyor. anahtar: çarığ
+- 90 bin, Fransız Larcher'de bütün kayıptır: ölen, yaralanan, esir, kaçak birlikte. anahtar: doksan bin
+- "Tek kurşun atmadan" doğru değil: askerler Sarıkamış sokaklarına girip çarpıştı, garı aldı. anahtar: sokak
+- Yenilgi halktan saklandı, İstanbul basını zafer yazdı. anahtar: zafer
+
+## Doğrulama
+| iddia | kaynak 1 | kaynak 2 | durum |
+|---|---|---|---|
+| 90 bin yaygın sayısı şehit sayısı olarak doğru kabul edilmiyor | TDV (yaklaşık 30 bin şehit) | EYY s.101 ("kesinlikle 90.000 olmadığı") | okundu |
+| Larcher'deki 90 bin bütün kayıpları kapsar (ölen, yaralı, esir, donan, kaçak) | SAD | ATM s.67 ("90.000 kayıp") | okundu |
+| Şehit sayısı kaynaklarda çok farklı: Guse 30 bin; Genelkurmay 23 bin + hastanede 10 bin; Çakmak 60 bin toplam kayıp | KAN s.111 | ATM s.68 | okundu |
+| Ruslar 23 bin Türk askerini defnettiklerini bildirdi | SAD | EYY s.101; TDV | okundu |
+| Askerler Sarıkamış'a girdi, sokaklarda çarpıştı | SAD (kışla ve gar ele geçirildi) | TDV (süngü savaşı) | okundu |
+| 10. Kolordu'nun iki tümeni (30. ve 31.) Allahuekber'i büyük kayıpla aştı; ancak 3 bin kişi ulaştı | TÜR (26.000 ile başladı, 3.000 aştı) | SAD (3000 kişi Sarıkamış önüne vardı) | okundu |
+| Hafız Hakkı'nın bu yolu planın dışındaydı | TÜR | TDV | okundu |
+| Hasan İzzet Paşa kış yüzünden büyük taarruza karşıydı, komutanlıktan ayrıldı | TDV (18 Aralık) | KAN (İlter 1934 s.40-41); TÜR | okundu |
+| Enver Paşa'nın "çarığınız, paltonuz olmadığını gördüm" emri | KAN | EYY; ERD | okundu |
+| Yenilgi gizlendi, İstanbul basını zafer yazdı | SAD (Öğün'e dayanarak) | TÜR s.563; TDV | okundu |
+| Hafız Hakkı Paşa Şubat 1915'te tifüsten hayatını kaybetti | ATM | TDV; KAN dipnot 13 | okundu |
+| Erzurumlu öğrenciler 30 kiloluk erzak torbalarını sırtlarında taşıdı | KAN (İlter 1934 s.11, tanık) | SÖZ (Tanin 21.1.1915) | okundu |
+| Hasan İzzet "istifa etti" / "görevden alındı" | TDV, KAN: istifa | TÜR: görevden alındı | çıkarıldı (çelişki; sadece "komutanlıktan ayrıldı" yazılır) |
+| 100 bin takım kışlık giysi batan gemilerdeydi | TDV: evet | raporlar: yük listesi göstermiyor | çıkarıldı |
+| Geçiş kaç saat sürdü | TDV 14 | TÜR 18 | çıkarıldı |
+| Esir sayısı | TDV 20 bin | KAN, EYY 7 bin | çıkarıldı |
+| Türk resmî kaydına göre 53 bin şehit | TÜR | diğerleri 23 bin | çıkarıldı |
+
+Tartışma: TÜR özetinde "on binlerce vatan evladı tek kurşun atmadan" diyor; aynı makale içinde Sarıkamış kenar mahallelerine kadar girilen çarpışmayı da anlatıyor. Senaryoda iki pay birlikte verilir: çok sayıda asker savaşamadan donarak şehit oldu, ama ordu savaşmadan yok olmadı.

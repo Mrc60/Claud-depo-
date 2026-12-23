@@ -1,3 +1,4 @@
+- 188 PLANLANDI: Zernio 6b2c1184463f5a0d963e87d6, 24.12.2026 07:00, YT+TT+IG+FB+Pinterest, video r290, set arastirma/set188.txt (kontrol.py set 0 hata). TikTok kapanış sorusu 07:07 görevi kuruldu. Hesap: 3
 - ONAY 188 yayın: TEK1 23.12 21:2x soru kartında "24 Aralık sabah 07:00 (Önerilen)" (beş platform).
 - ONAY 189 doğrulama: TEK1 23.12 21:2x soru kartında "Doğrula (Önerilen)" (senaryo ayrıca sorulacak). Hesap: 3
 - 188 video r290 kontrol edildi (kontrol.py video 0 hata, panolar gözle açıldı, TESLİM-188-OK-58b2da), TEK1e gönderildi 23.12 21:2x. Kapaklar TEK1 21:16: assets/kapak/188/kapak_normal.png, kapak_tiktok.png. Video onayı + yayın saati soruldu. 189: 5 rapor geldi (21:13), görsel tur 3 sürüyor. Hesap: 3
