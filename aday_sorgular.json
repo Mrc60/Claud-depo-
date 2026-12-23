@@ -1,40 +1,20 @@
 {
  "bolum": "188",
- "tur": "1",
+ "tur": "2",
  "min_w": 500,
  "sorgular": [
-  "Medrese 1900",
-  "Madrasa Turkey 1890s",
-  "Medrese Konya 1901",
-  "Ince Minareli Medrese old photograph",
-  "Sivas medrese 1900",
-  "Erzurum Çifte Minareli Medrese 1900",
-  "Ottoman madrasa students",
-  "softa Constantinople",
-  "Ottoman hodja teacher",
-  "imam Turkey 1920s",
-  "ulema Ottoman 1900",
   "Vasıf Çınar",
-  "Vasıf Bey Maarif",
-  "Ankara 1924",
-  "Sebilürreşad",
-  "Fatih medrese Istanbul 1900",
-  "Darülfünun 1920s",
-  "Koran school Ottoman"
+  "Ottoman madrasa students",
+  "Sivas medrese 1900",
+  "Ince Minareli Medrese",
+  "Ottoman hodja",
+  "Ankara 1924"
  ],
  "incele": [],
  "indir": [
   {
-   "file": "File:Hüseyin Vâsıf Bey.jpg",
-   "ad": "188_vasif"
-  },
-  {
-   "file": "File:John Henry Haynes. Konya's Ince Minareli Medrese. 1901.jpg",
-   "ad": "188_ince_minareli_1901"
-  },
-  {
-   "file": "File:Eski Darülfünun binası.jpg",
-   "ad": "188_eski_darulfunun"
+   "file": "File:Old Erzurum.JPG",
+   "ad": "188_erzurum_eski"
   }
  ]
 }
