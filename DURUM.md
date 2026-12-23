@@ -1,5 +1,7 @@
+- SIRA (TEK1 23.12 20:43 "Bunu unutma sarı kamıştan sonra bunu yapalım"): #188 Medreseler (video onayı bekliyor) → #189 Sarıkamış → #190 Seydibeşir esir kampı → #191 Şakir Zümre. Hesap: 3
+- ONAY 190 konu (Seydibeşir esir kampı, krizol havuzu iddiası): TEK1 23.12 20:43 "sarı kamıştan sonra bunu yapalım". Prompt Sarıkamış bitince. Kesin dil YOK: "bilerek kör ettiler" iddiası 1921 önergesine dayanıyor, trahom açıklaması da var. Hesap: 3
 - ONAY 189 konu + araştırma promptu (Sarıkamış): TEK1 23.12 20:31 "Sarı kamış yapalım bunlardan da seçtiğim 4". Prompt arastirma/189_prompt.txt; görsel tur 1 başlatıldı (konu seçilince prompt + görsel birlikte). Senaryo onayı YOK. Hesap: 3
-- ONAY 190 konu (Şakir Zümre, bomba fabrikası → soba): TEK1 23.12 20:31 "bunlardan da seçtiğim 4". Prompt Sarıkamış'tan sonra. Hesap: 3
+- ONAY 191 konu (Şakir Zümre, bomba fabrikası → soba): TEK1 23.12 20:31 "bunlardan da seçtiğim 4". Prompt Sarıkamış'tan sonra. Hesap: 3
 - 188 ses metinle birebir uyuyor (178 kelime). Sahne panosu TEK1'e gönderildi (arastirma/188_sahne.py, 188_kirp.json). İkinci Meclis binası görselleri (133_meclis2_1926, 134_meclis_bahce) ÇIKTI: Meclis 15 Ekim 1924'e kadar birinci binada, olay Nisan 1924. Yeni tekrarlar 3, 11, 14, 15, 18 için onay bekleniyor; video üretimi onayı YOK. Hesap: 3
 - ONAY 188 ses: TEK1 23.12 20:21 mp3 gönderdi (105,2 sn, dokunulmadı); transkript başlatıldı. Video üretimi için ayrıca sorulacak. Hesap: 3
 - ONAY 188 senaryo v4 + yeni ses kuralı: TEK1 23.12 20:15 "senaryoya bir daha böyle etiketler eklenmesin" (bağırma). Yeni ses bekleniyor. Hesap: 3
