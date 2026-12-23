@@ -1,0 +1,837 @@
+{
+ "series": "Sıradan Değil",
+ "voice": "ana",
+ "takip_cagrisi": false,
+ "surum": 1,
+ "episode": 188,
+ "slug": "medreseler",
+ "title": "Medreseleri kim kapattı?",
+ "youtube_title": "",
+ "youtube_description": "",
+ "sources": [
+  "Resmî Gazete 1924, 430 sayılı kanun",
+  "TBMM Zabıt Ceridesi 3.3.1924 ve 17.4.1924",
+  "Öcal",
+  "Recai Doğan",
+  "Yanardağ"
+ ],
+ "acilis": "MEDRESELERİ\nKİM KAPATTI?",
+ "dis_ses": {
+  "file": "assets/ses/188_medreseler.mp3",
+  "kesimler": [
+   [
+    [
+     0,
+     7.28
+    ]
+   ],
+   [
+    [
+     7.28,
+     11.98
+    ]
+   ],
+   [
+    [
+     11.98,
+     18.72
+    ]
+   ],
+   [
+    [
+     18.72,
+     23.8
+    ]
+   ],
+   [
+    [
+     23.8,
+     28.98
+    ]
+   ],
+   [
+    [
+     28.98,
+     34.66
+    ]
+   ],
+   [
+    [
+     34.66,
+     39.28
+    ]
+   ],
+   [
+    [
+     39.28,
+     44.18
+    ]
+   ],
+   [
+    [
+     44.18,
+     48.86
+    ]
+   ],
+   [
+    [
+     48.86,
+     55.5
+    ]
+   ],
+   [
+    [
+     55.5,
+     60.82
+    ]
+   ],
+   [
+    [
+     60.82,
+     65.38
+    ]
+   ],
+   [
+    [
+     65.38,
+     72.76
+    ]
+   ],
+   [
+    [
+     72.76,
+     77.62
+    ]
+   ],
+   [
+    [
+     77.62,
+     84.94
+    ]
+   ],
+   [
+    [
+     84.94,
+     91.92
+    ]
+   ],
+   [
+    [
+     91.92,
+     97.42
+    ]
+   ],
+   [
+    [
+     97.42,
+     105.17
+    ]
+   ]
+  ]
+ },
+ "segments": [
+  {
+   "say": "Otuz, kırk yıl ders vermiş hocalar. Artık kendi ders verdikleri medreselerin kapısından içeri alınmıyordu.",
+   "caption": "Otuz, kırk yıl ders vermiş hocalar. Artık kendi ders verdikleri medreselerin kapısından içeri alınmıyordu.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Sarıklı hocalar",
+   "bolumler": [
+    {
+     "start": 0,
+     "end": 1.44,
+     "n": 4
+    },
+    {
+     "start": 1.44,
+     "end": 3.58,
+     "n": 4
+    },
+    {
+     "start": 3.58,
+     "end": 5.72,
+     "n": 4
+    },
+    {
+     "start": 5.72,
+     "end": 7.28,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/188_hoca_1873.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.2329,
+     0.2,
+     0.6871,
+     0.86
+    ],
+    "baslik": "Sarıklı ulema ve bir yerli, Osmanlı kıyafetleri albümü (Elbise-i Osmaniyye), 1873 · Commons, kamu malı",
+    "kaynak": "Sarıklı ulema ve bir yerli, Osmanlı kıyafetleri albümü (Elbise-i Osmaniyye), 1873 · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "odak_y": 0.1
+   }
+  },
+  {
+   "say": "Öğrencileri ise köylerine gönderilmişti. 1924 yılında",
+   "caption": "Öğrencileri ise köylerine gönderilmişti. 1924 yılında",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Boş medrese öğrenci odası",
+   "bolumler": [
+    {
+     "start": 7.28,
+     "end": 10.4,
+     "n": 4
+    },
+    {
+     "start": 10.4,
+     "end": 11.98,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/188_gok_medrese_detay.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.2325,
+     0,
+     0.6075,
+     1
+    ],
+    "baslik": "Sivas Gök Medrese'de öğrenci odası · Dosseman, Commons, CC BY-SA 4.0",
+    "kaynak": "Sivas Gök Medrese'de öğrenci odası · Dosseman, Commons, CC BY-SA 4.0",
+    "lisans": "CC BY-SA 4.0",
+    "onay": {
+     "renkli": "TEK1 23.12 (Kullan günümüz yazmana gerek yok)"
+    }
+   }
+  },
+  {
+   "say": "Konya milletvekili Mustafa Feyzi Efendi, Meclis kürsüsünden bu yaşananları anlattı.",
+   "caption": "Konya milletvekili Mustafa Feyzi Efendi, Meclis kürsüsünden bu yaşananları anlattı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "İlk Meclis binası, bayraklı",
+   "bolumler": [
+    {
+     "start": 11.98,
+     "end": 14.16,
+     "n": 4
+    },
+    {
+     "start": 14.16,
+     "end": 16.54,
+     "n": 4
+    },
+    {
+     "start": 16.54,
+     "end": 18.72,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/132_meclis_angora.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.3438,
+     0.06,
+     0.6962,
+     0.92
+    ],
+    "baslik": "Birinci TBMM binası, Ankara (Bain News Service, LOC) · Commons, kamu malı",
+    "kaynak": "Birinci TBMM binası, Ankara (Bain News Service, LOC) · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 23.12 20:49 (Videoya geç: 5'i tekrar görsel, 18 sahne)"
+    }
+   }
+  },
+  {
+   "say": "Çoğumuz medreselerin Tevhid-i Tedrisat Kanunuyla kapatıldığını biliriz.",
+   "caption": "Çoğumuz medreselerin Tevhid-i Tedrisat Kanunu'yla kapatıldığını biliriz.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Medresenin taç kapısı",
+   "bolumler": [
+    {
+     "start": 18.72,
+     "end": 21.5,
+     "n": 4
+    },
+    {
+     "start": 21.5,
+     "end": 23.8,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/188_gok_medrese_on.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.3225,
+     0,
+     0.6975,
+     1
+    ],
+    "baslik": "Sivas Gök Medrese, taç kapı · Dosseman, Commons, CC BY-SA 4.0",
+    "kaynak": "Sivas Gök Medrese, taç kapı · Dosseman, Commons, CC BY-SA 4.0",
+    "lisans": "CC BY-SA 4.0",
+    "onay": {
+     "renkli": "TEK1 23.12 (Kullan günümüz yazmana gerek yok)"
+    }
+   }
+  },
+  {
+   "say": "Ancak kanunun metninde medreselerin kapatılmasına dair açık bir hüküm yoktu.",
+   "caption": "Ancak kanunun metninde medreselerin kapatılmasına dair açık bir hüküm yoktu.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kanunun metni (belge)",
+   "bolumler": [
+    {
+     "start": 23.8,
+     "end": 26.56,
+     "n": 4
+    },
+    {
+     "start": 26.56,
+     "end": 28.28,
+     "n": 4
+    },
+    {
+     "start": 28.28,
+     "end": 28.98,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/175_rg_1924_tevhid.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Resmî Gazete 1924, Tevhid-i Tedrisat Kanunu · resmî belge",
+    "kaynak": "Resmî Gazete 1924, Tevhid-i Tedrisat Kanunu · resmî belge",
+    "lisans": "Kamu malı",
+    "yaklas": {
+     "hedef": [
+      0.2,
+      0.24
+     ],
+     "son": 0.42
+    },
+    "onay": {
+     "tekrar": "TEK1 23.12 (Evet, gerekirse kullan)"
+    }
+   }
+  },
+  {
+   "say": "Medreseler, Maarif Vekâletine, yani Eğitim Bakanlığına devredilmişti.",
+   "caption": "Medreseler, Maarif Vekâleti'ne, yani Eğitim Bakanlığı'na devredilmişti.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Medresenin ön cephesi",
+   "bolumler": [
+    {
+     "start": 28.98,
+     "end": 32.12,
+     "n": 4
+    },
+    {
+     "start": 32.12,
+     "end": 34.66,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/188_cifte_minareli.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.3478,
+     0.0,
+     0.7322,
+     0.9
+    ],
+    "baslik": "Erzurum Çifte Minareli Medrese · Dosseman, Commons, CC BY-SA 4.0",
+    "kaynak": "Erzurum Çifte Minareli Medrese · Dosseman, Commons, CC BY-SA 4.0",
+    "lisans": "CC BY-SA 4.0",
+    "onay": {
+     "renkli": "TEK1 23.12 (Kullan günümüz yazmana gerek yok)"
+    }
+   }
+  },
+  {
+   "say": "Kanunu, milletvekili Vasıf Bey ve arkadaşları teklif etmişti.",
+   "caption": "Kanunu, milletvekili Vasıf Bey ve arkadaşları teklif etmişti.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Vasıf Bey (çizim)",
+   "bolumler": [
+    {
+     "start": 34.66,
+     "end": 36.78,
+     "n": 4
+    },
+    {
+     "start": 36.78,
+     "end": 39.28,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/188_vasif_1923.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0.1706,
+     0,
+     0.7094,
+     0.88
+    ],
+    "baslik": "Vasıf Bey, Resimli Gazete, 22 Aralık 1923 · Commons, kamu malı",
+    "kaynak": "Vasıf Bey, Resimli Gazete, 22 Aralık 1923 · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "odak_y": 0.1
+   }
+  },
+  {
+   "say": "Vasıf Bey birkaç gün sonra Maarif Vekili oldu ve kanunun kabulünden",
+   "caption": "Vasıf Bey birkaç gün sonra Maarif Vekili oldu ve kanunun kabulünden",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Vasıf Bey ortada, çevresinde gençler",
+   "bolumler": [
+    {
+     "start": 39.28,
+     "end": 40.66,
+     "n": 4
+    },
+    {
+     "start": 40.66,
+     "end": 42.26,
+     "n": 4
+    },
+    {
+     "start": 42.26,
+     "end": 44.18,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/188_vasif_altay.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.2813,
+     0,
+     0.6787,
+     1
+    ],
+    "baslik": "Vasıf Çınar ve Altay · Commons, kamu malı",
+    "kaynak": "Vasıf Çınar ve Altay · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "odak_y": 0.1
+   }
+  },
+  {
+   "say": "yalnızca 8 gün sonra illere kapatma emrini gönderdi.",
+   "caption": "yalnızca 8 gün sonra illere kapatma emrini gönderdi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Medrese ve şehir",
+   "bolumler": [
+    {
+     "start": 44.18,
+     "end": 45.98,
+     "n": 4
+    },
+    {
+     "start": 45.98,
+     "end": 48.86,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/188_ince_minareli_1901.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.3415,
+     0,
+     0.6985,
+     1
+    ],
+    "baslik": "Konya İnce Minareli Medrese, 1901 · Commons, kamu malı",
+    "kaynak": "Konya İnce Minareli Medrese, 1901 · Commons, kamu malı",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Sonuç 479 medrese kapatıldı. Ancak asıl tartışma bundan sonra başladı.",
+   "caption": "Sonuç 479 medrese kapatıldı. Ancak asıl tartışma bundan sonra başladı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Süleymaniye ve çevresindeki külliye yapıları",
+   "bolumler": [
+    {
+     "start": 48.86,
+     "end": 52.7,
+     "n": 4
+    },
+    {
+     "start": 52.7,
+     "end": 54.78,
+     "n": 4
+    },
+    {
+     "start": 54.78,
+     "end": 55.5,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/105_suleymaniye_loc.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.3312,
+     0.04,
+     0.7088,
+     0.88
+    ],
+    "baslik": "Süleymaniye Camii ve külliyesi, İstanbul · Library of Congress, kamu malı",
+    "kaynak": "Süleymaniye Camii ve külliyesi, İstanbul · Library of Congress, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 23.12 (Evet, gerekirse kullan)"
+    }
+   }
+  },
+  {
+   "say": "Mecliste söz alan Vasıf Bey, bu medreselerin harap yerlerde bulunduğunu",
+   "caption": "Meclis'te söz alan Vasıf Bey, bu medreselerin harap yerlerde bulunduğunu",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Meclis bahçe kapısı",
+   "bolumler": [
+    {
+     "start": 55.5,
+     "end": 57.6,
+     "n": 4
+    },
+    {
+     "start": 57.6,
+     "end": 59.46,
+     "n": 4
+    },
+    {
+     "start": 59.46,
+     "end": 60.82,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/132_kahn_giris_sb.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.4281,
+     0.02,
+     0.8119,
+     0.94
+    ],
+    "baslik": "Birinci TBMM girişi, Ankara, 1922 · Frédéric Gadmer, Albert Kahn Müzesi, CC BY-SA 4.0 (siyah-beyaz)",
+    "kaynak": "Birinci TBMM girişi, Ankara, 1922 · Frédéric Gadmer, Albert Kahn Müzesi, CC BY-SA 4.0 (siyah-beyaz)",
+    "lisans": "CC BY-SA 4.0",
+    "onay": {
+     "tekrar": "TEK1 23.12 20:49 (Videoya geç: 5'i tekrar görsel, 18 sahne)"
+    }
+   }
+  },
+  {
+   "say": "bazılarında yalnızca bir hocanın ders verdiğini anlattı. Kapatma",
+   "caption": "bazılarında yalnızca bir hocanın ders verdiğini anlattı. Kapatma",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Oturan sarıklı yaşlı adam (çizim)",
+   "bolumler": [
+    {
+     "start": 60.82,
+     "end": 63.2,
+     "n": 4
+    },
+    {
+     "start": 63.2,
+     "end": 65.38,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/188_softa1.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.1174,
+     0,
+     0.8826,
+     0.92
+    ],
+    "baslik": "Bir softa, çizim, 1883 · Commons, kamu malı",
+    "kaynak": "Bir softa, çizim, 1883 · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "odak_y": 0.1
+   }
+  },
+  {
+   "say": "yetkisinin de kendisine kanunla verildiğini savundu. Fakat salondaki vekiller bu sözlere itiraz etti.",
+   "caption": "yetkisinin de kendisine kanunla verildiğini savundu. Fakat salondaki vekiller bu sözlere itiraz etti.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Tutanak: (Hayır, hayır sesleri)",
+   "bolumler": [
+    {
+     "start": 65.38,
+     "end": 67.56,
+     "n": 4
+    },
+    {
+     "start": 67.56,
+     "end": 69.96,
+     "n": 4
+    },
+    {
+     "start": 69.96,
+     "end": 72.76,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/188_tutanak_s820.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "TBMM Zabıt Ceridesi, 17 Nisan 1924, s.820 · TBMM, resmî belge",
+    "kaynak": "TBMM Zabıt Ceridesi, 17 Nisan 1924, s.820 · TBMM, resmî belge",
+    "lisans": "Kamu malı",
+    "yaklas": {
+     "hedef": [
+      0.72,
+      0.85
+     ],
+     "son": 0.42
+    }
+   }
+  },
+  {
+   "say": "Erzurum milletvekili Ziyaettin Efendi ise çok açık konuştu. Kanunda",
+   "caption": "Erzurum milletvekili Ziyaettin Efendi ise çok açık konuştu. Kanunda",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Meclis salonu, sıralar ve kürsü",
+   "bolumler": [
+    {
+     "start": 72.76,
+     "end": 74.94,
+     "n": 4
+    },
+    {
+     "start": 74.94,
+     "end": 77.62,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/137_tbmm_salon_1922_sb.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.3582,
+     0.04,
+     0.7418,
+     0.96
+    ],
+    "baslik": "Birinci TBMM oturum salonu, Ankara, 1922 · Frédéric Gadmer, Albert Kahn Müzesi, CC BY-SA 4.0 (siyah-beyaz)",
+    "kaynak": "Birinci TBMM oturum salonu, Ankara, 1922 · Frédéric Gadmer, Albert Kahn Müzesi, CC BY-SA 4.0 (siyah-beyaz)",
+    "lisans": "CC BY-SA 4.0",
+    "onay": {
+     "tekrar": "TEK1 23.12 20:49 (Videoya geç: 5'i tekrar görsel, 18 sahne)"
+    }
+   }
+  },
+  {
+   "say": "medreselerin kapatılmasına dair hiçbir kayıt yoktu. Kapatmanın düzeltilmesi için verilen teklif ise reddedildi.",
+   "caption": "medreselerin kapatılmasına dair hiçbir kayıt yoktu. Kapatmanın düzeltilmesi için verilen teklif ise reddedildi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Meclis terasında mebuslar",
+   "bolumler": [
+    {
+     "start": 77.62,
+     "end": 80.08,
+     "n": 4
+    },
+    {
+     "start": 80.08,
+     "end": 82.7,
+     "n": 4
+    },
+    {
+     "start": 82.7,
+     "end": 84.94,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/133_kahn_teras_sb.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.4281,
+     0.04,
+     0.8119,
+     0.96
+    ],
+    "baslik": "Birinci TBMM, terasta mebuslar, Ankara, 1922 · Frédéric Gadmer, Albert Kahn Müzesi, CC BY-SA 4.0 (siyah-beyaz)",
+    "kaynak": "Birinci TBMM, terasta mebuslar, Ankara, 1922 · Frédéric Gadmer, Albert Kahn Müzesi, CC BY-SA 4.0 (siyah-beyaz)",
+    "lisans": "CC BY-SA 4.0",
+    "onay": {
+     "tekrar": "TEK1 23.12 20:49 (Videoya geç: 5'i tekrar görsel, 18 sahne)"
+    }
+   }
+  },
+  {
+   "say": "Demek ki kanun medreseleri bakanlığa devretti, kapatma emrini ise bakanlık verdi.",
+   "caption": "Demek ki kanun medreseleri bakanlığa devretti, kapatma emrini ise bakanlık verdi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Süleymaniye'nin kemerli yan cephesi",
+   "bolumler": [
+    {
+     "start": 84.94,
+     "end": 87.4,
+     "n": 4
+    },
+    {
+     "start": 87.4,
+     "end": 89.96,
+     "n": 4
+    },
+    {
+     "start": 89.96,
+     "end": 91.84,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/127_suleymaniye_kulliye.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.4104,
+     0.03,
+     0.8296,
+     0.97
+    ],
+    "baslik": "Süleymaniye, yan cephe, eski fotoğraf · Commons, kamu malı",
+    "kaynak": "Süleymaniye, yan cephe, eski fotoğraf · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 23.12 (Evet, gerekirse kullan)"
+    }
+   }
+  },
+  {
+   "say": "Sizce medreseler kapatılmalı mıydı, yoksa düzeltilip yaşatılmalı mıydı?",
+   "caption": "Sizce medreseler kapatılmalı mıydı, yoksa düzeltilip yaşatılmalı mıydı?",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Genç medrese öğrencisi (çizim)",
+   "bolumler": [
+    {
+     "start": 91.92,
+     "end": 94.6,
+     "n": 4
+    },
+    {
+     "start": 94.6,
+     "end": 97.42,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/188_softa2.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.2078,
+     0,
+     0.7922,
+     0.93
+    ],
+    "baslik": "Bir softa, çizim, 1883 · Commons, kamu malı",
+    "kaynak": "Bir softa, çizim, 1883 · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "odak_y": 0.1
+   }
+  },
+  {
+   "say": "Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "caption": "Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Sarıklı, ak sakallı ulema (gravür)",
+   "bolumler": [
+    {
+     "start": 97.42,
+     "end": 100.58,
+     "n": 4
+    },
+    {
+     "start": 100.58,
+     "end": 103.0,
+     "n": 4
+    },
+    {
+     "start": 103.0,
+     "end": 105.17,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/170_ulema1878.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.1894,
+     0,
+     0.8106,
+     0.93
+    ],
+    "baslik": "Osmanlı ulemâsı, gravür, 1878 · Commons, kamu malı",
+    "kaynak": "Osmanlı ulemâsı, gravür, 1878 · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "odak_y": 0.1,
+    "onay": {
+     "tekrar": "TEK1 23.12 20:49 (Videoya geç: 5'i tekrar görsel, 18 sahne)"
+    }
+   }
+  }
+ ],
+ "notlar": []
+}

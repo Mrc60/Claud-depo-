@@ -1,3 +1,4 @@
+- ONAY 188 video üretimi + 5 tekrar görsel (sahne 3,11,14,15,18): TEK1 23.12 20:49 "Videoya geç" (soru: panodaki 18 sahneyle, 5 tekrar görsel, üreteyim mi). Hesap: 3
 - SIRA (TEK1 23.12 20:43 "Bunu unutma sarı kamıştan sonra bunu yapalım"): #188 Medreseler (video onayı bekliyor) → #189 Sarıkamış → #190 Seydibeşir esir kampı → #191 Şakir Zümre. Hesap: 3
 - ONAY 190 konu (Seydibeşir esir kampı, krizol havuzu iddiası): TEK1 23.12 20:43 "sarı kamıştan sonra bunu yapalım". Prompt Sarıkamış bitince. Kesin dil YOK: "bilerek kör ettiler" iddiası 1921 önergesine dayanıyor, trahom açıklaması da var. Hesap: 3
 - ONAY 189 konu + araştırma promptu (Sarıkamış): TEK1 23.12 20:31 "Sarı kamış yapalım bunlardan da seçtiğim 4". Prompt arastirma/189_prompt.txt; görsel tur 1 başlatıldı (konu seçilince prompt + görsel birlikte). Senaryo onayı YOK. Hesap: 3

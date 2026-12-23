@@ -175,6 +175,7 @@ Yeni konu/görsel seçmeden önce buraya bak: konu tekrarı ve görsel tekrarı.
 | 183 | Yasak İsimler | ÇOCUĞUNA BU ADI / KOYAMAZSIN | 18 |
 | 186 | Kocatepe | BİZİ / VURMAYIN | 18 |
 | 187 | Çerkez Ethem | HAİN Mİ / KAHRAMAN MI | 19 |
+| 188 | Medreseleri kim kapattı? | MEDRESELERİ / KİM KAPATTI? | 18 |
 
 ## Birden fazla bölümde kullanılan görseller
 
@@ -199,6 +200,7 @@ Yeni konu/görsel seçmeden önce buraya bak: konu tekrarı ve görsel tekrarı.
 - 058_aym_bina.jpg: 058, 183
 - 058_nufus_cuzdani.jpg: 058, 183
 - 063_gelin_at.jpg: 063, 137
+- 063_meclis1921.jpg: 063, 187
 - 066_dukkan2.jpg: 066, 122
 - 067_pasaport.jpg: 067, 133
 - 075_tbmm_salon_1922.jpg: 075, 133
@@ -240,6 +242,7 @@ Yeni konu/görsel seçmeden önce buraya bak: konu tekrarı ve görsel tekrarı.
 - 102_koylu_yasli.jpg: 102, 177, 179
 - 102_tbmm_dua.jpg: 102, 158, 187
 - 105_inonu2.jpg: 105, 182
+- 105_suleymaniye_loc.jpg: 105, 188
 - 106_ankara1940.jpg: 106, 180
 - 107_kadin_isciler.jpg: 107, 152
 - 110_galata_hamal.jpg: 110, 122
@@ -257,13 +260,16 @@ Yeni konu/görsel seçmeden önce buraya bak: konu tekrarı ve görsel tekrarı.
 - 126_iki_kadin_litografi.jpg: 126, 160
 - 126_koy_kadinlar.jpg: 126, 137, 160
 - 126_noter_nikah_rorbye.jpg: 126, 150, 160
+- 127_suleymaniye_kulliye.jpg: 127, 188
 - 128_1953_heyet.jpg: 128, 181
 - 130_tren_istasyon.jpg: 130, 180
+- 132_meclis_angora.jpg: 132, 188
 - 133_ethem_mk1920.jpg: 133, 187
 - 133_meclis2_1926.jpg: 133, 137
 - 134_vagon_personel.jpg: 134, 180
 - 136_kuvayi_milliye_1919.jpg: 136, 187
 - 136_milisler_1920.jpg: 136, 187
+- 137_tbmm_salon_1922_sb.jpg: 137, 188
 - 144_ismet_portre.jpg: 144, 149
 - 144_istiklal_heyet.jpg: 144, 149
 - 146_siper_piyade.jpg: 146, 181
@@ -273,11 +279,14 @@ Yeni konu/görsel seçmeden önce buraya bak: konu tekrarı ve görsel tekrarı.
 - 150_tbmm_bina.jpg: 157, 171
 - 150_tbmm_genelkurul.jpg: 150, 171, 183
 - 150_tbmm_genelkurul2.jpg: 150, 171, 183
+- 158_izmir_genel.jpg: 158, 187
 - 158_meclis_1920.jpg: 158, 187
 - 164_meclis_bina.jpg: 164, 183
+- 170_ulema1878.jpg: 170, 188
 - 175_bakirkoy_1931_sb.jpg: 175, 179
 - 175_gazi_bina.jpg: 175, 179
 - 175_gazi_ders.jpg: 175, 179
+- 175_rg_1924_tevhid.jpg: 175, 188
 - File:An early Republican family, 1920s. (15001811137).jpg: 026, 028
 - File:Atatürk'ün 993 814 seri numaralı nüfus cüzdanı.jpg: 021, 024
 - File:CH-NB - Türkei, Anatolien- Menschen - Annemarie Schwarzenbach - SLA-Schwarzenbach-A-5-02-189.jpg: 037, 039
@@ -472,4 +481,5 @@ Yeni konu/görsel seçmeden önce buraya bak: konu tekrarı ve görsel tekrarı.
 - **182 Johnson Mektubu**: 105_inonu2.jpg, 182_lbj_beyazsaray_1964_sb.jpg, 182_inonu_eshkol_1964_sb.jpg, 182_bm_fin_kibris_1964.jpg, 182_unficyp_harita_1964.jpg, 096_inonu.jpg, 182_lbj_telefon_1964.jpg, 182_rusk_eshkol_1964_sb.jpg, 182_nato_bakanlar_lahey_1964.jpg, 182_rusk_nato_lahey_1964.jpg, 182_ball_eshkol_1964_sb.jpg, 182_erkin_nato_lahey_1964b.jpg, 080_kucuk.jpg, 182_lbj_oval_1966.jpg, 182_erkin_nato_lahey_1964a.jpg, 182_bm_fin_helsinki_1964.jpg, 182_makarios_1962.jpg
 - **183 Yasak İsimler**: 091_anne_cocuk.jpg, 058_nufus_cuzdani.jpg, 164_meclis_bina.jpg, 183_rg1972_m16.jpg, 078_cuzdan_pembe_916.jpg, 183_mm1972_s147.jpg, 091_cocuklar.jpg, 091_cuzdan_mubadil.jpg, 115_cuzdan_mavi.jpg, 150_tbmm_genelkurul2.jpg, 150_tbmm_genelkurul.jpg, 078_cuzdan_mavi_916.jpg, 091_kadinlar.jpg, 115_cuzdan_pembe.jpg, 150_mahkeme_turkiye_renkli.jpg, 058_aym_bina.jpg, 091_anne_yakin.jpg, 091_cuzdan_vitrin.jpg
 - **186 Kocatepe**: 186_harwood_1961.jpg, 186_muze_maket.jpg, 080_uydu1974b_916.jpg, 186_forrest_1965.jpg, 186_sisco_1970.jpg, 186_harwood_1960.jpg, 186_f100_2020.jpg, 186_harwood_1965.jpg, 186_f104_1991.jpg, 186_forrest_1967_sb.jpg, 186_adatepe_seref_defteri.jpg, 186_roan_1967.jpg, 186_harwood_1945.jpg, 186_andromeda.jpg, 080_uydu1974.jpg, 186_tbmm_1977_s146.jpg, 186_harwood_6272.jpg, 186_anit_mersin.jpg
-- **187 Çerkez Ethem**: 133_ethem_mk1920.jpg, 123_bnf_angora_yol.jpg, 187_izmir_iskele1919.jpg, 136_milisler_1920.jpg, 158_meclis_1920.jpg, 187_yahya_galip.jpg, 187_mk_ismet_teftis.jpg, 187_ismet_album.jpg, 102_tbmm_dua.jpg, 123_meclis_1921.jpg, 187_zabit_1921.jpg, 187_cerkes_suvari.jpg, 187_ethem_derekoy_sb.jpg, 187_izmir1919.jpg, 187_af_kanunu_1938.jpg, 187_amman_otel.jpg, 187_amman1933.jpg, 136_kuvayi_milliye_1919.jpg, 187_meclis_acilis.jpg
+- **187 Çerkez Ethem**: 133_ethem_mk1920.jpg, 123_bnf_angora_yol.jpg, 187_izmir_iskele1919.jpg, 136_milisler_1920.jpg, 158_meclis_1920.jpg, 187_yahya_galip.jpg, 187_mk_ismet_teftis.jpg, 187_ismet_album.jpg, 102_tbmm_dua.jpg, 123_meclis_1921.jpg, 187_zabit_1921.jpg, 187_cerkes_suvari.jpg, 187_ethem_derekoy_sb.jpg, 158_izmir_genel.jpg, 187_af_kanunu_1938.jpg, 187_amman_otel.jpg, 187_amman1933.jpg, 136_kuvayi_milliye_1919.jpg, 063_meclis1921.jpg
+- **188 Medreseleri kim kapattı?**: 188_hoca_1873.jpg, 188_gok_medrese_detay.jpg, 132_meclis_angora.jpg, 188_gok_medrese_on.jpg, 175_rg_1924_tevhid.jpg, 188_cifte_minareli.jpg, 188_vasif_1923.jpg, 188_vasif_altay.jpg, 188_ince_minareli_1901.jpg, 105_suleymaniye_loc.jpg, 132_kahn_giris_sb.jpg, 188_softa1.jpg, 188_tutanak_s820.jpg, 137_tbmm_salon_1922_sb.jpg, 133_kahn_teras_sb.jpg, 127_suleymaniye_kulliye.jpg, 188_softa2.jpg, 170_ulema1878.jpg
