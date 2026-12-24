@@ -2,73 +2,16 @@
  "bolum": "190",
  "tur": "2",
  "min_w": 400,
- "sorgular": [
-  "Erzincan earthquake 1939",
-  "İsmet İnönü 1939",
-  "İsmet İnönü tren",
-  "İsmet İnönü 1941",
-  "Turkish prisoners 1930s",
-  "mahkûm hapishane 1930",
-  "Ottoman prison photograph",
-  "Sinop cezaevi",
-  "earthquake ruins Turkey 1940",
-  "snow plough train Turkey",
-  "Sivas 1930s",
-  "Kemah istasyon",
-  "Tokat 1930s",
-  "Turkish soldiers 1940",
-  "Kızılay 1940"
- ],
- "incele": [
-  "File:Le Miroir, n°141 (p.13) (erzindjian).jpg",
-  "File:Arménie Kurdistan. Erzingian grande place - (mission) Grenard ; (photogr.) Grenard ; (photogr. reprod. par) Molteni (pour la conférence donnée par) Grenard - btv1b531675265.jpg",
-  "File:Arménie Kurdistan. L'Euphrate près Erzingian - (mission) Grenard ; (photogr.) Grenard ; (photogr. reprod. par) Molteni (pour la conférence donnée par) Grenard - btv1b53167549b.jpg",
-  "File:İsmet İnönü ve Refik Saydam, 1939.jpg",
-  "File:Hulusi Alatas saglik bakani iken basbakan Celal-Bayarla.jpg",
-  "File:Ali Fethi Okyar.jpg",
-  "File:Refik Saydam.jpg"
- ],
+ "sorgular": [],
+ "incele": [],
  "indir": [
   {
-   "file": "File:Le Miroir, n°141 (p.13) (erzindjian).jpg",
-   "ad": "190_erzincan_1916"
+   "file": "File:Stairs-1884206 02.jpg",
+   "ad": "190_sinop_kogus"
   },
   {
-   "file": "File:Arménie Kurdistan. Erzingian grande place - (mission) Grenard ; (photogr.) Grenard ; (photogr. reprod. par) Molteni (pour la conférence donnée par) Grenard - btv1b531675265.jpg",
-   "ad": "190_erzincan_meydan"
-  },
-  {
-   "file": "File:Arménie Kurdistan. L'Euphrate près Erzingian - (mission) Grenard ; (photogr.) Grenard ; (photogr. reprod. par) Molteni (pour la conférence donnée par) Grenard - btv1b53167549b.jpg",
-   "ad": "190_firat_erzincan"
-  },
-  {
-   "file": "File:İsmet İnönü ve Refik Saydam, 1939.jpg",
-   "ad": "190_inonu_saydam_1939"
-  },
-  {
-   "file": "File:Hulusi Alatas saglik bakani iken basbakan Celal-Bayarla.jpg",
-   "ad": "190_alatas"
-  },
-  {
-   "file": "File:Ali Fethi Okyar.jpg",
-   "ad": "190_okyar"
-  },
-  {
-   "file": "File:Refik Saydam.jpg",
-   "ad": "190_saydam"
+   "file": "File:Sinop Tarihî Cezaevi - Islahevi.jpg",
+   "ad": "190_sinop_bina"
   }
- ],
- "pdf_tara": {
-  "sorgular": [
-   "Vakit 1940",
-   "Vakit 1940 sonkanun",
-   "Vakit 1940 ikincikânun",
-   "Tan 1940",
-   "Akşam 1940 ikincikanun",
-   "Son Posta 1940",
-   "Cumhuriyet 1940 zelzele"
-  ],
-  "sayfa_gen": 420,
-  "en_fazla_dosya": 0
- }
+ ]
 }

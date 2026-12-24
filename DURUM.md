@@ -1,3 +1,4 @@
+- ONAY 190 temsili görsel: TEK1 24.12 22:36 kart "Sinop 2 ve 3 (Önerilen)" (altında "Sinop Cezaevi, temsili (günümüz)" yazısı). Senaryo: TEK1 "Değişiklik yazacağım", metni bekleniyor. Hesap: 3
 - 190 görsel tur 2 bitti (24.12 21:0x): 127 aday, 21 kullanılabilir (5 belge), 4 temsili Sinop Cezaevi adayı TEK1 onayı bekliyor; enkaz/mahkûm fotoğrafı yok. Senaryo onayı da bekleniyor. Hesap: 3
 - ONAY 190 senaryo: TEK1 24.12 20:53 "Tamam senaryoya neden geçmedin". Senaryo v1 arastirma/190_senaryo.txt, TEK1 onayı bekliyor. Hesap: 3
 - 190 görsel tur 1: 69 aday, 22 kullanılabilir (5 belge), enkaz/mahkûm fotoğrafı yok. Tur 2 başladı (cevapsız 2 sorgu + Ocak 1940 gazeteleri; onay 19:45 "Tara"). Hesap: 3
