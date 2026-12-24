@@ -9,7 +9,6 @@ Kısaltmalar (ben okudum): ZC18 = TBMM ZC D.VI C.7 İ.18, 27.12.1939, s.126-128 
 - Mahkûmlar kaçma imkânı varken kaçmadı, enkazdan insan kurtardı (hükümet gerekçesi). anahtar: kaçmadı
 - Resmî telgraf: "vaktile ... bir can yakmışlarsa da Erzincan yer sarsıntısı felâketinde bin can kurtardıkları". anahtar: bin can
 - Tam af istendi, Meclis reddetti: beşte dört. anahtar: beşte dördü
-- İmralı'dan gönderilenler kendi ekmeklerini kurtardıklarına verdi (İçişleri Bakanı). anahtar: ekmek
 - en acı gerçek: Oğlunu kaybeden ana başını İnönü'nün omzuna koydu; aileleri enkazda kalan mahkûmlar başkalarını kurtarıyordu. anahtar: ailelerinin
 
 ## Doğrulama
@@ -33,3 +32,5 @@ Kısaltmalar (ben okudum): ZC18 = TBMM ZC D.VI C.7 İ.18, 27.12.1939, s.126-128 
 - İmralı mahkûmlarının ekmeği: ZC23 s.39 (Öztrak); EVS İmralı'dan nakli doğrular.
 - 241 kişi yalnız Erzincan'dan değil: Erzincan, Şebinkarahisar, Alucra, Fatsa, Erbaa, Niksar (ZC42). EVS "Erzincan cezaevinde 241" der, tutanakla çelişir.
 - İlk imdat treni: Vakit 30.12.1939 s.5, Erzurum/Erzincan 29 (A.A.) haberi trenin vardığını yazar (gözle okudum); rapor 4'teki Akşam ile uyumlu. Kesin saat yok.
+- EKMEK (İmralı mahkûmları ekmeğini verdi): yalnız Öztrak'ın 10.1.1940 konuşması; ikinci kaynak bulunamadı, senaryodan çıktı, TEK1'e söylendi.
+- Savcı İzzet Akçal'a verilen kaçmama sözü, akşam sayımları ve İnönü'nün trenine alınan mahkûm: Yavuz 2015, dayanağı Hürriyet 18.8.1999 ve Cumhuriyet 6.1.1940 (aktarım); tek zincir, senaryoya girmedi.

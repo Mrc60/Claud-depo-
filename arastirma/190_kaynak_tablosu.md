@@ -8,6 +8,7 @@ HAC = İlhan Haçin 2014, atamdergi.gov.tr/tam-metin/58/tur — ben okudum (ilgi
 DOG = Doğan ve Doğan 2023, dergipark.org.tr/tr/download/article-file/3495408 — ben okudum (ilgili bölümler)
 EVS = Mehmet Evsile 2017, dergipark.org.tr/tr/download/article-file/1520801 — ben okudum (ilgili bölümler)
 KAN = Kandilli Rasathanesi Büyük Depremler listesi — ben okudum
+YAV = Can Yavuz, TBB Dergisi 119, 2015, s.87-96, tbbdergisi.barobirlik.org.tr (ViewPDF 1489) — ben okudum (WebFetch aracıyla, özet biçiminde)
 VAK = Vakit gazetesi, 28-31 Aralık 1939, Wikimedia Commons — ben okudum (manşetler ve ilgili haberler)
 
 | cümle | kaynak | kaynaktaki ifade |
@@ -23,9 +24,8 @@ VAK = Vakit gazetesi, 28-31 Aralık 1939, Wikimedia Commons — ben okudum (man�
 | Erzincanda ise enkazın başında askerler ve mahkûmlar vardı. | ZCC, ZCB | askerler: "gelen askerlerle enkaz altında kalanların kurtarılmasına"; mahkûmlar: ZCB gerekçe |
 | O mahkûmlar, kendi ailelerinin yaşayıp yaşamadığını bile bilmiyordu. | ZCB, ZCA | "ailelerinin meçhul akibeti bile kendilerini ... menetmemiştir"; ZCA: aileleri de felakete uğramış |
 | Yine de başkalarını kurtarmak için canlarını tehlikeye attılar. | ZCB, DOG | "kendilerini tehlikeye koyarak" |
-| İmralıdan getirilen mahkûmlar da enkazda çalıştı. | ZCA, EVS | "İmralıdan Erzincana gönderilmiş olan mevkuflar"; EVS: İmralı'dan nakledilenlerin katkısı |
-| İçişleri Bakanı, onların kendi ekmeklerini enkazdan çıkardıkları insanlara verdiğini anlattı. | ZCA | "kendi ekmeklerini kurtardıkları kardeşlerine veriyorlardı" (Öztrak'ın sözü; sahibine dayandırıldı, birincil tutanak) + ZCA, EVS çalışmayı doğrular |
-| Ankaraya çekilen resmî telgrafta şu yazıyordu: Vaktiyle bir can yakmış olsalar da, Erzincanda bin can kurtardılar. | ZCB (S.103 s.3), ZCB (s.117 Fırat) | "vaktile her ne sebeb ve suretle olursa olsun bir can yakmışlarsa da Erzincan yer sarsıntısı felâketinde bin can kurtardıkları"; Fırat: "can acıtmışlardır, fakat buna mukabil yüzlerce can kurtarmak" (sadeleştirildi) |
+| İmralıdan getirilen mahkûmlar da yardıma koştu, yaralıları toprağın altından çıkardı. | ZCA, EVS | ZCA: "Enkaz altından felâketzedeleri çıkarıyorlar"; EVS: "İmralı'dan nakledilmiş olan mahkûmların yaralıları toprak altından çıkarmakta katkıları" |
+| Ankaraya çekilen resmî telgrafta şu yazıyordu: Vaktiyle bir can yakmış olsalar da, Erzincanda bin can kurtardılar. | ZCB, YAV | "vaktile her ne sebeb ve suretle olursa olsun bir can yakmışlarsa da Erzincan yer sarsıntısı felâketinde bin can kurtardıkları"; Fırat: "can acıtmışlardır, fakat buna mukabil yüzlerce can kurtarmak" (sadeleştirildi); YAV s.89: 31.12.1939 telgrafında bin kişiyi kurtardıkları bildirilmiş |
 | Yaklaşık dört ay sonra konu Meclise geldi. | ZCB, RGZ | 19.4.1940 |
 | Erzincan Milletvekili Salih Başotaç, bu mahkûmların cezasının tamamen silinmesini istedi. | ZCB, DOG | "cezalarının tamamen affini istirham ediyorum" |
 | Ancak Adalet Bakanı karşı çıktı. | ZCB, DOG | Okyar'ın kürsü konuşması |
