@@ -79,7 +79,7 @@ Hiçbir fikrin bilgisi doğrulanmadı; görsel taraması yapılmadı. Sıra TEK1
 |---|---|---|---|---|
 | 60 | Öğretmenler Günü / Başöğretmen | 24 Kasım | 22 Kasım 09:00 (Hesap 2'de kurulu) | AÇIK; 035_unvan ile tekrar kontrolü yapılacak |
 | 61 | Sarıkamış Harekâtı | 21-22 Aralık | 19 Aralık (Hesap 1'de kurulu, CLAUDE.md 11) | SEÇİLDİ #189 (TEK1 23.12.2026 20:31) |
-| 62 | 1939 Erzincan depremi (27 Aralık 1939) | 26-27 Aralık | 24 Aralık (Hesap 1'de kurulu) | AÇIK |
+| 62 | 1939 Erzincan depremi (27 Aralık 1939) | 26-27 Aralık | 24 Aralık (Hesap 1'de kurulu) | SEÇİLDİ #190 (TEK1 24.12.2026) |
 | 63 | 17 Ağustos 1999 Marmara depremi | 17 Ağustos 2027 | yok, kurulmadı | AÇIK; 1999 fotoğrafları ajans/gazete telifli, serbest lisanslı görsel aranmalı |
 
 ## YEDEK FİKİRLER (30.11.2026, Hesap 2)
@@ -116,7 +116,7 @@ Hiçbir fikrin bilgisi doğrulanmadı; görsel taraması yapılmadı. Sıra TEK1
 | 96 | İlk Türk kadın doktor Safiye Ali | ÖNERİLDİ 01.12, seçilmedi |
 | 97 | Lozan "100 yıl sonra bitecek / gizli maddeler" efsanesi | ÖNERİLDİ 01.12, seçilmedi |
 | 98 | Kurtuluş Savaşı'nda Sovyet altını | ÖNERİLDİ 01.12, seçilmedi |
-| 99 | Şehzade Mustafa neden boğduruldu (Hürrem, Rüstem Paşa, Kanuni) | ÖNERİLDİ 01.12, seçilmedi |
+| 99 | Şehzade Mustafa neden boğduruldu (Hürrem, Rüstem Paşa, Kanuni) | SAKLA (TEK1 24.12.2026 20:11 "o da içerik olur unutmayalım"); kanalda yapılmadı, sırası henüz verilmedi |
 | 100 | Sultan Abdülaziz: intihar mı cinayet mi (1876, 1881 Yıldız Mahkemesi) | ÖNERİLDİ 01.12, seçilmedi |
 | 101 | Mimar Sinan'ın kafatası neden mezardan çıkarıldı (1935) | KAYITLI (TEK1 01.12: "2 kaydet"); FB riski orta (ırk araştırması, erken Cumhuriyet); doğrulama/görsel yapılmadı |
 | 102 | Vaka-i Hayriye (1826): hayırlı olay mı katliam mı | ÖNERİLDİ 01.12, seçilmedi |
@@ -192,5 +192,5 @@ Bilgiler henüz doğrulanmadı. Sıra TEK1'in kararı. Görsel: Commons taramas�
 | 162 | EMİNSU: 1960'ta emekli edilen 235 general ve 4000'den fazla subay | ÖNERİLDİ 22.12.2026 21:2x (Hesap 3); OMÜ tezi + DergiPark görünüyor (okunmadı), görsel taranmadı; darbe konusu, FB orta risk |
 | 163 | Refah faciası 1941: 200 kişilik askerî kafile, torpil, 168 kayıp; şehit sayılma kanunu 1951 (5795) | ÖNERİLDİ 23.12.2026 20:3x (Hesap 3, #186 benzeri); AAMD + DergiPark özetleri görüldü (tam metin okunmadı), görsel taranmadı |
 | 164 | Dumlupınar denizaltısı 1953: 81 şehit; Türk komutana kaptandan ağır ceza iddiası (tek haber kaynağı) | ÖNERİLDİ 23.12.2026 20:3x (Hesap 3); okunmadı, görsel taranmadı |
-| 165 | Şakir Zümre: bomba fabrikası soba fabrikasına döndü (#99, #130, #141 ile aynı tür, konu ayrı) | SEÇİLDİ #191 (TEK1 23.12.2026 20:31); ÖNERİLDİ 23.12 (Hesap 3); okunmadı, görsel taranmadı |
-| 166 | Seydibeşir esir kampı (Mısır): krizol havuzunda 15 bin Türk esirin kör edildiği iddiası; 1921 TBMM önergesi, tıbbî açıklama trahom/pellagra; Kızılhaç raporu 1917 (Gutenberg 10589) | SEÇİLDİ #190 (TEK1 23.12.2026 20:43, kendi fikri); kontrol: kanalda yok; kaynak özetleri görüldü, okunmadı; görsel taranmadı (Kızılhaç raporunda fotoğraf var olabilir) |
+| 165 | Şakir Zümre: bomba fabrikası soba fabrikasına döndü (#99, #130, #141 ile aynı tür, konu ayrı) | SEÇİLDİ #192 (TEK1 23.12.2026 20:31); ÖNERİLDİ 23.12 (Hesap 3); okunmadı, görsel taranmadı |
+| 166 | Seydibeşir esir kampı (Mısır): krizol havuzunda 15 bin Türk esirin kör edildiği iddiası; 1921 TBMM önergesi, tıbbî açıklama trahom/pellagra; Kızılhaç raporu 1917 (Gutenberg 10589) | SEÇİLDİ #191 (TEK1 23.12.2026 20:43, kendi fikri); kontrol: kanalda yok; kaynak özetleri görüldü, okunmadı; görsel taranmadı (Kızılhaç raporunda fotoğraf var olabilir) |
