@@ -1,3 +1,4 @@
+- 190 PLANLANDI: Zernio 6b2d9a4521d50afafeeca3e6, 25.12.2026 06:50, YT+TT+IG+FB+Pinterest, video r294, TESLİM-190-OK-7dcec3, set arastirma/set190.txt. TikTok kapanış sorusu 06:57 görevi kuruldu. Hesap: 3
 - ONAY 190 planlama: TEK1 25.12 01:11 "190 videoyu sabah 06 50 ye planla dikkatli ol kuralsız hareket etme". Hesap: 3
 - ONAY 191 görsel taraması: TEK1 25.12 01:08 "Başla" (soru: "görsel taramasına başlayayım mı?"). Tur 1, 29 sorgu + 2 indirme. Hesap: 3
 - 191 rapor kontrolü: TEK1 25.12 01:05 dört raporu dosya olarak gönderdi (söz yok). Not arastirma/191_seydibesir.md. Senaryo ve görsel taraması TEK1 sözü bekliyor. 190: TEK1 01:05 "Videoya karar vereceğim", planlama yok. Hesap: 3
