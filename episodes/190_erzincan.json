@@ -1,0 +1,1116 @@
+{
+ "series": "Sıradan Değil",
+ "voice": "ana",
+ "takip_cagrisi": false,
+ "surum": 1,
+ "acilis_y": 360,
+ "episode": 190,
+ "slug": "erzincan",
+ "title": "Erzincan depreminde mahkûmlar neden kaçmadı?",
+ "youtube_title": "",
+ "youtube_description": "",
+ "sources": [
+  "TBMM Zabıt Ceridesi, 10 Ocak ve 19 Nisan 1940",
+  "Resmî Gazete 4494",
+  "Haçin 2014 (ATAM Dergisi)",
+  "Doğan ve Doğan 2023",
+  "Evsile 2017",
+  "Kandilli Rasathanesi",
+  "Vakit, 28-31 Aralık 1939"
+ ],
+ "acilis": "MAHKÛMLAR KAÇMADI\nENKAZA KOŞTU",
+ "dis_ses": {
+  "file": "assets/ses/190_erzincan.mp3",
+  "kesimler": [
+   [
+    [
+     0,
+     7.0
+    ]
+   ],
+   [
+    [
+     7.0,
+     13.4
+    ]
+   ],
+   [
+    [
+     13.4,
+     18.35
+    ]
+   ],
+   [
+    [
+     18.35,
+     24.95
+    ]
+   ],
+   [
+    [
+     24.95,
+     29.55
+    ]
+   ],
+   [
+    [
+     29.55,
+     34.2
+    ]
+   ],
+   [
+    [
+     34.2,
+     38.7
+    ]
+   ],
+   [
+    [
+     38.7,
+     43.35
+    ]
+   ],
+   [
+    [
+     43.35,
+     48.15
+    ]
+   ],
+   [
+    [
+     48.15,
+     53.3
+    ]
+   ],
+   [
+    [
+     53.3,
+     57.85
+    ]
+   ],
+   [
+    [
+     57.85,
+     62.55
+    ]
+   ],
+   [
+    [
+     62.55,
+     68.2
+    ]
+   ],
+   [
+    [
+     68.2,
+     74.25
+    ]
+   ],
+   [
+    [
+     74.25,
+     79.55
+    ]
+   ],
+   [
+    [
+     79.55,
+     84.55
+    ]
+   ],
+   [
+    [
+     84.55,
+     89.55
+    ]
+   ],
+   [
+    [
+     89.55,
+     94.6
+    ]
+   ],
+   [
+    [
+     94.6,
+     99.95
+    ]
+   ],
+   [
+    [
+     99.95,
+     104.75
+    ]
+   ],
+   [
+    [
+     104.75,
+     112.0
+    ]
+   ],
+   [
+    [
+     112.0,
+     119.72
+    ]
+   ]
+  ]
+ },
+ "segments": [
+  {
+   "say": "Deprem, birçok cezaevini de yıkmıştı. Mahkûmların kaçmasını engelleyecek hiçbir şey kalmamıştı.",
+   "caption": "Deprem, birçok cezaevini de yıkmıştı. Mahkûmların kaçmasını engelleyecek hiçbir şey kalmamıştı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Taş cezaevi binası, demir parmaklıklı pencereler ve açık kapı",
+   "bolumler": [
+    {
+     "start": 0,
+     "end": 3.18,
+     "n": 5
+    },
+    {
+     "start": 3.18,
+     "end": 5.08,
+     "n": 3
+    },
+    {
+     "start": 5.08,
+     "end": 6.9,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/190_sinop_bina.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.3125,
+     0,
+     0.6875,
+     1
+    ],
+    "baslik": "Sinop Cezaevi, Tuna Ölger · Commons, CC0",
+    "kaynak": "Sinop Cezaevi, Tuna Ölger · Commons, CC0",
+    "lisans": "CC0",
+    "onay": {
+     "temsili": "TEK1 24.12 22:36 kart (Sinop 2 ve 3)"
+    }
+   }
+  },
+  {
+   "say": "Ama onlar kaçmadı, enkaza koştu. 1939 yılının Aralık ayıydı.",
+   "caption": "Ama onlar kaçmadı, enkaza koştu. 1939 yılının Aralık ayıydı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Boş cezaevi koğuşu",
+   "bolumler": [
+    {
+     "start": 7.0,
+     "end": 8.9,
+     "n": 3
+    },
+    {
+     "start": 8.9,
+     "end": 10.44,
+     "n": 2
+    },
+    {
+     "start": 10.44,
+     "end": 13.3,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/190_sinop_kogus.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.3125,
+     0,
+     0.6875,
+     1
+    ],
+    "baslik": "Sinop Cezaevi, Tuna Ölger · Commons, CC0",
+    "kaynak": "Sinop Cezaevi, Tuna Ölger · Commons, CC0",
+    "lisans": "CC0",
+    "onay": {
+     "temsili": "TEK1 24.12 22:36 kart (Sinop 2 ve 3)"
+    }
+   }
+  },
+  {
+   "say": "Gece saat ikiye doğru Erzincan, uykusunda yerle bir oldu.",
+   "caption": "Gece saat ikiye doğru Erzincan, uykusunda yerle bir oldu.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Erzincan şehrinin evleri ve dağ",
+   "bolumler": [
+    {
+     "start": 13.4,
+     "end": 16.08,
+     "n": 5
+    },
+    {
+     "start": 16.08,
+     "end": 17.98,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/190_erzincan_1916.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.4636,
+     0.02,
+     0.7764,
+     0.97
+    ],
+    "baslik": "Erzincan, 1916, Le Miroir · Commons, kamu malı",
+    "kaynak": "Erzincan, 1916, Le Miroir · Commons, kamu malı",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Şehrin en sağlam binaları bile yıkıldı. Kurtulanlar, dondurucu soğukta sokakta kaldı.",
+   "caption": "Şehrin en sağlam binaları bile yıkıldı. Kurtulanlar, dondurucu soğukta sokakta kaldı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Erzincan meydanı ve büyük taş binalar",
+   "bolumler": [
+    {
+     "start": 18.35,
+     "end": 21.54,
+     "n": 6
+    },
+    {
+     "start": 21.54,
+     "end": 23.7,
+     "n": 3
+    },
+    {
+     "start": 23.7,
+     "end": 24.84,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/190_erzincan_meydan.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.3806,
+     0.1,
+     0.8194,
+     0.95
+    ],
+    "baslik": "Erzincan meydanı, Fernand Grenard (BnF Gallica) · Commons, kamu malı",
+    "kaynak": "Erzincan meydanı, Fernand Grenard (BnF Gallica) · Commons, kamu malı",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Depremin vurduğu bölgede yaklaşık otuz üç bin insan hayatını kaybetti.",
+   "caption": "Depremin vurduğu bölgede yaklaşık 33 bin insan hayatını kaybetti.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Vakit gazetesinin deprem manşeti: Erzincanda sarsıntı devam ediyor",
+   "bolumler": [
+    {
+     "start": 24.95,
+     "end": 26.7,
+     "n": 3
+    },
+    {
+     "start": 26.7,
+     "end": 28.5,
+     "n": 4
+    },
+    {
+     "start": 28.5,
+     "end": 29.55,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/190_vakit_29.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "Vakit gazetesi, 29 Aralık 1939 · kamu malı",
+    "kaynak": "Vakit gazetesi, 29 Aralık 1939 · kamu malı",
+    "lisans": "Kamu malı",
+    "yaklas": {
+     "hedef": [
+      0.5,
+      0.2
+     ],
+     "son": 0.42
+    }
+   }
+  },
+  {
+   "say": "Enkazın başında askerlerle birlikte mahkûmlar da vardı.",
+   "caption": "Enkazın başında askerlerle birlikte mahkûmlar da vardı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Hapishane kapısında görevliler ve mahkûmlar",
+   "bolumler": [
+    {
+     "start": 29.55,
+     "end": 32.6,
+     "n": 4
+    },
+    {
+     "start": 32.6,
+     "end": 33.72,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/124_hapishane_kapisi.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.2797,
+     0,
+     0.7203,
+     1
+    ],
+    "baslik": "Osmanlı hapishanesi kapısı, Kudüs (1898-1914), American Colony (LOC) · Commons, kamu malı",
+    "kaynak": "Osmanlı hapishanesi kapısı, Kudüs (1898-1914), American Colony (LOC) · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 24.12 23:3x kart (Üçünü de kullan)",
+     "temsili": "TEK1 24.12 23:3x kart (Üçünü de kullan)"
+    }
+   }
+  },
+  {
+   "say": "Kendi ailelerinin yaşayıp yaşamadığını bile bilmiyorlardı. Yine de",
+   "caption": "Kendi ailelerinin yaşayıp yaşamadığını bile bilmiyorlardı. Yine de",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Depremden zarar gören Tokat",
+   "bolumler": [
+    {
+     "start": 34.2,
+     "end": 36.44,
+     "n": 4
+    },
+    {
+     "start": 36.44,
+     "end": 38.7,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/190_tokat_vakit.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0.3486,
+     0.09,
+     0.6514,
+     0.9
+    ],
+    "baslik": "Depremden zarar gören Tokat, Vakit gazetesi, Aralık 1939 · kamu malı",
+    "kaynak": "Depremden zarar gören Tokat, Vakit gazetesi, Aralık 1939 · kamu malı",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "başkalarını kurtarmak için canlarını tehlikeye attılar. Yakın köylere",
+   "caption": "başkalarını kurtarmak için canlarını tehlikeye attılar. Yakın köylere",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Deprem bölgesine gidecek yardım çuvalları ve görevliler",
+   "bolumler": [
+    {
+     "start": 38.7,
+     "end": 40.44,
+     "n": 3
+    },
+    {
+     "start": 40.44,
+     "end": 42.6,
+     "n": 3
+    },
+    {
+     "start": 42.6,
+     "end": 43.35,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/190_yardim_yuk.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0.4586,
+     0.03,
+     0.7814,
+     0.86
+    ],
+    "baslik": "Deprem bölgesine yardım yükleniyor, Vakit gazetesi, Aralık 1939 · kamu malı",
+    "kaynak": "Deprem bölgesine yardım yükleniyor, Vakit gazetesi, Aralık 1939 · kamu malı",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "kadar gidip oradaki insanlara da yardım ettiler. Enkazdan çıkan değerli",
+   "caption": "kadar gidip oradaki insanlara da yardım ettiler. Enkazdan çıkan değerli",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Erzincan yakınında Fırat kıyısı ve üç kişi",
+   "bolumler": [
+    {
+     "start": 43.35,
+     "end": 45.5,
+     "n": 5
+    },
+    {
+     "start": 45.5,
+     "end": 46.74,
+     "n": 2
+    },
+    {
+     "start": 46.74,
+     "end": 48.15,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/190_firat_erzincan.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.128,
+     0.1,
+     0.552,
+     0.93
+    ],
+    "baslik": "Erzincan yakınında Fırat, Fernand Grenard (BnF Gallica) · Commons, kamu malı",
+    "kaynak": "Erzincan yakınında Fırat, Fernand Grenard (BnF Gallica) · Commons, kamu malı",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "eşyaları, başlarında kimse yokken, sahiplerine verilmek üzere sakladılar.",
+   "caption": "eşyaları, başlarında kimse yokken, sahiplerine verilmek üzere sakladılar.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Depremzedeler için giysi ayıran gençler",
+   "bolumler": [
+    {
+     "start": 48.15,
+     "end": 50.72,
+     "n": 4
+    },
+    {
+     "start": 50.72,
+     "end": 53.0,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/190_yardim_giysi.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0.2898,
+     0.1,
+     0.5702,
+     0.9
+    ],
+    "baslik": "Depremzedeler için yardım toplanıyor, Vakit gazetesi, Aralık 1939 · kamu malı",
+    "kaynak": "Depremzedeler için yardım toplanıyor, Vakit gazetesi, Aralık 1939 · kamu malı",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Ankaraya çekilen resmî telgrafta şu yazıyordu: Vaktiyle bir",
+   "caption": "Ankara'ya çekilen resmî telgrafta şu yazıyordu: \"Vaktiyle bir",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Ankara'da cadde ve binalar",
+   "bolumler": [
+    {
+     "start": 53.3,
+     "end": 55.64,
+     "n": 4
+    },
+    {
+     "start": 55.64,
+     "end": 57.85,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/190_ankara_kizilay.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.3462,
+     0,
+     0.7538,
+     1
+    ],
+    "baslik": "Ankara, 1940'lar, DGPI arşivi · Commons, kısıtlamasız",
+    "kaynak": "Ankara, 1940'lar, DGPI arşivi · Commons, kısıtlamasız",
+    "lisans": "Kısıtlamasız (DGPI)",
+    "onay": {
+     "tekrar": "TEK1 24.12 23:4x kart (Dördünü de kullan)"
+    }
+   }
+  },
+  {
+   "say": "can yakmış olsalar da, Erzincanda bin can kurtardılar.",
+   "caption": "can yakmış olsalar da, Erzincan'da bin can kurtardılar.\"",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Erzincan anıtında elinde kürekle duran halk figürleri",
+   "bolumler": [
+    {
+     "start": 57.85,
+     "end": 59.52,
+     "n": 4
+    },
+    {
+     "start": 59.52,
+     "end": 62.04,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/190_anit_2581.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.1189,
+     0.1,
+     0.8811,
+     1
+    ],
+    "baslik": "Erzincan'daki İnönü anıtı (günümüz), Dosseman · Commons, CC BY-SA 4.0",
+    "kaynak": "Erzincan'daki İnönü anıtı (günümüz), Dosseman · Commons, CC BY-SA 4.0",
+    "lisans": "CC BY-SA 4.0",
+    "onay": {
+     "renkli": "TEK1 24.12 23:3x kart (anıt fotoğrafları renkli, günümüz)"
+    }
+   }
+  },
+  {
+   "say": "Hükümet, cezası on yılı geçmeyen mahkûmların tamamen affedilmesini teklif etti.",
+   "caption": "Hükümet, cezası 10 yılı geçmeyen mahkûmların tamamen affedilmesini teklif etti.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Teklifi veren hükümetin başbakanı Refik Saydam",
+   "bolumler": [
+    {
+     "start": 62.55,
+     "end": 64.9,
+     "n": 5
+    },
+    {
+     "start": 64.9,
+     "end": 67.1,
+     "n": 3
+    },
+    {
+     "start": 67.1,
+     "end": 67.76,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/190_inonu_saydam_1939.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.5649,
+     0.02,
+     0.9551,
+     1
+    ],
+    "baslik": "Başbakan Refik Saydam, 1939 · Commons, kamu malı",
+    "kaynak": "Başbakan Refik Saydam, 1939 · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "odak_y": 0.1
+   }
+  },
+  {
+   "say": "Ama listedeki iki yüz kırk bir kişinin yarısından fazlası, adam öldürmekten mahkûmdu.",
+   "caption": "Ama listedeki 241 kişinin yarısından fazlası, adam öldürmekten mahkûmdu.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Meclis belgesi: affa giren 241 mahkûm ve telgraf",
+   "bolumler": [
+    {
+     "start": 68.2,
+     "end": 70.7,
+     "n": 4
+    },
+    {
+     "start": 70.7,
+     "end": 72.3,
+     "n": 2
+    },
+    {
+     "start": 72.3,
+     "end": 73.9,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/190_tutanak_103.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "baslik": "TBMM Zabıt Ceridesi, S. Sayısı 103, 1940, s.2 · kamu belgesi",
+    "kaynak": "TBMM Zabıt Ceridesi, S. Sayısı 103, 1940, s.2 · kamu belgesi",
+    "lisans": "Kamu belgesi",
+    "yaklas": {
+     "hedef": [
+      0.5,
+      0.33
+     ],
+     "son": 0.42
+    }
+   }
+  },
+  {
+   "say": "Teklif Mecliste değişti, tam af kaldırıldı. Erzincan Milletvekili",
+   "caption": "Teklif Meclis'te değişti, tam af kaldırıldı. Erzincan Milletvekili",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Meclis binası, arabalar ve nöbetçi",
+   "bolumler": [
+    {
+     "start": 74.25,
+     "end": 76.62,
+     "n": 3
+    },
+    {
+     "start": 76.62,
+     "end": 78.26,
+     "n": 3
+    },
+    {
+     "start": 78.26,
+     "end": 79.55,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/164_meclis_bina.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.2898,
+     0,
+     0.7102,
+     1
+    ],
+    "baslik": "TBMM binası, Ankara, 1940'lar, DGPI arşivi · Commons, kısıtlamasız",
+    "kaynak": "TBMM binası, Ankara, 1940'lar, DGPI arşivi · Commons, kısıtlamasız",
+    "lisans": "Kısıtlamasız (DGPI)",
+    "onay": {
+     "tekrar": "TEK1 24.12 23:4x kart (Dördünü de kullan)"
+    }
+   }
+  },
+  {
+   "say": "Salih Başotaç buna razı olmadı, cezaların tamamen silinmesini istedi.",
+   "caption": "Salih Başotaç buna razı olmadı, cezaların tamamen silinmesini istedi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Erzincan'da törende kalabalık",
+   "bolumler": [
+    {
+     "start": 79.55,
+     "end": 82.36,
+     "n": 5
+    },
+    {
+     "start": 82.36,
+     "end": 84.55,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/190_gar_1938.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0.2135,
+     0.03,
+     0.5865,
+     1
+    ],
+    "baslik": "Erzincan istasyonunun temel atma töreni, 1938, Tan gazetesi · Commons, kamu malı",
+    "kaynak": "Erzincan istasyonunun temel atma töreni, 1938, Tan gazetesi · Commons, kamu malı",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Adalet Bakanı ise öldürülen insanların ailelerini hatırlattı.",
+   "caption": "Adalet Bakanı ise öldürülen insanların ailelerini hatırlattı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Adalet Bakanı Fethi Okyar portresi",
+   "bolumler": [
+    {
+     "start": 84.55,
+     "end": 87.08,
+     "n": 4
+    },
+    {
+     "start": 87.08,
+     "end": 89.5,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/190_okyar.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.1555,
+     0,
+     0.8445,
+     1
+    ],
+    "baslik": "Ali Fethi Okyar · Commons, kamu malı",
+    "kaynak": "Ali Fethi Okyar · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "odak_y": 0.1
+   }
+  },
+  {
+   "say": "O aileler, yakınlarını öldüren kişiyi köylerinde yeniden görecekti.",
+   "caption": "O aileler, yakınlarını öldüren kişiyi köylerinde yeniden görecekti.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Taş ve ahşap köy evleri",
+   "bolumler": [
+    {
+     "start": 89.55,
+     "end": 92.28,
+     "n": 5
+    },
+    {
+     "start": 92.28,
+     "end": 94.46,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/091_koy1905.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.4357,
+     0.05,
+     0.8043,
+     0.95
+    ],
+    "baslik": "Trabzon-Erzurum arası bir köy, 1905 · Etnografiska museet, CC0",
+    "kaynak": "Trabzon-Erzurum arası bir köy, 1905 · Etnografiska museet, CC0",
+    "lisans": "CC0",
+    "onay": {
+     "tekrar": "TEK1 24.12 23:4x kart (Dördünü de kullan)"
+    }
+   }
+  },
+  {
+   "say": "Meclis tam affı reddetti. Mahkûmların cezasının beşte dördü silindi.",
+   "caption": "Meclis tam affı reddetti. Mahkûmların cezasının beşte dördü silindi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Meclis binasının bahçe cephesi ve havuz",
+   "bolumler": [
+    {
+     "start": 94.6,
+     "end": 97.22,
+     "n": 4
+    },
+    {
+     "start": 97.22,
+     "end": 98.56,
+     "n": 2
+    },
+    {
+     "start": 98.56,
+     "end": 99.94,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/134_meclis_bahce.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.2255,
+     0,
+     0.7745,
+     1
+    ],
+    "baslik": "TBMM binası ve bahçesi, 1940'lar, DGPI arşivi · Commons, kısıtlamasız",
+    "kaynak": "TBMM binası ve bahçesi, 1940'lar, DGPI arşivi · Commons, kısıtlamasız",
+    "lisans": "Kısıtlamasız (DGPI)",
+    "onay": {
+     "tekrar": "TEK1 24.12 23:4x kart (Dördünü de kullan)"
+    }
+   }
+  },
+  {
+   "say": "Yani on yıllık bir ceza, iki yıla iniyordu. Sizce",
+   "caption": "Yani 10 yıllık bir ceza, 2 yıla iniyordu. Sizce",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Cezaevi kapısından ışığa doğru çıkan iki kişi",
+   "bolumler": [
+    {
+     "start": 99.95,
+     "end": 102.28,
+     "n": 5
+    },
+    {
+     "start": 102.28,
+     "end": 104.75,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/190_sinop_cikis.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.0698,
+     0.12,
+     0.7702,
+     0.95
+    ],
+    "baslik": "Sinop Cezaevi, Tuna Ölger · Commons, CC0",
+    "kaynak": "Sinop Cezaevi, Tuna Ölger · Commons, CC0",
+    "lisans": "CC0",
+    "onay": {
+     "temsili": "TEK1 24.12 23:3x kart (Üçünü de kullan)"
+    }
+   }
+  },
+  {
+   "say": "enkazdan can kurtaran bu mahkûmlar tamamen affedilmeli miydi, yoksa Meclisin kararı doğru muydu?",
+   "caption": "enkazdan can kurtaran bu mahkûmlar tamamen affedilmeli miydi, yoksa Meclis'in kararı doğru muydu?",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Erzincan anıtı ve üstündeki dizeler",
+   "bolumler": [
+    {
+     "start": 104.75,
+     "end": 107.24,
+     "n": 5
+    },
+    {
+     "start": 107.24,
+     "end": 108.94,
+     "n": 3
+    },
+    {
+     "start": 108.94,
+     "end": 111.66,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/190_anit_2580.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.0577,
+     0,
+     0.8623,
+     0.95
+    ],
+    "baslik": "Erzincan'daki İnönü anıtı (günümüz), Dosseman · Commons, CC BY-SA 4.0",
+    "kaynak": "Erzincan'daki İnönü anıtı (günümüz), Dosseman · Commons, CC BY-SA 4.0",
+    "lisans": "CC BY-SA 4.0",
+    "odak_y": 0.02,
+    "onay": {
+     "renkli": "TEK1 24.12 23:3x kart (anıt fotoğrafları renkli, günümüz)"
+    }
+   }
+  },
+  {
+   "say": "Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "caption": "Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Erzincan anıtı, park ve karlı dağlar",
+   "bolumler": [
+    {
+     "start": 112.0,
+     "end": 114.16,
+     "n": 3
+    },
+    {
+     "start": 114.16,
+     "end": 116.84,
+     "n": 3
+    },
+    {
+     "start": 116.84,
+     "end": 118.56,
+     "n": 4
+    },
+    {
+     "start": 118.56,
+     "end": 119.58,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/190_anit_2579.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.6265,
+     0,
+     1.0,
+     1
+    ],
+    "baslik": "Erzincan'daki İnönü anıtı (günümüz), Dosseman · Commons, CC BY-SA 4.0",
+    "kaynak": "Erzincan'daki İnönü anıtı (günümüz), Dosseman · Commons, CC BY-SA 4.0",
+    "lisans": "CC BY-SA 4.0",
+    "odak_y": 0.01,
+    "onay": {
+     "renkli": "TEK1 24.12 23:3x kart (anıt fotoğrafları renkli, günümüz)"
+    }
+   }
+  }
+ ],
+ "notlar": [
+  {
+   "t0": 0.25,
+   "t1": 6.9,
+   "metin": "Sinop Cezaevi, temsili (günümüz)"
+  },
+  {
+   "t0": 7.25,
+   "t1": 13.3,
+   "metin": "Sinop Cezaevi, temsili (günümüz)"
+  },
+  {
+   "t0": 13.65,
+   "t1": 18.25,
+   "metin": "Erzincan, 1916"
+  },
+  {
+   "t0": 18.6,
+   "t1": 24.85,
+   "metin": "Erzincan meydanı, depremden önce"
+  },
+  {
+   "t0": 25.2,
+   "t1": 29.45,
+   "metin": "Vakit, 29 Aralık 1939"
+  },
+  {
+   "t0": 29.8,
+   "t1": 34.1,
+   "metin": "Osmanlı hapishanesi, temsili"
+  },
+  {
+   "t0": 34.45,
+   "t1": 38.6,
+   "metin": "Depremin vurduğu Tokat (Vakit, 1939)"
+  },
+  {
+   "t0": 38.95,
+   "t1": 43.25,
+   "metin": "Deprem bölgesine yardım (Vakit, 1939)"
+  },
+  {
+   "t0": 43.6,
+   "t1": 48.05,
+   "metin": "Erzincan yakınları"
+  },
+  {
+   "t0": 48.4,
+   "t1": 53.2,
+   "metin": "Depremzedelere yardım (Vakit, 1939)"
+  },
+  {
+   "t0": 53.55,
+   "t1": 57.75,
+   "metin": "Ankara, 1940'lar"
+  },
+  {
+   "t0": 58.1,
+   "t1": 62.45,
+   "metin": "Erzincan İnönü anıtı (günümüz)"
+  },
+  {
+   "t0": 62.8,
+   "t1": 68.1,
+   "metin": "Başbakan Refik Saydam, 1939"
+  },
+  {
+   "t0": 68.45,
+   "t1": 74.15,
+   "metin": "Meclis belgesi, 1940"
+  },
+  {
+   "t0": 74.5,
+   "t1": 79.45,
+   "metin": "Türkiye Büyük Millet Meclisi, 1940'lar"
+  },
+  {
+   "t0": 79.8,
+   "t1": 84.45,
+   "metin": "Erzincan, 1938"
+  },
+  {
+   "t0": 84.8,
+   "t1": 89.45,
+   "metin": "Adalet Bakanı Fethi Okyar"
+  },
+  {
+   "t0": 89.8,
+   "t1": 94.5,
+   "metin": "Trabzon-Erzurum arası bir köy, 1905"
+  },
+  {
+   "t0": 94.85,
+   "t1": 99.85,
+   "metin": "Meclis'in bahçesi, 1940'lar"
+  },
+  {
+   "t0": 100.2,
+   "t1": 104.65,
+   "metin": "Sinop Cezaevi, temsili (günümüz)"
+  },
+  {
+   "t0": 105.0,
+   "t1": 111.9,
+   "metin": "Erzincan İnönü anıtı (günümüz)"
+  },
+  {
+   "t0": 112.25,
+   "t1": 119.62,
+   "metin": "Erzincan İnönü anıtı (günümüz)"
+  }
+ ]
+}
