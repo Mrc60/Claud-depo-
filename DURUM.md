@@ -1,3 +1,4 @@
+- 188 YAYINLANDI 24.12.2026 07:00, beş platform (YT OPL5F_k-Wvo, TT 7722715762414177543, IG DhUTFwMBBqC, FB 2727738891001192, Pinterest 278097345738926740); TikTok kapanış sorusu 07:08 yazıldı (yorum 7722708845462110984), sabitleme TEK1de. Hesap: 3
 - 24.12.2026 05:16 Gece kontrolü (Hesap 1): 88 kayıt (41'i ayrıntılı, 03:51 sonrası), 1 HATA (#189 sahne 4 dayanaksız renkli onayı), 5 UYARI, 0 SORU; ayrıntı MESAJLAR.md. Hesap: 1
 - 189 VİDEO r291 TEK1e gönderildi (TESLİM-189-OK-4dcaf7); bilinen kusur: ilk 3 sn başlık Enver Paşanın gözlerini kapatıyor; kapak başlığı ve düzeltme kararı bekleniyor
 - 189 VİDEO gönderildi: 20 sahne, 107,4 sn; ses yüzde 2 hızlı; açılış yazısı 90 BİN ŞEHİT / DOĞRU MU?
