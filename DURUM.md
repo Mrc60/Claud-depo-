@@ -1,3 +1,4 @@
+- ONAY 190 senaryo: TEK1 24.12 20:53 "Tamam senaryoya neden geçmedin". Senaryo v1 arastirma/190_senaryo.txt, TEK1 onayı bekliyor. Hesap: 3
 - 190 görsel tur 1: 69 aday, 22 kullanılabilir (5 belge), enkaz/mahkûm fotoğrafı yok. Tur 2 başladı (cevapsız 2 sorgu + Ocak 1940 gazeteleri; onay 19:45 "Tara"). Hesap: 3
 - 189 YAYINLANDI 24.12 19:50: YT _LZwn9Ild4g, TT 7722914018511457543, IG DhVrCUsqhL8, FB 29525756160385533, Pinterest 278097345738945970. TikTok kapanış sorusu yazıldı (19:57). Hesap: 3
 - ONAY 190 görsel taraması: TEK1 24.12 19:45 "Tara". Tur 1 (25 sorgu + Vakit PDF taraması). Hesap: 3

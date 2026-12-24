@@ -6,11 +6,11 @@
 Kısaltmalar (ben okudum): ZC18 = TBMM ZC D.VI C.7 İ.18, 27.12.1939, s.126-128 · ZC23 = C.8 İ.23, 10.1.1940, s.36-42 · ZC42 = C.10 İ.42, 19.4.1940, s.116-118 ve S.Sayısı 103 · RG = Resmî Gazete 4494, 26.4.1940 · HAÇ = Haçin 2014 · DOĞ = Doğan ve Doğan 2023 · EVS = Evsile 2017 · KAN = Kandilli Büyük Depremler · BAS = Türk basını makalesi (DergiPark 4715019)
 
 ## Vurucu bilgiler
-- Mahkûmlar kaçma imkânı varken kaçmadı, enkazdan insan kurtardı (hükümet gerekçesi). anahtar: kaçma
+- Mahkûmlar kaçma imkânı varken kaçmadı, enkazdan insan kurtardı (hükümet gerekçesi). anahtar: kaçmadı
 - Resmî telgraf: "vaktile ... bir can yakmışlarsa da Erzincan yer sarsıntısı felâketinde bin can kurtardıkları". anahtar: bin can
-- Tam af istendi, Meclis reddetti: beşte dört. anahtar: beşte dört
+- Tam af istendi, Meclis reddetti: beşte dört. anahtar: beşte dördü
 - İmralı'dan gönderilenler kendi ekmeklerini kurtardıklarına verdi (İçişleri Bakanı). anahtar: ekmek
-- en acı gerçek: Oğlunu kaybeden ana başını İnönü'nün omzuna koydu; aileleri enkazda kalan mahkûmlar başkalarını kurtarıyordu. anahtar: ailele
+- en acı gerçek: Oğlunu kaybeden ana başını İnönü'nün omzuna koydu; aileleri enkazda kalan mahkûmlar başkalarını kurtarıyordu. anahtar: ailelerinin
 
 ## Doğrulama
 | iddia | kaynak 1 | kaynak 2 | durum |
