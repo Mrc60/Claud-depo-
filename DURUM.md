@@ -1,3 +1,4 @@
+- 190 görsel tur 1: 69 aday, 22 kullanılabilir (5 belge), enkaz/mahkûm fotoğrafı yok. Tur 2 başladı (cevapsız 2 sorgu + Ocak 1940 gazeteleri; onay 19:45 "Tara"). Hesap: 3
 - 189 YAYINLANDI 24.12 19:50: YT _LZwn9Ild4g, TT 7722914018511457543, IG DhVrCUsqhL8, FB 29525756160385533, Pinterest 278097345738945970. TikTok kapanış sorusu yazıldı (19:57). Hesap: 3
 - ONAY 190 görsel taraması: TEK1 24.12 19:45 "Tara". Tur 1 (25 sorgu + Vakit PDF taraması). Hesap: 3
 - ONAY 190 rapor kontrolü: TEK1 24.12 19:43 beş raporu gönderdi. Not arastirma/190_erzincan.md. Görsel taraması TEK1 onayı bekliyor. Açılamayan siteler: mcgill.ca, historystudies.net, kebikec.org. Hesap: 3

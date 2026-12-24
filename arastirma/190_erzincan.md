@@ -1,6 +1,6 @@
 # #190 Erzincan depremi, 27 Aralık 1939 (Claude raporu, Hesap 3, 24.12.2026)
 
-**Görsel özeti:** taranmadı. Raporlardaki ipuçları: Vakit 27-31 Aralık 1939 sayıları (Commons, kamu malı deniyor; açılmadı), Erzincan garı temel atma 1938 (Tan kupürü), Erzincan İnönü-ana anıtı (Dosseman, CC BY-SA 4.0, günümüz), 105_inonu2 / 111_inonu_kirpik (depoda). Enkaz fotoğrafı Commons'ta bulunamadı (5 raporun 5'i).
+**Görsel özeti (tur 1, 24.12 20:4x; 2/25 sorgu cevapsız, tur 2'de tekrar):** 69 aday, 22 kullanılabilir (5 belge), 47 elendi, bakılmamış 0. Commons 11: Erzincan 1916 (Le Miroir), Erzincan meydanı ve Fırat (Grenard), gar temel atma 1938, İnönü-Saydam 1939, Alataş, Okyar, Saydam, Erzincan İnönü anıtı x3 (günümüz). Vakit fotoğrafı 6: Erzincan x2 (deprem öncesi görünüş), Tokat, yardım yükleme, öğrenci yardımı, sıhhi heyet. Belge 5: Vakit 28/29/31 Aralık ön sayfa, tutanak s.3 "bin can", RG 4494. EKSİK: enkaz 0, mahkûm 0, İnönü'nün Erzincan ziyareti 0. Tekrar taraması: indirilen 4'te 0; Okyar portresi YEDEK'te. Dosyalar arastirma/190_gorsel/.
 **Doğrulanan iddia:** 10 · **Açılan kaynak:** 9
 
 Kısaltmalar (ben okudum): ZC18 = TBMM ZC D.VI C.7 İ.18, 27.12.1939, s.126-128 · ZC23 = C.8 İ.23, 10.1.1940, s.36-42 · ZC42 = C.10 İ.42, 19.4.1940, s.116-118 ve S.Sayısı 103 · RG = Resmî Gazete 4494, 26.4.1940 · HAÇ = Haçin 2014 · DOĞ = Doğan ve Doğan 2023 · EVS = Evsile 2017 · KAN = Kandilli Büyük Depremler · BAS = Türk basını makalesi (DergiPark 4715019)
@@ -32,3 +32,4 @@ Kısaltmalar (ben okudum): ZC18 = TBMM ZC D.VI C.7 İ.18, 27.12.1939, s.126-128 
 - "bin can kurtardıkları" telgrafı: ZC42, S.Sayısı 103 s.3 (taramadan gözle okudum).
 - İmralı mahkûmlarının ekmeği: ZC23 s.39 (Öztrak); EVS İmralı'dan nakli doğrular.
 - 241 kişi yalnız Erzincan'dan değil: Erzincan, Şebinkarahisar, Alucra, Fatsa, Erbaa, Niksar (ZC42). EVS "Erzincan cezaevinde 241" der, tutanakla çelişir.
+- İlk imdat treni: Vakit 30.12.1939 s.5, Erzurum/Erzincan 29 (A.A.) haberi trenin vardığını yazar (gözle okudum); rapor 4'teki Akşam ile uyumlu. Kesin saat yok.

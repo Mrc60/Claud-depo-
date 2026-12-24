@@ -1,66 +1,74 @@
 {
  "bolum": "190",
- "tur": "1",
+ "tur": "2",
  "min_w": 400,
  "sorgular": [
-  "Erzincan 1939",
-  "Erzincan zelzele",
   "Erzincan earthquake 1939",
-  "Erzincan depremi",
-  "Erzincan istasyon",
-  "Erzincan 1930s",
-  "Erzincan old photograph",
-  "Erzincan Statue of Inönü",
-  "Erzincan 1940",
-  "Kızılay çadır 1940",
-  "Turkish Red Crescent 1930s",
   "İsmet İnönü 1939",
-  "İsmet İnönü 1940",
-  "Erbaa Niksar 1939",
-  "İmralı cezaevi",
-  "Turkey prison 1930s",
-  "Turkey earthquake ruins 1930s",
-  "Sivas Erzurum demiryolu 1939",
-  "Turkey railway snow 1930s",
-  "Refik Saydam",
-  "Fethi Okyar",
-  "Faik Öztrak",
-  "Hulusi Alataş",
-  "Anatolia village winter 1930s",
-  "Türkiye Büyük Millet Meclisi 1940"
+  "İsmet İnönü tren",
+  "İsmet İnönü 1941",
+  "Turkish prisoners 1930s",
+  "mahkûm hapishane 1930",
+  "Ottoman prison photograph",
+  "Sinop cezaevi",
+  "earthquake ruins Turkey 1940",
+  "snow plough train Turkey",
+  "Sivas 1930s",
+  "Kemah istasyon",
+  "Tokat 1930s",
+  "Turkish soldiers 1940",
+  "Kızılay 1940"
  ],
  "incele": [
-  "File:Erzincan istasyon binasının temel atma merasimi 1938, Tan.png",
-  "File:Statue of Inönü in Erzincan 2580.jpg"
+  "File:Le Miroir, n°141 (p.13) (erzindjian).jpg",
+  "File:Arménie Kurdistan. Erzingian grande place - (mission) Grenard ; (photogr.) Grenard ; (photogr. reprod. par) Molteni (pour la conférence donnée par) Grenard - btv1b531675265.jpg",
+  "File:Arménie Kurdistan. L'Euphrate près Erzingian - (mission) Grenard ; (photogr.) Grenard ; (photogr. reprod. par) Molteni (pour la conférence donnée par) Grenard - btv1b53167549b.jpg",
+  "File:İsmet İnönü ve Refik Saydam, 1939.jpg",
+  "File:Hulusi Alatas saglik bakani iken basbakan Celal-Bayarla.jpg",
+  "File:Ali Fethi Okyar.jpg",
+  "File:Refik Saydam.jpg"
  ],
  "indir": [
   {
-   "file": "File:Erzincan istasyon binasının temel atma merasimi 1938, Tan.png",
-   "ad": "190_gar_1938"
+   "file": "File:Le Miroir, n°141 (p.13) (erzindjian).jpg",
+   "ad": "190_erzincan_1916"
   },
   {
-   "file": "File:Statue of Inönü in Erzincan 2579.jpg",
-   "ad": "190_anit_2579"
+   "file": "File:Arménie Kurdistan. Erzingian grande place - (mission) Grenard ; (photogr.) Grenard ; (photogr. reprod. par) Molteni (pour la conférence donnée par) Grenard - btv1b531675265.jpg",
+   "ad": "190_erzincan_meydan"
   },
   {
-   "file": "File:Statue of Inönü in Erzincan 2580.jpg",
-   "ad": "190_anit_2580"
+   "file": "File:Arménie Kurdistan. L'Euphrate près Erzingian - (mission) Grenard ; (photogr.) Grenard ; (photogr. reprod. par) Molteni (pour la conférence donnée par) Grenard - btv1b53167549b.jpg",
+   "ad": "190_firat_erzincan"
   },
   {
-   "file": "File:Statue of Inönü in Erzincan 2581.jpg",
-   "ad": "190_anit_2581"
+   "file": "File:İsmet İnönü ve Refik Saydam, 1939.jpg",
+   "ad": "190_inonu_saydam_1939"
+  },
+  {
+   "file": "File:Hulusi Alatas saglik bakani iken basbakan Celal-Bayarla.jpg",
+   "ad": "190_alatas"
+  },
+  {
+   "file": "File:Ali Fethi Okyar.jpg",
+   "ad": "190_okyar"
+  },
+  {
+   "file": "File:Refik Saydam.jpg",
+   "ad": "190_saydam"
   }
  ],
  "pdf_tara": {
   "sorgular": [
-   "Vakit 1939 birincikanun 28",
-   "Vakit 1939 birincikanun 29",
-   "Vakit 1939 birincikanun 30",
-   "Vakit 1939 birincikanun 31",
-   "Vakit 1940 ikincikanun",
-   "Erzincan zelzele 1939 gazete"
+   "Vakit 1940",
+   "Vakit 1940 sonkanun",
+   "Vakit 1940 ikincikânun",
+   "Tan 1940",
+   "Akşam 1940 ikincikanun",
+   "Son Posta 1940",
+   "Cumhuriyet 1940 zelzele"
   ],
-  "sayfa_gen": 700,
-  "en_fazla_dosya": 14
+  "sayfa_gen": 420,
+  "en_fazla_dosya": 0
  }
 }
