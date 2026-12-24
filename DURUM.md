@@ -1,3 +1,4 @@
+- 190: transkript tamam, ses metinle aynı (119,6 sn). TEK1 kararı bekleniyor: ek görsel 4/5/6 (anıt renkli, #124 kapı tekrar+temsili, Sinop çıkış temsili) ve kapak başlığı. Hesap: 3
 - ONAY 190 video: TEK1 24.12 23:02 ses dosyasını (mp3) gönderdi, önceki söz "Gerek yok pause kaldırın yeterli". Sese işlem yok. Transkript başladı. Hesap: 3
 - ONAY 190 senaryo düzeltme (v2): TEK1 24.12 22:49 "Yardıma giden bakanların treni kara saplandı. Bunu bir önemi yok ... önemli olan olayın derinlemesini anlatmak". Tren ve İmralı çıktı; köyler, eşya, hükümet teklifi, 10→2 yıl eklendi. TEK1 onayı bekliyor. Hesap: 3
 - ONAY 190 temsili görsel: TEK1 24.12 22:36 kart "Sinop 2 ve 3 (Önerilen)" (altında "Sinop Cezaevi, temsili (günümüz)" yazısı). Senaryo: TEK1 "Değişiklik yazacağım", metni bekleniyor. Hesap: 3
