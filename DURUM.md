@@ -1,3 +1,4 @@
+- 191 görsel tur 1: 29 sorgunun 24ü cevapsız (Commons meşgul), 14 aday geldi. Tur 2 cevapsız sorgular + 5 indirme (onay 01:08 "Başla"). Hesap: 3
 - 190 PLANLANDI: Zernio 6b2d9a4521d50afafeeca3e6, 25.12.2026 06:50, YT+TT+IG+FB+Pinterest, video r294, TESLİM-190-OK-7dcec3, set arastirma/set190.txt. TikTok kapanış sorusu 06:57 görevi kuruldu. Hesap: 3
 - ONAY 190 planlama: TEK1 25.12 01:11 "190 videoyu sabah 06 50 ye planla dikkatli ol kuralsız hareket etme". Hesap: 3
 - ONAY 191 görsel taraması: TEK1 25.12 01:08 "Başla" (soru: "görsel taramasına başlayayım mı?"). Tur 1, 29 sorgu + 2 indirme. Hesap: 3

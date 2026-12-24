@@ -1,14 +1,9 @@
 {
  "bolum": "191",
- "tur": "1",
+ "tur": "2",
  "min_w": 400,
  "sorgular": [
-  "Sidi Bishr prisoner of war camp",
-  "Sidi Bishr 1916",
-  "Sidi Bishr camp Alexandria",
-  "Turkish prisoners of war Egypt",
   "Turkish prisoners Egypt 1917",
-  "Ottoman prisoners of war Egypt camp",
   "Turkish prisoners Maadi",
   "Turkish prisoners Heliopolis",
   "Tel el Kebir camp 1918",
@@ -36,12 +31,24 @@
  "incele": [],
  "indir": [
   {
-   "file": "File:StateLibQld 2 134771 Turkish prisoners at the Maadi Railway Station, Egypt.jpg",
-   "ad": "191_maadi_istasyon"
+   "file": "File:4ALHinDamascus.jpg",
+   "ad": "191_sam_1918"
   },
   {
-   "file": "File:Monument aux morts turcs de Sidi Bishr.PNG",
-   "ad": "191_sidibishr_anit"
+   "file": "File:Turks-propaganda WW I.jpg",
+   "ad": "191_ingiliz_brosur"
+  },
+  {
+   "file": "File:The Times history of the war (1914) (14577823400).jpg",
+   "ad": "191_gelibolu_esirler"
+  },
+  {
+   "file": "File:Ger. & Turk. (i.e., German and Turkish) prisoners entering Jerus. (i.e., Jerusalem), near Rashidieh School. Present Rockefeller Museum LOC matpc.08067.jpg",
+   "ad": "191_kudus_esir_a"
+  },
+  {
+   "file": "File:Ger. & Turk. (i.e., German and Turkish) prisoners entering Jerus. (i.e., Jerusalem) LOC matpc.08073.jpg",
+   "ad": "191_kudus_esir_b"
   }
  ]
 }
