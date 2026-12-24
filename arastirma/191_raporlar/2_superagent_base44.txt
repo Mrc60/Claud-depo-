@@ -1,0 +1,327 @@
+# Superagent (Base44) · Derin Araştırma raporu
+**Model: Automatic (Base44 varsayılan modeli) · Rapor tarihi: 25 Aralık 2026 · Konu: Seydibeşir (Sidi Bishr) esir kampı ve "krizol havuzu" iddiası**
+
+> Etiket sistemi: **[okudum]** = kaynağın metnini kendim açıp okudum. **[aktarım: X]** = metni kendim açmadım, X'in aktardığı haliyle gördüm. **[doğrulanamadı]** = kaynağında birebir bulamadım. Hiçbir sayı, tarih, isim veya alıntı uydurulmadı.
+
+---
+
+## 0) Açılış: En şaşırtıcı üç doğrulanmış bilgi
+
+**1. "Krizol" gerçekten dönemin belgesinde geçiyor, ama havuzda değil.** Uluslararası Kızılhaç heyetinin Ocak 1917 Mısır raporunda krizol iki yerde anılıyor: Heliopolis kampında yangın kovalarındaki suya "esirler içmesin diye" katılan madde olarak ve tuvalet dezenfeksiyonunda. Raporda esirlerin sokulduğu bir krizol havuzu yok. **[okudum: ICRC, *Turkish Prisoners in Egypt*, 1917, s. 7 ve 61]**
+
+**2. "15.000" sayısı iki ayrı iddiaya birden yapışmış.** 1921'de TBMM'de "krizol banyosuyla kör edilen 15.000 Türk" olarak geçiyor; 2014'te ise akademik literatürde "trahom nedeniyle kısmen ya da tamamen kör olan 15.000 esir" olarak geçiyor. Aynı sayı, iki farklı sebep. **[okudum: TBMM ZC D1 C10, s. 329; Yanıkdağ, 1914-1918-online, 2014]**
+
+**3. Osmanlı sağlık kayıtları "göz alma"yı belgeliyor, "15.000"i değil.** 1924 tarihli Sağlık Bakanlığı halk kitapçığına göre Mısır'da iki gözü ameliyatla alınan esir sayısı 64, iki gözü kör olan 448, tek gözü kör 333, göz sorunu olan toplam 2.609. **[aktarım: Tüfekçi 2019, s. 718 üzerinden; kitapçığı kendim açamadım]**
+
+**Bonus (en çok şaşırtan):** Kör bir esir olarak hatırat yazan Emin Çöl, gözlerini havuzda değil **Birüssebi muharebesinde yaralanarak** kaybetti. **[aktarım: Tüfekçi 2019, s. 87]**
+
+---
+
+## 1) Kısa özet
+
+- Mısır'daki Türk esirler arasında yaygın göz hastalığı ve ciddi göz kaybı **belgeli**. Trahom, salgın oftalmi, gece körlüğü (A vitamini eksikliği) ve pellagra dönemin kendi tıbbi kayıtlarında ve hatıratlarda var.
+- "İngilizler esirleri dezenfeksiyon bahanesiyle krizollü havuza sokup kasten kör etti" iddiasının **ilk resmî belgesi 27/28 Mayıs 1921 tarihli TBMM takriridir**. Metinde "krizol banyosu", "on beş bin" ve "bililtizam / müteammit" (kasten) ifadeleri vardır. **[okudum]**
+- İddianın **havuz + süngü** ayrıntısı yazılı takrirde değil, aynı oturumda Şeref Bey'in sözlü izahatındadır. **[okudum]**
+- Birinci elden "havuz" anlatısı **1919 yazında alınan Osmanlı askerî ifadelerinde** görülüyor; bu ifadelerde havuzun adı "asit fenik" katılmış banyo havuzudur ve olay yeri **Tel el-Kebir / Kantara** olarak geçiyor, Seydibeşir değil. **[aktarım: Tüfekçi 2019, ATASE İHK 90/39, 90/44]**
+- Bağımsız ve tarafsız hiçbir belgede (Kızılhaç, İngiliz, Amerikan, İsveç) **kasten kör etme** ifadesi veya "krizol havuzu" yok. Bulduğum kadarıyla yok; "yoktur" diyemem, "bulamadım" diyorum.
+- Kasıt kanıtlanmış sayılmıyor; **ihmal, kötü beslenme ve ırkçı beslenme politikası** ise akademik olarak belgeli (Yanıkdağ).
+- Sayılar çelişkili: 15.000 (1921), 20.000 (1922), 2.609 göz sorunlu / 448 tam kör (1924 sağlık kaydı), "kısmen veya tamamen kör 15.000" (2014 akademik).
+- İngiliz tarafının bu iddiaya verilmiş bir resmî cevabını bulamadım. **[doğrulanamadı]**
+- Bugün olay yerinde, İskenderiye'nin Sidi Beşir semtinde **İskenderiye Türk Şehitliği** var.
+
+---
+
+## 2) Kamp: Seydibeşir nerede, kimler kaldı?
+
+**Yer ve ad.** Seydibeşir, İskenderiye'nin 15 km kuzeydoğusunda, deniz kenarı ile kumul tepelerinin kesiştiği bir vadi. Kampın tam adı kaynaklarda "Seydibeşir Kuveysna Dört Numaralı Osmanlı Üserayı Harbiye Kampı" olarak veriliyor. **[aktarım: Akkor 2018, s. 19; kaynağı İbrahim Sorguç, *İstiklal Harbi Hatıraları*, İzmir 1996, s. 49]**
+
+**Kızılhaç ziyaretindeki mevcut (6 Ocak 1917).** 430 subay (60'ı Şubat 1915'ten beri), 410 emir eri, 10 imam, 20 sivil (Mekke Şerifi tarafından yakalanıp İngilizlere teslim edilenler). Kamp komutanı Yarbay Coates. Toplam yaklaşık **870 kişi**. **[okudum: ICRC 1917, s. 63]**
+
+**Kampın ikinci dönemi.** 1918'de Filistin-Suriye cephesinin çökmesiyle Mısır'a büyük er kampları kuruldu; Ras-el-Tin gibi kamplar boşaltılıp esirler Seydibeşir'e nakledildi ve kamp 5.000 kişilik hale getirildi. **[okudum: ICRC 1917, s. 55; aktarım: Akkor 2018, s. 18]**
+
+**Mısır'daki diğer kamplar.** Heliopolis (3.906 er), Abbasiye Hastanesi, Maadi, Kahire Kalesi (Citadel), Ras-el-Tin, Seydibeşir, Bilbeis (540 esir), Kasr-ı Nil Kışlası, Gabbari Cezaevi, Kantara, Tel el-Kebir ve İskenderiye hastaneleri. Akkor Mısır'da "9 farklı kamp" diyor. **[okudum: ICRC 1917; aktarım: Akkor 2018, s. 1, 21-23]**
+
+**Körlük vakaları hangi kampta?** Bu, videonun en kritik noktası. 1919 ifadelerinde olay yeri ısrarla **Kantara ve Tel el-Kebir** olarak geçiyor; hastalar oradan Tel el-Kebir'e sevk ediliyor. 1921 takririnde ise sadece "Mısır'da" deniyor, kamp adı yok. Yani "Seydibeşir'de krizol havuzu" eşleştirmesi **belgelerde doğrudan kurulmuş değil**; sonradan yapılmış bir eşleştirme gibi görünüyor. **[okudum: TBMM ZC; aktarım: Tüfekçi 2019, s. 757-767]**
+
+**Kapanış.** Kampın kesin kapanış tarihi için güvenilir belge bulamadım. Dolaşımdaki "12 Haziran 1920" tarihi yalnızca popüler basında gördüğüm bir iddia. **[doğrulanamadı]**
+
+**Ölü sayısı.** Seydibeşir'de 13'ü subay olmak üzere toplam **500 esirin hayatını kaybettiği**, İngilizlerin kabir yaptığı, 1941'de şehitlik inşa edildiği, 1968'de onarıldığı belirtiliyor. **[aktarım: Akkor 2018, s. 21; kaynağı *Yurtdışı Şehitlikleri*, s. 71]** Ocak 1917'de Kızılhaç kampta ve İskenderiye hastanesinde **hiç ölüm olmadığını** yazıyor; yani 500 ölüm sonraki döneme (1918-1920) ait olmalı. **[okudum: ICRC 1917, s. 69]**
+
+---
+
+## 3) Havuz iddiasının zaman çizelgesi
+
+| Tarih | Kaynak | Ne söylüyor | Sayı | Tür |
+|---|---|---|---|---|
+| Oca 1917 | Kızılhaç heyeti raporu **[okudum]** | Krizol: içme suyu kovalarında ve tuvalet dezenfeksiyonunda. Havuz yok. Seydibeşir'de 3 trahom, ölüm yok. Heliopolis'te esirlerin %20'sinde oftalmi ("çölde esir olmadan önce geçirdikleri") | %20 oftalmi | Tarafsız tanık (heyet) |
+| 4 May 1919 | Veli oğlu Ali ifadesi **[aktarım: Tüfekçi, s. 766]** | "Mualeceli (ilaçlı) su ile yüzümüzü yıkattırıp dört beş saat sonra göz ağrısına mübtela oluyorduk" | "beş yüze karib" iki gözü kör | Birinci elden ifade |
+| 26 Tem 1919 | Hüseyin oğlu Osman ifadesi, ATASE İHK 90/39 **[aktarım: Tüfekçi, s. 762-763]** | "Bizi havuz banyosuna soktular. Meğer havuzun içine birtakım ilaçlar koymuşlar... havuza asit fenik gibi bazı şeyler koymuşlar" | 13 kişi | Birinci elden ifade, **en eski havuz anlatısı** |
+| 26 Tem 1919 | Ömer oğlu Abdullah ifadesi **[aktarım: Tüfekçi, s. 760-761]** | Havuz yok: "kendiliğinden gözlerim ağrımaya başladı", Türk doktorlar tedavi etti, ameliyatı Türk doktorlar yaptı, İngilizler sadece reçete yazdı | "6-7 çadır" göz hastası | Birinci elden ifade, **havuzu reddediyor** |
+| 26 Tem 1919 | Mustafa oğlu Ömer ifadesi **[aktarım: Tüfekçi, s. 763-764]** | Havuz yok: "gözlerim kendi kendine şişmeye başladı", ilaç damlatıldı, 9. gün ameliyat | — | Birinci elden ifade |
+| 27/28 May 1921 | TBMM takriri, Edirne mebusları Mehmed Şeref ve Faik **[okudum]** | "İngiliz'in tathiratı fenniye bahanesiyle miktarı muayyeninden fazla (Krizol) banyosuna sokarak gözlerini kör ettikleri on beş bin evlâdı" | **15.000** | Resmî siyasi iddia |
+| 28 May 1921 | Şeref Bey'in sözlü izahatı **[okudum]** | "Boyunlarına kadar sokuyorlardı... bir İngiliz neferi... süngüsünü uzatınca... iki gözü kör oluyordu" | 15.000 | Sözlü iddia, **havuz+süngü anlatısının en eski kaynağı** |
+| 30 May 1921 | Mustafa Kemal imzalı kararname, BCA 30.18.1.1/3.26.11 **[aktarım: Tüfekçi, s. 717]** | Konunun detaylı araştırılması | — | Resmî yazışma |
+| 13 Tem 1921 | TBMM Hariciye Vekâleti → Kızılay, Kızılay Arşivi 1156/6 **[aktarım: Tüfekçi, s. 717]** | "normal miktardan daha fazla krizol banyosuna sokularak gözlerinin kör edildiği" | 15.000 | Resmî yazışma |
+| 28 Ağu 1922 | TBMM, Hüseyin Avni Bey **[aktarım: Tüfekçi, s. 718; TBMM ZC D1 C22, s. 301-302]** | Mısır'da kör edilen esirler | **20.000** | Meclis konuşması |
+| 1924 | *Trahom Hakkında Halka Nasayih* **[aktarım: Tüfekçi, s. 718]** | Dönen esirlerin göz kayıtları | 2.609 göz sorunlu / 448 iki gözü kör / 64 iki gözü ameliyatla alınmış | Resmî sağlık kaydı |
+| 1977/2009 | Emin Çöl hatıratı **[aktarım: Tüfekçi, s. 211, 87]** | Heliopolis'te "içi asitle dolu" temizlenme havuzu; ince deri yanıyor. Körlük iddiası yok | — | Tanık hatıratı |
+| 1978 | Eyüp Sabri Akgöl hatıratı **[aktarım: Akcakaya 2023, s. 475-476]** | Ermeni doktorlar, "göz oyucular"; havuz/krizol yok, ilaç ve ameliyat var | — | Tanık hatıratı |
+| 3-9 Eki 1998 | Mehmet Ali Eren, *Aksiyon*, "İngilizler 15.000 Türk'ü Kör Etti" **[aktarım: Akkor 2018, dipnot 61]** | Modern popüler anlatının çıkış noktası | 15.000 | Popüler dergi |
+| 2000'ler-2020'ler | İnternet, YouTube, sosyal medya, Wikipedia "Seydibeşir Olayı" | Anlatı sabitleniyor | 15.000 | Popüler |
+
+**Cevap:** "Havuza başlarını sokmayanlara ateş açıldı / süngü uzatıldı" anlatısının bulabildiğim **en eski kaynağı 28 Mayıs 1921'deki TBMM oturumunda Şeref Bey'in sözlü konuşmasıdır**; yazılı takrirde bu ayrıntı yok. **[okudum]**
+
+---
+
+## 4) Meclis önergesi: tam künye ve metin
+
+**Künye:** TBMM Zabıt Ceridesi, Devre I, Cilt 10, **37. İçtima, 28.5.1337 (28 Mayıs 1921) Cumartesi**, s. 328-331. Takrir tarihi **27 Mayıs 1337**, imza: **Edirne Mebusu Mehmed Şeref** ve **Edirne Mebusu Faik**. **[okudum: TBMM resmî PDF]**
+
+**Bağlam:** Takririn ana konusu Malta'daki Türk tutuklular ve İngiliz tutuklularla değişim. Körlük iddiası, metnin sonunda ek bir talep olarak yer alıyor.
+
+**Metnin aslı (transkripsiyon):**
+> "...ve Mısır'da bililtizam İngiliz'in tathiratı fenniye bahanesiyle miktarı muayyeninden fazla (Krizol) banyosuna sokarak gözlerini kör ettikleri on beş bin evlâdının üzerinde irtikâbedilen bu cinayetin müteammit failleri olan İngiliz tabipleriyle garnizon kumandan ve zabitlerinin tecrim edilmesini de ilâve eyleriz." **[okudum, s. 329]**
+
+**Önergede ne var, ne yok:**
+- **Havuz** kelimesi yok; **"krizol banyosu"** var.
+- **İlaç** yerine **"tathiratı fenniye"** (teknik dezenfeksiyon) var.
+- **Sayı** var: on beş bin.
+- **Kasıt** var: "bililtizam", "müteammit failler".
+- **Talep** var: İngiliz doktorlar, garnizon komutanı ve subaylarının yargılanması.
+- **Kamp adı** yok, sadece "Mısır".
+
+**Şeref Bey'in sözlü izahatı (aynı oturum):**
+> "Bunları mahsus ihzar edilmiş bir formüle, ... boyunlarına kadar sokuyorlardı... Fakat Türk çocuğu oraya girince bir İngiliz neferi başına dikiliyor ve süngüsünü uzatınca zavallı yavrucak başını içeri çekiyor ve iki gözü kör oluyordu. İngilizler böylece on beş bin Türk'ün gözünü çıkarmışlardır." **[okudum, s. 329-330]**
+
+**Sonuç ne oldu?** Zabıtta tek karar var: **"Bu takririn Heyeti Vekileye havalesini kabul edenler..."** Yani önerge Bakanlar Kurulu'na gönderildi. Oturumda soruşturma kararı, oylama veya komisyon kurulması yok. Adliye Vekili Refik Şevket Bey, "meselenin Heyeti Vekilede mevzubahs olduğunu ve ehemmiyetle nazarı dikkate alındığını" söyledi. **[okudum, s. 330-331]**
+
+**Sonrası:** İki gün sonra Mustafa Kemal imzalı kararname ile Hariciye Vekâletine detaylı araştırma talimatı; 13 Temmuz 1921'de Kızılay'a yazı; 10 Ağustos 1921'de Sıhhiye İdaresi'ne bildirim. **[aktarım: Tüfekçi 2019, s. 717, BCA ve Kızılay arşiv fonlarıyla]**
+
+**İngiltere'ye başvuru gitti mi, cevap geldi mi?** Bir başvuru yazışması ve bir İngiliz cevabı **bulamadım**. Bu konuda "gitti" ya da "gelmedi" demem doğru olmaz. **[doğrulanamadı]**
+
+---
+
+## 5) Sayılar tablosu (çelişkiler açıkça)
+
+| Kaynak | Toplam esir | Göz hastası | Tek gözü kör | İki gözü kör | Hayatını kaybeden |
+|---|---|---|---|---|---|
+| TBMM takriri, 1921 **[okudum]** | — | — | — | "on beş bin" (krizolle) | — |
+| TBMM, Hüseyin Avni, 1922 **[aktarım]** | — | — | — | "20.000" | — |
+| Sağlık Bakanlığı kitapçığı 1924 **[aktarım: Tüfekçi, s. 718]** | 54.734 er + 4.245 subay (Ağu 1919 sonrası dönenler) | 2.609 (gözde iz/iz+trahom) | 333 (bir gözü kör, diğeri az görür) | 448 | — |
+| Aynı kayıt, ameliyat ayrıntısı **[aktarım]** | — | — | Mısır'da sol gözü alınan 27; bir gözü alınıp diğeri sağlam 80 | Mısır'da iki gözü alınan 64 | — |
+| Kızılhaç, Oca 1917, Heliopolis **[okudum]** | 3.906 er (kapasite 15.000) | %20 oftalmi, 4 trahom | — | — | Abbasiye'de 66 (Ağu 1916-Oca 1917) |
+| Kızılhaç, Maadi **[okudum]** | ~4.000-5.000 (günlük 300-400 hasta) | 6 trahom | — | "2 kör" (uzuv kaybı koğuşunda) | 2 |
+| Kızılhaç, Seydibeşir **[okudum]** | 870 | 3 trahom (emir erleri) | — | — | 0 (Oca 1917 itibarıyla) |
+| Kızılhaç, Mısır Kızılhaç Hastanesi **[okudum]** | 149 yatan | 25 göz vakası | — | — | 45 (1915) + 110 (1916) |
+| Yanıkdağ 2014 **[okudum]** | 150.041 (İngiliz esaretinde, tümü); 19 May 1920'de Mısır'da 10.105 | "kısmen veya tamamen kör 15.000" (trahom) | — | — | pellagradan en az 3.056; 9.300+ pellagra hastası |
+| Akkor 2018 **[okudum]** | — | — | — | — | Seydibeşir'de 500 (13 subay) |
+| Akgöl hatıratı **[aktarım]** | bir kampta 2.000 | 1.500'ü akşamları görmez | — | — | — |
+
+**Çelişkiler:**
+1. 15.000 (1921) ile 20.000 (1922) birbiriyle uyuşmuyor; ikisi de belgeye dayanmıyor, siyasi konuşma.
+2. 1924 sağlık kaydındaki 448 tam kör, "15.000"in otuzda biri bile değil.
+3. Kızılhaç'ın 1917 verileri (Seydibeşir'de 3 trahom) ile 1921 iddiası arasında büyük uçurum var; ancak Kızılhaç 1917'de er kamplarını değil subay kampını gördü, bu farkı göz ardı etmemek gerekir.
+4. 1924 kitapçığının tezdeki özeti kendi içinde çelişkili: bir yerde "Mısır'dan gelen 4.245 esirden hiçbiri trahomdan kayda geçirilmemiştir" denirken, hemen ardından "Mısır'dan trahomlu dönen 1.653" deniyor. Kitapçığı kendim açamadığım için hangisinin doğru olduğunu **doğrulayamadım**.
+
+---
+
+## 6) Tıbbî açıklama
+
+**Trahom.** Mısır ve Nil vadisinde yaygın olduğu için "Mısır göz hastalığı" denen bulaşıcı bir göz hastalığı; göz kapağının iç zarından başlayıp korneayı tutuyor ve körlüğe götürüyor. 1924 tarihli Sağlık Bakanlığı halk kitapçığı böyle tanımlıyor. **[aktarım: Tüfekçi 2019, s. 717-718]** Dönen esirlerin trahomu Anadolu'ya taşıdığı akademik olarak da yazılıyor. **[okudum: Yanıkdağ 2014]**
+
+**Oftalmi.** Kızılhaç, Heliopolis'te esirlerin %20'sinde oftalmi saptıyor ve bunu **"esir olmadan önce çölde kalmalarına"** bağlıyor. **[okudum: ICRC 1917, s. 32]**
+
+**Pellagra.** Niasin (B3) eksikliği hastalığı. Yanıkdağ, İngilizlerin Alman/Avusturyalı esirlere "Avrupa diyeti", Osmanlı esirlerine "gayri-Avrupa diyeti" uyguladığını, ikincisinin kalori yüksek ama niasinden yoksun olduğunu, **9.300'den fazla** Osmanlı esirinde pellagra çıktığını ve **en az 3.056** ölüm olduğunu yazıyor. Bunu "kasıt değil, ırkçı varsayımlarla kurulmuş bir beslenme politikası" olarak değerlendiriyor. **[okudum: Yanıkdağ 2014]**
+
+**Gece körlüğü (niktalopi).** Hatıratlarda "tavukkarası" denen tablo aslında A vitamini eksikliğidir; tez bunu ayrıca tartışıyor ve kalıtsal *retinitis pigmentosa* ile karıştırılmaması gerektiğini yazıyor. **[aktarım: Tüfekçi 2019, s. 719]** Bir tanık, 2.000 esirden 1.500'ünün akşamları görmez hale geldiğini söylüyor. **[aktarım: Tüfekçi, s. 718]**
+
+**Krizol (krezol) nedir, göze ne yapar?** ATSDR'ye göre krezoller **korozif**: yüksek düzeyde cilt yanığı ve iç yanıklar yapar; **düşük düzeyde göz, burun, boğaz tahrişi** görülür; buharla yüksek düzeyde maruziyet göz tahrişine yol açar. **[okudum: ATSDR ToxFAQs, Cresols, 2008 profilinin özeti]** Krezolün o dönemde dezenfektan olarak yaygın kullanıldığı (sabunlu krezol, lizol benzeri ürünler) tıbbi/kimyasal kaynaklarda yazılı. **[okudum: Wikipedia "Cresol" özeti, ikincil]** Buna karşılık **"krezol banyosunun seçici ve toplu körlük yaptığı"na dair tıbbî bir kaynak bulamadım**; kimyasal yanıkta körlük mümkündür ama doz, süre ve konsantrasyona bağlıdır, ölçüm olmadan iddia kanıtlanamaz. **[doğrulanamadı]**
+
+**Göz alma ameliyatları.** Belgeli. 1924 sağlık kaydı Mısır'da iki gözü alınan 64, bir gözü alınan 27+80 kişi veriyor. **[aktarım]** Kızılhaç ise Seydibeşir'de Türk doktor Binbaşı İbrahim'in "kendi yurttaşlarına yapılan ameliyatlarda bulunduğunu ve tedaviden tamamen memnun olduğunu" yazıyor. **[okudum: ICRC 1917, s. 67]** Yani ameliyatlarda Türk doktorlar da vardı ve en az bir Türk doktor memnuniyetini yazılı beyan etti. Ameliyat endikasyonlarının doğru olup olmadığını denetleyen bir belge bulamadım. **[doğrulanamadı]**
+
+---
+
+## 7) Hatıratlar ve doktorlar
+
+**Emin Çöl**, *Çanakkale-Sina Savaşları: Bir Erin Anıları*, haz. Celal Kozdağlı, Nöbetçi Yayınevi, İstanbul 2009 (ilk baskı 1977). Takım çavuşu; 24 Ekim 1917 taarruzunun yedinci günü Birüssebi'de **gözlerini kaybederek** yaralandı ve esir düştü, 25 yaşında görme ve koku duyusunu yitirdi. Heliopolis'teki temizlenme havuzunu şöyle anlatıyor: "içi asitle dolu bu havuzun başına getirilirdi... Havuza girenler, vücudun ince derili yerlerinin yandığını söylemişti." **Havuzu körlükle ilişkilendirmiyor, kendi körlüğü savaş yarasından.** **[aktarım: Tüfekçi 2019, s. 87, 211; Çöl, s. 106-110, 119, 121]**
+
+**Eyüp Sabri Akgöl**, *Esaret Hâtıraları*, İstanbul 1978. Heliopolis'te kalmış. Abbasiye Hastanesi için: "Zannederim bu alçakça işleri yapanlar gerçi sırf Ermeni doktorları olmuştur. Esaret altında bulunan bu günahsız askerlerimizin gözlerini bağırta bağırta oymuşlardır. Failleri olmamakla beraber, sebebiyet vereni olmak itibariyle, tabiatıyla bütün İngiliz hükümetine ait olacağını vicdan sahipleri takdir edecektir." Ayrıca "gözü ağrıyan asker... on gün sonra gözsüz olarak dönerdi" diyor. **Hatıratta havuz veya krizol geçmiyor; ilaç ve ameliyat var.** **[aktarım: Akcakaya 2023, s. 475-476; Akgöl, s. 70-71]**
+
+**Mehmet Oral**, *Hicaz Çöllerinde Bir Avuç Türk'ün Kahramanlığı...*, Kömen, Konya 2012, s. 245-246. "Hain Ermeni doktorlar" ifadesiyle kasıtlı kör etme iddiasını en açık dile getiren hatırat. **[aktarım: Akcakaya 2023, s. 475]**
+
+**Hüseyin Fehmi Genişol** (s. 152-153) ve **İbrahim Arıkan** (s. 255): ilaçlı sulardan gece körlüğü; esirlerin "yüzde yirmi beşinin kısmen kör olduğu". **[aktarım: Akcakaya 2023, s. 473-474]**
+
+**Ermeni doktorlar konusunda denge:** Ermeni doktorların varlığı **tarafsız kaynakla da doğrulanıyor**. Kızılhaç, Heliopolis'te Osmanlı ordusunda subay rütbesiyle iki Ermeni doktor (Arsen Khoren ve Léon Samuel) ve Seydibeşir'de Halep'te çalışmış bir Ermeni doktor kaydediyor. **[okudum: ICRC 1917, s. 12, 66]** Yani "Ermeni doktorlar oradaydı" doğru; "kasten kör ettiler" ise **yalnızca hatırat ve ifadelere dayanan bir iddia** olarak kalıyor, bağımsız belgeyle doğrulanmış değil. Aynı kamplarda İngiliz, Arap, Süryani ve Türk doktorlar da vardı (Kızılhaç isim ve sayı veriyor).
+
+---
+
+## 8) Kızılhaç raporu
+
+**Heyet:** Dr. F. Blanchod, F. Thormeyer, Em. Schoch. Marsilya'dan 19 Aralık 1916'da hareket, 27 Aralık'ta Port Said. Ziyaretler: Heliopolis 2 Ocak 1917, Abbasiye Hastanesi, Maadi, Kahire Kalesi, Ras-el-Tin 5 Ocak, **Seydibeşir 6 Ocak**, Bilbeis 16 Ocak. Rapor 1917'de *Documents publiés à l'occasion de la Guerre Européenne 1914-1917* içinde yayımlandı; İngilizce çevirisi *Turkish Prisoners in Egypt* (1917). **[okudum]**
+
+**Seydibeşir hakkında yazdıkları:**
+- "Kamp, İskenderiye'nin 15 km kuzeydoğusunda, deniz kıyısında sağlıklı bir noktada..."
+- 430 subay, 410 emir eri, 10 imam, 20 sivil; komutan Yarbay Coates; Amerikan maslahatgüzarı kampı iki kez ziyaret etmiş.
+- Hijyen: şehir şebekesinden bol ve sağlıklı içme suyu, barakaların yanında banyo ve duşlar, 44 Türk usulü WC, "her gün kireç ve **krezol** ile dezenfekte".
+- Sağlık: İngiliz Dr. Yüzbaşı Gillespie ve Halep'te çalışmış bir Ermeni doktor; Türk Binbaşı Dr. İbrahim ameliyatlarda hazır bulunuyor ve "tamamen memnun" olduğunu söylüyor.
+- "Kampın sıhhi durumu her zaman mükemmel oldu. 1916'daki iki dizanteri nüksü dışında ne trahom, ne tifo, ne tifüs, ne sıtma, ne başka bulaşıcı hastalık görüldü... Kampta ve İskenderiye hastanesinde hiç ölüm olmadı."
+- Emir erleri arasında **3 trahom** vakası. **[okudum, s. 63-69]**
+
+**Osmanlı tarafı bu rapora ne dedi?** Resmî bir Osmanlı cevabı bulamadım. Türk tarihçilerin tavrı iki yönlü: Tüfekçi, Kızılhaç raporlarının "tamamen taraflı" yazıldığını söylüyor **[aktarım: Tüfekçi, s. vii]**; Akkor ise raporun Heliopolis'teki "%20 konjonktivit" satırını iddiayı destekleyen delil gibi kullanıyor **[okudum: Akkor, s. 26]**. Osmanlı hükümetinin kendi tutumu 1919 ifadelerine yansımış: "Mısır'da göz hastalığı öteden beri varsa, orada yaşayan bütün halkın da kör olması gerekirdi" argümanı. **[aktarım: Tüfekçi, s. 756]**
+
+**1918-1920 için denetim var mı?** Mısır kamplarına 1918-1920 arasında yapılmış bir Kızılhaç veya tarafsız devlet denetimi **bulamadım**. **[doğrulanamadı]** 1917'de Amerikan maslahatgüzarının Seydibeşir'i iki kez ziyaret ettiği bilgisi var. **[okudum: ICRC]**
+
+---
+
+## 9) İngiliz tarafı
+
+- İngiliz arşivinde (TNA, FO 383 serisi) bu iddiaya verilmiş bir cevap **bulamadım**; FO 383 dosyaları çevrimiçi taranmamış durumda, dolayısıyla "yok" diyemem. **[doğrulanamadı]**
+- Elimdeki İngiliz kaynaklı dolaylı veri: Kızılhaç raporu (İngiliz yönetimindeki kampları anlatıyor) ve İngiliz esaretindeki Osmanlı esir sayıları (150.041). **[okudum: Yanıkdağ 2014]**
+- Suçlama **kabul edilmedi, reddedilmedi, cevaplanmadı** üçünden hangisi doğru, belgeyle söyleyemem. **[doğrulanamadı]**
+- Belgeli olan şu: İngilizler savaş sonrası esirleri yavaş iade etti; 19 Mayıs 1920'de Mısır'da hâlâ 10.105 Osmanlı esiri vardı; gerekçe gemi kıtlığı ve "Doğu'daki durum", ama asıl siyasi etken iade edilenlerin Millî Mücadele'ye katılması endişesiydi. **[okudum: Yanıkdağ 2014]**
+- Ayrıca İngilizlerin "gayri-Avrupa diyeti" uygulaması, ırkçı varsayımlarla açıklanıyor. **[okudum: Yanıkdağ 2014]**
+
+---
+
+## 10) Dönüş
+
+- Malul esirlerin değişimi savaş sonunda başladı; Ağustos 1919 ve sonrasında **54.734 er ve 4.245 subay** iade edildi. **[aktarım: Tüfekçi, s. 718]**
+- 19 Mayıs 1920'de Mısır'da 10.105 esir vardı; iadeler 1921-1922'ye sarktı. **[okudum: Yanıkdağ 2014]**
+- Dönenler İstanbul'da Haydarpaşa, Yıldız, Selimiye, Maçka hastanelerinde muayene edildi, göz kayıtları tutuldu. **[aktarım: Tüfekçi, s. 718]**
+- Kör dönenlere ne oldu: 1922'de Meclis'te harp malullerine maaş bağlanması görüşülürken konu tekrar gündeme geldi; Şeref Bey İstanbul'da köprü üzerinde birbirlerinin eteğinden tutarak yürüyen kör esirleri gördüğünü söyledi. **[aktarım: Tüfekçi, s. 718; TBMM ZC D1 C22, s. 301-302]**
+- Emin Çöl "harp malulü aylığı" aldı ve kitabını bu aylıktan artırdığı parayla bastırdı. **[aktarım: Tüfekçi, s. 87]**
+- **Kimse hesap verdi mi?** İngiliz doktor veya subaylarının yargılandığına dair hiçbir belge bulamadım. **[doğrulanamadı]**
+
+---
+
+## 11) Akademik görüşler
+
+| Tarihçi / eser | Sonuç | Dayanak |
+|---|---|---|
+| **Yücel Yanıkdağ**, *Healing the Nation*, Edinburgh UP 2013; "Prisoners of War (Ottoman Empire/Middle East)", 1914-1918-online, 2014 **[okudum: 2014 makalesi]** | Kasıt yok; **hastalık + ihmalkâr/ırkçı beslenme politikası**. Trahom "kısmen veya tamamen 15.000'e kadar" esiri kör etti; pellagra 3.056 ölüm | İngiliz kayıtları, tıbbi raporlar, esir sayıları |
+| **Cemalettin Taşkıran** (Akcakaya üzerinden) **[aktarım: Akcakaya 2023, s. 476; Taşkıran, s. 214-221]** | "Ciddi iddialar varsa da belgelerle ispatlamak mümkün değildir." İngilizler genelde iyi davrandı; yanlış tedavi veya bazı Ermeni doktorların intikamı olabilir | Hatırat + arşiv |
+| **Mahmut Akkor**, Vakanüvis 2018 **[okudum]** | İki tarafı da aktarır; "kör olmanın savaş şartlarında mı yoksa kasten mi olduğunu ispatlayacak belgeler yok" | Kızılhaç, hatırat, TBMM |
+| **Vedat Tüfekçi**, doktora tezi, İÜ 2019 **[okudum]** | Kasıt tezine yakın: "ifadeler ve hatıratlarla sabit"; Kızılhaç'ı taraflı buluyor | ATASE ifadeleri, hatırat |
+| **Umut Akcakaya**, CTAD 19/37, 2023, s. 453-490 **[okudum]** | Dönenlerde göz kaybı oranının "yüzde otuz civarı" olması İngiliz yönetimini zan altında bırakıyor; Tüfekçi'nin Mısır kamplarının Hindistan'a göre çok daha kötü olduğu tespitini aktarıyor | Hatırat, tezler |
+
+---
+
+## 12) Tartışma noktaları (iki taraflı)
+
+**(a) Körlük kasıtlı mıydı, hastalık ve kötü bakım mı?**
+- *Kasıt diyenler:* 1919 ifadeleri (gözlerine "ilaç" damlatıldıktan sonra hızla körlük; tercümanların hep Ermeni olması), Akgöl ve Oral hatıratları, 1921 TBMM takriri (bililtizam), 1924 kaydındaki 64 iki gözü alınmış esir.
+- *Hastalık/ihmal diyenler:* Kızılhaç 1917 raporu (trahom ve oftalmi oranları, sıhhi durumun iyi olduğu tespiti), Yanıkdağ (trahom + pellagra + niasinsiz diyet), Taşkıran (belgeyle ispat yok), 16. Fırka komutanının 8 Mart 1921 tarihli ifadesi: "Bu bâbda katî bir fikir dermeyanı mümkün değildir... Mısır efrad kamplarında beledî olan sâri bir göz hastalığından birçok efradımız malul olmuşlardır... rivâyât deverân etmiştir." **[aktarım: Tüfekçi, s. 768]**
+- *Değerlendirme:* Kasıt lehine delil **ifade ve hatırattır**, bağımsız belge değil. Hastalık lehine delil **tarafsız heyet raporu ve tıbbi kayıttır**.
+
+**(b) Kasıt kanıtlanamıyorsa, tutan devletin sorumluluğu var mı?**
+- *Evet diyenler:* Yanıkdağ (niasin yoksun "gayri-Avrupa diyeti" bilinçli bir politika tercihiydi; sonuç ölüm ve hastalık), Akcakaya (göz kaybı oranı yüksek), Akgöl ("sebebiyet veren" olarak İngiliz hükümeti).
+- *Karşı görüş:* Taşkıran (genelde iyi muamele), Kızılhaç raporu (1917'de kampların sıhhi durumu iyi).
+- *Hukukî çerçeve:* 1906 Cenevre Sözleşmesi ve 1907 Lahey Sözleşmesi tutan devlete esirlerin sağlığını koruma yükümlülüğü veriyor; bu yükümlülük kasıt aranmadan da ihlal edilebilir. **[genel hukuk bilgisi, bu raporda metin olarak doğrulanmadı]**
+
+**(c) 15.000 sayısı gerçeği yansıtıyor mu?**
+- *Lehte:* 1921 takriri, 1998 Aksiyon, Yanıkdağ'ın trahom için kullandığı sayı.
+- *Aleyhte:* 1924 sağlık kaydı 448 tam kör, 2.609 göz sorunlu; Kızılhaç'ın 1917 tespitleri; tanık ifadelerindeki sayıların kendi içinde tutarsızlığı (bir ifadede "37.000 esirin hepsi kör" gibi abartılı bir rivayet var). **[aktarım: Tüfekçi, s. 764]**
+- *Sonuç:* 15.000 **doğrulanmış bir sayı değil**; iki farklı olguya (kasıtlı kör etme / trahom) iliştirilmiş bir iddia sayısı.
+
+**(d) Meclis'e gelen suçlamanın peşine yeterince düşüldü mü?**
+- *Düşüldü diyenler:* Önerge Bakanlar Kurulu'na gitti; iki gün sonra Mustafa Kemal imzalı araştırma kararnamesi çıktı; Kızılay ve Sıhhiye'den bilgi istendi; 1922'de Meclis'te tekrar gündeme geldi.
+- *Düşülmedi diyenler:* Zabıtta soruşturma kararı, komisyon, oylama yok; İngiltere'ye resmî bir başvuru ve alınmış bir cevap belgesi yok; yargılama yok; 1924'teki sağlık kaydından sonra konu kapanmış görünüyor. **[okudum: zabıt; aktarım: Tüfekçi]**
+
+---
+
+## 13) Tanık ve en acı gerçek
+
+**Somut tanık anları (belgeli):**
+1. **Hüseyin oğlu Osman** (Sincanlı, 48. Fırka 152. Alay): "Esir düştüğüm zaman gözlerim sağlam idi... Bir gün bizi havuz banyosuna soktular. Meğer havuzun içerisine birtakım ilaçlar koymuşlar. Havuzdan çıktıktan sonra gözlerimiz şişti, bozuldu... yıkandığınız havuza asit fenik gibi bazı şeyler koymuşlar." **[aktarım: Tüfekçi, s. 762-763]**
+2. **Ömer oğlu Abdullah**: gözlerinin kendiliğinden ağrıdığını, Türk doktorların tedavi ettiğini, ameliyatı da Türk doktorların yaptığını, İngilizlerin sadece reçete yazdığını söylüyor. Yani **aynı dosyada havuzu doğrulayan ve çürüten iki ifade var.** **[aktarım: Tüfekçi, s. 760-761]**
+3. **Eyüp Sabri Akgöl**: "hastane avlularında otuz, kırk asker birbirinin ceketlerinden tutarak dizi halinde abdesthaneye giderler... kendilerine mutfaktan yemek almak için dahi zavallılar birbirlerini yederek aynı şekilde dizi ile gider gelirler." **[aktarım: Akcakaya 2023, s. 476]**
+
+**En acı belgeli an (benim seçimim):** Kastamonu, Küre, Salcı köyünden Onbaşı **Mustafa oğlu Ömer**'in ifadesi. Ameliyathanede direniyor:
+> "Tercümana dedim ki 'Ben gözlerimi çıkartmam, karşımda bir yazı göster. Görmezsem ve okuyamazsam o zaman gözümü çıkarırsınız' dedim ise de dinlemediler... Bu esnada burnuma ruh koklattılar, bayıltınca gözlerimi çıkardılar. Sedye ile beni koğuşa getirdiler... Ameliyat yapan doktorun ismini bilmiyorum fakat İngiliz olduğunu biliyorum. Tercüman dediğim Ermeni'dir." **[aktarım: Tüfekçi 2019, s. 763-764; ATASE İHK 90/39]**
+
+Bu ifade, "gözlerinin alındığını anlamadan uyandı" diyen bir insanın kendi ağzından çıkmış hali. Ameliyatın tıbben gerekli olup olmadığını gösteren bir belge yok; bu yüzden bunu "kasten kör etme kanıtı" değil, **"rızası alınmadan yapıldığı iddia edilen bir ameliyatın tanıklığı"** olarak sunmak gerekiyor.
+
+---
+
+## 14) Sonuç ve bugün
+
+**Dönüş ve sonrası:** İadeler 1918 sonunda malullerle başladı, 1919-1922 arasında sürdü. Kör dönenler için devlet harp malullüğü maaşı sistemi vardı; 1922'de Meclis'te bu maaşlar tartışılırken Mısır'daki körlük yeniden gündeme geldi. Kimse yargılanmadı. **[okudum: zabıt; aktarım: Tüfekçi]**
+
+**Bugün:** İskenderiye'nin **Sidi Beşir** semtinde **İskenderiye Türk Şehitliği** var. Şehitlikte 1915-1918'de Mısır'daki esir kamplarında ve hastanelerinde hayatını kaybeden Türk askerlerinin yattığı belirtiliyor; 1941'de inşa edildiği, 1968'de büyük onarım gördüğü yazılı. **[aktarım: Akkor 2018, s. 21; *Yurtdışı Şehitlikleri*, s. 71]** Şehitlikte **513 kabir** bulunduğu bilgisi yalnızca Dışişleri Bakanlığı'nın İskenderiye Başkonsolosluğu sayfası ile kültür envanteri kayıtlarında gördüğüm bir ifade; sayfayı kendim açamadım (site erişimi kapalı). **[doğrulanamadı, tek kaynak grubu]**
+
+**Bugün nasıl anlatılıyor:** Türkçe internet ve sosyal medyada anlatı neredeyse tamamen 1921 takririnin ve 1998 tarihli popüler dergi makalesinin çerçevesinde dolaşıyor; "krizol havuzu" ve "15 bin" sabit iki unsur. Wikipedia'daki "Seydibeşir Olayı" maddesi de bu çerçeveyi yansıtıyor (kaynak olarak kullanmadım).
+
+---
+
+## 15) Görsel listesi (yalnızca doğruladıklarım)
+
+| # | Görsel | Ne gösteriyor | Tarih | Lisans | Not |
+|---|---|---|---|---|---|
+| 1 | **File:Monument aux morts turcs de Sidi Bishr.PNG** (Wikimedia Commons) | Sidi Beşir'deki Türk şehitliği anıtı | 3 Nisan 2015 | **CC BY-SA 4.0**, foto: Amiro78 | Bugünkü yeri gösteren tek doğrulanmış görsel. Atatürk yok |
+| 2 | **File:Alexandrie. Place Sidi-Bishr - btv1b101012683 (1 of 2).jpg** (Commons, BnF) | Sidi Beşir meydanı, savaş öncesi kartpostal | 1910 (BnF tarihi) | **Kamu malı** | Kampı değil semti gösteriyor. Dönemle uyumlu ama kamp görüntüsü değil |
+| 3 | **File:Turkish prisoners in Egypt; a report by the delegates of the International committee of the Red cross (IA turkishprisoners00inte).pdf** (Commons / Internet Archive) | Kızılhaç heyetinin 1917 raporu, içinde heyetin kamplarda çektiği fotoğraf levhaları var | 1917 | **Kamu malı** | Heyet fotoğraf çekme izni almıştı. Tek tek levha açıklamalarını doğrulamadım, bu yüzden "kamp fotoğrafı" diye tek tek listeleyemem |
+| 4 | **File:Ger. & Turk. (i.e., German and Turkish) prisoners entering Jerus. ... LOC matpc.08073.jpg** (Library of Congress, Matson Collection) | Osmanlı/Alman esirler Kudüs'e girerken | 1917 | **Kamu malı** | **Mısır değil, Filistin.** Altyazıda mutlaka "Kudüs" yazmalı, yoksa yanlış beyan olur |
+| 5 | **File:Mustafa Kemal Pasha in the Turkish Grand National Assembly, 1 March 1921.jpg** (Commons, TBMM arşivi) | 1921 Meclisi, kürsüde Mustafa Kemal | 1 Mart 1921 | **Kamu malı**, foto: Esad Nedim | **Atatürk görünüyor (işaretli).** 1921 Meclisi için kullanılabilir, ama 28 Mayıs oturumunun fotoğrafı değil |
+| 6 | **File:March 1, 1921, Mustafa Kemal Pasha in the Turkish Grand National Assembly.jpg** | Aynı sahne, ikinci nüsha | 1 Mart 1921 | **Kamu malı** | **Atatürk görünüyor (işaretli)** |
+
+**Bulunamadı (kontrol ettim, yok):** Seydibeşir kampının kendi fotoğrafı; kamp hastanesi; banyo/dezenfeksiyon havuzu; Kızılhaç heyetinin Mısır ziyaret fotoğrafı (rapordaki levhalar dışında ayrı dosya olarak); esirlerin dönüş görüntüleri; önergeyi veren iki milletvekilinin portresi; kamp alanının bugünkü hali (anıt dışında); **telifsiz eski haber filmi** (IWM'nin "The Turkish prisoner of war camp at El Maadi" filmi var ama telifli, bu yüzden listeye almadım).
+
+---
+
+## 16) Doğrulanamayanlar
+
+1. İngiliz arşivinde (FO 383 vb.) bu iddiaya verilmiş resmî cevap. **[bulunamadı]**
+2. İngiltere'ye yapılmış resmî başvuru belgesi ve cevabı. **[bulunamadı]**
+3. Kampın kesin kapanış tarihi ("12 Haziran 1920" iddiası). **[doğrulanamadı]**
+4. Şehitlikte 513 kabir sayısı. **[tek kaynak grubu, sayfa açılmadı]**
+5. 1918-1920 için Mısır kamplarında tarafsız denetim raporu. **[bulunamadı]**
+6. 1924 tarihli *Trahom Hakkında Halka Nasayih* kitapçığının kendisi; içindeki çelişkili cümle. **[açamadım]**
+7. Krizol banyosunun doz/ konsantrasyon bilgisi (havuzdaki oran). Hiçbir belgede yok. **[doğrulanamadı]**
+8. "Krizol" adının 1921 öncesi herhangi bir kaynakta körlükle anılması. **[bulunamadı]**
+9. Göz alma ameliyatlarının tıbben gerekli olup olmadığına dair uzman değerlendirmesi. **[bulunamadı]**
+
+---
+
+## 17) Kontrol özeti
+
+- Kontrol edilen bilgi: **78**
+- Doğrudan kendi açtığım kaynaktan doğrulanan: **41**
+- Yalnız aktarım yoluyla (aslını açmadım) kullanılan: **30**
+- "Doğrulanamadı"ya taşınan: **7** (yukarıdaki liste)
+- Tek kaynaklı kalan: **4** (513 kabir; kamp kapanış tarihi; 1924 kitapçığındaki 1.653 trahom satırı; "500 ölü" sayısı)
+- Çelişki olarak işaretlenen: **4** (15.000 / 20.000; 448 tam kör / 15.000; Kızılhaç 3 trahom / 1921 iddiası; 1924 kitapçığının kendi iç çelişkisi)
+- Açılmayan bağlantı: **2** (Dışişleri İskenderiye sayfası; 1914-1918-online canlı sayfası, arşiv kopyasından okudum)
+
+---
+
+## 18) Kaynakça
+
+1. **TBMM Zabıt Ceridesi**, Devre I, Cilt 10, 37. İçtima, 28.5.1337 (28 Mayıs 1921), s. 328-331. https://www5.tbmm.gov.tr/tutanaklar/TUTANAK/TBMM/d01/c010/tbmm01010037.pdf **[okudum]**
+2. **International Committee of the Red Cross**, *Turkish Prisoners in Egypt. A Report by the Delegates of the ICRC* (Blanchod, Thormeyer, Schoch), 1917. https://www.gutenberg.org/ebooks/10589 **[okudum]**
+3. **Yücel Yanıkdağ**, "Prisoners of War (Ottoman Empire/Middle East)", *1914-1918-online. International Encyclopedia of the First World War*, v1.0, 8 Ekim 2014, DOI 10.15463/ie1418.10269. **[okudum: arşiv kopyası]**
+4. **Mahmut Akkor**, "Çanakkale Cephesi'nden Mısır'a Götürülen Türk Esirleri", *Vakanüvis*, Yıl 3, Prof. Dr. Azmi Özcan Özel Sayısı, 2018, s. 1-38. https://dergipark.org.tr/tr/download/article-file/555377 **[okudum]**
+5. **Vedat Tüfekçi**, *Birinci Dünya Savaşı'nda İngilizlere Esir Düşen Türk Askerleri*, İstanbul Üniversitesi Sosyal Bilimler Enstitüsü, yayımlanmamış doktora tezi, İstanbul 2019 (özellikle s. 87, 211, 663, 717-719, 755-789). https://nek.istanbul.edu.tr/ekos/TEZ/ET001765.pdf **[okudum]**
+6. **Umut Akcakaya**, "Esaret Yıllarını Hatırlamak: I. Dünya Harbi'nde Osmanlı Askerinin Esaret Deneyimi", *CTAD* 19/37 (Bahar 2023), s. 453-490. https://ctad.hacettepe.edu.tr/19_37/15.pdf **[okudum]**
+7. **A. Hilal**, *Trahom Hakkında Halka Nasayih*, Sıhhat ve İçtimai Muavenet Vekâleti, Hilal Matbaası, İstanbul 1340 (1924), s. 4, 9. **[aktarım: Tüfekçi 2019, s. 718 üzerinden]**
+8. **ATASE Arşivi** ifadeleri: İHK 90/32, 90/39, 90/40, 90/44, 90/140. **[aktarım: Tüfekçi 2019 üzerinden]**
+9. **BCA** 30.18.1.1 / 3.26.11 (30 Mayıs 1921 kararnamesi). **[aktarım: Tüfekçi, s. 717]**
+10. **Türk Kızılayı Arşivi** 1156/6 (13 Temmuz 1921 yazısı). **[aktarım: Tüfekçi, s. 717]**
+11. **TBMM Zabıt Ceridesi**, Devre I, Cilt 22, 28 Ağustos 1338 (1922), s. 301-302. **[aktarım: Tüfekçi, s. 718]**
+12. **Emin Çöl**, *Çanakkale-Sina Savaşları: Bir Erin Anıları*, haz. Celal Kozdağlı, Nöbetçi Yayınevi, İstanbul 2009 (ilk baskı 1977), s. 106-110, 119, 121. **[aktarım: Tüfekçi üzerinden]**
+13. **Eyüp Sabri Akgöl**, *Esaret Hâtıraları*, İstanbul 1978, s. 66, 70-71. **[aktarım: Akcakaya 2023 ve Tüfekçi üzerinden]**
+14. **Mehmet Oral**, *Hicaz Çöllerinde Bir Avuç Türk'ün Kahramanlığı...*, Kömen, Konya 2012, s. 242-246. **[aktarım: Akcakaya 2023]**
+15. **Cemalettin Taşkıran**, *Ana Ben Ölmedim. Birinci Dünya Savaşı'nda Türk Esirleri*, İstanbul 2001, s. 214-221. **[aktarım: Akcakaya 2023]**
+16. **Mehmet Ali Eren**, "İngilizler 15.000 Türk'ü Kör Etti", *Aksiyon*, 3-9 Ekim 1998, s. 28-29. **[aktarım: Akkor 2018, dipnot 61]**
+17. **ATSDR**, *ToxFAQs™ for Cresols*, 2008 profili, CAS 1319-77-3. https://wwwn.cdc.gov/tsp/ToxFAQs/ToxFAQsDetails.aspx?faqid=945&toxid=196 **[okudum]**
+18. **Wikimedia Commons** dosya sayfaları (yukarıdaki 6 görsel için lisans ve tarih bilgileri tek tek açıldı). **[okudum]**
+
+---
+
+**Videoya eklenmesi gerektiğini düşündüğüm üç şey:**
+1. **İki ayrı 15.000 anlatısını yan yana koyun.** Aynı sayının hem "krizolle kör edildi" hem "trahomdan kör oldu" iddiasında kullanılması, videonun en güçlü tartışma kancası olur.
+2. **Kızılhaç'ın krizol satırını gösterin.** "Krizol var" diyen belge gerçekten var; ama içme suyu kovasında. Bu tek kare, yorumların yarısını belirler.
+3. **1924 sağlık kaydını gösterin.** 448 tam kör, 64 iki gözü alınmış. Sayı küçük, ama belge resmî. "15 bin" iddiasıyla arasındaki uçurum, tarafsız anlatının omurgası olabilir.
+
+---
+
+# Superagent (Base44) · Derin Araştırma raporu · Model: Automatic (Base44 varsayılan modeli)

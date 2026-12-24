@@ -376,3 +376,9 @@ Benim kontrolüm: TDV Matbaa, TDV Müteferrika Matbaası (WebFetch), Sabev OTAM 
 3. Manus 6 — temkinli ve doğru sınırlar; tam af itirazını bulamadı
 4. Adsız rapor (muhtemelen ChatGPT; adı yazmıyor) 5 — tartışmayı buldu; HATA: tasarıdaki 187 tam/54 kısmi affı kanun sandı
 5. Perplexity 4 — "Meclis'te itiraz yok" dedi (var), "tarih 27'yi 28'e bağlayan gece" dedi (yanlış), 3773 sayılı yardım kanununu yapı kanunu sandı
+
+## #191 Seydibeşir (25.12.2026, Hesap 3; iki tutanak ve üç akademik makale açılarak karşılaştırıldı)
+1. Genspark 9 — 23.8.1922 tutanağını, 1919 İngiliz reddini (Eason) ve asker ifadelerini buldu; tarihi doğru verdi
+2. Superagent (Base44) 7 — Kızılhaç raporunu ayrıntılı kullandı, krezolün nerede geçtiğini gösterdi; İngiliz cevabını bulamadı
+3. ChatGPT 6 — temkinli ve doğru sınırlar; tutanağı kendisi açmadı
+4. Manus 5 — "Faik Şeref" diye iki vekili tek kişi yaptı, şehitliği doğrulayamadı, İngiliz cevabını bulamadı

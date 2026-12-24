@@ -1,3 +1,4 @@
+- 191 rapor kontrolü: TEK1 25.12 01:05 dört raporu dosya olarak gönderdi (söz yok). Not arastirma/191_seydibesir.md. Senaryo ve görsel taraması TEK1 sözü bekliyor. 190: TEK1 01:05 "Videoya karar vereceğim", planlama yok. Hesap: 3
 - ONAY 190 ek görseller + video: TEK1 24.12 23:30 kart "Üçünü de kullan (Önerilen)" (anıt renkli, #124 kapı tekrar+temsili, Sinop çıkış temsili). Hesap: 3
 - 190 kapakları TEK1 24.12 23:28 verdi (assets/kapak/190). Görsel tur 4 (onay 19:45 "Tara"): köy, Meclis, Ankara. Ek görsel 4/5/6 onayı bekleniyor. Hesap: 3
 - 190 kapak: TEK1 24.12 23:16 "Üstte deprem Altta kısımda Mahkumlar" → DEPREM / MAHKÛMLAR; kapak renk: kış şafağı moru #7B5EA7 / yıkık kerpiç kahvesi #5B4033; ton soğuk taş grisi ve soluk eflatun. Hesap: 3

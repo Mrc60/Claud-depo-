@@ -1,0 +1,43 @@
+# #191 Seydibeşir esir kampı ve kör edilen askerler (Claude raporu, Hesap 3, 25.12.2026)
+
+**Görsel özeti:** taranmadı; raporlarda yaklaşık 8 aday var, hiçbiri açılmadı ve lisansı kontrol edilmedi. Depo: konuya ait görsel yok; Galata Köprüsü için tekrar adayları var (061, 067, 105, 110).
+**Doğrulanan iddia:** 10 · **Açılan kaynak:** 7
+
+Kısaltmalar: ZC28 = TBMM ZC D.I C.10, 28.5.1921, s.328-330 — ben okudum · ZC23 = TBMM ZC D.I C.22 İ.89, 23.8.1922, s.301-302 — ben okudum · TÜF = Tüfekçi 2026, Turkish Journal of War Studies 7/1, s.50-88 — ben okudum (ilgili bölümler) · AKK = Akkor, Çanakkale'den Mısır'a götürülen esirler — ben okudum (s.24-27) · AKÇ = Akçakaya 2023, CTAD 37 — ben okudum (s.475-476) · HAÇ = Kızılhaç raporu 1917, Gutenberg 10589 — okuma aracının özetiyle okudum, tam metni kendi gözümle değil · YAN = Yanıkdağ 2014, 1914-1918 Online — Arizona Üniversitesi'nin alıntı sayfasından (aktarım; sitenin kendisi açılmadı)
+
+## Vurucu bilgiler
+- 28 Mayıs 1921'de Meclis'te "on beş bin Türk'ün gözünü çıkarmışlardır" denildi; suçlama belgeli, kasıt kanıtlı değil. anahtar: on beş bin
+- Dönen askerler birbirinin eteğini tutarak İstanbul sokaklarında yürüdü (Şeref Bey, 1922'de köprüde kendisinin gördüğünü söyledi). anahtar: eteğini
+- Onbaşı Ömer: "Ben gözlerimi çıkartmam" dedi, bayıltılıp ameliyat edildi (kendi ifadesi, Tel el-Kebir). anahtar: çıkartmam
+- İngiliz göz doktoru Eason 1919'da suçlamayı reddetti; tek kampta 418 göz ameliyatı kaydı var. anahtar: reddetti
+- en acı gerçek: Savaştan sağ çıkan askerler evlerine gözleri görmeden döndü. anahtar: gözleri
+
+## Doğrulama
+| iddia | kaynak 1 | kaynak 2 | durum |
+|---|---|---|---|
+| 28.5.1921: Şeref ve Faik Beylerin önergesi; "on beş bin" ve krizol banyosu; yalnız "Mısır" diyor, Seydibeşir demiyor | ZC28 | TÜF, AKK | okundu |
+| Şeref Bey'in anlatımı: ilaçlı suya boyuna kadar sokma, süngü uzatınca başını içeri çekme (silah atışı YOK) | ZC28 | AKK, TÜF | okundu |
+| Körlerin birbirinin eteğini tutarak İstanbul'da yürümesi | ZC28 | ZC23 | okundu |
+| 23.8.1922: Hüseyin Avni "yirmi bin", Şeref Bey "Seyitbeşir" ve "fıçı" diyor, 15-20 kişiyi köprüde görmüş | ZC23 | TÜF (tarihi 28 Ağustos, sayıyı 22 bin yazar; tutanak 23 Ağustos ve yirmi bin) | okundu |
+| 28 Haziran 1921 kararı: 15 bin asker için İngiliz doktor ve subaylar hakkında takip | TÜF | AKK | okundu |
+| Kasten kör etme kesin kanıtlanmış değil; ihmal güçlü | TÜF (s.85) | AKK, AKÇ (Taşkıran) | okundu |
+| Mısır'dan yüzlerce asker kör döndü | TÜF (Mayıs 1919 İzmir kafilesi: 303/310/313) | AKÇ (Taşkıran: "yüzlercesi") | okundu |
+| Trahom kamplarda çok yaygındı, görme kaybına yol açtı | TÜF | YAN | okundu |
+| Bir kısım esirin gözü hastanede ameliyatla alındı | TÜF (ATASE belgeleri) | AKK, AKÇ (Eyüp Sabri hatıratı) | okundu |
+| Ocak 1917 Kızılhaç ziyaretinde Seydibeşir'de dezenfekte havuzu anlatılmıyor; krezol tuvaletlerde, 3 trahom | HAÇ | TÜF (heyet raporlarında kasten çıkarma üzerinde yeterince durulmadığını yazar) | okundu |
+| Havuz olayı Seydibeşir'de yaşandı | ZC23 (Şeref Bey'in sözü) | asker ifadeleri Tel el-Kebir'i gösteriyor | çıkarıldı |
+| Askerler başını kaldırınca ateş edildi | popüler anlatım | tutanakta yok | çıkarıldı |
+
+## Tek kaynaklı (senaryoda ancak sahibine dayandırılır ya da girmez)
+- Hüseyin oğlu Osman (4 Temmuz 1919): Tel el-Kebir'de 300 kişi havuza sokuldu, "asit fenik gibi" (TÜF s.70, ATASE). Rapor tarihi 26 Temmuz, ifade tarihi 4 Temmuz; çelişki yok.
+- Onbaşı Mustafa oğlu Ömer (10 Ağustos 1919): "Ben gözlerimi çıkartmam…" (TÜF s.70-71, ATASE). Havuzdan söz etmiyor; doktor İngiliz, tercüman Ermeni diyor.
+- Sıhhiye yazısı 6.11.1922: 2 subay + 1.833 er trahom; 64 iki gözü, 27 + 80 bir gözü ameliyatla alınmış; 513 iki gözü, 333 bir gözü görmüyor; 816 trahom. Toplamı 1.833 tutuyor (hesapladım).
+- 1924 kitapçığı: toplam 2.609; 448 iki gözü görmüyor. 513 ile çelişiyor (farklı kayıt); ikisi de İstanbul'da kayda geçenler, bütün esirler değil. İkisinde aynı olan: 64, 27, 80, 333.
+- Eason (İngiliz göz doktoru, 1919): suçlamayı reddediyor, hastalık savaş öncesinden diyor. Kendi makalesinde Kantara 3.600 göz hastası, Heliopolis 418 göz ameliyatı (TÜF, Yanıkdağ üzerinden).
+- YAN: trahom "15 bine kadar" esiri kısmen ya da tamamen kör etti. 1921'deki sayıyla aynı büyüklükte, ama sebep trahom; kasıt demiyor.
+- Şehitlik: AKK 1936'da Türk şehitliği, 1968'de düzenleme yazıyor (s.27 sonrası, ayrıntısı okunacak).
+
+## Dikkat
+- Kampın adı: ifadelerin çoğu Tel el-Kebir, Kantara, Heliopolis, Abbasiye. "Seydibeşir havuzu" kesin bilgi gibi yazılmaz.
+- Ermeni doktor/tercüman sözü yalnız tanığın sözü; topluluk hakkında hüküm yok. FB ve hukuk riski yüksek, 3 kontrol şart.
+- Açılamayan siteler: gutenberg.org ve encyclopedia.1914-1918-online.net (bu oturumun ağ izninde yok).
