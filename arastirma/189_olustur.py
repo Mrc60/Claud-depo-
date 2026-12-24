@@ -17,7 +17,7 @@ CC="CC BY-SA 4.0"
 B={'189_enver_portre':("Enver Paşa (Nicola Perscheid) · "+KM,"Enver Paşa portresi",None),
 '172_osmanli_asker_bain':("Silahlı Osmanlı askerleri, Bain News Service (LOC) · "+KM,"Yerde oturan yorgun Osmanlı askerleri, paltosuz",{"tekrar":OT}),
 '146_gecit_toreni':("Osmanlı askerleri toplu halde, Birinci Dünya Savaşı · "+KM,"Uzun asker sıraları",{"tekrar":OT}),
-'189_harita37':("Sarıkamış ve Erzurum harekâtları haritası, A. M. Zayonçkovski · "+KM,"Sarıkamış harekâtı haritası",{"renkli":"TEK1 03.12 kuralı (aslı renkli dönem baskısı renkli kalır)"}),
+'189_harita37':("Sarıkamış ve Erzurum harekâtları haritası, A. M. Zayonçkovski · "+KM,"Sarıkamış harekâtı haritası",{"renkli":"TEK1 24.12 18:5x kart (harita renkli kalır)"}),
 '189_erzurum_kar':("Karlı Erzurum, Grosser Bilderatlas des Weltkrieges, Bruckmann · "+KM,"Karlı Erzurum, 3. Ordu'nun karargâh şehri",None),
 '189_enver_araba':("Enver Paşa'nın Chodorow ziyareti, Birinci Dünya Savaşı (K.u.k. Kriegspressequartier) · "+KM,"Enver Paşa otomobilde, yanında Alman subay",None),
 '189_kislik':("Karda Osmanlı askerleri, Kafkas Cephesi · "+KM,"Karda yürüyen askerler",None),
@@ -60,7 +60,7 @@ for j,(bas,n,cx,y,h) in enumerate(S):
     if o: im["onay"]=o
     if n in NOT: notlar.append({"t0":round(bas+.15,2),"t1":round(bit-.1,2),"metin":NOT[n]})
     segs.append({"say":cap.replace("'","").replace('"',''),"caption":cap,"key":[],"scene":"photo","gorunen":g,"bolumler":bol,"image":im});kes.append([[round(bas,2),round(bit,2)]])
-ep={"series":"Sıradan Değil","voice":"ana","takip_cagrisi":False,"surum":1,"episode":189,"slug":"sarikamis","title":"Sarıkamış'ta 90 bin şehit doğru mu?","youtube_title":"","youtube_description":"","sources":["Öğün (TDV)","Kanal 2014","Türkman 2020","Sadıgov 2019","Eyyüpoğlu 2006","ATAM 2024"],"acilis":"90 BİN ŞEHİT\nDOĞRU MU?","dis_ses":{"file":"assets/ses/189_sarikamis.mp3","kesimler":kes},"segments":segs,"notlar":notlar}
+ep={"series":"Sıradan Değil","voice":"ana","takip_cagrisi":False,"surum":2,"acilis_y":1040,"episode":189,"slug":"sarikamis","title":"Sarıkamış'ta 90 bin şehit doğru mu?","youtube_title":"","youtube_description":"","sources":["Öğün (TDV)","Kanal 2014","Türkman 2020","Sadıgov 2019","Eyyüpoğlu 2006","ATAM 2024"],"acilis":"90 BİN ŞEHİT\nDOĞRU MU?","dis_ses":{"file":"assets/ses/189_sarikamis.mp3","kesimler":kes},"segments":segs,"notlar":notlar}
 json.dump(ep,open(sys.argv[1],'w'),ensure_ascii=False,indent=1)
 P=Image.new('RGB',(1810,2160))
 for i,(s,k) in enumerate(zip(segs,kes)):

@@ -2,7 +2,8 @@
  "series": "Sıradan Değil",
  "voice": "ana",
  "takip_cagrisi": false,
- "surum": 1,
+ "surum": 2,
+ "acilis_y": 1040,
  "episode": 189,
  "slug": "sarikamis",
  "title": "Sarıkamış'ta 90 bin şehit doğru mu?",
@@ -293,7 +294,7 @@
      "son": 0.42
     },
     "onay": {
-     "renkli": "TEK1 03.12 kuralı (aslı renkli dönem baskısı renkli kalır)"
+     "renkli": "TEK1 24.12 18:5x kart (harita renkli kalır)"
     }
    }
   },

@@ -346,7 +346,7 @@ def draw_acilis(frame, t):
     f = F_CAP(size)
     while max(ld.textlength(l, font=f) for l in lines) > W - 140 and size > 60:
         size -= 6; f = F_CAP(size)
-    y = 360 - (len(lines) - 1) * size * 0.55
+    y = float(EP.get("acilis_y", 360)) - (len(lines) - 1) * size * 0.55  # acilis_y: yüzü kapatıyorsa yazıyı indir (#189)
     for i, l in enumerate(lines):
         col = AMBER if i == len(lines) - 1 and len(lines) > 1 else CREAM
         ld.text((W / 2, y + i * size * 1.1), l, font=f, fill=with_alpha(col, a), anchor="mm",
