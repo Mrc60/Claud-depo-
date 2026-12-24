@@ -1,36 +1,47 @@
 {
- "bolum": "190",
- "tur": "4",
+ "bolum": "191",
+ "tur": "1",
  "min_w": 400,
  "sorgular": [
-  "Turkish village 1930s",
-  "Anadolu köyü 1940",
-  "Turkish peasants 1940",
-  "Türkiye Büyük Millet Meclisi 1940",
-  "Turkish parliament 1930s",
-  "Ankara telegraph office 1930s"
+  "Sidi Bishr prisoner of war camp",
+  "Sidi Bishr 1916",
+  "Sidi Bishr camp Alexandria",
+  "Turkish prisoners of war Egypt",
+  "Turkish prisoners Egypt 1917",
+  "Ottoman prisoners of war Egypt camp",
+  "Turkish prisoners Maadi",
+  "Turkish prisoners Heliopolis",
+  "Tel el Kebir camp 1918",
+  "Tel el Kebir prisoners",
+  "Kantara prisoners of war 1918",
+  "Turkish prisoners Palestine 1918",
+  "Turkish prisoners Jerusalem 1917",
+  "Turkish prisoners Damascus 1918",
+  "Turkish prisoners Gallipoli 1915",
+  "Turkish prisoners Cairo",
+  "Abbassia hospital Cairo 1917",
+  "Red Cross Turkish prisoners Egypt",
+  "trachoma treatment 1918",
+  "eye hospital Egypt 1910s",
+  "ophthalmic hospital Cairo",
+  "Turkish soldiers returning Constantinople 1919",
+  "Galata Bridge 1919",
+  "Galata Bridge 1920",
+  "Constantinople 1919 street",
+  "Grand National Assembly Ankara 1921",
+  "Birinci Meclis 1921",
+  "Turkish cemetery Sidi Bishr",
+  "Alexandria 1917 military hospital"
  ],
  "incele": [],
  "indir": [
   {
-   "file": "File:Stairs-1884206 03.jpg",
-   "ad": "190_sinop_cikis"
+   "file": "File:StateLibQld 2 134771 Turkish prisoners at the Maadi Railway Station, Egypt.jpg",
+   "ad": "191_maadi_istasyon"
   },
   {
-   "file": "File:Güven Park and Güven Monument (The Monument of Safety), 1940s (17060228996).jpg",
-   "ad": "190_guvenpark"
-  },
-  {
-   "file": "File:Atatürk Boulevard, General Directorate of Turkish Red Crescent (Kızılay Genel Müdürlüğü), 1940's (16645153807).jpg",
-   "ad": "190_ankara_kizilay"
-  },
-  {
-   "file": "File:State Neighbourhood (Devlet Mahallesi), 1940s (16666317939).jpg",
-   "ad": "190_devlet_mahallesi"
-  },
-  {
-   "file": "File:The Garden of 2nd Turkish Grand National Assembly, late 1940's (16230096284).jpg",
-   "ad": "190_meclis_bahce"
+   "file": "File:Monument aux morts turcs de Sidi Bishr.PNG",
+   "ad": "191_sidibishr_anit"
   }
  ]
 }
