@@ -1,3 +1,4 @@
+- ONAY 190 planlama: TEK1 25.12 01:11 "190 videoyu sabah 06 50 ye planla dikkatli ol kuralsız hareket etme". Hesap: 3
 - ONAY 191 görsel taraması: TEK1 25.12 01:08 "Başla" (soru: "görsel taramasına başlayayım mı?"). Tur 1, 29 sorgu + 2 indirme. Hesap: 3
 - 191 rapor kontrolü: TEK1 25.12 01:05 dört raporu dosya olarak gönderdi (söz yok). Not arastirma/191_seydibesir.md. Senaryo ve görsel taraması TEK1 sözü bekliyor. 190: TEK1 01:05 "Videoya karar vereceğim", planlama yok. Hesap: 3
 - ONAY 190 ek görseller + video: TEK1 24.12 23:30 kart "Üçünü de kullan (Önerilen)" (anıt renkli, #124 kapı tekrar+temsili, Sinop çıkış temsili). Hesap: 3
