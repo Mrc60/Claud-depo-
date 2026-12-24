@@ -1,6 +1,6 @@
 # #191 Seydibeşir esir kampı ve kör edilen askerler (Claude raporu, Hesap 3, 25.12.2026)
 
-**Görsel özeti:** taranmadı; raporlarda yaklaşık 8 aday var, hiçbiri açılmadı ve lisansı kontrol edilmedi. Depo: konuya ait görsel yok; Galata Köprüsü için tekrar adayları var (061, 067, 105, 110).
+**Görsel özeti (tur 1-3, 25.12 02:00):** bütün panolara bakıldı. Kullanılabilir 18 (1 belge) + tutanak sayfası; Şeref Bey ve Dr. Eason portreleri iniyor (lisans künyesi tur 4 ile kontrol edilecek). Tekrar (TEK1 onayı ister): #146 esir kareleri 4, #123 Meclis 1921 (Atatürk kürsüde). EKSİK: Seydibeşir kampının kendisi (AWM J02889 Commons'ta yok), göz hastanesi, kör dönen askerler, havuz. Gereken ~20-22 sahne.
 **Doğrulanan iddia:** 10 · **Açılan kaynak:** 7
 
 Kısaltmalar: ZC28 = TBMM ZC D.I C.10, 28.5.1921, s.328-330 — ben okudum · ZC23 = TBMM ZC D.I C.22 İ.89, 23.8.1922, s.301-302 — ben okudum · TÜF = Tüfekçi 2026, Turkish Journal of War Studies 7/1, s.50-88 — ben okudum (ilgili bölümler) · AKK = Akkor, Çanakkale'den Mısır'a götürülen esirler — ben okudum (s.24-27) · AKÇ = Akçakaya 2023, CTAD 37 — ben okudum (s.475-476) · HAÇ = Kızılhaç raporu 1917, Gutenberg 10589 — okuma aracının özetiyle okudum, tam metni kendi gözümle değil · YAN = Yanıkdağ 2014, 1914-1918 Online — Arizona Üniversitesi'nin alıntı sayfasından (aktarım; sitenin kendisi açılmadı)

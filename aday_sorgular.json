@@ -1,102 +1,33 @@
 {
  "bolum": "191",
- "tur": "3",
+ "tur": "4",
  "min_w": 400,
- "sorgular": [
-  "ophthalmic hospital Cairo",
-  "Eye patients Egypt 1910s",
-  "Şeref Aykut",
-  "Herbert Eason ophthalmologist",
-  "Haydarpaşa hospital 1919",
-  "Prisoner of war camp Egypt 1918",
-  "Cairo military hospital 1916",
-  "blind Turkish soldiers"
- ],
+ "sorgular": [],
  "incele": [],
  "indir": [
   {
-   "file": "File:Turks-propaganda2 WW I.jpg",
-   "ad": "191_ingiliz_brosur2"
+   "file": "File:Mehmet Şeref Aykut's portrait.jpg",
+   "ad": "191_seref_portre"
   },
   {
-   "file": "File:AwmB00264JeninPrisoners.jpg",
-   "ad": "191_cenin_esirler"
+   "file": "File:Şeref Aykut Malta sürgününde.jpg",
+   "ad": "191_seref_malta"
   },
   {
-   "file": "File:IWM Q12977Beisan.jpeg",
-   "ad": "191_beysan_esirler"
+   "file": "File:Şeref Aykut Osmanlı Döneminde.jpg",
+   "ad": "191_seref_osmanli"
   },
   {
-   "file": "File:Australian Soldiers with Turkish Prisoners.jpg",
-   "ad": "191_kudus_avlu"
+   "file": "File:Herbert Lightfoot Eason.jpg",
+   "ad": "191_eason_a"
   },
   {
-   "file": "File:The surrender of Jerusalem to the British December 9th, 1917. Turkish prisoners. LOC matpc.05789.jpg",
-   "ad": "191_kudus_esir_sira"
+   "file": "File:Sir Herbert Lightfoot Eason (1874-1949) Wellcome M0017116.jpg",
+   "ad": "191_eason_b"
   },
   {
-   "file": "File:Damascus Turkish Hospital & the 4th ALH Brigade - 4099590.jpg",
-   "ad": "191_sam_hastane"
-  },
-  {
-   "file": "File:Turkish prisoners Cape Helles.jpg",
-   "ad": "191_seddulbahir_yuruyus"
-  },
-  {
-   "file": "File:Interrogation of Turkish prisoners Cape Helles 1915.jpg",
-   "ad": "191_sorgu"
-  },
-  {
-   "file": "File:Turkish prisoners at Gallipoli June 1915 IWM Q 13254.jpg",
-   "ad": "191_dikenli_tel"
-  },
-  {
-   "file": "File:Ottoman prisoners at Sedd el Bahr Gallipoli 1915 IWM Q 13247.jpg",
-   "ad": "191_esir_kafile_a"
-  },
-  {
-   "file": "File:Ottoman prisoners at Sedd el Bahr Gallipoli 1915 IWM Q 13245.jpg",
-   "ad": "191_esir_kafile_b"
-  },
-  {
-   "file": "File:Ottoman prisoners at Sedd el Bahr Gallipoli 1915 IWM Q 13248.jpg",
-   "ad": "191_esir_is"
-  },
-  {
-   "file": "File:Australian soldiers watching Turkish prisoners, 1915, Gallipoli (497217828).jpg",
-   "ad": "191_tel_orgu"
-  },
-  {
-   "file": "File:Galata Bridge, Constantinople LCCN2016820955.jpg",
-   "ad": "191_galata_1919"
-  },
-  {
-   "file": "File:Galata Bridge LCCN2014715177.jpg",
-   "ad": "191_galata_kayik"
-  },
-  {
-   "file": "File:Constantinople. Pont de Galata - (Ka.II.a.3 ; 176).jpg",
-   "ad": "191_galata_eski"
-  },
-  {
-   "file": "File:Seaforth highlanders marching in Constantinople. SLNSW FL1533616.jpg",
-   "ad": "191_ingiliz_istanbul"
-  },
-  {
-   "file": "File:Mustafa Kemal Pasha in the Turkish Grand National Assembly, 1 March 1921.jpg",
-   "ad": "191_meclis_1921"
-  },
-  {
-   "file": "File:Épitaphe turc.jpg",
-   "ad": "191_sehitlik_kitabe"
-  },
-  {
-   "file": "File:Plaque 1 devant le monument turc.jpg",
-   "ad": "191_sehitlik_tabela"
-  },
-  {
-   "file": "File:Poème ottoman.jpg",
-   "ad": "191_sehitlik_dua"
+   "file": "File:Wounded soldiers at Luna Park Auxiliary Hospital, Cairo, ca. 1916 (4040759267).jpg",
+   "ad": "191_kahire_hastane"
   }
  ]
 }
