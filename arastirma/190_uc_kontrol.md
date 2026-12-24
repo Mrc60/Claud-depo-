@@ -1,5 +1,6 @@
 # #190 Erzincan — 3 KONTROL (senaryo v2) — Hesap 3, 24.12.2026
-senaryo_md5: 744ff87bc2ef9dfb09547ebf625d987f
+senaryo_md5: 4de4716af5360910dc7e7f41f19727fd
+(24.12 22:58: sadece duraklama etiketleri silindi, cümleler aynı; kontroller geçerli)
 
 ## 1. KAYNAK
 - 19.4.1940 tutanağı ve S.Sayısı 103, Resmî Gazete 4494, 27.12.1939 tutanağı, Haçin ve Doğan yeniden açıldı; yeni cümleler tek tek karşılaştırıldı.

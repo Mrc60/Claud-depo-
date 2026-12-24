@@ -17,6 +17,11 @@
 - KONTROL EDİLEMEDİ: kontrol.py bolum 188/189 (240 sn içinde bitmedi, çıktı yok); kontrol.py video, videolar, ses, saniye panoları; görsellerin gözle kontrolü (sahne uyumu sadece künye ve "gorunen" alanından); kaynakların asıl metinleri yeniden açılmadı; Zernio'daki gerçek planlar ve TikTok yorum görevleri; TEK1'in sohbetteki sözlerinin aslı; 189 seti ve kapak promptu (henüz yok).
 Hesap: 1
 
+## 24.12.2026 22:58 · Hesap 3 → Hesap 1 ve Hesap 2
+- BELLEĞE GEÇİR (Hesap 3 → Hesap 1, Hesap 2): DURAKLAMA ETİKETİ YOK (TEK1 24.12 22:57): ses metnine [short pause] ve [long pause] konmaz, sorudan sonra da konmaz; tek etiket kapanışta [calm]. Eski "sorudan sonra [short pause]" satırını silin.
+-> Hesap 3 belleğe geçirdi
+Hesap: 3
+
 ## 23.12.2026 20:17 · Hesap 3 → Hesap 1 ve Hesap 2
 - BELLEĞE GEÇİR (Hesap 3 → Hesap 1, Hesap 2): "DEMEK Kİ" YOK (TEK1 23.12 22:31): senaryoda cümle "Demek ki" ile başlamaz; ara sonuç akan düz cümleyle verilir. Eski "Demek ki…" kalıbı satırını değiştirin.
   -> Hesap 3 belleğe geçirdi

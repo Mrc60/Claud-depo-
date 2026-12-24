@@ -28,7 +28,7 @@ Bu dosya iki hesabın da AYNI sırayla çalışması içindir. Oturum başında 
 - [ ] Haksızlık hikâyesi = öfke kurgusu (#141 onay): verilen söz/hak → hemen bozuldu → somut engel ("hazırdı, iş bekliyordu ama...") → bugünkü kayıp → kapanışta iki suçlu arasında seçim.
 - [ ] Mağdur varsa ilk cümlede mağdur; ölüm için "hayatını kaybetti".
 - [ ] Bağlaçlarla akan cümle, terim cümle içinde açıklanır ("kalebent, yani bir kalede hapis").
-- [ ] Ses metninde kesme işareti yok; etiketler tek kelime; soru sonrası [short pause].
+- [ ] Ses metninde kesme işareti yok; tek etiket kapanışta [calm]; duraklama etiketi yok (TEK1 24.12.2026).
 - [ ] `python3 kontrol.py metin` → süre ve "ilk" uyarısını TEK1'e tek satırla söyle.
 - [ ] acilis 2 satır, her satır ≤20 harf.
 - [ ] Kapanış sorusu için TEK1 isterse 4-5 farklı seçenek, önerini gerekçeyle söyle.

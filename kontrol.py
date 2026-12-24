@@ -80,7 +80,7 @@ def metin_kontrol(yol):
     if not bn or int(bn.group(1)) >= 188:
         for et in re.findall(r"\[([^\]]+)\]", t):
             if et.strip().lower() in {"serious", "thoughtful", "sad", "laughs"}:
-                hata(f"duygu etiketi yasak: [{et}] (sadece [short pause], [long pause], kapanışta [calm])")
+                hata(f"duygu etiketi yasak: [{et}] (tek izinli etiket: kapanışta [calm])")
         if "!" in t:
             hata("ses metninde ünlem (!) var; ElevenLabs bağırarak okuyor, düz cümle yaz")
     kesme_isareti(t, "metin")
@@ -100,8 +100,13 @@ def metin_kontrol(yol):
             kel = [x.strip() for x in a.group(1).split(",") if x.strip()]
             if kel and not any(_kucuk(x) in tl for x in kel):
                 hata(f"vurucu bilgi senaryoda yok ({not_[-30:]}): {l.strip()[:120]}")
-    for m in re.finditer(r"\?(?!\s*\[short pause\])", t):
-        hata(f"sorudan sonra [short pause] yok: ...{t[max(0, m.start()-40):m.start()+1]}")
+    # DURAKLAMA YOK (TEK1 24.12.2026 22:57, #190'dan itibaren)
+    if not bn or int(bn.group(1)) >= 190:
+        for et in re.findall(r"\[((?:short|long) pause)\]", t, flags=re.I):
+            hata(f"duraklama etiketi yasak: [{et}] (TEK1 24.12.2026: ses boşuna bekliyor)")
+    else:
+        for m in re.finditer(r"\?(?!\s*\[short pause\])", t):
+            hata(f"sorudan sonra [short pause] yok: ...{t[max(0, m.start()-40):m.start()+1]}")
     duz = re.sub(r"\[[^\]]+\]", " ", t)
     ilk = duz.strip().split("\n")[0]
     if re.match(r"\s*\d{3,4}", ilk):
