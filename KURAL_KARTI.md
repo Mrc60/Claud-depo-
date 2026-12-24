@@ -51,7 +51,7 @@ Yeni kural gelince: ayrıntı dosyasına + bu karta (tek satır) + MESAJLAR.md "
 - ALTYAZI ÇİZGİSİZ (12.12): okunan kelimenin altında sarı çizgi yok (render.py'dan kaldırıldı, geri ekleme).
 - Atatürk'lü fotoğraf ilgisiz cümlede kullanılacaksa Atatürk kırpılıp ayrı dosya: <ad>_ataturksuz.jpg; aday sunarken Atatürk var mı bakılır (TEK1 10.12.2026 18:30).
 - Eski siyah-beyaz gerçek fotoğraf; renkli için TEK1'e sor; yapay zekâ çizimi yok; temsili/ilgisiz görsel yok; söz kiminse görsel onun.
-- İSTİSNA: günümüz fotoğrafı (bugünkü meclis, cezaevi, istasyon, heykel vb.) siyah-beyaza ÇEVRİLMEZ, renkli kalır, altyazıda "(günümüz)".
+- İSTİSNA: günümüz fotoğrafı (bugünkü meclis, cezaevi, istasyon, heykel vb.) siyah-beyaza ÇEVRİLMEZ, renkli kalır (ekrana yazı YOK, 25.12).
 - Bir videoda en fazla 2 belge sahnesi, art arda değil, 15 sn üstü belge yok; gazetede pus yok. Marka yazısı (dikey + yatay) render.py varsayılanı. "Takip et" animasyonu 2 kez.
 - Lisans: kamu malı/CC; NC/ND, SALT, blog/forum yok (künyede Artist/Credit oku). Önce YEDEK.md.
 - Tekrar: Commons adı/LCCN grep + `kontrol.py gorsel` + panoda GÖZ; dosya adıyla karar yok.
@@ -91,3 +91,4 @@ Yeni kural gelince: ayrıntı dosyasına + bu karta (tek satır) + MESAJLAR.md "
 - KAPAK TEK GÖRSEL (15.12): normal ve TikTok kapak promptunda sonuç tek kapak görseli, kenarlar yumuşak (gölge/sis), görsel adı/sayısı yazılmaz; şablon SONUÇ TEK GÖRSEL + KENARLAR YUMUŞAK.
 
 - VİDEO EKRANDA (16.12): video TEK1e link değil, sohbette izlenebilir dosya olarak gönderilir.
+- ⛔ Ekranda görsel yazısı yok (TEK1 25.12): "temsili", yer, tarih, kişi adı, "(günümüz)" videoya yazılmaz, "notlar": []; temsili/günümüz bilgisi açıklamadaki görsel satırında.

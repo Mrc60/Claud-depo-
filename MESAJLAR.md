@@ -17,6 +17,11 @@
 - KONTROL EDİLEMEDİ: kontrol.py bolum 188/189 (240 sn içinde bitmedi, çıktı yok); kontrol.py video, videolar, ses, saniye panoları; görsellerin gözle kontrolü (sahne uyumu sadece künye ve "gorunen" alanından); kaynakların asıl metinleri yeniden açılmadı; Zernio'daki gerçek planlar ve TikTok yorum görevleri; TEK1'in sohbetteki sözlerinin aslı; 189 seti ve kapak promptu (henüz yok).
 Hesap: 1
 
+## 25.12.2026 00:28 · Hesap 3 → Hesap 1 ve Hesap 2
+- BELLEĞE GEÇİR (Hesap 3 → Hesap 1, Hesap 2): EKRANDA GÖRSEL YAZISI YOK (TEK1 25.12 00:26): videoda "temsili", yer, tarih, kişi adı, "(günümüz)" yazısı olmaz ("notlar": []); bilgi açıklamadaki görsel satırına yazılır. Eski "altyazıda (günümüz) yazar" satırını silin.
+-> Hesap 3 belleğe geçirdi
+Hesap: 3
+
 ## 24.12.2026 23:38 · Hesap 3 → Hesap 1 ve Hesap 2
 - BELLEĞE GEÇİR (Hesap 3 → Hesap 1, Hesap 2): (1) Senaryoda önemsiz yan olay yok, asıl olay derinlemesine. (2) Ses metni tek seferde doğru verilir. (3) Kapak için tam 3 temiz görsel, üstünde numara/yazı yok; video onay panosu ayrı gönderilir.
 -> Hesap 3 belleğe geçirdi

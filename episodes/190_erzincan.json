@@ -2,7 +2,7 @@
  "series": "Sıradan Değil",
  "voice": "ana",
  "takip_cagrisi": false,
- "surum": 1,
+ "surum": 2,
  "acilis_y": 360,
  "episode": 190,
  "slug": "erzincan",
@@ -1001,116 +1001,5 @@
    }
   }
  ],
- "notlar": [
-  {
-   "t0": 0.25,
-   "t1": 6.9,
-   "metin": "Sinop Cezaevi, temsili (günümüz)"
-  },
-  {
-   "t0": 7.25,
-   "t1": 13.3,
-   "metin": "Sinop Cezaevi, temsili (günümüz)"
-  },
-  {
-   "t0": 13.65,
-   "t1": 18.25,
-   "metin": "Erzincan, 1916"
-  },
-  {
-   "t0": 18.6,
-   "t1": 24.85,
-   "metin": "Erzincan meydanı, depremden önce"
-  },
-  {
-   "t0": 25.2,
-   "t1": 29.45,
-   "metin": "Vakit, 29 Aralık 1939"
-  },
-  {
-   "t0": 29.8,
-   "t1": 34.1,
-   "metin": "Osmanlı hapishanesi, temsili"
-  },
-  {
-   "t0": 34.45,
-   "t1": 38.6,
-   "metin": "Depremin vurduğu Tokat (Vakit, 1939)"
-  },
-  {
-   "t0": 38.95,
-   "t1": 43.25,
-   "metin": "Deprem bölgesine yardım (Vakit, 1939)"
-  },
-  {
-   "t0": 43.6,
-   "t1": 48.05,
-   "metin": "Erzincan yakınları"
-  },
-  {
-   "t0": 48.4,
-   "t1": 53.2,
-   "metin": "Depremzedelere yardım (Vakit, 1939)"
-  },
-  {
-   "t0": 53.55,
-   "t1": 57.75,
-   "metin": "Ankara, 1940'lar"
-  },
-  {
-   "t0": 58.1,
-   "t1": 62.45,
-   "metin": "Erzincan İnönü anıtı (günümüz)"
-  },
-  {
-   "t0": 62.8,
-   "t1": 68.1,
-   "metin": "Başbakan Refik Saydam, 1939"
-  },
-  {
-   "t0": 68.45,
-   "t1": 74.15,
-   "metin": "Meclis belgesi, 1940"
-  },
-  {
-   "t0": 74.5,
-   "t1": 79.45,
-   "metin": "Türkiye Büyük Millet Meclisi, 1940'lar"
-  },
-  {
-   "t0": 79.8,
-   "t1": 84.45,
-   "metin": "Erzincan, 1938"
-  },
-  {
-   "t0": 84.8,
-   "t1": 89.45,
-   "metin": "Adalet Bakanı Fethi Okyar"
-  },
-  {
-   "t0": 89.8,
-   "t1": 94.5,
-   "metin": "Trabzon-Erzurum arası bir köy, 1905"
-  },
-  {
-   "t0": 94.85,
-   "t1": 99.85,
-   "metin": "Meclis'in bahçesi, 1940'lar"
-  },
-  {
-   "t0": 100.2,
-   "t1": 104.65,
-   "metin": "Sinop Cezaevi, temsili (günümüz)"
-  },
-  {
-   "t0": 105.0,
-   "t1": 111.9,
-   "metin": "Erzincan İnönü anıtı (günümüz)"
-  },
-  {
-   "t0": 112.25,
-   "t1": 119.62,
-   "metin": "Erzincan İnönü anıtı (günümüz)"
-  }
- ]
+ "notlar": []
 }
