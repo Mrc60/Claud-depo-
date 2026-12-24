@@ -1,36 +1,66 @@
 {
- "bolum": "189",
- "tur": "6",
+ "bolum": "190",
+ "tur": "1",
  "min_w": 400,
- "sorgular": [],
+ "sorgular": [
+  "Erzincan 1939",
+  "Erzincan zelzele",
+  "Erzincan earthquake 1939",
+  "Erzincan depremi",
+  "Erzincan istasyon",
+  "Erzincan 1930s",
+  "Erzincan old photograph",
+  "Erzincan Statue of Inönü",
+  "Erzincan 1940",
+  "Kızılay çadır 1940",
+  "Turkish Red Crescent 1930s",
+  "İsmet İnönü 1939",
+  "İsmet İnönü 1940",
+  "Erbaa Niksar 1939",
+  "İmralı cezaevi",
+  "Turkey prison 1930s",
+  "Turkey earthquake ruins 1930s",
+  "Sivas Erzurum demiryolu 1939",
+  "Turkey railway snow 1930s",
+  "Refik Saydam",
+  "Fethi Okyar",
+  "Faik Öztrak",
+  "Hulusi Alataş",
+  "Anatolia village winter 1930s",
+  "Türkiye Büyük Millet Meclisi 1940"
+ ],
  "incele": [
-  "File:Retreat of the Russians after the Turkish ary captured their positions on the Karadagh near Olty in the Caucasus, 23 June 1915.png",
-  "File:Enver Bey, le ministre de la guerre turc - btv1b69324970.jpg"
+  "File:Erzincan istasyon binasının temel atma merasimi 1938, Tan.png",
+  "File:Statue of Inönü in Erzincan 2580.jpg"
  ],
  "indir": [
   {
-   "file": "File:Retreat of the Russians after the Turkish ary captured their positions on the Karadagh near Olty in the Caucasus, 23 June 1915.png",
-   "ad": "189_oltu_cizim"
+   "file": "File:Erzincan istasyon binasının temel atma merasimi 1938, Tan.png",
+   "ad": "190_gar_1938"
   },
   {
-   "file": "File:Sarıkamış batı kışla şehitliği.jpg",
-   "ad": "189_bati_kisla"
+   "file": "File:Statue of Inönü in Erzincan 2579.jpg",
+   "ad": "190_anit_2579"
   },
   {
-   "file": "File:Sarıkamış divik köyü-kırklar şehitliği.jpg",
-   "ad": "189_divik"
+   "file": "File:Statue of Inönü in Erzincan 2580.jpg",
+   "ad": "190_anit_2580"
   },
   {
-   "file": "File:Sarıkamış ormanlarında anma yürüyüşü.jpg",
-   "ad": "189_orman_kar"
-  },
-  {
-   "file": "File:Enver Bey, le ministre de la guerre turc - btv1b69324970.jpg",
-   "ad": "189_enver_bnf2"
-  },
-  {
-   "file": "File:Der türkische Kriegsminister Enver Pascha (Pasa) zu Besuch in Chodoriw (Chorodow) (BildID 15550223).jpg",
-   "ad": "189_enver_araba"
+   "file": "File:Statue of Inönü in Erzincan 2581.jpg",
+   "ad": "190_anit_2581"
   }
- ]
+ ],
+ "pdf_tara": {
+  "sorgular": [
+   "Vakit 1939 birincikanun 28",
+   "Vakit 1939 birincikanun 29",
+   "Vakit 1939 birincikanun 30",
+   "Vakit 1939 birincikanun 31",
+   "Vakit 1940 ikincikanun",
+   "Erzincan zelzele 1939 gazete"
+  ],
+  "sayfa_gen": 700,
+  "en_fazla_dosya": 14
+ }
 }
