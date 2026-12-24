@@ -1,3 +1,4 @@
+- 24.12.2026 05:16 Gece kontrolü (Hesap 1): 88 kayıt (41'i ayrıntılı, 03:51 sonrası), 1 HATA (#189 sahne 4 dayanaksız renkli onayı), 5 UYARI, 0 SORU; ayrıntı MESAJLAR.md. Hesap: 1
 - 189 VİDEO r291 TEK1e gönderildi (TESLİM-189-OK-4dcaf7); bilinen kusur: ilk 3 sn başlık Enver Paşanın gözlerini kapatıyor; kapak başlığı ve düzeltme kararı bekleniyor
 - 189 VİDEO gönderildi: 20 sahne, 107,4 sn; ses yüzde 2 hızlı; açılış yazısı 90 BİN ŞEHİT / DOĞRU MU?
 - ONAY 189 görsel izinleri: TEK1 23:3x kart: günümüz renkli "Kullan (Önerilen)" (en fazla 4), #146/#172/#070 tekrar "Kullan (Önerilen)" (en fazla 6), Hafız Hakkı portresi "İki kez göster (Önerilen)"
