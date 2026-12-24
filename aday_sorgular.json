@@ -1,54 +1,102 @@
 {
  "bolum": "191",
- "tur": "2",
+ "tur": "3",
  "min_w": 400,
  "sorgular": [
-  "Turkish prisoners Egypt 1917",
-  "Turkish prisoners Maadi",
-  "Turkish prisoners Heliopolis",
-  "Tel el Kebir camp 1918",
-  "Tel el Kebir prisoners",
-  "Kantara prisoners of war 1918",
-  "Turkish prisoners Palestine 1918",
-  "Turkish prisoners Jerusalem 1917",
-  "Turkish prisoners Damascus 1918",
-  "Turkish prisoners Gallipoli 1915",
-  "Turkish prisoners Cairo",
-  "Abbassia hospital Cairo 1917",
-  "Red Cross Turkish prisoners Egypt",
-  "trachoma treatment 1918",
-  "eye hospital Egypt 1910s",
   "ophthalmic hospital Cairo",
-  "Turkish soldiers returning Constantinople 1919",
-  "Galata Bridge 1919",
-  "Galata Bridge 1920",
-  "Constantinople 1919 street",
-  "Grand National Assembly Ankara 1921",
-  "Birinci Meclis 1921",
-  "Turkish cemetery Sidi Bishr",
-  "Alexandria 1917 military hospital"
+  "Eye patients Egypt 1910s",
+  "Şeref Aykut",
+  "Herbert Eason ophthalmologist",
+  "Haydarpaşa hospital 1919",
+  "Prisoner of war camp Egypt 1918",
+  "Cairo military hospital 1916",
+  "blind Turkish soldiers"
  ],
  "incele": [],
  "indir": [
   {
-   "file": "File:4ALHinDamascus.jpg",
-   "ad": "191_sam_1918"
+   "file": "File:Turks-propaganda2 WW I.jpg",
+   "ad": "191_ingiliz_brosur2"
   },
   {
-   "file": "File:Turks-propaganda WW I.jpg",
-   "ad": "191_ingiliz_brosur"
+   "file": "File:AwmB00264JeninPrisoners.jpg",
+   "ad": "191_cenin_esirler"
   },
   {
-   "file": "File:The Times history of the war (1914) (14577823400).jpg",
-   "ad": "191_gelibolu_esirler"
+   "file": "File:IWM Q12977Beisan.jpeg",
+   "ad": "191_beysan_esirler"
   },
   {
-   "file": "File:Ger. & Turk. (i.e., German and Turkish) prisoners entering Jerus. (i.e., Jerusalem), near Rashidieh School. Present Rockefeller Museum LOC matpc.08067.jpg",
-   "ad": "191_kudus_esir_a"
+   "file": "File:Australian Soldiers with Turkish Prisoners.jpg",
+   "ad": "191_kudus_avlu"
   },
   {
-   "file": "File:Ger. & Turk. (i.e., German and Turkish) prisoners entering Jerus. (i.e., Jerusalem) LOC matpc.08073.jpg",
-   "ad": "191_kudus_esir_b"
+   "file": "File:The surrender of Jerusalem to the British December 9th, 1917. Turkish prisoners. LOC matpc.05789.jpg",
+   "ad": "191_kudus_esir_sira"
+  },
+  {
+   "file": "File:Damascus Turkish Hospital & the 4th ALH Brigade - 4099590.jpg",
+   "ad": "191_sam_hastane"
+  },
+  {
+   "file": "File:Turkish prisoners Cape Helles.jpg",
+   "ad": "191_seddulbahir_yuruyus"
+  },
+  {
+   "file": "File:Interrogation of Turkish prisoners Cape Helles 1915.jpg",
+   "ad": "191_sorgu"
+  },
+  {
+   "file": "File:Turkish prisoners at Gallipoli June 1915 IWM Q 13254.jpg",
+   "ad": "191_dikenli_tel"
+  },
+  {
+   "file": "File:Ottoman prisoners at Sedd el Bahr Gallipoli 1915 IWM Q 13247.jpg",
+   "ad": "191_esir_kafile_a"
+  },
+  {
+   "file": "File:Ottoman prisoners at Sedd el Bahr Gallipoli 1915 IWM Q 13245.jpg",
+   "ad": "191_esir_kafile_b"
+  },
+  {
+   "file": "File:Ottoman prisoners at Sedd el Bahr Gallipoli 1915 IWM Q 13248.jpg",
+   "ad": "191_esir_is"
+  },
+  {
+   "file": "File:Australian soldiers watching Turkish prisoners, 1915, Gallipoli (497217828).jpg",
+   "ad": "191_tel_orgu"
+  },
+  {
+   "file": "File:Galata Bridge, Constantinople LCCN2016820955.jpg",
+   "ad": "191_galata_1919"
+  },
+  {
+   "file": "File:Galata Bridge LCCN2014715177.jpg",
+   "ad": "191_galata_kayik"
+  },
+  {
+   "file": "File:Constantinople. Pont de Galata - (Ka.II.a.3 ; 176).jpg",
+   "ad": "191_galata_eski"
+  },
+  {
+   "file": "File:Seaforth highlanders marching in Constantinople. SLNSW FL1533616.jpg",
+   "ad": "191_ingiliz_istanbul"
+  },
+  {
+   "file": "File:Mustafa Kemal Pasha in the Turkish Grand National Assembly, 1 March 1921.jpg",
+   "ad": "191_meclis_1921"
+  },
+  {
+   "file": "File:Épitaphe turc.jpg",
+   "ad": "191_sehitlik_kitabe"
+  },
+  {
+   "file": "File:Plaque 1 devant le monument turc.jpg",
+   "ad": "191_sehitlik_tabela"
+  },
+  {
+   "file": "File:Poème ottoman.jpg",
+   "ad": "191_sehitlik_dua"
   }
  ]
 }
