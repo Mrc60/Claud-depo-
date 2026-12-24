@@ -1,15 +1,13 @@
-# #188 Medreseler kaynakları (Hesap 3, 23.12.2026)
-zc_c7_3mart.pdf https://www5.tbmm.gov.tr/tutanaklar/TUTANAK/TBMM/d02/c007/tbmm02007002.pdf
-zc_c8_40.pdf https://www5.tbmm.gov.tr/tutanaklar/TUTANAK/TBMM/d02/c008/tbmm02008040.pdf
-kanun430.pdf https://www.mevzuat.gov.tr/mevzuatmetin/1.3.430.pdf
-ocal_kunye.pdf https://dergipark.org.tr/tr/download/article-file/143730
-ocal_medrese.pdf https://isamveri.org/pdfdrg/D220885/2013/2013_OCALM.pdf
-yanardag.pdf https://dergipark.org.tr/tr/download/article-file/20494
-yildiz.pdf https://dergipark.org.tr/tr/download/article-file/1196119
-kiranlar.pdf https://dergipark.org.tr/tr/download/article-file/386641
-ergun.pdf https://dergipark.org.tr/tr/download/article-file/77429
-dogan.pdf https://isamveri.org/pdfdrg/D073540/1999/1999_DOGAN.pdf
-nehir.pdf https://nehrreview.com/api/articles/2a20d071-5fa3-408a-9597-215295bd10c0/pdf?download=1
-tma_tevhid.html https://turkmaarifansiklopedisi.org.tr/tevhid-i-tedrisat-kanunu
-tma_vasif.html https://turkmaarifansiklopedisi.org.tr/vasif-cinar
-dia_imamhatip.html https://islamansiklopedisi.org.tr/imam-hatip-lisesi
+# #190 Erzincan: Vakit gazetesi sayfaları, görsel taraması (TEK1 24.12 19:45 'Tara'; Hesap 3)
+vakit_1939_12_28.pdf https://commons.wikimedia.org/wiki/Special:FilePath/Vakit%201939%20birincikanun%2028.pdf
+vakit_1939_12_29.pdf https://commons.wikimedia.org/wiki/Special:FilePath/Vakit%201939%20birincikanun%2029.pdf
+vakit_1939_12_30.pdf https://commons.wikimedia.org/wiki/Special:FilePath/Vakit%201939%20birincikanun%2030.pdf
+vakit_1939_12_31.pdf https://commons.wikimedia.org/wiki/Special:FilePath/Vakit%201939%20birincikanun%2031.pdf
+vakit_1940_01_01.pdf https://commons.wikimedia.org/wiki/Special:FilePath/Vakit%201940%20ikincikanun%201.pdf
+vakit_1940_01_02.pdf https://commons.wikimedia.org/wiki/Special:FilePath/Vakit%201940%20ikincikanun%202.pdf
+vakit_1940_01_03.pdf https://commons.wikimedia.org/wiki/Special:FilePath/Vakit%201940%20ikincikanun%203.pdf
+vakit_1940_01_04.pdf https://commons.wikimedia.org/wiki/Special:FilePath/Vakit%201940%20ikincikanun%204.pdf
+vakit_1940_01_05.pdf https://commons.wikimedia.org/wiki/Special:FilePath/Vakit%201940%20ikincikanun%205.pdf
+vakit_1940_01_06.pdf https://commons.wikimedia.org/wiki/Special:FilePath/Vakit%201940%20ikincikanun%206.pdf
+vakit_1940_01_07.pdf https://commons.wikimedia.org/wiki/Special:FilePath/Vakit%201940%20ikincikanun%207.pdf
+vakit_1940_01_08.pdf https://commons.wikimedia.org/wiki/Special:FilePath/Vakit%201940%20ikincikanun%208.pdf
