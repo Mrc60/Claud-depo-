@@ -18,19 +18,23 @@ VAK = Vakit gazetesi, 28-31 Aralık 1939, Wikimedia Commons — ben okudum (man�
 | Ama onlar kaçmadı, enkaza koştu. | ZCB, DOG, EVS | "firarı da ihtiyar etmeyerek"; EVS: "kaçmaya yeltenmeden" |
 | 1939 yılının Aralık ayıydı. | KAN, ZCC | 27.12.1939 |
 | Gece saat ikiye doğru Erzincan, uykusunda yerle bir oldu. | KAN, ZCC | 01:57; "şehir baştanbaşa enkaz"; ZCA s.37 "herkesi yatağında ve tatlı uykusunda" |
+| Şehrin en sağlam binaları bile yıkıldı. | ZCC, HAC | "şehrin en sağlam binaları dahil olmak üzere bütün evleri ve dükkânları yıkılmıştır" |
+| Kurtulanlar, dondurucu soğukta sokakta kaldı. | ZCC, HAC | "Kendilerini kurtarabilenler sokaklara dökülmüşlerdir"; HAC: sağ kalanlar soğukla mücadele etti (derece söylenmiyor) |
 | Depremin vurduğu bölgede yaklaşık otuz üç bin insan hayatını kaybetti. | KAN, DOG, EVS | 32.968 (KAN, EVS), 32.962 (DOG) |
-| Yardıma giden bakanların treni kara saplandı. | ZCA, VAK | "trenimiz kara saplanarak ileri gidemedi"; VAK 31.12: "Vekiller treni Eskiköyde kar arasında mahsur kaldı" |
-| Yolda tam otuz sekiz saat mahsur kaldılar. | ZCA, VAK | "Biz bu mevkide 38 saat kaldık" (süre ZCA; mahsur kalma VAK) |
-| Erzincanda ise enkazın başında askerler ve mahkûmlar vardı. | ZCC, ZCB | askerler: "gelen askerlerle enkaz altında kalanların kurtarılmasına"; mahkûmlar: ZCB gerekçe |
-| O mahkûmlar, kendi ailelerinin yaşayıp yaşamadığını bile bilmiyordu. | ZCB, ZCA | "ailelerinin meçhul akibeti bile kendilerini ... menetmemiştir"; ZCA: aileleri de felakete uğramış |
+| Enkazın başında askerlerle birlikte mahkûmlar da vardı. | ZCC, ZCB, DOG | ZCC: askerlerle enkazdan kurtarma; ZCB ve DOG: mahkûmların kurtarma çalışması |
+| Kendi ailelerinin yaşayıp yaşamadığını bile bilmiyorlardı. | ZCB, ZCA | "ailelerinin meçhul akibeti bile kendilerini ... menetmemiştir"; ZCA: aileleri de felakete uğramış |
 | Yine de başkalarını kurtarmak için canlarını tehlikeye attılar. | ZCB, DOG | "kendilerini tehlikeye koyarak" |
-| İmralıdan getirilen mahkûmlar da yardıma koştu, yaralıları toprağın altından çıkardı. | ZCA, EVS | ZCA: "Enkaz altından felâketzedeleri çıkarıyorlar"; EVS: "İmralı'dan nakledilmiş olan mahkûmların yaralıları toprak altından çıkarmakta katkıları" |
+| Yakın köylere kadar gidip oradaki insanlara da yardım ettiler. | ZCB, DOG | "yardımlarını ... civar köylere kadar teşmil etmeleri"; DOG: yakın köylerdeki kurtarma faaliyeti |
+| Enkazdan çıkan değerli eşyaları, başlarında kimse yokken, sahiplerine verilmek üzere sakladılar. | ZCB, DOG | "kıymetli eşyayı da hiç bir murakabeye tâbi olmadıkları halde sahiblerine tevdi edilmek üzere ... muhafaza etmeleri"; DOG: dokunmadan sahiplerine vermeleri |
 | Ankaraya çekilen resmî telgrafta şu yazıyordu: Vaktiyle bir can yakmış olsalar da, Erzincanda bin can kurtardılar. | ZCB, YAV | "vaktile her ne sebeb ve suretle olursa olsun bir can yakmışlarsa da Erzincan yer sarsıntısı felâketinde bin can kurtardıkları"; Fırat: "can acıtmışlardır, fakat buna mukabil yüzlerce can kurtarmak" (sadeleştirildi); YAV s.89: 31.12.1939 telgrafında bin kişiyi kurtardıkları bildirilmiş |
-| Yaklaşık dört ay sonra konu Meclise geldi. | ZCB, RGZ | 19.4.1940 |
-| Erzincan Milletvekili Salih Başotaç, bu mahkûmların cezasının tamamen silinmesini istedi. | ZCB, DOG | "cezalarının tamamen affini istirham ediyorum" |
-| Ancak Adalet Bakanı karşı çıktı. | ZCB, DOG | Okyar'ın kürsü konuşması |
-| Aralarında cinayetten yatanlar vardı ve öldürülen insanların aileleri, onları köylerinde yeniden görecekti. | ZCB, RGZ, DOG | "125 tanesi adam öldürmekten mahkûm"; "tekrar köyüne avdet edecek olursa maktullerin ailesi nezdinde fena bir tesir" |
+| Hükümet, cezası on yılı geçmeyen mahkûmların tamamen affedilmesini teklif etti. | ZCB, DOG | "10 seneyi geçmeyen cezalarının tamamen"; DOG aynı |
+| Ama listedeki iki yüz kırk bir kişinin yarısından fazlası, adam öldürmekten mahkûmdu. | ZCB, RGZ | "125 tanesi adam öldürmekten mahkûmdur" (125/241 = yüzde 52); RGZ listesinde suç sütunu |
+| Teklif Mecliste değişti, tam af kaldırıldı. | ZCB, RGZ | encümen: "mahkûmiyet müddetlerinin beşte dördünün affına"; kabul edilen kanun aynı |
+| Erzincan Milletvekili Salih Başotaç buna razı olmadı, cezaların tamamen silinmesini istedi. | ZCB, DOG | "cezalarının tamamen affini istirham ediyorum"; DOG: bazı milletvekilleri tam af istedi |
+| Adalet Bakanı ise öldürülen insanların ailelerini hatırlattı. | ZCB, DOG | "maktullerin ailesi nezdinde fena bir tesir" |
+| O aileler, yakınlarını öldüren kişiyi köylerinde yeniden görecekti. | ZCB, DOG | "tekrar köyüne avdet edecek olursa" |
 | Meclis tam affı reddetti. | ZCB, DOG | "Nazarı dikkata alınmamıştır" |
-| Kanunla iki yüz kırk bir mahkûmun cezasının beşte dördü silindi. | RGZ, ZCB, DOG | "(241) mahkûmun mahkûmiyet müddetlerinin beşte dördü" |
+| Mahkûmların cezasının beşte dördü silindi. | RGZ, ZCB, DOG | "(241) mahkûmun mahkûmiyet müddetlerinin beşte dördü" |
+| Yani on yıllık bir ceza, iki yıla iniyordu. | RGZ, ZCB | beşte dördü silinince kalan beşte bir (hesap, örnek) |
 | Sizce enkazdan can kurtaran bu mahkûmlar tamamen affedilmeli miydi, yoksa Meclisin kararı doğru muydu? | anlatım | |
 | Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım. | anlatım | |

@@ -1,22 +1,21 @@
-# #190 Erzincan — 3 KONTROL (senaryo v1) — Hesap 3, 24.12.2026
-senaryo_md5: 21b8b1d67ceeaadc4db07852487943de
+# #190 Erzincan — 3 KONTROL (senaryo v2) — Hesap 3, 24.12.2026
+senaryo_md5: 744ff87bc2ef9dfb09547ebf625d987f
 
 ## 1. KAYNAK
-- Tutanaklar (27.12.1939, 10.1.1940, 19.4.1940), Resmî Gazete 4494, Haçin, Doğan, Evsile ve Kandilli yeniden açıldı; saat, 38 saat, 241, beşte dört, tam af önergesi karşılaştırıldı.
-- "Cezaevlerini yıkmıştı" → "birçok cezaevini" (kaynak: bir kısmı yıkıldı).
-- "Bin can" telgrafı tutanak taramasından gözle okundu; Yavuz 2015 (TBB Dergisi) telgrafı bin kişi diye aktarır. Sadeleştirildi.
-- Ekmek ayrıntısı tek kaynak (Öztrak), çıkarıldı; yerine iki kaynaklı İmralı cümlesi.
-- Çıkanlar: derece, 52 saniye, 187/54 af, yetimlerin sokakta kalması (ikinci kaynak açılmadı), İnönü ve ana sahnesi (süre).
+- 19.4.1940 tutanağı ve S.Sayısı 103, Resmî Gazete 4494, 27.12.1939 tutanağı, Haçin ve Doğan yeniden açıldı; yeni cümleler tek tek karşılaştırıldı.
+- "Yarısından fazlası": tutanakta 125/241. RG listesindeki suç sütunu destekliyor; satırlar tek tek sayılmadı.
+- Eşya: tutanak "teslim edilmek üzere muhafaza" diyor; metin "sahiplerine verilmek üzere sakladılar".
+- 187/54 sayıları metinde yok; "tamamen af" açıkça hükümet TEKLİFİ olarak söyleniyor.
+- Tren ve İmralı cümleleri çıkarıldı (TEK1 24.12 22:49).
 SONUÇ: TEMİZ
 
 ## 2. HUKUK
-- Kimseye belgesiz suç isnadı yok; mahkûm adı verilmiyor. Bakanların gecikmesi suçlama değil, tutanak bilgisi.
-- Etnik/dinî ifade yok, bugünkü siyaset yok. Facebook riski düşük.
+- Mahkûm adı yok. Suç bilgisi Resmî Gazete ve tutanaktan. Bakan ve milletvekili kendi kürsü sözleriyle anlatılıyor.
+- Etnik/dinî ifade, bugünkü siyaset yok.
 SONUÇ: TEMİZ
 
 ## 3. ANLAM
-- 33 bin, bölge toplamı olarak söyleniyor; şehir kaybı gibi anlatılmıyor.
-- "Kaçmadı" bilgisi hükümet gerekçesidir; metin bütün mahkûmlar için kanıtlanmış istatistik gibi sayı vermiyor.
-- 241 kişi altı cezaevindendir; metin hepsi Erzincan'dandı demiyor.
-- Ara soru, ünlem, duygu etiketi, "Demek ki" yok; "hayatını kaybetti" kullanıldı.
+- 33 bin bölge toplamı olarak söyleniyor. 241 kişinin hepsi Erzincan'dandı denmiyor.
+- "On yıl, iki yıl" örnektir, belirli bir mahkûm değildir.
+- Af isteyen ve karşı çıkan tarafın gerekçesi birlikte veriliyor; kapanış sorusunun cevabı verilmiyor.
 SONUÇ: TEMİZ

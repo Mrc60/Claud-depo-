@@ -25,6 +25,8 @@ Kısaltmalar (ben okudum): ZC18 = TBMM ZC D.VI C.7 İ.18, 27.12.1939, s.126-128 
 | Bakanların treni kara saplandı, 38 saat kaldı, 31 Aralık 11.00'de Erzincan'a vardı | ZC23 | HAÇ (28 Aralık kalkış, 31 Aralık) | okundu |
 | İnönü 31 Aralık'ta geldi; oğlunu kaybeden ana başını omzuna koydu | ZC23 | HAÇ | okundu |
 | Anasız babasız çocuklar sokaklarda kaldı (Başotaç'ın gözlemi) | HAÇ | Arpacı 2018 (rapor 2 aktarımı; ben açamadım) | çıkarıldı |
+| Hükümet, 10 yılı geçmeyen cezaların tamamen affını teklif etti; encümen beşte dörde çevirdi | ZC42 (S.Sayısı 103) | DOĞ | okundu |
+| Mahkûmlar yakın köylere gitti, değerli eşyayı sahipleri için sakladı | ZC42 (S.Sayısı 103) | DOĞ | okundu |
 | 187 mahkûm tam, 54'ü kısmen affedildi | hükümet TASARISI (ZC42) | kanunda yok (RG) | çıkarıldı |
 | -30 / -35 derece, 52 saniye, ilk yardım treni 29 Aralık | rapor aktarımları | özgün ölçüm/gazete açılamadı | çıkarıldı |
 
