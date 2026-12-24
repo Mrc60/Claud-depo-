@@ -7,10 +7,11 @@ Kısaltmalar: ZC28 = TBMM ZC D.I C.10, 28.5.1921, s.328-330 — ben okudum · ZC
 
 ## Vurucu bilgiler
 - 28 Mayıs 1921'de Meclis'te "on beş bin Türk'ün gözünü çıkarmışlardır" denildi; suçlama belgeli, kasıt kanıtlı değil. anahtar: on beş bin
-- Dönen askerler birbirinin eteğini tutarak İstanbul sokaklarında yürüdü (Şeref Bey, 1922'de köprüde kendisinin gördüğünü söyledi). anahtar: eteğini
-- Onbaşı Ömer: "Ben gözlerimi çıkartmam" dedi, bayıltılıp ameliyat edildi (kendi ifadesi, Tel el-Kebir). anahtar: çıkartmam
-- İngiliz göz doktoru Eason 1919'da suçlamayı reddetti; tek kampta 418 göz ameliyatı kaydı var. anahtar: reddetti
-- en acı gerçek: Savaştan sağ çıkan askerler evlerine gözleri görmeden döndü. anahtar: gözleri
+- Dönen askerler birbirinin eteğini tutarak İstanbul sokaklarında yürüdü. anahtar: eteğine
+- Bunu yazan Öğüt gazetesi İngiliz generalinin emriyle kapatıldı, Konya protesto etti. anahtar: Öğüt
+- İngilizler reddetti, ama kendi doktorlarının kaydında göz hastalarının toplandığı kampta 418 göz alma ameliyatı var. anahtar: dört yüz on sekiz
+- en acı gerçek: Savaştan sağ çıkan askerler memleketlerine kör döndü. anahtar: kör olarak
+(Onbaşı Ömer'in "Ben gözlerimi çıkartmam" sözü bu listedeydi; tek kaynaklı olduğu için senaryoya konmadı, TEK1'e soruldu 25.12.)
 
 ## Doğrulama
 | iddia | kaynak 1 | kaynak 2 | durum |
@@ -23,6 +24,7 @@ Kısaltmalar: ZC28 = TBMM ZC D.I C.10, 28.5.1921, s.328-330 — ben okudum · ZC
 | Kasten kör etme kesin kanıtlanmış değil; ihmal güçlü | TÜF (s.85) | AKK, AKÇ (Taşkıran) | okundu |
 | Mısır'dan yüzlerce asker kör döndü | TÜF (Mayıs 1919 İzmir kafilesi: 303/310/313) | AKÇ (Taşkıran: "yüzlercesi") | okundu |
 | Trahom kamplarda çok yaygındı, görme kaybına yol açtı | TÜF | YAN | okundu |
+| Öğüt gazetesi kör askerleri yazdıktan sonra General Milne'nin emriyle kapatıldı, Konya'da protesto edildi | OKT (Kızılhaç dergisi 2015) | KON, GUV | okundu |
 | Bir kısım esirin gözü hastanede ameliyatla alındı | TÜF (ATASE belgeleri) | AKK, AKÇ (Eyüp Sabri hatıratı) | okundu |
 | Ocak 1917 Kızılhaç ziyaretinde Seydibeşir'de dezenfekte havuzu anlatılmıyor; krezol tuvaletlerde, 3 trahom | HAÇ | TÜF (heyet raporlarında kasten çıkarma üzerinde yeterince durulmadığını yazar) | okundu |
 | Havuz olayı Seydibeşir'de yaşandı | ZC23 (Şeref Bey'in sözü) | asker ifadeleri Tel el-Kebir'i gösteriyor | çıkarıldı |

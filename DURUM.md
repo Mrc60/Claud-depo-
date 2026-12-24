@@ -1,3 +1,5 @@
+- 191 senaryo v1 yazıldı (arastirma/191_senaryo.txt), 3 kontrol temiz; TEK1 onayı ve Onbaşı Ömer kararı bekleniyor. Hesap: 3
+- ONAY 191 senaryo: TEK1 25.12 02:07 "Geç" (soru: "eldeki görsellerle senaryoya geçeyim mi?"). Hesap: 3
 - 191 görsel tur 3 bitti: 18 kullanılabilir (1 belge), Şeref Bey ve Eason portreleri tur 4te iniyor. Senaryo TEK1 sözü bekliyor. Hesap: 3
 - 191 görsel tur 2 bitti: 90 aday, 8 panonun hepsine bakıldı; 21 aday indiriliyor (tur 3) + 8 sorgu. Hesap: 3
 - 191 görsel tur 1: 29 sorgunun 24ü cevapsız (Commons meşgul), 14 aday geldi. Tur 2 cevapsız sorgular + 5 indirme (onay 01:08 "Başla"). Hesap: 3
