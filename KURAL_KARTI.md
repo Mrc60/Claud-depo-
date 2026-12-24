@@ -15,7 +15,7 @@ Yeni kural gelince: ayrıntı dosyasına + bu karta (tek satır) + MESAJLAR.md "
 - Soru sorulunca sadece soruyu cevapla, ek işi kendiliğinden başlatma. Proaktif öneri serbest, uygulamak onaya bağlı.
 - "Veri al / getir" denince SADECE okunur ve getirilir; yorum, gönderim, beğeni yok. "Tutar mı / kaç izlenir" sorusunda kanıtsız tahmin yok, veri yoksa "verim yok".
 - Ağır yanlış ya da önemli kurala aykırı talimatta açıkça itiraz et, gerekçe söyle; karar TEK1'in. Her işten önce o işin geçmiş derslerine bak (SÜREKLİ GELİŞ).
-- TEK1'e gönderilen her görsel/pano/kapak adayında büyük NUMARA, dosya adı numarayla başlar. Video tam kalite gönderilir.
+- TEK1'e gönderilen her görsel/pano/kapak adayında büyük NUMARA, dosya adı numarayla başlar; İSTİSNA: 3 kapak görseli temiz verilir, üstünde numara/yazı yok, tam 3 adet (24.12). Video tam kalite gönderilir.
 - Bekleme: iş akışı beklerken sorgu/sleep yok; send_later (görsel 5 dk, video 10 dk), sonra tek kontrol. Görev devri istenince DEVIR.md baştan yazılır.
 - Her iş bitince main'e gönder (push öncesi `git log origin/main..HEAD`, sonra `git ls-remote`); kayıt mesajına "Hesap: N". Aynı anda iki hesap çalışmaz.
 - Hesaplar: Hesap 2 ve Hesap 3 sohbet; Hesap 1 bazen kullanılıyor, aynı kurallar. Gece kontrolü: Hesap 2 çarşamba/cuma 03:30, Hesap 3 cumartesi/pazar 04:12, Hesap 1 salı/perşembe 05:00 (TEK1 10.12.2026). Diğer hesapları denetler, sadece MESAJLAR.md + DURUM.md gönderir.
@@ -36,6 +36,7 @@ Yeni kural gelince: ayrıntı dosyasına + bu karta (tek satır) + MESAJLAR.md "
 ## 4. Senaryo (CLAUDE.md 5)
 - TEK1 demeden seste hiçbir değişiklik yok (hız, kesim, seviye); söylediği kadar (TEK1 10.12.2026 17:38).
 - Mağdurun EN ACI gerçeği (ör. çocuğu veren kendi babası) belgeli cümleyle açıkça girer; izleyicinin soracağı soru videoda sorulup cevaplanır (TEK1 10.12.2026 16:54).
+- Önemsiz yan olay yok, asıl olay derinlemesine (TEK1 24.12). Ses metni tek seferde doğru, TEK1'in kredisi boşa gitmesin.
 - En güçlü giriş: en şaşırtıcı doğrulanmış bilgi, bilineni boz, videoya özel somut soru ("Peki neden?" YASAK); tarihle açma; açılış yazısı ≤~20 harf.
 - Akış: bilinen → soru-cevap bölümleri → düz cümleyle ara sonuç ("Demek ki" ile başlanmaz, TEK1 23.12) → denge cümlesi → görüşe açık soru. "Peki ya size … söylesem?" gibi kalıp kanca/hitap cümlesi YAZILMAZ, çocuksu; kanca silinmez, düz ciddi cümleyle verilir: "… anlatılır. Ama Türkiye bu teklifi kabul etmedi." (TEK1 10.12.2026 22:57, 23:00).
 - Mağdurlu hikâyede giriş mağdurla açılır, kapanış sorusu mağdurun yaşadığını sorar; ağır konuda hafif soru yok; kapanış sorusu akıştan çıkar, taraf tutmaz; öfke kurgusunda söz/hak bozulması belgeyle.
