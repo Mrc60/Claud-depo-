@@ -1,0 +1,292 @@
+# Superagent (Base44) Derin Araştırma raporu
+**Model:** Base44 Superagent (arka plandaki model adı bana açık değil; bu bilgiyi doğrulayamadım)
+**Konu:** 26/27 Aralık 1939 Erzincan depremi — 60-90 saniyelik YouTube Shorts için kaynaklı araştırma
+**Not:** Her bilginin yanında **(okudum)** = kaynağı kendim açıp okudum; **(aktarım: X)** = kaynağı açmadım, X'in anlatımından aldım. Tek kaynaklı bilgiler **[tek kaynak]** olarak işaretlendi.
+
+---
+
+## 1) Kısa özet
+
+27 Aralık 1939'u 26'sına bağlayan gece, saat 01:57'de Kuzey Anadolu Fayı'nda Mw 7,8–7,9 büyüklüğünde bir deprem Erzincan'ı ve çevresini yıktı (USGS: 26 Aralık 23:57:23 UTC, 20 km derinlik, Mw 7,8 — **okudum**; dönem Türkiye saati UTC+2 olduğu için yerel saat 01:57). Şehirde sağlam bina neredeyse kalmadı, telgraf ve demiryolu hatları koptu, kar ve tipi yolları kapattı. Ankara'ya ilk güvenilir haber, Erzincan Valisi Osman Nuri Tekeli'nin 08:00'de Dumanlı istasyonundan çektiği telgrafla ulaştı (**okudum:** Kebikeç 45). Meclis aynı gün 15:00'te bilgilendirildi, 10 Ocak 1940'ta verilen resmî rakam **23.131 ölü, 7.994 yaralı, 16.385 tamamen yıkık ev** oldu (**okudum:** Doğan & Doğan 2023, TBMM Zabıt Ceridesi'ne dayanarak). Bugün dolaşımdaki **32.962 / 32.968** rakamı bu ilk resmî açıklamadan farklıdır ve iki sayı birbiriyle de çelişir — bu raporun en önemli bulgusu budur.
+
+**Video için tek cümlelik omurga:** "Devlet yardımı geç kalmadı, gelemedi: yol karla, hat heyelanla kapalıydı — ama ölülerin çoğunu deprem değil, çöken yapılar ve gece yarısı soğuğu öldürdü."
+
+---
+
+## 2) Deprem
+
+- **Tarih/saat:** 26 Aralık 1939'u 27'sine bağlayan gece. USGS: 1939-12-26 **23:57:23 UTC**, Mw **7,8**, derinlik **20 km**, merkez "20 km NNE of Erzincan" (**okudum:** USGS FDSN API, event `iscgem902291`).
+- **Yerel saat:** Dönem kaynakları "gece saat iki raddelerinde" diyor; Son Posta'nın 27 Aralık nüshası ilk sarsıntıyı "saat ikiye beş kala" (01:55) veriyor ve ardından 02:30, 03:00 ve 05:00'te sarsıntılar sayıyor (**okudum:** Kebikeç 45, Son Posta 27.12.1939'dan).
+- **Büyüklük çelişkisi:** Türk literatürü ağırlıklı olarak **Ms 7,9** diyor (**okudum:** Haçin 2014; Orhan 2019; Arpacı 2018). McGill projesi **7,2 (Richter)** yazıyor (**okudum:** McGill). USGS **Mw 7,8** (**okudum**). → Videoda "7,8–7,9" demek en güvenlisi; "7,2" tek başına kullanılmamalı.
+- **Derinlik çelişkisi:** USGS 20 km; Kandilli Müdürü Fatin Gökmen 28 Aralık 1939'da Ulus'a "49 kilometre derinden geldi" diyor (**aktarım:** Haçin 2014, s.41; Ulus 28.12.1939).
+- **Süre:** "52 saniye" Türkiye'de çok yaygın tekrarlanıyor (TBMM yayını, DergiPark makaleleri) ama **sismolojik birincil ölçüm bulamadım → [doğrulanamadı]**. Videoda "yaklaşık bir dakika" demek daha güvenli.
+- **Etkilenen iller:** 10 Ocak 1940'ta Meclis'e verilen resmî listede **10 vilayet** var: Erzincan, Sivas, Amasya, Tokat, Samsun, Ordu, Giresun, Gümüşhane, Yozgat, Tunceli (**okudum:** Doğan & Doğan 2023, s.30). Haçin "11 vilayet" diyor (**okudum**), Orhan 7 il sayıyor (**okudum**). → Çelişki; "on bir il" iddiası yaygın ama resmî sayım 10.
+- **Hava:** Kar ve tipi vardı; Alataş'ın 1 Ocak 1940 raporu "Mevsim ve iklim çok gayri müsait ve soğuktur" diyor (**okudum:** Kebikeç 45 ve Kent ve Demiryolu aktarımıyla). Bakanların treni Karagöl'de kara saplandı (**okudum:** Kent ve Demiryolu).
+- **Derece:** Erzincan için **ölçülmüş** bir gece sıcaklığı bulamadım → **[doğrulanamadı]**. Belgeliler: Son Posta 9 Ocak 1940 "Şebinkarahisar'da hararet **-30** dereceye düştü" (**aktarım:** McGill katalog künyesi; gazeteyi açmadım) ve Meliha Avni & İskender F. Sertelli, *1939 Anadolu Zelzelesi* (Eminönü Halkevi, 1940), s.35'teki **-35** ifadesi (**aktarım:** Haçin 2014, dipnot 12; kitabı açmadım). → Videoda "-30'lar" demek, "Erzincan'da -30 ölçüldü" demekten daha dürüst.
+
+---
+
+## 3) Can kaybı tablosu (en önemli bölüm)
+
+| Kaynak | Tarih / yer | Ölü | Yaralı | Bina | Kapsam |
+|---|---|---|---|---|---|
+| Sıhhat Vekili Hulusi Alataş, TBMM beyanatı (**okudum:** Doğan & Doğan, TBMMZC D.VI C.8, 10.01.1940, s.42) | 10.01.1940 | **23.131** | **7.994** | 16.385 tamamen yıkık ev | 10 vilayet |
+| Vakit ve Son Dakika, 11 Ocak 1940 (**aktarım:** McGill künyesi) | 11.01.1940 | 23.131 | 7.994 | — | "son bilanço" |
+| Anadolu, 7 Ocak 1940 (**aktarım:** McGill) | 07.01.1940 | 9.845 | 6.909 | — | **"Erzincan hariç"** |
+| Tan, 30 Aralık 1939 (**aktarım:** McGill) | 30.12.1939 | "30.000'e yaklaşıyor" | — | — | tahmin |
+| Özmen–Nurlu–Güler 1997, s.42 (**aktarım:** Haçin 2014) | 1997 | **32.968** | ~100.000 | **116.720** | bütün bölge |
+| Anonim 1968, s.114 (**aktarım:** Orhan 2019) | 1968 | **Erzincan ili 15.600** (merkez ilçe **9.189**) | 4.125 ağır yaralı | 14.401 yıkık + 4.043 ağır hasarlı | **yalnız Erzincan ili** |
+| Kent ve Demiryolu (**okudum**, ikincil) | — | 32.968 / Erzincan 15.600 | 4.125 | 2.684 yıkık + 10.712 hasarlı | Erzincan ili |
+| **32.962** (SBB Konut Politikaları raporu 2025; TMMOB; McGill) | — | 32.962 | ~100.000 | 116.720 | bölge |
+
+**Kritik bulgular:**
+1. **"33 bin" 1940'ta söylenmedi.** 10 Ocak 1940'ta Meclis'e verilen resmî sayı 23.131'dir ve bu sayı **Erzincan şehrini içermiyordu** (Anadolu 7 Ocak: "Erzincan hariç 9.845"). Nihai 32.9xx rakamı, sonradan yapılan derlemelerin ürünü.
+2. **32.962 mi, 32.968 mi?** İki sayı da "resmî" diye dolaşıyor; **32.962'yi ilk kimin yazdığına dair belge bulamadım → [doğrulanamadı]**. En sağlam zincir 32.968'dir (Özmen–Nurlu–Güler 1997 → Haçin 2014 → sonraki literatür).
+3. **Sayı bütün bölgeyi kapsıyor**, sadece Erzincan şehrini değil. Erzincan ilinin payı **15.600** (merkez ilçe 9.189) (**aktarım:** Orhan 2019, Anonim 1968'den). Bina sayılarında da çelişki var: 14.401 mi 2.684 mü — muhtemelen biri "il geneli", diğeri "şehir merkezi".
+4. **Şehir nüfusu:** 1935 sayımına göre Erzincan merkez **60.012** (**aktarım:** Arpacı 2018, İstatistik Yıllığı 1939-1940'a dayanarak — bu rakam büyük olasılıkla merkez *kazası*, şehir değil). Dönem gazeteleri şehir nüfusunu **17.000** veriyor: "Zavallı Erzincan 17.000 nüfustan 3500'ü sağ!" (Son Dakika, 2 Ocak 1940) ve "Erzincan'da 17 bin nüfustan 350 kişi kurtulmuştur" (Anadolu, 3 Ocak 1940) (**aktarım:** McGill). 2019'da Erzincan Valisi "1930'da merkez nüfusu 30 bin" dedi (**okudum:** Erzincan Belediyesi). → Üç ayrı sayı; **hiçbiri "şehir" tanımına birebir oturmuyor**. Videoda "on binlerce" demek en güvenlisi.
+5. **Enkazda mı soğuktan mı?** Ayrım yapan **hiçbir belge bulamadım → [doğrulanamadı]**. Belgeli olan: Alataş'ın "halkın %50'si öldü" tahmini (**okudum:** Kebikeç, BCA raporu), Ulus'un 31 Aralık manşeti "Erzincan'da ölü miktarı yüzde 50", Tan 7 Ocak "Kurtulanlardan açlıktan ve donarak ölenler de var", Son Dakika 7 Ocak "Felaketzedelerden bir kısmını da soğuk öldürüyor" (**aktarım:** McGill).
+
+---
+
+## 4) İlk saatler
+
+- **Telgraf:** Erzincan postanesi yıkıldı, nöbetçi telgrafçılar hayatını kaybetti; şehirden dışarı haberleşme mümkün olmadı (**okudum:** Kent ve Demiryolu).
+- **Demiryolu:** Kemah-Alp ve Dumanlı-Erzincan arasında heyelanlar, köprülerde çatlaklar; 800+902 km'de yol 48 metre kapandı; 1912 numaralı tren Kemah'ta bekletildi (**okudum:** Kemah İstasyon Memuru Cenan'ın telgrafı, Kent ve Demiryolu aktarımıyla). **[tek kaynak]**
+- **Haberi kim, ne zaman verdi:** Vali Osman Nuri Tekeli ve 3. Ordu Müfettişliği Kurmay Başkanı General Muharrem Mazlum İşkora, şehirden ~14 km uzaktaki **Dumanlı istasyonuna** giderek telgrafı çekti (**okudum:** Kebikeç + Kent ve Demiryolu). Telgrafın saati Kebikeç'te **08:00** (**okudum**); Kemah telgrafının yazılışı 06:30, Ankara'ya varışı **11:00** (**okudum**, Kent ve Demiryolu) **[tek kaynak]**.
+- **Meclis:** Aynı gün 15:00 celsesinde Alataş telgrafları okudu; Gümüşhane Milletvekili Hasan Fehmi Ataç, "Refahiye'den ilerisi, Samsun'dan ilerisi münkatidir" diyerek hatların koptuğunu Meclis tutanağına geçirtti (**okudum:** Kebikeç + Kent ve Demiryolu).
+- **İlk yardım treni:** Erzurum'dan hareket eden tren Tunceli istasyonunda durdu (yol bozuk), Erzurum 15 kamyon gönderdi; **ilk yardım treni Erzincan'a 29 Aralık'ta vardı**, 4. Umumi Müfettişlik treni de 29 Aralık 22:00'de ulaştı (**okudum:** Kent ve Demiryolu).
+- **Bakanların treni neden 73 saat sürdü:** 28 Aralık 09:40'ta Ankara'dan çıktı; Karagöl'e 700 m kala lokomotif kara saplanıp **deray** etti, 13,5 saatte kurtarıldı, sonra vagon deray etti, gece Eskiköy'de geçti; Erzincan'a **31 Aralık 11:00**'de, hareketin **73. saatinde** vardı (**okudum:** Kent ve Demiryolu). İçişleri Bakanı Öztrak Meclis'te "iki günde ulaştık" dedi (**okudum:** Doğan & Doğan, s.30) → **çelişki: 2 gün mü 3 gün mü.**
+- **Demiryolunun tamiri:** 28 Aralık'ta mühendis Salâhaddin Sarp drezinle Kemah'tan Erzincan'a gitti, köprü hasarları büyük olmadığı için aynı gün tamir edilip hat açıldı (**okudum:** Kent ve Demiryolu) **[tek kaynak]**.
+
+---
+
+## 5) Mahkûmlar (belgeli kısım)
+
+**Belgeli:** Erzincan ve çevresindeki cezaevleri yıkıldı; mahkûmlar enkaz kaldırma ve kurtarmaya katıldı. Adalet Bakanı Fethi Okyar 10 Ocak 1940'ta gerekçeyi Meclis'te açıkladı: cezaevleri yıkıldığı için mahkûmlar açıkta kaldı, ayrıca ailelerine yardım etsinler istendi (**okudum:** Kebikeç + Doğan & Doğan).
+
+**Dört ayrı kanun var — "bir af kanunu" yok (hepsini Resmî Gazete'den okudum):**
+
+| Kanun | Kabul | Resmî Gazete | İçerik |
+|---|---|---|---|
+| **3768** | 10.1.1940 | 4409, 13.1.1940 | Cezaların infazının **ertelenmesi**; yürürlük 31.12.1941'e kadar |
+| **3804** | 19.4.1940 | 4494, 26.4.1940 | **241 mahkûmun** cezasının **5'te 4'ü** ve para cezaları affedildi (Erzincan, Şebinkarahisar, Alucra, Fatsa, Erbaa, Niksar) |
+| **3999** | 14.4.1941 | 4789, 19.4.1941 | **32 mahkûm** (cezası sonradan kesinleşenler) |
+| **4162** | 26.12.1941 | 4998, 5.1.1942 | **4 mahkûm** |
+
+**Toplam: 277 kişi.** 3804 sayılı kanunun Resmî Gazete'deki listesinde suç türü de yazılı; büyük çoğunluğu **"adam öldürmek"** (**okudum:** RG 4494, s.14433 vd.).
+
+- **Kaçan oldu mu?** Kanun gerekçesinde, mahkûmların "kaçmalarını önleyecek hiçbir tedbir alınmadığı halde firar etmedikleri" yazıyor (**okudum:** Doğan & Doğan, TBMMZC 19.04.1940). Gazeteci Mekki Said Esen'in tanıklığında mahkûmlar her akşam savcının önünde sayılıyor: "Birer birer sayıldı: Tamam!" (**okudum:** Kent ve Demiryolu) **[tek kaynak]**.
+- **İtiraz oldu mu?** Evet. Bazı milletvekilleri cezaların **tamamen** affını istedi; Adliye Encümeni mazbata muharriri Şinasi Devrin ve Adalet Bakanı Okyar karşı çıktı: arada adam öldürmekten mahkûmlar var, tam af maktullerin ailelerince hoş karşılanmaz. Teklif **reddedildi**, 5'te 4'lük af kabul edildi (**okudum:** Doğan & Doğan, TBMMZC 19.04.1940, s.117).
+
+---
+
+## 6) Devletin yaptıkları
+
+- **İnönü'nün ziyareti:** **31 Aralık 1939**. İnönü Vakfı'nın gezi listesinde "Erzincan – 31 Aralık 1939 – Deprem" kaydı var (**okudum**); Haçin de 31 Aralık diyor (**okudum**); Kent ve Demiryolu saat **13:00'te geldiğini, 16:30'da ayrıldığını** yazıyor (**okudum**). Gazetelerde ziyaretin izleri **3 Ocak 1940 Ulus** ve **4 Ocak 1940 Akşam/Tan/Son Posta**'da çıktı (**okudum:** Kebikeç) → "31 Aralık'ta gitti, gazeteler 3-4 Ocak'ta yazdı."
+- **Ne söyledi:** Kemah'ta trenden inip halkla konuştu; oradaki mahkûmun sözleri Esen'in yazısında (**okudum**). 1 Kasım 1940 Meclis açış konuşmasında: *"Geçen kış, merkezi Erzincan olmak üzere büyük bir vatan parçasında vukua gelen yer sarsıntısının ne kadar vatandaş hayatına kıydığını esefle gördük…"* (**okudum:** Doğan & Doğan, s.32).
+- **Meclis:** 27 Aralık'ta **Milli Muavenet Komitesi** kuruldu (başkanı Abdülhalik Renda); 1940-1948 arası **11 kanun** çıktı (**okudum:** Doğan & Doğan). Başlıcaları: 3773 yardım kanunu (17.1.1940, RG 4416 — memur avansı, **yetim maaşı**, vergi terkinleri; **okudum**), 3908 istimlak kanunu (7.8.1940, RG 4584 — yeni şehir yeri; **okudum**), 4126 (1941, Erzincan ve Erzurum belediyelerine 3.300.000 lira ikraz — **aktarım:** Doğan & Doğan dipnot 34).
+- **Kızılay:** İlk gün Sivas'a 5.000 lira/500 çadır, Tokat'a 3.000 lira/300 çadır, Ordu'ya 2.000 lira (**okudum:** Doğan & Doğan, TBMMZC 27.12.1939, s.127). 10-11 Ocak 1940'ta Kızılay'a yatırılan para **1 milyon liraya yaklaştı** (**aktarım:** McGill, Son Posta 10.01.1940).
+- **Ordu:** Kışlalar hasar görmediği için ilk kurtarmayı askerler yaptı (Vali telgrafı, **okudum**); 9. Kolordu 54 çadır, 2 askeri doktor gönderdi (**okudum:** Kent ve Demiryolu); kar altındaki köylere **uçakla erzak atıldı** (**aktarım:** McGill, Son Posta 10.01.1940).
+
+---
+
+## 7) Uyarı var mıydı?
+
+- **Biliniyordu:** Erzincan 1045, 1168, 1374, 1584 (bu depremde ~15 bin ölü), 1784 ve 1888 depremlerini yaşamıştı (**okudum:** Haçin 2014, s.39).
+- **Öncü sarsıntılar:** 21 ve 27 **Kasım 1939**'da Erzincan ve köylerinde yıkıcı sarsıntılar oldu; Kızılay bölgeye gitti, Valilik Ankara'ya rapor yolladı (**okudum:** Haçin 2014, arşiv belgeleriyle). Haçin bunları "belki de büyük depremin habercisi" diye yorumluyor (**okudum**).
+- **Belgeli bir resmî uyarı/tahmin:** **bulunamadı.** Aradığım kaynaklarda depremden önce yapılmış, "şu tarihte deprem olacak" diyen bir belgeye rastlamadım. → Videoda "uyarı yoktu" değil, **"belgeli bir uyarı bulunamadı"** de.
+- **Yapılar neden yıkıldı:** Vali telgrafı "şehrin en sağlam binaları dâhil" diyor, Alataş "sağlam kalmış bir tek bina yoktur denilebilir" diyor (**okudum**). 1939'dan sonra Bayındırlık Bakanlığı, **İtalyan yapı talimatnamesini** çevirerek yürürlüğe koydu: *Zelzele Mıntıkalarında Yapılacak İnşaata Ait İtalyan Yapı Talimatnamesi* (1940) — Türkiye'nin ilk deprem yönetmeliği (**okudum:** DergiPark 1807315 + adjournal.net 131/1314, iki bağımsız akademik kaynak).
+- **Çelişki:** "Şehirde ayakta kalan tek bina tren garıydı" iddiası yaygın; ama 28 Aralık tarihli 4. Umumi Müfettişlik telgrafı "Erzincan istasyon binası ve müştemilatında hasar olmadığı"nı söylerken (**okudum:** Kent ve Demiryolu), Alataş raporu "en yeni yapılmış istasyon, Halkevi binaları da dâhil" yıkıldı diyor (**okudum:** Kebikeç). → **Belgeler çelişiyor; videoda "gar ayakta kaldı" demeyin.**
+
+---
+
+## 8) Halkın ve dünyanın yardımı
+
+**Yurt içi:** Milli Muavenet Komitesi 28 Aralık'ta tüm valiliklere beyanname gönderdi: *"Vatandaş! Felaketzede kardeşlerine yardım etme birinci vazifendir…"* (**okudum:** Haçin). Diyanet, camilerde yardım topladı, personel maaşının %10-20'sini bağışladı (**okudum:** Haçin). İnönü 10.000 lira bağışladı (**okudum:** Kebikeç). Deprem gününden **18 Mart 1940'a kadar** valiliklere ve yardım kuruluşlarına yapılan nakdî yardım **156.617.710 lira** (**aktarım:** Uçar 2023, Haçin 2014 s.58'den).
+
+**Dış yardım (belgeli):**
+- İngiltere **25.000 sterlin**, Fransa **5 milyon frank** (Akşam, 31.12.1939, s.2 — **aktarım:** Uçar 2023).
+- ABD Kızılhaç'ı **10.000 dolar** (Akşam, 31.12.1939, s.6 — **aktarım:** Uçar 2023). *(Haçin'in "10 milyon dolar" ifadesi arşivle uyuşmuyor; kullanmayın.)*
+- İngiltere'den gelen malzeme: **725.036 tıbbi ecza, 2.850 battaniye**; Fransa: 600 çadır, 5.000 battaniye; Filistin: 25.573 kutu ilaç (**aktarım:** Uçar 2023, Türk Diplomatik Arşivi belgeleri).
+- İngiliz yardım gemisi **Maine** (6 doktor, 1 diş hekimi, ameliyathane ve röntgen) 13 Ocak 1940'ta İskenderun'a geldi; Montrö nedeniyle gecikme yaşandı (**aktarım:** Haçin 2014, arşiv).
+- İran Şahı 10.000 lira; Suriye 300 çadır, 500 battaniye, 200.000 frank; Kanada Kızılhaç'ı 5.000 dolar; Belçika Kralı III. Leopold komite kurdurdu (**aktarım:** Haçin 2014).
+- **Taziye telgrafları Meclis tutanağında:** İran (3 Ocak 1940), Mısır (3 Ocak), Japonya (12 Ocak), Irak (17 Ocak) (**okudum:** Haçin 2014, TBMMZC'den).
+- **Çelişki:** Yenigün 2 Şubat 1940 "İngiltere 130 bin İngiliz lirası tahsis etti" (**aktarım:** McGill), Akşam 31 Aralık 1939 "25.000 sterlin" (**aktarım:** Uçar). → İki sayı çelişiyor; videoda "İngiltere'nin yardımı on binlerce sterlin düzeyindeydi" gibi yuvarlak konuşun.
+
+---
+
+## 9) Sağ kalanlar
+
+- **Nereye gönderildiler:** Sivas 1.000, Divriği 1.500, Kayseri 1.000 kişi (Alataş'ın ilk planı); 200 kimsesiz kadın Malatya bez fabrikasına; yaralılar Diyarbakır 96, Adana 200, Mersin 100, Elazığ 54, Antakya 100, Gaziantep 281 (**aktarım:** Haçin 2014, arşiv raporları).
+- 9 Ocak 1940'a kadar **3.077 depremzede** çeşitli illere sevk ve iskân edildi (**aktarım:** McGill, Tan 09.01.1940).
+- Başvekil Refik Saydam'ın 29 Aralık 1939 tarihli telgrafı, Hatay'da boşalan evlerde iskân imkânının değerlendirilmesini istiyor (**aktarım:** Arpacı 2018, BCA 30.10.0.0/119.843.8).
+- **Yetimler:** 17 Ocak 1940 Meclis oturumunda sert tartışma; Kazım Karabekir çocukların ordu gözetiminde barındırılmasını önerdi (**okudum:** Doğan & Doğan). 3773 sayılı kanun yetim maaşı getirdi (**okudum:** RG 4416).
+- **En ağır belge:** Kızılay Müdürü'nün 15.09.1941 tarihli yazısı — Erzincan Milletvekili Salih Başotac gezisinde **100 kadar anasız babasız çocuğun sokaklarda** olduğunu bildiriyor; yani depremden **21 ay sonra** hâlâ korumasız çocuklar var (**okudum:** Arpacı 2018, BCA 30.10.0.0/179.235.5).
+- **Aileler birbirini bulabildi mi?** 31 Aralık 1939'da trene binip Erzincan'a gelen **500 kişi** yakınlarını arıyordu; çoğu ölmüş ya da yaralı olarak sevk edilmiş aile fertlerini bulamadan dönmek istiyordu (**okudum:** Alataş raporu, Kent ve Demiryolu aktarımıyla).
+
+---
+
+## 10) Şehrin sonrası
+
+- Eski şehir alanı **"yasak şehir" ilan edildi** (**okudum:** Orhan 2019) **[tek kaynak]**.
+- Demiryolunun hemen kuzeyinde **"muvakkat şehir"** (geçici) kuruldu; kalıcı yerleşim onun da kuzeyinde, yani eski şehirden **yaklaşık 1,5-2 km kuzeyde** (**okudum:** Orhan 2019).
+- Stchepinsky'nin ovanın batısını önerdiği iddia edilen rapor, Bayındırlık Bakanlığı'nca (demiryoluna uzaklık, su, rüzgâr gerekçeleriyle) kabul edilmedi (**aktarım:** Orhan 2019, Hayli 1995 ve Yavuz 2017'den).
+- **İmar planı:** Mimar **Asım Kömürcüoğlu**, "Kömürcüoğlu planı"nı **1941**'de tamamladı; ana aks **Trabzon şosesi** (bugün 13 Şubat Caddesi) (**aktarım:** Orhan 2019, Tükel 1949, s.30).
+- **Kanun:** 3908 sayılı "Yeniden Kurulacak Erzincan Şehir Yerinin İstimlâkine Dair Kanun", 7.8.1940, RG 4584 (**okudum**). Kanun, eski şehirde zelzeleden zarar gören mülk sahiplerine bedelsiz arsa verilmesini de içeriyor (**okudum**).
+- **Kurma evler:** Avusturya'dan hazır ev alındı. Haçin **652 adet** diyor (**aktarım**, arşiv); Orhan ise bir partide **70 planlandı, muhtemelen 52'si yapıldı** diyor (**okudum**) → **çelişki**.
+- 1955'te muvakkat şehir de imar planına dâhil edilip tapuları verildi (**aktarım:** Orhan 2019).
+
+---
+
+## 11) Tartışma noktaları (iki taraflı)
+
+**(a) Yardım geç mi kaldı?**
+- *Geç kaldı diyenler:* Meclis tutanağında milletvekilleri "bazı memurların ağır hareket edip liman merkezlerinden ayrılmadığını ve cezalandırılmasını" istedi (**okudum:** Doğan & Doğan, TBMMZC 10.01.1940, s.46-47). Sıhhat Vekili Alataş'ın kendisi de "Yardıma geç kaldığımız yerlerde imdat heyetlerimiz girmiş bulunuyor" dedi (**aktarım:** McGill, Vakit 11.01.1940 manşeti). Dağ köyleri **10 gün** yardımsız kaldı (**aktarım:** McGill, Tan 07.01.1940).
+- *Daha erken mümkün değildi diyenler:* Bakanların treni kara saplanıp iki kez deray etti, 73 saatte vardı (**okudum:** Kent ve Demiryolu); Vali "şehirde tek bir nakil vasıtası sağlam kalmadı" diyor, kamyonlar Divriği'den geldi (**okudum:** Haçin); Reşadiye'ye yardım **develerle** götürüldü (**okudum:** Haçin).
+- **Dürüst sonuç:** Şehir merkezine ulaşım 2-3 gün gecikti; **asıl gecikme köylerde** oldu ve orada belgeyle sabit.
+
+**(b) Can kaybının asıl sebebi?**
+- *Depremin gücü:* Mw 7,8-7,9, geniş alanda yıkım (**okudum:** USGS).
+- *Yapılar:* "En sağlam binalar dâhil" yıkıldı (Vali telgrafı); 1940'ta ilk yönetmelik çıkarıldı — yani devletin kendi tepkisi, sorunu yapı kalitesinde gördüğünü gösteriyor (**okudum:** RG/dergiler).
+- *Soğuk:* Alataş raporu mevsimin gayri müsaitliğini vurguluyor; gazeteler donarak ölenleri yazıyor (**okudum/aktarım**).
+- **Belge ayrım yapmıyor**; "asıl sebep şuydu" demek spekülasyon olur. En savunulabilir cümle: *"Üçü birlikte öldürdü; ama enkazdan sağ çıkanları soğuk öldürdü."*
+
+**(c) Resmî ölü sayısı gerçeği yansıtıyor mu?**
+- *Güvenilir diyenler:* Sayı, devlet daireleri de yıkıldığı için hemen sayılamadı; Alataş "kati rakamlara vasıl oluncaya kadar vilayetin tahminlerini kabul etmek zaruri" diyor (**okudum:** Kebikeç) — yani rakam **açıkça geçici** ilan edildi, sonra derlendi.
+- *Eksik olduğunu düşünenler:* 23.131 (10 Ocak) ile 32.968 (nihai) arasındaki fark, sayımın sonradan büyüdüğünü gösteriyor; 32.962/32.968 çelişkisi hiç açıklanmadı; şehir nüfusu 17.000 mi 60.012 mi belirsiz olduğu için "%50 öldü" tahmininden çıkan sonuç 8.500 ile 30.000 arasında salınıyor.
+- **Videoda:** "Resmî sayı 32.968; ama o sayı 1940'ta açıklanan 23.131'den çok sonra oluştu" demek hem doğru hem tartışma açar.
+
+**(d) Mahkûmların affı hak edilmiş miydi?**
+- *Hak edildi:* Kanun gerekçesi — firar etmediler, kurtardıkları değerli eşyalara dokunmadılar, ailelerine yardım ettiler (**okudum:** Doğan & Doğan).
+- *İtiraz:* Bazı vekiller tam af istedi, Adalet Bakanı ve encümen mazbata muharriri "arada katiller var, maktullerin aileleri bunu hoş karşılamaz" diyerek karşı çıktı; tam af reddedildi (**okudum**). Yani **o gün itiraz eden oldu** ve itiraz kısmen kazandı: 4/5 af, tam af değil.
+
+---
+
+## 12) Tanık ve en acı gerçek
+
+**Tanıklıklar (künyeli):**
+- **Nusret Safa Coşkun**, "Reşadiyede sağ kalanlar yalnız 40-50 kişiden ibaret! Erzincan'da neler gördüm?", **Son Posta, 6 Ocak 1940, s.1-11** (**aktarım:** McGill künyesi).
+- **Falih Rıfkı Atay**, "Erzincan'da ölü miktarı yüzde 50!… Istırap katarında…", **Ulus, 31 Aralık 1939, s.1-5** (**aktarım:** McGill).
+- **Zekeriya Sertel – B. Felek**, "Felaket Bilançosu Büyüyor. Milli Şef Elazığdan Diyarbakıra Gittiler…", **Tan, 29 Aralık 1939, s.1-5** (**aktarım:** McGill).
+- **Gazeteci Mekki Said Esen**, İnönü'nün treninde; Kemah'ta mahkûmun sözleri: *"Katilden altı buçuk seneye mahkûmum. Hapishane başımıza yıkıldı. Kurtulabilen arkadaşlarla vakit kaybetmeden enkazı temizlemeğe koyulduk… Daha derinde kalanlara gücümüz yetmiyordu."* (**okudum:** Kent ve Demiryolu; gazete adı/tarihi verilmemiş → **[tek kaynak]**).
+- **Dr. Hulusi Alataş'ın raporu**, 1 Ocak 1940: yaralılar istasyonun iki odasına, sonra beş çadıra, 31 Aralık'tan itibaren bir vagona yerleştirildi (**okudum:** Kebikeç + Kent ve Demiryolu).
+
+**En acı gerçek (belgeli):** 12 yaşındaki **Muzaffer**, yaralı olarak Ankara'ya getirildi, **Ulus, 8 Ocak 1940**'ta anlattı:
+> "Bizim evimiz dört odalıydı. Zelzele olduğu zaman hepimiz uyuyorduk. Bir gürültüyle yataklarımızdan fırladık. Salonun tavanı soldaki odaların üstüne yıkılmıştı… Kardeşlerim Muammer ve Derdane ile annem ve babam kurtulamadılar."
+(**okudum:** Arpacı 2018, s.426, dipnot 30; Ulus 08.01.1940)
+
+İkinci belgeli an: 6 Ocak 1940'ta iki gazete, **enkaz altında doğum yapan iki kadını** duyurdu — Son Dakika "İki lhusa enkaz altında doğurdu", Beyoğlu "Deux femmes ont accouché sous les ruines" (**aktarım:** McGill künyeleri).
+
+---
+
+## 13) Sonuç ve bugün
+
+- Şehir terk edildi, 1,5-2 km kuzeye taşındı, 1941 Kömürcüoğlu planıyla kuruldu; 1955'te geçici mahalleler de şehre katıldı (**okudum:** Orhan 2019).
+- Depremzedelerin bir kısmı 1940 yazından itibaren memleketine döndü, bir kısmı gittiği yerde kaldı (**okudum:** Haçin).
+- Mahkûmlar: 277 kişi affedildi; kanun metinleri bugün Resmî Gazete arşivinde duruyor (**okudum**).
+- **Bugün:** Erzincan'da 27 Aralık'ta **Pir-i Sami Mezarlığı**'nda anma yapılıyor; burada **"Deprem Şehitleri Anıtı"** var. 2019'daki 80. yıl programında Belediye Başkanı **"32 bin can"**, Vali ise **"33 bine yakın"** dedi (**okudum:** Erzincan Belediyesi, 27.12.2019) → **şehir bugün iki farklı sayıyı birlikte kullanıyor.**
+- Anıtın kaynağı: İnönü'ye sarılan kadının fotoğrafı (Ulus, 3 Ocak 1940; aynı fotoğraf 4 Ocak'ta Tan, Son Posta, Akşam'da) — bugün Valilik önündeki anıta modellik etti (**okudum:** Arpacı 2018).
+- **Muhteşem bir "hafıza" detayı:** Aynı kadının sözü dört ayrı yerde dört ayrı şekilde aktarılıyor: "Mehmet'im burada öldü… sen sağ ol babamız" (Haçin), "büyük babam, her şeyim mahvoldu, fakat sen yaşa" (Ulus), "evlatlarımı kaybettim, hepsi size kurban olsunlar" (Ulus), "üç can kaybettim, beş can kaybettim, sana kurban olsun" (Öztrak, TBMM) (**okudum:** hepsi Arpacı/Haçin içinde). → Video için mükemmel tartışma kancası: *"Aynı kadın, aynı gün, dört farklı cümle."*
+
+---
+
+## 14) Görsel listesi
+
+Commons'ta 1939 Erzincan depremine ait **fotoğraf neredeyse yok**; "Category:1939 Erzincan earthquake" altında **tek dosya** var (aşağıda). Bu yüzden listenin çoğu "bulunamadı".
+
+| Ne gösteriyor | Tarih | Kaynak (Commons dosya adı) | Lisans | Dönemle uyum | Not |
+|---|---|---|---|---|---|
+| Erzincan istasyon binasının temel atma töreni; Sivas-Erzincan demiryolu açılışı | 11.12.1938 | `Erzincan istasyon binasının temel atma merasimi 1938, Tan.png` | **Kamu malı** | **Uyumlu** (depremden 1 yıl önce) | Tan gazetesi kupürü; "deprem öncesi Erzincan" için en iyi seçenek (**okudum:** Commons API) |
+| Vakit gazetesi nüshaları (deprem günleri) | Dosya adı 27-31 **Aralık 1939**; açıklama 27-31 **Ocak 1939** | `Vakit 1939 birincikanun 27/28/29/30/31.pdf` | **Kamu malı** | **Tarih belirsiz** | Künye kendi içinde çelişiyor; taramayı indirmeye çalıştım, Wikimedia 429 verdi → **içeriği açıp doğrulayamadım** |
+| Erzincan Valiliği önündeki deprem anıtı (İnönü'ye sarılan kadın kompozisyonu) | Fotoğraf 2006 | `Statue of Inönü in Erzincan 2580.jpg` (ayrıca 2579, 2581) | **CC BY-SA 4.0** (Dosseman) | Modern; **1939 fotoğrafı değil** | "Bugün nasıl anılıyor" için kullanılabilir; fotoğrafın kendisi 1939 değil (**okudum:** Commons API) |
+| 1939 depremine yardım eden ülkeler haritası | Dosya alanı 1939-12-27 yazıyor ama **modern bir çizim** | `1939 Erzincan depremi için yardımda bulunan ülkeler.png` | **CC0** | **Uyumlu değil** | Bir Wikimedia kullanıcısının (SahinBasaran) hazırladığı harita; dönem belgesi gibi sunulmamalı (**okudum:** Commons API) |
+| Yıkılan şehir, enkaz, çadırlar, yardım trenleri, Kızılay sahneleri, depremzedeler | — | — | — | — | **bulunamadı** (Commons'ta 1939 depremine ait fotoğraf yok) |
+| İnönü'nün Erzincan ziyareti fotoğrafı | 3-4 Ocak 1940 | Dönem gazetelerinde var (Ulus 3.1.1940; Tan/Son Posta/Akşam 4.1.1940) | Gazete sayfası; ayrı dosya lisansı yok | **Uyumlu** | Commons'ta dosyası **bulunamadı**; kullanmak için gazete taraması gerekir (**okudum:** Arpacı 2018) |
+| Yeni Erzincan (1940'lar kurma evler) | 1940'lar | — | — | — | **bulunamadı** (Commons'ta yok) |
+| Atatürk'ün göründüğü görsel | — | — | — | — | **bulunamadı** — ve **imkânsız**: Atatürk 10.11.1938'de vefat etti, depremden 13 ay önce. Depremle ilgili Atatürk fotoğrafı olamaz |
+| Telifsiz eski haber filmi | — | — | — | — | **bulunamadı.** TRT Arşiv'in "Almanak – 1939 Erzincan Depremi" videosu var ama **TRT telifli**, "telifsiz" sayılmaz |
+
+---
+
+## 15) Doğrulanamayanlar
+
+1. **32.962 sayısını ilk kimin yazdığı** — bulunamadı. Hangi resmî belgeden türediği belirsiz.
+2. **32.962 mi 32.968 mi** — ikisi de "resmî" diye dolaşıyor, farkın kaynağı açıklanmıyor.
+3. **Depremin süresi (52 saniye)** — yaygın ama birincil sismolojik ölçüm bulunamadı.
+4. **O gece Erzincan'da ölçülen sıcaklık** — bulunamadı. Elde yalnız Şebinkarahisar için -30 (gazete) ve -35 (1940 kitapçığı, aktarım) var.
+5. **Kaç kişi enkazda, kaç kişi soğuktan öldü** — ayrım yapan belge yok.
+6. **Kuzey Anadolu Fayı'nda "360 km yırtılma"** — yaygın iddia, birincil kaynağını doğrulamadım.
+7. **"Şehirde ayakta kalan tek bina tren garıydı"** — belgeler çelişiyor (bir telgraf "hasar yok" diyor, Alataş raporu "istasyon da yıkıldı" diyor).
+8. **"Erzincan'da -30 / -35 derece"** — popüler kaynaklarda var, ölçüm belgesi yok.
+9. **"Türkiye'nin en büyük depremi"** — 2014 literatürü böyle diyor (Haçin); 2023 sonrası bu iddia can kaybı bakımından geçerli değil, videoda kullanmayın.
+10. **Vakit taramalarının gerçek tarihi** — dosya adı Aralık, açıklama Ocak diyor; indirip doğrulayamadım.
+
+---
+
+## 16) Kontrol özeti
+
+- **Kontrol edilen bilgi kalemi:** ~70 (tarih, sayı, kanun numarası, madde, künye, alıntı).
+- **Doğrudan kendi açtığım birincil/akademik kaynak:** 12 (Resmî Gazete 6 sayı, USGS API, 5 hakemli makale).
+- **"Doğrulanamadı"ya taşınan:** 10 madde (yukarıdaki liste).
+- **Tek kaynaklı kalan:** 6 bilgi — yasak şehir ilanı, Kemah telgrafının 06:30/11:00 saatleri, Salâhaddin Sarp'ın drezin yolculuğu, Mekki Said Esen'in tanıklığı, "40-50 kişi sağ kaldı" (Reşadiye), Stchepinsky raporu iddiası.
+- **Çıkarılan bilgiler:** "Amerika Kızılhaç'ı 10 milyon dolar gönderdi" (arşivle çelişiyor), "Erzincan'da -30 ölçüldü" (ölçüm yok), "52 saniye" (birincil yok), "360 km yırtılma" (birincil yok).
+- **Çelişki olarak korunanlar:** ölü sayısı (23.131 / 32.962 / 32.968), büyüklük (7,2 / 7,8 / 7,9), etkilenen il sayısı (10 / 11), bakanların varış süresi (2 gün / 73 saat), İngiliz yardımı (25.000 sterlin / 130.000 sterlin), kurma ev sayısı (652 / 52-70), şehir nüfusu (17.000 / 30.000 / 60.012), İnönü'ye sarılan kadının sözü (4 farklı versiyon).
+- **Bağlantı kontrolü:** ATAM, DergiPark (3 ayrı dosya), Kebikeç, Resmî Gazete arşivi (6 sayı), USGS API, McGill, Erzincan Belediyesi, İnönü Vakfı, Kent ve Demiryolu, adjournal → **açıldı**. Açılmayanlar: gastearsivi.com (Cloudflare 403), darussafaka.org (403), Wikimedia dosya indirme (429), historystudies.net (403) → **"bağlantı açılmadı"**.
+
+---
+
+## 17) Kaynakça
+
+**Birincil / resmî**
+1. **Resmî Gazete 4409** (13.1.1940), Kanun 3768 — https://www.resmigazete.gov.tr/arsiv/4409.pdf (okudum)
+2. **Resmî Gazete 4416** (25.1.1940), Kanun 3773 — https://www.resmigazete.gov.tr/arsiv/4416.pdf (okudum)
+3. **Resmî Gazete 4494** (26.4.1940), Kanun 3804 — https://www.resmigazete.gov.tr/arsiv/4494.pdf (okudum)
+4. **Resmî Gazete 4584** (10.8.1940), Kanun 3908 — https://www.resmigazete.gov.tr/arsiv/4584.pdf (okudum)
+5. **Resmî Gazete 4789** (19.4.1941), Kanun 3999 — https://www.resmigazete.gov.tr/arsiv/4789.pdf (okudum)
+6. **Resmî Gazete 4998** (5.1.1942), Kanun 4162 — https://www.resmigazete.gov.tr/arsiv/4998.pdf (okudum)
+7. **USGS**, event `iscgem902291` — https://earthquake.usgs.gov/earthquakes/eventpage/iscgem902291 (okudum, API)
+8. **TBMM Zabıt Ceridesi**, D.VI, C.7 (27.12.1939) ve C.8 (10.01.1940, 17.01.1940) — **aktarım:** 9 ve 10 no'lu makaleler üzerinden; tutanakları kendim açmadım.
+
+**Akademik**
+9. İlhan **Haçin**, "1939 Erzincan Büyük Depremi", *Atatürk Araştırma Merkezi Dergisi* XXX/88 (Mart 2014), 37-70 — https://atamdergi.gov.tr/tam-metin/58/tur (okudum)
+10. Oğuz Kaan **Doğan** – Bekir Gökhan **Doğan**, "1939 Erzincan Depremi'nin Türkiye Büyük Millet Meclisi Faaliyetlerine Yansıması", *Ankara Barosu Dergisi* 81, Deprem Özel Sayısı-I (2023), 25-48 — https://dergipark.org.tr/tr/download/article-file/3495408 (okudum)
+11. Murat **Arpacı**, "Şehrin Çöküşü ve Hafıza Mekanının İnşası: 1939 Erzincan Depremi Üzerine", *Kebikeç* 45 (2018) — https://www.kebikec.org/sayi-45/makale/1088-... (okudum)
+12. Fatih **Orhan**, "Depremlerin Şehir ve Mesken Mimarisine Olan Etkilerine Coğrafi Bir Bakış: 1939 Erzincan Depremi Örneği", *Atatürk Üniv. Sosyal Bilimler Enstitüsü Dergisi* 23/1 (Mart 2019), 339-364 — https://dergipark.org.tr/en/download/article-file/672459 (okudum)
+13. Uğur **Uçar**, "1939 Erzincan Depreminde Milli Yardım Komitesi'nin Kuruluşu ve ABD'nin Türkiye'ye Yardımları", *Van YYÜ Sosyal Bilimler Enstitüsü Dergisi*, Cumhuriyet Özel Sayısı (2023), 496-512 — https://dergipark.org.tr/tr/download/article-file/3299420 (okudum)
+14. "Türkiye'de Kullanılan Deprem Yönetmeliklerinin Özellikleri" — https://dergipark.org.tr/tr/download/article-file/1807315 (okudum)
+15. "Türkiye Deprem Yönetmeliklerinin ve Deprem Haritalarının Gelişimi" — http://adjournal.net/articles/131/1314.pdf (okudum)
+
+**Dönem yayınları / arşiv (aktarım)**
+16. Meliha **Avni** – İskender Fahreddin **Sertelli**, *1939 Anadolu Zelzelesi*, Eminönü Halkevi Neşriyatı, İstanbul 1940, s.35 — **aktarım:** Haçin 2014, dipnot 12.
+17. Bülent **Özmen** – Murat **Nurlu** – Hüseyin **Güler**, *Coğrafi Bilgi Sistemi ile Deprem Bölgelerinin İncelenmesi*, Bayındırlık ve İskân Bakanlığı, Ankara 1997, s.42 — **aktarım:** Haçin 2014.
+18. S. **Tükel**, *Yeni Erzincan Nasıl Kuruldu? Ve Niçin Bitirilemedi?*, Piyasa Matbaası, 1949 — **aktarım:** Orhan 2019.
+19. Başbakanlık Cumhuriyet Arşivi belgeleri (BCA 30.10.0.0/119.843.8; 179.235.5; 178.234.5 vb.) — **aktarım:** Arpacı 2018, Haçin 2014, Uçar 2023.
+
+**Gazeteler (künye ile; sayfaları açmadım)**
+20. *Son Posta*, 27.12.1939; 6.1.1940, s.1-11; 9.1.1940, s.1-10 — **aktarım:** McGill / Arpacı.
+21. *Ulus*, 28.12.1939; 31.12.1939, s.1-5; 3.1.1940; 8.1.1940 — **aktarım:** McGill / Arpacı.
+22. *Tan*, 29.12.1939, s.1-5; 30.12.1939, s.1-6; 6.1.1940, s.1-8; 7.1.1940, s.1-6; 9.1.1940, s.1-6 — **aktarım:** McGill.
+23. *Vakit*, 11.1.1940, s.1-5 — **aktarım:** McGill.
+24. *Anadolu*, 3.1.1940, s.1-4; 7.1.1940, s.1-3 — **aktarım:** McGill.
+25. *Akşam*, 31.12.1939, s.2 ve s.6; 4.1.1940 — **aktarım:** Uçar 2023 / Arpacı.
+26. *Yenigün*, 2.2.1940, s.1 — **aktarım:** McGill.
+27. *Beyoğlu*, 6.1.1940, s.1 — **aktarım:** McGill.
+
+**Diğer**
+28. **McGill University**, Türkiye Earthquake Memory Project, "1939 Erzincan" — https://www.mcgill.ca/earthquake-memory-turkiye/article/1939-erzincan-0 (okudum)
+29. **Kent ve Demiryolu**, "1939 Erzincan Depremi'nde Demiryollarımız" — https://kentvedemiryolu.com/1939-erzincan-depreminde-demiryollarimiz/ (okudum; ikincil, tek kaynaklı yerlerde işaretlendi)
+30. **Erzincan Belediyesi**, "1939 Deprem Şehitleri Anıldı", 27.12.2019 — https://erzincan.bel.tr/haberler/1939-deprem-sehitleri-anildi (okudum)
+31. **İnönü Vakfı**, "İsmet İnönü'nün 1924-1973 Arası Yurtiçi Gezileri" — https://www.ismetinonu.org.tr/ismet-inonunun-1924-1973-arasi-il-adi-ile-ayrilmis-yurtici-gezileri/ (okudum)
+
+---
+
+## Videoya eklenmesi gereken 4 ek bilgi
+
+1. **Depremden 13 ay önce Atatürk ölmüştü** (10.11.1938). Yani bu, "Atatürk'süz Cumhuriyet'in ilk büyük felaketi" — 1939'da Cumhurbaşkanı İnönü'ydü.
+2. **Depremden bir ay önce (21 ve 27 Kasım 1939) öncü sarsıntılar olmuş, Kızılay bölgeye gitmiş, Valilik Ankara'ya rapor yazmıştı.** Yani "kimse bilmiyordu" doğru değil; **kimse tahliye etmedi**.
+3. **İlk haber Erzincan'dan değil, 14 km uzaktaki Dumanlı tren istasyonundan çıktı** — çünkü şehirde tek telgraf makinesi kalmamıştı.
+4. **Anma bugün iki sayı kullanıyor:** Belediye "32 bin", Valilik "33 bine yakın". Aynı törende iki farklı sayı — bu, videonun en güçlü kapanışı olabilir.
+
+---
+
+*Superagent (Base44) Derin Araştırma raporu · Model: Base44 Superagent (arka plandaki model adı doğrulanamadı) · 24 Aralık 2026*

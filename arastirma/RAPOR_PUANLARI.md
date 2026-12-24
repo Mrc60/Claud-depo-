@@ -369,3 +369,10 @@ Benim kontrolüm: TDV Matbaa, TDV Müteferrika Matbaası (WebFetch), Sabev OTAM 
 3. ChatGPT 7 — Harp Encümeni 57 bin dökümü (SERKA), 4 Ocak 1915 Tanin haberi, 7 Ağustos 1914 sansür belgesi, donmuş toprak sahnesi; 9 görsel
 4. Manus 7 — TDV'ye sadık, temkinli; ama tek kaynağa (TDV) dayanıyor, görseller doğrulanmadı
 5. Perplexity 4 — "90 bin toplam kayıptır" hükmünü valilik sayfasına dayandırdı, "Sarıkamış'a girilemedi" dedi (TDV sokak çarpışması yazıyor), Çakmak'ı 40 bin verdi (diğerleri 60 bin), Onedio/köşe yazısı kaynak
+
+## #190 Erzincan depremi (24.12.2026, Hesap 3; tutanaklar ve Resmî Gazete açılarak karşılaştırıldı)
+1. Genspark 9 — tutanağı sayfasıyla okudu; iki bakanın iki sayısını, iki ayrı treni, altı cezaevini doğru ayırdı
+2. Superagent (Base44) 7 — dört af kanunu, tanık Muzaffer, çok ayrıntı; HATA: "23.131 Erzincan'ı içermiyordu" (tutanakta Erzincan var)
+3. Manus 6 — temkinli ve doğru sınırlar; tam af itirazını bulamadı
+4. Adsız rapor (muhtemelen ChatGPT; adı yazmıyor) 5 — tartışmayı buldu; HATA: tasarıdaki 187 tam/54 kısmi affı kanun sandı
+5. Perplexity 4 — "Meclis'te itiraz yok" dedi (var), "tarih 27'yi 28'e bağlayan gece" dedi (yanlış), 3773 sayılı yardım kanununu yapı kanunu sandı

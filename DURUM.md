@@ -1,3 +1,4 @@
+- ONAY 190 rapor kontrolü: TEK1 24.12 19:43 beş raporu gönderdi. Not arastirma/190_erzincan.md. Görsel taraması TEK1 onayı bekliyor. Açılamayan siteler: mcgill.ca, historystudies.net, kebikec.org. Hesap: 3
 - ONAY 190 Erzincan depremi araştırma promptu: TEK1 24.12 19:2x kart "Erzincan depremi, 1939 (Önerilen)". Prompt arastirma/190_prompt.txt; raporlar bekleniyor. Seydibeşir #191, Şakir Zümre #192. Hesap: 3
 - 189 SAAT DEĞİŞTİ: 19:50 (TEK1 24.12 19:17 "Planı 19 50 yap"); TikTok sorusu 19:57. Hesap: 3
 - 189 PLANLANDI: Zernio 6b2d440bb4f208eb3b98e76d, 24.12.2026 20:00, YT+TT+IG+FB+Pinterest, video r292, TESLİM-189-OK-0e85f4, set arastirma/set189.txt. TikTok kapanış sorusu 20:07 görevi trig_01Aoy6AbAkmEuDF7Jko77MVi. Hesap: 3

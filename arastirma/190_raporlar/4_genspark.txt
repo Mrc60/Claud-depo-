@@ -1,0 +1,198 @@
+Genspark — 1939 Erzincan depremi araştırma raporu  
+Model: bu oturumda doğrulanabilir bir model adı gösterilmiyor.
+
+1) Kısa özet
+
+27 Aralık 1939’da, yerel saatle 01.57’de meydana gelen depremde yaklaşık 33 bin kişi hayatını kaybetti. Bu, Erzincan şehir merkezinin değil, depremden etkilenen bölgenin bilançosudur. Yerel askerler aynı gün enkazda çalışıyordu. Dönemin gazeteleri ilk yardım trenlerinin şehre ulaştığını 30 Aralık’ta duyurdu; Akşam varışı 29 Aralık olarak verdi. Bakanları taşıyan, yardım malzemesi de götüren başka bir tren ise 31 Aralık’ta Erzincan’a ulaştı. Bu iki tren haberini tek olay gibi anlatmak, yardım kronolojisini değiştiriyor. Kandilli, okudum · TBMM, 27 Aralık 1939, s. 126–128, okudum · Akşam, 30 Aralık 1939, s. 1 ve 4, okudum · TBMM, 10 Ocak 1940, s. 38–39, okudum
+
+Açılış için üç doğrulanmış bilgi:
+
+1. “Aynı gün, aynı Meclis’te iki farklı bilanço açıklandı.” 10 Ocak 1940’ta Faik Öztrak yaklaşık 25 bin, Hulusi Alataş ise on ilde o ana kadar tespit edilmiş 23.131 can kaybı bildirdi. Alataş rakamların her gün değiştiğini söyledi. Bunlar nihai sayı değil, aynı gün verilmiş iki geçici açıklamaydı. TBMM, s. 37–38 ve 42, okudum · Haçin, okudum; aynı tutanağı aktardığı için bağımsız ikinci kanıt değil
+2. “İlk yardım treni, bakanların treni değildi.” Akşam ve Ulus 30 Aralık nüshalarında yardım trenlerinin şehre vardığını haber verdi. Bakanların treni için Meclis tutanağındaki varış tarihi 31 Aralık, saat 11.00. İki gazetenin haber zinciri tamamen bağımsız olmayabilir; bakanların trenine ilişkin tutanak ayrı bir belgedir. Akşam, s. 1 ve 4, okudum · Ulus, 30 Aralık 1939, s. 1, okudum · TBMM, s. 38–39, okudum
+3. “241 hükümlüye tam af çıkmadı.” Kanun, listedeki 241 hükümlünün mahkûmiyet süresinin beşte dördünü affetti. 241 sayısı yalnız Erzincan Cezaevi’ne ait değildi. Tam af önerisi Meclis’te ayrıca tartışıldı ve kabul edilmedi. Resmî Gazete, sayı 4494, md. 1, okudum · TBMM, 19 Nisan 1940, s. 116–118 ve 103 sayılı tasarı eki, okudum
+
+Kaynak anahtarı: Okudum, bağlantıdaki belgenin veya yayının ilgili bölümünü doğrudan inceleyebildiğim anlamına gelir. Aktarım, adı verilen özgün belgenin ilgili kısmını değil, onu aktaran yayını okuyabildiğim anlamına gelir. Tek kaynak işareti, iddia için ikinci bağımsız doğrulama bulamadığımı belirtir. Bir tutanağı tekrar eden makale, ikinci bağımsız tanık sayılmadı.
+
+Bu raporu sohbet içinde kaynakları açarak hazırladım. Ayrı bir Genspark Derin Araştırma görevi başlatılmadı: sohbet içinden görev başlatmak ücretli üyelik gerektiriyor. Bunun için üyeliğinizi yükseltip bu sohbetten devam edebilir veya Derin Araştırma sayfasına giderek üyelik adımlarını izleyebilirsiniz.
+
+2) Deprem
+
+| Başlık | Belgelerin gösterdiği |
+|---|---|
+| Tarih ve saat | Kandilli: 27 Aralık 1939, 01.57 Türkiye saati. O gün Meclis’te okunan telgrafta yaklaşık saat 02.00. USGS olay kaydı: 26 Aralık 1939, 23.57.23 UTC. Kataloglarda 26 ve 27 Aralık görülmesi iki ayrı deprem olduğu anlamına gelmiyor. Kandilli, okudum · TBMM, s. 126–127, okudum · USGS olay verisi, okudum |
+| Büyüklük ve şiddet | Kandilli Ms 7,9, ayrıca X–XI şiddeti verir. USGS Mw 7,8 verir. Büyüklük ve şiddet aynı şey değildir; Ms ve Mw de farklı büyüklük ölçekleridir. Ekranda “7,8 Mw — USGS” veya “7,9 Ms — Kandilli” yazın. Kandilli, okudum · USGS, okudum |
+| Etkilenen iller | Alataş’ın 10 Ocak bilançosu, dönemin idari sınırlarıyla Erzincan, Sivas, Amasya, Tokat, Samsun, Ordu, Giresun, Gümüşhane, Yozgat ve Tunceli illerini kapsar. Bu, sarsıntının hissedildiği tüm illerin listesi değildir. On ilin tam listesi: tek kaynak, bakanın tutanağa geçen dökümü. Bölgesel yıkımı Tuğluoğlu’nun derlemesi de destekliyor. TBMM, s. 42, okudum · Tuğluoğlu, s. 113–116, okudum |
+| Kar ve sıcaklık | Kar ve tipi, yardım güzergâhları için belgeli. Öztrak’ın Meclis’te anlattığı kar, 29 Aralık’taki tren güzergâhına ait; deprem anında şehir merkezinde kar yağdığının ölçümü değil. Haçin, −35 °C civarında hissedilen soğuk aktarır; dayanağı Meliha Avni ve İskender Fahreddin Sertelli’nin 1940 tarihli kitabı, s. 35. −35 °C: tek kaynak zinciri; meteoroloji istasyonu ölçümü olarak doğrulanmadı. TBMM, s. 38, okudum · Haçin, dn. 12, okudum; aktarım: Avni ve Sertelli üzerinden |
+| Süre | Doğrulanamadı. Yaygın 52 saniye ifadesini birincil sismolojik kayıtla teyit edemedim. Videoda kesin süre vermeyin. |
+
+3) Can kaybı tablosu
+
+En önemli ayrım: Bu tabloda şehir, vilayet ve deprem bölgesi farklı coğrafyalardır. Hasarlı bina, ağır hasarlı bina ve tamamen yıkılan ev de eşanlamlı değildir. Çizgi, okunabilen kaynağın o hücre için sayı vermediğini gösterir; sıfır demek değildir.
+
+| Kaynak ve sayfa | Kapsam | Hayatını kaybeden | Yaralanan | Yıkım veya hasar — kaynaktaki tanım |
+|---|---|---:|---:|---|
+| Faik Öztrak, TBMM, 10.01.1940, s. 37–38 — okudum | Deprem bölgesi; geçici tahmin | ≈25.000 | ≈8.000 | ≈30.000 kısmen veya tamamen yıkılan bina; tam yıkım ayrılmıyor |
+| Hulusi Alataş, aynı oturum, s. 42 — okudum | On vilayet; o güne kadarki tespit | 23.131 | 7.994 | 16.385 tamamen yıkılan ev; 9.157 girilemez ev; metinde ayrıca 29.390 harap hane |
+| 28.01.1940 durum dökümü; Tuğluoğlu, s. 122–123, dn. 49 — aktarım | Dökümün Erzincan kasabası satırı | 8.623 | — | — |
+| Aynı döküm; Tuğluoğlu, s. 122–123 — aktarım | Dökümün vilayet toplamı; yerler ve ayrı gruplar | 15.631 | — | — |
+| Tuğluoğlu, 2015, s. 114 — okudum | Erzincan vilayeti; yukarıdaki dökümden farklı seri | 15.600 | 4.125 | 2.684 yıkılan, 10.712 hasarlı ev |
+| AFAD-TABB 2015; Bikçe, Tablo 1, PDF s. 4, satır 52 — aktarım | Deprem olayı; şehir merkezi sayımı değil | 32.962 | — | 116.720 ağır hasarlı bina sütunu |
+| Kandilli, “Büyük Depremler”, 27.12.1939 satırı — okudum | Deprem olayı; şehir merkezi sayımı değil | 32.968 | — | 116.720 hasarlı bina sütunu |
+| Haçin, 2014, giriş ve dn. 3; Tuğluoğlu, 2015, s. 114 — okudum | Etkilenen bölge | 32.968 | — | Yazarlar 116.720 yıkılan bina diye aktarır; Haçin’in atfı Kandilli’ye gider. Bu ifade Kandilli’nin sütun başlığıyla aynı değildir. |
+| Doğan ve Doğan, 2023, giriş ve dn. 1; McGill, olay sayfası — okudum | Etkilenen bölge | 32.962 | ≈100.000 | Doğan ve Doğan 116.720 yıkılan bina der; McGill aynı sayıyı özet kutusunda hasarlı bina diye verir. Yaralı tahmininin özgün sayım cetveli bu yayınlardan doğrulanmadı. |
+
+İki sayının izi. Bu taramada 32.962 için geriye doğru izleyebildiğim kurumsal kayıt, Bikçe’nin 2015 tablosundaki AFAD-TABB sütunu; 32.968 için doğrudan okunabilen kurumsal kayıt ise Kandilli kataloğu. Haçin’in web metnindeki dipnot, 32.968 için o tarihte eriştiği Kandilli sitesine gider. Bunlar ilk yayımlayanın kim olduğunu göstermiyor. Altı kişilik farkın nedeni ve iki sayının ilk yayımlandığı özgün belge bulunamadı. Erzincan AFAD’ın 2021 İRAP dosyasındaki ilgili sayfaları okunabilir biçimde doğrulayamadım; AFAD satırı bu yüzden doğrudan okuma değil, Bikçe üzerinden aktarım. Bikçe, okudum · Haçin, dn. 3, okudum · Erzincan İRAP PDF, içerik doğrulanamadı
+
+Tutanaktaki aritmetik uyuşmazlık. Alataş’ın verdiği iki alt kalemin toplamı 16.385 + 9.157 = 25.542; tutanakta geçen 29.390 değil. Belgede farkı kapatacak bir üçüncü alt kalem bu cümlede yok. Bu yüzden 29.390’ı tablodaki iki sınıfın hesaplanmış toplamı olarak kullanmayın. Tek kaynak: özgün tutanak; aritmetik raporun hesabıdır. TBMM, s. 42, okudum
+
+Şehirde kaç kişi yaşıyordu? Celal Şenol’un TÜİK verilerinden aktardığı şehir merkezi nüfusu, 1935’te 16.144, 1940’ta 12.096. Bunlar il nüfusu veya deprem gecesi şehirde bulunan kişi sayısı değil. İki sayım arasındaki düşüşten can kaybı hesaplanamaz; araya tahliye, göç ve nüfus hareketleri girer. Tek kaynak zinciri: Şenol’un tablosunu okudum; özgün 1935 ve 1940 sayım bağlantıları açılmadı. 8.623 ve 15.631 için de tek kaynak zinciri var: Tuğluoğlu’nun aktardığı BCA 490.1.0.0.1583.455.2, 1 Şubat 1940; özgün arşiv belgesini doğrudan inceleyemedim. Şenol, Tablo 3, okudum · Tuğluoğlu, s. 122–123, okudum
+
+4) İlk saatler
+
+| Zaman | Ne biliyoruz? |
+|---|---|
+| 27 Aralık sabahı | Şehir içinde haberleşme mümkün olmayınca Erzincan’dan haber Dumanlı İstasyonu üzerinden verildi. Tuğluoğlu, istasyon memuru Cenan Bey’in 06.30’da bir telgraf çektiğini; Haçin ise 08.00’de Kemah’tan Ankara’ya bir telgraf çekildiğini aktarır. Bunlar farklı gönderimlerdir; ikisi de Ankara’daki ilk teslim saatini kanıtlamaz. Her kesin saat tek kaynak zinciri. TBMM, s. 126–128, okudum · Tuğluoğlu, s. 115, aktarım · Haçin, dn. 7–9, aktarım: BCA üzerinden |
+| 27 Aralık öğleden sonra | Meclis’te okunan telgraf, az hasar gören piyade ve topçu kışlalarından askerlerin enkazda ve yangınlara müdahalede çalıştığını bildiriyordu. Bakan, Erzurum’dan o akşam ve Sivas’tan sabaha karşı yardım treni çıkarılmasının planlandığını söyledi. Plan, fiilî kalkış kaydı değil. TBMM, s. 126–128, okudum · Tuğluoğlu, s. 115–117, okudum |
+| 28–31 Aralık: bakanların treni | Heyet 28 Aralık sabahı Ankara’dan yola çıktı. Öztrak’a göre tren 29 Aralık 07.20’de Karagül civarında kara saplandı; raydan çıkmalar da oldu, heyet o mevkide 38 saat kaldı. Erzincan’a 31 Aralık 11.00’de vardı. Haçin’in verdiği 09.40 kalkış saati tek kaynak zincirinden gelir; gün, güzergâh ve varış tutanakta doğrulanıyor. TBMM, s. 38–39, okudum · Haçin, dn. 14–15, okudum; kalkış saati aktarım |
+| 29 Aralık: şehre ulaşan yardım treni | Akşam ertesi gün ilk imdat treninin 29 Aralık’ta Erzincan’a ulaştığını bildirdi. Ulus 30 Aralık’ta trenlerin ulaştığını duyurdu fakat ilk varışın kesin saatini vermedi. Akşam’daki 29 Aralık 05.00 Erzurum kalkışı ayrı bir haberdir; bunun varan ilk tren olduğunu gösteren hareket kaydı bulunamadı. Akşam, s. 1 ve 4, okudum · Ulus, s. 1 ve 5, okudum |
+
+5) Mahkûmlar
+
+Kurtarmaya katıldılar; 241 kişi yalnız Erzincan Cezaevi’nden değildi. Hükümet tasarısı Erzincan, Şebinkarahisar, Alucra, Fatsa, Erbaa ve Niksar cezaevlerini birlikte sayıyor. Gerekçe, hükümlülerin kurtarma çalışmalarına katıldığını, değerli eşyaları koruduğunu ve kaçma imkânı olmasına rağmen firar etmediğini bildiriyor. Firar etmedikleri iddiası tek kaynak zinciridir: Meclis’e sunulan gerekçeyi ve bunu destekleyen hukuk çalışmasının özetini okudum; bağımsız bir firar cetveli bulamadım. Yayımlanan 241 kişilik listede cezaevi sütunu yok; Erzincan’a düşen sayı bu listeden çıkarılamaz. TBMM tasarı eki, S. Sayısı 103, s. 4, okudum · TBMM görüşmesi ve gerekçe, okudum · Can Yavuz, makale özeti, okudum · Resmî Gazete, sayı 4494, ek liste, okudum
+
+| Düzenleme | Kabul ve yayım | Sonuç |
+|---|---|---|
+| 3768, md. 1–3 | 10.01.1940; 13.01.1940, sayı 4409, PDF s. 1 | Hasarlı yerlerde infazın ertelenmesine yetki verdi. Af değil. Resmî Gazete, okudum |
+| 3804, md. 1 | 19.04.1940; 26.04.1940, sayı 4494, PDF s. 1 | Listedeki 241 hükümlünün mahkûmiyet sürelerinin beşte dördü affedildi. Resmî Gazete, okudum |
+| 3999, md. 1 | 14.04.1941; 19.04.1941, sayı 4789, PDF s. 1 | Ayrı listedeki 32 hükümlü için aynı oran. Resmî Gazete, okudum |
+| 4162, md. 1 | 26.12.1941; 05.01.1942, sayı 4998, PDF s. 2 | Ayrı listedeki 4 hükümlü için aynı oran. Resmî Gazete, okudum |
+
+Kanunların kabul ve yayım ayrımı, infaz ertelemesi ile af ayrımı ve sonraki düzenlemelerin kapsamı için ayrıca Doğan ve Doğan, 2023, okudum; aynı kanun ve tutanakları inceliyor.
+
+6) Devletin yaptıkları
+
+27 Aralık’ta Meclis, Millî Yardım Komitesi’nin kurulmasını kabul etti. Bu, 1163 sayılı karar olarak 2 Ocak 1940’ta yayımlandı. 3773 sayılı Kanun ise 17 Ocak’ta kabul edildi, 25 Ocak 1940’ta yayımlandı. Kanun, koşulları karşılayan belirli maaş ve aylık sahiplerine avans, bazı vergi borçlarının silinmesi ve dışarıdan gelen yardım malzemelerine muafiyet düzenledi. Bütün depremzedelere aynı tutarda ödeme veya bütün yetimlere genel bir aylık bağlandığını söylemiyor. TBMM, 27 Aralık, s. 126–128, okudum · Resmî Gazete, 4399, karar 1163, PDF s. 1, okudum · Resmî Gazete, 4416, md. 1–5, PDF s. 2–3, okudum
+
+Kızılay ve ordu: Kızılay çadır, battaniye, giysi ve sağlık ekipleri için sevkiyat hazırladı. Bakanın 10 Ocak beyanı ve Akşam’ın 30 Aralık haberi 300 yataklı seyyar hastane sevkini destekliyor; bu, hastanenin o gün Erzincan’da hizmete başladığını göstermez. Ordu ilk gün enkazda çalıştı. Öztrak ayrıca Erzincan’da 800 askerin gruplar halinde çalıştırıldığını bildirdi; 800 sayısı tek kaynak, bakanın beyanı. TBMM, 27 Aralık, s. 126–128, okudum · TBMM, 10 Ocak, s. 38–43, okudum · Akşam, 30 Aralık, s. 1, okudum
+
+İsmet İnönü 31 Aralık’ta Erzincan’a gitti, yetkililerden bilgi aldı ve depremzedelerle görüştü. 13.00 varış saati Öztrak’ın beyanında ve Tuğluoğlu’nun aktardığı Ulus haberinde yer alıyor. İnönü’ye atfedilen, ziyaret sırasında söylenmiş bir cümle yerine tarihli bir metin kullanmak daha güvenli: Vakit’in 2 Ocak 1940 nüshasında yayımlanan 1 Ocak beyannamesinde, İnönü ülke içindeki birlik sayesinde güçlüklerin aşılacağına inandığını söylüyordu. Bu, ziyarette söylenmiş bir söz değil; beyannamenin içeriği için tek kaynak, okunan gazete nüshası. TBMM, s. 38–39, okudum · Tuğluoğlu, s. 129, okudum; aktarım: Ulus, 3 Ocak 1940 üzerinden · Vakit, 2 Ocak 1940, sayı 7895, s. 1 ve 4, okudum
+
+7) Uyarı var mıydı
+
+Bölgenin deprem geçmişi biliniyordu; 27 Aralık’a özgü belgeli bir ön uyarı bulunamadı. Erzincan’daki 1888 depremi tarih ve arşiv çalışmalarında yer alıyor. Kandilli kataloğunda ve Ulvi Ufuk Tosun’un arşiv çalışmasında, büyük depremden yaklaşık beş hafta önce 21 Kasım 1939’da Tercan’da Ms 5,9 depremi kayıtlı. Bir araştırmacının bu olayı sonradan “haberci” diye nitelemesi, o tarihte büyük depremin öngörüldüğünü göstermez. Haçin, giriş ve dn. 1, okudum · Altınova Şahin, 2025, s. 34–53, okudum; aktarım: Osmanlı arşivleri üzerinden · Kandilli, okudum · Tosun, 2024, s. 381–398, okudum
+
+Yapılar neden yıkıldı? İ. Ulusu’nun mühendislik değerlendirmesi, büyük sarsıntının yanı sıra faya yakınlığı, alüvyal zemini ve mühendislik hizmeti almadan yapılmış geleneksel yapıların kırılganlığını vurgular. Ağır toprak damların çökmesini de bir hasar mekanizması olarak açıklar. Toprak dam mekanizması: burada tek teknik kaynak. Dönemin telgrafı yaygın yıkımı doğrular, ancak her bina için teknik neden saptamaz. Ulusu, Buildings, 2025, 15(11), 1884, bölüm 2.2, okudum · TBMM, 27 Aralık, s. 126–127, okudum
+
+8) Halkın ve dünyanın yardımı
+
+Yurt içinde para, giysi, battaniye, yiyecek ve ilaç toplandı. Akşam’ın kayda geçirdiği somut bir örnek: İstanbul’da itfaiyeci Necmi Eren, henüz maaşını almadığını söyleyerek eşinin bağışladığı takıları yardım komitesine götürdü. Bu ayrıntı tek kaynaklı bir gazete haberi; bağışın genel niteliği ayrı tarih çalışmalarında da belgeleniyor. Akşam, 3 Ocak 1940, s. 2, okudum · Tuğluoğlu, s. 124–127, okudum
+
+İkinci Dünya Savaşı sürerken İngiltere ve Fransa’dan çadır, battaniye ve tıbbi malzeme; Almanya’dan ilaç; ABD’den nakdî ve ayni yardım kayda geçti. Son Posta 8 Ocak’ta Alman Kızılhaçı’nın iki uçakla ilaç gönderdiğini bildirdi; bu ifadeyi “ilaçlar Erzincan’a o gün ulaştı” diye çevirmeyin. Haçin ayrıca İngiliz yardım gemisi Maine’in 13 Ocak 1940’ta İskenderun’a vardığını aktarır; tek kaynak zinciri, limana varış, Erzincan’a teslim değil. British Library’nin dosya tanımında, Britanya idaresindeki Hindistan’dan yardım fonuna katkılara ilişkin yazışmalar da kayıtlı; tek kaynak, arşiv envanterini okudum, tüm yazışmaları değil. ABD Kızılhaçı için yayınlarda çelişen tutarlar bulunduğundan toplam vermiyorum. Son Posta, 8 Ocak 1940, s. 3, okudum · Haçin, dn. 57–78, okudum; gemi için aktarım: dn. 65–67 üzerinden · Uçar, s. 502–505, okudum; aktarım: dönem basını ve Türk Diplomatik Arşivi üzerinden · British Library, IOR/L/PS/12/327, envanter, okudum
+
+9) Sağ kalanlar
+
+Tahliye tek bir şehre yapılmadı. Meclis tutanağında Erzincan halkının bir bölümünün başka yerlere geçici olarak gönderilmesi kararı var. Haçin, yaralıların Ankara, Diyarbakır, Adana, Mersin, Elazığ ve Antakya’ya sevk edildiğini aktarır. Sivas, Divriği ve Kayseri için verdiği bazı sayılar ise yerleştirme planıdır, varış cetveli değil. Tuğluoğlu, Ankara istasyonunda gelen depremzedeleri karşılamak, doyurmak ve giydirmek için kurulan komiteyi anlatır. TBMM, 10 Ocak, s. 42–45, okudum · Haçin, dn. 79–89, okudum; şehir bazında aktarım · Tuğluoğlu, s. 131–134, okudum
+
+Çocuklar için iki ayrı kayıt var. Akşam, 5 Ocak’ta 110 çocuğun Ankara’ya hareket etmek üzere olduğunu yazdı. Tuğluoğlu ise Kızılay ve Çocuk Esirgeme Kurumu desteğiyle ailesini kaybetmiş 240 çocuğun çeşitli okullara kaydedildiğini aktarır. Her sayı kendi iddiası için tek kaynaklıdır. İki sayı toplanamaz; grupların ne ölçüde çakıştığı bilinmiyor. Çocukların tamamının sonraki yaşamını veya kaç ailenin yeniden birleştiğini gösteren bir izleme kaydı bulunamadı. Akşam, 5 Ocak 1940, s. 1 ve 3, okudum · Tuğluoğlu, s. 134, dn. 108, okudum; aktarım
+
+10) Şehrin sonrası
+
+Eski kentteki yıkımın ardından Erzincan’ın başka bir sahada yeniden kurulması kararlaştırıldı. Mimarlık tarihi çalışmasına göre yeni şehir tren garının kuzeyinde planlandı. Haçin, dönem basınından Trabzon Şoşesi adı verilen yerde tek katlı konutların yapıldığını aktarır. 3908 sayılı Kanun, 7 Ağustos 1940’ta kabul edildi ve 10 Ağustos 1940’ta yayımlandı; belirlenen sahada bedeli peşin ödeyerek kamulaştırma yetkisini belediyeye verdi. 1940, yeni yer ve kamulaştırma için belgeli tarihtir; bütün şehrin o yıl tamamlandığı anlamına gelmez. Resmî Gazete, sayı 4584, md. 1, PDF s. 1, okudum · Keçeci Toru, Boyacıoğlu ve Özkan Yazgan, 2025, özet, okudum · Haçin, dn. 90–94, okudum; aktarım: dönem basını üzerinden
+
+Yapı kuralları ve haritalar: Teknik literatür 1940’taki İtalyan yapı talimatnamesini erken başlangıç, 1944 Zelzele Mıntıkaları Muvakkat Yapı Talimatnamesi’ni ayrı bir düzenleme olarak ele alıyor. 4623 sayılı Kanun 18 Temmuz 1944’te kabul edildi, 22 Temmuz’da yayımlandı; 1. maddesi tehlikeli bölgelerin liste veya haritayla belirlenmesini düzenledi. Bülent Özmen’in arşiv çalışmasına göre ilk resmî Yersarsıntısı Bölgeleri Haritası, 12 Temmuz 1945, 3/2854 sayılı Bakanlar Kurulu kararıyla onaylandı. Harita kararının aslına değil, Özmen’in arşiv atfına dayanıyorum; aynı yazarın iki yayını bağımsız ikinci kanıt değildir. Cansız, özet, okudum · Resmî Gazete, sayı 5763, md. 1–2, PDF s. 1, okudum · Özmen, s. 265 ve 269, okudum; aktarım: Bakanlar Kurulu kararı üzerinden
+
+11) Tartışma noktaları (iki taraflı)
+
+| Tartışma | Bir görüşü destekleyen belge | Karşı ağırlık ve kanıtın sınırı |
+|---|---|---|
+| A. Yardım geç mi kaldı? | Şehre ilk tren varışı için Akşam’ın verdiği tarih 29 Aralık. Öztrak, Meclis’e bazı ilçelere 7 Ocak’ta girilebildiğini bildirdi. Bu, farklı yerlerde ciddi bekleyişler yaşandığını gösterir. Akşam, okudum · TBMM, 10 Ocak, okudum | İlk gün yerel askerler çalışıyordu; telgraf kesintisi, kar, heyelan ve ray sorunları belgeli. Dolayısıyla “hiç yardım yoktu” da “daha erken ulaşmak kesinlikle imkânsızdı” da belgelerin gösterdiğinden fazlasını söyler. TBMM, 27 Aralık, okudum · Tuğluoğlu, s. 115–119, okudum |
+| B. En çok ne can aldı? | Büyük sarsıntı ve yaygın yapı çökmesi belgeli. Mühendislik değerlendirmesi zemin ve yapı tipinin yıkımı artırdığını savunuyor. USGS, okudum · Ulusu, bölüm 2.2, okudum | Kış, açıkta kalma ve ulaşım engelleri ayrı bir risk oluşturdu. Ama kaç kişinin doğrudan çökme, kaç kişinin soğuk nedeniyle hayatını kaybettiğini gösteren döküm yok. Sebepleri sıralayabiliriz; yüzdelere bölemeyiz. TBMM, 10 Ocak, okudum · Haçin, dn. 12–13, okudum |
+| C. Resmî sayı gerçeği yansıtıyor mu? | Kandilli ve AFAD üzerinden izlenebilen bölgesel değerler yaklaşık 33 binde birleşiyor. Bu, videoda kullanılabilir yuvarlak bir bilanço. Kandilli, okudum · Bikçe, okudum; aktarım: AFAD-TABB | Tuğluoğlu’nun aktarımına göre Erzincan mebusu Salih Başotaç, kayıt dışı işçiler ve otel misafirlerinin bir yerel listeye girmediğini söyledi. Tek kaynaklı, belirli bir listeye yönelik itirazdır; bölge toplamına yüzde eklemek veya sayıların kasten değiştirildiğini ileri sürmek için yeterli değil. Tuğluoğlu, s. 123, dn. 50, okudum; aktarım |
+| D. Af ne kadar geniş olmalıydı? | Salih Başotaç kurtarma hizmetleri dolayısıyla tam af istedi. | Şinasi Devrin ve Fethi Okyar, özellikle ağır suçlardan hüküm giyenlerin tam affının hayatını kaybeden kişilerin ailelerinde yaratabileceği etkiyi gerekçe göstererek itiraz etti. İtiraz her türlü affa değil, tam affaydı. Tartışmanın iki tarafı da tek birincil kaynakta, Meclis tutanağında. Sonuç ayrı belgede: beşte dört. TBMM, s. 116–118, okudum · Resmî Gazete, 4494, md. 1, okudum |
+
+12) Tanık ve en acı gerçek
+
+Yayımlanmış deprem tanığı: İlhan Haçin, 1 Aralık 2014’te görüştüğü Niyazi Haçin’in anısını yayımladı. Niyazi Haçin, ilkokul çağındayken depremi Tokat’ın Almus yerleşiminde yaşadığını, uyandıklarında yerleşimin yıkıldığını ve yedi kardeşinin hayatını kaybettiğini anlattı. Tek kaynak: yayımlanmış sözlü tarih notu. Bunu Erzincan şehir merkezinde geçmiş bir olay diye sunmayın. Haçin, “1939 Erzincan Büyük Depremi”, dn. 32, okudum
+
+Gazetecinin gördüğü an: Akşam muhabiri, Erzincan’a yaklaşan trende beraberindeki Kurmay Albay Adil’in askerî ortaokulun kulesini ayakta görünce şaşırdığını; Erzincanlı yolcuların ise dışarıyı görmek için pencerelere yöneldiğini yazdı. Tek kaynak: muhabirin yayımlanmış gözlemi. Akşam, 3 Ocak 1940, s. 1–2, okudum
+
+Videoda kullanılabilecek en acı, iki kayıtla desteklenen an: Ziyaret sırasında oğlu hayatını kaybetmiş bir anne, İnönü’ye yaklaşarak başını omzuna koydu. Sahne hem Öztrak’ın Meclis anlatısında hem Vakit’te yer alıyor. Annenin sözleri iki metinde aynı değil. Bu nedenle videoda sahneyi anlatın ama anneye ortak bir birebir cümle atfetmeyin. TBMM, 10 Ocak 1940, s. 39, okudum · Vakit, 2 Ocak 1940, sayı 7895, s. 4, okudum
+
+13) Sonuç ve bugün
+
+Eski şehir yerine garın kuzeyinde yeni bir şehir planlandı. Sağ kalanların bir bölümü başka illere sevk edildi; ailesini kaybeden bazı çocuklar için kurumlar devreye girdi, ancak hepsinin sonraki yaşamı izlenemiyor. Kurtarmaya katılan hükümlülerden kanun listelerine girenler için tam af değil, cezanın beşte dördünün affı uygulandı. Keçeci Toru vd., özet, okudum · Tuğluoğlu, s. 131–134, okudum · Resmî Gazete, 4494, okudum
+
+Anma bugün nasıl sürüyor? Erzincan Belediyesi’nin 2019 tarihli kaydı Pir-i Sami Mezarlığı’nda dua ve helva ikramıyla yapılan anmayı belgeliyor; törende bölge bilançosu 33 bine yakın olarak dile getirildi. Belediye 2023’teki anma programı ve yerel afet iletişimi panelini, 27 Aralık 2025’te de 86. yıl dönümü mesajını yayımladı. 2025 mesajında bir can kaybı toplamı verilmedi. Dolayısıyla “bugün her anmada aynı kesin sayı kullanılıyor” denemez. Erzincan Belediyesi, 2019, okudum · Erzincan Belediyesi, 27 Aralık 2023, okudum · Erzincan Belediyesi, 27 Aralık 2025, okudum
+
+60–90 saniyelik seslendirme taslağı
+
+27 Aralık 1939. Gece saat 01.57’de Erzincan sarsıldı. Yaklaşık 33 bin kişi hayatını kaybetti. Ama bu, yalnız Erzincan şehrinin değil, depremden etkilenen bölgenin bilançosu.
+10 Ocak’ta Meclis’te iki bakan, aynı gün iki farklı rakam açıkladı: biri yaklaşık 25 bin, diğeri o ana kadar tespit edilen 23 bin 131. Sayım henüz bitmemişti.
+Şehirde haberleşme kesilince haber Dumanlı İstasyonu’ndan verildi. Yerel askerler o gün enkazda çalışıyordu. Dönemin basını ilk yardım treninin 29 Aralık’ta vardığını yazdı. Kara saplanan bakanların treni ise 31 Aralık’ta şehre girdi.
+Büyük sarsıntıya dayanıksız yapılar ve ağır kış koşulları eklendi. Ama kaç kişinin doğrudan çökme, kaç kişinin soğuk nedeniyle hayatını kaybettiğini bilmiyoruz.
+Kurtarmaya katılan 241 hükümlüye de tam af çıkmadı: cezalarının beşte dördü affedildi.
+Sizce bir afette yardımın hızını değerlendirirken hangi kayıt esas alınmalı: ilk yerel müdahale mi, dışarıdan ilk ekibin varışı mı, yoksa yardımın köylere ulaştığı gün mü?
+
+Ekran notu: ≈33.000 • Deprem bölgesi yazın. Trenler için iki ayrı tarih kartı kullanın: 29 Aralık • İlk imdat treni — Akşam’a göre ve 31 Aralık • Bakanların treni — TBMM tutanağı. Bu ayrım, videonun en çok yanlış anlaşılabilecek iki noktasını çözer.
+
+14) Görsel listesi
+
+| Görsel | Tarih, doğrulama ve kullanım durumu |
+|---|---|
+| USGS ShakeMap — sarsıntı haritası | 2020’de üretilmiş model, 1939 olayına ait; 1992 değil. Dönem fotoğrafı veya 1939’da çizilmiş ölçüm haritası değildir. USGS üretimi kamu malı (ABD); kaynak olarak USGS’yi belirtin. İnsan görüntüsü yok; Atatürk görünmüyor. Harita · Ürün ve üretim bilgisi, okudum · USGS telif politikası, okudum |
+| Commons: “1939 Erzincan depremi için yardımda bulunan ülkeler.png” | CC0 1.0; Commons dosya geçmişi 9 Ocak 2024 yüklemesini gösteriyor. Dosyadaki 1939 tarihi olayın tarihi; arşiv görseli değil. İnsan görüntüsü yok; Atatürk görünmüyor. Ülke listesinin veri kaynağı dosyada belirtilmediğinden haritayı olgusal kanıt olarak kullanmayın. Commons dosya ve lisans sayfası, okudum |
+| Deprem öncesi Erzincan; yıkılan şehir; enkaz; çadırlar | Bulunamadı: dönem, olay, yeniden kullanım hakkı ve ceset/yaralı göstermeme koşulları birlikte doğrulanmış dosya yok. |
+| Yardım trenleri; Kızılay; depremzedeler; İnönü’nün ziyareti | Bulunamadı: tarihsel anlatı ve basın kayıtları mevcut, ancak dört koşulu birlikte karşılayan görseli doğrulayamadım. |
+| Dönemin gazeteleri | Yeniden kullanımı doğrulanmış sayfa görseli bulunamadı. Rapordaki gazete bağlantıları metinsel kanıttır; taramalarının YouTube’da kullanım izni olduğu anlamına gelmez. Tarih ve kısa haber bilgisini kendi yazı kartınızda yeniden dizin. |
+| Yeni Erzincan; telifsiz eski haber filmi; Atatürk’ün göründüğü uygun görsel | Bulunamadı. Özellikle başka bir ziyaretin veya 1992 depreminin görüntülerini 1939 diye kullanmayın. |
+
+15) Doğrulanamayanlar
+
+Aşağıdaki 12 kalem, videoda kesin bilgi olarak kullanılmamalı:
+
+1. Ana sarsıntının 52 saniye sürdüğü.
+2. Deprem anında şehir merkezinde ölçülmüş sıcaklık ve o dakikada kar yağıp yağmadığı.
+3. 32.962 ve 32.968 sayılarının ilk yayını, ilk yayımlayanı ve altı kişilik farkın sebebi.
+4. 116.720’nin tüm kaynaklarda tamamen yıkılan bina anlamına geldiği.
+5. Enkaz ve soğuk için ayrı ve güvenilir can kaybı dökümü.
+6. Ankara’nın ilk haberi teslim aldığı kesin saat.
+7. Erzincan’a ulaşan ilk yardım treninin kesin kalkış istasyonu ve saati, ayrıca varış saati.
+8. Yalnız Erzincan Cezaevi’ndeki toplam hükümlü sayısı ve bölgenin tamamı için bağımsız firar cetveli.
+9. Depremden önce 27 Aralık olayına özgü uyarı.
+10. Ailelerin ne ölçüde yeniden birleştiği ve ailesini kaybeden bütün çocukların sonraki durumu.
+11. ABD Kızılhaçı’nın tek bir kesin toplam bağış tutarı ve bunu oluşturan ayrı ödemeler.
+12. 2021 Erzincan İRAP’ındaki tarihî kayıp sayılarının özgün sayfa ve sütunları. Kurumun PDF bağlantısından okunabilir içerik alınamadı; 1940 sayım cetvelleriyle aynı belge değildir.
+
+16) Kontrol özeti
+
+Son kontrolde 24 yayın kararı üzerinden yeniden karşılaştırma yaptım: 12 çekirdek doğrulama ve yukarıdaki 12 doğrulanamayan kalem. Çekirdek kontrol; yerel/UTC saat, Ms/Mw ayrımı, iki bakanın kayıp beyanı, hasar sütunu ve aritmetik fark, bölge/şehir ayrımı, iki trenin tarihleri, ziyaret, af ve tam af itirazı, yardım kanunu, yeni yerleşim kanunu, 1945 harita kararı ve görsellerin dönem/lisans ayrımını kapsadı. 12 kalem kesin anlatımdan çıkarılıp 15. bölüme taşındı.
+
+Ana metindeki 14 ayrıntı veya iddia kümesi tek bağımsız kaynak ya da tek aktarım zinciriyle kaldı: on ilin tam listesi; −35 °C rivayeti; Ocak ayı yerel kayıp dökümü; şehir nüfusu; iki erken telgrafın kesin gönderim saatleri; bakanların treninin 09.40 kalkışı; firar anlatısı; 800 asker; 1 Ocak beyannamesi; toprak dam mekanizması; Necmi Eren’in bağışı; Maine’in limana varışı ve British Library envanterindeki bağış yazışmaları; 110 ve 240 çocuk kayıtları; tanık ayrıntıları ve tek zabıttaki tartışma ifadeleri gibi doğrudan işaretlenen kalemler aynı olay başlığı altında kümelendi. Bu sayım bir iddia kümesi sayımıdır, her cümleye iki bağımsız belge bulunduğu iddiası değildir.
+
+Erişim notu: Özgün nüfus sayımı PDF’leri ve arşiv kopyaları açılmadı. Kandilli’nin eski 1939 rasathane bülteni okunabilir metin vermedi; “Büyük Depremler” kataloğu ise HTTP bağlantısından okundu. NOAA’nın olay sayfası ile USGS’nin etkileşimli olay ekranından kullanılabilir metin alınamadı; USGS’nin özgün veri uç noktası açıldı ve rakamlar oradan kontrol edildi. Tutanaklarda sayfa numarası bilindiğinde basılı sayfayı, Resmî Gazete dosyalarında gerektiğinde PDF sırasını belirttim.
+
+17) Kaynakça
+
+Birincil belgeler ve dönem basını
+
+- TBMM Zabıt Ceridesi, Devre VI, Cilt 7, 18. inikad, 27 Aralık 1939, s. 126–128. Tutanak
+- TBMM Zabıt Ceridesi, Devre VI, Cilt 8, 23. inikad, 10 Ocak 1940, s. 37–49; özellikle s. 37–43. Tutanak
+- TBMM Zabıt Ceridesi, Devre VI, Cilt 10, 42. inikad, 19 Nisan 1940, s. 116–118; S. Sayısı 103, hükümet ve encümen metinleri, s. 4. Görüşme · Tasarı eki
+- Resmî Gazete: 4399, 02.01.1940, karar 1163, PDF s. 1; 4409, 13.01.1940, kanun 3768, md. 1–3, PDF s. 1; 4416, 25.01.1940, kanun 3773, md. 1–5, PDF s. 2–3; 4494, 26.04.1940, kanun 3804, md. 1 ve ek liste; 4584, 10.08.1940, kanun 3908, md. 1, PDF s. 1; 4789, 19.04.1941, kanun 3999, md. 1, PDF s. 1; 4998, 05.01.1942, kanun 4162, md. 1, PDF s. 2; 5763, 22.07.1944, kanun 4623, md. 1–2, PDF s. 1.
+- Dönem basını: Akşam, 30.12.1939, sayı 7612, s. 1 ve 4; Ulus, 30.12.1939, s. 1 ve 5; Vakit, 02.01.1940, sayı 7895, s. 1 ve 4; Akşam, 03.01.1940, s. 1–2; Akşam, 05.01.1940, s. 1 ve 3; Son Posta, 08.01.1940, s. 3.
+- British Library, India Office Records, PZ 376/1940: Turkey: Earthquake in Turkey, 1939, 13 Ocak–14 Aralık 1940, IOR/L/PS/12/327. Dosya envanteri
+
+Kataloglar ve araştırmalar
+
+- Boğaziçi Üniversitesi KRDAE, “Büyük Depremler”, 21.11.1939 ve 27.12.1939 satırları. Katalog · USGS, olay iscgem902291. Olay verisi · McGill University, Türkiye Deprem Hafızası Projesi. 1939 Erzincan dosyası
+- İlhan Haçin, “1939 Erzincan Büyük Depremi”, Atatürk Araştırma Merkezi Dergisi, XXX, sayı 88, 2014, s. 37–70 (derginin web künyesi). Tam metin · Dergi künyesi
+- Fatih Tuğluoğlu, “1939 Büyük Anadolu Zelzelesi ve Erzincan Vilayetinde Yardım Faaliyetleri”, History Studies, 7(4), Aralık 2015, s. 113–136. Tam metin
+- M. Bikçe, “Türkiye’de Hasara ve Can Kaybına Neden Olan Deprem Listesi (1900–2014)”, 3. Türkiye Deprem Mühendisliği ve Sismoloji Konferansı, İzmir, 14–16 Ekim 2015, Tablo 1, PDF s. 4, satır 52–53. Bildiri
+- Oğuz Kaan Doğan ve Bekir Gökhan Doğan, “1939 Erzincan Depremi’nin Türkiye Büyük Millet Meclisi Faaliyetlerine Yansıması”, Ankara Barosu Dergisi, 81, Deprem Özel Sayısı I, Ekim 2023, s. 25–48. Tam metin · Can Yavuz, “1939 Erzincan Depremi Kurtarma Çalışmalarında Yer Alan Mahkûmların Affı Bağlamında Türkiye’deki Af Uygulaması”, Türkiye Barolar Birliği Dergisi, sayı 119, Temmuz–Ağustos 2015, s. 88–96. Künye ve okunan özet
+- Celal Şenol, “Türkiye’de Meydana Gelen Büyük Depremlerin Yerleşme ve Demografik Yapı Üzerindeki Etkileri (1927–2020)”, USBAD, yıl 2, sayı 4, Aralık 2020, s. 620–644, Tablo 3. Tam metin
+- Uğur Uçar, “1939 Erzincan Depreminde Milli Yardım Komitesi’nin Kuruluşu ve ABD’nin Türkiye’ye Yardımları”, Van Yüzüncü Yıl Üniversitesi Sosyal Bilimler Enstitüsü Dergisi, Cumhuriyet Özel Sayısı, 29 Ekim 2023, s. 496–512. Tam metin
+- Ulvi Ufuk Tosun, “21 Kasım 1939 Tercan Depremi ve Etkileri”, Gazi Akademik Bakış, 18(35), Aralık 2024, s. 381–398. Tam metin · Ayşegül Altınova Şahin, “19. Yüzyıl Erzincan Depremleri: Tarihsel Arka Plan ve Sonraki Süreç”, Yakın Dönem Türkiye Araştırmaları, sayı 48, 2025, s. 34–53. Tam metin
+- İ. Ulusu, Buildings, 15(11), 2025, makale 1884, bölüm 2.2. Tam metin · Merve Umay Keçeci Toru, Esin Boyacıoğlu ve Esra Özkan Yazgan, “Demiryolu ve Endüstrileşme Girişimleri Eşliğinde 1939 Depremi Sonrası Erzincan’ın Yeniden Kuruluşu”, Atatürk Yolu Dergisi, sayı 77, Kasım 2025, s. 226–249. Künye ve okunan özet
+- Bülent Özmen, “Türkiye Deprem Bölgeleri Haritalarının Tarihsel Gelişimi”, Türkiye Jeoloji Bülteni, 55(1), Ocak 2012. Tam metin · Bülent Özmen, “Türkiye’nin İlk Resmî Deprem Bölgeleri Haritası: 1945 Yer Sarsıntısı Bölgeleri Haritası”, s. 257–272; özellikle s. 265 ve 269. Tam metin
+
+Genspark — araştırma raporu | Model adı bu oturumda doğrulanamadı.
