@@ -1,3 +1,4 @@
+- 190 kapakları TEK1 24.12 23:28 verdi (assets/kapak/190). Görsel tur 4 (onay 19:45 "Tara"): köy, Meclis, Ankara. Ek görsel 4/5/6 onayı bekleniyor. Hesap: 3
 - 190 kapak: TEK1 24.12 23:16 "Üstte deprem Altta kısımda Mahkumlar" → DEPREM / MAHKÛMLAR; kapak renk: kış şafağı moru #7B5EA7 / yıkık kerpiç kahvesi #5B4033; ton soğuk taş grisi ve soluk eflatun. Hesap: 3
 - 190: transkript tamam, ses metinle aynı (119,6 sn). TEK1 kararı bekleniyor: ek görsel 4/5/6 (anıt renkli, #124 kapı tekrar+temsili, Sinop çıkış temsili) ve kapak başlığı. Hesap: 3
 - ONAY 190 video: TEK1 24.12 23:02 ses dosyasını (mp3) gönderdi, önceki söz "Gerek yok pause kaldırın yeterli". Sese işlem yok. Transkript başladı. Hesap: 3

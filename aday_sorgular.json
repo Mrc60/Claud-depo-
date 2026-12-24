@@ -1,17 +1,36 @@
 {
  "bolum": "190",
- "tur": "2",
+ "tur": "4",
  "min_w": 400,
- "sorgular": [],
+ "sorgular": [
+  "Turkish village 1930s",
+  "Anadolu köyü 1940",
+  "Turkish peasants 1940",
+  "Türkiye Büyük Millet Meclisi 1940",
+  "Turkish parliament 1930s",
+  "Ankara telegraph office 1930s"
+ ],
  "incele": [],
  "indir": [
   {
-   "file": "File:Stairs-1884206 02.jpg",
-   "ad": "190_sinop_kogus"
+   "file": "File:Stairs-1884206 03.jpg",
+   "ad": "190_sinop_cikis"
   },
   {
-   "file": "File:Sinop Tarihî Cezaevi - Islahevi.jpg",
-   "ad": "190_sinop_bina"
+   "file": "File:Güven Park and Güven Monument (The Monument of Safety), 1940s (17060228996).jpg",
+   "ad": "190_guvenpark"
+  },
+  {
+   "file": "File:Atatürk Boulevard, General Directorate of Turkish Red Crescent (Kızılay Genel Müdürlüğü), 1940's (16645153807).jpg",
+   "ad": "190_ankara_kizilay"
+  },
+  {
+   "file": "File:State Neighbourhood (Devlet Mahallesi), 1940s (16666317939).jpg",
+   "ad": "190_devlet_mahallesi"
+  },
+  {
+   "file": "File:The Garden of 2nd Turkish Grand National Assembly, late 1940's (16230096284).jpg",
+   "ad": "190_meclis_bahce"
   }
  ]
 }
