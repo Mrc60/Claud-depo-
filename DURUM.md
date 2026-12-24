@@ -1,3 +1,4 @@
+- kapak renk: #189 solmuş mürekkep kızılı #B5382E / asker kaputu hakisi #4B4A38; ton soğuk kar beyazı ve kurşun grisi. Hesap: 3
 - ONAY 189 video düzeltme + kapak + yayın: TEK1 24.12 18:5x kart "SARIKAMIŞ'IN / SORUMLUSU KİM?" (yazı iner, harita renkli kalır), 18:54 "kapak setler vereceksin ve sarı kamış videosunu 20 ye planlayacaksın". Erzincan promptu 18:54te durduruldu. Hesap: 3
 - 24.12.2026 YAYIN SAATİ KARŞILAŞTIRMASI yapıldı (Hesap 2, istatistik dalı, 3. gün görüntüleme medyanı): FB 16.039→6.075, TikTok 6.777→1.556, YouTube 1.211→1.044, IG (3. gün verisi eskide yok; son değer 7.738→4.044). Düşüş sabah (sadece 10 dk değişti) ve akşamda aynı oranda: sebep büyük ihtimalle saat değil. Öneri TEK1 e verildi. Hesap: 2
 - 188 YAYINLANDI 24.12.2026 07:00, beş platform (YT OPL5F_k-Wvo, TT 7722715762414177543, IG DhUTFwMBBqC, FB 2727738891001192, Pinterest 278097345738926740); TikTok kapanış sorusu 07:08 yazıldı (yorum 7722708845462110984), sabitleme TEK1de. Hesap: 3
