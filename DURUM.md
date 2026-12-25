@@ -1,3 +1,4 @@
+ONAY 193 senaryo kısaltma: TEK1 26.12 02:11 "Senaryoda fazlalık uzatma varsa koyma vurgular kalsın önemli anlar kalsın". Hesap: 3
 ONAY 193 senaryoya A (hediyeler, hazinede kaldı; tek kaynak ATC, "bir araştırmaya göre") eklenmesi: TEK1 26.12 02:09 "A" (sorum: "onay", "A ekle" ya da "A ve B ekle"). Hesap: 3
 ONAY 192 video v2 (görseller geriden, portre gazete kesitiyle): TEK1 26.12 02:02 "Üret". render.py: image.genis (isteğe bağlı, büyütme payı yok, kamera en fazla %7). Hesap: 3
 - 26.12 01:55 TEK1: 192 videoda görseller çok yakın. Sebep render 1,12 büyütme + zoom; eski/yeni karşılaştırma gönderildi, v2 üretim onayı bekliyor. Hesap: 3
