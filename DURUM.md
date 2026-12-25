@@ -1,3 +1,4 @@
+- 191 kapak: TEK1 25.12 13:40 "2" → ESİR GİTTİLER / KÖR DÖNDÜLER; kapak renk: ilaçlı su yeşili #6FA58A / koyu petrol #1F3B44; ton soluk su yeşili ve soğuk gri. Hesap: 3
 ONAY 191 video: TEK1 12:27 "Başlat" (sahne panosu v1 olduğu gibi: 7 tekrar, temsili 2-9-13, renkli 18-23). Hesap: 3
 #191: ses alındı (135,6 sn), transkript tamam, sahne listesi arastirma/191_sahne_listesi.md; video r295 hazır (0 hata), TEK1 onayı ve kapak başlığı bekleniyor; kapak görselleri 146_yarali_tahliye, 191_dikenli_tel, 191_seref_osmanli. Hesap: 3
 ONAY 191 ses ve transkript: TEK1 12:08 ses dosyasını gönderdi (duygu etiketli metin; sese dokunulmadı, transkript + sahne panosu adımı). Hesap: 3
