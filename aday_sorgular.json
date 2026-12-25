@@ -1,33 +1,41 @@
 {
- "bolum": "191",
- "tur": "4",
- "min_w": 400,
- "sorgular": [],
+ "bolum": "192",
+ "tur": "1",
+ "min_w": 500,
+ "sorgular": [
+  "Şakir Zümre",
+  "Marshall Plan Turkey",
+  "Marshall Plan Haydarpaşa",
+  "USS Missouri Istanbul 1946",
+  "American military aid Turkey 1948",
+  "Truman Doctrine 1947 Congress",
+  "Turkish Air Force bomber 1930s",
+  "Türk Hava Kuvvetleri 1937",
+  "Turkish Air Force Heinkel He 111",
+  "Turkish Air Force Martin 139",
+  "Breguet 19 Turkey",
+  "aerial bombs 1930s factory",
+  "Ioannis Metaxas 1937",
+  "Hellenic Air Force 1937",
+  "Golden Horn Istanbul 1930s",
+  "Haliç Sütlüce",
+  "Golden Horn factories Istanbul",
+  "Istanbul winter 1940s",
+  "cast iron stove Turkey",
+  "Dolmabahçe military parade 1940s Istanbul",
+  "Cumhuriyet Bayramı geçit töreni 1938",
+  "Fevzi Çakmak 1930s",
+  "Turkish army 1940 Bosphorus",
+  "Istanbul 1955 Golden Horn"
+ ],
  "incele": [],
  "indir": [
-  {
-   "file": "File:Mehmet Şeref Aykut's portrait.jpg",
-   "ad": "191_seref_portre"
-  },
-  {
-   "file": "File:Şeref Aykut Malta sürgününde.jpg",
-   "ad": "191_seref_malta"
-  },
-  {
-   "file": "File:Şeref Aykut Osmanlı Döneminde.jpg",
-   "ad": "191_seref_osmanli"
-  },
-  {
-   "file": "File:Herbert Lightfoot Eason.jpg",
-   "ad": "191_eason_a"
-  },
-  {
-   "file": "File:Sir Herbert Lightfoot Eason (1874-1949) Wellcome M0017116.jpg",
-   "ad": "191_eason_b"
-  },
-  {
-   "file": "File:Wounded soldiers at Luna Park Auxiliary Hospital, Cairo, ca. 1916 (4040759267).jpg",
-   "ad": "191_kahire_hastane"
-  }
- ]
+  {"file": "File:Sütlüce Mezbahası (1926-1929) (8).jpg", "ad": "192_sutluce"},
+  {"file": "File:Marshall Plan, Haydarpaşa railway station.jpg", "ad": "192_marshall_haydarpasa"},
+  {"file": "File:Sabiha Breguet 19.jpg", "ad": "192_breguet"},
+  {"file": "File:Albatros C.III in a Turkish squadron.jpg", "ad": "192_albatros"},
+  {"file": "File:View of the Golden Horn in Istanbul, Turkey, in 1955.jpg", "ad": "192_halic1955"},
+  {"file": "File:Marshall Plan - Orientation -Turkey NAID-36095-1949.ogv", "ad": "192_marshallfilm"}
+ ],
+ "kare_aralik": 8
 }
