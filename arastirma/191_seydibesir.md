@@ -16,6 +16,7 @@ Kısaltmalar: ZC28 = TBMM ZC D.I C.10, 28.5.1921, s.328-330 — ben okudum · ZC
 - Mustafa Kemal Paşa protesto mitingi istedi, binlerce Konyalı meydana çıktı. anahtar: Binlerce Konyalı
 
 ## Eklenmeyen vurucular
+- Gözü ağrıyan esirler hastaneye gitmekten korkup birbirini tedavi etmeye çalıştı; yemeği düzelen bazılarının görmesi kısmen geri geldi: ikisi de yalnız TUF (hatırat), süre uzun.
 - İngilizlerin kör askerlerin görüntüsünden şikâyeti: yalnız Şeref Bey'in sözü. 1922'deki yirmi bin sayısı: 15 bin ile karışır. Yüzde otuz: tek kaynak (AKC).
 
 ## Doğrulama
