@@ -20,12 +20,20 @@ Kaynak dosyalar: assets/yedek/192_*.jpg (İÜ Gazeteden Tarihe Bakış). Dönem 
 - okunmadı: Akşam 2.6.1945 ve Son Posta 1.6.1945 (dosya adresi bulunamadı; YIL'daki alıntı okundu), Oral 2012 (kitap), Yalçın 2024, AA 3.4.2022 (site izin listesinde yok)
 
 ## Vurucu bilgiler
-- Soba, fabrikanın çöküşünden sonra değil, bombayla yan yana üretiliyordu: 1932'de yılda 20 bin soba | anahtar: 20 bin (yirmi bin) soba
+- Soba, fabrikanın çöküşünden sonra değil, bombayla yan yana üretiliyordu: 1932'de yılda 20 bin soba | anahtar: yirmi bin
 - Yunanistan 1937'de bu fabrikadan 1,5 milyon liralık bomba aldı; Metaksas denemelerde bizzat bulundu | anahtar: Yunanistan
-- 1935'te fabrikadaki yangında dört çalışan hayatını kaybetti | anahtar: dört
+- 1935'te fabrikadaki yangında dört çalışan hayatını kaybetti | anahtar: Ustabaşı Ahmet
 - Dönüşüm 1945'te başladı, ABD askerî yardımı 1947'de geldi | anahtar: 1945
 - 1950 kanunu ordunun siparişini devlet kurumu MKE'ye verdi | anahtar: 1950
 - en acı gerçek: ordunun bombasını yapan özel fabrika sipariş alamaz hâle geldi; hangi kararla olduğu bilinmiyor. İnsan tarafı: 1935'te dört çalışan yanarak hayatını kaybetti.
+
+## Eklenmeyen vurucular
+(ikinci tarama 26.12 00:40: YIL, TEZ, HUR, TAN, CUM, VAK yeniden okundu)
+- Fabrikayı 1945'te gezen gazeteci bombalar için "yapılanlar da çok şükür kullanılmamıştır" yazdı (Akşam 2.6.1945, YIL s.14 aktarımı): tek zincir, TEK1'e soruldu
+- 1986'da Haliç'te oynayan çocuklar toprakta el bombaları buldu, ateşe atınca fünyeleri patladı (Milliyet 21.5.1986, YIL s.11 aktarımı): tek zincir, can kaybı yazmıyor; TEK1'e soruldu
+- En yoğun dönemde yaklaşık 2.000 işçi (Son Posta 1.6.1945, YIL s.14): tek zincir
+- 1939'da hammaddenin gümrük vergisinden muafiyet isteği de reddedildi (YIL s.10): tek kaynak, aynı fikri tekrar eder
+- 1935 yangınında Şükrü, Fethi ve Münevver yaralandı (CUM s.7): süre
 
 ## Doğrulama
 | iddia | kaynak 1 | kaynak 2 | durum |
@@ -40,8 +48,8 @@ Kaynak dosyalar: assets/yedek/192_*.jpg (İÜ Gazeteden Tarihe Bakış). Dönem 
 | Yaygın anlatı: ABD yardımı bitirdi | YIL s.14-15 (anlatıyı aktarır, 1945 dönüşümünü açıklamadığını söyler) | HUR (torunu: NATO'dan sonra azaldı), TEZ s.151 (1950 sonrası dış alım) | okundu |
 | 5591 sayılı Kanun: Millî Savunma siparişini MKE'ye vermek zorunda, karşılanamayan kısım dışarıdan alınabilir | RG1 md.3 | aynı kanun, tek birincil belge | okundu |
 | 1966'da hayatını kaybetti | YIL s.6 | KUR s.40 | okundu |
-| 1932 siparişi: 4000 + 1000 bomba, 255 bin lira | YIL s.8 (BCA) | tek kaynak | çıkarıldı (TEK1 isterse sahibine dayandırılır) |
-| 1939: Savunma Bakanlığı "Boğazların savunması için hayati" dediği hâlde Maliye 55 bin dolar döviz vermedi | YIL s.10 (BCA 30.10.0.0/212.441.8) | tek kaynak | çıkarıldı (TEK1 isterse sahibine dayandırılır) |
+| 1932 siparişi: 4000 + 1000 bomba, 255 bin lira | YIL s.8 (BCA) | tek kaynak; TEK1 onayı 26.12 00:35 "girsin", "bir araştırmaya göre" diye | okundu |
+| 1939: Savunma Bakanlığı "Boğazların savunması için hayati" dediği hâlde Maliye 55 bin dolar döviz vermedi | YIL s.10 (BCA 30.10.0.0/212.441.8) | tek kaynak; TEK1 onayı 26.12 00:35 "girsin", "bir araştırmaya göre" diye | okundu |
 | 1946 son askerî alım 350 duman kandili | YIL s.11 (Uyanıker) | tek zincir | çıkarıldı |
 | Fabrika 1970'te kapandı | KUR s.40 | TEZ s.147 1966 diyor | çıkarıldı (çelişki) |
 | Geçit töreninde bomba yerine soba | dönem belgesi yok | - | çıkarıldı |
