@@ -1,4 +1,5 @@
-#191: ses alındı (135,6 sn), transkript tamam, sahne listesi arastirma/191_sahne_listesi.md; TEK1 sahne onayı BEKLİYOR (tekrar, temsili, renkli). Hesap: 3
+ONAY 191 video: TEK1 12:27 "Başlat" (sahne panosu v1 olduğu gibi: 7 tekrar, temsili 2-9-13, renkli 18-23). Hesap: 3
+#191: ses alındı (135,6 sn), transkript tamam, sahne listesi arastirma/191_sahne_listesi.md; sahneler onaylı (TEK1 12:27), video üretimde. Hesap: 3
 ONAY 191 ses ve transkript: TEK1 12:08 ses dosyasını gönderdi (duygu etiketli metin; sese dokunulmadı, transkript + sahne panosu adımı). Hesap: 3
 ONAY 191 duygu etiketi: TEK1 12:05 "Duygu etiketi ekle duraklama olmasın" (sadece #191; ses metni arastirma/191_senaryo_etiketli.txt, sözler 191_senaryo.txt ile aynı; genel kural değişmedi). Hesap: 3
 - 191 senaryo: TEK1 25.12 11:57 "bağlantıyı kuramaz" -> v6 köprüler eklendi. Hesap: 3

@@ -1,0 +1,1096 @@
+{
+ "series": "Sıradan Değil",
+ "voice": "ana",
+ "takip_cagrisi": false,
+ "surum": 1,
+ "acilis_y": 360,
+ "episode": 191,
+ "slug": "seydibesir",
+ "title": "Mısır'daki esir kamplarından neden kör döndüler?",
+ "youtube_title": "",
+ "youtube_description": "",
+ "sources": [
+  "TBMM Zabıt Ceridesi, 28 Mayıs 1921 ve 23 Ağustos 1922",
+  "Tüfekçi 2026 (Turkish Journal of War Studies)",
+  "Akkor (Mısır'daki Türk esirler)",
+  "Akçakaya 2023 (CTAD)",
+  "Öktem ve Toumarkine 2015 (Kızılhaç Dergisi)",
+  "Yanıkdağ (1914-1918 Online)",
+  "Arabacı (Konyapedia)",
+  "Güven (TÜBA)"
+ ],
+ "acilis": "SAVAŞTAN DÖNDÜLER\nGÖZLERİ GÖRMÜYORDU",
+ "dis_ses": {
+  "file": "assets/ses/191_seydibesir.mp3",
+  "kesimler": [
+   [
+    [
+     0,
+     4.62
+    ]
+   ],
+   [
+    [
+     4.62,
+     9.2
+    ]
+   ],
+   [
+    [
+     9.2,
+     15.3
+    ]
+   ],
+   [
+    [
+     15.3,
+     20.7
+    ]
+   ],
+   [
+    [
+     20.7,
+     25.6
+    ]
+   ],
+   [
+    [
+     25.6,
+     31.2
+    ]
+   ],
+   [
+    [
+     31.2,
+     36.62
+    ]
+   ],
+   [
+    [
+     36.62,
+     41.3
+    ]
+   ],
+   [
+    [
+     41.3,
+     47.2
+    ]
+   ],
+   [
+    [
+     47.2,
+     54.5
+    ]
+   ],
+   [
+    [
+     54.5,
+     60.9
+    ]
+   ],
+   [
+    [
+     60.9,
+     68.5
+    ]
+   ],
+   [
+    [
+     68.5,
+     74.1
+    ]
+   ],
+   [
+    [
+     74.1,
+     78.95
+    ]
+   ],
+   [
+    [
+     78.95,
+     84.62
+    ]
+   ],
+   [
+    [
+     84.62,
+     89.4
+    ]
+   ],
+   [
+    [
+     89.4,
+     97.35
+    ]
+   ],
+   [
+    [
+     97.35,
+     102.4
+    ]
+   ],
+   [
+    [
+     102.4,
+     110.2
+    ]
+   ],
+   [
+    [
+     110.2,
+     115.8
+    ]
+   ],
+   [
+    [
+     115.8,
+     120.3
+    ]
+   ],
+   [
+    [
+     120.3,
+     127.7
+    ]
+   ],
+   [
+    [
+     127.7,
+     135.63
+    ]
+   ]
+  ]
+ },
+ "segments": [
+  {
+   "say": "Birinci Dünya Savaşı bitmiş. İstanbul sokaklarında bir grup asker,",
+   "caption": "Birinci Dünya Savaşı bitmiş. İstanbul sokaklarında bir grup asker,",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Galata Köprüsü başında İstanbul kalabalığı, 1922-23",
+   "bolumler": [
+    {
+     "start": 0.0,
+     "end": 2.38,
+     "n": 4
+    },
+    {
+     "start": 2.38,
+     "end": 4.62,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/087_gadmer_iskele.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.0,
+     0.0,
+     1.0,
+     1.0
+    ],
+    "baslik": "Galata Köprüsü, 1922-23 · Frédéric Gadmer, Albert-Kahn Müzesi",
+    "kaynak": "Galata Köprüsü, 1922-23 · Frédéric Gadmer, Albert-Kahn Müzesi",
+    "lisans": "CC BY-SA 4.0",
+    "onay": {
+     "tekrar": "TEK1 25.12 12:27 \"Başlat\" (sahne panosu)"
+    }
+   }
+  },
+  {
+   "say": "birbirinin eteğine tutunarak yürüyor. Çünkü gözleri görmüyor.",
+   "caption": "birbirinin eteğine tutunarak yürüyor. Çünkü gözleri görmüyor.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Art arda yürüyen yaralı Türk askerleri",
+   "bolumler": [
+    {
+     "start": 4.68,
+     "end": 7.26,
+     "n": 4
+    },
+    {
+     "start": 7.26,
+     "end": 8.82,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/146_yarali_tahliye.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.3812,
+     0.02,
+     0.7188,
+     0.82
+    ],
+    "odak_y": 0.15,
+    "baslik": "Yaralı Türk askerleri, Çanakkale (temsili) · Commons, kamu malı",
+    "kaynak": "Yaralı Türk askerleri, Çanakkale (temsili) · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 25.12 12:27 \"Başlat\" (sahne panosu)",
+     "temsili": "TEK1 25.12 12:27 \"Başlat\" (sahne panosu)"
+    }
+   }
+  },
+  {
+   "say": "Bu askerler savaşta İngilizlere esir düşmüş, Mısırdaki esir kamplarına götürülmüştü.",
+   "caption": "Bu askerler savaşta İngilizlere esir düşmüş, Mısır'daki esir kamplarına götürülmüştü.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Mısır'da Maadi istasyonunda Türk esirler",
+   "bolumler": [
+    {
+     "start": 9.34,
+     "end": 10.82,
+     "n": 3
+    },
+    {
+     "start": 10.82,
+     "end": 12.76,
+     "n": 3
+    },
+    {
+     "start": 12.76,
+     "end": 15.24,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/191_maadi_istasyon.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.3967,
+     0.0,
+     0.8033,
+     1.0
+    ],
+    "baslik": "Türk esirler, Maadi istasyonu, Mısır · State Library of Queensland, Commons, kamu malı",
+    "kaynak": "Türk esirler, Maadi istasyonu, Mısır · State Library of Queensland, Commons, kamu malı",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "O kamplardan memleketlerine kör olarak döndüler. Üstelik sayıları az değildi.",
+   "caption": "O kamplardan memleketlerine kör olarak döndüler. Üstelik sayıları az değildi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Yürüyen Türk ve Alman esir kafilesi",
+   "bolumler": [
+    {
+     "start": 15.4,
+     "end": 17.22,
+     "n": 3
+    },
+    {
+     "start": 17.22,
+     "end": 18.8,
+     "n": 3
+    },
+    {
+     "start": 18.86,
+     "end": 20.6,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/191_kudus_esir_b.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.1446,
+     0.05,
+     0.5154,
+     0.95
+    ],
+    "baslik": "Türk ve Alman esirler, Kudüs, 1917 · Commons, kamu malı",
+    "kaynak": "Türk ve Alman esirler, Kudüs, 1917 · Commons, kamu malı",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "İzmire gelen tek bir kafilede bile üç yüzden fazla kör asker vardı.",
+   "caption": "İzmir'e gelen tek bir kafilede bile 300'den fazla kör asker vardı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "İzmir Körfezi ve gemiler",
+   "bolumler": [
+    {
+     "start": 20.78,
+     "end": 23.1,
+     "n": 6
+    },
+    {
+     "start": 23.1,
+     "end": 25.2,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/158_izmir_genel.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.3098,
+     0.04,
+     0.6902,
+     0.96
+    ],
+    "baslik": "İzmir, eski fotoğraf · Library of Congress, Commons, kamu malı",
+    "kaynak": "İzmir, eski fotoğraf · Library of Congress, Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 25.12 12:27 \"Başlat\" (sahne panosu)"
+    }
+   }
+  },
+  {
+   "say": "Dönenlerden kimi, ilaçlı suya sokulduktan sonra gözlerinin bozulduğunu söylüyordu.",
+   "caption": "Dönenlerden kimi, ilaçlı suya sokulduktan sonra gözlerinin bozulduğunu söylüyordu.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Tel örgü ardında Türk esirler",
+   "bolumler": [
+    {
+     "start": 25.7,
+     "end": 26.84,
+     "n": 2
+    },
+    {
+     "start": 26.84,
+     "end": 28.76,
+     "n": 4
+    },
+    {
+     "start": 28.76,
+     "end": 31.02,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/191_dikenli_tel.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.3413,
+     0.07,
+     0.6987,
+     0.93
+    ],
+    "baslik": "Tel örgü ardında Türk esirler, Çanakkale, 1915 · Commons, kamu malı",
+    "kaynak": "Tel örgü ardında Türk esirler, Çanakkale, 1915 · Commons, kamu malı",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Kimi de gözlerinin zorla alındığını. Onbaşı Ömer, ameliyathanede söylediklerini",
+   "caption": "Kimi de gözlerinin zorla alındığını. Onbaşı Ömer, ameliyathanede söylediklerini",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Sıraya dizilmiş Türk esirler ve nöbetçi",
+   "bolumler": [
+    {
+     "start": 31.26,
+     "end": 33.9,
+     "n": 5
+    },
+    {
+     "start": 34.06,
+     "end": 34.92,
+     "n": 2
+    },
+    {
+     "start": 34.92,
+     "end": 36.62,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/191_kudus_esir_sira.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.2432,
+     0.075,
+     0.5968,
+     0.925
+    ],
+    "baslik": "Türk esirler, Kudüs, 1917 · Commons, kamu malı",
+    "kaynak": "Türk esirler, Kudüs, 1917 · Commons, kamu malı",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "şöyle anlattı: Ben gözlerimi çıkartmam. Bana bir yazı gösterin.",
+   "caption": "şöyle anlattı: Ben gözlerimi çıkartmam. Bana bir yazı gösterin.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Birbirine sokulmuş Türk esirler",
+   "bolumler": [
+    {
+     "start": 36.66,
+     "end": 38.36,
+     "n": 2
+    },
+    {
+     "start": 38.36,
+     "end": 40.0,
+     "n": 3
+    },
+    {
+     "start": 40.0,
+     "end": 41.22,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/191_cenin_esirler.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.5784,
+     0.075,
+     1.0,
+     0.925
+    ],
+    "baslik": "Türk esirler, Cenin, 1918 · Commons, kamu malı",
+    "kaynak": "Türk esirler, Cenin, 1918 · Commons, kamu malı",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Okuyamazsam, o zaman çıkarın. Ama onu dinlemediler. Bayıltıp ameliyat ettiler.",
+   "caption": "Okuyamazsam, o zaman çıkarın. Ama onu dinlemediler. Bayıltıp ameliyat ettiler.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kahire'de hastane yatakları ve hastalar",
+   "bolumler": [
+    {
+     "start": 41.42,
+     "end": 43.68,
+     "n": 4
+    },
+    {
+     "start": 43.68,
+     "end": 45.26,
+     "n": 3
+    },
+    {
+     "start": 45.26,
+     "end": 46.94,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/191_kahire_hastane.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.1038,
+     0.0,
+     0.4362,
+     1.0
+    ],
+    "baslik": "Luna Park Hastanesi, Kahire, yak. 1916 (temsili) · State Library of Queensland",
+    "kaynak": "Luna Park Hastanesi, Kahire, yak. 1916 (temsili) · State Library of Queensland",
+    "lisans": "Kısıtlamasız",
+    "onay": {
+     "temsili": "TEK1 25.12 12:27 \"Başlat\" (sahne panosu)"
+    }
+   }
+  },
+  {
+   "say": "Konyada çıkan Öğüt gazetesi bu anlatılanları yazdı, ardından bir İngiliz generalinin emriyle kapatıldı.",
+   "caption": "Konya'da çıkan Öğüt gazetesi bu anlatılanları yazdı, ardından bir İngiliz generalinin emriyle kapatıldı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Konya, İnce Minareli Medrese",
+   "bolumler": [
+    {
+     "start": 47.32,
+     "end": 49.16,
+     "n": 4
+    },
+    {
+     "start": 49.16,
+     "end": 51.06,
+     "n": 3
+    },
+    {
+     "start": 51.06,
+     "end": 52.96,
+     "n": 4
+    },
+    {
+     "start": 52.96,
+     "end": 54.16,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/188_ince_minareli_1901.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.3215,
+     0.0,
+     0.6785,
+     1.0
+    ],
+    "baslik": "Konya, 1901 · Commons, kamu malı",
+    "kaynak": "Konya, 1901 · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 25.12 12:27 \"Başlat\" (sahne panosu)"
+    }
+   }
+  },
+  {
+   "say": "Mustafa Kemal Paşa bunun mitingle protesto edilmesini istedi. Binlerce Konyalı meydana çıktı.",
+   "caption": "Mustafa Kemal Paşa bunun mitingle protesto edilmesini istedi. Binlerce Konyalı meydana çıktı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Mustafa Kemal Paşa",
+   "bolumler": [
+    {
+     "start": 54.62,
+     "end": 56.1,
+     "n": 4
+    },
+    {
+     "start": 56.1,
+     "end": 58.12,
+     "n": 4
+    },
+    {
+     "start": 58.12,
+     "end": 60.52,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/108_mk_portre.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.166,
+     0.07,
+     0.834,
+     0.93
+    ],
+    "odak_y": 0.15,
+    "baslik": "Mustafa Kemal Paşa, 1918 · Agence Rol, BnF, kamu malı",
+    "kaynak": "Mustafa Kemal Paşa, 1918 · Agence Rol, BnF, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 25.12 12:27 \"Başlat\" (sahne panosu)"
+    }
+   }
+  },
+  {
+   "say": "İngilizler suçlamayı reddetti. Göz tedavisinden sorumlu doktor, askerlerin kampa zaten hasta geldiğini savundu.",
+   "caption": "İngilizler suçlamayı reddetti. Göz tedavisinden sorumlu doktor, askerlerin kampa zaten hasta geldiğini savundu.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "İngiliz göz doktoru Herbert Eason",
+   "bolumler": [
+    {
+     "start": 61.02,
+     "end": 63.16,
+     "n": 3
+    },
+    {
+     "start": 63.26,
+     "end": 65.42,
+     "n": 4
+    },
+    {
+     "start": 65.42,
+     "end": 66.8,
+     "n": 3
+    },
+    {
+     "start": 66.8,
+     "end": 68.38,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/191_eason_a.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.1203,
+     0.0,
+     0.8797,
+     1.0
+    ],
+    "odak_y": 0.15,
+    "baslik": "Dr. Herbert Lightfoot Eason · Wellcome Collection, Commons",
+    "kaynak": "Dr. Herbert Lightfoot Eason · Wellcome Collection, Commons",
+    "lisans": "CC BY 4.0"
+   }
+  },
+  {
+   "say": "Oysa Onbaşı Ömer, esir düşmeden önce gözlerinde hiçbir şey olmadığını söylüyordu.",
+   "caption": "Oysa Onbaşı Ömer, esir düşmeden önce gözlerinde hiçbir şey olmadığını söylüyordu.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Silahlı Osmanlı askerleri",
+   "bolumler": [
+    {
+     "start": 68.6,
+     "end": 70.14,
+     "n": 3
+    },
+    {
+     "start": 70.14,
+     "end": 71.96,
+     "n": 4
+    },
+    {
+     "start": 71.96,
+     "end": 73.8,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/172_osmanli_asker_bain.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.3115,
+     0.05,
+     0.6885,
+     0.95
+    ],
+    "baslik": "Osmanlı askerleri (temsili) · Bain News Service, Library of Congress",
+    "kaynak": "Osmanlı askerleri (temsili) · Bain News Service, Library of Congress",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 25.12 12:27 \"Başlat\" (sahne panosu)",
+     "temsili": "TEK1 25.12 12:27 \"Başlat\" (sahne panosu)"
+    }
+   }
+  },
+  {
+   "say": "Doktorun kendi kayıtlarında ise yüzlerce göz alma ameliyatı vardı.",
+   "caption": "Doktorun kendi kayıtlarında ise yüzlerce göz alma ameliyatı vardı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Yüzlerce Türk esir",
+   "bolumler": [
+    {
+     "start": 74.18,
+     "end": 76.24,
+     "n": 4
+    },
+    {
+     "start": 76.24,
+     "end": 78.44,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/191_kudus_avlu.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.2314,
+     0.05,
+     0.6086,
+     0.95
+    ],
+    "baslik": "Türk esirler ve Avustralyalı askerler · Imperial War Museum, Commons, kamu malı",
+    "kaynak": "Türk esirler ve Avustralyalı askerler · Imperial War Museum, Commons, kamu malı",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "1921 yılında Edirne Milletvekili Şeref Bey, Meclis kürsüsünden ağır bir",
+   "caption": "1921 yılında Edirne Milletvekili Şeref Bey, Meclis kürsüsünden ağır bir",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Edirne Milletvekili Şeref Bey",
+   "bolumler": [
+    {
+     "start": 79.02,
+     "end": 81.76,
+     "n": 4
+    },
+    {
+     "start": 81.76,
+     "end": 82.84,
+     "n": 2
+    },
+    {
+     "start": 82.88,
+     "end": 84.62,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/191_seref_osmanli.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0.0696,
+     0.0,
+     0.8504,
+     1.0
+    ],
+    "odak_y": 0.15,
+    "baslik": "Mehmet Şeref (Aykut) Bey · Prof. Dr. Hasan Dilan, Commons",
+    "kaynak": "Mehmet Şeref (Aykut) Bey · Prof. Dr. Hasan Dilan, Commons",
+    "lisans": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "say": "suçlama yaptı: İngilizler, 15 bin Türkün gözünü çıkardı.",
+   "caption": "suçlama yaptı: İngilizler, 15 bin Türk'ün gözünü çıkardı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Meclis tutanağı, 28 Mayıs 1921 (belge)",
+   "bolumler": [
+    {
+     "start": 84.68,
+     "end": 85.6,
+     "n": 2
+    },
+    {
+     "start": 85.6,
+     "end": 88.06,
+     "n": 4
+    },
+    {
+     "start": 88.06,
+     "end": 88.93,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/191_tutanak_s330.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "yaklas": {
+     "hedef": [
+      0.27,
+      0.12
+     ],
+     "son": 0.45
+    },
+    "baslik": "TBMM Zabıt Ceridesi, 28 Mayıs 1921, s.330 · resmî belge",
+    "kaynak": "TBMM Zabıt Ceridesi, 28 Mayıs 1921, s.330 · resmî belge",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Anlattığına göre askerler boyunlarına kadar ilaçlı suya sokuluyor, süngü uzatılınca başlarını da suya sokmak zorunda kalıyordu.",
+   "caption": "Anlattığına göre askerler boyunlarına kadar ilaçlı suya sokuluyor, süngü uzatılınca başlarını da suya sokmak zorunda kalıyordu.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Tel örgü ardında Türk esirler",
+   "bolumler": [
+    {
+     "start": 89.58,
+     "end": 91.16,
+     "n": 3
+    },
+    {
+     "start": 91.16,
+     "end": 93.82,
+     "n": 5
+    },
+    {
+     "start": 93.84,
+     "end": 95.76,
+     "n": 4
+    },
+    {
+     "start": 95.76,
+     "end": 97.35,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/191_tel_orgu.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.2656,
+     0.08,
+     0.5744,
+     0.92
+    ],
+    "baslik": "Türk esirler, Çanakkale, 1915 · Commons, kamu malı",
+    "kaynak": "Türk esirler, Çanakkale, 1915 · Commons, kamu malı",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Ertesi yıl kampın adını da verdi: Seydibeşir. Ankara,",
+   "caption": "Ertesi yıl kampın adını da verdi: Seydibeşir. Ankara,",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "İskenderiye Türk Şehitliği'nde taş yazıt (günümüz)",
+   "bolumler": [
+    {
+     "start": 97.86,
+     "end": 100.34,
+     "n": 6
+    },
+    {
+     "start": 100.54,
+     "end": 101.7,
+     "n": 1
+    },
+    {
+     "start": 101.7,
+     "end": 102.22,
+     "n": 1
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/191_sehitlik_dua.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.1165,
+     0.0,
+     0.8835,
+     1.0
+    ],
+    "baslik": "İskenderiye Türk Şehitliği (günümüz) · Amiro78, Commons, CC BY-SA 4.0",
+    "kaynak": "İskenderiye Türk Şehitliği (günümüz) · Amiro78, Commons, CC BY-SA 4.0",
+    "lisans": "CC BY-SA 4.0",
+    "onay": {
+     "renkli": "TEK1 25.12 12:27 \"Başlat\" (sahne panosu)"
+    }
+   }
+  },
+  {
+   "say": "sorumlu görülen İngiliz doktor ve subaylar için işlem kararı aldı. Kararın altında Mustafa Kemal Paşanın imzası vardı.",
+   "caption": "sorumlu görülen İngiliz doktor ve subaylar için işlem kararı aldı. Kararın altında Mustafa Kemal Paşa'nın imzası vardı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Mustafa Kemal Paşa Meclis balkonunda, 1922",
+   "bolumler": [
+    {
+     "start": 102.54,
+     "end": 104.14,
+     "n": 4
+    },
+    {
+     "start": 104.14,
+     "end": 106.88,
+     "n": 6
+    },
+    {
+     "start": 106.88,
+     "end": 107.9,
+     "n": 2
+    },
+    {
+     "start": 107.9,
+     "end": 110.2,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/158_meclis_balkon_1922_sb.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.5049,
+     0.0,
+     0.9351,
+     1.0
+    ],
+    "baslik": "Meclis balkonu, Ankara, 1922 · Commons, kamu malı",
+    "kaynak": "Meclis balkonu, Ankara, 1922 · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 25.12 12:27 \"Başlat\" (sahne panosu)"
+    }
+   }
+  },
+  {
+   "say": "Bugün tarihçiler, o kamplarda binlerce esirin görme kaybı yaşadığını yazıyor.",
+   "caption": "Bugün tarihçiler, o kamplarda binlerce esirin görme kaybı yaşadığını yazıyor.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Geniş alanda binlerce Türk esir",
+   "bolumler": [
+    {
+     "start": 110.26,
+     "end": 112.66,
+     "n": 4
+    },
+    {
+     "start": 112.66,
+     "end": 114.56,
+     "n": 4
+    },
+    {
+     "start": 114.56,
+     "end": 115.52,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/191_beysan_esirler.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.2529,
+     0.0,
+     0.4671,
+     1.0
+    ],
+    "baslik": "Türk esirler, Beysan, 1918 · Commons, kamu malı",
+    "kaynak": "Türk esirler, Beysan, 1918 · Commons, kamu malı",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Ama kasten yapıldığını kesin olarak kanıtlayan bir belge bulunamadı.",
+   "caption": "Ama kasten yapıldığını kesin olarak kanıtlayan bir belge bulunamadı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Yürüyen Türk esir kafilesi",
+   "bolumler": [
+    {
+     "start": 116.02,
+     "end": 117.34,
+     "n": 3
+    },
+    {
+     "start": 117.34,
+     "end": 119.22,
+     "n": 5
+    },
+    {
+     "start": 119.22,
+     "end": 120.1,
+     "n": 1
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/191_esir_kafile_a.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.5311,
+     0.05,
+     0.9089,
+     0.95
+    ],
+    "baslik": "Türk esirler, Seddülbahir, 1915 · Imperial War Museum, Commons, kamu malı",
+    "kaynak": "Türk esirler, Seddülbahir, 1915 · Imperial War Museum, Commons, kamu malı",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Sizce Mısırdan kör dönen askerler kasten mi kör edildi, yoksa hastalığa ve ihmale mi terk edildi?",
+   "caption": "Sizce Mısır'dan kör dönen askerler kasten mi kör edildi, yoksa hastalığa ve ihmale mi terk edildi?",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Diz çökmüş Türk esirler",
+   "bolumler": [
+    {
+     "start": 120.44,
+     "end": 122.94,
+     "n": 5
+    },
+    {
+     "start": 122.94,
+     "end": 124.68,
+     "n": 4
+    },
+    {
+     "start": 124.68,
+     "end": 126.66,
+     "n": 5
+    },
+    {
+     "start": 126.66,
+     "end": 127.46,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/191_gelibolu_esirler.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.3318,
+     0.035,
+     0.6682,
+     0.965
+    ],
+    "baslik": "Türk esirler, The Times History of the War · Commons, kamu malı",
+    "kaynak": "Türk esirler, The Times History of the War · Commons, kamu malı",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "caption": "Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "İskenderiye Türk Şehitliği'nde çelenk (günümüz)",
+   "bolumler": [
+    {
+     "start": 127.82,
+     "end": 130.3,
+     "n": 3
+    },
+    {
+     "start": 130.3,
+     "end": 132.44,
+     "n": 3
+    },
+    {
+     "start": 132.56,
+     "end": 134.44,
+     "n": 4
+    },
+    {
+     "start": 134.44,
+     "end": 135.48,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/191_sehitlik_kitabe.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.2899,
+     0.0,
+     0.7101,
+     1.0
+    ],
+    "baslik": "İskenderiye Türk Şehitliği (günümüz) · Amiro78, Commons, CC BY-SA 4.0",
+    "kaynak": "İskenderiye Türk Şehitliği (günümüz) · Amiro78, Commons, CC BY-SA 4.0",
+    "lisans": "CC BY-SA 4.0",
+    "onay": {
+     "renkli": "TEK1 25.12 12:27 \"Başlat\" (sahne panosu)"
+    }
+   }
+  }
+ ],
+ "notlar": []
+}
