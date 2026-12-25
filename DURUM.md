@@ -1,3 +1,4 @@
+ONAY 192 video v2 (görseller geriden, portre gazete kesitiyle): TEK1 26.12 02:02 "Üret". render.py: image.genis (isteğe bağlı, büyütme payı yok, kamera en fazla %7). Hesap: 3
 - 26.12 01:55 TEK1: 192 videoda görseller çok yakın. Sebep render 1,12 büyütme + zoom; eski/yeni karşılaştırma gönderildi, v2 üretim onayı bekliyor. Hesap: 3
 - 26.12 01:5x: 192 video r296 TEK1e gönderildi (TESLİM-192-OK-2f940d), onay bekliyor; 9-15. sn portre çok bulanık, söylendi. 193 senaryo v1 onay bekliyor. Hesap: 3
 ONAY 193 senaryo: TEK1 26.12 01:38 "2 geç". 193 kapaklar geldi (assets/kapak/193). 192 kapak: TEK1 01:38 "1 kalsın" (duvar yazısı olduğu gibi). Hesap: 3

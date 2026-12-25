@@ -554,6 +554,7 @@ if os.path.exists(_img_json):
             print("fotoğraf açılamadı:", v.get("path"), e); continue
         W2, H2 = int(W * 1.12), int(H * 1.12)
         spec = (SEGS[int(k)].get("image") or {}) if int(k) < len(SEGS) else {}
+        if spec.get("genis"): W2, H2 = int(W * 1.005), int(H * 1.005)   # TEK1 26.12.2026: görsel çok yakın olmasın, +%12 pay yok
         if spec.get("kirp"):  # [x0, y0, x1, y1] oran olarak: gravürün kâğıt kenarını/yazısını kes
             x0, y0, x1, y1 = spec["kirp"]
             im = im.crop((int(im.width * x0), int(im.height * y0), int(im.width * x1), int(im.height * y1)))
@@ -638,6 +639,7 @@ def photo_scene(layer, seg_idx, lt, dur):
     z_end = 1 + 0.056 * hiz
     if span0 * frac < need:                       # kayma payı yetmiyorsa eksik hızı yakınlaşmayla tamamla
         z_end = min(1 + 0.12 * hiz, z_end + (need - span0 * frac) / (W * SS))
+    if _spec.get("genis"): z_end = min(z_end, 1.07)   # geniş sahnede kamera en fazla %7 yaklaşır
     z = lerp(1.0, z_end, u)                       # yavaş yakınlaştırma
     cw, ch = W * SS / z, H * SS / z
     span_x, span_y = im.width - cw, im.height - ch
