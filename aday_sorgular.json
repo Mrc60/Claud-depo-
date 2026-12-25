@@ -1,38 +1,121 @@
 {
  "bolum": "193",
- "tur": "1",
- "min_w": 500,
+ "min_w": 600,
  "sorgular": [
-  "Şehzade Mustafa",
-  "Mustafa son of Suleiman execution",
-  "Süleymanname miniature",
-  "Hünername II miniature",
-  "Suleiman the Magnificent portrait 16th century",
-  "Hürrem Sultan Roxelana portrait",
-  "Rüstem Pasha",
+  "Selim II portrait Ottoman sultan",
+  "Selim II enthronement miniature",
+  "Rüstem Pasha grand vizier portrait",
+  "Matrakçı Nasuh Erzurum",
+  "Matrakçı Nasuh Konya",
+  "Janissary Nicolay engraving 1568",
+  "Melchior Lorck janissary",
+  "Suleymanname tent army encampment",
+  "Ottoman imperial tent miniature 16th century",
+  "Ottoman army campaign 1553 miniature",
+  "Hürrem Sultan portrait",
   "Mihrimah Sultan portrait",
-  "Shah Tahmasp portrait",
-  "Ebussuud Efendi",
-  "Janissaries 16th century miniature",
-  "Muradiye Complex Bursa Mustafa",
+  "Execution of Prince Mustafa Ottoman",
+  "Ottoman defter manuscript page",
+  "Ottoman miniature market shopkeepers 16th century",
+  "Surname-i Hümayun bakers butchers",
+  "Janissary cauldron kazan",
+  "Ottoman imperial seal 16th century",
   "Amasya engraving",
-  "Nakhchivan campaign 1554 Süleymanname"
+  "Bursa engraving 19th century"
  ],
  "incele": [],
  "indir": [
-  {"file": "File:Mustafa (detail) with his father Süleyman in 1548. Sulaymannama, 477b.jpg", "ad": "193_mustafa_kanuni_1548"},
-  {"file": "File:Hunername 168b Mustafa.jpg", "ad": "193_hunername_168b"},
-  {"file": "File:Mort de Mustapha.jpg", "ad": "193_mort_mustapha"},
-  {"file": "File:Bursa Şehzade Mustafa Türbesi 7987.jpg", "ad": "193_turbe_ic"},
-  {"file": "File:Muradiye Complex 01.jpg", "ad": "193_muradiye"},
-  {"file": "File:Rustem Pasha Ottoman min.jpg", "ad": "193_rustem"},
-  {"file": "File:Khourrem.jpg", "ad": "193_hurrem"},
-  {"file": "File:Sueleymanname nahcevan.jpg", "ad": "193_nahcivan"},
-  {"file": "File:Busbecq.jpg", "ad": "193_busbecq"},
-  {"file": "File:Heinkel He-111 in Turkish service.jpg", "ad": "192_he111"},
-  {"file": "File:Ioannis Metaxas 1937.jpg", "ad": "192_metaksas"},
-  {"file": "File:Special Message to Congress on Greece and Turkey The Truman Doctrine.jpg", "ad": "192_truman"},
-  {"file": "File:USS Missouri (BB-63), USS Power (DD-839) and TCG Yavuz (B-70) off Istanbul on 5 April 1946.jpg", "ad": "192_missouri"},
-  {"file": "File:Istanul Eminonu aircraft.jpg", "ad": "192_eminonu_ucak"}
+  {
+   "file": "File:Şehzade Mustafa.jpg",
+   "ad": "mustafa_800"
+  },
+  {
+   "file": "File:Bursa Şehzade Mustafa Türbesi 5970.jpg",
+   "ad": "turbe5970"
+  },
+  {
+   "file": "File:Suleyman enthroned, receiving Barbarossa. Süleymanname, 1558.jpg",
+   "ad": "barbaros"
+  },
+  {
+   "file": "File:Sultan Suleyman I. Süleymanname. Hazine. 1517, folio 412a.jpg",
+   "ad": "suleymanname412a"
+  },
+  {
+   "file": "File:1526-Sultan Suleiman with his solaks (cropped) during the Battle of Mohacs (double page)-Suleymanname.jpg",
+   "ad": "mohac_solak"
+  },
+  {
+   "file": "File:Hunername 170a Mustafa (cropped).jpg",
+   "ad": "hunername170a"
+  },
+  {
+   "file": "File:Hunername 171a Mehmed.jpg",
+   "ad": "hunername171a"
+  },
+  {
+   "file": "File:Melchior Lorck Sultan Suleiman.jpg",
+   "ad": "lorck_kanuni"
+  },
+  {
+   "file": "File:Mihrimah Sultan (Cameria).jpg",
+   "ad": "mihrimah"
+  },
+  {
+   "file": "File:İmparator Süleyman’ın Kızı Cameria (Mihrimah Sultan).jpg",
+   "ad": "cameria"
+  },
+  {
+   "file": "File:Matteo Pagani Sulimano Imperator de Turchi.jpg",
+   "ad": "pagani_kanuni"
+  },
+  {
+   "file": "File:Portrait of Shah Tahmasp I. Inscribed \"Tammas Pers\". Painted by Cristofano dell'Altissimo, dated 1552-1568.jpg",
+   "ad": "tahmasp_altissimo"
+  },
+  {
+   "file": "File:Shah Tahmasp of Iran. Painting by Sahifa Banu, Mughal, early 17th century.jpg",
+   "ad": "tahmasp_sahifa"
+  },
+  {
+   "file": "File:Shah Tahmasp, circa 1531.jpg",
+   "ad": "tahmasp1531"
+  },
+  {
+   "file": "File:Portrait of Shah Tahmasp at the Celebration of Id. Cartier Hafiz. Circa 1531.jpg",
+   "ad": "tahmasp_bayram"
+  },
+  {
+   "file": "File:Janissary Recruitment in the Balkans-Suleymanname.jpg",
+   "ad": "devsirme"
+  },
+  {
+   "file": "File:Mahidevran Turbesi1.jpg",
+   "ad": "mahidevran_turbe"
+  },
+  {
+   "file": "File:Muradiye Tarihi mezarlığı Bursa - panoramio.jpg",
+   "ad": "muradiye_mezarlik"
+  },
+  {
+   "file": "File:Bursa Muradiye tombs in 2007 1430.jpg",
+   "ad": "muradiye2007"
+  },
+  {
+   "file": "File:Bursa Muradiye tombs in 2003 0732.jpg",
+   "ad": "muradiye2003"
+  },
+  {
+   "file": "File:Istanbul, Topkapi Palace Museum MS Hazine 1517 fol. 592r Campaign on Nachivan in the South Caucasus.png",
+   "ad": "nahcivan592r"
+  },
+  {
+   "file": "File:Ottoman deli with a captured Qizilbash warrior in Nakhchivan, 1554.png",
+   "ad": "nahcivan_deli"
+  },
+  {
+   "file": "File:Istanbul, Topkapi Palace Museum MS Hazine 1517 fol 471v Süleymanname Elkas Mirza Suleiman I uncropped.png",
+   "ad": "elkas"
+  }
  ]
 }

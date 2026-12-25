@@ -1,3 +1,4 @@
+ONAY 193 görsel taraması tur 2 ve indirme: TEK1 26.12 00:35 "2 başlat" + 02:29 "iş sıradaki". Hesap: 3
 ONAY 192 sahne 3 kolajı kalsın (sahne 5, 8, 10 ile aynı fotoğraflar): TEK1 26.12 02:29 "9 15 yazan olsun" (sorum: 1 kalsın / 2 / 3). Sıradaki iş: 193 sahne listesi, TEK1 02:29 "iş sıradaki". Hesap: 3
 - 26.12 02:3x: 192 video r297 çerçeveler düzeldi ama TESLİM-192-HATA-2: sahne 3 gazete kolajı sahne 5, 8, 10 ile aynı fotoğraflar; TEK1e seçenek soruldu (1 kalsın / 2 film k100 / 3 film k141). 193 ses geldi, 125,4 sn. Hesap: 3
 ONAY 193 ses ve transkript: TEK1 26.12 02:24 ses dosyasını gönderdi (kısaltılmış v3 metin). Sese dokunulmaz. Hesap: 3
