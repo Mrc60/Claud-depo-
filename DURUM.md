@@ -1,3 +1,4 @@
+- 26.12 02:3x: 192 video r297 çerçeveler düzeldi ama TESLİM-192-HATA-2: sahne 3 gazete kolajı sahne 5, 8, 10 ile aynı fotoğraflar; TEK1e seçenek soruldu (1 kalsın / 2 film k100 / 3 film k141). 193 ses geldi, 125,4 sn. Hesap: 3
 ONAY 193 ses ve transkript: TEK1 26.12 02:24 ses dosyasını gönderdi (kısaltılmış v3 metin). Sese dokunulmaz. Hesap: 3
 ONAY 193 senaryo kısaltma: TEK1 26.12 02:11 "Senaryoda fazlalık uzatma varsa koyma vurgular kalsın önemli anlar kalsın". Hesap: 3
 ONAY 193 senaryoya A (hediyeler, hazinede kaldı; tek kaynak ATC, "bir araştırmaya göre") eklenmesi: TEK1 26.12 02:09 "A" (sorum: "onay", "A ekle" ya da "A ve B ekle"). Hesap: 3
