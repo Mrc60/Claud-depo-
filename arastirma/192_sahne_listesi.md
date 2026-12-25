@@ -1,4 +1,4 @@
-# #192 sahne listesi v1 (Hesap 3, 26.12.2026) — TEK1 ONAYI BEKLİYOR
+# #192 sahne listesi v1 (Hesap 3, 26.12.2026) — TEK1 onayladı 26.12 01:01 "Hepsi kalsın"
 Ses 117,3 sn, senaryo v2 ile birebir. 22 sahne, 4,6-8,0 sn. 15 yeni, 7 tekrar görsel. Gazete sahnesi 3 (5, 9, 20). Kırpımlar /tmp/k192/plan.py ile denendi.
 
 | no | sn | cümle | görsel | x,y,oran | tekrar/not |

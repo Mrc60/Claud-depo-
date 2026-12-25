@@ -1,0 +1,1046 @@
+{
+ "series": "Sıradan Değil",
+ "voice": "ana",
+ "takip_cagrisi": false,
+ "surum": 1,
+ "acilis_y": 360,
+ "episode": 192,
+ "slug": "sakir_zumre",
+ "title": "Türk ordusunun bombasını yapan fabrika neden soba yaptı?",
+ "youtube_title": "",
+ "youtube_description": "",
+ "sources": [
+  "Yıldız 2026 (Akademik Yaklaşımlar Dergisi)",
+  "Kurt ve Şehitoğlu 2023 (Yıldız SBE Dergisi)",
+  "Gülünay 2023 (MSGSÜ doktora tezi)",
+  "Vakit, 10 Ocak 1932",
+  "Milliyet, 3 Aralık 1932",
+  "Cumhuriyet, 11 Haziran 1935",
+  "Tan, 4 Şubat 1937",
+  "5591 sayılı Kanun, Resmî Gazete 1950"
+ ],
+ "acilis": "BOMBA DA YAPTI\nSOBA DA",
+ "dis_ses": {
+  "file": "assets/ses/192_sakir_zumre.mp3",
+  "kesimler": [
+   [
+    [
+     0,
+     4.85
+    ]
+   ],
+   [
+    [
+     4.85,
+     9.45
+    ]
+   ],
+   [
+    [
+     9.45,
+     15.2
+    ]
+   ],
+   [
+    [
+     15.2,
+     20.0
+    ]
+   ],
+   [
+    [
+     20.0,
+     25.65
+    ]
+   ],
+   [
+    [
+     25.65,
+     30.7
+    ]
+   ],
+   [
+    [
+     30.7,
+     35.7
+    ]
+   ],
+   [
+    [
+     35.7,
+     40.7
+    ]
+   ],
+   [
+    [
+     40.7,
+     46.55
+    ]
+   ],
+   [
+    [
+     46.55,
+     51.15
+    ]
+   ],
+   [
+    [
+     51.15,
+     57.2
+    ]
+   ],
+   [
+    [
+     57.2,
+     61.95
+    ]
+   ],
+   [
+    [
+     61.95,
+     67.05
+    ]
+   ],
+   [
+    [
+     67.05,
+     72.28
+    ]
+   ],
+   [
+    [
+     72.28,
+     76.82
+    ]
+   ],
+   [
+    [
+     76.82,
+     81.35
+    ]
+   ],
+   [
+    [
+     81.35,
+     86.3
+    ]
+   ],
+   [
+    [
+     86.3,
+     90.85
+    ]
+   ],
+   [
+    [
+     90.85,
+     96.9
+    ]
+   ],
+   [
+    [
+     96.9,
+     101.45
+    ]
+   ],
+   [
+    [
+     101.45,
+     109.4
+    ]
+   ],
+   [
+    [
+     109.4,
+     117.31
+    ]
+   ]
+  ]
+ },
+ "segments": [
+  {
+   "say": "Bu fabrika, Türk ordusuna uçak bombası yapıyordu. Aynı fabrika,",
+   "caption": "Bu fabrika, Türk ordusuna uçak bombası yapıyordu. Aynı fabrika,",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Şakir Zümre'nin Karaağaç fabrikası, 1937",
+   "bolumler": [
+    {
+     "start": 0.0,
+     "end": 1.24,
+     "n": 2
+    },
+    {
+     "start": 1.24,
+     "end": 3.8,
+     "n": 5
+    },
+    {
+     "start": 3.92,
+     "end": 4.85,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/192_fabrika_1937.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0.2657,
+     0.0,
+     0.6143,
+     1.0
+    ],
+    "baslik": "Karaağaç fabrikası, Tan 4.2.1937 gazetesi · İÜ Gazeteden Tarihe Bakış, dönem gazetesi",
+    "kaynak": "Karaağaç fabrikası, Tan 4.2.1937 gazetesi · İÜ Gazeteden Tarihe Bakış, dönem gazetesi",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "evleri ısıtan sobayı da yapıyordu. Şakir Zümre, fabrikasını",
+   "caption": "evleri ısıtan sobayı da yapıyordu. Şakir Zümre, fabrikasını",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Zümre yapımı soba, 1932",
+   "bolumler": [
+    {
+     "start": 5.06,
+     "end": 7.5,
+     "n": 5
+    },
+    {
+     "start": 7.76,
+     "end": 9.45,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/192_soba_1932.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0.0,
+     0.0449,
+     1.0,
+     0.9551
+    ],
+    "baslik": "Zümre sobası, Vakit 10.1.1932 gazetesi · İÜ Gazeteden Tarihe Bakış, dönem gazetesi",
+    "kaynak": "Zümre sobası, Vakit 10.1.1932 gazetesi · İÜ Gazeteden Tarihe Bakış, dönem gazetesi",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "1925 yılında Haliç kıyısında kurdu. Bugün genellikle şöyle anlatılır:",
+   "caption": "1925 yılında Haliç kıyısında kurdu. Bugün genellikle şöyle anlatılır:",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Şakir Zümre portresi",
+   "bolumler": [
+    {
+     "start": 9.46,
+     "end": 11.22,
+     "n": 2
+    },
+    {
+     "start": 11.22,
+     "end": 13.02,
+     "n": 3
+    },
+    {
+     "start": 13.02,
+     "end": 15.08,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/192_zumre_portre.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0.2456,
+     0.0,
+     0.7944,
+     1.0
+    ],
+    "odak_y": 0.15,
+    "baslik": "Şakir Zümre, Vakit 10.1.1932 gazetesi · İÜ Gazeteden Tarihe Bakış, dönem gazetesi",
+    "kaynak": "Şakir Zümre, Vakit 10.1.1932 gazetesi · İÜ Gazeteden Tarihe Bakış, dönem gazetesi",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Amerikan yardımı geldi, bombacı fabrika soba yapmak zorunda kaldı.",
+   "caption": "Amerikan yardımı geldi, bombacı fabrika soba yapmak zorunda kaldı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Haydarpaşa Garı'nda Marshall Planı panosuna bakanlar",
+   "bolumler": [
+    {
+     "start": 15.4,
+     "end": 17.12,
+     "n": 3
+    },
+    {
+     "start": 17.16,
+     "end": 18.04,
+     "n": 2
+    },
+    {
+     "start": 18.04,
+     "end": 19.9,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/192_marshall_haydarpasa.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.2159,
+     0.0,
+     0.6241,
+     1.0
+    ],
+    "baslik": "Marshall Planı panosu, Haydarpaşa Garı · Commons, kamu malı",
+    "kaynak": "Marshall Planı panosu, Haydarpaşa Garı · Commons, kamu malı",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Oysa fabrika daha 1932 yılında, yılda 20 bin soba üretiyordu.",
+   "caption": "Oysa fabrika daha 1932 yılında, yılda 20 bin soba üretiyordu.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Vakit gazetesi: senede binlerce soba (gazete)",
+   "bolumler": [
+    {
+     "start": 20.14,
+     "end": 23.46,
+     "n": 5
+    },
+    {
+     "start": 23.46,
+     "end": 25.54,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/192_vakit_manset_1932.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "yaklas": {
+     "hedef": [
+      0.62,
+      0.1
+     ],
+     "son": 0.6
+    },
+    "baslik": "Vakit, 10.1.1932 · İÜ Gazeteden Tarihe Bakış",
+    "kaynak": "Vakit, 10.1.1932 · İÜ Gazeteden Tarihe Bakış",
+    "lisans": "Kamu malı",
+    "onay": {
+     "belge": "TEK1 26.12 01:01 \"Hepsi kalsın\" (sahne panosu)"
+    }
+   }
+  },
+  {
+   "say": "Bir araştırmaya göre ordu da aynı yıl 5 bin bomba sipariş etmişti.",
+   "caption": "Bir araştırmaya göre ordu da aynı yıl 5 bin bomba sipariş etmişti.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Ay-yıldızlı Türk Junkers A20 uçağı",
+   "bolumler": [
+    {
+     "start": 25.65,
+     "end": 27.5,
+     "n": 3
+    },
+    {
+     "start": 27.5,
+     "end": 28.64,
+     "n": 4
+    },
+    {
+     "start": 28.64,
+     "end": 30.7,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/141_a20_sdasm.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.2344,
+     0.0,
+     0.6056,
+     1.0
+    ],
+    "baslik": "Türk Junkers A20 uçağı, 1925 · SDASM Arşivi",
+    "kaynak": "Türk Junkers A20 uçağı, 1925 · SDASM Arşivi",
+    "lisans": "Kısıtlama yok",
+    "onay": {
+     "tekrar": "TEK1 26.12 01:01 \"Hepsi kalsın\" (sahne panosu)"
+    }
+   }
+  },
+  {
+   "say": "1935 yılında fabrikada yangın çıktı. Ustabaşı Ahmet ile",
+   "caption": "1935 yılında fabrikada yangın çıktı. Ustabaşı Ahmet ile",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Yangın haberindeki fabrika fotoğrafı, 1935",
+   "bolumler": [
+    {
+     "start": 31.12,
+     "end": 32.58,
+     "n": 2
+    },
+    {
+     "start": 32.58,
+     "end": 34.38,
+     "n": 3
+    },
+    {
+     "start": 34.38,
+     "end": 35.7,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/192_fabrika_1935.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0.2238,
+     0.0,
+     0.4762,
+     1.0
+    ],
+    "baslik": "Fabrika, Cumhuriyet 11.6.1935 gazetesi · İÜ Gazeteden Tarihe Bakış, dönem gazetesi",
+    "kaynak": "Fabrika, Cumhuriyet 11.6.1935 gazetesi · İÜ Gazeteden Tarihe Bakış, dönem gazetesi",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "işçiler Hüseyin, Hasan ve Mustafa yanarak hayatını kaybetti.",
+   "caption": "işçiler Hüseyin, Hasan ve Mustafa yanarak hayatını kaybetti.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Fabrikanın içi ve çalışanlar, 1932",
+   "bolumler": [
+    {
+     "start": 35.74,
+     "end": 37.32,
+     "n": 2
+    },
+    {
+     "start": 37.32,
+     "end": 38.42,
+     "n": 3
+    },
+    {
+     "start": 38.42,
+     "end": 40.38,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/192_fabrika_ici_1932.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0.0087,
+     0.0,
+     0.7113,
+     1.0
+    ],
+    "baslik": "Fabrikanın içi, Vakit 10.1.1932 gazetesi · İÜ Gazeteden Tarihe Bakış, dönem gazetesi",
+    "kaynak": "Fabrikanın içi, Vakit 10.1.1932 gazetesi · İÜ Gazeteden Tarihe Bakış, dönem gazetesi",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "İki yıl sonra Yunanistan, uçak bombası almak için birçok ülkenin firmasını denedi.",
+   "caption": "İki yıl sonra Yunanistan, uçak bombası almak için birçok ülkenin firmasını denedi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Tan manşeti: Yunanistan bizden bomba satın alıyor (gazete)",
+   "bolumler": [
+    {
+     "start": 40.94,
+     "end": 42.8,
+     "n": 4
+    },
+    {
+     "start": 42.8,
+     "end": 44.16,
+     "n": 4
+    },
+    {
+     "start": 44.16,
+     "end": 46.36,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/192_tan_manset_1937.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "yaklas": {
+     "hedef": [
+      0.5,
+      0.5
+     ],
+     "son": 0.94
+    },
+    "baslik": "Tan, 4.2.1937 · İÜ Gazeteden Tarihe Bakış",
+    "kaynak": "Tan, 4.2.1937 · İÜ Gazeteden Tarihe Bakış",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Kazanan, Şakir Zümre oldu. Denemeleri izleyen Yunanistan Başbakanı",
+   "caption": "Kazanan, Şakir Zümre oldu. Denemeleri izleyen Yunanistan Başbakanı",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Şakir Zümre fabrikasının binaları, 1932",
+   "bolumler": [
+    {
+     "start": 46.66,
+     "end": 48.88,
+     "n": 4
+    },
+    {
+     "start": 49.02,
+     "end": 50.0,
+     "n": 2
+    },
+    {
+     "start": 50.0,
+     "end": 51.15,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/192_fabrika_dis_1932.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0.3003,
+     0.0,
+     0.5397,
+     1.0
+    ],
+    "baslik": "Fabrika, Vakit 10.1.1932 gazetesi · İÜ Gazeteden Tarihe Bakış, dönem gazetesi",
+    "kaynak": "Fabrika, Vakit 10.1.1932 gazetesi · İÜ Gazeteden Tarihe Bakış, dönem gazetesi",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Metaksas, bu bombaların iki ülke arasında hiç kullanılmayacağına güvendiğini söyledi.",
+   "caption": "Metaksas, bu bombaların iki ülke arasında hiç kullanılmayacağına güvendiğini söyledi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Yunanistan Başbakanı Metaksas, 1937",
+   "bolumler": [
+    {
+     "start": 51.18,
+     "end": 51.94,
+     "n": 1
+    },
+    {
+     "start": 51.94,
+     "end": 54.22,
+     "n": 5
+    },
+    {
+     "start": 54.22,
+     "end": 55.5,
+     "n": 2
+    },
+    {
+     "start": 55.5,
+     "end": 56.94,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/192_metaksas.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.1647,
+     0.084,
+     0.7753,
+     0.884
+    ],
+    "odak_y": 0.15,
+    "baslik": "Yoannis Metaksas, 1937 · Commons, kamu malı",
+    "kaynak": "Yoannis Metaksas, 1937 · Commons, kamu malı",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "1939 yılında savaş kapıdaydı. Bir araştırmaya göre",
+   "caption": "1939 yılında savaş kapıdaydı. Bir araştırmaya göre",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Boğaz ve Rumeli Hisarı",
+   "bolumler": [
+    {
+     "start": 57.38,
+     "end": 60.62,
+     "n": 4
+    },
+    {
+     "start": 60.62,
+     "end": 61.88,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/046_bogaz_sb.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.5197,
+     0.0,
+     0.8403,
+     1.0
+    ],
+    "baslik": "Boğaz, 1920-1950 arası · Dr. Julij Felaher arşivi, Commons, kamu malı",
+    "kaynak": "Boğaz, 1920-1950 arası · Dr. Julij Felaher arşivi, Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 26.12 01:01 \"Hepsi kalsın\" (sahne panosu)"
+    }
+   }
+  },
+  {
+   "say": "fabrikanın Amerikadan hammadde almak için 55 bin dolara ihtiyacı vardı.",
+   "caption": "fabrikanın Amerika'dan hammadde almak için 55 bin dolara ihtiyacı vardı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Haliç, 1955",
+   "bolumler": [
+    {
+     "start": 62.12,
+     "end": 62.66,
+     "n": 1
+    },
+    {
+     "start": 62.66,
+     "end": 64.58,
+     "n": 4
+    },
+    {
+     "start": 64.58,
+     "end": 66.62,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/192_halic1955.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.1984,
+     0.0,
+     0.5016,
+     1.0
+    ],
+    "baslik": "Haliç, 1955 · Commons, kamu malı",
+    "kaynak": "Haliç, 1955 · Commons, kamu malı",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Savunma Bakanlığı, siparişlerin Boğazların savunması için hayati olduğunu bildirdi.",
+   "caption": "Savunma Bakanlığı, siparişlerin Boğazların savunması için hayati olduğunu bildirdi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Toplantıda Türk subayları, 1948 (film karesi)",
+   "bolumler": [
+    {
+     "start": 67.24,
+     "end": 68.6,
+     "n": 2
+    },
+    {
+     "start": 68.6,
+     "end": 70.5,
+     "n": 3
+    },
+    {
+     "start": 70.5,
+     "end": 72.28,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/192_film_k58.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.0825,
+     0.0,
+     0.4575,
+     1.0
+    ],
+    "baslik": "Türk subayları, 1948, film karesi · ABD Ulusal Arşivi (NARA), kamu malı",
+    "kaynak": "Türk subayları, 1948, film karesi · ABD Ulusal Arşivi (NARA), kamu malı",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Maliye Bakanlığı ise döviz yok dedi, izin vermedi.",
+   "caption": "Maliye Bakanlığı ise döviz yok dedi, izin vermedi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Merkez Bankası binası, Ankara",
+   "bolumler": [
+    {
+     "start": 72.8,
+     "end": 74.28,
+     "n": 3
+    },
+    {
+     "start": 74.28,
+     "end": 75.62,
+     "n": 3
+    },
+    {
+     "start": 75.62,
+     "end": 76.4,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/111_merkez_bankasi_1940_sb.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.2464,
+     0.0,
+     0.6536,
+     1.0
+    ],
+    "baslik": "Merkez Bankası, Ankara · DGPI arşivi, Commons",
+    "kaynak": "Merkez Bankası, Ankara · DGPI arşivi, Commons",
+    "lisans": "Kısıtlamasız (DGPI)",
+    "onay": {
+     "tekrar": "TEK1 26.12 01:01 \"Hepsi kalsın\" (sahne panosu)"
+    }
+   }
+  },
+  {
+   "say": "Savaş bitince ordunun siparişleri azaldı, fabrika",
+   "caption": "Savaş bitince ordunun siparişleri azaldı, fabrika",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Yürüyen Türk askerleri, 1948 (film karesi)",
+   "bolumler": [
+    {
+     "start": 77.0,
+     "end": 77.88,
+     "n": 2
+    },
+    {
+     "start": 77.88,
+     "end": 80.0,
+     "n": 3
+    },
+    {
+     "start": 80.0,
+     "end": 80.72,
+     "n": 1
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/192_film_k55.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.2625,
+     0.0,
+     0.6375,
+     1.0
+    ],
+    "baslik": "Türk askerleri, 1948, film karesi · ABD Ulusal Arşivi (NARA), kamu malı",
+    "kaynak": "Türk askerleri, 1948, film karesi · ABD Ulusal Arşivi (NARA), kamu malı",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "1945 yılında ağırlığı borulara, menteşelere ve sobalara verdi.",
+   "caption": "1945 yılında ağırlığı borulara, menteşelere ve sobalara verdi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Fabrika işçileri, 1937 (temsili)",
+   "bolumler": [
+    {
+     "start": 81.46,
+     "end": 83.34,
+     "n": 3
+    },
+    {
+     "start": 83.34,
+     "end": 85.0,
+     "n": 2
+    },
+    {
+     "start": 85.0,
+     "end": 86.28,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/107_erkek_isciler_sb.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.1998,
+     0.38,
+     0.8002,
+     0.98
+    ],
+    "baslik": "Sümerbank işçileri, 1937 (temsili) · Sümerbank kitabı, kamu malı",
+    "kaynak": "Sümerbank işçileri, 1937 (temsili) · Sümerbank kitabı, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 26.12 01:01 \"Hepsi kalsın\" (sahne panosu)",
+     "temsili": "TEK1 26.12 01:01 \"Hepsi kalsın\" (sahne panosu)"
+    }
+   }
+  },
+  {
+   "say": "Amerikan askerî yardımı ise bundan iki yıl sonra başladı.",
+   "caption": "Amerikan askerî yardımı ise bundan iki yıl sonra başladı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "ABD Başkanı Truman kürsüde, 1947",
+   "bolumler": [
+    {
+     "start": 86.78,
+     "end": 88.6,
+     "n": 4
+    },
+    {
+     "start": 88.6,
+     "end": 90.32,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/192_truman.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.2782,
+     0.0,
+     0.7218,
+     1.0
+    ],
+    "odak_y": 0.15,
+    "baslik": "Başkan Truman Kongre'de, 1947 · Truman Kütüphanesi, kamu malı",
+    "kaynak": "Başkan Truman Kongre'de, 1947 · Truman Kütüphanesi, kamu malı",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "1950 yılında çıkan bir kanun da ordunun siparişlerini devletin kendi kurumuna verdi.",
+   "caption": "1950 yılında çıkan bir kanun da ordunun siparişlerini devletin kendi kurumuna verdi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Meclis binası, Ankara",
+   "bolumler": [
+    {
+     "start": 90.92,
+     "end": 93.54,
+     "n": 6
+    },
+    {
+     "start": 93.54,
+     "end": 94.96,
+     "n": 2
+    },
+    {
+     "start": 94.96,
+     "end": 96.74,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/164_meclis_bina_sb.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.2598,
+     0.0,
+     0.6802,
+     1.0
+    ],
+    "baslik": "TBMM binası, 1940'ların sonu · DGPI arşivi, Commons",
+    "kaynak": "TBMM binası, 1940'ların sonu · DGPI arşivi, Commons",
+    "lisans": "Kısıtlamasız (DGPI)",
+    "onay": {
+     "tekrar": "TEK1 26.12 01:01 \"Hepsi kalsın\" (sahne panosu)"
+    }
+   }
+  },
+  {
+   "say": "Şakir Zümrenin adı, evlerdeki sobaların üzerinde kaldı.",
+   "caption": "Şakir Zümre'nin adı, evlerdeki sobaların üzerinde kaldı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Zümrezade A. Şakir soba ilanı, 1932",
+   "bolumler": [
+    {
+     "start": 97.3,
+     "end": 98.84,
+     "n": 3
+    },
+    {
+     "start": 98.84,
+     "end": 100.24,
+     "n": 2
+    },
+    {
+     "start": 100.24,
+     "end": 101.14,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/192_soba_ilan_1932.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "yaklas": {
+     "hedef": [
+      0.66,
+      0.6
+     ],
+     "son": 0.6
+    },
+    "baslik": "Soba ilanı, Milliyet 3.12.1932 · İÜ Gazeteden Tarihe Bakış",
+    "kaynak": "Soba ilanı, Milliyet 3.12.1932 · İÜ Gazeteden Tarihe Bakış",
+    "lisans": "Kamu malı",
+    "onay": {
+     "belge": "TEK1 26.12 01:01 \"Hepsi kalsın\" (sahne panosu)"
+    }
+   }
+  },
+  {
+   "say": "Sizce fabrikaya bombayı bıraktıran savaşın bitmesi miydi, yoksa devletin yerli üreticiye sahip çıkmaması mıydı?",
+   "caption": "Sizce fabrikaya bombayı bıraktıran savaşın bitmesi miydi, yoksa devletin yerli üreticiye sahip çıkmaması mıydı?",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Ankara'da bakanlık binaları, 1930'lar",
+   "bolumler": [
+    {
+     "start": 101.58,
+     "end": 103.96,
+     "n": 4
+    },
+    {
+     "start": 103.96,
+     "end": 105.66,
+     "n": 3
+    },
+    {
+     "start": 105.8,
+     "end": 107.98,
+     "n": 4
+    },
+    {
+     "start": 107.98,
+     "end": 109.24,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/090_bakanlik.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.3979,
+     0.0,
+     0.8421,
+     1.0
+    ],
+    "baslik": "Ankara, 1930'lar · DGPI arşivi, Commons",
+    "kaynak": "Ankara, 1930'lar · DGPI arşivi, Commons",
+    "lisans": "Kısıtlamasız (DGPI)",
+    "onay": {
+     "tekrar": "TEK1 26.12 01:01 \"Hepsi kalsın\" (sahne panosu)"
+    }
+   }
+  },
+  {
+   "say": "Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "caption": "Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "İstanbul, 1950'ler",
+   "bolumler": [
+    {
+     "start": 109.4,
+     "end": 112.22,
+     "n": 3
+    },
+    {
+     "start": 112.22,
+     "end": 114.36,
+     "n": 3
+    },
+    {
+     "start": 114.52,
+     "end": 116.14,
+     "n": 4
+    },
+    {
+     "start": 116.14,
+     "end": 117.12,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/116_istanbul1950.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "kirp": [
+     0.2332,
+     0.0,
+     0.6068,
+     1.0
+    ],
+    "baslik": "İstanbul, 1950'ler · Harry Pot, Anefo",
+    "kaynak": "İstanbul, 1950'ler · Harry Pot, Anefo",
+    "lisans": "CC0",
+    "onay": {
+     "tekrar": "TEK1 26.12 01:01 \"Hepsi kalsın\" (sahne panosu)"
+    }
+   }
+  }
+ ],
+ "notlar": []
+}
