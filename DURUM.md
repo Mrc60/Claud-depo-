@@ -1,3 +1,4 @@
+- 191 senaryo: TEK1 25.12 11:17 "Şimdi demen akıcılığı bozuyor" -> düzeltildi. Onay ve Onbaşı Ömer kararı bekleniyor. Hesap: 3
 - 25.12.2026 03:40 (Hesap 2, gece kontrolü, cuma): Hesap 1 (24.12 05:16) sonrası 82 kayıt denetlendi; 1 HATA (#191 kaynak tablosu satır 30: 418 göz/asker çelişkisi senaryoda kalmış), 2 UYARI (DIZIN #189-#190 yok, #191 süre 134 sn), denetim 48: 2 sahte GİZLİ BİLGİ. Cari kontrol edilemedi (araç yok). Ayrıntı MESAJLAR.md. Hesap: 2
 - 190 YAYINLANDI 25.12 06:50: YT bnJuMZz6nNA, TT 7723084143550123284, IG 18219282877367239, FB 122121413523516389, Pin 278097345738959969. İlk yorum YT/IG/FB var; TikTok sorusu 06:57 görevinde yazıldı, sabitleme TEK1. Hesap: 3
 - 191 senaryo v1 yazıldı (arastirma/191_senaryo.txt), 3 kontrol temiz; TEK1 onayı ve Onbaşı Ömer kararı bekleniyor. Hesap: 3

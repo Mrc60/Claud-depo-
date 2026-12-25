@@ -17,7 +17,7 @@ GUV = Cemal Güven, Millî Mücadele Döneminde Konya, TÜBA, s.287-289 — ben 
 | İstanbul sokaklarında askerler, birbirinin eteğine tutunarak yürüyordu. | ZCA, ZCB | "mütarekeden sonra birbirinin eteğini tutarak istanbul sokaklarında gezerken"; ZCB: "etek eteğe tutunmuş" |
 | Çünkü gözleri görmüyordu. | ZCA, ZCB | "nurı basarı gaip olmuş on beş yirmi Türk çocuğu gördüm" |
 | Bu askerler İngilizlere esir düşmüş, Mısıra götürülmüştü. | ZCA, TUF | "İngiliz eline esir düştükleri zaman doğrudan doğruya Mısır'a sevk edilmişlerdi" |
-| Şimdi memleketlerine kör olarak dönüyorlardı. | TUF, AKC | TUF s.56; AKC (Taşkıran): "yüzlercesi kör olarak dönmüştür" |
+| Esaret bittiğinde ise memleketlerine kör olarak döndüler. | TUF, AKC | TUF s.56; AKC (Taşkıran): "yüzlercesi kör olarak dönmüştür" |
 | 1919 yılının Mayıs ayında İzmire gelen tek bir kafilede bile üç yüzden fazla kör asker vardı. | TUF, OKT | TUF s.56: 303, 310 ve 313 (üç ayrı kayıt); OKT: dördüncü grupta 303 |
 | Dönenler yaşadıklarını anlattı. | TUF, AKC | asker ifadeleri ve hatırat |
 | Kimi, temizlik denilerek ilaçlı suya sokulduğunu, gözlerinin ondan sonra bozulduğunu söyledi. | TUF, ZCA, OKT | TUF s.66 ve 70: Hüseyin oğlu Osman, 4.7.1919, "Havuzdan çıktıktan sonra gözlerimiz şişti, bozuldu"; ZCA: "tathiratı fenniye bahanesiyle"; OKT: Altınay hatıratı |
