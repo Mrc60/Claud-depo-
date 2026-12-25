@@ -1,3 +1,4 @@
+- 191: TEK1 25.12 11:50 "eklemediğin vurucu söz var mı" -> tutanak ve makale yeniden tarandı, öneri verildi; metin değişmedi. Hesap: 3
 - 191 senaryo: TEK1 25.12 11:36 "yürüyordu değil yürüyor... akışı ve yazımı biraz etkili yazabilirsin" -> v3 yazıldı. Hesap: 3
 - 191 senaryo v2 (Ömer ekli) hazır, ses TEK1den bekleniyor. Hesap: 3
 - ONAY 191 senaryoya Onbaşı Ömer sözü (tek kaynak, TUF/ATASE): TEK1 25.12 11:18 "Ekle". Hesap: 3
