@@ -389,3 +389,9 @@ Benim kontrolüm: TDV Matbaa, TDV Müteferrika Matbaası (WebFetch), Sabev OTAM 
 3. ChatGPT 7 — 1939 soba ilanlarını ve doktora tezini buldu, temkinli
 4. Adsız rapor — sadece 16-17. bölümler geldi, puanlanmadı
 Dördü de "serbest portre/fabrika/soba görseli yok" dedi; dönem gazetelerinde vardı (Vakit, Milliyet 1932, Cumhuriyet 1935, Tan 1937).
+
+## #193 Şehzade Mustafa (26.12.2026, Hesap 3; Atçıl, Demirtaş, Gökbilgin, Eğri, Önkal açılarak karşılaştırıldı)
+1. Genspark 9 — ihbar ile mektubu ayırdı, Navagero ve Gökbilgin'i kendisi okudu, türbe görselini buldu
+2. Superagent (Base44) 8 — en ayrıntılı çelişki listesi, Mahidevran belgeleri; türbe görselini bulamadı
+3. ChatGPT 6 — iki kaynağa dayandı; HATA: Bayezid'in kaçışını 1561 yazdı
+4. Manus — dosya 2. bölümde kesik, puanlanmadı

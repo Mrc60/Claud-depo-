@@ -1,0 +1,337 @@
+# Superagent (Base44) derin araştırma raporu · model: Automatic
+
+**Konu:** Şehzade Mustafa'nın 1553'te boğdurulması (YouTube Shorts, 60-90 sn)
+**Kural:** Hüküm yok. Her iddia sahibine ve belgeye bağlandı. Okumadığım kaynak "aktarım" olarak işaretlendi.
+
+---
+
+## 1) Kısa özet
+
+Şehzade Mustafa, Kanuni Sultan Süleyman'ın hayatta kalan en büyük oğluydu (doğumu 1515, Manisa). Annesi Mahidevran'dı. 1534'te Manisa'ya, 1541'de Amasya'ya sancakbeyi olarak gönderildi. Yeniçeriler ve Anadolu halkı onu tahtın doğal adayı olarak görüyordu. 1553 Nahçıvan seferi sırasında, 6 Ekim 1553'te (27 Şevval 960), Konya Ereğlisi yakınındaki Aktepe ordugâhında, babasının otağında dilsiz cellâtlar tarafından boğduruldu.
+
+Neden sorusunun iki katmanı var. Birinci katman belgelenebilir olan: padişahın otoritesi, ordunun Mustafa'ya yönelen bağlılığı ve tahtın geleceği. İkinci katman ise belgelenemeyen: Hürrem Sultan ve Rüstem Paşa'nın kurduğu iddia edilen tuzak. Bu ikinci katmanın yazılı temeli tek bir isimsiz ihbar mektubu ve bir yabancı elçinin (Busbecq) 1555'te duyduklarını yazmasıdır. Fetva anlatısının arşivde belgesi yok.
+
+## 2) Şehzade Mustafa kimdi
+
+**Doğum:** 1515, Manisa (921 H). Babası o sırada Saruhan (Manisa) sancakbeyiydi. Annesi Mahidevran. (Turan, TDV "Mustafa Çelebi"; Demirtaş 2010, s. 205) İki kaynak, ikisini de okudum.
+
+**Annesinin kökeni:** Kaynakların çoğu Çerkes, birkaçı Arnavut diyor. Atçıl bunu açıkça "kesin değil" diye not ediyor (Atçıl 2016, s. 76, dn. 23, okudum). Raporda "Çerkes" demek yerine "kökeni tartışmalı" demek daha doğru.
+
+**Eğitim:** Hocaları Muhyiddin Mehmed ve Sürûrî Mustafa (Sicill-i Osmânî'ye dayanarak Demirtaş 2010, s. 206, dn. 8; aktarım). 1530'da kardeşleri Mehmed ve Selim'le birlikte sünnet edildi, Atmeydanı'nda yaklaşık bir ay süren şenlik yapıldı (Turan TDV, okudum; Demirtaş 2010, s. 206, okudum). Bu şenlik Hünernâme'de minyatürle resmedilmiştir (görsel listesi, no. 6).
+
+**Sancakları ve tarihleri:**
+- Manisa (Saruhan): Şaban 940 / Şubat 1534 (Turan TDV, okudum). Atçıl 1534 diyor (okudum); Atçıl'ın bir dipnotunda 1533 geçiyor (s. 80, dn. 38), bu kendi içinde tutarsız.
+- Amasya: 21 Safer 948 / 16 Haziran 1541 (Turan TDV, okudum). Demirtaş 948/1541 diyor (okudum). Atçıl 1540 yazıyor (s. 76, okudum). **Tarih çelişkisi var**, en ayrıntılı ve belgeye dayalı olan Turan'ın verdiği 16 Haziran 1541.
+- **Konya:** Mustafa'nın Konya'da sancakbeyliği yaptığına dair kaynak bulamadım. Okuduğum üç akademik metin (Turan TDV, Atçıl 2016, Demirtaş 2010) yalnızca Manisa ve Amasya'dan söz ediyor. Popüler anlatıda geçen "Konya valiliği", ölüm yeri olan Konya Ereğlisi ile karıştırmadan kaynaklanıyor olabilir. Bu madde "doğrulanamadı" bölümünde.
+
+**Askerin ve halkın sevgisi hangi kaynakta yazıyor:** Bunun en sağlam kanıtı, idamdan **önce** yazılmış bir belgedir. Venedik balyosu Bernardo Navagero'nun Şubat 1553 raporu: "İmparatorlukta onun padişah olmasını isteyenlerin ve sevenlerin çokluğu anlatılamaz. Yeniçeriler onu istiyor ve bunu açıkça söylüyor. Hiçbir Türk ve padişah kulu yok ki aynı görüşte olmasın; çünkü ilk oğulluk hakkının yanında yiğit, cömert ve adil şöhreti herkesi ona çekiyor." (Navagero, "Relazione", Albèri III/1, s. 77-78; **aktarım: Atçıl 2016, s. 77**; Türkçe çevirisi Demirtaş 2010, s. 209-210'da da var, **okudum**.)
+
+İkinci bağımsız tanık: Venedikli Michele Membré, Mustafa'yı Manisa'da görmüş, her cuma alayla Sultâniye Camii'ne gidip halka hitap ettiğini yazıyor (Turan TDV, okudum). Üçüncü tanık: Hans Dernschwam, 1553-55 günlüğünde ordunun Mustafa'ya bağlılığını anlatıyor (**aktarım: Atçıl 2016, s. 94**). Yani "halk ve asker seviyordu" bilgisi tek bir geç dönem kronikçisine değil, olaydan önceki elçi raporlarına dayanıyor.
+
+**Manisa'dan Amasya'ya gönderilmesi neden önemliydi:** Manisa, padişah öldüğünde İstanbul'a en hızlı ulaşan sancaktı ve "veliaht yeri" sayılıyordu (Demirtaş 2010, s. 206, okudum). Hürrem'in oğlu Mehmed sancağa çıkma yaşına gelince Manisa ona verildi, Mustafa Amasya'ya gönderildi (Turan TDV; Demirtaş 2010; ikisini de okudum). Turan ve Demirtaş bunu gözden düşme olarak okuyor. Atçıl ise karşı argüman getiriyor: Amasya doğuya giden yol üzerinde stratejik bir mevkiydi, yani teknik olarak bir terfi de olabilirdi; dezavantajı İstanbul'a uzaklıktı (Atçıl 2016, s. 76-77, okudum; o da Peirce, The Imperial Harem, s. 80'e dayanıyor). **İki yorum da kaynağıyla verilmeli, tek doğru yok.**
+
+Annesi Mahidevran hem Manisa'da hem Amasya'da yanındaydı (Turan TDV, okudum).
+
+## 3) Taht meselesi
+
+**Kural neydi:** Osmanlı'da kesin bir "en büyük oğul taht alır" kuralı yoktu (Demirtaş 2010, s. 208, okudum). Fatih'in kanunnamesindeki ünlü hüküm: "ve her kimesneye evlâdımdan saltanat müyesser ola, karındaşların nizâm-ı 'âlem için katletmek münâsibdir, ekser 'ulemâ dahi tecvîz etmiştir" (**aktarım: Atçıl 2016, s. 73, dn. 17**; kanunnamenin tarihlendirmesi tartışmalı, aynı dipnot).
+
+**1553'te hayatta olan şehzadeler ve yaşları:**
+
+| Şehzade | Doğum | 1553'te yaş | Durum |
+|---|---|---|---|
+| Mustafa | 1515 | 38 | Amasya sancakbeyi |
+| Mehmed | 1521 | öldü 1543 | Manisa'da öldü |
+| Selim | 1524 | 29 | 1553'te orduda/Edirne hattında |
+| Bayezid | 1525 | 28 | Rumeli muhafazası için Edirne'de |
+| Cihangir | 1531 | 22 | babasıyla seferde, kambur |
+
+Kaynak: Atçıl 2016, s. 74 (okudum); Emecen TDV "Süleyman I" (okudum). Süleyman 1553'te 59 yaşındaydı.
+
+**Yavuz Selim örneği kararı etkiledi mi:** Bu, belgeyle değil yorumla cevaplanan bir soru. Atçıl, 1512'de II. Bayezid'in yeniçeri ve Rumeli sipahilerinin desteğiyle oğlu Selim lehine tahttan çekilmek zorunda kaldığını hatırlatıyor ve "yeniçerilerin Mustafa'ya desteği Süleyman'a babasının başarısını ve dedesinin sonunu hatırlatmış olmalı" diyor (Atçıl 2016, s. 77-78 ve 89, okudum). Demirtaş da aynı paralelliği kuruyor: asker, Süleyman'ın Dimetoka'ya çekilip ömrünü ibadetle geçirmesini istiyordu, bu II. Bayezid'in durumuna benziyordu (Demirtaş 2010, s. 215, okudum). Bu, iki modern tarihçinin çıkarımıdır; dönemin hiçbir belgesinde Süleyman'ın ağzından böyle bir gerekçe yok.
+
+## 4) Suçlamalar ve belgeler (raporun en kritik bölümü)
+
+### a) İran Şahı Tahmasb'a mektup ve sahte mühür iddiası
+- **İlk kim yazdı:** Bu iddianın en eski yazılı izi, Topkapı Sarayı Arşivi'ndeki **isimsiz ve tarihsiz bir arz-ı hal (ihbar mektubu)**. Yayını: M. Tayyib Gökbilgin, "Rüstem Paşa ve Hakkındaki İthamlar", Tarih Dergisi VIII/11-12 (1955), s. 24-26 ve belge transkripsiyonu s. 38-43. Belge no: TSMA E. 5103. (Atçıl 2016, s. 81, dn. 44, okudum; Gökbilgin'in metnini de okudum.)
+- **Belgede ne yazıyor:** Rüstem Paşa, Mustafa'nın mührünü kazdırıp onun ağzından Şah Tahmasb'a bir mektup göndermiş; önce Van (metinde "Vastan") beyi Kürt Seyyid Mehmed Bey'i, sonra onun yerine geçen Zeynel Bey'i kullanmış; Zeynel Bey'in iki adamı sahte mektubu şaha, gerçeği bilmeyen şahın cevabını da Rüstem'e taşımış (Gökbilgin 1955, s. 25-26, okudum).
+- **Yazarı kim:** Gökbilgin, Mustafa'nın hocası Sürûrî Mustafa olabileceğini öne sürüyor ama kendi de kuşkuyla yazıyor (s. 25). Atçıl, belgenin yazarının muhtemelen Remmal Haydar olduğunu söylüyor (s. 81, dn. 44, okudum). **Kesin değil.**
+- **Belgenin aslı bugün nerede:** Topkapı Sarayı Müzesi Arşivi'nde (E. 5103). **Sahte mektubun kendisi ortada yok.** Yani elimizde mektup değil, "mektup yazıldı" diyen bir ihbar var.
+- **Kim ne diyor:** Turan, TDV maddesinde bu tertibi olgu gibi aktarıyor ("Rüstem Paşa... şehzadenin mührünü kazdırıp... göndertmiş", okudum). Atçıl daha temkinli: "bir belge, padişaha Rüstem'in Mustafa'yı Safevi müttefiki gibi göstermek için komplo kurduğu bilgisini veriyor" (s. 81, okudum). Yani biri kabul, diğeri "iddia" düzeyinde.
+
+### b) Erzurum Beylerbeyi Ayas Paşa'ya mektup
+- **Belge:** Mektubun bir nüshası Dizfûlî Münşeâtı'nda (Beyazıt Devlet Kütüphanesi, Veliyyüddin Efendi nr. 2735, vr. 100a) kayıtlı (Turan TDV, okudum). Yani bu bir **münşeat kopyası**, orijinal değil.
+- **Tarihsiz** olduğu Demirtaş tarafından özellikle belirtiliyor (Demirtaş 2010, s. 209, dn. 23, okudum).
+- **İçerik:** Mustafa, babasının ölümünden sonra tahta çıkmak için Ayas Paşa'dan yardım istiyor, kendisini kardeşlerinden daha yetenekli görüyor. Demirtaş'ın aktardığı cümle: "...sâir da'vâ-yı verâset idenlerle bu muhibbinizde olan kabiliyyet ü isti'dâd 'ilm-i şerîfinize rûşendir" (**aktarım: Demirtaş 2010, s. 210**). Turan aynı mektubu "babasından sonra hakk-ı şer'îsi olan tahta çıkmak için yardım" olarak özetliyor (okudum).
+- **Kritik nokta:** Atçıl, mektubun metnine göre Mustafa'nın **babasını devirmeyi değil, babasının ölümünden sonra tahta çıkmayı** istediğini vurguluyor (s. 78, okudum). Ayas Paşa'nın olumlu cevap verdiği de aynı yerde (kaynak: Turan, Şehzâde Bayezid Vak'ası, s. 26; **aktarım**).
+- **Kaç kaynak:** Mektubun kendisi tek nüsha. Onu yorumlayan iki modern tarihçi var, ama ikisi de aynı nüshayı okuyor. **Tek kaynaklı sayılmalı.**
+
+### c) Venedik ile ilişkisi
+- **Belge:** Venedik Devlet Arşivi, Consiglio di Dieci, Dispacci Costantinopoli, Busta 2, 37r-v (balyos Trevisano'nun 15 Ekim 1553 tarihli taksiratı); Venedik Senatosu'nun mektup suretleri: Senato, Deliberazioni Secreti, Reg. 68, 184v-185v (Atçıl 2016, s. 78-79 ve dn. 32-36, okudum).
+- **Ne olmuş:** Mustafa, adamı Nebi Bey'i 1553'te Venedik'e yollamış; Nebi Bey 1 Ekim'de Venedik'e varmış, ertesi gün Collegio önüne çıkacaktı. Amaç, Mora'daki eski Venedik kalelerinin geri verilmesi karşılığında Venedik desteği sağlamaktı. Mustafa'nın sancaktarı Thomas Michiel de (Preveza'da esir düşmüş bir Venedik soylusunun oğlu) mektup göndermişti. Nebi Bey'in getireceği cevap Venedik'ten çıktığı gün, 6 Ekim 1553'te Mustafa öldürüldü (Atçıl 2016, s. 78-79, okudum).
+- **Değerlendirme:** Bu, bir "ihanet" değil, bir veliahtın müttefik arayışıdır. Atçıl da böyle okuyor: "Bir adaya destek aramak meşru bir hamleydi" (s. 79, okudum). Karşı okuma: bir şehzadenin yabancı devletle taht pazarlığı yapması, babası için doğrudan tehdit sayılırdı. İki taraf da aynı belgeye dayanıyor.
+
+### d) Askerin "padişah yaşlandı" sözleri
+- **Kaynak:** Gelibolulu Mustafa Âlî, Künhü'l-Ahbâr. Askerlerin ağzından: "Senin azametli baban kocadı, yürüyüp sefer idare edemez... Bu paşa sana düşmandır. Şimdi orduya gelip onun başını kesersen muradın hâsıl olur." (**aktarım: Atçıl 2016, s. 83-84**).
+- **İkinci varyant:** Demirtaş'ın Âlî'den aktardığı "Koca pâdişah dahi Dimetoka saraylarında bakıyye-i ömrin tâ'at u ibâdete sarf eylesin" cümlesi (**aktarım: Demirtaş 2010, s. 215**).
+- **Uyarı:** İki alıntı da aynı yazara (Âlî) dayanıyor. Peçevi ve Solakzâde de Âlî'yi izliyor; Demirtaş bunu "tek müşahede" olarak niteliyor (s. 225, okudum). Yani **tek kaynaklı**.
+
+### e) Celalzâde'nin resmî açıklaması: "büyük hata"
+Nişancı Celalzâde Mustafa Çelebi, seferin içindeydi. Tabakâtü'l-Memâlik'te Mustafa'nın ölümünü kısa geçiyor ve tek gerekçe olarak onun "sâdır olan hatâ-yı uzmâ"sını gösteriyor. Demirtaş bu "büyük hatayı", Amasya'da şehzadenin adamlarının halka zulmetmesi olarak yorumluyor (Celâlzâde vr. 353b-354a; **aktarım: Demirtaş 2010, s. 220-221**). Bu, resmî görüşe yakın bir gerekçedir ve Mustafa'nın "isyan"ından hiç söz etmez. Dikkat çekici.
+
+### f) Zayıf iddia: zehirli hil'at
+Bir Venedik kaynağına göre Mustafa'ya babası adına zehirli bir hil'at gönderilerek suikast denenmiş, hil'atı önce giyen köle ölmüş. Kaynak: Fairfax Downey'nin popüler kitabı üzerinden Demirtaş (s. 209, dn. 21) ve Turan TDV (okudum). **Tek ve zayıf kaynak. Videoya koymam.**
+
+## 5) Hürrem Sultan ve Rüstem Paşa'nın rolü
+
+**Dönemin kaynakları ne diyor:**
+- **Navagero, Şubat 1553 (idamdan önce):** Rüstem'in savaştan kaçındığını, padişahın da yaşlılık ve hastalık yüzünden barışı seçtiğini yazıyor; yeniçerilerin ise savaşçı bir sultan istediğini (**aktarım: Atçıl 2016, s. 76**). Yani gerilim, Mustafa'nın ölümünden önce belgeli.
+- **Habsburg elçi raporları:** Veltwyck 1545 sonu ve Şubat 1547'de, Malvezzi Şubat 1550'de Rüstem'in Mustafa'yı ortadan kaldırmak istediğini bildiriyor (Austro-Turcica; **aktarım: Atçıl 2016, s. 80, dn. 39-40**). Bu, komplo iddiasının idamdan **önceki** ilk bağımsız izi.
+- **Relazione Anonima (1553, isimsiz Venedikli, seferde bulunmuş):** Rüstem'in askerlerin Mustafa'ya yönelmesinden korktuğunu, Şemsi Ağa ve Ali Ağa'yı İstanbul'a yolladığını anlatıyor (**aktarım: Atçıl 2016, s. 86**).
+- **Busbecq (1555, İstanbul/Amasya):** "Türkler, padişahın oğlundan uzaklaşmasının ve onu ortadan kaldırmayı düşünmesinin Rüstem'in iftiraları ve büyücülükle ün salmış Roxolana'nın büyüleri yüzünden olduğuna inanıyor. Az sayıda kişi ise Mustafa'nın Rüstem'in planlarını öğrenip önce davrandığını söylüyor." (Busbecq 1881, Letter I, okudum). Bu bir **kamuoyu gözlemi**, kanıt değil.
+
+**Sonradan yazılanlar:** Âlî (1580'ler) sorumluluğu Rüstem'e yüklüyor ve tarihe "mekr-i Rüstem" (960) diye tarih düşülüyor; Peçevi ve Solakzâde onu izliyor (Atçıl s. 69 ve 92, okudum; Demirtaş s. 223-225, okudum). Bu, idamdan 30-40 yıl sonra kristalleşen bir anlatı.
+
+**Bugünkü tarihçiler:**
+- **Şerafettin Turan:** Rüstem'in sahte mühür tertibini ve Hürrem'in etkisini kabul ediyor; ama Mustafa'nın da taht için girişimde bulunduğunu, Ayas Paşa'ya başvurduğunu, Yavuz Selim'i örnek aldığını yazıyor (TDV, okudum).
+- **Zahit Atçıl:** Merkezî tez şu: Süleyman ordunun kontrolünü kaybetmişti; Mustafa'yı öldürterek hem kendi otoritesini yeniden kurdu hem hanedanı gruplar arası rekabetin dışına çıkardı. Hürrem ve Rüstem "mevcut sistemin beklediği rolleri" oynadı (s. 83, 94-97, okudum).
+- **Feridun Emecen:** Hürrem-Rüstem ekibinin etkisini kabul ediyor; "padişah oğlunu tamamen gözden çıkardı" diyor (TDV "Süleyman I", okudum).
+- **Funda Demirtaş:** "Sorunu sadece bir saray komplosu saymak yanlıştır" diyor; Mustafa'nın da pasif kalmadığını vurguluyor (s. 209, okudum).
+- **Leslie Peirce:** Harem hizbi çerçevesi (The Imperial Harem, 1993, s. 79-86). **Aktarım: Atçıl üzerinden.** Kendi metnini açmadım.
+- **Erhan Afyoncu:** Bu raporda ilgili metnini açmadım, görüşünü doğrulamadım. Uydurmamak için yazmıyorum.
+
+## 6) Fetva
+
+**Anlatı nerede geçiyor:** Yalnızca Busbecq'te. 1555'te yazdığı Birinci Mektup'ta şöyle: Süleyman, "dinî tereddütlerini gidermek için" müftüsüne danışmış. İstanbul'da zengin bir tüccar, evini ve ailesini bir köleye emanet edip yola çıkmış; köle malı çalmaya, efendisinin karısına ve çocuklarına kastetmeye, efendisini öldürmeye kalkmış. Soru: "Bu köleye şer'an ne ceza verilir?" Müftünün cevabı: **"işkenceyle öldürülmeyi hak eder."** (Busbecq 1881, Letter I, okudum.)
+
+**Belgesi var mı:** Yok. Atçıl: "Busbecq, Süleyman'ın şeyhülislam Ebussuud'dan fetva aldığını yazıyor, **başka hiçbir kaynak bunu doğrulamıyor**" (s. 91, okudum). Demirtaş: "**Osmanlı kaynaklarının hiç söz etmedikleri bu fetva**" (s. 216, okudum). Şimşek 2026: "Mustafa'nın davasına açıkça atıf yapan **hiçbir fetva belgelenmemiştir**; Busbecq'in aktarımı tek kaynaktır ve güvenilirliği tartışmalıdır" (s. 251-252, okudum).
+
+**Kim kabul ediyor:** Turan, TDV maddesinde "gerekli fetvayı müftü Ebüssuûd Efendi'den aldı" diye yazıyor (okudum) ve Demirtaş da bunu aktarıyor. Yani yaygın kabul var, belge yok.
+
+**Ekran için doğru cümle:** "Fetva anlatısının tek kaynağı bir Avusturya elçisinin 1555'te yazdıklarıdır; Osmanlı arşivinde bu konuda fetva belgesi yok."
+
+## 7) O gün ne oldu
+
+**Tarih ve yer:** 6 Ekim 1553 (27 Şevval 960), Cuma. Konya Ereğlisi yakınında Aktepe/Akhöyük (Turan TDV, okudum; Demirtaş 2010, s. 216, okudum).
+**Çelişki:** Emecen, TDV "Kara Ahmed Paşa" maddesinde idamı "27 Şevval 960 (5 Ekim 1553)" olarak veriyor (okudum); TDV "Süleyman I" maddesinde Mustafa'nın 4 Ekim'de geldiğini, ertesi gün otağa girdiğini yazıyor (okudum). Ruznâme kaydına dayanan İpçioğlu ise ordugâha varışı 25 Şevval/4 Ekim olarak veriyor (**aktarım: Atçıl 2016, s. 88, dn. 65**). Yani **5 mi 6 mı** diye bir günlük fark var; en yaygın tarih 6 Ekim.
+
+**Uyarıldı mı:** Evet, üç ayrı uyarı kaydı var:
+1. Süleyman'ın ordugâhından Mustafa'nın çadırına bir ok atılmış, ölümle tehdit edilmiş; Mustafa bunu Rüstem'in bir oyunu sandı (Relazione Anonima, s. 208-209; **aktarım: Atçıl 2016, s. 88**).
+2. Annesi Mahidevran ve danışmanları gitmemesini söyledi (Relazione Anonima, s. 207-208; **aktarım: Atçıl 2016, s. 87**).
+3. Adamları, görüşmeyi herkesin gözü önünde açık arazide at üstünde yapmasını önerdi; "sık çadırlar içinde her şeyin kolayca yapılabileceğini" hatırlattılar (Turan, Taht Kavgaları, s. 38; **aktarım: Demirtaş 2010, s. 217**).
+
+**Neden gitti:** İki gerekçe kaynaklarda: masumiyetine güvenmesi ve ordunun önünde kendisine bir şey yapılamayacağını düşünmesi (Busbecq 1881, okudum; Demirtaş 2010, s. 217, okudum). Bir de kaderci cümle: "kaderin kendisini sürüklediği yere" gitmekten kaçınmayacağını söylemiş (Relazione Anonima, s. 208; **aktarım: Atçıl 2016, s. 68**).
+
+**Otağa giriş:** Atını mîrâhuruna, kılıcını saray kapıcılarına bıraktı. Otağın dördüncü bölmesinde babasını elinde bir okla oturur hâlde gördü, selam verdi. Cevap: "Bre köpek, hâlâ selam vermeye cesaret ediyor musun?" (Relazione Anonima, s. 209-211; **aktarım: Atçıl 2016, s. 68**).
+
+**İçeride kim vardı, padişah izledi mi:**
+- Busbecq: "Padişah, çadırının keten perdeleriyle bu trajedinin oynandığı sahnenin arkasındaydı. Cellâtların geciktiğini görünce başını çadırın bölmesinden dışarı uzattı, dilsizlere vahşi ve tehditkâr bakışlarla baktı, işaretlerle azarladı." (okudum). Yani Busbecq'e göre Süleyman **oradaydı ve müdahale etti**.
+- Turan: "Bazı kaynaklarda çadıra girdiğinde babasının iç bölmelerden birinde bulunduğu, katli perde arkasından seyrettiği... belirtilirse de **bu hususun doğruluğu şüphelidir**." (TDV, okudum).
+- Bu ikisi çelişmiyor aslında: biri iddiayı aktarıyor, diğeri iddianın sağlamlığını sorguluyor. Videoda "bazı kaynaklara göre" denmeli.
+
+**Boğuşma:** Mustafa güçlüydü, bir ara cellâtların elinden kurtulmayı neredeyse başardı (Atçıl 2016, s. 68; Busbecq, okudum). Busbecq'e göre kurtulsaydı yeniçerilere atılacak, onlar da onu sultan ilan edecekti (okudum). Cellât sayısı: Relazione Anonima ve Atçıl **üç dilsiz** diyor (s. 68); Turan ve Demirtaş **yedi dilsiz** diyor (TDV; Demirtaş 2010, s. 217). Öldüren alet: Turan ve Demirtaş, sonradan "Zal" lakabı verilen **Mahmud Ağa'nın kemendi**; Busbecq **yay kirişi**. **Bu üç noktada kaynaklar ayrılıyor, raporda çelişki olarak kalmalı.**
+
+**Naaşın teşhiri belgeli mi:** Evet, iki bağımsız kaynakta:
+- Busbecq: "Kısa süre sonra cesedini çadırın önünde bir kilimin üstüne koydular, yeniçeriler sultanları olmasını istedikleri adamı görsün diye." (okudum).
+- Turan: "Naaşı, çağdaş İtalyan kaynaklarına göre şahla iş birliği yaptığını ima etmek için bir **İran halısı** üzerine konularak otağ-ı hümâyun önünde teşhir edildi." (TDV, okudum).
+
+**Sonrası:** Naaş Ereğli'ye götürüldü, cenaze namazı kılındı, Bursa'ya gönderilip II. Murad Türbesi yanında toprağa verildi (Turan TDV; Demirtaş 2010, s. 217; Önkal 1997, s. 116; üçünü de okudum). Ordugâhtaki parasına ve mallarına el konuldu (Turan; Demirtaş).
+
+**Az bilinen bir ayrıntı:** Ruznâme kaydına göre o gün Mustafa'ya verilmesi planlanan hediyeler deftere yazılmış; idamdan sonra kenara "hızâne-i âmire mânde" (hazine-i âmirede kaldı) notu düşülmüş (**aktarım: Atçıl 2016, s. 91**). Yani karar son ana kadar gizlenmiş.
+
+## 8) Yanındakiler ve oğlu
+
+**Aynı gün öldürülenler:** Mîrâhuru ve dışarıda bekleyen bir ağa (Relazione Anonima; **aktarım: Atçıl 2016, s. 68**). Turan: "Mîrâhuru ile adamlarından bir kısmı da onun arkasından öldürüldü." (okudum). İki kaynak, biri ayrıntılı.
+
+**Oğlu:**
+- **Adı:** Mühimme kaydında "Mustafa'nın oğlancığı"nın adı **Mehmed** olarak geçiyor (Dağlıoğlu, Onaltıncı Asırda Bursa, s. 107; **aktarım: Demirtaş 2010, s. 217, dn. 50**). Turan da "oğlu Mehmed" diyor (okudum).
+- **Nerede:** Turan ve yaygın anlatı **Bursa** diyor. Busbecq ise **Gemlik (Ghemlik)** diyor ve çocuğun orada eğitimde olduğunu yazıyor (okudum). **Yer çelişkisi var.**
+- **Nasıl:** Busbecq'in anlattığı tek ve çok ayrıntılı versiyon: Hürrem, çocuğun da ortadan kaldırılması için Süleyman'ı ikna ediyor; "İbrahim Paşa" adlı bir hadım Gemlik'e gidiyor; anneye "padişah hatasını anladı, torununa ilgi gösterecek" yalanını söyleyip hediyeler veriyor; birkaç gün sonra "hava değişimi" bahanesiyle gezintiye çıkarıyor; arabanın dingili kasten çatlatılıyor, tekerlek kırılınca anne yaya kalıyor, hadım çocukla öne geçip onu boğuyor. Anne kapıya geldiğinde oğlunu "vücudu hâlâ sıcak, nabzı atıyor" hâlde buluyor (okudum).
+- **Uyarı:** Bu insanlık dışı ayrıntıların tamamı **tek kaynak**, Busbecq'in 1555'te duydukları. Turan sadece "boğduruldu" diyor.
+- **Yaşı ve tarihi:** Doğrulanamadı. Busbecq "hâlâ çocuk" diyor. Hüseyin Hüsameddin'in Amasya Tarihi'nde adı "Süleyman Çelebi" olarak verilen bir oğuldan söz ediliyor ama bu bilgi mühimme kaydıyla çelişiyor (**aktarım: Demirtaş 2010, s. 217, dn. 50**).
+
+## 9) Tepkiler
+
+**Askerin tepkisi:** Yeniçeriler o gün oruç tutup yemek yemediler; ilk kez açıkça padişahı eleştirdiler. Busbecq: "Önce Süleyman'ın bunak ve deli olduğunu söylediler. Sonra üvey annenin zalim kurnazlığından ve Osmanoğulları'nın en parlak ışığını söndüren Rüstem'in kötülüğünden tiksintiyle söz ettiler." (okudum). Busbecq bir başka yerde yeniçerilerin Süleyman için "bunak herif" dediğini aktarıyor (**aktarım: Demirtaş 2010, s. 217, dn. 49**).
+Rüstem'in çadırı ertesi gün basıldı; kendisi gece gizlice ordugâhtan kaçtı, kalsaydı ölecekti (Relazione Anonima, s. 213; **aktarım: Atçıl 2016, s. 91**).
+
+**Rüstem'in azli ve dönüşü:** İdamdan hemen sonra azledildi, yerine ikinci vezir Kara Ahmed Paşa getirildi (Celâlzâde; **aktarım: Atçıl 2016, s. 88**; Emecen TDV "Kara Ahmed Paşa", okudum). Rüstem 31 Ekim 1553'te İstanbul'a döndü ve resmî unvanı olmadığı hâlde eski ihtişamıyla yaşadı, elçileri kabul etti, "yakında eski makamına döneceğini" söyledi (Trevisano; **aktarım: Atçıl 2016, s. 93**). **29 Eylül 1555'te** yeniden vezîriâzam oldu (Emecen TDV, okudum).
+
+**Kara Ahmed Paşa'nın idamı:** Aynı gün, 29 Eylül 1555'te, divan toplantısına gelirken ansızın idam edildi; içeride boğuldu, cesedi dışarı çıkarıldı, malları müsadere edildi (BA, A.RSK nr. 1455, s. 7; **Emecen TDV, okudum**). Sebep kesin değil. Celâlzâde resmî gerekçeler sayıyor (vezirliğin yükünü kaldıramaması, kanunları gevşek uygulaması vb.); Busbecq 14 Temmuz 1556 tarihli mektubunda idamın herkesi şaşırttığını yazıyor (**aktarım: Emecen TDV**).
+
+**Taşlıcalı Yahya'nın mersiyesi:** Seferde yazıldı, orduda hızla yayıldı. İlk beyit: "Meded meded bu cihânun yıkıldı bir yanı / Ecel celâlîleri aldı Mustafa Han'ı" (Atçıl 2016, s. 69, dn. 2, okudum). Rüstem o kadar öfkelendi ki şairi öldürtmek istedi, padişah affetti; sonra İzvornik'e sürgüne gönderildi (Âlî; **aktarım: Atçıl 2016, s. 92, dn. 81**). Şair Sâmî'nin beyti de Turan'da: "Yok yere kan edesin ya'ni hilâfet bu mudur / Mustafâ n'oldı kanı n'eyledin â padişehim" (okudum).
+
+**1555 Düzmece Mustafa:** Mustafa'nın ölümünden sonra Rumeli'de onun adına ortaya çıkan bir sahte şehzade büyük bir kalabalık topladı. Busbecq, bu işi Bayezid'in kışkırttığını yazıyor; sahtekâr, "babamın huzuruna gitmedim, yerime benzer birini yolladım, o boğuldu" hikâyesini anlatmış (okudum). Yakalanıp başkente getirildi ve idam edildi (Emecen TDV "Kara Ahmed Paşa", okudum). Şimşek 2026 da isyanın hızla bastırıldığını ve Bayezid'in parmağı iddiasının dönemin kaynaklarında yer aldığını yazıyor (okudum).
+
+## 10) Sonrası
+
+**Cihangir:** 27 Kasım 1553'te Halep'te öldü (Emecen TDV "Süleyman I", okudum). "Üzüntüden öldü" anlatısının kaynağı Busbecq: "Mustafa'nın ölüm haberi İstanbul'a ulaşınca genç şehzadeyi dehşet ve ümitsizlik kapladı... Bu acı düşünceler onu öyle sarstı ki, o sırada çıkan bir hastalık ölümle sonuçlandı." (okudum). Yani bu bir **dönemin Avrupalı yorumu**; tıbbi kayıt yok. Kambur olduğu ve sağlığının bozuk olduğu başka kaynaklarda da var (Turan TDV "Mustafa Çelebi" ve Busbecq). Videoda "bazı kaynaklara göre üzüntüden" denmeli.
+
+**Mahidevran'ın Bursa yılları:** Oğlunun ölümünden sonra küçük maiyetiyle Bursa'ya gönderildi ve yaklaşık on yıl büyük sıkıntı çekti. Arşiv belgeleriyle:
+- 23 Temmuz 1562 tarihli hüküm: Bursa esnafı, "Sultan Mustafa validesinin adamlarına" et, ekmek, bal, yağ satmıyor, başkalarını öne geçiriyordu; kadıya bunların mallarını kolaylıkla ve seçme olarak vermeleri emredildi (Bursa Şer'iyye 92/240; **aktarım: Eğri 2016, s. 45**).
+- 20 Ağustos 1563 tarihli hüküm: Ev sahipleri divana başvurup 10 yıllık kira almadıklarını bildirdi; keşif yapıldı, evlerin aylık 30 akçe kira değerinde olduğu, 9,5 yıllık toplam **34.200 akçe** borç hesaplandı ve hazineden ödendi (**aktarım: Eğri 2016, s. 45**).
+- Ölümü: Eğri 1580 diyor (s. 42, okudum). Yaygın olarak 3 Şubat 1581 deniyor; bu tarihi açtığım akademik bir kaynakta doğrulayamadım.
+- Oğlunun türbesine defnedildi (Eğri 2016, okudum).
+
+**Türbeyi kim yaptırdı:** **II. Selim.** İnşaat Safer 979/Haziran 1571'de başladı, 981/1573'te bitti; kitabesinde 981/1573 tarihi var ve kitabe metni şöyle: "Şeh Selim Han bin Süleyman emr idüp / Oldu hoş bu ravza-i cennet-nümâ / Dedi tarihin Edâyî bendesi / Merkad-i gülzâr-ı Sultan Mustafa" (Önkal 1997, s. 117 ve 118, okudum). Süleyman ise Mustafa için türbe yaptırmadı, hatta kardeşi Mehmed'in İstanbul'daki türbesine gömülmesine izin vermedi (Önkal 1997, s. 115, okudum). **Bu, "Kanuni pişman oldu" anlatısıyla ilginç biçimde çelişen bir olgudur.**
+
+**Bayezid ile Selim'in savaşı ve Bayezid'in sonu:** 1559'da Konya yakınlarında Selim'in (babasının desteğiyle) ordusu Bayezid'i yendi. Bayezid oğullarıyla İran'a kaçtı. Tahmasb önce kabul etti, sonra hapsetti. Uzun pazarlıktan sonra 1562'de Osmanlı ajanlarına teslim etti ve Bayezid oğullarıyla idam edildi (Şimşek 2026, s. 250, okudum). Bazı kaynaklar idamı 25 Eylül 1561 olarak veriyor; **tarih çelişkili**.
+
+**Taht neden Selim'e kaldı:** 1553'ten sonra rakip kalmadı: Mustafa öldü, Cihangir öldü, Bayezid 1561/62'de öldürüldü. Selim tek varis olarak 1566'da tahta çıktı (Emecen TDV "Süleyman I" ve Şimşek 2026, okudum).
+
+**Kanuni pişman oldu mu:** Emecen, "Oğlunu idam ettiren Kanûnî Sultan Süleyman'ın buna zaman geçtikçe çok üzüldüğü ve pişmanlık duyduğu gerek Osmanlı gerekse Batı kaynaklarında açık şekilde belirtilir" diyor (TDV "Süleyman I", okudum). Ama **birebir, belgeli bir pişmanlık cümlesi bulamadım.** Âlî'nin metninde bile eleştiri Rüstem'in ağzından ve şairlerin ağzından veriliyor (**aktarım: Demirtaş 2010, s. 224**). Videoda "kaynaklar pişman olduğunu yazar, elde sözü yok" denmeli.
+
+## 11) Tartışma noktaları (iki taraflı)
+
+**(a) Hürrem ile Rüstem'in oyunu muydu, karar Kanuni'nin mi?**
+- *Oyun tezi:* İsimsiz ihbar belgesi (TSMA E.5103), Veltwyck ve Malvezzi raporları, Âlî ve "mekr-i Rüstem" tarihi, Turan ve Emecen'in kabulü.
+- *Padişahın kararı tezi:* Atçıl: ordu Rüstem'in değil Mustafa'nın peşindeydi; padişah otoritesini kaybediyordu; Rüstem'in azledilip iki yıl sonra aynı adama dönülmesi, azlin bir "günah keçisi" manevrası olduğunu gösteriyor (s. 91-94, okudum). Bu tez kararı Süleyman'a yazıyor.
+
+**(b) İsyan mı hazırlıyordu, iftira mı?**
+- *Hazırlık:* Ayas Paşa'ya mektup, Venedik'e elçi, askerlerin ziyareti ve bir altın dağıtması, kabul ettiği biat (Atçıl s. 78-85). Dernschwam: "Padişah harekete geçmeseydi Mustafa babasını tahttan indirirdi" (**aktarım: Atçıl 2016, s. 94**).
+- *İftira:* Mustafa'nın mektupta açıkça "babamın sağlığında tahtı almam" demesi (Atçıl s. 78), hiçbir silahlı eyleme girişmemesi, Busbecq'in "Türkler iftiraya inanıyor" gözlemi, Âlî'nin "askerler onu tahrik etti" anlatısı.
+
+**(c) Devleti korumak için oğlunu feda etmek zorunda mıydı?**
+- *Evet:* 1512 örneği (II. Bayezid'in tahttan indirilmesi), Cem Sultan ve 1421/1555 düzmece isyanları, yeniçerilerin şehzade etrafında kümelenmesi (Atçıl s. 73-74, 94-97).
+- *Hayır:* Veraset sistemi keyfîydi; Mustafa açık bir isyan eylemine girişmemişti; fetva belgesi yok; ceza hukuku değil hanedan siyaseti işledi (Şimşek 2026, s. 251-252: "silaha sarılmadığı için isyan (bağy) çerçevesine oturmaz", okudum).
+
+**(d) Mustafa padişah olsaydı kader değişir miydi?**
+- Atçıl: Mustafa tahta çıksaydı, onu destekleyen gruplar (yeniçeriler, sipahiler, ulema) kazanacak, saray hizbi kaybedecekti; ayrıca gazâ siyasetine dönüş olabilirdi (s. 95-96, okudum).
+- Trevisano: Mustafa sultan olsaydı bu enerjiyi Hristiyanlara karşı yeni bir sefere kanalize edebilirdi (**aktarım: Atçıl 2016, s. 77, dn. 28**).
+- Karşı görüş: Bu bir **spekülasyondur**; hiçbir kaynak Mustafa'nın nasıl bir padişah olacağını göstermez. Atçıl'ın kendisi de bunu "eğer" diliyle kuruyor. Raporda "tarihçilerin çıkarımı" olarak sunulmalı.
+
+## 12) Tanık ve en acı gerçek
+
+**Tanıklar (eser ve yer):**
+1. **Bernardo Navagero**, Venedik balyosu, Şubat 1553 raporu: Mustafa'nın halk ve yeniçeri nezdindeki sevgisi (Relazioni degli Ambasciatori Veneti, Albèri III/1, s. 77-78). Olaydan **önce** yazıldı.
+2. **Domenico Trevisano**, balyos, 15 Ekim 1553 taksiratı: Mustafa'nın Venedik'teki elçisi Nebi Bey (ASV, Consiglio di Dieci, Dispacci Costantinopoli, Busta 2, 37r-v).
+3. **Ogier Ghiselin de Busbecq**, Habsburg elçisi, 1555 tarihli Birinci Mektup: çadır sahnesi, fetva anlatısı, torunun öldürülmesi. **Olayda değildi**, 1555'te duyduklarını yazdı.
+4. **Celalzâde Mustafa Çelebi**, nişancı, seferde bulundu: Tabakâtü'l-Memâlik, vr. 353b-354a ("hatâ-yı uzmâ").
+5. **Gelibolulu Mustafa Âlî**, Künhü'l-Ahbâr (1580'ler): askerlerin tahriki, Süleyman'ın ilk tepkisi, Rüstem'in sorumluluğu.
+6. **Taşlıcalı Yahya**, seferde bulunan şair: mersiye, ilk beyit yukarıda.
+7. **Hans Dernschwam**, 1553-55 Anadolu günlüğü: ordunun isteksizliği ve Mustafa'nın babasını devirebileceği değerlendirmesi.
+8. **Michele Membré**, 1540'larda Manisa'da: Mustafa'nın cuma alayı ve halka hitabı (Turan TDV).
+9. **Relazione Anonima** (isimsiz Venedikli, 1553): ok atılması, otağ içi diyalog, cellâtlar.
+
+**En acı belgeli an:** İki aday var, ikisi de belgeli:
+1. **Mahidevran'ın Bursa'daki mutfağı.** Bir şehzadenin annesi, 1562'de Bursa çarşısında et ve ekmek alamıyor; kadıya emir yazılıyor ki esnaf ona mal satsın. Ertesi yıl 9,5 yıllık kira borcu (34.200 akçe) hazineden ödeniyor (Eğri 2016, s. 45, **okudum**; Önkal 1997, s. 115, **okudum**).
+2. **Torunun öldürülmesi.** Busbecq'in anlattığı sahne: anne kapıyı çalıyor, içeri alınıyor, oğlu yerde, "vücudu hâlâ sıcak, nabzı atıyor". Sonra Gemlik'e saçı dağınık, elbisesi yırtık hâlde girip feryat ediyor (Busbecq 1881, **okudum**). Bu ikinci sahne **tek kaynaklı**, mutlaka "Busbecq'e göre" denmeli.
+
+## 13) Sonuç ve bugün
+
+**Herkesin sonu:**
+
+| Kişi | Sonu |
+|---|---|
+| Şehzade Mustafa | 6 Ekim 1553'te boğduruldu, Bursa'ya gömüldü |
+| Oğlu Mehmed | 1553'te boğduruldu (yaş ve tarih doğrulanamadı) |
+| Mahidevran | Bursa'da 1580/81'de öldü, oğlunun türbesine gömüldü |
+| Rüstem Paşa | Azledildi (1553), 1555'te döndü, 1561'de öldü |
+| Kara Ahmed Paşa | 29 Eylül 1555'te idam edildi |
+| Hürrem Sultan | 1558'de öldü |
+| Şehzade Cihangir | 27 Kasım 1553, Halep |
+| Şehzade Bayezid | 1559'da yenildi, İran'a kaçtı, 1561/62'de oğullarıyla idam edildi |
+| II. Selim | 1566'da tahta çıktı |
+| Kanuni | 1566'da Zigetvar seferinde öldü |
+| Taşlıcalı Yahya | İzvornik'e sürüldü, orada öldü |
+
+**Bugünle bağ:** Türbe Bursa Muradiye Külliyesi'nde, II. Murad ve Alâaddin türbelerinin güneybatısında. Sekizgen gövdeli, kurşun kubbeli, içi 16. yüzyıl çinileriyle kaplı; kapı üstündeki mermer kitabede II. Selim'in yaptırdığı yazılı (Bursa İl Kültür ve Turizm Müdürlüğü, Kültür Portalı, okudum). Yapı 1573 tarihli özgün hâlini koruyor (Önkal 1997, okudum). Ziyarete açık.
+
+**Halk nasıl anıyor (belgeli):** Ölümünden hemen sonra "mekr-i Rüstem" tarihi düşüldü (Atçıl 2016, s. 69, okudum); mersiyeler orduda ve halkta dolaştı; 1555'te adına bir isyan çıktı; 16. yüzyıldan itibaren Avrupa'da tiyatro oyunlarına konu oldu (Bonarelli, Mairet, Mallet vb., Turan TDV, okudum). Bugünkü anma pratikleri için belgeli bir kaynak bulamadım, bu yüzden yorum yazmıyorum.
+
+## 14) Görsel listesi
+
+Hepsi Wikimedia Commons'tan; lisans ve tarih bilgilerini dosya sayfalarından **okudum**.
+
+| # | Ne gösteriyor | Dosya adı (Commons) | Tarih | Lisans |
+|---|---|---|---|---|
+| 1 | Şehzade Mustafa portresi (Avrupa kitabı, Thevet) | `File:Şehzade Mustafa.jpg` | 1584 | Kamu malı |
+| 2 | Mustafa minyatürü | `File:Miniature of Şehzade Mustafa.jpg` | **tarih belirsiz** | Kamu malı |
+| 3 | Mustafa ve Süleyman, 1548 buluşması (Süleymannâme, f.477b) | `File:Mustafa (detail) with his father Süleyman in 1548. Sulaymannama, 477b.jpg` | 1558 | Kamu malı |
+| 4 | Mustafa ile babası, Ârifî Süleymannâmesi'nden | `File:Mustafa-celebi.jpg` | 1555 (dosya künyesi) | Kamu malı |
+| 5 | Hünernâme: Mustafa'nın naaşının teşhiri/techizi | `File:Hunername 168b Mustafa (cropped).jpg` | 16. yy | Kamu malı |
+| 6 | Hünernâme: 1530 sünnet düğünü (Mustafa, Mehmed, Selim) | `File:Hünername II, 103b.jpg` ve `File:Hünername II, 104a.jpg` | 16. yy | Kamu malı |
+| 7 | İdam sahnesi, gravür detayı (Duflos, Hallé'den) | `File:Strangle of Şehzade Mustafa.jpg` | 18. yy | Kamu malı |
+| 8 | "Mustapha'nın ölümü", Avrupa gravürü | `File:Mort de Mustapha.jpg` | 18. yy ilk yarısı | Kamu malı |
+| 9 | Jean Antoine Guer, "Mort de Mustapha" | `File:Mort de Mustapha - Guer Jean Antoine - 1746.jpg` | 1746 | Kamu malı |
+| 10 | Kanuni portresi (Titian çevresi) | `File:EmperorSuleiman.jpg` | 1530'lar | Kamu malı |
+| 11 | Kanuni portresi (Kapıdağlı) | `File:Kanuni.jpg` | y. 1800 | Kamu malı |
+| 12 | Hürrem Sultan portresi | `File:Khourrem.jpg` | 16. yy | Kamu malı |
+| 13 | Rüstem Paşa minyatürü | `File:Rustem Pasha Ottoman min.jpg` | 16. yy | Kamu malı |
+| 14 | Rüstem Paşa gravürü (Happel) | `File:Rüstem Pasha.jpg` | 1688 | Kamu malı |
+| 15 | Mihrimah Sultan portresi (Dell'Altissimo tarzı) | `File:İmparator Süleyman'ın Kızı Cameria (Mihrimah Sultan).jpg` | 16. yy | Kamu malı |
+| 16 | Mihrimah Sultan (hayalî portre) | `File:Portrait of Mihrimah Sultan or a lady dressed up to look like her.jpg` | 17. yy ikinci yarısı (tahmin) | Kamu malı |
+| 17 | Şehzade Cihangir portresi | **bulunamadı** | | |
+| 18 | Cihangir Camii, eski fotoğraf (Abdullah Frères) | `File:Şehzade Cihangir Camii 1880-1893.jpg` | 1880-1893 | Kamu malı |
+| 19 | Şah Tahmasb portresi | `File:Shah Tahmasp I (1514-1576) in a landscape (painted circa 1575).jpg` | y. 1575 | Kamu malı |
+| 20 | Ebussuud Efendi portresi | **bulunamadı** (yalnızca adının hat levhası var: `File:Ebussuud Efendi.png`, CC BY-SA 4.0, 2016) | | |
+| 21 | Busbecq portresi (Melchior Lorck) | `File:Busbecq.jpg` | 1557 | Kamu malı |
+| 22 | Nahçıvan seferi, ordu yürüyüşü (Ârifî) | `File:Sueleymanname nahcevan.jpg` | 1561 | Kamu malı |
+| 23 | Nahçıvan'da Osmanlı deli ve esir Kızılbaş (Hazine 1517, f.592r) | `File:Ottoman deli with a captured Qizilbash warrior in Nakhchivan, 1554.png` | 16. yy | Kamu malı |
+| 24 | Amasya Antlaşması'nda Safevi elçisinin kabulü (Süleymannâme f.603a) | `File:Illustration from the Süleymanname, TSM Haz 1517 f.603a, The reception of the Safavid envoy to Suleiman the Magnificent during the Treaty of Amasya.jpg` | 1558 | Kamu malı |
+| 25 | Yeniçeri ağası ve bölük (Lambert Wyts) | `File:Lambert Wyts - Agha of the Janissaries and a Bölük of the Janissaries.jpg` | 1573 | CC0 |
+| 26 | Amasya manzarası (güncel) | `File:Amasya Manzara.jpg` | 2024 | CC BY 4.0 |
+| 27 | Manisa, 16. yy minyatürü (Şemâilnâme, Talikizâde) | `File:Manisa.jpg` | 16. yy | Kamu malı |
+| 28 | Konya Ereğlisi | **bulunamadı** | | |
+| 29 | Bursa Muradiye Külliyesi (uzaktan) | `File:Bursa Muradiye complex from a distance 2004 0092.jpg` | 2004 | CC BY-SA 4.0 |
+| 30 | Şehzade Mustafa Türbesi | **bulunamadı** (Commons'ta türbeye atfedilmiş dosya yok; Kültür Portalı fotoğraflarının lisansı belirsiz) | | |
+| 31 | Otağın içini gösteren minyatür | **bulunamadı** (Hünernâme 168b çadır önü sahnesini veriyor) | | |
+
+Not: 1, 7, 8, 9, 11, 14, 16, 19 numaralı görseller olaydan **yüzyıllar sonra** yapılmıştır, belge değeri yoktur, sadece görselleştirmedir.
+
+## 15) Doğrulanamayanlar
+
+1. Şehzade Mustafa'nın Konya'da sancakbeyliği.
+2. Mustafa'nın oğlu Mehmed'in yaşı ve kesin ölüm tarihi.
+3. Ebussuud fetvasının arşiv belgesi (yok).
+4. Sahte mektubun aslı (yok).
+5. Kanuni'nin birebir pişmanlık sözü.
+6. Mahidevran'ın kesin ölüm günü (1580 mü, 3 Şubat 1581 mi).
+7. Bayezid'in idam tarihi (1561 mi, 1562 mi).
+8. Mahidevran'ın etnik kökeni (Çerkes/Arnavut).
+9. "Şehzade Mustafa için yazılan mersiyeler Türk edebiyatında en çok olanıdır" iddiası: Çavuşoğlu'nun makalesine atıfla Atçıl s. 92'de geçiyor, ben Çavuşoğlu'nu açmadım.
+10. Mustafa'nın doğum ayı/günü.
+11. Şehzade Mustafa Türbesi ve Konya Ereğlisi için uygun lisanslı görsel.
+
+## 16) Kontrol özeti
+
+- **Kaç bilgi kalemi kontrol edildi:** 70'in üzerinde ayrı bilgi (tarih, isim, sayı, alıntı) açtığım metinlerle karşılaştırıldı.
+- **"Doğrulanamadı"ya taşınan:** 11 kalem (bkz. bölüm 15).
+- **Tek kaynaklı işaretlenen:** 10 kalem: fetva (Busbecq), torunun öldürülme senaryosu (Busbecq), sahte mühür tertibi (tek ihbar belgesi TSMA E.5103), askerin "Dimetoka" sözü (Âlî), zehirli hil'at (Downey üzerinden tek zayıf kaynak), Navagero'nun "Süleyman Cihangir'e söyledi" cümlesi, Ayas Paşa mektubunun içeriği (tek münşeat nüshası), Mahidevran'ın 1581 tarihi, Bayezid'in idam tarihi, Cihangir'in ölüm nedeni.
+- **Tarih çelişkileri (ayrıca gösterildi):** 4 nokta: Amasya'ya tayin (1540/1541), idam günü (5/6 Ekim), cellât sayısı ve aleti (3/7 dilsiz, kemend/yay kirişi), torunun ölüm yeri (Bursa/Gemlik).
+- **Çıkarılan bilgiler:** 3 kalem tamamen çıkarıldı (popüler anlatıdaki "Konya valiliği", "zehirli hil'at" iddiasının ayrıntısı, "Mustafa'yı Hürrem'in bizzat boğdurttuğu" türü sahneler). Bunların hiçbiri açtığım kaynaklarda belgeli değil.
+- **Bağlantı kontrolü:** Aşağıdaki bütün bağlantılar bu oturumda açıldı ve içerikleri okundu. Açılmayan: TDV sayfaları normal tarayıcı isteğiyle 403 verdi, farklı bir user-agent ile açıldı; ISAM üzerindeki Gökbilgin PDF'i açılmadı, aynı makalenin DergiPark nüshası kullanıldı.
+
+## 17) Kaynakça
+
+**Okuduğum kaynaklar (tam künye):**
+1. Zahit Atçıl, "Kanuni Sultan Süleyman Oğlu Şehzade Mustafa'yı 1553'te Neden Boğdurttu?", *Osmanlı Araştırmaları / The Journal of Ottoman Studies* XLVIII (2016), 67-103. https://dergipark.org.tr/tr/pub/oa/article/586488
+2. Funda Demirtaş, "Şehzade Mustafa'nın Öldürülmesi (Tahlilî Bir Yaklaşım)", *Bilimname* XVIII (2010/1), 205-227. https://bilimname.erciyes.edu.tr/sayilar/201001/20100109.pdf
+3. Şerafettin Turan, "Mustafa Çelebi", *TDV İslâm Ansiklopedisi*, c. 31, İstanbul 2006, s. 290-292. https://islamansiklopedisi.org.tr/mustafa-celebi
+4. Feridun Emecen, "Süleyman I", *TDV İslâm Ansiklopedisi*, c. 38, İstanbul 2010. https://islamansiklopedisi.org.tr/suleyman-i
+5. Feridun Emecen, "Kara Ahmed Paşa", *TDV İslâm Ansiklopedisi*, c. 24, İstanbul 2001. https://islamansiklopedisi.org.tr/kara-ahmed-pasa
+6. Ayşegül Şimşek, "A Rebellious Prince in Ottoman Fatwas: The Case of Şehzade Bayezid", *İslam Araştırmaları Dergisi* 55 (2026), 245-266. https://dergipark.org.tr/en/download/article-file/5029561
+7. Ogier Ghiselin de Busbecq, *The Life and Letters of Ogier Ghiselin de Busbecq*, c. I, çev. C. T. Forster - F. H. B. Daniell, Londra 1881 (Birinci Mektup). https://www.gutenberg.org/ebooks/53629
+8. M. Tayyib Gökbilgin, "Rüstem Paşa ve Hakkındaki İthamlar", *İstanbul Üniversitesi Edebiyat Fakültesi Tarih Dergisi* VIII/11-12 (1955), 11-50 (belge IV: s. 38-43). https://dergipark.org.tr/tr/pub/iutarih/article/119619
+9. Hakkı Önkal, "Şehzade Mustafa Türbesinin Düşündürdükleri", *Türk Dünyası İncelemeleri Dergisi* II (1997), 115-123. https://dergipark.org.tr/en/download/article-file/406067
+10. Sadettin Eğri, "Mahidevran (Gülbahar) Sultan ve Itıknâmesi", *U.Ü. Fen-Edebiyat Fakültesi Sosyal Bilimler Dergisi* 19/30 (2016/1), 41-56. https://dergipark.org.tr/en/download/article-file/274250
+11. Bursa İl Kültür ve Turizm Müdürlüğü, "Şehzade Mustafa Türbesi", Kültür Portalı. https://kulturportali.gov.tr/turkiye/bursa/gezilecekyer/sehzade-mustafa-turbesi
+
+**Aktarım yoluyla kullandığım kaynaklar (kendim açmadım):**
+12. Bernardo Navagero, "Relazione dell'Impero Ottomano... 1553", *Relazioni degli Ambasciatori Veneti al Senato*, Albèri III/1, Floransa 1840, s. 72-80. (aktarım: Atçıl 2016; Demirtaş 2010)
+13. "Relazione Anonima della Guerra di Persia dell'anno 1553", aynı cilt, s. 202-214. (aktarım: Atçıl 2016)
+14. Domenico Trevisano, "Relazione... 1554", aynı cilt, s. 115-176. (aktarım: Atçıl 2016)
+15. Celâlzâde Mustafa Çelebi, *Tabakâtü'l-Memâlik ve Derecâtü'l-Mesâlik*, vr. 353b-354a, 432a-437a. (aktarım: Atçıl 2016; Demirtaş 2010)
+16. Gelibolulu Mustafa Âlî, *Künhü'l-Ahbâr*, vr. 293a-295a, 324a-326a. (aktarım: Atçıl 2016; Demirtaş 2010)
+17. Hans Dernschwam, *Tagebuch einer Reise nach Konstantinopel und Kleinasien (1553/55)*, nşr. F. Babinger, Münih-Leipzig 1923, s. 31, 55, 59. (aktarım: Atçıl 2016)
+18. Şerafettin Turan, *Kanuni Süleyman Dönemi Taht Kavgaları*, Ankara 1997, s. 24-38. (aktarım: Demirtaş 2010)
+19. Leslie Peirce, *The Imperial Harem*, Oxford 1993, s. 79-86. (aktarım: Atçıl 2016)
+20. M. Çağatay Uluçay, "Kanuni Sultan Süleyman ve Ailesi ile İlgili Bazı Notlar ve Vesikalar", *Kanuni Armağanı*, Ankara 1970. (aktarım: Demirtaş 2010; Önkal 1997)
+21. Kâmil Kepecioğlu, "Tarihî Bilgiler ve Vesikalar", *Vakıflar Dergisi* II (1942), 405-406. (aktarım: Önkal 1997; Eğri 2016)
+22. Hüseyin Hüsameddin, *Amasya Tarihi*, c. III, İstanbul 1910/1927, s. 304-311. (aktarım: Atçıl 2016; Demirtaş 2010)
+
+---
+
+Raporun aynısını dosya olarak da bıraktım, indirip doğrudan kullanabilirsin: https://base44.app/api/apps/6ab47f8ba8c4e626cd4865e2/files/mp/public/6ab47f8ba8c4e626cd4865e2/c46f4052f0e97f6cf3e8021abedf977d_sehzade_mustafa_rapor.md
+
+**Superagent (Base44) derin araştırma raporu · model: Automatic · 26 Aralık 2026**

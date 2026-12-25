@@ -1,0 +1,265 @@
+Genspark Derin Araştırma Raporu — Model: ChatGPT
+
+Şehzade Mustafa, 1553: Kanuni oğlunu neden öldürttü?
+
+1) Kısa özet
+
+Şehzade Mustafa tahta hazırlanıyordu; fakat tahta hazırlanmakla, babasını hayattayken devirmek için harekete geçmek aynı şey değildi. Erzurum Beylerbeyi Ayas Paşa’ya atfedilen mektup ve Venedik’teki diplomatik kayıtlar, Mustafa’nın kendi adaylığı için destek aradığına işaret ediyor. Yeniçeriler arasındaki itibarı da yalnızca ölümünden sonra ortaya çıkan bir anlatı değil: Venedik elçisi Bernardo Navagero bunu idamdan önce yazmıştı. Buna karşılık, Mustafa’nın Şah Tahmasb’la babasına karşı anlaştığını gösteren özgün bir mektup bu araştırmada bulunamadı. Meşhur sahte mühür hikâyesinin dayanağı ise mühür ya da mektubun kendisi değil, imzasız ve tarihsiz bir ihbar. Okudum: Navagero, s. 77–79; Atçıl, s. 77–85, 94–97; Demirtaş, s. 210–211; Gökbilgin, s. 24–26, 38–43. Navagero · Atçıl · Demirtaş · Gökbilgin
+
+Kanuni’nin emri tarihsel olayın sabit kısmı; o emri hangi bilginin, kimin telkininin veya ne ölçüde bir tehdit algısının belirlediği tartışmalı. Hürrem ve Rüstem’in Mustafa’nın rakiplerini desteklemesi ile Kanuni’nin askerî desteği olan bir oğlunu kendi iktidarı için tehdit sayması birbirini dışlamaz. Atçıl ikinci açıklamaya ağırlık verir; Turan ve Afyoncu saray tertibine daha fazla ağırlık verir; Emecen ise iki dinamiği birlikte okur. Atçıl — okudum, s. 94–97 · Turan — okudum · Afyoncu — okudum · Emecen — okudum
+
+Okuma anahtarı: “Okudum”, açtığım dijital metnin veya taramanın ilgili pasajını incelediğim anlamına gelir; bir arşiv belgesinin fiziksel aslını gördüğüm anlamına gelmez. “Aktarım”, ilgili yazmayı, belgeyi veya baskıyı doğrudan okuyamadığım ve belirtilen yayından takip ettiğim anlamına gelir. Aynı ihbarı kullanan üç tarihçiyi üç bağımsız tanık olarak saymadım.
+
+Açılış için en güçlü üç bulgu
+
+| Açılış cümlesi | Belgenin gösterdiği |
+|---|---|
+| “Sahte mektup diye bilinen belgenin kendisi, aslında bir ihbar.” | Topkapı’daki E. 5103, Rüstem’in mühür taklit ettirdiğini iddia eden yazıdır. Mustafa adına Şah’a gönderildiği söylenen mektup, Şah’ın cevabı ve mühür bu araştırmada görülmedi. Okudum: Gökbilgin, s. 24–26, 38–43; Atçıl, s. 81. İki yayın, tek ihbar. Gökbilgin · Atçıl |
+| “Yeniçerilerin Mustafa’yı istediğini bir elçi, idamdan önce yazmıştı.” | Navagero Şubat 1553’te hem desteği hem de o tarihe kadar Mustafa’nın babasına karşı harekete geçtiğinden kuşkulanılmamasını kaydetti. Daha sonraki yeniçeri dilekçelerinde de Mustafa’ya bağlılığın izi var. Okudum: Navagero, s. 77–79; Uzunçarşılı, s. 191–200. Navagero · Belleten |
+| “İran mektubu tartışmalı; Venedik temasının ise arşiv adresi var.” | Trevisano’nun 15 Ekim 1553 tarihli raporu ve Venedik Senatosu sicilindeki mektup suretleri, Nebi Bey üzerinden yürütülen temasın izini taşıyor. Okudum: Atçıl, s. 78–79; aktarım: Venedik arşiv belgeleri ve Fransız elçisinin mektubu, Atçıl üzerinden. Atçıl |
+
+60–90 saniyelik Shorts metni
+
+Şehzade Mustafa’nın ölümüne yol açtığı söylenen meşhur İran mektubu bugün elimizde mi? Bu araştırmada mektubun kendisi bulunamadı. Topkapı’da kayıtlı olan belge, Rüstem Paşa’nın Mustafa’nın mührünü taklit ettirdiğini öne süren imzasız bir ihbar.
+Ama Mustafa’nın taht için hiçbir şey yapmadığını söylemek de zor. Erzurum Beylerbeyi Ayas Paşa’ya, babasından sonra tahta çıkmak için destek istediği bir mektup atfediliyor. Venedik kayıtlarında ise elçisi Nebi Bey’in temasları var. Üstelik Venedik elçisi Navagero, idamdan aylar önce yeniçerilerin Mustafa’yı istediğini yazmıştı. Aynı raporda, o güne kadar şehzadenin babasına karşı harekete geçtiğinden kuşkulanılmadığını da söylüyordu.
+6 Ekim 1553’te Mustafa, Ereğli yakınında babasının otağına girdi ve Kanuni’nin emriyle boğduruldu. Askerin tepkisinin ardından Rüstem görevden alındı. İki yıl sonra aynı makama döndü.
+Belgeler Mustafa’nın adaylığını güçlendirdiğini gösteriyor. Babasını devirmek için harekete geçtiğini ise aynı kesinlikle göstermiyor. Sizce Kanuni’nin kararında hangisi daha ağır bastı: saraydan gelen suçlamalar mı, yeniçerilerin başka bir hükümdar istemesi mi?
+
+Ekran yazısı önerisi: “İhbar ≠ mektubun aslı” → “Tahta hazırlanmak ≠ babasını devirmek” → “1553: azil / 1555: dönüş.” Diziden belirli bir sahneye atıf yapmadan bu üç ayrımı kurmak, kurguya cevap verirken yeni bir yanlış bilgi üretmemeyi sağlar.
+
+2) Şehzade Mustafa kimdi
+
+| Başlık | Kaynakların söylediği |
+|---|---|
+| Doğumu ve annesi | 1515, Manisa; babası Süleyman o sırada Saruhan sancak beyiydi. Annesi Mahidevran’dı. Daha büyük kardeşlerinin ölümünden sonra hayatta kalan en büyük oğul oldu. Okudum: Turan, s. 290–292; Atçıl, s. 74–76; Eğri’nin ilgili biyografi bölümü. Turan · Atçıl · Eğri |
+| Eğitimi | İlk yılları Manisa’da geçti; Süleyman’ın 1520’de tahta çıkmasından sonra annesiyle İstanbul’a gitti. Turan özenli saray eğitimi aldığını, şiirle ilgilendiğini, çevresinde şair ve bilginler bulunduğunu yazar. Hoca listesi ve ayrıntılı müfredat doğrulanmadı. Okudum: Turan; Atçıl, s. 77–78, 94–96, şair ve bilgin çevresi için. Turan · Atçıl |
+| Manisa / Saruhan | Turan tayini Şubat 1534’e koyar; Atçıl 1534 verir. Peirce 1533 yazar. Bu yüzden ekranda “1530’larda Manisa sancak beyi”, ayrıntılı açıklamada “Turan’a göre Şubat 1534” daha güvenli. Okudum: Turan; Atçıl; Peirce’in ilgili dijital metni. Turan · Atçıl · Peirce |
+| Amasya | Turan 16 Haziran 1541, Demirtaş 1541, Atçıl 1540 verir. Navagero şehzadeyi Şubat 1553’te hâlâ Amasya’da gösterir. Okudum: Turan; Demirtaş, s. 206–207; Atçıl, s. 74–76; Navagero, s. 77–79. Turan · Demirtaş · Atçıl · Navagero |
+| Konya | Mustafa’nın Konya sancak beyliğine tayinini doğrulayamadım. Okunan ana çalışmalar onu Amasya’dan sefere çağrılan şehzade olarak anlatıyor; Konya Ereğlisi ölüm yeridir. Konya’yı doğrulanmış üçüncü sancak olarak yazmayın. Okudum: Turan; Atçıl, s. 67–68, 87–88; Demirtaş, s. 215–216. Turan · Atçıl · Demirtaş |
+
+Manisa’dan ayrılmak neden önemliydi? Manisa başkente Amasya’dan daha yakındı; bir taht boşalmasında İstanbul’a erişim siyasî avantaj sağlayabilirdi. Mustafa’dan sonra Hürrem’in oğlu Mehmed’in Manisa’ya gelmesi, naklin hanedan rekabeti açısından önemini artırdı. Turan ve Cahit Baltacı Hürrem’in etkisini vurgular. Ancak naklin tek nedenini ortaya koyan bir emir veya Hürrem’in bu nakli istediği özgün bir mektup görülmedi. Peirce ayrıca Mahidevran’ın oğluyla sancağa gitmesinin hanedan teamülüne uygun olduğunu, bunun tek başına “sürgün” diye okunmaması gerektiğini belirtir. Okudum: Turan, Baltacı, Atçıl ve Peirce’in ilgili pasajları. Turan · Baltacı · Atçıl · Peirce
+
+Asker ve halk desteği: Navagero yeniçerilerin tercihini, Mustafa’nın onları iyi karşılamasını ve geniş itibarını doğrudan anlatır. Uzunçarşılı’nın yayımladığı yaklaşık 1558 veya biraz sonrasına ait yeniçeri dilekçeleri, bu bağlılığın ölümün ardından da sürdüğünü gösteren bağımsız bir belge kümesidir. Manisa’da onu gören Michele Membré’nin cuma alayı ve halka hitap gözlemi ise Turan üzerinden biliniyor; tek kaynaklı ayrıntı, tek başına bütün halkın siyasî tercihini göstermez. Okudum: Navagero, Uzunçarşılı, Turan; aktarım: Membré, Turan üzerinden. Navagero · Belleten · Turan
+
+3) Taht meselesi
+
+1553’te en büyük oğlun otomatik olarak tahta geçmesini sağlayan bağlayıcı bir kural yoktu. Sancak idaresi şehzadeye yönetim deneyimi ve bir çevre kazandırıyordu; yaş, askerî destek ve başkente erişim avantajdı, garanti değildi. Fatih’e atfedilen teşkilât kanunnâmesindeki kardeş katli hükmü, tahta çıkan hanedan mensubunun kardeşlerini “nizâm-ı âlem” gerekçesiyle öldürtmesine cevaz veren bir hükümdü. Tahttaki babanın oğlunu öldürtmesi, bu hükmün doğrudan uygulanması diye anlatılmamalı. Okudum: Atçıl, s. 71–74; Demirtaş’ın hukuk ve kronik değerlendirmesi. Aktarım: Kanunnâme metni, Atçıl’ın kullandığı Abdülkadir Özcan neşri üzerinden. Atçıl · Demirtaş
+
+6 Ekim 1553 öncesinde Süleyman’ın hayatta olan oğulları: Yaşlar, doğum günü bilinmediğinde yaklaşık verilmiştir.
+
+| Şehzade | Doğum ve 1553’te yaş |
+|---|---|
+| Mustafa | 1515, yaklaşık 38. Turan ve Atçıl aynı yılı verir. Turan — okudum · Atçıl — okudum |
+| Selim | 30 Mayıs 1524, 29. Gün ve ay için TDV; Atçıl doğum yılını doğrular. TDV — okudum · Atçıl — okudum |
+| Bayezid | 1525 veya 1526, yaklaşık 27–28. Atçıl 1525, Turan 1526 verir. Atçıl — okudum · Turan — okudum |
+| Cihangir | Yaygın tarihle 1531, yaklaşık 22. 1553’te hayattaydı; siyasî ağırlığı diğer üçüyle aynı değildi. Atçıl — okudum · Ara Altun — okudum |
+
+Hürrem’in oğlu Şehzade Mehmed 1543’te ölmüştü. Mustafa’nın daha sonra öldürülen küçük oğlu Mehmed’le aynı kişi değildir. Atçıl — okudum, s. 74–76 · Demirtaş — okudum, s. 206–207, 217
+
+Yavuz örneği kararı etkiledi mi? II. Bayezid, baskı altında 1512’de tahtı oğlu Selim’e bıraktı. Atçıl, yeniçeri desteğinin Süleyman için neden tehdit sayılabileceğini açıklarken bu olayı emsal gösterir. Emecen, Mustafa’nın çevresinde babasının tahtı bırakması fikrini de bu emsalle ilişkilendirir; Turan ordudaki Dimetoka söylentisini kaydeder. Bunlar anlamlı bağlantılar; ancak Kanuni’nin “babamın yaptığından dolayı bu emri verdim” dediği doğrudan belge bulunmadı. Okudum: Emecen, “Selim I” ve “Süleyman I”; Atçıl, s. 77–78, 94–96; Turan. Selim I · Süleyman I · Atçıl · Turan
+
+4) Suçlamalar ve belgeler
+
+| İddia | En erken saptanabilen kayıt, asıl/suret durumu ve kanıt sınırı |
+|---|---|
+| Mustafa, Şah Tahmasb’a yazıp onun desteğini istedi. | Rüstem’in Süleyman’a şehzadenin tahtı ele geçirmeye hazırlandığını bildirdiği, Osmanlı anlatı geleneğinde yer alır. Fakat Mustafa’nın imzasını veya mührünü doğrulayabildiğim bir Tahmasb mektubu, şahın bu mektuba özgün cevabı ya da bir Safevî ittifak belgesi bulunmadı. İlk ihbarı kimin hangi gün verdiği de kesinleştirilemedi. Atçıl’ın aktardığı Safevî kroniklerindeki resmî Osmanlı–Safevî elçi trafiği, şehzadenin özel yazışması değildir. Okudum: Turan; Gökbilgin, s. 24–26; Atçıl, s. 81, 89–91. Aktarım: Safevî kronikleri, Atçıl üzerinden. Turan · Gökbilgin · Atçıl |
+| Rüstem sahte mühür kazıttı ve Mustafa adına mektup göndertti. | Topkapı Sarayı Müzesi Arşivi, eski numara E. 5103; Gökbilgin’in neşrinde Vesika IV, s. 38–43. Bu, suçlamayı içeren arzın arşiv adresi; mektubun ve mührün değil. Gökbilgin metnin imzasız ve tarihsiz olduğunu, muhtemelen 1553’teki idam ile 1555’teki ikinci sadaret arasında yazıldığını söyler; Mustafa’nın hocası Sürûrî’yi ihtimal olarak ele alır. Atçıl Remmâl Haydar ihtimaline işaret eder. İhbarın yazarı, bilgiyi Halep’te İran elçisi Şahkulu’ndan öğrendiğini ileri sürer. Gökbilgin suçlamayı ciddiye alır; Turan daha kesin biçimde tertip olarak aktarır; Atçıl bunu bir ihbar olarak sunar ve kararın açıklamasını buna indirgemez. Afyoncu da sözlü anlatımında yazışmaları uydurma sayar. Elimizde tek bağımsız ihbar var; modern yazarların sayısı doğrulama sayısı değildir. Okudum: Gökbilgin’in neşri, Turan, Atçıl; Afyoncu’nun yayın dökümü 1:05–1:23. Gökbilgin · Turan · Atçıl · Afyoncu |
+| Mustafa, Erzurum Beylerbeyi Ayas Paşa’dan destek istedi. | Metin Beyazıt Devlet Kütüphanesi, Veliyyüddin Efendi nr. 2735, *Dizfûlî Münşeâtı*, vr. 100a–100b ve devamı olarak gösterilir. Bir münşeât kaydıdır; Mustafa’nın elinden çıkmış mühürlü özgün nüsha olarak sunulamaz. Turan ve Demirtaş’a göre mektup, babasından sonra tahta çıkabilmek için öğüt ve yazılı destek ister; yanıt da destek vaat eder. Atçıl da bu ayrımı vurgular. Kesin yazım yılını doğrulayamadım. Okudum: Turan; Demirtaş, s. 210–211; Atçıl, s. 78. Aktarım: Münşeât yazması; ayrıca Turan’ın 1961 baskısı, s. 24, 26, 181–183, Atçıl üzerinden. Tek metin geleneği, birkaç modern okuma. Turan · Demirtaş · Atçıl |
+| Mustafa, Venedik’ten taht için destek aradı. | Atçıl’ın incelediği en erken tarihli açık kayıtlar 1553’ten. Venedik balyosu Domenico Trevisano’nun 15 Ekim 1553 raporu: Archivio di Stato di Venezia, Consiglio di Dieci, Dispacci Costantinopoli, busta 2, vr. 37r–v. Mektup suretleri: Senato, Deliberazioni Secreti, reg. 68, vr. 184v–185v; ilgili Senato kayıtları 184r–v, 200r–201r. Şehzadenin temsilcisi Nebi Bey ve sancaktarı Thomas Michiel dosyada yer alır. Fransız elçisi de Selve’nin II. Henri’ye mektubu, Mora’daki eski Venedik kalelerine ilişkin beklenti için ayrı bir diplomatik kanaldır. Temasın izi var; yürürlüğe girmiş bir ittifak veya Süleyman’ı devirmek için ortak harekât kanıtı yok. Okudum: Atçıl, s. 78–79. Aktarım: Arşiv evrakı ve de Selve, Atçıl üzerinden; Fransız neşri c. II, s. 288–289. Atçıl |
+| Asker, “Padişah yaşlandı” diyerek Mustafa’ya yöneldi. | Navagero’nun Şubat 1553 raporu, askerî tercih ve yaşlanan hükümdar bağlamı için idam öncesi kanıt. Mustafa’ya hitaben nakledilen daha ayrıntılı sözler Gelibolulu Mustafa Âlî’nin XVI. yüzyıl sonundaki Künhü’l-ahbâr’ında, Atçıl’ın kullandığı nüshada vr. 324a. Anonim Venedik sefer anlatısı s. 203–204’te bazı yeniçerilerin Amasya’ya Mustafa’yı görmeye gittiğini bildirir. Yaklaşık 1558 tarihli dilekçeler bağımsızdır, fakat 1553’teki konuşmanın tutanağı değildir. Okudum: Navagero, Atçıl, Uzunçarşılı. Aktarım: Âlî ve anonim sefer raporunun bu sayfaları, Atçıl üzerinden. Navagero · Atçıl · Belleten |
+
+Kanıt sıralaması: Adaylık için destek arayışı, belgelerle savunulabilir. Babası hayattayken tahta el koymak için kesin bir operasyon yürüttüğü, aynı kuvvetle savunulamaz. “Sahtecilik kanıtlanmadı” demek “mektup gerçektir” demek de değildir.
+
+5) Hürrem Sultan ve Rüstem Paşa
+
+Dönemin ve yakın dönemin metinleri
+
+| Kaynak | Ne söyler, neyi kanıtlamaz? |
+|---|---|
+| Bernardo Navagero, Şubat 1553 | Hürrem ile Rüstem’in Selim’in verasetini desteklediğini, Rüstem’in kilit görevlere kendi çevresinden kişileri getirmeye çalıştığını bildirir. Bu, idamdan önce kaydedilmiş bir siyasî çıkar ortaklığıdır; Ekim’deki emri kimin telkin ettiğinin tanıklığı değildir. Okudum: s. 77–79. Navagero |
+| Domenico Trevisano, Ekim 1553 yazışması; 1554 sonu raporu | Ekim yazışması Mustafa’nın Venedik temasını bildirir. Daha sonraki raporunda seferin hedeflerinden biri olarak Mustafa’nın ortadan kaldırılmasına ve görevden alınmış Rüstem’in nüfuzunu korumasına yer verir. Aktarım: 1554 raporu s. 166, 173, 175–176, Atçıl üzerinden; OCR’da bu sayfaları bağımsız olarak doğrulayamadım. Atçıl — okudum, s. 89–94 |
+| Busbecq, I. Türk Mektubu, 1555 tarihli | Hürrem’in oğullarının güvenliği için Mustafa’yı tehdit gördüğünü, Rüstem’in de süreçte görev aldığını anlatır. İdam anının görgü tanığı değildir. Anlatıdaki kapalı mekân konuşmaları diplomatik haber ve rivayet olarak değerlendirilmelidir. Okudum: 1881 baskısı, c. I, s. 110–122. Busbecq |
+| Celâlzâde Mustafa, *Tabakāt*, XVI. yüzyıl ortası; Gelibolulu Mustafa Âlî, *Künhü’l-ahbâr*, XVI. yüzyıl sonu | Celâlzâde, şehzadeye bir kusur isnat eden ve padişah kararını meşrulaştıran resmî çevreye yakın bir anlatı kurar; mühür değişimini de kaydeder. Âlî saray rekabetine, Rüstem’in ihbarına ve olayın eleştirisine daha geniş yer verir. İkisi de otağın içinde bulunmuş bağımsız görgü tanığı diye kullanılamaz. Okudum: Demirtaş, s. 219–225; Atçıl, s. 83–88, 91–93. Aktarım: Celâlzâde ve Âlî, bu çalışmalar üzerinden. Demirtaş · Atçıl |
+
+Modern tarihçiler: Beş ayrı okuma
+
+- Şerafettin Turan: Hürrem–Rüstem tertibine ve sahte mühür anlatısına ağırlık verir; aynı zamanda Mustafa’nın Ayas Paşa’dan yardım isteyerek kendi adaylığı için girişimde bulunduğunu yazar. Okudum: “Mustafa Çelebi”. Turan
+- Zahit Atçıl: Saray grubunun çıkarını ve Mustafa’nın karşı hamlelerini kabul eder. Ana açıklaması, Süleyman’ın asker üzerindeki otoritesini ve taht üzerindeki denetimini yeniden kurmak istemesi. Rüstem’in azlini de asker öfkesini sadrazama yöneltmenin bir yolu olarak okur. Okudum: s. 80–85, 91–97. Atçıl
+- Feridun Emecen: Mustafa’nın çevresinde Süleyman’ın yönetemeyecek kadar hasta olduğu ve Yavuz örneğindeki gibi tahtı bırakması gerektiği düşüncesine ağırlık verir. Hürrem–Rüstem grubunun bu durumdan yararlandığını ve son tercihin padişaha ait olduğunu anlatır. Bu, tarihçinin kaynaklardan çıkardığı yorumdur; Mustafa’nın doğrudan emri değildir. Okudum: “Süleyman I”. Emecen
+- Erhan Afyoncu: TDV’de idamı Rüstem’in tertibiyle ilişkilendirir. Açılan söyleşi dökümünde Tahmasb yazışmalarını sahte sayarken, Mustafa’nın yeniçerilerle ve Ayas Paşa’yla ilişkisinin gerçek bir taht hazırlığı, fakat doğrudan isyan değil olduğunu savunur. Söyleşi, tarihçinin görüşü için kullanıldı; arşiv belgesi yerine değil. Okudum: TDV maddesi ve söyleşi dökümü, 1:05–2:02, 4:35–4:55. Afyoncu, TDV · Söyleşi
+- Leslie P. Peirce: Rekabeti hanedan kadınlarının siyasî konumu ve şehzade annelerinin çocuklarının geleceğini koruma pratiği içinde ele alır. Hürrem’in İstanbul’da kalması ile Mahidevran’ın oğlu yanında sancağa çıkması arasındaki farkı vurgular. Bu çerçeve Hürrem’in neden taraf olduğunu açıklar; idam emrini ona bağlayan doğrudan kanıt değildir. Okudum: kitabın dijital metnindeki ilgili pasajlar; s. 79–86 referansı Atçıl’ın bibliyografik atfıyla kontrol edildi, dijital metinde her pasajın kesin sayfası ayrıştırılamadı. Peirce · Atçıl
+
+Mihrimah Sultan: Mustafa Kaçar, Mihrimah’ın annesi ve eşi Rüstem’le yürüttüğü siyaseti, Rüstem’in azlinden sonra onu koruma ve yeniden göreve getirme çabasını anlatır. Kaçar’ın Bayezid’e, Navagero’nun Selim’e vurgu yapması önemli: Hürrem’in iki oğlundan hangisinin hangi anda tercih edildiğini değişmez bir plan gibi anlatmamak gerekir. Mihrimah’ın sahte mektubu hazırladığına dair doğrudan belge bulunmadı. Kaçar — okudum · Navagero — okudum
+
+6) Fetva
+
+Tüccar ve köle örneğinin izlenebilen kaynağı Busbecq’tir. I. Türk Mektubu’nda Süleyman’ın müftüye, mallarını ve ailesini emanet ettiği bir kölenin efendisine ve ailesine karşı suç işlediği varsayımsal bir olay sorduğu anlatılır. Açtığım 1881 İngilizce baskısında bu pasaj c. I, s. 116–117’dedir; metin burada “müftü” der. Turan ve Demirtaş, o tarihteki şeyhülislâm Ebüssuûd’a fetvayı atfeder. Atçıl, Busbecq’i doğrulayan başka bir kaynak olmadığını özellikle belirtir. Bu olaya ait imzalı fetva veya bağımsız bir Osmanlı kaydı bulunamadı. Fetva mecmualarını tanıtan TDV maddesinde bu vaka yer almıyor; bu, bütün yazma koleksiyonlarının tarandığı anlamına gelmez. Tek kaynaklı anlatı; metnin aslı bulunamadı. Busbecq — okudum · Atçıl — okudum, s. 91 · Demirtaş — okudum · TDV, Fetâvâ — okudum
+
+Videoda güvenli ifade: “Busbecq, Kanuni’nin müftüye dolaylı bir soru sorduğunu yazdı. Bu olaya ait fetvanın aslı bulunamadı.”
+
+7) O gün ne oldu
+
+Tarih ve yer: Shorts için 6 Ekim 1553 / 27 Şevval 960, Konya Ereğlisi yakınındaki Aktepe (Akhöyük) kullanılabilir. Turan ve Atçıl bu tarihte birleşir; Atçıl, sefer rûznâmçesinin İpçioğlu neşrine de başvurur. Çelişki: Emecen’in TDV maddesinde Mustafa’nın gelişi 4 Ekim, otağa girişi ertesi gün olarak yazılır ve BA, KK nr. 1764, s. 11–12 gösterilir. İki arşiv kaydının asıllarını karşılaştırmadığım için bu farkı bir takvim dönüşümüne ya da yazım hatasına bağlamıyorum. Okudum: Turan, Atçıl, Emecen. Aktarım: Sefer kayıtları, bu yayınlar üzerinden. Turan · Atçıl, s. 87–88 · Emecen
+
+| Sahne | Anlatılar nerede ayrılıyor? |
+|---|---|
+| Uyarı ve gitme kararı | Anonim Venedik anlatısında annesi ve çevresi uyarır; bir okun ulaştırdığı uyarı da anlatılır. Busbecq, çağrıya gitmemenin suçlamaları doğruluyormuş gibi görünebileceğini yazar. Uyarı motifi iki anlatıda vardır; ok, uyarıyı gönderen kişi ve Mustafa’nın kesin cevabı doğrulanmış ayrıntılar değildir. Okudum: Busbecq, c. I, s. 115–117; Atçıl, s. 87–88. Aktarım: Anonim rapor, s. 208–209, Atçıl üzerinden. Busbecq · Atçıl |
+| Otağa giriş | Turan kılıç ve hançerin teslimini; Atçıl’ın anonim İtalyan anlatısından kurduğu özet ise atından inip kılıcını görevlilere bıraktığını bildirir. İki anlatı da huzura çıkma törenini esas alır; kapıda söylenen kesin sözler bilinmiyor. Okudum: Turan; Atçıl, s. 67–68, 88. Turan · Atçıl |
+| Kanuni içeride miydi, izledi mi? | Anonim Venedik anlatısında Mustafa, Süleyman’ı otağın iç bölümünde görür. Busbecq padişahı bir perde arkasına yerleştirir; Turan, görme ve karşılıklı konuşma ayrıntılarını şüpheli bulur. Emir ile fiziksel konum ayrı konulardır: emir sabit, nereden ve nasıl izlediği belirsiz. Okudum: Busbecq; Turan; Atçıl. Aktarım: Anonim rapor, s. 209–211, Atçıl üzerinden. Busbecq · Turan · Atçıl |
+| Boğuşma ve ölüm | Anonim anlatının Atçıl’daki özetinde üç, Turan ve Demirtaş’ta yedi dilsiz görevli vardır; Şentürk başka sayıların da nakledildiğini belirtir. Turan ve Demirtaş son müdahaleyi Mahmud Ağa’ya atfeder; sayı ve son müdahale ortak, bağımsız biçimde doğrulanmış değildir. Sağlam çekirdek: Şehzade otağda boğduruldu. Okudum: Atçıl, s. 67–68, 88; Turan; Demirtaş, s. 216–217; Şentürk’ün ilgili pasajı. Atçıl · Turan · Demirtaş · Şentürk |
+| Naaşın gösterilmesi | Busbecq naaşın yeniçeriler görsün diye otağ önünde bir örtü/halı üzerine konduğunu anlatır. Hünernâme II, vr. 168b, naaşın dışarıda gösterildiği bir Osmanlı tasviridir; 1553’ün görgü kaydı değil, yaklaşık 1588 tarihli bir saray minyatürüdür. Turan’ın aktardığı “İran halısı, Şah’la iş birliğine işaret için seçildi” yorumu aynı kuvvette değildir. “Otağın önüne çıkarıldığı anlatılır” denebilir; “bütün ordunun önünde, suçun kanıtı olarak İran halısına kondu” denmemeli. Okudum: Busbecq, Turan, Ertuğ ve görsel kaydı. Busbecq · Turan · Hünernâme, vr. 168b · Ertuğ |
+
+8) Yanındakiler ve oğlu
+
+Aynı gün öldürülenler: Mustafa’nın mîrâhurunun ve en az bir başka yakınının öldürüldüğü aktarılır. Atçıl’ın anonim kaynağında dışarıda bekleyen bir başka ağa vardır; Şentürk’ün kroniklere dayalı anlatısı Şah Bey ve Rıdvan Bey adlarını, mîrâhur ve sancaktar bağlamında verir. Görevlerin kişilere kesin dağılımını ve tam listeyi bağımsız iki kaynaktan doğrulayamadım. Okudum: Atçıl, s. 68, 88; Turan; Şentürk’ün ilgili pasajı. Aktarım: Anonim sefer anlatısı ve Osmanlı kronik ayrıntıları, bu yayınlar üzerinden. Atçıl · Turan · Şentürk
+
+Küçük oğlu Mehmed: Turan ve Demirtaş çocuğun adını Mehmed verir ve babasından sonra boğdurulduğunu yazar. Demirtaş, ad için Turhan Hikmet Dağlıoğlu’nun yayımladığı bir mühimme kaydına gönderir. Şentürk bir Manisa sicili kaydından 961 hicrî yılını aktarır; dayanak sicilin görüntüsü okunmadığı için bunu kesin bir gün veya ay olarak çevirmedim. Bursa anlatısına karşılık Busbecq sahneyi Gemlik çevresine yerleştirir. Kesin doğum yılı, yaşı, infaz günü ve infazın tam yeri doğrulanamadı. Turan — okudum · Demirtaş — okudum, s. 217, dn. 50 · Şentürk — okudum; sicil aktarım · Busbecq — okudum, c. I, s. 119–122
+
+Emir ve annesinden ayrılması: Busbecq, emri Süleyman’a, görevlendirmeyi İbrahim Paşa’ya bağlar; çocuğun gezinti bahanesiyle annesinden ayrıldığını anlatır. Hürrem’in telkini, araba ve çocuğun son sözleri de onun anlatısının parçalarıdır. Bunları doğrulayan özgün bir emir veya bağımsız görgü kaydı bulunmadı. Çocuğun öldürülmesi ile annesinden nasıl ayrıldığı aynı kanıt düzeyinde değildir. Busbecq — okudum · Demirtaş — okudum; ad ve ölüm kaydı için
+
+9) Tepkiler
+
+Askerin tepkisi ve sadaretin değişmesi: İdam ordugâhta üzüntü ve öfke yarattı. Rüstem Paşa azledildi, sadaret mührü ikinci vezir Kara Ahmed Paşa’ya verildi. 29 Eylül 1555’te Kara Ahmed Paşa idam edildi ve Rüstem yeniden sadrazam oldu. Azil ve dönüş farklı metinlerde sabittir; azlin ceza mı, askeri yatıştırma mı, yoksa Rüstem’i koruma hamlesi mi olduğu tartışmalıdır. Okudum: Busbecq, c. I, s. 118–120; Atçıl, s. 88, 91–94; Afyoncu; Emecen. Aktarım: Celâlzâde, vr. 436b–437a, 501b ve BA, A.RSK 1455, vr. 7, Atçıl üzerinden. Busbecq · Atçıl · Afyoncu · Emecen
+
+Taşlıcalı Yahyâ’nın mersiyesi: Şair, şehzadenin ölümünü yalnızca kişisel bir kayıp değil, hanedan ve ülke için bir sarsıntı olarak işler; aldatma temasını ve iktidar sahiplerine yönelik eleştiriyi şiirin merkezine koyar. Bu, dönemin tepkisinin belgesidir; mühür sahteciliğinin adlî kanıtı değildir. Yahyâ öldürülmedi. Rüstem’in ikinci sadaretinden sonra gözden düşmesi ve uzaklaştırılması edebiyat çalışmalarında anlatılır; yaptırımın hukukî adı ve tam tarihi için kesin konuşmadım. Yahyâ’nın 1582’de öldüğü kabul edilir; ölüm tarihi ve yeri konusunda farklı kayıtlar vardır. Şentürk — okudum · Bayram Ali Kaya — okudum · Atçıl — okudum, s. 91–93 · Çakır — makale özeti okundu
+
+1555’te Rumeli’de “Düzme Mustafa”: Mustafa olduğunu ileri süren bir kişi etrafında ayaklanma çıktı. Atçıl 1555 tarihini verir; Turan’ın Bayezid maddesi, Bayezid’in müdahalede ağır kaldığı ve olayın arkasında olduğu yolunda rivayet çıktığını kaydeder. Turan’ın Mustafa maddesindeki “bir yıl sonra” ifadesi, 1555 tarihlemesiyle birebir örtüşmez. Bayezid’in isyanı bizzat düzenlediğini gösteren bağımsız emir veya yazışma bulunmadı. Bu kişi, Yıldırım Bayezid’in oğlu olan XV. yüzyıldaki Mustafa Çelebi ile karıştırılmamalı. Atçıl — okudum · Turan, Bayezid — okudum · Turan, Mustafa — okudum
+
+10) Sonrası
+
+- Cihangir gerçekten üzüntüden mi öldü? 1553’te, yaklaşık 22 yaşında öldü. Emecen seferde babasının yanında olduğunu ve 27 Kasım’da Halep’te öldüğünü yazar. Busbecq II. Türk Mektubu’nda, İstanbul’a ulaşan ölüm haberi üzerinden korku, üzüntü ve hastalık arasında bir bağ kurar. Bu, bir tıbbî tespit değildir; olayın coğrafi çerçevesi bile iki anlatıda örtüşmez. “Mustafa’nın ardından öldü” sağlam; “sırf üzüntüden öldü” doğrulanamadı. Emecen — okudum · Busbecq — okudum, c. I, s. 178–180 · Altun — okudum
+- Mahidevran’ın Bursa yılları: Peirce kira ve geçim sıkıntısını, sonradan durumunun düzelmesini anlatır. Eğri’nin açılan makalesi, 23 Temmuz 1562 tarihli alışverişte kötü muamelenin önlenmesi emrini (Bursa sicili 92/240), 20 Ağustos 1563 tarihli geriye dönük kira ödemesi emrini (95/28) ve 1564’te ev alınmasına dair kaydı (93/179) verir. Borçların ödenmesini yalnızca II. Selim’in tahta çıkışına bağlamak doğru değil: kira emri Kanuni hayattayken verilmişti. Eğri ölüm için 1580, vasiyetin uygulanmasına ilişkin belge için 1581 verir; belge tarihini ölüm günü saymayın. Eğri — okudum; sicil asılları aktarım · Peirce — okudum, ilgili pasaj
+- Selim–Bayezid savaşı: Selim Konya’ya, Bayezid Amasya’ya nakledildi. Bayezid Mayıs 1559 sonunda Konya önlerinde yenildi ve Safevîlere sığındı. 1562’de Kazvin’de dört oğluyla birlikte öldürüldü. TDV’de Turan ve Emecen 23 Temmuz 1562 verir; Gülten’in elçilerin 16 Temmuz’da ulaştığı ve teslimden sonra derhal infaz yapıldığı şeklindeki anlatısı tarihi aynı açıklıkta doğrulamaz. Selim, Kanuni öldüğünde hayatta kalan oğlu olarak 1566’da tahta çıktı. Turan — okudum · Emecen — okudum · Gülten — okudum · TDV, Selim II — okudum
+- Kanuni pişman oldu mu? Emecen, sonradan üzüntü ve pişmanlık bildiren kaynaklar olduğunu söyler. Demirtaş, Âlî’nin anlatısında Yahyâ’nın eleştirisi ve kararın hata sayılması çizgisini inceler. Atçıl ise askerlerin Rüstem’in azlini pişmanlık işareti saymış olabileceğini, azlin siyasî bir işlev de görebileceğini belirtir. Kanuni’nin kendi elinden çıkmış bir pişmanlık beyanı veya ona güvenle atfedilebilecek birebir söz bulunamadı. Emecen — okudum · Demirtaş — okudum, s. 223–225; Âlî aktarım · Atçıl — okudum, s. 91–94
+
+11) Tartışma noktaları (iki taraflı)
+
+| Soru | Bir okuma | Diğer okuma ve sınır |
+|---|---|---|
+| (a) Saray oyunu mu, Kanuni’nin kararı mı? | Navagero, Hürrem ile Rüstem’in veraset siyasetini idamdan önce kaydetti; Gökbilgin’in yayımladığı ihbar Rüstem’i sahtecilikle suçlar. Turan ve Afyoncu tertibe ağırlık verir. | Atçıl, askerî bağlılığın padişah açısından oluşturduğu riski ve Rüstem’in geri dönüşünü öne çıkarır. Saray etkisi ile kararın Kanuni’ye ait olması aynı anda doğru olabilir. Navagero · Gökbilgin · Atçıl |
+| (b) İsyan hazırlığı mı, iftira mı? | Ayas Paşa mektubu, Venedik temasları ve askerî destek, Mustafa’nın pasif bir aday olmadığını gösterir; Emecen, padişahı çekilmeye zorlama fikrini ciddiye alır. | Ayas’a atfedilen metin babanın ölümünden sonrası için destek ister; Navagero raporunun yazıldığı tarihe kadar babaya karşı bir teşebbüs görmez. İran iddiasının doğrulanmaması bütün siyasî girişimleri ortadan kaldırmaz. Demirtaş · Atçıl · Emecen |
+| (c) Devleti korumak için oğlunu feda etmek zorunda mıydı? | 1512 emsali ve yeniçerilerin siyasî ağırlığı, Süleyman’ın iç çatışma riskini ciddiye almasını anlaşılır kılar. Celâlzâde ve Âlî’nin kayıtlarında kararın meşruiyetine ilişkin dönemin gerekçeleri görülebilir. | Bir riskin mevcut olması, ölüm emrinin tek mümkün seçenek olduğunu kanıtlamaz. Taşlıcalı Yahyâ’nın mersiyesi, karara itirazın bugünden geçmişe yansıtılmış bir tutum olmadığını gösterir. Atçıl · Demirtaş · Şentürk |
+| (d) Mustafa padişah olsaydı Osmanlı’nın kaderi değişir miydi? | Trevisano, Mustafa tahta çıksaydı askerî desteği Hristiyan güçlere karşı yeni bir sefer yönünde kullanabileceğini düşünüyordu. Bu, bir dönem diplomatının tahmini; gerçekleşmiş bir program değil. Aktarım: Trevisano, s. 173, Atçıl s. 77 üzerinden. | Atçıl desteğin ve iktidar mücadelesinin belgelenebilir tarafını inceler; alternatif bir saltanatın sonucunu tespit etmez. İncelenen beş tarihçiden birine “Osmanlı’nın kaderi kesin değişirdi” veya “bu spekülasyondur” diye doğrulanmamış bir söz atfetmedim. İkinci görüş burada yöntemsel sınırdır: destekten gelecekteki yönetim başarısı çıkarılamaz. Atçıl — okudum |
+
+12) Tanık ve en acı gerçek
+
+| Kişi veya kayıt | Somut anlatım ve tanıklığın sınırı |
+|---|---|
+| Navagero, elçi | İdamdan önce Mustafa’nın Amasya’daki itibarı, yeniçerileri karşılayışı ve onların taht tercihi. Otağ gününün tanığı değil. Okudum: Relazione, Şubat 1553, s. 77–79. Metin |
+| Anonim Venedik sefer anlatısının yazarı | Askerin Amasya’ya gidişi, uyarı, otağ ve kamp tepkisi. Seferi yakından izlediği düşünülür; kimliği, kaleme alınışının kesin yılı ve otağın içinde olup olmadığı doğrulanamadı. Aktarım: Relazione Anonima, s. 203–204, 208–213, Atçıl üzerinden. Atçıl — okudum |
+| Celâlzâde, Osmanlı bürokratı ve tarihçisi | İdamdan sonra divanda Rüstem’den mührün alınıp Kara Ahmed’e verilmesi. Aktarım: Tabakāt, vr. 436b–437a; iç odanın görgü tanığı olduğuna dair doğrulama yok. Atçıl — okudum, s. 88 |
+| Busbecq, Habsburg elçisi | Otağ, naaş, fetva ve çocuk için etkili fakat yer yer tek kalan anlatı. 1553’te orada değildi. 1881 neşri ilk mektubu 1 Eylül 1555 olarak tarihler; editörler Latin baskılardaki 1554 kaydının düzeltilmesini açıklar. Okudum: c. I, s. 58, 110–122, 173. Busbecq |
+| Taşlıcalı Yahyâ, asker-şair; yeniçeri dilekçeleri | Mersiye olayın hemen ardından siyasal ve edebî tepkiyi yansıtır. Dilekçeler ise yaklaşık 1558 veya sonrasında Mustafa’ya desteği askerlerin kendi toplu başvurularında gösterir. İkisi de otağın içindeki son dakikaların görgü kaydı değildir. Okudum: Şentürk’ün neşrinin ilgili pasajları; Uzunçarşılı, s. 191–200. Şentürk · Belleten |
+
+En acı belgeli ayrıntı: Mustafa’nın ölümünden yıllar sonra Bursa’da Mahidevran’ın hanesi için parasıyla et, ekmek ve başka temel ihtiyaçları alabilmesinin engellenmemesi yönünde emir verilmesi gerekmişti. Ardından ev sahipleri, kira alamadıklarını bildirerek divana başvurdu; 1563 tarihli emir, ödenmemiş kiraların hesaplanıp karşılanmasını istedi. Burada elimizde birinin son sözleri değil, geçim sıkıntısını kayda geçiren idarî belgeler var. Okudum: Eğri’nin yayımladığı sicil aktarımları ve Peirce’in ilgili pasajı. Aktarım: Bursa sicili 92/240 ve 95/28, Eğri üzerinden. Eğri · Peirce
+
+13) Sonuç ve bugün
+
+| Kişi | Sonu |
+|---|---|
+| Mustafa ve oğlu Mehmed | Mustafa 1553’te öldürüldü ve Bursa’ya defnedildi. Küçük oğlu da ardından öldürüldü; bugünkü türbedeki kimliği belirsiz sandukayı kesin biçimde ona ait göstermeyin. Turan — okudum · Rota Bursa — okudum |
+| Süleyman | Saltanatı devam etti; 1566’da Sigetvar seferinde öldü. Emecen — okudum · Selim II — okudum |
+| Hürrem ve Mihrimah | Hürrem 1558’de İstanbul’da öldü; Süleymaniye’ye defnedildi. Mihrimah saraydaki nüfuzunu sürdürdü ve 1578’de öldü. Baltacı — okudum · Kaçar — okudum |
+| Rüstem ve Kara Ahmed | Kara Ahmed 1555’te idam edildi. Rüstem geri döndü ve 1561’de görevdeyken öldü. Atçıl — okudum · Afyoncu — okudum · Emecen — okudum |
+| Mahidevran, Cihangir, Bayezid, Selim | Mahidevran’ın Bursa’daki maddî durumu düzeldi; daha sonra oğlunun türbesine defnedildi. Cihangir 1553’te, Bayezid 1562’de öldü. Selim 1566–1574 arasında hüküm sürdü. Eğri — okudum · Emecen — okudum · Selim II — okudum |
+| Ebüssuûd ve otağ görevlileri | Ebüssuûd 1574’te öldü; bu biyografik bilgi, tartışmalı fetvayı doğrulamaz. Otağ görevlilerinin eksiksiz kimlik listesi ve sonraki akıbeti doğrulanmadı. Ebüssuûd — okudum · Atçıl — okudum |
+
+Türbe bugün: Bursa’nın Osmangazi ilçesinde, Muradiye Külliyesi’nde. Hakkı Önkal, 1571 tarihli inşa emirleri ve 981/1573 tarihli kitabe üzerinden yapının II. Selim zamanında tamamlandığını gösterir. Bursa Büyükşehir Belediyesi 2013–2014 restorasyonunu ve sıva altında kalan özgün kalem işlerinin açığa çıkarıldığını belgeliyor. Kültür Portalı türbeyi ziyaret noktası olarak listeliyor; anlık açılış saati doğrulanmadı. Okudum: Önkal, s. 115–123; Bursa Büyükşehir Belediyesi; Kültür Portalı. Önkal · Rota Bursa · Kültür Portalı
+
+Bugünkü anma: Muradiye’de 2023 ve 2025’te düzenlenen iki ayrı yıldönümü programında dua, mevlit ve lokma ikramı kaydedildi. Bu haberleri yalnızca modern anmanın kanıtı olarak kullandım, XVI. yüzyıl olaylarının kaynağı olarak değil. İki etkinlik, bütün halkın ortak bir tarih yorumuna sahip olduğunu göstermez. 2023 anması — okudum · 2025 anması — okudum
+
+14) Görsel listesi
+
+Kurgu için en güvenli üçlü: 1558 tarihli Mustafa–Süleyman minyatürü → yaklaşık 1588 tarihli Hünernâme’de otağ önündeki naaş → 2018 tarihli türbe içi. Böylece şehzadenin yaşamı, ölümünün sonraki Osmanlı tasviri ve bugünkü mekân üç ayrı tarihle gösterilir.
+
+| İstenen görsel | Ne gösteriyor, ne zaman yapıldı? | Dosya ve hak durumu |
+|---|---|---|
+| Mustafa minyatürü | Babasıyla 1548’deki bir karşılaşmayı konu alan detay; minyatür 1558, Süleymannâme, vr. 477b. | Mustafa with his father, 477b_with_his_father_S%C3%BCleyman_in_1548._Sulaymannama,_477b.jpg) — Kamu malı, PD-Art. |
+| Mustafa’nın Avrupa portresi | André Thévet’nin kitabındaki Mustafa tasviri; 1584, c. III, s. 652. Yaşamından yapılmış portre olduğu gösterilmedi. | Şehzade Mustafa.jpg — Kamu malı, PD-Art. |
+| İdam sahnesi, Avrupa gravürü | Claude-Augustin Duflos, Noël Hallé tasarımından; Guer’in 1747 Paris baskısı, c. II, s. 470a. Olaydan yaklaşık iki yüzyıl sonra. | Mort de Mustapha.jpg — Kamu malı, PD-Art. |
+| Otağ ve naaş, Osmanlı minyatürü | İdamın kendisini değil sonrasını gösterir. Hünernâme II, Topkapı, Hazine 1524, vr. 168b; dosyada XVI. yüzyıl, cildin bitişi yaklaşık 1588. | Hunername 168b Mustafa.jpg — Kamu malı, PD-Art. Cilt tarihlemesi |
+| Kanuni | Profil portresi, Titian çevresine atfedilir; 1530’lar. Kunsthistorisches Museum, GG 2429. | Suleiman the Magnificent of the Ottoman Empire.jpg — Kamu malı, PD-Art. |
+| Hürrem | La Sultana Rossa, Titian atölyesine atfedilen kadın portresi. Commons tarihi yaklaşık 1515–1520; Hürrem’le özdeşliği kesin değil. Ringling Müzesi, SN58. | La Sultana Rossa.jpg) — Kamu malı, PD-Art. Ekranda “Hürrem’e atfedilen portre”. |
+| Rüstem | Süleymannâme, vr. 498b; XVI. yüzyıl. Elkas Mirza’nın hediyelerinin kabulü sahnesindeki figür muhtemelen Rüstem. Kesin kimlikli portre bulunamadı. | Ruestem presumably.jpg — Kamu malı. |
+| Mihrimah | Cameria, Titian sonrası kopya; 1600–1699, National Trust 996348. Olaydan en az birkaç on yıl sonra. | Cameria — National Trust_(after)-_Cameria,_Daughter_of_Suleiman_the_Magnificent-_996348_-_National_Trust.jpg) — Commons’ta Kamu malı, PD-Art etiketi; dosya ayrıca kaynak kurumun kullanım şartlarına işaret ediyor. |
+| Cihangir | Kesin kimlikli, uygun hak durumuna sahip portre bulunamadı. | Başka şehzadenin portresini kullanmayın. |
+| Şah Tahmasb | Cristofano dell’Altissimo, 1552–1568, Uffizi; üzerinde “Tammas Pers” yazılı. | Portrait of Shah Tahmasp I — Kamu malı, PD-Art. |
+| Ebüssuûd | Kesin kimlikli ve uygun hak durumuna sahip portre bulunamadı. | 1566 tarihli dua talebi mektubunu 1553 fetvası diye göstermeyin. |
+| Busbecq | 1620 tarihli, ölümünden sonra yayımlanmış portre. Commons’ın kaynağı Travelogues koleksiyonudur. | Portrait of Augerius Gilsenius Busbequius – 1620.jpg — Kamu malı etiketi. Özel arşivden yüklenen 1557 kopyası listeye alınmadı. |
+| 1553 Nahçıvan seferi | Doğrudan 1553 sefer sahnesi olduğu ve yeniden kullanım hakkı birlikte doğrulanan bağımsız görsel bulunamadı. | Otağ için yukarıdaki Hünernâme kullanılabilir; etiketi “1553 olayının yaklaşık 1588 tarihli tasviri” olmalı. |
+| Yeniçeriler / ocak bağlamı | Süleymannâme, yaklaşık 1558; yeniçeri teşkilâtına giden süreçte devşirme kaydı. 1553’te tepki gösteren askerleri resmetmez. | Janissary Recruitment in the Balkans-Suleymanname.jpg — Kamu malı. |
+| Eski Amasya | Robert Ker Porter, View of Amassia, levha 87, 1821; olaydan yaklaşık üç yüzyıl sonra. Tisch Library nüshasından. | View of Amassia_(14591336968).jpg) — Kamu malı eser; dijital kayıttaki beyan “bilinen telif kısıtı yok”. |
+| Eski Manisa | Robert Walsh–Thomas Allom yayını, şehir ve Spil Dağı, 1836; olaydan yaklaşık üç yüzyıl sonra. | The City of Magnesia, and Mount Sipylus — Kamu malı, PD-Art. |
+| Konya Ereğlisi ovası | Volker Höhfeld, 9 Nisan 1984, Dinek’ten ova görünümü. Aktepe’nin doğrulanmış çekimi değil. | Dinek 09 04 1984 Konya-Ereğli Ovası.jpg — CC BY-SA. |
+| Bursa Muradiye | Bernard Gagnon, külliye görünümü, 3 Haziran 2014. | Muradiye Complex 01.jpg — CC BY-SA. |
+| Mustafa Türbesi | Dick Osseman, iç mekân, İznik çinileri ve kalem işi, 12 Ekim 2018. | Bursa Şehzade Mustafa Türbesi 7987.jpg — CC BY-SA. |
+
+Yayın notu: CC BY-SA görsellerde üreticiyi ve dosyayı belirtin, dosya sayfasındaki lisans bağlantısını ekleyin ve kırpma gibi değişiklikleri yazın. Açılan metinde lisansın sürüm numarası görünmeyen dosyalara sürüm numarası uydurmadım. Commons’ın PD-Art işareti ile bir müzenin kendi sitesinden sağladığı fotoğrafın kullanım koşulları aynı şey olmayabilir.
+
+15) Doğrulanamayanlar
+
+1. Mustafa’nın Konya sancak beyliği ve bu göreve ait tayin kaydı.
+2. Tahmasb’a gönderildiği söylenen mektubun aslı, Şah’ın cevabının aslı ve sahte olduğu söylenen mühür.
+3. E. 5103 ihbarının kesin tarihi, yazarı ve sahteciliğin gerçekleştiğinin bağımsız ispatı.
+4. Ayas Paşa yazışmasının kesin yılı ve iki tarafın mühürlü özgün nüshaları.
+5. Kanuni’nin kararını Yavuz örneğine bağlayan kendi beyanı veya Hürrem, Rüstem ya da Mihrimah’ın bu emri verdirdiğini gösteren doğrudan talimat.
+6. Ebüssuûd’a atfedilen fetvanın aslı ve köle örneğinin bağımsız bir Osmanlı kaydı.
+7. Uyarıyı kimin gönderdiği, okun gerçekten atılıp atılmadığı ve şehzadenin kesin cevabı.
+8. Otağdaki kesin görevli sayısı, Kanuni’nin bulunduğu yer, bakıp bakmadığı ve son sözler.
+9. Halının İran menşeli olduğu ve bu nedenle seçildiği iddiasının bağımsız ispatı.
+10. Mustafa’nın yanında öldürülenlerin tam listesi ve görev dağılımı; küçük Mehmed’in kesin yaşı, gün ve yeri, annesinden ayrılış biçimi ve özgün infaz emri.
+11. Cihangir’in tıbbî ölüm nedeni, Kanuni’nin kendi ağzından belgeli pişmanlık sözü ve Bayezid’in 1555 ayaklanmasını hazırladığı iddiası.
+12. İncelenmiş belirli bir dizi bölümüne bağlanabilecek sahne karşılaştırması ve Mustafa’nın tahta çıkması halinde imparatorluğun nasıl değişeceğine ilişkin doğrulanabilir sonuç. Dizilerden geldiği varsayılan ayrıntıları, bölüm ve sahne kontrolü olmadan bir diziye atfetmedim.
+
+16) Kontrol özeti
+
+Bu sayımda kontrol birimi, tek tek her kelime veya tarih değil, videoda bağımsız bir cümle olarak kullanılabilecek bir iddia kümesi. Görsel satırları ve kaynakça künyeleri ayrı tutuldu.
+
+| Kontrol sonucu | Sayı | Kapsam |
+|---|---:|---|
+| Kontrol edilen tarihsel iddia kümeleri | 30 | Aşağıdaki üç gruptaki 10 + 8 + 12 küme. |
+| Çekirdeği farklı tanıklık veya belge hatlarıyla desteklenen | 10 | Doğum/anne; Manisa–Amasya görev sırası; asker desteği; 1512 emsali; Ereğli’de emirle ölüm; otağ dışında naaş anlatısı; ilk azil ve sadaret değişimi; ikinci sadaret; Bursa’daki defin ve türbe; Selim–Bayezid çatışması ve veraset sonucu. Bu sayım, ilgili bütün ayrıntıların çift kaynaklı olduğu anlamına gelmez. |
+| Tek ana kaynak veya metin geleneğiyle bırakılan | 8 | Membré’nin cuma gözlemi; E. 5103’teki sahte mühür suçlaması; Ayas yazışmasının metni; fetvanın köle örneği; okla uyarı; Şah Bey–Rıdvan Bey adlandırması; çocuğun annesinden ayrılış hikâyesi; Trevisano’nun alternatif sefer tahmini. |
+| “Doğrulanamayanlar”a taşınan | 12 | Bölüm 15’teki numaralı kümeler. Kaynağına erişilemeyen kesin söz ve diyaloglar Shorts metnine alınmadı. |
+
+Bağlantı kontrolü: Tarihsel kanıt olarak kullanılan açık metinler ve listelenen Commons dosya sayfaları açıldı. Şu başvuruların ilgili metni açılmadı veya okunabilir biçimde dönmedi: Turan kitabının çevrimiçi kopyası, Peirce’in doğrudan PDF’si, Ringling’in eser kataloğu, Bursa Belediyesi dergi PDF’si ve alternatif Kara Ahmed Paşa maddesi. Peirce için okunabilen dijital metin, türbe için Önkal ve Rota Bursa, Kara Ahmed için Atçıl–Afyoncu–Emecen kullanıldı. Venedik, Topkapı, Beyazıt ve Bursa sicil referansları, fiziksel asılları açılmış gibi sayılmadı.
+
+17) Kaynakça
+
+Dönemin metinleri, belge neşirleri ve sonradan yazılan kronikler
+
+- Navagero, Bernardo. Şubat 1553 tarihli Osmanlı raporu, Eugenio Albèri (haz.), Relazioni degli ambasciatori veneti al Senato, III. seri, c. I, Firenze, 1840, özellikle s. 77–79. Okudum: ilgili OCR pasajı. Dijital metin
+- Trevisano, Domenico. 15 Ekim 1553 tarihli rapor, Archivio di Stato di Venezia, Consiglio di Dieci, Dispacci Costantinopoli, busta 2, vr. 37r–v; 1554 sonu Relazione, Albèri neşri, III. seri, c. I, Firenze, 1840, kullanılan s. 166, 173, 175–176. Aktarım: Atçıl, s. 77–79, 89–94. Arşiv atıflarını veren çalışma
+- Anonim. “Relazione Anonima della Guerra di Persia dell’anno 1553 e di Molti Altri Particolari”, Albèri (haz.), Relazioni, III. seri, c. I, Firenze, 1840, s. 193–269; kullanılan s. 203–204, 208–214. Olay 1553; yazım yılı kesin değil. Aktarım: Atçıl. İlgili atıflar
+- Busbecq, Ogier Ghiselin de. The Life and Letters of Ogier Ghiselin de Busbecq, haz. Charles Thornton Forster ve F. H. Blackburne Daniell, Londra, 1881, c. I, s. 58, 110–122, 173, 178–180. I. mektup neşirde 1555 tarihli; Cihangir anlatısı II. mektupta. Okudum: İngilizce neşrin ilgili pasajları. Project Gutenberg
+- Celâlzâde Mustafa Çelebi. Tabakātü’l-memâlik ve derecâtü’l-mesâlik, XVI. yüzyıl ortası; Petra Kappert (haz.), Geschichte Sultan Süleymān Ḳānūnīs von 1520 bis 1557, Wiesbaden: Franz Steiner, 1981. Kullanılan yapraklar: Atçıl’da 436b–437a, 438b, 501b; Demirtaş’ın nüsha atfında olayın gerekçesi 353b. Aktarım: Atçıl ve Demirtaş; farklı varak numaraları tek nüsha gibi eşitlenmedi. Atçıl · Demirtaş
+- Gelibolulu Mustafa Âlî. Künhü’l-ahbâr, XVI. yüzyıl sonu; Atçıl’ın atıf yaptığı nüshada vr. 324a–b, 326a, 337a. Aktarım: Atçıl ve Demirtaş. Atçıl · Demirtaş
+- Dizfûlî Münşeâtı. Beyazıt Devlet Kütüphanesi, Veliyyüddin Efendi 2735, vr. 100a–100b ve devamı. Aktarım: Turan ve Demirtaş. Turan, Şerafettin. Kanunî’nin Oğlu Şehzâde Bayezid Vak’ası, Ankara: TTK, 1961, s. 24, 26, 181–183. Aktarım: Atçıl, s. 78. Turan’ın yazma atfı · Atçıl
+- De Selve’nin II. Henri’ye mektubu, Ernest Charrière (haz.), Négociations de la France dans le Levant, Paris: Imprimerie Nationale, 1848, c. II, s. 288–289. Aktarım: Atçıl. İlgili atıf
+- İpçioğlu, Mehmet. Kanuni Sultan Süleyman’ın Nahçıvan Seferi, Ankara: Nobel, 2003, s. 62, 67–68. Aktarım: Atçıl. İlgili atıflar
+
+Akademik çalışmalar ve ansiklopedi maddeleri
+
+- Atçıl, Zahit. “Why Did Süleyman the Magnificent Execute His Son Şehzade Mustafa in 1553?”, Osmanlı Araştırmaları, 48 (2016), s. 67–103. Okudum. Makale
+- Gökbilgin, M. Tayyib. “Rüstem Paşa ve Hakkındaki İthamlar”, Tarih Dergisi, 8, sy. 11–12, s. 11–50, özellikle 24–26, 38–43. Dergi sayfası cildi 1956, bazı bibliyografyalar 1955 olarak verir; 2011 dijital yükleme tarihidir. Okudum. Makale ve vesika neşri · Dergi kaydı
+- Demirtaş, Funda. “Şehzade Mustafa’nın Öldürülmesi – Tahlilî Bir Yaklaşım –”, Bilimname, XVIII, 2010/1, s. 205–227. Okudum. Makale
+- Uzunçarşılı, İsmail Hakkı. “Şehzade Mustafa’nın Ölümünde Medhali Olan Vezir-i Âzam Rüstem Paşa’nın İkinci Sadaretinde Yeniçerilerin Ağalarından Şikâyeti Havi Kanunî Sultan Süleyman ile Rüstem Paşa’ya Pek Ağır Mektupları”, Belleten, 31/ 122 (1967), s. 191–200. Okudum. Makale ve belgeler
+- Peirce, Leslie P. The Imperial Harem: Women and Sovereignty in the Ottoman Empire, New York: Oxford University Press, 1993. İlgili pasajlar dijital metinden okundu; s. 58–63, 79–86 atıfları Atçıl üzerinden, kesin sayfa eşlemesi sınırlı. Dijital metin
+- Şentürk, Ahmet Atillâ. Yahyâ Beğ’in Şehzâde Mustafa Mersiyesi yahut Kanunî Hicviyesi, İstanbul: Enderun, 1998. Olay ve mersiye pasajları okundu; OCR’da basılı sayfalar güvenle eşleştirilemedi. Dijital metin
+- Eğri, Sadettin. “Mahidevran (Gülbahar) Sultan ve Itıknâmesi”, Uludağ Üniversitesi Fen-Edebiyat Fakültesi Sosyal Bilimler Dergisi, 19/ 30 (2016/1), s. 41–56. Okudum. Makale
+- Gülten, Sadullah. “Kanuni’nin Maktûl Bir Şehzadesi: Bayezid”, ODÜ Sosyal Bilimler Araştırmaları Dergisi, 3/ 6 (2012), s. 197–204. Okudum. Makale
+- Önkal, Hakkı. “Şehzade Mustafa Türbesinin Düşündürdükleri”, Türk Dünyası İncelemeleri Dergisi, sy. 2 (1997), s. 115–123. Okudum. Makale
+- Turan, Şerafettin. “Mustafa Çelebi”, TDV İslâm Ansiklopedisi, açılan baskı kaydı 2020, c. 31, s. 290–292; “Bayezid, Şehzade”, 1992, c. 5, s. 230–231. Okudum. Mustafa · Bayezid
+- Emecen, Feridun. “Süleyman I”, TDV İslâm Ansiklopedisi, 2010, c. 38, s. 62–74; “Selim I”, 2009, c. 36, s. 407–414. Okudum. Süleyman · Selim I
+- Afyoncu, Erhan. “Rüstem Paşa”, TDV İslâm Ansiklopedisi, 2008, c. 35, s. 288–290. Okudum. Ayrıca HT Bilim Tarih Felsefe, 12 Ekim 2025 tarihli söyleşi, ilgili zamanlar 1:05–2:02, 4:35–4:55; döküm okundu. Madde · Söyleşi
+- Baltacı, Cahit. “Hürrem Sultan”, TDV İslâm Ansiklopedisi, 1998, c. 18, s. 498–500. Kaçar, Mustafa. “Mihrimah Sultan”, açılan baskı kaydı 2020, c. 30, s. 39–40. Okudum. Hürrem · Mihrimah
+- Kaya, Bayram Ali. “Taşlıcalı Yahyâ”, TDV İslâm Ansiklopedisi, 2011, c. 40, s. 156–157. Altun, Ara. “Cihangir Camii”, 1993, c. 7, s. 539–540. Ertuğ, Zeynep Tarım. “Hünernâme”, 1998, c. 18, s. 484–485. Okudum. Yahyâ · Cihangir Camii · Hünernâme
+- TDV İslâm Ansiklopedisi. “Selim II”, 2009, c. 36, s. 414–418; “Ebüssuûd Efendi”, 1994, c. 10, s. 365–371; “Fetâvâ-yı Ebüssuûd Efendi”, 1995, c. 12, s. 441–443. Okudum. Selim II · Ebüssuûd · Fetâvâ
+
+Güncel mekân ve anma kayıtları
+
+- Bursa Büyükşehir Belediyesi, Rota Bursa. “Şehzade Mustafa Türbesi”, tarihsiz çevrimiçi mekân kaydı. Okudum. Belediye kaydı
+- Bursa İl Kültür ve Turizm Müdürlüğü. “Şehzade Mustafa Türbesi – Bursa”, Kültür Portalı, 2013, güncelleme 2020. Okudum. Kültür Portalı
+- Habertürk Yerel Haberler, 6 Ekim 2023, 470. yıldönümü haberi; Söz Bursa, 6 Ekim 2025, 472. yıldönümü haberi. Okudum. 2023 kaydı · 2025 kaydı
+
+Genspark Derin Araştırma Raporu — Model: ChatGPT

@@ -103,3 +103,17 @@ assets/yedek, kontrol.py karşılaştırma havuzunda DEĞİL (kullanılmamış g
 | 192_soba_ilan_1932.jpg | Soba ilanı, Milliyet 3.12.1932 | Şakir Zümre, fabrika, soba, Haliç | İÜ Gazeteden Tarihe Bakış | dönem gazetesi, fotoğrafçı adı yok | #192 araştırması |
 | 192_tan_manset_1937.jpg | Tan manşeti 4.2.1937 | Şakir Zümre, fabrika, soba, Haliç | İÜ Gazeteden Tarihe Bakış | dönem gazetesi, fotoğrafçı adı yok | #192 araştırması |
 | 192_vakit_manset_1932.jpg | Vakit sayfası 10.1.1932 | Şakir Zümre, fabrika, soba, Haliç | İÜ Gazeteden Tarihe Bakış | dönem gazetesi, fotoğrafçı adı yok | #192 araştırması |
+| 192_sutluce.jpg | Sütlüce Mezbahası, 1926-29 (fabrika DEĞİL) | Haliç, Sütlüce | File:Sütlüce Mezbahası (1926-1929) (8).jpg | Public domain | #192 araştırması tur 1 |
+| 192_halic1955.jpg | Haliç, 1955 | Haliç, İstanbul | File:View of the Golden Horn in Istanbul, Turkey, in 1955.jpg | Public domain | #192 araştırması tur 1 |
+| 192_breguet.jpg | Breguet 19 ve yerde bombalar (Sabiha Gökçen uçağı, SORULU) | uçak, bomba | File:Sabiha Breguet 19.jpg | Public domain | #192 araştırması tur 1 |
+| 192_marshall_haydarpasa.jpg | Haydarpaşa Garı Marshall Planı panosu | Marshall, ABD yardımı | File:Marshall Plan, Haydarpaşa railway station.jpg | Public domain | #192 araştırması tur 1 |
+| 192_film_k29.jpg | Boğaz (film karesi, 1948) | Türkiye 1948, film | File:Marshall Plan - Orientation -Turkey NAID-36095-1949.ogv | Public domain | #192 araştırması tur 1 |
+| 192_film_k47.jpg | kıyıda balıkçılar (film karesi, 1948) | Türkiye 1948, film | File:Marshall Plan - Orientation -Turkey NAID-36095-1949.ogv | Public domain | #192 araştırması tur 1 |
+| 192_film_k55.jpg | Türk askerleri (film karesi, 1948) | Türkiye 1948, film | File:Marshall Plan - Orientation -Turkey NAID-36095-1949.ogv | Public domain | #192 araştırması tur 1 |
+| 192_film_k58.jpg | Türk subayları masada (film karesi, 1948) | Türkiye 1948, film | File:Marshall Plan - Orientation -Turkey NAID-36095-1949.ogv | Public domain | #192 araştırması tur 1 |
+| 192_film_k64.jpg | uçak (film karesi, 1948) | Türkiye 1948, film | File:Marshall Plan - Orientation -Turkey NAID-36095-1949.ogv | Public domain | #192 araştırması tur 1 |
+| 192_film_k66.jpg | havaalanında kalabalık (film karesi, 1948) | Türkiye 1948, film | File:Marshall Plan - Orientation -Turkey NAID-36095-1949.ogv | Public domain | #192 araştırması tur 1 |
+| 192_film_k70.jpg | masada imza atan kişi (kim belirsiz) (film karesi, 1948) | Türkiye 1948, film | File:Marshall Plan - Orientation -Turkey NAID-36095-1949.ogv | Public domain | #192 araştırması tur 1 |
+| 192_film_k100.jpg | Haliç kıyısı (film karesi, 1948) | Türkiye 1948, film | File:Marshall Plan - Orientation -Turkey NAID-36095-1949.ogv | Public domain | #192 araştırması tur 1 |
+| 192_film_k137.jpg | ABD bayraklı bot (film karesi, 1948) | Türkiye 1948, film | File:Marshall Plan - Orientation -Turkey NAID-36095-1949.ogv | Public domain | #192 araştırması tur 1 |
+| 192_film_k141.jpg | Haliç kayıkları, cami (film karesi, 1948) | Türkiye 1948, film | File:Marshall Plan - Orientation -Turkey NAID-36095-1949.ogv | Public domain | #192 araştırması tur 1 |

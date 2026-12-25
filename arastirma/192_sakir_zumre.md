@@ -1,7 +1,8 @@
 # #192 Şakir Zümre: bomba ve soba yapan fabrika — araştırma notu (Hesap 3, 25.12.2026)
 
 ## Görsel özeti
-Adaylar: gazetelerden kesilen 9 (hepsi kullanılabilir, 3'ü yazılı belge: soba ilanı, Tan manşeti, Vakit sayfası), elenen 0. Commons taraması YAPILMADI (TEK1 onayı bekliyor). Depoda ayrıca tekrar adayları var (134_halic_1937, 098_filo_malta1936, 069_corum, 141_a20_sdasm, 099_nud36, 087_halic_vapurlar). Gereken: 90-120 sn için ~18-22 sahne. Eksik: bomba, bombardıman uçağı, 1945 sonrası, ABD yardımının gelişi, soba yanan ev, Metaksas.
+Adaylar: 9 gazete görseli + tur 1 taraması (96 Commons dosyası + 144 film karesi, hepsi panoda bakıldı) içinden 17 = 26 aday. Kullanılabilir 24 (3 belge); 2 sorulu: 12 numara (Sabiha Gökçen'in uçağı ve yerde bombalar; Dersim çağrışımı riski) ve 24 numara (film karesindeki kişi belirsiz). Tekrar taraması: 15 dosya, 0 tekrar (He 111, Metaksas, Truman, Missouri henüz tam boy indirilmedi, ad taraması 0). Tarama EKSİK: 1/24 sorgu cevapsız (Turkish army 1940 Bosphorus). Depoda 6 tekrar adayı. Gereken ~18-22 sahne. Eksik: soba yanan ev, bomba üretimi.
+Film: Commons "Marshall Plan - Orientation - Turkey" 1948/49 (ABD ordusu yapımı, kamu malı; karede MCMXLVIII). 10 numara Sütlüce Mezbahası'dır, fabrika DEĞİL.
 Kaynak dosyalar: assets/yedek/192_*.jpg (İÜ Gazeteden Tarihe Bakış). Dönem gazetesi, fotoğrafçı adı yazmıyor; yayımından 70 yıl geçmiş (1932, 1935, 1937).
 1 Şakir Zümre portresi (Vakit 1932, küçük ve yumuşak: 226x221 px) | 2 soba (Vakit 1932) | 3 fabrika içi, çalışanlar (Vakit 1932) | 4 fabrika dışı (Vakit 1932) | 5 fabrika, adı duvarında (Tan 1937) | 6 fabrika (Cumhuriyet 1935) | 7 soba ilanı (Milliyet 1932) | 8 Tan manşeti 1937 | 9 Vakit sayfası 1932
 
