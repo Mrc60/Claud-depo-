@@ -1,4 +1,6 @@
-- 191: TEK1 13:48 iki kapağı gönderdi (assets/kapak/191), set arastirma/set191.txt hazır (0 hata); yayın saati ve video onayı TEK1den bekleniyor. Hesap: 3
+ONAY 191 yayın planı: TEK1 25.12 kart "Bugün 19:50 (Önerilen)" (video tamam; 5 platform, iki kapak). Hesap: 3
+- 191 PLANLANDI: 25.12.2026 19:50, Zernio 6b2e4a569c65f30b6d602263 (YT, TT, IG, FB, Pinterest); YT/IG/FB ilk yorum alanında kapanış sorusu; TikTok sorusu 19:57 görevle. Hesap: 3
+- 191: TEK1 13:48 iki kapağı gönderdi (assets/kapak/191), set arastirma/set191.txt hazır (0 hata); video onaylı, yayın 19:50. Hesap: 3
 - 191 kapak: TEK1 25.12 13:40 "2" → ESİR GİTTİLER / KÖR DÖNDÜLER; kapak renk: ilaçlı su yeşili #6FA58A / koyu petrol #1F3B44; ton soluk su yeşili ve soğuk gri. Hesap: 3
 ONAY 191 video: TEK1 12:27 "Başlat" (sahne panosu v1 olduğu gibi: 7 tekrar, temsili 2-9-13, renkli 18-23). Hesap: 3
 #191: ses alındı (135,6 sn), transkript tamam, sahne listesi arastirma/191_sahne_listesi.md; video r295 hazır (0 hata), TEK1 onayı ve kapak başlığı bekleniyor; kapak görselleri 146_yarali_tahliye, 191_dikenli_tel, 191_seref_osmanli. Hesap: 3
