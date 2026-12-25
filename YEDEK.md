@@ -117,3 +117,14 @@ assets/yedek, kontrol.py karşılaştırma havuzunda DEĞİL (kullanılmamış g
 | 192_film_k100.jpg | Haliç kıyısı (film karesi, 1948) | Türkiye 1948, film | File:Marshall Plan - Orientation -Turkey NAID-36095-1949.ogv | Public domain | #192 araştırması tur 1 |
 | 192_film_k137.jpg | ABD bayraklı bot (film karesi, 1948) | Türkiye 1948, film | File:Marshall Plan - Orientation -Turkey NAID-36095-1949.ogv | Public domain | #192 araştırması tur 1 |
 | 192_film_k141.jpg | Haliç kayıkları, cami (film karesi, 1948) | Türkiye 1948, film | File:Marshall Plan - Orientation -Turkey NAID-36095-1949.ogv | Public domain | #192 araştırması tur 1 |
+| 193_mustafa_kanuni_1548.jpg | Mustafa (detail) with his father Süleyman in 1548. Sulaymannama, 477b | #193 | File:Mustafa (detail) with his father Süleyman in 1548. Sulaymannama, 477b.jpg | Public domain | #193 araştırması |
+| 193_hunername_168b.jpg | Hunername 168b Mustafa | #193 | File:Hunername 168b Mustafa.jpg | Public domain | #193 araştırması |
+| 193_mort_mustapha.jpg | Mort de Mustapha | #193 | File:Mort de Mustapha.jpg | Public domain | #193 araştırması |
+| 193_muradiye.jpg | Muradiye Complex 01 | #193 | File:Muradiye Complex 01.jpg | CC BY-SA 3.0 | #193 araştırması |
+| 193_rustem.jpg | Rustem Pasha Ottoman min | #193 | File:Rustem Pasha Ottoman min.jpg | Public domain | #193 araştırması |
+| 193_hurrem.jpg | Khourrem | #193 | File:Khourrem.jpg | Public domain | #193 araştırması |
+| 193_nahcivan.jpg | Sueleymanname nahcevan | #193 | File:Sueleymanname nahcevan.jpg | Public domain | #193 araştırması |
+| 192_he111.jpg | Heinkel He-111 in Turkish service | #192 | File:Heinkel He-111 in Turkish service.jpg | Public domain | #192 araştırması |
+| 192_metaksas.jpg | Ioannis Metaxas 1937 | #192 | File:Ioannis Metaxas 1937.jpg | Public domain | #192 araştırması |
+| 192_truman.jpg | Special Message to Congress on Greece and Turkey The Truman Doctrine | #192 | File:Special Message to Congress on Greece and Turkey The Truman Doctrine.jpg | Public domain | #192 araştırması |
+| 192_missouri.jpg | USS Missouri (BB-63), USS Power (DD-839) and TCG Yavuz (B-70) off Istanbul on 5 April 1946 | #192 | File:USS Missouri (BB-63), USS Power (DD-839) and TCG Yavuz (B-70) off Istanbul on 5 April 1946.jpg | Public domain | #192 araştırması |

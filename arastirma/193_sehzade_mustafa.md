@@ -1,7 +1,8 @@
 # #193 Şehzade Mustafa, 1553: Kanuni oğlunu neden öldürttü? — araştırma notu (Hesap 3, 26.12.2026)
 
 ## Görsel özeti
-Commons taraması YAPILMADI (TEK1 onayı bekliyor). Raporlarda yaklaşık 25 Commons dosya adı var (Süleymanname 477b Mustafa ile Kanuni, Hünername 168b naaş, 1747 Duflos gravürü, Rüstem, Hürrem, Mihrimah, Tahmasb, Busbecq, Muradiye, türbe içi). Fotoğraf yok, minyatür/gravür. Depo: 4 tekrar adayı (163_kusatma_oncesi otağ, 163_hunername_varis, 163_ordu_donus_sag_gibi, 067_yeniceri). Gereken ~18-24 sahne. Elenen/kullanılabilir sayısı tarama sonrası yazılır.
+Tur 1 (732576d): 83 Commons adayı + 9 indirme, 7 panonun hepsi açıldı. Kullanılabilir 26: indirilen 6 (Hünername 168b, Hürrem, Mort de Mustapha, Muradiye, Süleymanname 477b, Nahçıvan) + panoda 1, 3, 16, 17, 18, 23, 25, 29, 31, 33, 35, 36, 49, 52, 54, 72, 74 (Mahidevran türbesi), 79, 80, 83 (tam boyda indirilip tekrar taraması yapılacak). Rüstem minyatürü küçük (202 px). Tekrar: Busbecq (#013). Türbe 7987 bilgi levhasıymış, elendi. TARAMA EKSİK: 3/14 sorgu cevapsız (Mustafa execution, Hürrem, Mihrimah). Gereken ~18-22 sahne.
+Fotoğraf yok; minyatür renkli (#163 ve #167'de TEK1 renkli onayladı, bu bölüm için ayrıca sorulacak). Eksik: Cihangir, küçük Mehmed.
 
 ## Kaynaklar (KIS = kaynak — ben okudum)
 - ATC = Zahit Atçıl, 2016, Osmanlı Araştırmaları 48, s.67-98 — ben okudum
