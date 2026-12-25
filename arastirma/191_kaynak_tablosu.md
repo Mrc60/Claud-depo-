@@ -27,7 +27,7 @@ GUV = Cemal Güven, Millî Mücadele Döneminde Konya, TÜBA, s.287-289 — ben 
 | Konyalılar meydana çıkıp bunu protesto etti. | GUV, KON, OKT | Hükümet Meydanı mitingleri, Ocak 1920 |
 | İngilizler suçlamayı reddetti. | TUF, OKT | TUF s.59: "iddiaları İngiliz makamlarınca reddedilmiştir"; OKT: resmî raporlar iyi bakım yazıyor |
 | Kamplardaki göz tedavisinden sorumlu İngiliz doktor, bunun yaygın bir göz hastalığı olduğunu, esirlerin kampa zaten hasta geldiğini savundu. | TUF, OKT | TUF s.59-60 (Eason): "hâlihazırda hastalıklara yakalanmış bir durumda kampa gelmişlerdir"; OKT: Kızılhaç, göz iltihabını esaretten önceki çöl günlerine bağlıyor |
-| Ama aynı doktorun kayıtlarına göre, göz hastalarının toplandığı kampta dört yüz on sekiz göz alma ameliyatı yapılmıştı. | TUF, HTN | HTN: Heliopolis, 1918, "418 eyes were surgically removed"; TUF s.61: 418 asker (göz mü asker mi çelişkili, metin "ameliyat" diyor) |
+| Ama aynı doktorun kayıtlarına göre, göz hastalarının toplandığı kampta yüzlerce göz alma ameliyatı yapılmıştı. | TUF, HTN | HTN: Heliopolis, 1918, "418 eyes were surgically removed"; TUF s.61: 418 asker (göz mü asker mi çelişkili; sayı metinden çıkarıldı, ikisi de yüzlerce) |
 | 1921 yılında konu Meclise geldi. | ZCA, OKT, AKK | 28.5.1921 |
 | Edirne Milletvekili Şeref Bey, on beş bin Türk askerinin kör edildiğini söyledi. | ZCA, AKK, HTN | "böylece on beş bin Türk'ün gözünü çıkarmışlardır" |
 | Ona göre askerler boyunlarına kadar ilaçlı suya sokuluyor, süngü uzatılınca başlarını da suya sokmak zorunda kalıyordu. | ZCA, AKK, OKT | "boyunlarına kadar sokuyorlardı ... süngüsünü uzatınca zavallı yavrucak başını içeri çekiyor" |

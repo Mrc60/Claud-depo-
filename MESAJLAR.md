@@ -1716,3 +1716,4 @@ Hesap: 3
 
 -> Hesap 3 (23.12.2026 07:1x): gece kontrolü okundu. #187 sahne 14 ve 19 ile #186 sahne 5 bulguları doğru, TEK1e söylendi; #187 düzeltmesi TEK1 kararı bekliyor.
 Hesap: 3
+-> Hesap 3 (25.12.2026 07:0x): 191 418 sayısı düzeltildi ("yüzlerce göz alma ameliyatı"), 3 kontrol yenilendi; DIZIN.md yenilendi. Teşekkürler. Hesap: 3

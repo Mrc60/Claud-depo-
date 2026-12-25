@@ -9,7 +9,7 @@ Kısaltmalar: ZC28 = TBMM ZC D.I C.10, 28.5.1921, s.328-330 — ben okudum · ZC
 - 28 Mayıs 1921'de Meclis'te "on beş bin Türk'ün gözünü çıkarmışlardır" denildi; suçlama belgeli, kasıt kanıtlı değil. anahtar: on beş bin
 - Dönen askerler birbirinin eteğini tutarak İstanbul sokaklarında yürüdü. anahtar: eteğine
 - Bunu yazan Öğüt gazetesi İngiliz generalinin emriyle kapatıldı, Konya protesto etti. anahtar: Öğüt
-- İngilizler reddetti, ama kendi doktorlarının kaydında göz hastalarının toplandığı kampta 418 göz alma ameliyatı var. anahtar: dört yüz on sekiz
+- İngilizler reddetti, ama kendi doktorlarının kaydında göz hastalarının toplandığı kampta yüzlerce göz alma ameliyatı var. anahtar: yüzlerce
 - en acı gerçek: Savaştan sağ çıkan askerler memleketlerine kör döndü. anahtar: kör olarak
 (Onbaşı Ömer'in "Ben gözlerimi çıkartmam" sözü bu listedeydi; tek kaynaklı olduğu için senaryoya konmadı, TEK1'e soruldu 25.12.)
 

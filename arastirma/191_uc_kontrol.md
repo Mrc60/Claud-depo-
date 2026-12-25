@@ -1,10 +1,10 @@
 # #191 Seydibeşir — 3 KONTROL (senaryo v1) — Hesap 3, 25.12.2026
-senaryo_md5: 8457c0e1c8a45040b2ae6e544e065c6a
+senaryo_md5: b0ad848c7ff9aa1f0038c2b67d5d0132
 
 ## 1. KAYNAK
 - 28.5.1921 ve 23.8.1922 tutanakları, Tüfekçi 2026 ve Akkor yeniden açıldı; sayı, tarih ve sözler tek tek karşılaştırıldı.
 - Havaya ateş açıldığı anlatımı tutanakta yok, metne girmedi. Havuz Seydibeşir'e bizim sözümüzle bağlanmıyor; kamp adı yalnız Şeref Bey'in kürsü sözü olarak veriliyor.
-- 418: Yanıkdağ "göz", Tüfekçi "asker" diyor; metin "göz alma ameliyatı" diyerek ikisine de uyuyor. Heliopolis hastaların toplandığı yer olduğu için metne eklendi.
+- 418 sayısı ÇIKARILDI (Hesap 2 gece kontrolü): Yanıkdağ "göz", Tüfekçi "asker" diyor. Metin "yüzlerce göz alma ameliyatı"; iki kaynak da bunu destekliyor. HATA dersi: çelişkili sayı tabloda not edilip metinde bırakılmaz.
 - Mayıs 1919 kafilesi: üç kayıt 303, 310, 313; metin "üç yüzden fazla".
 - "Gözlerinden oldu" yerine "görme kaybı yaşadı": Yanıkdağ kısmen ya da tamamen diyor.
 - Öğüt'ün kapanış günü kaynaklarda çelişkili (13-26 Ocak 1920); tarih metinde yok. Güven kapatmayı esir haberine bağlamıyor, Arabacı ve Öktem bağlıyor; metin "bu yüzden" demiyor.

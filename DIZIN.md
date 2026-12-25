@@ -176,6 +176,8 @@ Yeni konu/görsel seçmeden önce buraya bak: konu tekrarı ve görsel tekrarı.
 | 186 | Kocatepe | BİZİ / VURMAYIN | 18 |
 | 187 | Çerkez Ethem | HAİN Mİ / KAHRAMAN MI | 19 |
 | 188 | Medreseleri kim kapattı? | MEDRESELERİ / KİM KAPATTI? | 18 |
+| 189 | Sarıkamış'ta 90 bin şehit doğru mu? | 90 BİN ŞEHİT / DOĞRU MU? | 19 |
+| 190 | Erzincan depreminde mahkûmlar neden kaçmadı? | MAHKÛMLAR KAÇMADI / ENKAZA KOŞTU | 22 |
 
 ## Birden fazla bölümde kullanılan görseller
 
@@ -203,6 +205,7 @@ Yeni konu/görsel seçmeden önce buraya bak: konu tekrarı ve görsel tekrarı.
 - 063_meclis1921.jpg: 063, 187
 - 066_dukkan2.jpg: 066, 122
 - 067_pasaport.jpg: 067, 133
+- 070_galata1913.jpg: 070, 189
 - 075_tbmm_salon_1922.jpg: 075, 133
 - 077_istanbul1979.jpg: 077, 178
 - 078_cuzdan_mavi_916.jpg: 078, 183
@@ -230,6 +233,7 @@ Yeni konu/görsel seçmeden önce buraya bak: konu tekrarı ve görsel tekrarı.
 - 091_cuzdan_mubadil.jpg: 091, 183
 - 091_cuzdan_vitrin.jpg: 091, 183
 - 091_kadinlar.jpg: 091, 183
+- 091_koy1905.jpg: 091, 190
 - 096_bayar.jpg: 096, 177
 - 096_inonu.jpg: 096, 182
 - 096_menderes2.jpg: 096, 105
@@ -254,6 +258,7 @@ Yeni konu/görsel seçmeden önce buraya bak: konu tekrarı ve görsel tekrarı.
 - 120_esnaf_dukkani_sebah.jpg: 120, 122
 - 123_bnf_angora_yol.jpg: 123, 187
 - 123_meclis_1921.jpg: 123, 132, 187
+- 124_hapishane_kapisi.jpg: 124, 190
 - 126_ankara_kadinlar_1873.jpg: 126, 160
 - 126_cami_aileler.jpg: 126, 160
 - 126_carsafli.jpg: 126, 160
@@ -266,13 +271,18 @@ Yeni konu/görsel seçmeden önce buraya bak: konu tekrarı ve görsel tekrarı.
 - 132_meclis_angora.jpg: 132, 188
 - 133_ethem_mk1920.jpg: 133, 187
 - 133_meclis2_1926.jpg: 133, 137
+- 134_meclis_bahce.jpg: 134, 190
 - 134_vagon_personel.jpg: 134, 180
 - 136_kuvayi_milliye_1919.jpg: 136, 187
 - 136_milisler_1920.jpg: 136, 187
 - 137_tbmm_salon_1922_sb.jpg: 137, 188
 - 144_ismet_portre.jpg: 144, 149
 - 144_istiklal_heyet.jpg: 144, 149
+- 146_galicya1916.jpg: 146, 189
+- 146_gecit_toreni.jpg: 146, 189
+- 146_ordu_fesli.jpg: 146, 189
 - 146_siper_piyade.jpg: 146, 181
+- 146_siper_sag_kanat.jpg: 146, 189
 - 147_tbmm_bina_1940lar.jpg: 147, 179
 - 148_isgal_1919.jpg: 148, 178
 - 150_mahkeme_turkiye_renkli.jpg: 150, 183
@@ -281,8 +291,9 @@ Yeni konu/görsel seçmeden önce buraya bak: konu tekrarı ve görsel tekrarı.
 - 150_tbmm_genelkurul2.jpg: 150, 171, 183
 - 158_izmir_genel.jpg: 158, 187
 - 158_meclis_1920.jpg: 158, 187
-- 164_meclis_bina.jpg: 164, 183
+- 164_meclis_bina.jpg: 164, 183, 190
 - 170_ulema1878.jpg: 170, 188
+- 172_osmanli_asker_bain.jpg: 172, 189
 - 175_bakirkoy_1931_sb.jpg: 175, 179
 - 175_gazi_bina.jpg: 175, 179
 - 175_gazi_ders.jpg: 175, 179
@@ -483,3 +494,5 @@ Yeni konu/görsel seçmeden önce buraya bak: konu tekrarı ve görsel tekrarı.
 - **186 Kocatepe**: 186_harwood_1961.jpg, 186_muze_maket.jpg, 080_uydu1974b_916.jpg, 186_forrest_1965.jpg, 186_sisco_1970.jpg, 186_harwood_1960.jpg, 186_f100_2020.jpg, 186_harwood_1965.jpg, 186_f104_1991.jpg, 186_forrest_1967_sb.jpg, 186_adatepe_seref_defteri.jpg, 186_roan_1967.jpg, 186_harwood_1945.jpg, 186_andromeda.jpg, 080_uydu1974.jpg, 186_tbmm_1977_s146.jpg, 186_harwood_6272.jpg, 186_anit_mersin.jpg
 - **187 Çerkez Ethem**: 133_ethem_mk1920.jpg, 123_bnf_angora_yol.jpg, 187_izmir_iskele1919.jpg, 136_milisler_1920.jpg, 158_meclis_1920.jpg, 187_yahya_galip.jpg, 187_mk_ismet_teftis.jpg, 187_ismet_album.jpg, 102_tbmm_dua.jpg, 123_meclis_1921.jpg, 187_zabit_1921.jpg, 187_cerkes_suvari.jpg, 187_ethem_derekoy_sb.jpg, 158_izmir_genel.jpg, 187_af_kanunu_1938.jpg, 187_amman_otel.jpg, 187_amman1933.jpg, 136_kuvayi_milliye_1919.jpg, 063_meclis1921.jpg
 - **188 Medreseleri kim kapattı?**: 188_hoca_1873.jpg, 188_gok_medrese_detay.jpg, 132_meclis_angora.jpg, 188_gok_medrese_on.jpg, 175_rg_1924_tevhid.jpg, 188_cifte_minareli.jpg, 188_vasif_1923.jpg, 188_vasif_altay.jpg, 188_ince_minareli_1901.jpg, 105_suleymaniye_loc.jpg, 132_kahn_giris_sb.jpg, 188_softa1.jpg, 188_tutanak_s820.jpg, 137_tbmm_salon_1922_sb.jpg, 133_kahn_teras_sb.jpg, 127_suleymaniye_kulliye.jpg, 188_softa2.jpg, 170_ulema1878.jpg
+- **189 Sarıkamış'ta 90 bin şehit doğru mu?**: 189_enver_portre.jpg, 172_osmanli_asker_bain.jpg, 146_gecit_toreni.jpg, 189_harita37.jpg, 189_erzurum_kar.jpg, 189_enver_araba.jpg, 189_kislik.jpg, 189_bardiz_cizim.jpg, 189_hafizhakki_b.jpg, 189_allahuekber.jpg, 189_orman_kar.jpg, 189_divik.jpg, 189_esirler_kars.jpg, 070_galata1913.jpg, 189_bati_kisla.jpg, 146_ordu_fesli.jpg, 146_siper_sag_kanat.jpg, 189_enver_bnf.jpg, 146_galicya1916.jpg
+- **190 Erzincan depreminde mahkûmlar neden kaçmadı?**: 190_sinop_bina.jpg, 190_sinop_kogus.jpg, 190_erzincan_1916.jpg, 190_erzincan_meydan.jpg, 190_vakit_29.jpg, 124_hapishane_kapisi.jpg, 190_tokat_vakit.jpg, 190_yardim_yuk.jpg, 190_firat_erzincan.jpg, 190_yardim_giysi.jpg, 190_ankara_kizilay.jpg, 190_anit_2581.jpg, 190_inonu_saydam_1939.jpg, 190_tutanak_103.jpg, 164_meclis_bina.jpg, 190_gar_1938.jpg, 190_okyar.jpg, 091_koy1905.jpg, 134_meclis_bahce.jpg, 190_sinop_cikis.jpg, 190_anit_2580.jpg, 190_anit_2579.jpg
