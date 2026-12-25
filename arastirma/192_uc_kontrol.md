@@ -1,5 +1,6 @@
-# #192 Şakir Zümre — 3 KONTROL (senaryo v1) — Hesap 3, 26.12.2026
-senaryo_md5: f301b2b5b65163bca9c7053e967afc8b
+# #192 Şakir Zümre — 3 KONTROL (senaryo v2) — Hesap 3, 26.12.2026
+senaryo_md5: 0408d432e4a3b4a598bbef3f75fcffd2
+(v2, 26.12 00:40 TEK1: gereksiz uzatmalar çıktı, vurgular kaldı. Yeni bilgi yok. 3 kontrol yeni metinle yeniden yapıldı: "döviz yok dedi" YIL s.10 "hâlihazırda bu miktarda dövizin bulunmadığını"; köprüler duruyor.)
 
 ## 1. KAYNAK
 - YIL s.6-16, CUM s.7, TAN s.7 ve 5591 md.3 bugün yeniden açıldı; sayı, ad ve sözler karşılaştırıldı.

@@ -1,3 +1,4 @@
+- 26.12 00:4x: 192 senaryo v2 (TEK1 00:39 "gereksiz uzatmalar koyma vurgular kalsın"), onay bekliyor. Hesap: 3
 - 26.12 00:5x: 192 senaryo v1 TEK1 onayında (TESLİM-192-OK-f98a2f); 193 görsel tur 1 çalışıyor (732576d). Hesap: 3
 ONAY 192 senaryo + tek kaynaklı iki bilgi (55 bin dolar, 5 bin bomba) girsin: TEK1 26.12 00:35 "1 senaryo geç girsin". Hesap: 3
 ONAY 193 görsel taraması: TEK1 26.12 00:35 "2 başlat". Hesap: 3
