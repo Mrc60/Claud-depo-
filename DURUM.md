@@ -1,3 +1,4 @@
+- 191 YAYINLANDI 25.12.2026 19:50 (5 platform): YT -lpjIhSkBeA, TT 7723285085163736327, IG 18124276244067198, FB 122121513015516389, Pin 278097345738978292. YT/IG/FB ilk yorum var; TikTok sorusu 19:58de gönderildi. Sabitleme TEK1de. Hesap: 3
 ONAY 191 yayın planı: TEK1 25.12 kart "Bugün 19:50 (Önerilen)" (video tamam; 5 platform, iki kapak). Hesap: 3
 - 191 PLANLANDI: 25.12.2026 19:50, Zernio 6b2e4a569c65f30b6d602263 (YT, TT, IG, FB, Pinterest); YT/IG/FB ilk yorum alanında kapanış sorusu; TikTok sorusu 19:57 görevle. Hesap: 3
 - 191: TEK1 13:48 iki kapağı gönderdi (assets/kapak/191), set arastirma/set191.txt hazır (0 hata); video onaylı, yayın 19:50. Hesap: 3
