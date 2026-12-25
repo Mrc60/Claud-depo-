@@ -1,5 +1,6 @@
 # #191 Seydibeşir — 3 KONTROL (senaryo v1) — Hesap 3, 25.12.2026
-senaryo_md5: f7ec73e93a2c73a682f55fcb16f752aa
+senaryo_md5: 0a962a01e06c94efea69b26a3ac5d1c5
+(v5, 25.12 11:55 TEK1: kısaltma. Yalnız tekrar ve yan ayrıntı çıktı; vurucu bilgilerin hepsi duruyor. "Yaygın göz hastalığı" savunması kısaldı ama kapanış sorusunda "hastalığa ve ihmale" ile temsil ediliyor; İngiliz reddi ve kanıt yokluğu metinde.)
 (v4, 25.12 11:54: Ömer'in "esir olmadan evvel gözlerimde hiçbir şey yoktu" sözü ve Mustafa Kemal telgrafı eklendi. İkisi de TUF s.70 ve s.83'ten yeniden okundu. Ömer'in sözü kendisine ait veriliyor, doktor yalanlanmıyor; kapanış sorusu açık kalıyor. Konya mitinginin günü kaynaklarda farklı, metinde yok.)
 (v3, 25.12 11:36 TEK1 isteği: giriş şimdiki zaman, akış yeniden yazıldı. Bilgi eklenmedi. Yeniden bakılanlar: Şeref Bey'in sözü tutanakta "on beş bin Türk'ün gözünü çıkarmışlardır", iki nokta ile ona ait; "ardından kapatıldı" zaman sırası, sebep hükmü değil; "zorla" TUF s.57 ve AKK s.25; "gazetelerine sahip çıktı" GUV ve KON mitingleri.)
 
