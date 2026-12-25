@@ -1,3 +1,4 @@
+ONAY 193 Şehzade Mustafa araştırma promptu: TEK1 26.12 00:06 "1" (sorum: sıradaki konu 1, 2, 3 ya da 4; 1 = Şehzade Mustafa). Hesap: 3
 ONAY 192 görsel taraması (Commons): TEK1 26.12 00:04 "Başlat" (sorum: görsel taramasını başlatayım mı). Tek kaynaklı 2 bilgi için cevap gelmedi, senaryoda sorulacak. Hesap: 3
 - 192: TEK1 25.12 23:53 dört rapor dosyasını gönderdi; kaynak doğrulama (Hesap 3 kendisi okuyor). Senaryo ayrı onay. Hesap: 3 | 26.12 00:0x: kaynaklar okundu, arastirma 192 kapısı 0 hata; 9 gazete görseli assets/yedek/192_*.jpg (tekrar taraması 0). Bekleyen TEK1 kararı: Commons görsel taraması + senaryo.
 ONAY 192 Şakir Zümre araştırma promptu: TEK1 25.12 23:2x kart "Şakir Zümre (Önerilen)". Hesap: 3

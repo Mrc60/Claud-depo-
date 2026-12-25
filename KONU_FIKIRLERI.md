@@ -116,7 +116,7 @@ Hiçbir fikrin bilgisi doğrulanmadı; görsel taraması yapılmadı. Sıra TEK1
 | 96 | İlk Türk kadın doktor Safiye Ali | ÖNERİLDİ 01.12, seçilmedi |
 | 97 | Lozan "100 yıl sonra bitecek / gizli maddeler" efsanesi | ÖNERİLDİ 01.12, seçilmedi |
 | 98 | Kurtuluş Savaşı'nda Sovyet altını | ÖNERİLDİ 01.12, seçilmedi |
-| 99 | Şehzade Mustafa neden boğduruldu (Hürrem, Rüstem Paşa, Kanuni) | SAKLA (TEK1 24.12.2026 20:11 "o da içerik olur unutmayalım"); kanalda yapılmadı, sırası henüz verilmedi |
+| 99 | Şehzade Mustafa neden boğduruldu (Hürrem, Rüstem Paşa, Kanuni) | SEÇİLDİ #193 (TEK1 26.12 00:06 "1"); önce SAKLA (TEK1 24.12.2026 20:11 "o da içerik olur unutmayalım"); kanalda yapılmadı, sırası henüz verilmedi |
 | 100 | Sultan Abdülaziz: intihar mı cinayet mi (1876, 1881 Yıldız Mahkemesi) | ÖNERİLDİ 01.12, seçilmedi |
 | 101 | Mimar Sinan'ın kafatası neden mezardan çıkarıldı (1935) | KAYITLI (TEK1 01.12: "2 kaydet"); FB riski orta (ırk araştırması, erken Cumhuriyet); doğrulama/görsel yapılmadı |
 | 102 | Vaka-i Hayriye (1826): hayırlı olay mı katliam mı | ÖNERİLDİ 01.12, seçilmedi |
