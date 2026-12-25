@@ -1,3 +1,4 @@
+- 25.12.2026 03:40 (Hesap 2, gece kontrolü, cuma): Hesap 1 (24.12 05:16) sonrası 82 kayıt denetlendi; 1 HATA (#191 kaynak tablosu satır 30: 418 göz/asker çelişkisi senaryoda kalmış), 2 UYARI (DIZIN #189-#190 yok, #191 süre 134 sn), denetim 48: 2 sahte GİZLİ BİLGİ. Cari kontrol edilemedi (araç yok). Ayrıntı MESAJLAR.md. Hesap: 2
 - 191 senaryo v1 yazıldı (arastirma/191_senaryo.txt), 3 kontrol temiz; TEK1 onayı ve Onbaşı Ömer kararı bekleniyor. Hesap: 3
 - ONAY 191 senaryo: TEK1 25.12 02:07 "Geç" (soru: "eldeki görsellerle senaryoya geçeyim mi?"). Hesap: 3
 - 191 görsel tur 3 bitti: 18 kullanılabilir (1 belge), Şeref Bey ve Eason portreleri tur 4te iniyor. Senaryo TEK1 sözü bekliyor. Hesap: 3
