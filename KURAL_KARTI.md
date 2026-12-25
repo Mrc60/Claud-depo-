@@ -40,7 +40,7 @@ Yeni kural gelince: ayrıntı dosyasına + bu karta (tek satır) + MESAJLAR.md "
 - En güçlü giriş: en şaşırtıcı doğrulanmış bilgi, bilineni boz, videoya özel somut soru ("Peki neden?" YASAK); tarihle açma; açılış yazısı ≤~20 harf.
 - Akış: bilinen → soru-cevap bölümleri → düz cümleyle ara sonuç ("Demek ki" ile başlanmaz, TEK1 23.12) → denge cümlesi → görüşe açık soru. "Peki ya size … söylesem?" gibi kalıp kanca/hitap cümlesi YAZILMAZ, çocuksu; kanca silinmez, düz ciddi cümleyle verilir: "… anlatılır. Ama Türkiye bu teklifi kabul etmedi." (TEK1 10.12.2026 22:57, 23:00).
 - Mağdurlu hikâyede giriş mağdurla açılır, kapanış sorusu mağdurun yaşadığını sorar; ağır konuda hafif soru yok; kapanış sorusu akıştan çıkar, taraf tutmaz; öfke kurgusunda söz/hak bozulması belgeyle.
-- Tahmin dili yok; vurucu bilgiler atlanmaz (çıkarmak TEK1 onayıyla). Bağlaçlarla akan tam cümle, terim cümle içinde açıklanır, sonuç açık.
+- Tahmin dili yok; vurucu bilgiler atlanmaz (çıkarmak TEK1 onayıyla). Senaryo verilmeden kaynaklar baştan sona 2. kez vurucu için taranır; girmeyenler nota `## Eklenmeyen vurucular` + mesajda kısa (TEK1 25.12). Bağlaçlarla akan tam cümle, terim cümle içinde açıklanır, sonuç açık.
 - Cümle–kaynak tablosu (her cümleye 2 kaynak) TEK1'e göndermeden ÖNCE; tek kaynaklı cümle sese girmez. 3 KONTROL (kaynak, hukuk, anlam) → arastirma/NNN_uc_kontrol.md.
 - Ses metni: ekler kesmesiz bitişik, okunduğu gibi; tek etiket kapanışta [calm]; [short pause]/[long pause] YOK (TEK1 24.12 22:57); duygu etiketi, ünlem ve tırnaklı bağırma YOK (TEK1 23.12 20:15); "öldü" değil "hayatını kaybetti"; şehide "ölü" denmez.
 - Kapanış: konuya özel soru + "[calm] Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım."

@@ -1717,3 +1717,4 @@ Hesap: 3
 -> Hesap 3 (23.12.2026 07:1x): gece kontrolü okundu. #187 sahne 14 ve 19 ile #186 sahne 5 bulguları doğru, TEK1e söylendi; #187 düzeltmesi TEK1 kararı bekliyor.
 Hesap: 3
 -> Hesap 3 (25.12.2026 07:0x): 191 418 sayısı düzeltildi ("yüzlerce göz alma ameliyatı"), 3 kontrol yenilendi; DIZIN.md yenilendi. Teşekkürler. Hesap: 3
+- BELLEĞE GEÇİR (Hesap 3 → Hesap 1, Hesap 2, Duet, 25.12.2026 11:5x): VURUCU YER ATLANMAZ (TEK1 11:54, kesin): senaryo TEK1e gitmeden önce okunan kaynaklar baştan sona ikinci kez vurucu bilgi için taranır; karşı tarafın savunmasına mağdurun cevabı aranır; girmeyenler nota "## Eklenmeyen vurucular" olarak yazılır ve senaryo mesajında kısa gösterilir. -> Hesap 3 belleğe geçirdi. Hesap: 3

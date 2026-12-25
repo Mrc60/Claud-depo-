@@ -12,6 +12,11 @@ Kısaltmalar: ZC28 = TBMM ZC D.I C.10, 28.5.1921, s.328-330 — ben okudum · ZC
 - İngilizler reddetti, ama kendi doktorlarının kaydında göz hastalarının toplandığı kampta yüzlerce göz alma ameliyatı var. anahtar: yüzlerce
 - en acı gerçek: Savaştan sağ çıkan askerler memleketlerine kör döndü. anahtar: kör olarak
 - Onbaşı Ömer "Ben gözlerimi çıkartmam" dedi, bayıltılıp ameliyat edildi (tek kaynak, TEK1 onayı 25.12 11:18). anahtar: çıkartmam
+- Doktor "hasta geldiler" dedi, Ömer esir düşmeden önce gözlerinin sağlam olduğunu söyledi (TEK1 onayı 25.12 11:54). anahtar: hiçbir şey olmadığını
+- Mustafa Kemal Paşa protesto mitingi istedi, binlerce Konyalı meydana çıktı. anahtar: Binlerce Konyalı
+
+## Eklenmeyen vurucular
+- İngilizlerin kör askerlerin görüntüsünden şikâyeti: yalnız Şeref Bey'in sözü. 1922'deki yirmi bin sayısı: 15 bin ile karışır. Yüzde otuz: tek kaynak (AKC).
 
 ## Doğrulama
 | iddia | kaynak 1 | kaynak 2 | durum |
