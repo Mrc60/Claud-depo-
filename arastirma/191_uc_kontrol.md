@@ -1,6 +1,6 @@
 # #191 Seydibeşir — 3 KONTROL (senaryo v1) — Hesap 3, 25.12.2026
-senaryo_md5: 305ae69b3b550a3864ce618443e73642
-(25.12 11:17: TEK1 akıcılık düzeltmesi, "Şimdi..." cümlesi "Esaret bittiğinde ise memleketlerine kör olarak döndüler" oldu; bilgi aynı, kaynak TUF s.56 ve AKC, üç kontrol bu cümle için yenilendi)
+senaryo_md5: 9672bf110ee864931cebf1c583bc04d8
+(v3, 25.12 11:36 TEK1 isteği: giriş şimdiki zaman, akış yeniden yazıldı. Bilgi eklenmedi. Yeniden bakılanlar: Şeref Bey'in sözü tutanakta "on beş bin Türk'ün gözünü çıkarmışlardır", iki nokta ile ona ait; "ardından kapatıldı" zaman sırası, sebep hükmü değil; "zorla" TUF s.57 ve AKK s.25; "gazetelerine sahip çıktı" GUV ve KON mitingleri.)
 
 ## 1. KAYNAK
 - 28.5.1921 ve 23.8.1922 tutanakları, Tüfekçi 2026 ve Akkor yeniden açıldı; sayı, tarih ve sözler tek tek karşılaştırıldı.
