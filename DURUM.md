@@ -1,3 +1,4 @@
+- 192 PLANLANDI: 26.12.2026 06:50, Zernio 6b2f0185bea9f269585f9149 (YT, TT, IG, FB, Pinterest); r297, TESLİM-192-OK-1339f3, iki TEK1 kapağı; kapanış sorusu YT/IG/FB ilk yorumda, TikTok 06:57 görev trig_01XgYZeMaFmmVRfjkgwQvsea. Hesap: 3
 ONAY 192 yayın planı (YT, TT, IG, FB, Pinterest): TEK1 26.12 02:41 "192 yi sabah yayınla 06 50 de" = 26.12.2026 06:50. Hesap: 3
 ONAY 193 görsel taraması tur 2 ve indirme: TEK1 26.12 00:35 "2 başlat" + 02:29 "iş sıradaki". Hesap: 3
 ONAY 192 sahne 3 kolajı kalsın (sahne 5, 8, 10 ile aynı fotoğraflar): TEK1 26.12 02:29 "9 15 yazan olsun" (sorum: 1 kalsın / 2 / 3). Sıradaki iş: 193 sahne listesi, TEK1 02:29 "iş sıradaki". Hesap: 3
