@@ -1,5 +1,5 @@
 # #191 Seydibeşir — 3 KONTROL (senaryo v1) — Hesap 3, 25.12.2026
-senaryo_md5: 8f924353597f2f69392668efb53150bf
+senaryo_md5: 305ae69b3b550a3864ce618443e73642
 (25.12 11:17: TEK1 akıcılık düzeltmesi, "Şimdi..." cümlesi "Esaret bittiğinde ise memleketlerine kör olarak döndüler" oldu; bilgi aynı, kaynak TUF s.56 ve AKC, üç kontrol bu cümle için yenilendi)
 
 ## 1. KAYNAK
