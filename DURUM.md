@@ -1,3 +1,4 @@
+ONAY 191 duygu etiketi: TEK1 12:05 "Duygu etiketi ekle duraklama olmasın" (sadece #191; ses metni arastirma/191_senaryo_etiketli.txt, sözler 191_senaryo.txt ile aynı; genel kural değişmedi). Hesap: 3
 - 191 senaryo: TEK1 25.12 11:57 "bağlantıyı kuramaz" -> v6 köprüler eklendi. Hesap: 3
 - 191 senaryo: TEK1 25.12 11:55 "Kısaltılacak yer varsa kısaltalım" -> v5 kısaltıldı. Hesap: 3
 - ONAY 191 senaryoya iki ek (Ömer esir düşmeden önce; Mustafa Kemal telgrafı) + kural kaydı: TEK1 25.12 11:54 "Evet ekle bunları ve kaydet bundan sonra vurucu yerler atlanmayacak". Hesap: 3
