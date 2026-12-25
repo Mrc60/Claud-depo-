@@ -1,3 +1,4 @@
+- 193 kapak: TEK1 26.12 01:34 "2" → ŞEHZADE MUSTAFA / HAİN MİYDİ?; kapak renk: otağ sırması sarısı #DDAA3B / gece mavisi #22304A; ton gece mavisi ve kurşun grisi. Senaryo onayı YOK, sorulacak; ana soru "hain miydi". Hesap: 3
 ONAY 193 kapak görselleri: TEK1 26.12 01:31 "Diğer içerik içinde görsel ver onuda hazırlayayım"; 3 görsel ve 5 başlık verildi, başlık bekleniyor. Not: Thevet 1584 "Mustapha" gravürünün kim olduğu doğrulanamadı, kullanılmadı. Hesap: 3
 - 192 kapak: TEK1 26.12 01:29 "1" → BOMBA FABRİKASI / SOBA YAPTI; kapak renk: köz turuncusu #D9692B / dökme demir karası #2E2F33; ton soğuk demir grisi ve is karası. Hesap: 3
 ONAY 192 video: TEK1 26.12 01:01 "Hepsi kalsın" ("videosunu başlatayım mı, hepsi kalsın mı" sorusuna cevap; temsili 17, üç gazete sahnesi ve portre dahil). Hesap: 3
