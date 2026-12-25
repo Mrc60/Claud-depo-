@@ -18,14 +18,21 @@ Fotoğraf yok; minyatür renkli (#163 ve #167'de TEK1 renkli onayladı, bu böl�
 
 ## Vurucu bilgiler
 - Sahte İran mektubunun kendisi yok; elde olan, imzasız ve tarihsiz bir ihbar mektubu | anahtar: imzasız
-- Mustafa taht için destek istedi ama mektupta babasının ölümünden sonrasını istedi | anahtar: ölümünden sonra
+- Mustafa taht için destek istedi ama mektupta babasının ölümünden sonrasını istedi | anahtar: ölümünden sonrası
 - Kanuni ilk haberde inanmadı: "Mustafa Hanım bu küstahlığı yapmaz" anlamında cevap verdi (Âlî) | anahtar: inanmadı
 - Asker tepki gösterince Rüstem Paşa azledildi, iki yıl sonra aynı makama döndü | anahtar: iki yıl
 - Türbesi Kanuni hayattayken yapılmadı; kardeşi II. Selim yaptırdı | anahtar: türbe
 - en acı gerçek: küçük oğlu Mehmed de boğduruldu; annesi Mahidevran Bursa'da çarşıdan et ve ekmek alamadı, on yıllık kira borcu birikti (1562-1563 emirleri)
 
 ## Eklenmeyen vurucular
-(senaryo aşamasında doldurulacak)
+(ikinci tarama 26.12 01:45: ATC, DEM, EGR, ONK, GOK)
+- Çadırda babasının "Köpek, beni hâlâ selamlamaya cüret mi ediyorsun?" dediği (Relazione Anonima, ATC s.68): tek İtalyan kaynağı; padişahın ağzından ağır söz, okuyucu kesin sanabilir
+- O gün verilecek hediyeler deftere yazılmıştı, idamdan sonra "hazinede kaldı" notu düşüldü (ATC s.91, Ruznamçe): tek kaynak; TEK1'e soruldu
+- Yeniçeriler Rüstem Paşa'yı bırakıp Amasya'ya gitti, Mustafa'nın elini öptü (ATC s.83-84, Relazione Anonima): tek kaynak; TEK1'e soruldu
+- Gece Mustafa'nın ordugâhına uyarı oku atıldığı (ATC s.88): tek kaynak
+- Venedik'ten destek istemesi, elçisinin idam günü yola çıkması (ATC s.78-79): tek kaynak
+- Halkın "mekr-i Rüstem" (Rüstem'in hilesi) diye tarih düşürmesi (DEM, ATC): iki kaynak, süre için girmedi
+- Yedi dilsiz cellat, Zal Mahmud (DEM, TUR) / üç dilsiz (ATC): sayı çelişkili
 
 ## Doğrulama
 | iddia | kaynak 1 | kaynak 2 | durum |

@@ -1,3 +1,4 @@
+ONAY 193 senaryo: TEK1 26.12 01:38 "2 geç". 193 kapaklar geldi (assets/kapak/193). 192 kapak: TEK1 01:38 "1 kalsın" (duvar yazısı olduğu gibi). Hesap: 3
 - 192 kapaklar geldi (TEK1 26.12 01:36): assets/kapak/192. SORUN: ChatGPT fabrika duvarına "ŞAKİR ZÜMRE FABRİKASI / KURULUŞ 1925" uydurmuş, asıl fotoğrafta yazı okunmuyor; TikTok 981x1602 geldi. TEK1e soruldu: düzelt / böyle kalsın. Hesap: 3
 - 193 kapak: TEK1 26.12 01:34 "2" → ŞEHZADE MUSTAFA / HAİN MİYDİ?; kapak renk: otağ sırması sarısı #DDAA3B / gece mavisi #22304A; ton gece mavisi ve kurşun grisi. Senaryo onayı YOK, sorulacak; ana soru "hain miydi". Hesap: 3
 ONAY 193 kapak görselleri: TEK1 26.12 01:31 "Diğer içerik içinde görsel ver onuda hazırlayayım"; 3 görsel ve 5 başlık verildi, başlık bekleniyor. Not: Thevet 1584 "Mustapha" gravürünün kim olduğu doğrulanamadı, kullanılmadı. Hesap: 3
