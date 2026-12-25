@@ -16,13 +16,14 @@ GUV = Cemal Güven, Millî Mücadele Döneminde Konya, TÜBA, s.287-289 — ben 
 | Birinci Dünya Savaşı bitmiş. | ZCA, TUF | "mütarekeden sonra" |
 | İstanbul sokaklarında bir grup asker, birbirinin eteğine tutunarak yürüyor. | ZCA, ZCB | "mütarekeden sonra birbirinin eteğini tutarak istanbul sokaklarında gezerken"; ZCB: "etek eteğe tutunmuş" |
 | Çünkü gözleri görmüyor. | ZCA, ZCB | "nurı basarı gaip olmuş on beş yirmi Türk çocuğu gördüm" |
-| Mısırdaki İngiliz esir kamplarından, memleketlerine kör olarak döndüler. | TUF, AKC | TUF s.56; AKC (Taşkıran): "yüzlercesi kör olarak dönmüştür" |
-| İzmire gelen tek bir kafilede, üç yüzden fazla kör asker vardı. | TUF, OKT | TUF s.56: 303, 310 ve 313 (üç ayrı kayıt); OKT: dördüncü grupta 303 |
-| Kimi, ilaçlı suya sokulduktan sonra gözlerinin bozulduğunu söylüyordu. | TUF, ZCA, OKT | TUF s.66 ve 70: Hüseyin oğlu Osman, 4.7.1919, "Havuzdan çıktıktan sonra gözlerimiz şişti, bozuldu"; ZCA: "tathiratı fenniye bahanesiyle"; OKT: Altınay hatıratı |
+| Bu askerler savaşta İngilizlere esir düşmüş, Mısırdaki esir kamplarına götürülmüştü. | ZCA, TUF | ZCA: "İngiliz eline esir düştükleri zaman doğrudan doğruya Mısır'a sevk edilmişlerdi" |
+| O kamplardan memleketlerine kör olarak döndüler. | TUF, AKC | TUF s.56; AKC (Taşkıran): "yüzlercesi kör olarak dönmüştür" |
+| Üstelik sayıları az değildi. İzmire gelen tek bir kafilede bile üç yüzden fazla kör asker vardı. | TUF, OKT | TUF s.56: 303, 310 ve 313 (üç ayrı kayıt); OKT: dördüncü grupta 303 |
+| Dönenlerden kimi, ilaçlı suya sokulduktan sonra gözlerinin bozulduğunu söylüyordu. | TUF, ZCA, OKT | TUF s.66 ve 70: Hüseyin oğlu Osman, 4.7.1919, "Havuzdan çıktıktan sonra gözlerimiz şişti, bozuldu"; ZCA: "tathiratı fenniye bahanesiyle"; OKT: Altınay hatıratı |
 | Kimi de gözlerinin zorla alındığını. | TUF, AKK, AKC | TUF s.57: "rızaları dışında operasyonla alındığına dair beyanlar"; AKK s.25: "cebir ve tazyikle gönderilir, on gün sonra gözsüz olarak dönerlerdi" |
 | Onbaşı Ömer, ameliyathanede söylediklerini şöyle anlattı: Ben gözlerimi çıkartmam. Bana bir yazı gösterin. Okuyamazsam, o zaman çıkarın. | TUF, AKK | TEK KAYNAK, TEK1 onayı 25.12 11:18. TUF s.70-71 (ATASE İHK 90/39, 10.8.1919, Tel el-Kebir): "Ben gözlerimi çıkartmam karşımda bir yazı göster. Görmezsem ve okuyamazsam o zaman gözümü çıkarınız." AKK s.25 Ömer'i anmaz, yalnız zorla ameliyat anlatımını destekler |
 | Ama onu dinlemediler. Bayıltıp ameliyat ettiler. | TUF, AKK | TEK KAYNAK, TEK1 onayı. TUF s.71: "dedim ise de dinlemediler ... bayıltınca gözlerimi çıkardılar"; AKK s.25 yalnız genel anlatım |
-| Konyada çıkan Öğüt gazetesi olanları yazdı, ardından bir İngiliz generalinin emriyle kapatıldı. | OKT, KON, GUV | General Milne; kapatan Konya'daki İtalyan birliği (tarih 13-26 Ocak 1920 arası çelişkili, metinde yok) |
+| Konyada çıkan Öğüt gazetesi bu anlatılanları yazdı, ardından bir İngiliz generalinin emriyle kapatıldı. | OKT, KON, GUV | General Milne; kapatan Konya'daki İtalyan birliği (tarih 13-26 Ocak 1920 arası çelişkili, metinde yok) |
 | Mustafa Kemal Paşa bunun mitingle protesto edilmesini istedi. | TUF, KON | TUF s.83 (ATASE İHK 334/154, 19.1.1920): olayın mitinglerle protesto edilmesi tavsiye ediliyor; KON: Mustafa Kemal medeni yollarla protesto edilmesini istedi |
 | Binlerce Konyalı meydana çıktı. | TUF, GUV, KON | TUF s.83: "binlerce kişinin katılımıyla geniş çaplı bir miting"; GUV: "büyük çoğunluğun katılımıyla"; binlerce sayısı yalnız TUF |
 | İngilizler suçlamayı reddetti. | TUF, OKT | TUF s.59: "iddiaları İngiliz makamlarınca reddedilmiştir"; OKT: resmî raporlar iyi bakım yazıyor |
