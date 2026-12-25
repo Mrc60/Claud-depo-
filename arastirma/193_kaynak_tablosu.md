@@ -24,6 +24,7 @@ BUS = Busbecq, 1881 İngilizce baskı, I. Mektup — ben okudum (WebFetch özeti
 | Sonra ordunun başına kendisi geçti ve oğlunu yanına çağırdı. | ATC, DEM | ATC s.86-88; DEM s.216 "ordugâha çağırmıştır" |
 | Annesi Mahidevran ve adamları, gitme diye uyardı. Mustafa yine de gitti. | ATC, DEM | ATC s.67 "Despite the warnings ... particularly those of his mother"; DEM s.216 |
 | Çadırda cellatlar üzerine atıldı ve onu boğdular. | ATC, DEM | ATC s.68 "three mutes"; DEM "yedi dilsiz cellâdın"; sayı metinde yok |
+| Bir araştırmaya göre padişahın oğluna vereceği hediyeler o gün deftere yazılmıştı. İdamdan sonra yanına bir not düşüldü: Hediyeler hazinede kaldı. | ATC (tek kaynak, TEK1 onayı 26.12 02:09 "A") | ATC s.91 Ruznamçe: "remained in the imperial treasury" (hızâne-i âmire mânde) |
 | Yeniçeriler o gün yemek yemedi. | DEM, BUS | DEM s.217 "Yeniçeriler o gün yemek yememişler" |
 | Rüstem Paşa görevden alındı, iki yıl sonra yeniden sadrazam oldu. | ATC, AFY | ATC s.88, 93; AFY 29 Eylül 1555 |
 | Mustafanın küçük oğlu Mehmed de boğduruldu. | TUR, DEM | TUR; DEM s.217 |

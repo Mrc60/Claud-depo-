@@ -27,8 +27,8 @@ Fotoğraf yok; minyatür renkli (#163 ve #167'de TEK1 renkli onayladı, bu böl�
 ## Eklenmeyen vurucular
 (ikinci tarama 26.12 01:45: ATC, DEM, EGR, ONK, GOK)
 - Çadırda babasının "Köpek, beni hâlâ selamlamaya cüret mi ediyorsun?" dediği (Relazione Anonima, ATC s.68): tek İtalyan kaynağı; padişahın ağzından ağır söz, okuyucu kesin sanabilir
-- O gün verilecek hediyeler deftere yazılmıştı, idamdan sonra "hazinede kaldı" notu düşüldü (ATC s.91, Ruznamçe): tek kaynak; TEK1'e soruldu
-- Yeniçeriler Rüstem Paşa'yı bırakıp Amasya'ya gitti, Mustafa'nın elini öptü (ATC s.83-84, Relazione Anonima): tek kaynak; TEK1'e soruldu
+- O gün verilecek hediyeler deftere yazılmıştı, idamdan sonra "hazinede kaldı" notu düşüldü (ATC s.91, Ruznamçe): tek kaynak; EKLENDİ, TEK1 26.12 02:09 "A"
+- Yeniçeriler Rüstem Paşa'yı bırakıp Amasya'ya gitti, Mustafa'nın elini öptü (ATC s.83-84, Relazione Anonima): tek kaynak; TEK1 yalnız A'yı seçti, eklenmedi
 - Gece Mustafa'nın ordugâhına uyarı oku atıldığı (ATC s.88): tek kaynak
 - Venedik'ten destek istemesi, elçisinin idam günü yola çıkması (ATC s.78-79): tek kaynak
 - Halkın "mekr-i Rüstem" (Rüstem'in hilesi) diye tarih düşürmesi (DEM, ATC): iki kaynak, süre için girmedi
@@ -52,7 +52,7 @@ Fotoğraf yok; minyatür renkli (#163 ve #167'de TEK1 renkli onayladı, bu böl�
 | Mahidevran'a esnaf mal satmıyordu, 10 yıllık kira 1563'te ödendi | EGR s.44-45 (sicil metni) | ONK s.116 | okundu |
 | Türbeyi II. Selim döneminde yaptırdılar, Kanuni yaptırmadı | ONK s.116 | TUR | okundu |
 | Venedik'e elçi gönderdi, elçi idam günü yola çıktı | ATC s.78-79 | tek kaynak | çıkarıldı (TEK1 isterse "bir araştırmaya göre") |
-| Hediyeler deftere "hazinede kaldı" diye yazıldı | ATC s.91 | tek kaynak | çıkarıldı (TEK1 isterse sahibine dayandırılır) |
+| Hediyeler deftere "hazinede kaldı" diye yazıldı | ATC s.91 | tek kaynak, "bir araştırmaya göre" | okundu (TEK1 onayı 26.12 02:09 "A") |
 | 1563 emrinde Kanuni'nin "merhum oğlum Sultan Mustafa" demesi | EGR s.45 | tek kaynak | çıkarıldı (TEK1 isterse sahibine dayandırılır) |
 | Ebussuud fetvası | sadece BUS | ATC s.91 "başka kaynak doğrulamıyor", DEM s.216 | çıkarıldı (ya da "bir elçiye göre") |
 | Kanuni perde arkasından izledi | BUS | TUR şüpheli buluyor | çıkarıldı |
