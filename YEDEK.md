@@ -94,3 +94,12 @@ assets/yedek, kontrol.py karşılaştırma havuzunda DEĞİL (kullanılmamış g
 | agaoglu_saracoglu_bozkurt.jpg | Ağaoğlu Ahmet, Şükrü Saracoğlu ve Mahmut Esat Bozkurt kalabalık içinde (sepya, tarihsiz) | Bozkurt, Saracoğlu, Ağaoğlu, 1920'ler | Əhməd bəy Ağaoğlu Şükrü Saracoğlu və Mahmud Əsəd Bozqurd.jpg | Public domain | #150 araştırma (kim kim, belirsiz) |
 | italyan_ceza_kanunu_1890_kapak.jpg | İtalya Ceza Kanunu (Zanardelli), Crivellari şerhi 1890, kitap iç kapağı | ceza kanunu, İtalya, 1926 TCK kaynağı, belge | Crivellari, Giulio – Codice penale, 1890 – BEIC 15685042.jpg | Public domain | #150 (1926 TCK'nın İtalyan kanunundan alındığı #150 raporlarında YOK, kaynakla doğrulanmadan kullanma) |
 | zanardelli_portre_renkli.jpg | Giuseppe Zanardelli portresi, Emilio Pasini, ~1900 (RENKLİ yağlı boya) | Zanardelli, İtalya, ceza kanunu | Portrait of Giuseppe Zanardelli (c.1900), by Emilio Pasini.jpg | Public domain | #150 araştırma |
+| 192_zumre_portre.jpg | Şakir Zümre portresi, Vakit 10.1.1932 | Şakir Zümre, fabrika, soba, Haliç | İÜ Gazeteden Tarihe Bakış | dönem gazetesi, fotoğrafçı adı yok | #192 araştırması |
+| 192_soba_1932.jpg | Zümre sobası, Vakit 10.1.1932 | Şakir Zümre, fabrika, soba, Haliç | İÜ Gazeteden Tarihe Bakış | dönem gazetesi, fotoğrafçı adı yok | #192 araştırması |
+| 192_fabrika_ici_1932.jpg | Fabrika içi ve çalışanlar, Vakit 10.1.1932 | Şakir Zümre, fabrika, soba, Haliç | İÜ Gazeteden Tarihe Bakış | dönem gazetesi, fotoğrafçı adı yok | #192 araştırması |
+| 192_fabrika_dis_1932.jpg | Fabrika dışı, Vakit 10.1.1932 | Şakir Zümre, fabrika, soba, Haliç | İÜ Gazeteden Tarihe Bakış | dönem gazetesi, fotoğrafçı adı yok | #192 araştırması |
+| 192_fabrika_1937.jpg | Karaağaç fabrikası, Tan 4.2.1937 | Şakir Zümre, fabrika, soba, Haliç | İÜ Gazeteden Tarihe Bakış | dönem gazetesi, fotoğrafçı adı yok | #192 araştırması |
+| 192_fabrika_1935.jpg | Fabrika, Cumhuriyet 11.6.1935 | Şakir Zümre, fabrika, soba, Haliç | İÜ Gazeteden Tarihe Bakış | dönem gazetesi, fotoğrafçı adı yok | #192 araştırması |
+| 192_soba_ilan_1932.jpg | Soba ilanı, Milliyet 3.12.1932 | Şakir Zümre, fabrika, soba, Haliç | İÜ Gazeteden Tarihe Bakış | dönem gazetesi, fotoğrafçı adı yok | #192 araştırması |
+| 192_tan_manset_1937.jpg | Tan manşeti 4.2.1937 | Şakir Zümre, fabrika, soba, Haliç | İÜ Gazeteden Tarihe Bakış | dönem gazetesi, fotoğrafçı adı yok | #192 araştırması |
+| 192_vakit_manset_1932.jpg | Vakit sayfası 10.1.1932 | Şakir Zümre, fabrika, soba, Haliç | İÜ Gazeteden Tarihe Bakış | dönem gazetesi, fotoğrafçı adı yok | #192 araştırması |

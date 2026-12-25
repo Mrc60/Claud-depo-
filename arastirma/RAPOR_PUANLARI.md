@@ -382,3 +382,10 @@ Benim kontrolüm: TDV Matbaa, TDV Müteferrika Matbaası (WebFetch), Sabev OTAM 
 2. Superagent (Base44) 7 — Kızılhaç raporunu ayrıntılı kullandı, krezolün nerede geçtiğini gösterdi; İngiliz cevabını bulamadı
 3. ChatGPT 6 — temkinli ve doğru sınırlar; tutanağı kendisi açmadı
 4. Manus 5 — "Faik Şeref" diye iki vekili tek kişi yaptı, şehitliği doğrulayamadı, İngiliz cevabını bulamadı
+
+## #192 Şakir Zümre (25.12.2026, Hesap 3; ana makale ve beş gazete sayfası açılarak karşılaştırıldı)
+1. Genspark 8 — "soba üretimi / sivile yönelme / askerî üretimin bitmesi üç ayrı olay" ayrımını kurdu, 5591 sayılı Kanunu buldu; Vakit 1932'yi sadece Yıldız üzerinden gördü
+2. Superagent (Base44) 7 — Vakit 1932 röportajını kendisi okudu, 1935 yangınını öne çıkardı; HATA: ateş tuğlası 23 kuruş, 2,1 yazdı
+3. ChatGPT 7 — 1939 soba ilanlarını ve doktora tezini buldu, temkinli
+4. Adsız rapor — sadece 16-17. bölümler geldi, puanlanmadı
+Dördü de "serbest portre/fabrika/soba görseli yok" dedi; dönem gazetelerinde vardı (Vakit, Milliyet 1932, Cumhuriyet 1935, Tan 1937).

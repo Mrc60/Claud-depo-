@@ -1,3 +1,4 @@
+- 192: TEK1 25.12 23:53 dört rapor dosyasını gönderdi; kaynak doğrulama (Hesap 3 kendisi okuyor). Senaryo ayrı onay. Hesap: 3 | 26.12 00:0x: kaynaklar okundu, arastirma 192 kapısı 0 hata; 9 gazete görseli assets/yedek/192_*.jpg (tekrar taraması 0). Bekleyen TEK1 kararı: Commons görsel taraması + senaryo.
 ONAY 192 Şakir Zümre araştırma promptu: TEK1 25.12 23:2x kart "Şakir Zümre (Önerilen)". Hesap: 3
 - 191 YAYINLANDI 25.12.2026 19:50 (5 platform): YT -lpjIhSkBeA, TT 7723285085163736327, IG 18124276244067198, FB 122121513015516389, Pin 278097345738978292. YT/IG/FB ilk yorum var; TikTok sorusu 19:58de gönderildi. Sabitleme TEK1de. Hesap: 3
 ONAY 191 yayın planı: TEK1 25.12 kart "Bugün 19:50 (Önerilen)" (video tamam; 5 platform, iki kapak). Hesap: 3

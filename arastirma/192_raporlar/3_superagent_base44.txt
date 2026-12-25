@@ -1,0 +1,333 @@
+# Superagent (Base44) derin araştırma raporu
+**Model:** Base44 Superagent, varsayılan (default) model
+
+---
+
+## Açılış: Belgenin herkesin bildiğinden ayrıldığı 3 nokta
+
+**1) Soba, Marshall'dan 16 yıl önce üretiliyordu ve gazete ilanı var.**
+Vakit'in 10 Ocak 1932 tarihli nüshasında fabrikaya yapılan ziyaret "Bir senede binlerce soba, binlerce kumbara!" başlığıyla duyuruluyor; Şakir Zümre röportajda "Şimdiki senede 20 bin soba" dediğini, tesisat genişletilince bunun "40 bin"e çıkacağını söylüyor [okudum: Vakit, 10 Kanunusani 1932, s.1 ve s.5]. Milliyet'in 3 Aralık 1932 tarihli nüshasında ise fabrikanın kendi ilanı var: "Her çeşit maden kömürü ve odun yakan ZONGULDAK Yeri sobaları piyasaya çıkarıldı" [okudum: Milliyet, 3 Kanunuevvel 1932, s.8]. Yani "Marshall yardımı gelince bomba fabrikası sobaya döndü" anlatısı, sobanın başlangıcını açıklamıyor; soba zaten vardı.
+
+**2) Fabrikanın belgelenmiş en ağır insan kaybı bir kapanış değil, 1935'teki patlama.**
+10 Haziran 1935'te Sütlüce/Karaağaç'taki fabrikanın "12 numaralı piropil atölyesi"nde saat 15.30'da patlama ve yangın çıktı. Cumhuriyet dört ölü ve üç yaralı veriyor; aynı gün Tan "üç ölü, iki yaralı" yazıyor [okudum: Cumhuriyet, 11 Haziran 1935, s.1 ve s.7; Tan, 11 Haziran 1935, s.9]. İki gazetenin ölü sayısı ve isimleri birbirini tutmuyor (bkz. bölüm 12).
+
+**3) "Atatürk çağırdı, talimat verdi" anlatısının arşivdeki karşılığı bir davet değil, bir randevu talebi.**
+Cumhurbaşkanlığı Devlet Arşivleri'ndeki bir belgeye göre Haziran 1923'te Şakir Bey, Mustafa Kemal ile görüşmek için Ankara'ya gelmek istemiş; gerekçe "Bulgaristan hakkında Mustafa Kemal Paşa'ya bazı açıklamalarda bulunmak" olarak kaydedilmiş [aktarım: Yıldız 2026, s.6, TDA 39541-160269-2-9 künyesiyle; belgenin kendisini görmedim]. Yani belge, "Atatürk fabrika kurmasını istedi" iddiasını değil, Şakir Bey'in talebini gösteriyor.
+
+---
+
+## 1) Kısa özet
+
+Şakir Zümre (1885, Varna - 16 Haziran 1966), Bulgaristan'da hukuk eğitimi almış, Bulgaristan Türklerini temsil etmiş, Millî Mücadele yıllarında Anadolu'ya patlayıcı sevkine aracılık etmiş bir isim. 1925'te İstanbul Haliç'te, Karaağaç'ta, I. Dünya Savaşı'ndan kalma Tapa Fabrikası kalıntıları üzerinde kendi fabrikasını kurdu. Fabrika 1926'dan itibaren ordu için işaret fişeği, patlayıcı, deniz mayını yenileme, top fünyesi ve uçak bombası üretti; 1937'de Yunanistan Hava Kuvvetleri'nin bomba ihalesini kazanarak 1,5 milyon liralık sözleşme imzaladı [okudum: Tan, 4 Şubat 1937, s.1 ve s.7].
+
+Sivil üretim askerî üretimle aynı dönemde başladı: 1932'de döküm soba, ateş tuğlası, banka kumbarası, tramvay freni, havagazı ocağı üretiliyordu [okudum: Vakit 1932; Milliyet 1932]. Askerî üretim İkinci Dünya Savaşı'nın sonunda daraldı; firma 30 Mayıs 1945'te basını fabrikaya çağırarak "harp sanayiinden sulh sanayiine geçiş"i tanıttı [aktarım: Akşam 2.06.1945 ve Son Posta 1.06.1945, Yıldız 2026 üzerinden]. 1946'da anonim şirkete dönüştü. Yaygın anlatının aksine bu dönüşüm, Truman Doktrini (1947) ve Marshall Planı'ndan (1948) önce tamamlanmıştı. Fabrika Şakir Zümre'nin ölümünden dört yıl sonra, 1970'te kapandı (bu tarih için belge bulamadım).
+
+---
+
+## 2) Şakir Zümre kimdi
+
+| Bilgi | Ne diyor | Kaynak ve durum |
+|---|---|---|
+| Doğum | 1885, Varna (o dönem Osmanlı toprağı) | [okudum: Yıldız 2026, s.4] + [tek kaynak/popüler: Wikipedia] |
+| Aile | Babası Ahmed Bey, annesi Hesna Hanım | [tek kaynak: Misyon Gazetesi 2018, Wikipedia'nın dayandığı kaynak] |
+| Eğitim | Varna'da ilk-orta öğrenim, Cenevre Lisesi (1905), Cenevre Üniversitesi Hukuk Fakültesi (1908) | [okudum: Yıldız 2026, s.4] |
+| Meslek | Balçık'ta avukatlık ve ticaret | [aktarım: Yıldız 2026, Gürkan 2023 ve Oral 2012'ye dayanarak] |
+| Bulgar Meclisi üyeliği | 1913 sonrası Liberal Parti'den Varna milletvekili | [aktarım: Yıldız 2026, s.4, Yeşilyurt 1968, s.26-28'e dayanarak]. **Bulgar parlamento tutanağına dayanan bağımsız doğrulama bulamadım** |
+| Mustafa Kemal ile tanışma | 1913'te Sofya'ya askerî ataşe olarak giden Mustafa Kemal ile Fevzi Çakmak aracılığıyla tanıştı, dostluk kurdu | [aktarım: Yıldız 2026, s.4]. Birincil belge bulamadım; Fevzi Çakmak'ın akrabası olduğu bilgisi de aynı kaynaklarda geçiyor |
+| Siyasi faaliyet | 1915'te Batı Trakya Kurtuluş Komitesi kurucuları arasında | [aktarım: Yıldız 2026, Oran 1986 s.10 ve Toprak 2024 s.44'e dayanarak]. Aynı makale, bu kişinin Şakir Kesebir ile karıştırılmaması gerektiğini dipnotta belirtiyor |
+| Hapis | Savaş sonunda "Bulgaristan'ı Osmanlı safında savaşa soktuğu" iddiasıyla yargılandı, 7 ay hapis; hükümet değişince çıktı | [aktarım: Yıldız 2026, Velikov 1969, s.120'ye dayanarak] |
+| Millî Mücadele katkısı | Anadolu'ya yaklaşık 50 ton (50 bin kilo) patlayıcı sevki | [iki akademik eser, aynı kaynağa dayanıyor: Yıldız 2026 (Velikov 1969, s.120) ve Ceylan 2021, İÜ yüksek lisans tezi, s.35 (Velikov 1969, s.119-120)]. **Bağımsız ikinci kaynak değil, ikisi de Velikov'a gidiyor** |
+| İstiklal Madalyası | Beyaz şeritli İstiklal Madalyası sahibi | [aktarım: Yıldız 2026, s.8] + [torununun beyanı: Hürriyet, 28.10.2022, madalyanın annesinden kendisine intikal ettiğini söylüyor]. **TBMM madalya kaydını görmedim** |
+| Siyaset | 1950 seçimlerinde CHP'den İstanbul milletvekili adayı, seçilemedi | [tek kaynak: Milliyet, 17.05.1950, aktarım: Yıldız 2026, s.6] |
+| Ölüm | 16 Haziran 1966 | [tek kaynak/popüler: Wikipedia ve savunma basını]. Birincil kaynak (gazete küpürü, vefat ilanı) bulamadım |
+
+---
+
+## 3) Fabrikanın kuruluşu
+
+**Tam ad:** Belgelerde ve kendi ilanında "**Türk Sanayi(i) Harbiye ve Madeniye Fabrikası**" geçiyor [okudum: Milliyet ilanı, 3.12.1932: "Zümrezade A. Şakir / Türk Sanayi harbiye ve madeniye fabrikası"; Vakit 10.01.1932: "Türk Sanayii madeniye fabrikası"]. Bir akademik makale ise "Türk Mevad-ı Harbiye ve Tenviriye Fabrikası" adını kullanıyor [aktarım: Çıplak 2025, s.164, Zengin 2017 s.20'ye dayanarak]. **Kaynaklar arasında ad çelişkisi var;** dönem ilanı "Sanayi-i Harbiye ve Madeniye"yi destekliyor.
+
+**Yer:** Haliç, Karaağaç mevkii, Eyüp ile Kağıthane arasında, Sütlüce/Karaağaç caddesi [okudum: Vakit 10.01.1932; Cumhuriyet 11.06.1935].
+
+**Tarih:** 1925. Vakit röportajında bizzat "Fabrikamızın tesis tarihi 1925" diyor; aynı metinde işgal yıllarında buradaki eski fabrikanın "tamamiyle tahrip edilmiş" olduğunu, 1925'te yeniden inşa edildiğini anlatıyor [okudum: Vakit 10.01.1932]. Kuruluş yeri, I. Dünya Savaşı'nda ordu için üretim yapan Tapa Fabrikası'nın kalıntılarıdır [aktarım: Çıplak 2025, s.164; Yıldız 2026].
+
+**Sermaye:** Kuruluş sermayesi için belge bulamadım. 1946'da kurulan anonim şirketin sermayesi 500.000 TL olarak veriliyor [tek kaynak: BCA 30.18.1.2/110.18.2, aktarım: Yıldız 2026, s.14].
+
+**Devletle sözleşme:** İlk kayda geçen ordu siparişi 13 Ocak 1926 tarihli, istihkam birlikleri için patlayıcı, 11.430 lira [tek kaynak: BCA 30.18.1.1/17.84.13, aktarım: Yıldız 2026, s.9]. 1927 Teşvik-i Sanayi Kanunu, kamu alımlarında yerli üreticiye, fiyatı %10'a kadar yüksek olsa bile öncelik tanıyordu [aktarım: Yıldız 2026, s.8, Ülken 1986 s.19'a dayanarak].
+
+**Kurulmasını kim istedi?** "Atatürk'ün teşviki/talimatı" anlatısı yaygın; ancak arşivde bulunan belge, Şakir Bey'in Haziran 1923'te Mustafa Kemal ile görüşme talebini gösteriyor [aktarım: Yıldız 2026, s.6, TDA 39541-160269-2-9]. **"Atatürk emir verdi" iddiasını belgeleyen bir metin bulamadım.**
+
+**"İlk özel silah/uçak bombası fabrikası" iddiası:** Bu ifade popüler anlatıda ve tanıtım metinlerinde sık geçiyor. Akademik literatür daha temkinli: Yıldız, 1937 ihracatı için "savunma alanında ihracat gerçekleştiren ilk özel şirketlerden biri" diyor [okudum: Yıldız 2026, s.11]. "Türk Hava Kuvvetleri'nin kullandığı ilk denizaltı ve uçak bombalarını Şakir Zümre'nin fabrikası üretti" cümlesi ise Zengin 2017'ye dayandırılıyor [aktarım: Çıplak 2025, s.164]. **"İlk" iddiasının kaynağı popüler literatür; bağımsız belgeyle doğrulanmış değil.** Ayrıca Nuri Killigil'in 1930'da kurduğu özel fabrika da bomba ve uçak bombası üretiyordu [okudum: Çıplak 2025, s.163], bu yüzden "tek" veya "ilk" ifadesi dikkatle kullanılmalı.
+
+---
+
+## 4) Ne üretti
+
+**Askerî ürünler (belge tarihiyle):**
+
+| Ürün | Tarih / miktar / tutar | Kaynak ve durum |
+|---|---|---|
+| İşaret fişeği | 1926 öncesinde üretildiği arşiv kaydındaki ifadeden anlaşılıyor | [tek kaynak: BCA 30.18.1.1/17.84.13, aktarım] |
+| İstihkam patlayıcısı | 13 Ocak 1926, 11.430 TL | [tek kaynak, aktarım] |
+| Deniz mayını yenileme | 25 Ağustos 1929, ~200 mayın, ~35.000 TL | [tek kaynak: BCA 30.18.1.2/5.43.8, aktarım] |
+| Donanma topu fünyesi | 1930-1931, 11.000 TL | [tek kaynak: BCA 30.18.1.2/14.62.7 ve 22.59.16, aktarım] |
+| Uçak bombası | 1932: 6 kg'lık 4.000 adet + 50 kg'lık 1.000 adet, toplam 255.000 TL | [tek kaynak: BCA 30.18.1.2/26.18.10, aktarım] |
+| Su bombası | 1944, donanma için 7.400 adet | [tek kaynak: Uyanıker 2019, s.57, aktarım] |
+| Duman kandili | 1946, Denizaltı Filosu için 350 adet (son askerî alım) | [tek kaynak: Uyanıker 2019, s.57, aktarım] |
+| El bombası, tapa, tabanca, cephane | Tarihsiz, genel üretim listesi | [aktarım: Çıplak 2025, s.164] |
+
+**Bomba ağırlığı konusunda çelişki:** Yıldız'ın sonuç bölümü "10 kg'dan 1000 kg'a değişen hava tahrip bombaları" diyor [okudum: Yıldız 2026, s.15]. Ama aynı makalenin belgeye dayalı sipariş kaydı 6 kg ve 50 kg'lık bombaları gösteriyor. **1000 kg'lık bomba için belge görmedim; bu ifade tek kaynaklı ve kendi içinde tutarsız.**
+
+**Sivil ürünler (1932 itibarıyla, birinci elden):** Döküm soba (Zonguldak markası), ateş tuğlası, İş Bankası ve Ziraat Bankası kumbaraları, tramvay frenleri, elektrik kofraları, havagazı ocakları, ev tipi ocaklar, araba poyraları, ziraat aletleri, döküm inşaat malzemeleri, rezervuarlar, mobilya ve ambalaj işleri [okudum: Vakit 10.01.1932, s.5; Yıldız 2026, s.11-12 aynı listeyi veriyor]. 1945 sonrası: sıhhi tesisat boruları, sifonlar, menteşeler, mengeneler, 12 beygirlik dizel motor (seri üretime geçmedi), 1946'da yerli "selektör" (hububat ayıklama makinesi) [aktarım: Akşam 2.06.1945; Ulus 29.10.1946; Yıldız 2026, s.14-15].
+
+**Kaç kişi çalışıyordu?**
+- 1932: "Vasati olarak 300... birçok zamanlar 500, 600'e kadar çıkar" [okudum: Vakit 10.01.1932, s.5, Zümre'nin kendi cevabı].
+- İkinci Dünya Savaşı'nda zaman zaman ~2.000 işçi, tesis alanı 240.000 m² [tek kaynak: Son Posta 1.06.1945, aktarım: Yıldız 2026, s.14].
+
+**Fabrikanın kendi ihtiyaç üretimi:** Vakit röportajında Belçika'dan 2,1 kuruşa alınan ateş tuğlasını artık kendisinin üreteceğini, yılda 200.000 tuğla ile kendi ihtiyacını karşılayıp 300.000 tuğla da piyasaya vereceğini söylüyor [okudum: Vakit 10.01.1932, s.6].
+
+---
+
+## 5) İhracat
+
+**Yunanistan, 1937 (belgeli):** Tan gazetesi 4 Şubat 1937'de manşetten veriyor: "Harp Sanayiimizin Büyük Bir Zaferi / Yunanistan bizden 1,5 milyon liralık bomba satın alıyor". Habere göre Yunan hükümetinin bomba alımı için açtığı münakasaya "harp sanayii tekemmül etmiş birçok memleketler arasında" Türk firması da katıldı; Atina'daki tecrübelerde Türk bombaları "en çok tahrip kabiliyetini haiz" bulundu; "mukavele Ankarada imzalanmıştır" [okudum: Tan, 4 Şubat 1937, s.1 ve s.7]. Tutar 1,5 milyon Türk lirası olarak veriliyor; sözleşmenin günü gazetede yazmıyor, yalnızca "Ankara'da imzalandığı" belirtiliyor. Aynı bilgiyi akademik makale de Tan'a dayanarak aktarıyor [okudum: Yıldız 2026, s.11-12]. **Bu, raporun en sağlam belgelenmiş ihracat kalemi: iki bağımsız tür (dönem gazetesi ve akademik makale), ama ikincisi birincisine dayanıyor.**
+
+Yunanistan Başbakanı General Metaksas'ın tecrübelerden sonra söylediği sözler de aynı haberde: "Türk bombalarını almakla yalnız Elen ordusuna iyi bir harp silahı kazanmış olmakla kalmıyoruz. Bu bombaların iyiliğine olduğu kadar bir başka şeye de itimadımız vardır, o da bu bombaların ne bizim tarafımızdan Türkiye'ye, ne de dost memleket tarafından bize karşı kullanılması ihtimalinin mevcut olmamasıdır." [okudum: Tan, 4.02.1937, s.7; OCR düzeltmeleriyle]
+
+**1941:** Yunanistan'a 40.000 adet aydınlatma ve işaret fişeği [tek kaynak: BCA 30.10.0.0/256.723.29, aktarım: Yıldız 2026, s.12].
+
+**Suriye:** 1932'de kumbara ihracatı [aktarım: Vakit 10.01.1932'ye dayanarak Yıldız 2026, s.12; Vakit metninde ihracat vurgusunu ben göremedim, bu yüzden temkinli].
+
+**Bulgaristan, Polonya, Mısır, Ürdün:** Literatürde adı geçiyor ancak "konuya ilişkin yeterli veri bulunamamıştır" deniyor [okudum: Yıldız 2026, s.12]. **Bu ülkelere satış için belge bulunamadı; tekrar eden listeler birbirini kopyalıyor.**
+
+---
+
+## 6) Sobaya geçiş: yıl yıl tablo
+
+| Tarih | Askerî üretim | Sivil üretim | Kaynak / durum |
+|---|---|---|---|
+| Haziran 1923 | Yok | Yok | Mustafa Kemal ile görüşme talebi [aktarım: TDA 39541-160269-2-9, Yıldız 2026] |
+| 1925 | Fabrika kuruldu (Karaağaç, Haliç) | Ziraat Vekaleti'ne "dolu fişek" getirme izni başvurusu | [okudum: Vakit 1932 "tesis tarihi 1925"; aktarım: Yıldız 2026] |
+| 13 Ocak 1926 | İstihkam patlayıcısı, 11.430 TL; işaret fişeği üretimi | Belge yok | [tek kaynak: BCA, aktarım] |
+| 25 Ağustos 1929 | ~200 deniz mayını yenileme, ~35.000 TL | Belge yok | [tek kaynak: BCA, aktarım] |
+| 1930-1931 | Donanma topu fünyesi, 11.000 TL | Belge yok | [tek kaynak: BCA, aktarım] |
+| 1932 | 6 kg x 4.000 + 50 kg x 1.000 bomba, 255.000 TL | Döküm soba (yılda 20.000, hedef 40.000), ateş tuğlası, kumbara, tramvay freni, havagazı ocağı | Askerî [tek kaynak: BCA, aktarım]; sivil **[okudum: Vakit 10.01.1932; Milliyet 3.12.1932 ilanı]** |
+| 1933 | Marka tescil başvurusu | Aynı ürün yelpazesi | [tek kaynak: BCA 30.18.1.2/34.20.12, aktarım] |
+| 17 Kasım 1934 | Üretim artışı nedeniyle kapasite genişletme | Karaağaç Tapa Fabrikası'nın kalan arsası 46.676 TL'ye, 10 yıl taksitle satın alındı | [tek kaynak: BCA 30.18.1.2/49.77.13, aktarım] |
+| 10 Haziran 1935 | 12 numaralı piropil atölyesinde patlama ve yangın; 3 veya 4 ölü | Üretim sekteye uğradı | **[okudum: Cumhuriyet 11.06.1935; Tan 11.06.1935]** |
+| 4 Şubat 1937 | Yunanistan'a 1,5 milyon liralık bomba sözleşmesi | Belge yok | **[okudum: Tan 4.02.1937]** |
+| 1941 | Yunanistan'a 40.000 işaret/aydınlatma fişeği | Belge yok | [tek kaynak: BCA, aktarım] |
+| 1942 | İngiltere'den alınan eğitim bombalarına askı aparatı imalatı | Belge yok | [tek kaynak: BCA 30.18.1.2/99.72.10, aktarım] |
+| 1943 | Karadeniz'e vuran Rus mayınlarının iç aksamının yenilenmesi | Belge yok | [tek kaynak: Uyanıker 2019, s.294, aktarım] |
+| 24 Kasım 1944 | MSB yazışması: ordu için mühimmat üretimi sürüyor, nakliye aracı tahsisi isteniyor | Belge yok | [tek kaynak: BCA 30.10.0.0/58.396.12, aktarım] |
+| 1944 | Donanma için 7.400 su bombası | Belge yok | [tek kaynak: Uyanıker 2019, s.57, aktarım] |
+| 30 Mayıs 1945 | Basına "harp sanayiinden sulh sanayiine geçiş" tanıtımı | Soba, boru, rezervuar, sifon, kumbara, menteşe, mengene, 12 beygirlik dizel motor | [aktarım: Akşam 2.06.1945 ve Son Posta 1.06.1945, Yıldız 2026, s.14] |
+| 1946 | Son askerî sipariş: 350 duman kandili | "Sınai ve Ticari Zümreler İşletme A.Ş." kuruldu, 500.000 TL | [tek kaynak: Uyanıker 2019 ve BCA 30.18.1.2/110.18.2, aktarım] |
+| 29 Ekim 1946 | Belge yok | Yerli "selektör" (hububat ayıklama makinesi) | [tek kaynak: Ulus 29.10.1946, aktarım] |
+| 1947-1948 | Askerî sipariş kaydı yok | Soba ve madeni eşya | [okudum: Yıldız 2026 sonuç; TTK Marshall makalesi tarihler için] |
+| 16 Haziran 1966 | - | - | Şakir Zümre hayatını kaybetti [tek kaynak/popüler] |
+| 1970 | - | - | Fabrika kapandı [doğrulanamadı: belge yok] |
+
+**Tablodan çıkan sonuç:** Sivil üretim askerî üretimle eş zamanlı başladı (en geç 1932), savaş yıllarında askerî üretim ağırlık kazandı, 1945'te ağırlık sivil üretime geçti. Yani "bomba fabrikası sonradan sobaya döndü" değil, "askerî üretim azalınca sivil üretimin payı arttı" tablosu belgelere daha uygun.
+
+---
+
+## 7) Neden askerî siparişler kesildi
+
+**Önce belge durumu:** Siparişlerin kesildiğine dair açık bir "iptal yazışması", bakanlık cevabı veya TBMM konuşması bulamadım. Yıldız'ın taradığı arşiv belgeleri siparişleri ve üretimi gösteriyor, kesilmeyi gösteren bir karar metni yok [okudum: Yıldız 2026]. Yani aşağıdaki sebeplerin hiçbiri tek bir belgeyle "kanıtlanmış" değil; her biri yorum veya dolaylı kanıt düzeyinde.
+
+**(a) ABD askerî yardımı (Truman 1947) ve Marshall Planı (1948):**
+- Anlatı: "Yardım gelince sipariş kesildi, fabrika sobaya döndü." Bu anlatı popüler tarih kitaplarında ve basında dolaşıyor; örneğin Sinan Meydan'ın "Akl-ı Kemal" metninde "1946'dan itibaren alınan Amerikan yardımı nedeniyle fabrika bomba üretiminden vazgeçmek..." ifadesi geçiyor [aktarım: archive.org metni; popüler eser, kaynak değeri sınırlı].
+- Karşı kanıt: Dönüşüm 1945'te, yani Truman Doktrini'nden (1947) ve Marshall Planı'ndan (1948) önce başladı [okudum: Yıldız 2026, s.14-16]. Türkiye ile ABD arasındaki yardım anlaşması 12 Temmuz 1947'de imzalandı ve 5 Eylül 1947'de Resmî Gazete'de onaylandı; Marshall Planı çerçevesinde yardım 1948'de başladı (Ekonomik İşbirliği Kanunu 3 Nisan 1948) [okudum: Sakar ve Atlı, TTK yayını, s.1726; Yıldız 2026 kaynakçasındaki Resmî Gazete künyesi].
+- Torununun yorumu: Ahmet Hüsnü Humbaracıbaşı, "Türkiye'nin NATO'ya girmesinin ardından üretimin azaldığını" söylüyor [okudum: Hürriyet, 28.10.2022]. NATO üyeliği 1952'dir; bu, 1945 dönüşümünü açıklamaz.
+
+**(b) Devletin kendi fabrikaları (Askerî Fabrikalar, Kırıkkale):**
+- Devlet fabrikaları 1925'ten itibaren Kırıkkale'de topçu mühimmatı, tapa ve mermi üretiyordu [okudum: Çıplak 2025, s.161-163]. Özel sektörün harp malzemesi üretmesi Millî Savunma Bakanlığı'nın iznine bağlıydı [okudum: Çıplak 2025, s.163].
+- Ancak "devlet kendi fabrikasını kayırdı, Zümre'yi dışladı" iddiasını belgeleyen bir metin bulamadım. Yıldız, alımların kesilmesini Zümre'nin kapasitesinin sınırlı kalması ve ordunun ihtiyaçlarının çeşitlenmesiyle açıklıyor [okudum: Yıldız 2026, s.13].
+
+**(c) Kalite veya fiyat sorunu:**
+- Kalite: 1935'te 16.000 aydınlatma fişeği siparişinde "fişeklerin patlama sırasında zarar görmesi" nedeniyle gecikme yaşandı, firmaya 20 gün ek süre verildi [tek kaynak: BCA 30.10.0.0/49.313.19, aktarım: Yıldız 2026, s.10]. Bu, üretimde zaman zaman sorun çıktığını gösteren somut bir belge.
+- Bombaların işlevselliğine dair olumsuz iddialar da var [aktarım: Oral 2012, s.123; kitabı okumadım]. Karşı taraf: 1986'da eski fabrika sahasında toprak altından çıkan el bombalarının fünyelerinin patladığı, yaklaşık yarım asır sonra bile patlayıcı özelliğini koruduğunun tespit edildiği haberi [tek kaynak: Milliyet 21.05.1986, aktarım: Yıldız 2026, s.11].
+- Fiyat: Şakir Zümre bir röportajında Karabük'ten gelen sacın fabrikaya teslim fiyatının 80 kuruş, ABD'den gelenin 18 kuruş olduğunu söylüyor [tek kaynak: Akşam 2.06.1945, aktarım: Yıldız 2026, s.10, dipnot 9]. Bu, yerli girdi maliyetinin rekabet gücünü kırdığını gösteren bir beyan.
+
+**(d) Savaşın bitmesi:** İkinci Dünya Savaşı sonunda askerî harcamaların daralması ve kamu alımlarının durması, dönüşümün en güçlü açıklaması [okudum: Yıldız 2026, s.12-16]. Bu görüşü destekleyen dolaylı kanıt: son askerî siparişin 1946 tarihli küçük bir kalem (350 duman kandili) olması.
+
+**(e) Mevzuat ve tedarik politikası:** Özel sektörün silah üretimi izne tabiydi; Teşvik-i Sanayi Kanunu yerli üreticiye %10 fiyat avantajı tanıyordu [okudum: Çıplak 2025; Yıldız 2026]. Yani mevzuat üretimi yasaklamıyor, ama tamamen devlet talebine bağımlı kılıyordu. Yıldız'ın temel tezi bu: kamu alımlarına bağımlı bir model, talep durunca sürdürülemez hale geldi.
+
+---
+
+## 8) Engel iddiaları
+
+**"Fabrika çeşitli bahanelerle kapatılmaya zorlandı":** Bu cümlenin izini sürdüğümde karşıma çıkan en eski derli toplu anlatı, Atilla Oral'ın 2012 tarihli "İlk Silah Fabrikatörü Şakir Zümre" kitabı ve ondan beslenen popüler basın [aktarım: Sanayici Dergisi, 08.07.2013, kitabı tanıtırken bu çerçeveyi kullanıyor; kitabı okumadım]. **Arşivde "kapatma" kararı, baskı yazışması veya engelleme belgesi bulamadım.** Yıldız'ın arşiv taramasında da böyle bir belge yok.
+
+**"Geçit töreninde bomba yerine soba sergiledi":** Bu anlatı sosyal medyada ve popüler paylaşımlarda dolaşıyor. **Tarihli bir fotoğraf, gazete küpürü, tören programı veya arşiv belgesi bulamadım.** Gördüğüm en eski izler, Facebook ve Instagram paylaşımları ile isimsiz internet sayfaları; bunlar kaynak olarak kullanılamaz. Bu nedenle video için: "Böyle bir tören görüntüsü iddia ediliyor, belgesi bulunamadı" demek en doğrusu.
+
+**"ABD baskısı fabrikayı kapattırdı":** Bu çerçeve de popüler anlatıda var [örnek: bir haber kanalının "ABD baskısı yerli silah fabrikasını kapattırdı" başlıklı tanıtımı, aktarım]. Belge yok. Ayrıca kronoloji buna uymuyor: dönüşüm 1945, yardım 1947-1948.
+
+**Özet:** Üç iddianın da belgesi yok. En sağlam belgelenmiş olgu, siparişlerin savaş sonunda azalması ve firmanın kendi iradesiyle sivil üretime ağırlık vermesi.
+
+---
+
+## 9) Şakir Zümre'nin tepkisi
+
+**Basına konuştu, dilekçe/Meclis başvurusu bulunamadı.** Kendi sözleri:
+
+- 1932 röportajı, üretimin gururu: "Bugün için fabrikamız memleket ihtiyacının yüzde 45-50'sini temin etmektedir." Aynı röportajda sobanın özelliklerini anlatırken "Sobaların imalinde göz önünde tuttuğumuz esaslar şunlar: 1. İşsizliğe karşı iş sahası açmak, 3. Ormanlarımızı tahripten kurtarmak" diyor [okudum: Vakit, 10.01.1932, s.5-6; OCR düzeltmeleriyle]. Bu cümle, soba üretimini bir "gerileme" değil, istihdam ve orman koruma gerekçesiyle savunduğunu gösteriyor.
+- 1945'te dönüşümü kendisi tanıttı: 30 Mayıs 1945'te basın mensuplarını fabrikaya davet etti [aktarım: Akşam 2.06.1945; Son Posta 1.06.1945]. Bu bir zorlanma değil, tanıtım hamlesi gibi görünüyor.
+- Hükümete yönelik eleştirisi: "hükümetin gerekli desteği göstermediğini söylemektedir" ve bunu 1949'da Ticaret Bakanı'nın katıldığı bir toplantıda yüzüne söylediği aktarılıyor [tek kaynak: Sanayici Dergisi, 08.07.2013, Atilla Oral'a dayanarak; kitabı okumadım]. **Bu iddianın birincil kaynağı yok.**
+- 1950'de siyasete girdi: CHP'den İstanbul milletvekili adayı oldu, seçilemedi [tek kaynak: Milliyet 17.05.1950, aktarım].
+
+**Dilekçe, Meclis başvurusu, bakanlık yazışması:** Bulamadım.
+
+---
+
+## 10) Fabrikanın ve kendisinin sonu
+
+- **Şakir Zümre:** 16 Haziran 1966'da hayatını kaybetti [tek kaynak/popüler]. Zincirlikuyu Mezarlığı'nda aile mezarında yattığı belirtiliyor [SALT Arşivi'nde "Şakir Zümre Aile Mezarı" kaydı var; sayfayı açamadım, 403]. İkinci eşi Ataca Zümre'nin vefatından sonra evindeki belge ve fotoğrafların eskicilere, oradan sahaflara dağıldığı; Atilla Oral'ın bu evrakı 13 yılda topladığı aktarılıyor [tek kaynak: Sanayici Dergisi 2013].
+- **Fabrika:** Ölümünden dört yıl sonra, 1970'te kapandığı söyleniyor [tek kaynak/popüler: Wikipedia ve savunma basını]. **Kapanış kararı, tasfiye ilanı veya gerekçe belgesi bulamadım.** Olası sebepler (kurucunun ölümü, mirasçı yapısı, ithal rekabet) belgeyle gösterilemiyor.
+- **Bina ve arazi:** 1970'lerin sonundan itibaren fabrika sahasının yerleşim alanına dönüştüğü, bir zamanlar fabrikanın bulunduğu alanın çocukların oynadığı sokaklar haline geldiği belirtiliyor [aktarım: Milliyet 21.05.1986, Yıldız 2026, s.11]. Bugün arazide ne olduğu konusunda güvenilir kaynak bulamadım.
+
+---
+
+## 11) Tartışma noktaları (iki taraflı)
+
+**(a) Bomba üretimini yabancı yardım mı bitirdi, siparişi vermeyen devlet mi?**
+
+*Bir taraf:* "ABD yardımı geldi, yerli üretim bitti." Dayanak: yaygın anlatı, popüler tarih kitapları, torununun NATO sonrası üretimin azaldığı yönündeki sözü [okudum: Hürriyet 28.10.2022]. Belge: yok.
+*Diğer taraf:* "Sipariş vermeyen kendi devletti; dönüşüm 1945'te, yardımdan önce başladı." Dayanak: Yıldız 2026'nın arşiv belgelerine dayalı kronolojisi; 1945 basın turu; 1946'daki son küçük sipariş [okudum: Yıldız 2026, s.12-16].
+*Ara pozisyon:* Yıldız, ABD yardımının 1945 dönüşümünü açıklamadığını, ama sonraki dönemde yerli savunma üretiminin alanını daralttığını söylüyor [okudum: aynı yer]. İki tarafın da elinde "kesin sebep" belgesi yok.
+
+**(b) Bedava/ucuz yardımı almak o gün doğru muydu, yerli üretimi yok mu etti?**
+
+*Bir taraf:* 1947-1948'de Sovyet baskısı altında askerî modernizasyon ihtiyacı acildi; yardım kısa vadede güvenlik sağladı. Dayanak: Truman Doktrini'nin Yunanistan ve Türkiye'ye askerî yardım öngördüğü ve Türkiye'nin 12 Temmuz 1947 anlaşmasıyla yardımı kabul ettiği [okudum: Sakar ve Atlı, TTK, s.1725-1726; Yıldız'ın kaynakçasındaki Resmî Gazete künyesi].
+*Diğer taraf:* Yardım, yerli üretimi ikame etti ve bağımlılık yarattı. Dayanak: Yıldız'ın dipnotunda ABD yardımının "eski teknolojilerin hibe edilmesi" yoluyla modernizasyonu geciktirdiği ve 1964'te silahların kullanımı için ABD izni gerektiğinin açıkça belirtildiği değerlendirmesi [okudum: Yıldız 2026, s.14, dipnot 11]. Ayrıca Marshall yardımıyla Türkiye'ye 1950'ye kadar 6.576 traktör, 9.079 traktör pulluğu, 1.262 biçer-döğer vb. getirtildiği belgeli [okudum: Sakar ve Atlı, s.1727].
+*Not:* Marshall yardımı sınıflandırmasında Türkiye "peşin para ile" yardım alan grupta sayılıyor [okudum: Sakar ve Atlı, s.1726]. Yani "bedava yardım" ifadesi Türkiye için tam doğru değil.
+
+**(c) Fabrika zorla mı dönüştürüldü, ticari karar mıydı?**
+
+*Bir taraf:* Zorla/engellenerek dönüştürüldü [kaynak: popüler anlatı, Oral 2012; belge yok].
+*Diğer taraf:* Ticari uyum kararıydı. Dayanak: sivil üretimin 1932'den beri var olması; 1945'te fabrikayı basına açıp yeni ürünleri tanıtması; 1946'da şirketleşmesi [okudum: Vakit 1932, Milliyet 1932; aktarım: Akşam/Son Posta 1945, BCA 1946].
+*Belge durumu:* Zorlama lehine belge yok; ticari uyum lehine dolaylı belgeler var, ama "neden" sorusuna Şakir Zümre'nin kendi kaleminden bir açıklama bulunamadı.
+
+**(d) Soba üretimi çöküş mü, ayakta kalma başarısı mı?**
+
+*Bir taraf (çöküş):* Silah fabrikasından soba fabrikasına geçiş, kapasite ve prestij kaybı; 1970'te kapanış. Dayanak: yaygın anlatı; kapanış tarihi tek kaynaklı.
+*Diğer taraf (ayakta kalma):* 1932'de 300, zaman zaman 500-600 işçi; savaşta ~2.000 işçi; 1970'e kadar 25 yıl daha üretim; "Şakir Zümre sobaları" marka olarak hatırlanıyor [okudum: Vakit 1932; tek kaynak: Son Posta 1945 aktarımı]. Ayrıca Zümre'nin kendi gerekçesi istihdam ve orman koruma [okudum: Vakit 1932].
+*Dikkat:* İkinci taraf da bir "başarı" hükmü değil; sadece işletmenin ayakta kaldığını gösteriyor.
+
+---
+
+## 12) Tanık ve en acı gerçek
+
+**Tanık 1, kendi sözleri (1932):** "Kaç ameleniz var?" sorusuna cevabı: "Vasati olarak 300... Fakat bu miktar birçok zamanlar 500, 600'e kadar çıkar." Sobanın testini de rakamla anlatıyor: "18 kilo yerli maden kömürü, sobalarımızda 24 saat hararetini kaybetmez." [okudum: Vakit, 10.01.1932, s.5-6]
+
+**Tanık 2, dönemin Başbakanı (1937):** Yunanistan Başbakanı General Metaksas'ın Türk bombaları için söyledikleri, Tan'ın 4 Şubat 1937 tarihli nüshasında [okudum; metin bölüm 5'te].
+
+**Tanık 3, torunu (2022):** Ahmet Hüsnü Humbaracıbaşı, dedesinin İstiklal Madalyası'nın önce annesine, sonra kendisine intikal ettiğini söylüyor: "Benim içimin şeref madalyasıdır, ruhumun şeref madalyasıdır." [okudum: Hürriyet, 28.10.2022]
+
+**En acı gerçek (belgeli):** 10 Haziran 1935, saat 15.30, Sütlüce'de Karaağaç caddesindeki tapa fabrikasının 12 numaralı piropil atölyesi.
+- Cumhuriyet: "12 sayılı piropil atelyesinde çalışmakta olan ustabaşı Ahmed, amele Hüseyin, Hasan ve Mustafa yanarak ölmüş ve cesedleri kömür halinde enkaz altından çıkarılmıştır. Şükrü, Fethi isminde iki işçi ile Münevver adında bir kadın da yaralanmışlardır." Fabrika "Anadolu Sigorta sosyetesine 300.000 liraya sigortalıdır." [okudum: Cumhuriyet, 11.06.1935, s.1 ve s.7]
+- Tan: "Dün öğleden sonra Karaağaç'ta Zümre zade Şakir'in madeni eşya fabrikasında üç kişinin ölümü ve iki kişinin yaralanmasıyla neticelenen feci bir infilak olmuştur... Ölenler, ameleden Hüseyin, Mehmet ve pavyonun ustabaşısıdır." Patlama, "kimyevi maddeler bulunan küçük bir pavyonda bir kısım eczaların fazla tazyik neticesi patlaması" olarak açıklanıyor [okudum: Tan, 11.06.1935, s.9].
+- **Çelişki:** Ölü sayısı Cumhuriyet'te 4, Tan'da 3; isimler de farklı (Hasan/Mustafa yerine Mehmet). Akademik makale "1 ustabaşı ve 3 işçi" diyerek 4 ölü veriyor [okudum: Yıldız 2026, s.10]. Video için en güvenli ifade: "10 Haziran 1935'te fabrikada çıkan patlamada en az üç, gazetelerin bir kısmına göre dört işçi hayatını kaybetti."
+
+**İkinci belgeli ayrıntı:** 1986'da eski fabrika sahasında oynayan çocukların toprak altında buldukları el bombalarını ateşe atması sonucu fünyeler patladı; bomba imha ekipleri yaklaşık yarım asır toprak altında kalan mühimmatın patlayıcı özelliğini koruduğunu tespit etti [tek kaynak: Milliyet, 21.05.1986, aktarım: Yıldız 2026, s.11].
+
+---
+
+## 13) Sonuç ve bugün
+
+Fabrika, kurucusunun ölümünden (1966) dört yıl sonra, 1970'te kapandı. Geriye marka olarak sobalar, ailesinde kalan bir madalya, arşivlerde sipariş kayıtları ve iki gazete sayfasında kayıtlı bir facia kaldı.
+
+**Bugünle bağ, belgeli olanlar:**
+- Fabrika sahasının 1970'lerin sonundan itibaren yerleşime açıldığı [aktarım: Milliyet 1986].
+- Şakir Zümre sobalarının 1960'larda hâlâ satıldığı: gazete arşivi taramasında "30 yıllık tecrübeye sahip Şakir Zümre sobalarını siz de arayın. 375 bin aile bu sobaları zevkle kullanıyor" metni görünüyor, ancak ilanın tarihini ve sayfasını açamadım (site 403 verdi) [bağlantı açılmadı].
+- **Doğrulanamadı:** Fabrikanın yerinde bugün ne olduğu. Popüler kaynaklar "Sütlüce'de Miniatürk'ün bulunduğu alan" diyor; bunu bağımsız bir belgeyle doğrulayamadım.
+- **Doğrulanamadı:** Herhangi bir müzede Şakir Zümre bombası veya sobası sergilendiğine dair kayıt bulamadım.
+- Evlerde hâlâ soba bulunup bulunmadığına dair sistematik veri yok; yalnızca ikinci el/antika satış ilanlarında markaya rastlanıyor, bunlar kaynak değeri taşımıyor.
+
+---
+
+## 14) Görsel listesi
+
+Yalnızca lisansı doğrulanmış, kamu malı dosyalar listelenmiştir. Her birini Wikimedia Commons'ta dosya adıyla arayabilirsiniz.
+
+| # | Ne gösteriyor | Tarih | Kaynak (Commons dosya adı) | Lisans | Dönem uyumu |
+|---|---|---|---|---|---|
+| 1 | **Şakir Zümre fabrikasının kendi soba ilanı.** "Zümrezade A. Şakir / Türk Sanayi harbiye ve madeniye fabrikası... ZONGULDAK Yeri sobaları piyasaya çıkarıldı." Sayfa 8. | 3 Aralık 1932 | `File:Milliyet 1932 kanunuevvel 3.pdf` | Kamu malı | Evet, tam dönem |
+| 2 | Atatürk portresi (araştırma sırasında fabrikanın en parlak dönemi) | 29 Mart 1932 | `File:Ataturk1930s.jpg` | Kamu malı | Evet. **Atatürk'ün göründüğü görsel** |
+| 3 | Sabiha Gökçen, Breguet 19 uçağının önünde (1930'lar Türk hava gücü) | 1937 | `File:Sabiha Breguet 19.jpg` | Kamu malı | Evet |
+| 4 | Sütlüce semti, mezbaha çevresi (fabrikanın bulunduğu bölge; **fabrikanın kendisi değil**) | 1926-1929 | `File:Sütlüce Mezbahası (1926-1929) (8).jpg` | Kamu malı | Evet, semt için |
+| 5 | Haydarpaşa Garı'nda Marshall Planı'nı anlatan pano (ABD yardımının kamuya sunumu) | 1951 | `File:Marshall Plan, Haydarpaşa railway station.jpg` | Kamu malı | Evet, yardım dönemi |
+| 6 | **Telifsiz eski film:** "Marshall Plan - Orientation - Turkey", ABD Ulusal Arşivi'nden 1949 tarihli tanıtım filmi | 1949 | `File:Marshall Plan - Orientation -Turkey NAID-36095-1949.ogv` | Kamu malı | Evet |
+
+**Bulunamadı (video için temin edilemedi):** Şakir Zümre portresi; fabrikanın dış görünümü; fabrika içi; işçiler; uçak bombaları; bombaların tatbikat veya törende görünmesi; kumbara reklamı; soba ürün fotoğrafı; 1937 Atina tecrübe atışları; Haliç/Sütlüce'de fabrika binasının eski fotoğrafı; ABD yardımının gemi/uçak/kamyonla gelişini gösteren telifsiz kare (yalnızca yukarıdaki 1949 filmi ve 1951 panosu bulundu).
+
+**Uyarı:** Atilla Oral'ın kitabındaki görseller özel arşiv kaynaklı; SALT, Getty, Alamy, AP/Reuters görselleri telifli olduğu için listeye alınmadı.
+
+---
+
+## 15) Doğrulanamayanlar
+
+1. Bulgaristan Meclisi'nde Varna milletvekilliğinin belgesi (Bulgar parlamento tutanağı veya resmî kayıt).
+2. Mustafa Kemal ile Sofya'da tanışmanın birincil belgesi.
+3. İstiklal Madalyası kaydı (TBMM kararı veya madalya listesi).
+4. Fabrikanın kuruluş sermayesi.
+5. 1970'te kapanış kararı ve gerekçesi.
+6. Ölüm tarihi ve yerinin birincil kaynağı (16 Haziran 1966 bilgisi popüler kaynaklara dayanıyor).
+7. "Geçit töreninde soba sergilendi" iddiası: fotoğraf, tarih, tören kaydı yok.
+8. Bulgaristan, Polonya, Mısır, Ürdün'e ihracat.
+9. 1000 kg'lık uçak bombası üretimi.
+10. Fabrika arazisinin bugünkü durumu (Miniatürk iddiası doğrulanamadı).
+11. Müzede bomba veya soba örneği.
+12. "Atatürk fabrika kurmasını emretti" iddiasının belgesi.
+13. 1949'da Ticaret Bakanı'na yapıldığı söylenen şikâyetin birincil kaynağı.
+
+---
+
+## 16) Kontrol özeti
+
+- **Kontrol edilen bilgi kalemi:** yaklaşık 70.
+- **Doğrulanamayanlara taşınan:** 13 kalem (bölüm 15).
+- **Tek kaynaklı olarak işaretlenen:** 12 kalem (sipariş tutarları, 2.000 işçi/240.000 m², 1950 adaylığı, 1986 bombası, ölüm ve kapanış tarihleri vb.).
+- **Tespit edilen çelişkiler:** 4 ana çelişki. (1) Fabrika adı: "Sanayi-i Harbiye ve Madeniye" mi "Mevad-ı Harbiye ve Tenviriye" mi. (2) Askerî üretimin bitişi: 1944 (Zengin/Çıplak) mü, 1945-1946 (Yıldız/Uyanıker) mı. (3) 1935 yangınında ölü sayısı: 3 (Tan) mü, 4 (Cumhuriyet, Yıldız) mü. (4) Bomba ağırlığı: belgede 6 ve 50 kg, sonuç bölümünde 10-1000 kg.
+- **Bağlantı kontrolü:** DergiPark makaleleri (Yıldız 2026, Çıplak 2025), İÜ gazete arşivi (Vakit 1932, Milliyet 1932, Cumhuriyet 1935, Tan 1935, Tan 1937), İÜ tezi (Ceylan 2021), TTK Marshall makalesi açıldı ve okundu. Açılmayanlar: SALT arşivi kaydı (403), gastearsivi.com ilan sayfası (403), PressReader/Hürriyet 2025 yazısı (içerik gelmedi).
+- **Alıntı notu:** Gazete alıntıları taranmış sayfaların OCR metninden alındı; bariz OCR hataları sessizce düzeltildi, cümle yapısı korundu. Birebir alıntılamadığım hiçbir cümleyi tırnak içine almadım.
+
+---
+
+## 17) Kaynakça
+
+**Kendi açıp okuduğum birincil kaynaklar (dönem gazeteleri, İÜ Gazeteden Tarih Bakış arşivi):**
+1. Vakit, 10 Kanunusani 1932, s.1, 5, 6: "Bir senede binlerce soba, binlerce kumbara!", fabrika ziyareti ve Şakir Zümre ile görüşme. https://nek.istanbul.edu.tr/ekos/GAZETE/vakit/vakit_1932/vakit_1932_kanunusani_/vakit_1932_kanunusani_10_.pdf
+2. Milliyet, 3 Kanunuevvel 1932, s.8: "Zümrezade A. Şakir, Türk Sanayi harbiye ve madeniye fabrikası, Zonguldak Yeri sobaları" ilanı. https://nek.istanbul.edu.tr/ekos/GAZETE/milliyet//milliyet_1932/milliyet_1932_kanunuevvel_/milliyet_1932_kanunuevvel_3_.pdf
+3. Cumhuriyet, 11 Haziran 1935, s.1 ve 7: "Bir tapa fabrikasında iştial faciası". https://nek.istanbul.edu.tr/ekos/GAZETE/cumhuriyet//cumhuriyet_1935/cumhuriyet_1935_haziran_/cumhuriyet_1935_haziran_11_.pdf
+4. Tan, 11 Haziran 1935, s.9: "Dün Karaağaç fabrikasında infilak oldu". https://nek.istanbul.edu.tr/ekos/GAZETE/tan//tan_1935/tan_1935_haziran_/tan_1935_haziran_11_.pdf
+5. Tan, 4 Şubat 1937, s.1 ve 7: "Harp Sanayiimizin büyük bir zaferi: Yunanistan bizden 1,5 milyon liralık bomba satın alıyor". https://nek.istanbul.edu.tr/ekos/GAZETE/tan//tan_1937/tan_1937_subat_/tan_1937_subat_4_.pdf
+
+**Akademik kaynaklar (okudum):**
+6. Yıldız, Murat (2026). "Türk Savunma Sanayisinde Bir Öncü: Şakir Zümre ve Üretim Faaliyetleri". Akademik Yaklaşımlar Dergisi, 17(51), 1-20. DOI: 10.54688/ayd.1937232. https://dergipark.org.tr/tr/pub/ayd/article/1937232
+7. Çıplak, İsa Tolga (2025). "Türk Ordusunda Mühimmat Üretimini Üstlenen Askerî Sınıfların Tarihsel Gelişimi Üzerine Bir Değerlendirme (1400-1950)". Savunma ve Güvenlik Araştırmaları Dergisi, 2(2), 143-170. https://dergipark.org.tr/en/download/article-file/4595523
+8. Ceylan, Ali (2021). Bulgaristan'dan Türkiye'ye Göç ve Göçmenlerin İskânı (1923-1945), İstanbul Üniversitesi Sosyal Bilimler Enstitüsü yüksek lisans tezi, s.35. https://nek.istanbul.edu.tr/ekos/TEZ/ET004081.pdf
+9. Sakar, Zeynep Müjde ve Atlı, Cengiz. "Arşiv Belgeleri Işığında 1948-1950 Yıllarında Türkiye'ye Yapılan Marshall Yardımları", Türk Tarih Kurumu, s.1725-1727. https://ttk.gov.tr/wp-content/uploads/2024/06/Arsiv-Belgeleri-Isiginda-1948-1950-Yillarinda-Turkiyeye-Yapilan-Marshall-Yardimlari.pdf
+
+**Okuduğum basın (ikincil):**
+10. Hürriyet, 28.10.2022: "Silah fabrikası nasıl soba fabrikasına dönüştü? Şakir Zümre'nin torunu konuştu". https://www.hurriyet.com.tr/gundem/sakir-zumrenin-torunu-seref-duydum-42161361
+11. Sanayici Dergisi (Hüseyin Irmak), 08.07.2013: "Türkiye'nin ilk silah fabrikatörü: Şakir Zümre". https://www.sanayicidergisi.com.tr/turkiyenin-ilk-silah-fabrikatoru-sakir-zumre
+
+**Aktarım olarak kullandığım, kendim okumadığım eserler (Yıldız 2026 ve Çıplak 2025'in atıfları üzerinden):**
+12. Oral, Atilla (2012). İlk Silah Fabrikatörü Şakir Zümre. Demkar Yayınevi.
+13. Velikov, Stefan (1969). Kemalist İhtilâl ve Bulgaristan (1918-1922), çev. Naime Yılmaer, Kitaş.
+14. Yeşilyurt, Şefik (1968). [Yıldız 2026'nın atfı; künyenin tamamını görmedim].
+15. Zengin, Tarkan (2017/2023); Uyanıker, Ferdi (2019, doktora tezi); Kurt ve Şehitoğlu (2023); Gürkan (2023).
+16. Akşam, 2.06.1945; Son Posta, 1.06.1945 ve 4.12.1932; Ulus, 29.10.1946; Milliyet, 17.05.1950 ve 21.05.1986 (künyeleri Yıldız 2026 kaynakçasından; nüshaları açamadım).
+
+**Görseller:** Wikimedia Commons dosya sayfaları (lisanslar tek tek kontrol edildi): `Milliyet 1932 kanunuevvel 3.pdf`, `Ataturk1930s.jpg`, `Sabiha Breguet 19.jpg`, `Sütlüce Mezbahası (1926-1929) (8).jpg`, `Marshall Plan, Haydarpaşa railway station.jpg`, `Marshall Plan - Orientation -Turkey NAID-36095-1949.ogv`.
+
+---
+
+**Videoda kullanılacak en güvenli üç cümle:** Soba 1932'de ilan veriyordu; 1935'te fabrikada dört işçi öldü; dönüşüm 1945'te, yardımdan önce başladı. Gerisi yorum.
+
+---
+
+# Superagent (Base44) derin araştırma raporu
+**Model:** Base44 Superagent, varsayılan (default) model
