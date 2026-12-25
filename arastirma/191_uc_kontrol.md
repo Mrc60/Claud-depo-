@@ -1,5 +1,5 @@
 # #191 Seydibeşir — 3 KONTROL (senaryo v1) — Hesap 3, 25.12.2026
-senaryo_md5: 914202c09af40a3134d4e43479ce45cc
+senaryo_md5: 8f924353597f2f69392668efb53150bf
 (25.12 11:17: TEK1 akıcılık düzeltmesi, "Şimdi..." cümlesi "Esaret bittiğinde ise memleketlerine kör olarak döndüler" oldu; bilgi aynı, kaynak TUF s.56 ve AKC, üç kontrol bu cümle için yenilendi)
 
 ## 1. KAYNAK
@@ -9,11 +9,12 @@ senaryo_md5: 914202c09af40a3134d4e43479ce45cc
 - Mayıs 1919 kafilesi: üç kayıt 303, 310, 313; metin "üç yüzden fazla".
 - "Gözlerinden oldu" yerine "görme kaybı yaşadı": Yanıkdağ kısmen ya da tamamen diyor.
 - Öğüt'ün kapanış günü kaynaklarda çelişkili (13-26 Ocak 1920); tarih metinde yok. Güven kapatmayı esir haberine bağlamıyor, Arabacı ve Öktem bağlıyor; metin "bu yüzden" demiyor.
-- Onbaşı Ömer'in sözü tek kaynaklı (ATASE belgesi, Tüfekçi üzerinden), metne girmedi.
+- Onbaşı Ömer: ifade TUF s.70-71 yeniden açıldı, söz sadeleştirildi, anlamı aynı. Tek kaynak (ATASE belgesi, Tüfekçi üzerinden); TEK1 25.12 11:18 "Ekle". Ameliyat sol gözüne yapıldı, sağ gözünü ilaçtan sonra kaybettiğini söylüyor; metin "ameliyat ettiler" diyor, iki göz demiyor.
 SONUÇ: TEMİZ
 
 ## 2. HUKUK
 - Kasten kör etme bizim hükmümüz değil; Şeref Bey'in suçlaması ve askerlerin anlatımı olarak veriliyor. İngiliz reddi ve kanıt yokluğu açıkça söyleniyor.
+- Ömer'in sözü kendi ağzından veriliyor; tercümanın etnik kökenine dair ifadesi metne alınmadı.
 - Doktor ve generalin adı metinde yok. Ermeni doktor/tercüman iddiası metne alınmadı (topluluk isnadı riski).
 - FB riski: ülke adı ve savaş suçu iddiası var, dağıtım kısılabilir; TEK1'e söylendi.
 SONUÇ: TEMİZ

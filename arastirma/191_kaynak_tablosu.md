@@ -22,6 +22,8 @@ GUV = Cemal Güven, Millî Mücadele Döneminde Konya, TÜBA, s.287-289 — ben 
 | Dönenler yaşadıklarını anlattı. | TUF, AKC | asker ifadeleri ve hatırat |
 | Kimi, temizlik denilerek ilaçlı suya sokulduğunu, gözlerinin ondan sonra bozulduğunu söyledi. | TUF, ZCA, OKT | TUF s.66 ve 70: Hüseyin oğlu Osman, 4.7.1919, "Havuzdan çıktıktan sonra gözlerimiz şişti, bozuldu"; ZCA: "tathiratı fenniye bahanesiyle"; OKT: Altınay hatıratı |
 | Kimi de gözlerinin, istemediği hâlde ameliyatla alındığını anlattı. | TUF, AKK, AKC | TUF s.57: "rızaları dışında operasyonla alındığına dair beyanlar"; AKK s.25: "cebir ve tazyikle gönderilir, on gün sonra gözsüz olarak dönerlerdi" |
+| Onbaşı Ömer, ameliyata karşı çıktığını şöyle anlattı: Ben gözlerimi çıkartmam, bana bir yazı gösterin, okuyamazsam o zaman çıkarın. | TUF, AKK | TEK KAYNAK, TEK1 onayı 25.12 11:18. TUF s.70-71 (ATASE İHK 90/39, 10.8.1919, Tel el-Kebir): "Ben gözlerimi çıkartmam karşımda bir yazı göster. Görmezsem ve okuyamazsam o zaman gözümü çıkarınız." AKK s.25 Ömer'i anmaz, yalnız zorla ameliyat anlatımını destekler |
+| Ama dinlemediler, bayıltıp ameliyat ettiler. | TUF, AKK | TEK KAYNAK, TEK1 onayı. TUF s.71: "dedim ise de dinlemediler ... bayıltınca gözlerimi çıkardılar"; AKK s.25 yalnız genel anlatım |
 | Konyada çıkan Öğüt gazetesi bu haberleri yazdı. | KON, OKT | KON: esirlerin gözlerinin kör edildiğini açıklaması kapatılmada etkili; OKT: kör edilen askerleri haber yaptıktan sonra |
 | Bir İngiliz generalinin emriyle gazete kapatıldı. | OKT, KON, GUV | General Milne; kapatan Konya'daki İtalyan birliği (tarih 13-26 Ocak 1920 arası çelişkili, metinde yok) |
 | Konyalılar meydana çıkıp bunu protesto etti. | GUV, KON, OKT | Hükümet Meydanı mitingleri, Ocak 1920 |
