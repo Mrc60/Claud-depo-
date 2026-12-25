@@ -1,3 +1,5 @@
+ONAY 192 senaryo + tek kaynaklı iki bilgi (55 bin dolar, 5 bin bomba) girsin: TEK1 26.12 00:35 "1 senaryo geç girsin". Hesap: 3
+ONAY 193 görsel taraması: TEK1 26.12 00:35 "2 başlat". Hesap: 3
 - 26.12 00:4x: 192 görsel tur 1 bitti (26 aday, 24 kullanılabilir, 2 sorulu); 193 kaynaklar okundu, kapı 0 hata. Bekleyen TEK1 kararı: 192 senaryo + 2 tek kaynaklı bilgi; 193 görsel taraması. Hesap: 3
 - 193: TEK1 26.12 00:26 dört rapor dosyasını gönderdi; kaynak doğrulama (Hesap 3 kendisi okuyor). Senaryo ayrı onay. Hesap: 3
 ONAY 193 Şehzade Mustafa araştırma promptu: TEK1 26.12 00:06 "1" (sorum: sıradaki konu 1, 2, 3 ya da 4; 1 = Şehzade Mustafa). Hesap: 3
