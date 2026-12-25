@@ -1,3 +1,4 @@
+ONAY 193 kapak görselleri: TEK1 26.12 01:31 "Diğer içerik içinde görsel ver onuda hazırlayayım"; 3 görsel ve 5 başlık verildi, başlık bekleniyor. Not: Thevet 1584 "Mustapha" gravürünün kim olduğu doğrulanamadı, kullanılmadı. Hesap: 3
 - 192 kapak: TEK1 26.12 01:29 "1" → BOMBA FABRİKASI / SOBA YAPTI; kapak renk: köz turuncusu #D9692B / dökme demir karası #2E2F33; ton soğuk demir grisi ve is karası. Hesap: 3
 ONAY 192 video: TEK1 26.12 01:01 "Hepsi kalsın" ("videosunu başlatayım mı, hepsi kalsın mı" sorusuna cevap; temsili 17, üç gazete sahnesi ve portre dahil). Hesap: 3
 - 26.12 01:0x: 192 sahne listesi TEK1 onayında (22 sahne); 193 görsel tur 1 bitti (26 kullanılabilir, 3 sorgu cevapsız). Hesap: 3

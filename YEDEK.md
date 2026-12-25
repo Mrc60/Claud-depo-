@@ -128,3 +128,4 @@ assets/yedek, kontrol.py karşılaştırma havuzunda DEĞİL (kullanılmamış g
 | 192_metaksas.jpg | Ioannis Metaxas 1937 | #192 | File:Ioannis Metaxas 1937.jpg | Public domain | #192 araştırması |
 | 192_truman.jpg | Special Message to Congress on Greece and Turkey The Truman Doctrine | #192 | File:Special Message to Congress on Greece and Turkey The Truman Doctrine.jpg | Public domain | #192 araştırması |
 | 192_missouri.jpg | USS Missouri (BB-63), USS Power (DD-839) and TCG Yavuz (B-70) off Istanbul on 5 April 1946 | #192 | File:USS Missouri (BB-63), USS Power (DD-839) and TCG Yavuz (B-70) off Istanbul on 5 April 1946.jpg | Public domain | #192 araştırması |
+| 193_kanuni_portre.jpg | Kanuni Sultan Süleyman portresi, 16. yy yağlıboya | Kanuni, portre | File:EmperorSuleiman.jpg | Public domain | #193 araştırması |
