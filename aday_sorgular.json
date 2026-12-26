@@ -1,15 +1,52 @@
 {
  "bolum": "194",
- "tur": "1",
+ "tur": "2",
  "min_w": 600,
- "sorgular": ["USS Blower SS-325", "Naboland ship", "Dumlupınar denizaltı", "Turkish submarine 1950", "USS Bluebird ASR-19", "submarine rescue chamber 1939", "McCann rescue chamber", "submarine marker buoy telephone", "USS Bowfin aft torpedo room", "Balao class submarine torpedo room 1944", "navy diver helmet 1950", "deep sea diver US Navy 1940", "Dardanelles 1950", "Çanakkale Boğazı Nara", "Turkish Navy sailors 1950", "Turkish Navy 1953", "Celal Bayar 1953", "Türkiye Büyük Millet Meclisi 1950", "NATO exercise Mediterranean 1953", "submarine control room 1944", "Swedish cargo ship 1950", "Dumlupınar submarine memorial", "Turkish radio 1950 listening", "Çanakkale 1950"],
- "incele": [],
+ "sorgular": [
+  "Dumlupınar denizaltı",
+  "submarine rescue chamber 1939",
+  "Squalus submarine 1939 rescue",
+  "submarine torpedo room 1944",
+  "navy diver helmet 1943",
+  "deep sea diver US Navy",
+  "Dardanelles 1950",
+  "Turkish Navy 1950",
+  "Celal Bayar 1953",
+  "Türkiye Büyük Millet Meclisi 1950",
+  "submarine crew bunks 1943",
+  "submarine telephone buoy",
+  "Dumlupınar şehitliği",
+  "Çanakkale Nara"
+ ],
+ "incele": [
+  "File:MS Naboland.jpg",
+  "File:USS Bluebird ASR-19 at the Neow submarine base.jpg",
+  "File:USS Bluebird ASR-19.jpg"
+ ],
  "indir": [
-  {"file": "File:Blower (SS-325) off the New England coast.jpg", "ad": "blower1"},
-  {"file": "File:USS Blower;0832501.jpg", "ad": "blower2"},
-  {"file": "File:Broadside view of Blower (SS-325) off Mare Island on 17 September 1946.jpg", "ad": "blower3"},
-  {"file": "File:Bow on view of Blower (SS-325) departing Mare Island on 17 September 1946.jpg", "ad": "blower4"},
-  {"file": "File:USS Sperry (AS-12) with submarines at San Diego c1950.jpg", "ad": "sperry"},
-  {"file": "File:USS Blower (SS-325) underway, port side view, during her shakedown period off the New England coast, 13 November 1944.jpg", "ad": "blower5"}
+  {
+   "file": "File:MS Naboland.jpg",
+   "ad": "naboland"
+  },
+  {
+   "file": "File:Starboard view of Blower (SS-325), possibly during her shakedown period off the New England coast, 13 November 1944.jpg",
+   "ad": "blower_sancak"
+  },
+  {
+   "file": "File:Blower (SS-325) docked in (ARD-32) at Mare Island on 1 August 1946. YD-33 is aft of Blower while Eldorado (AGC-11) is to the right.jpg",
+   "ad": "blower_havuz"
+  },
+  {
+   "file": "File:USS Bluebird ASR-19.jpg",
+   "ad": "kurtaran_bluebird"
+  },
+  {
+   "file": "File:USS Bluebird ASR-19 at the Neow submarine base.jpg",
+   "ad": "kurtaran_us"
+  },
+  {
+   "file": "File:Submarine Rescue Chamber-USN.jpg",
+   "ad": "can_usn"
+  }
  ]
 }

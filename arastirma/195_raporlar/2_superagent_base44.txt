@@ -1,0 +1,327 @@
+# Base44 Superagent Derin Araştırma Raporu (model: Automatic, Base44)
+
+---
+
+## 1) Kısa özet
+
+1975 ambargosunun **yasal metni Kıbrıs'ı yazıyor, haşhaş kelimesini hiç yazmıyor**. 30 Aralık 1974 tarihli Yabancı Yardım Yasası'nın (PL 93-559) 22. maddesi, 1961 tarihli Yabancı Yardım Yasası'na eklenen 620(x) fıkrasıyla Türkiye'ye askerî yardım, savunma malzemesi satışı ve silah taşıma lisanslarının askıya alınmasını, Başkan'ın "Türkiye'nin yasalara uyduğunu ve **Kıbrıs'taki askerî kuvvetler konusunda anlaşmaya yönelik esaslı ilerleme** sağlandığını" belgelendirmesine bağlıyor (okudum: 88 Stat. 1795, s. 1801-1802). Ambargo 5 Şubat 1975'te fiilen yürürlüğe girdi; çünkü yasa Başkan'a o tarihe kadar erteleme yetkisi veriyordu ve Ford bu yetkiyi kullandı (okudum: FRUS 1969-1976, Cilt XXX, Belge 173).
+
+Haşhaş ise kanun metninde değil, **Kongre kulisinde ve oylama aritmetiğinde** var. 1974 ilkbahar-yaz aylarında, Kıbrıs harekâtından önce Kongre'de Türkiye'ye yardımı kesme girişimleri başlamıştı (aktarım: Başlamışlı 2021, s. 701-702). Temmuz 1975'te Beyaz Saray, ambargonun kısmen kaldırılması için Siyah Kafile (Black Caucus) oylarını haşhaş konusundaki güvenceyle kazanmaya çalıştı (aktarım: Yiğitaslan 2017, s. 92-93). Yani haşhaş bir **pazarlık kozu** olarak belgeli; "asıl sebep" iddiası ise bir yorum ve en güçlü savunucusu Ecevit'in kendisi.
+
+Türkiye'nin cevabı 25 Temmuz 1975 Bakanlar Kurulu kararıdır. Karar metni "el koyma" değil, **"faaliyeti durdurma"** ve **"TSK'nın tam kontrol ve gözetimine devir"** diyor; İncirlik "münhasıran NATO görevi mahfuz kalmak kaydıyla" hariç tutuluyor (okudum: Kıyanç 2020, s. 222-223, Armaoğlu'ndan aktarım). Ambargo 26 Eylül 1978'de tamamen kalktı, üsler 29 Mart 1980 Savunma ve Ekonomik İşbirliği Anlaşması (DECA) ile kurumsallaştı.
+
+### Açılış için: en şaşırtıcı 3 doğrulanmış bilgi
+
+1. **Kanun metninde haşhaş yok, Kıbrıs iki kez var.** 620(x) fıkrası yalnızca Kıbrıs'taki kuvvetlerden söz ediyor; haşhaş, afyon veya uyuşturucu kelimesi metinde geçmiyor (okudum: 88 Stat. 1795, s. 1801-1802).
+2. **"Üslere el koyduk" cümlesi belgeye uymuyor.** Kararname "Türkiye'deki bütün ortak savunma tesislerinin faaliyeti ... durdurulmuştur" ve "Türk Silahlı Kuvvetlerinin tam kontrol ve gözetimine devredilecektir" diyor (okudum: Kıyanç 2020, s. 223, dipnot 48).
+3. **ABD, Türkiye'nin parasını ödediği malzemeyi kendi deposunda tutup depolama parasını Türkiye'ye ödetiyordu.** Beyaz Saray'ın 1 Ekim 1975 tarihli brifing notu: "At present there is $180 million dollars worth of military hardware purchased from the U.S. and paid for, that cannot be shipped, due to the embargo. The material is stored in U.S. warehouses with storage charges borne by Turkey." (okudum: Ford Kütüphanesi, John Marsh Files, Kutu 42).
+
+---
+
+## 2) Öncesi: 1971 yasağı, 1 Temmuz 1974 ve Kıbrıs
+
+**1971 yasağı.** Haziran 1971 tarihli kararnameyle Türkiye'de haşhaş ekimi yasaklandı (aktarım: Başlamışlı 2021, s. 697, kaynak olarak Cumhuriyet, 30 Haziran 1971). Yasağın ABD baskısıyla geldiği iddiası dönem basınında ve akademik literatürde tartışmalı biçimde yer alıyor; bu rapor o tartışmaya girmiyor, çünkü kanalda haşhaş videosu var.
+
+**Yasağın kaldırılması.** Bakanlar Kurulu kararı 1 Temmuz 1974'te Resmî Gazete'de yayımlandı (aktarım: Başlamışlı 2021, s. 695; Ecevit'in Birand'a anlatımı, aktarım: Kasapsaraçoğlu 2020, s. 1352 üzerinden).
+
+**Kıbrıs.** 15 Temmuz 1974'te Kıbrıs'ta darbe, 20 Temmuz 1974'te Türkiye'nin birinci harekâtı, 14 Ağustos 1974'te ikinci harekâtı (aktarım: Başlamışlı 2021, s. 695, 703).
+
+**Ambargoya giden yolun kısa zinciri (bu kısmı videoda 15 saniyeye sığdırabilirsin):**
+- 8 Mayıs 1974: Kongre'nin iki kanadında da Türkiye'ye yardımın kesilmesi istendi (aktarım: Başlamışlı 2021, s. 701).
+- 12 Temmuz 1974: Humphrey ve Buckley'nin çabasıyla yardımın ertelenmesi kararı çıktı (aktarım: aynı yer, NARA "President's Daily Briefs" kaynaklı).
+- 16 Temmuz 1974: Lester Wolff liderliğinde tüm yardımı durdurma tasarısı verildi (aktarım: aynı yer, Erhan 2018, s. 121, 129 üzerinden).
+- 3 Temmuz 1969 tarihli Ortak Savunma ve İşbirliği Anlaşması (OSİA/DCA), üslerin hukuki çerçevesiydi (okudum: Kıyanç 2020, s. 221).
+
+---
+
+## 3) ABD Kongresi'nde ne oldu: kanunlar, oylamalar, tarihler
+
+### Kronoloji (her satırın kaynağı yanında)
+
+| Tarih | Olay | Kaynak |
+|---|---|---|
+| 19 Eylül 1974 | Senato, Eximbank yasa tasarısına (S.3917) Eagleton-Stevenson "Senato görüşü" ekini **64-27** kabul etti (bağlayıcı değil) | aktarım: Yiğitaslan 2017, s. 66-67 |
+| 24 Eylül 1974 | Temsilciler Meclisi, HJRes 1131'e Rosenthal-du Pont ekini **374-26** ile kabul etti | aktarım: aynı yer, Congressional Record 24.09.1974 |
+| 30 Eylül 1974 | Senato, sürekli ödenek tasarısında benzer dili **57-20** ile kabul etti | aktarım: aynı yer, s. 67; başlık düzeyinde: NYT, 1 Ekim 1974 ("57 TO 20") |
+| 7 Ekim 1974 | Meclis, konferans metnindeki "good faith efforts" ifadesini **69-291** ile reddetti | aktarım: aynı yer |
+| 11 Ekim 1974 | Mansfield'in erteleme önerisi **171-187** ile reddedildi | aktarım: aynı yer, s. 68-69 |
+| 14 Ekim 1974 | Ford HJRes 1131'i veto etti; veto **223-135** ile aşılamadı | aktarım: aynı yer; Ford'un veto mesajı: Public Papers, "Veto of Continuing Appropriations Resolution" |
+| 16 Ekim 1974 | Meclis yeni kararı **287-30**, Senato **45-23** kabul etti | aktarım: aynı yer |
+| 17 Ekim 1974 | Ford ikinci kez veto etti; veto **161-83** ile aşılamadı; üçüncü sürekli ödenek yasası imzalandı | aktarım: aynı yer |
+| 30 Aralık 1974 | **PL 93-559**, 22. madde ile 620(x) fıkrası: ambargo yasası | **okudum**: 88 Stat. 1795, s. 1801-1802 |
+| 31 Aralık 1974 | **PL 93-571**, 17 Ekim 1974 tarihli ortak kararın 6. maddesini değiştirip ertelemeyi 5 Şubat 1975'e taşıdı | **okudum**: 88 Stat. 1868 |
+| 5 Şubat 1975 | Ambargo fiilen yürürlüğe girdi; Ford: "The Administration will comply fully with the law" | **okudum**: FRUS 1969-1976, XXX, Belge 173, s. 591 |
+
+### Kararı isteyenler ve gerekçeleri
+- **Senatör Thomas Eagleton (D-Missouri)** ve **Adlai Stevenson III (D-Illinois)**: gerekçe, ABD silahlarının "saldırgan" bir ülkede kullanılmasını yasaklayan yasa hükmü ve Kıbrıs (aktarım: Yiğitaslan 2017, s. 66-67; Eagleton'ın "Turkey may not like what we have to do" sözü: aktarım, CQ Almanac 1974 özeti).
+- **Temsilciler Ben Rosenthal (D-New York)** ve **Pierre du Pont (R-Delaware)**: "Kıbrıs'taki askerî kuvvetler konusunda esaslı ilerleme" şartı (aktarım: Yiğitaslan 2017, s. 67).
+- **John Sarbanes, Paul Sarbanes, John Brademas, Lester Wolff**: ambargonun Kongre tarafındaki mimarları olarak anılıyor (aktarım: aynı yer, s. 67-68, 88).
+- 1975'te ambargonun kaldırılması için **Mansfield-Scott iki partili tasarısı** (okudum: Ford'un 10 Nisan 1975 konuşması, Ford Kütüphanesi, 7348031.pdf, s. 8).
+
+### Ford ve Kissinger neden karşıydı
+- Ford, 30 Aralık 1974 imza açıklamasında: "I appreciate the spirit of compromise which motivated the Congress to extend to February 5, 1975, the period during which military assistance to Turkey may continue under specified circumstances. **I regret, however, that the restriction was imposed at all.** Turkey remains a key element of U.S. security and political interests in the eastern Mediterranean." (okudum: Ford Kütüphanesi, 1668849.pdf, imza açıklaması metni)
+- 5 Şubat 1975 açıklaması: askerî yardımın Kıbrıs bağlamında verilmediğini, Türkiye güvenliğinin ABD güvenliğinin parçası olduğunu, ambargonun "adil bir Kıbrıs çözümü müzakerelerini" engelleyeceğini savundu (okudum: FRUS XXX, Belge 173).
+- 10 Nisan 1975 Kongre ortak oturumu: "This has imposed an embargo on military purchases by Turkey, **extending even to items already paid for, an unprecedented act against a friend**." ve "Our U.S. military bases in Turkey are as critical to our own security as they are to the defense of NATO." (okudum: 7348031.pdf, s. 7-8; metindeki tireleme orijinaldedir)
+- Kissinger'ın itirazı: Ford'un 18 Ekim 1974'te üçüncü sürekli ödenek yasasını "very, very reluctantly" ve **Kissinger'ın itirazına rağmen** imzaladığı belirtiliyor (aktarım: Yiğitaslan 2017, s. 69, Public Papers ve FRUS'a dayanarak).
+
+---
+
+## 4) Asıl sebep: Kıbrıs mı, haşhaş mı?
+
+### (a) Kanun ne diyor (en güçlü kanıt)
+620(x): "...unless and until the President determines and certifies to the Congress that the Government of Turkey is in compliance with the Foreign Assistance Act of 1961, the Foreign Military Sales Act, and any agreement entered into under such Acts, **and that substantial progress toward agreement has been made regarding military forces in Cyprus**..." (okudum: 88 Stat. 1795, s. 1801)
+→ Metinde haşhaş, afyon, uyuşturucu yok. Erteleme şartı da Kıbrıs'a bağlı: ateşkesin korunması ve Kıbrıs'taki kuvvetlerin artırılmaması.
+
+### (b) Kongre tutanaklarında haşhaş geçiyor mu? Evet.
+- Wolff'un komite toplantısındaki iddiası: yasağın kalkmasıyla "ABD'li gençlerin damarlarına yüz ile iki yüz ton arası eroin daha enjekte edileceği" ve "Beyler, Türkiye'ye olan bağlılığınız mı daha önemli; yoksa seçmenlerinize olan bağlılığınız mı?" (aktarım: Başlamışlı 2021, s. 702, Goode 2020, s. 15 üzerinden)
+- Aynı toplantıda Robert Steele'in Hindistan'ın haşhaş üretimine ilişkin cevabı (aktarım: aynı yer).
+- **Temmuz 1975, oy satın alma belgesi:** Siyah Kafile başkanı Charles Rangel, 28 Temmuz 1975'te Jack Marsh'a "uyuşturucu konusunda olumlu bir adım atılırsa 16 oy gelebileceğini" iletti; Ford 31 Temmuz 1975'te Rangel'a Türk hükümetinin kontrollerinin en etkili düzeyde olduğunu yazdı (aktarım: Yiğitaslan 2017, s. 92-93; Ford Kütüphanesi John Marsh Files; FRUS XXX, Belge 233 Helsinki görüşmesi).
+→ Yani haşhaş, ambargonun **hukuki gerekçesi değil**, Kongre'deki **oy aritmetiğinin** parçasıydı. Bu ayrım videonun omurgası olabilir.
+
+### (c) "Haşhaş asıl sebepti" tezinin belgeleri
+- **Bülent Ecevit**, Milliyet, 18 Ocak 1991: "Pek çok kimse ambargo kararının Kıbrıs Barış Harekâtı üzerine çıktığını zanneder. Oysa bizim Kıbrıs Barış Harekâtı'mızdan yirmi gün kadar önce ABD Senatosu'ndan bu karar çıkmıştır. Ancak buna sonradan Kıbrıs bahanesi de katılmıştır bir kılıf olarak, yoksa asıl nedeni haşhaştır." (aktarım: Başlamışlı 2021, s. 702)
+- Ecevit, Birand röportajı: "1 Temmuz'da yayınlandı Resmî Gazete'de ... Ondan hemen birkaç gün sonra ... ABD Senatosu'ndan Türkiye'ye ambargo uygulama kararı çıktı. Ancak aylar sonra buna Kıbrıs bahanesini de eklediler." (aktarım: Kasapsaraçoğlu 2020, s. 1352 üzerinden)
+- **Başlamışlı (2021)** tezi: ambargonun asıl nedeni haşhaş kararıydı, Kıbrıs bilinçli olarak öne çıkarıldı (okudum: öz ve s. 695-703).
+
+### (d) Kronoloji bu iddiayı destekliyor mu? Kısmen.
+- **Destekleyen:** Mayıs-Temmuz 1974'te, harekâttan önce Kongre'de girişimler var (8 Mayıs, 12 Temmuz, 16 Temmuz) (aktarım: Başlamışlı 2021, s. 701).
+- **Desteklemeyen:** Bağlayıcı oylamalar harekâttan sonradır: Senato 19 Eylül, 30 Eylül 1974; Meclis 24 Eylül 1974 (aktarım: Yiğitaslan 2017, s. 66-67). Yani "harekâttan 20 gün önce Senato kararı çıktı" ifadesi, bağlayıcı Eagleton oylaması için kayıtlarla uyuşmuyor. Bu, raporda **çelişki** olarak duruyor: iddia sahibi Ecevit, karşı kanıt ABD yasama kayıtları.
+
+### (e) Tarihçiler ne savunuyor
+- **James F. Goode**, *The Turkish Arms Embargo: Drugs, Ethnic Lobbies, and U.S. Domestic Politics* (University Press of Kentucky, 2020): başlığın kendisi tezi veriyor, uyuşturucu + etnik lobiler (kitabı açmadım; **aktarım**: Strategy Bridge tanıtımı ve Başlamışlı'nın atıfları).
+- **Yiğitaslan (2017)**: ambargoyu yasama-yürütme çatışması ve Kongre'nin 1973-74 "assertive Congress" dönemi içinde açıklıyor (okudum: tez genelinde).
+- **Şen ve Özveren (2024)**: Rum lobisinin Kasım 1974 seçimleri ortamında etkili olduğunu, Ford ve Kissinger'ın NATO ve caydırıcılık gerekçesiyle karşı çıktığını yazıyor (okudum: s. 37-39).
+- **Kıyanç (2020)**: "Kıbrıs ve haşhaş meselesinde geri adım atmaması üzerine" ifadesiyle iki faktörü birlikte anıyor (okudum: s. 223).
+
+### (f) Rum lobisi için belge var mı?
+- Kongre üyelerinin **Yunan-Amerikan seçmen oylarını kaybetme kaygısı**, FRUS belgelerine dayanarak aktarılıyor (aktarım: Yiğitaslan 2017, s. 88-89, FRUS XXX, Belge 165 ve 211).
+- Rum kökenli Amerikalıların 1850'lerden itibaren Kongre üzerinde baskı potansiyeli ve Kasım 1974 seçim takvimi (aktarım: Şen ve Özveren 2024, s. 37).
+- Paul Y. Watanabe'nin *Ethnic Groups, Congress, and American Foreign Policy* çalışması bu alanın temel referansı (kitabı açmadım; **aktarım**: kütüphane kaydı ve tez atıfları).
+→ Dürüst cevap: **Lobinin varlığı ve Kongre üyelerinin seçmen kaygısı belgeli; "lobi oyları satın aldı" biçimindeki nedensellik iddiası yorumdur.**
+
+### (g) Bu bölümün kısa cevabı
+Belgeye göre **yasal sebep Kıbrıs**; **siyasi iklimde haşhaş belirleyici birikimlerden biri**; "asıl sebep haşhaş" tezi ise Ecevit'in ve bir kısım literatürün yorumu, kanun metniyle çelişiyor. Videoda "ikisi de doğru ama farklı katmanlarda" çerçevesi tartışma yaratır.
+
+---
+
+## 5) Parası ödenmiş silahlar: belgeli mi?
+
+**Evet, üç bağımsız belge var:**
+1. **Ford, 10 Nisan 1975:** ambargonun "items already paid for"a kadar uzandığını, bunun "eşi görülmemiş" olduğunu söylüyor (okudum: 7348031.pdf, s. 7).
+2. **Beyaz Saray brifing notu, 1 Ekim 1975:** "**$180 million** dollars worth of military hardware purchased from the U.S. and paid for, that cannot be shipped ... stored in U.S. warehouses **with storage charges borne by Turkey**." (okudum: Ford Kütüphanesi, John Marsh Files, Kutu 42, "Turkey - Military Aid Embargo (7)")
+3. **PL 94-104, 6 Ekim 1975:** Başkan'a, **5 Şubat 1975 ve öncesinde imzalanan sözleşmeler** kapsamındaki savunma malzemelerini Türkiye'ye verme yetkisi; şart: ateşkesin korunması, Kıbrıs'taki kuvvetlerin artırılmaması (okudum: 89 Stat. 508-509).
+
+**Tutarlar çelişiyor:** 180 milyon dolar (Beyaz Saray, Ekim 1975), 185 milyon dolar (okudum: Kıyanç 2020, s. 223, 6 Ekim 1975 kararı), 52 milyon dolar (aktarım: NYT, 11 Temmuz 1975 başlık özeti, Morgan'ın komite tasarısı). En makul okuma: 52 milyon, ilk partinin tutarı; 180-185 milyon, toplam ödenmiş stok. **Depolama ücreti iddiası belgeli** (Beyaz Saray notu); ayrıca özel yüklenicilerin depolama faturası çıkardığı da aktarılıyor (aktarım: Yiğitaslan 2017).
+
+**Somut malzeme adı:** Açtığım belgelerde uçak tipi/tail number verilmiyor. "Şu kadar F-4 teslim edilmedi" iddiası için **doğrulanamadı** kaydı düşüyorum; sosyal medyada dolaşan "40 F-4E'nin 24'ü" tipi rakamların kaynağını bulamadım.
+
+---
+
+## 6) Türkiye'nin cevabı ve üsler
+
+### Adım adım
+1. **17 Haziran 1975:** Türkiye, 1969 tarihli DCA ve ilgili anlaşmaların artık geçerli olmadığını ABD'ye bildirdi, 30 gün içinde tesislerin geleceği için görüşme istedi (okudum: FRUS XXX, Belge 234, s. 779).
+2. **17 Temmuz 1975:** Tek görüşme turu yapıldı; Türkiye "DCA öldü" dedi, ABD "geçerli" dedi (okudum: aynı yer).
+3. **24 Temmuz 1975:** Meclis, ambargonun kısmen kaldırılmasını reddetti (okudum: aynı yer).
+4. **25 Temmuz 1975:** Bakanlar Kurulu kararı; **26 Temmuz 1975** itibarıyla uygulama (okudum: Kıyanç 2020, s. 222-223).
+
+### Karar metni (birebir)
+"1. Türkiye ile Amerika Birleşik Devletleri arasındaki ortak savunma işbirliğini düzenleyen 3 Temmuz 1969 tarihli Savunma ve İşbirliği Anlaşması (ve) bununla ilgili diğer anlaşmalar hukuki geçerliliklerini kaybetmişlerdir. 2. Bu durum muvacehesinde Türkiye'deki bütün ortak savunma tesislerinin faaliyeti, **İncirlik ortak savunma tesisinin münhasıran NATO görevi mahfuz kalmak kaydıyla**, yarından, yani 26 Temmuz 1975 tarihinden itibaren **durdurulmuştur**. 3. Faaliyeti durdurulan bütün tesisler **Türk Silahlı Kuvvetlerinin tam kontrol ve gözetimine devredilecektir**." (okudum: Kıyanç 2020, s. 223, dipnot 48; kaynak: Armaoğlu, *Belgelerle*, s. 287)
+
+### Hangi ifade doğru?
+- **"Faaliyetini durdurma" + "TSK kontrol ve gözetimine devir"**: karar metnine uygun.
+- **"El koyma"**: Türk akademik literatüründe yaygın ama karar metninde geçmiyor; mülkiyet devri anlamına gelmiyor.
+- **"Kapatma"**: İncirlik için yanlış; diğerleri için "faaliyet durdurma" daha doğru.
+
+### İncirlik neden ayrı tutuldu
+Karar metnine göre "münhasıran NATO görevi" kaydıyla. ABD tarafı da aynı çerçeveyi kullanıyor: "They have not interfered with primary activities at Incirlik air base, **which Turkey considers a NATO installation**." (okudum: FRUS XXX, Belge 234, s. 779)
+
+### Kaç tesis?
+- Türk kaynaklarında yaygın rakam **21**; ancak karar metninde sayı yok (okudum: Kıyanç 2020, s. 222-223).
+- ABD tarafı sayı vermek yerine "all bases but one" diyor (okudum: Ford Kütüphanesi brifing notu, 1 Ekim 1975).
+→ Videoda "21" demek riskli; "yirmiyi aşkın tesis" deyip kaynak farkını belirtmek daha güvenli.
+
+### O gün ne yaşandı (belgeli)
+- PX mağazalarının bir kısmı kapatıldı, NATO bölümünde sadece NATO askerlerine izin verildi (okudum: Kıyanç 2020, s. 223).
+- ABD C-130 uçaklarının kullandığı havalimanlarında ücretlendirme: Diyarbakır 156, Çiğli 180, Erzurum 186 dolar (okudum: aynı yer, dipnot 49).
+- LORAN-C istasyonunda faaliyet durduruldu, tüm tesisler Türk kontrolüne geçti, personel ayrıcalıkları NATO SOFA'ya göre sıkılaştırıldı (okudum: FRUS XXX, Belge 234, s. 779).
+- "Following the vote July 24 ... the Turks asked us to suspend all monitoring activities in Turkey. ... There are **7,000 U.S. troops** in Turkey. PX's have been closed and **all bases but one** are now under Turkish control." (okudum: Ford Kütüphanesi brifing notu, 1 Ekim 1975)
+
+### Hükümet
+Başbakan **Süleyman Demirel** (Milliyetçi Cephe hükümeti, 31 Mart 1975'ten sonra) (okudum: Kıyanç 2020, s. 221-222). "Üsleri Ecevit kapattı" anlatısı bu kronolojiyle uyuşmuyor.
+
+---
+
+## 7) Orduya ve halka etkisi
+
+- **Envanter:** Türk ordusunun ABD kaynaklı silah donanımının değeri **6 milyar dolar** olarak veriliyor; yedek parça temini kesildi (okudum: Şen ve Özveren 2024, s. 38, Demirci 2019'a atıfla; başlık düzeyinde aynı rakam: euronews, 23 Mayıs 2019).
+- **Uçamayan uçaklar:** "Uçakların yalnızca 10 cent değerinde bir parçasının eksikliği sonucunda ... **400 uçağın yarısı uçamaz hale gelmiştir**. Uçak lastikleri her üç veya dört uçuşta bir değişmek zorundaydı." (okudum: aynı yer, s. 39, Şenel 2009, s. 249'a atıfla) → **tek kaynak zinciri**, resmî kaynak veya komutan açıklaması bulunamadı.
+- **Karaborsa:** Normalde 20 dolara alınan yedek parça karaborsada 600 dolara alınmaya başlandı (okudum: aynı yer, Şenel 2009, s. 249'a atıfla).
+- **Harekâtta yakıt sıkıntısı** ve subay anlatımları (okudum: aynı yer, s. 39-40, Şenel 2009, s. 249-250'ye atıfla).
+- **Halk:** "Türk esnafı yardım komiteleri oluşturmuş, Türk Hava Kuvvetleri ve Türk Donanma Vakfı'na bağışlar yapılmış ve bağış yapanlar her gün gazetelerde ..." (okudum: aynı yer, s. 41, Şenel 2009, s. 260-261'e atıfla). Kampanya toplamına dair doğrulanmış rakam **bulunamadı**.
+- **TSKGV'nin resmî anlatısı:** "Türkiye'nin kendi kendine yeterli bir savunma sanayii tesis etme ihtiyacının tetikleyici unsuru ... 1974'te adaya yaptığımız Kıbrıs Barış Harekâtı sonrasında Türkiye'ye uygulanan silah ambargosu olmuştur. Bu dönemde ... savunma sanayii hamlesi, kuvvet komutanlıklarının adına kurulan vakıflar yolu ile başlatılmıştır." (okudum: tskgv.org.tr/tarihcemiz)
+
+---
+
+## 8) Yardım eden ülkeler ve yerli sanayi
+
+### Libya (belgeli)
+- Kaddafi yönetimi 1974'te Türkiye'ye yönelik ambargolara karşı çıktı ve **lojistik destek** sağladı (okudum: Arslan 2025, s. 100, Duran ve Kekilli 2020, s. 16'ya atıfla).
+- Libya Başbakanı Callud'un **2-6 Ocak 1975** ziyaretinde Ekonomik İşbirliği ve Ticaret Anlaşması dahil beş anlaşma imzalandı; Libya Türkiye'nin petrol ihtiyacını karşılamayı taahhüt etti (okudum: Arslan 2025, s. 100-101; Milliyet, 10 Ocak 1975, s. 1, 10).
+- **7 Nisan 1978** anlaşması: 5 yıl vadeli **350 milyon dolar petrol ithal kredisi** ve **10 milyon dolar serbest kredi** (okudum: Arslan 2025, s. 101; Milliyet, 8 Nisan 1978, s. 1, 9).
+- Uçak yakıtı ve lastiklerinin Libya'dan alındığı da aktarılıyor (okudum: Şen ve Özveren 2024, s. 39, Şenel 2009'a atıfla).
+- Sosyal medyada dolaşan "1,1 milyar dolar yardım" rakamı, kaynağında **Van depremi** bağlamında ve tarih uyumsuzluğuyla geçiyor; kullanmadım (okudum: Arslan 2025, s. 121, Milliyet 10 Ocak 1975 künyesiyle).
+
+### Diğer ülkeler (tek kaynak zinciri, dikkatli kullan)
+Batı Almanya'dan tank (kadro dışı malzeme), SSCB'den hafif silah, mühimmat ve helikopter, İsrail'den teçhizat, İtalya'dan **18 F-104S**, Fransa ve İngiltere'den teklifler, Kanada'dan telsiz/helikopter satış beyanı, Hollanda ve Belçika'dan mühimmat (okudum: Şen ve Özveren 2024, s. 39-40, Şenel 2009, s. 251-253'e atıfla). Bu listenin her kalemi **ikinci bir bağımsız kaynakla doğrulanmadı**.
+- ABD'nin yardımı Batı Almanya üzerinden kanalize etme girişimi Bonn tarafından kabul görmedi (okudum: Kıyanç 2020, s. 223, FRUS XXX, Belge 183'e atıfla).
+
+### ASELSAN ve vakıflar: doğrudan bağ mı, sonradan kurulan bağ mı?
+- **Resmî anlatı bağı doğruluyor:** TSKGV, ambargoyu savunma sanayii hamlesinin "tetikleyici unsuru" olarak tanımlıyor; ASELSAN'ın 1975'te TSK'nın **haberleşme cihaz ihtiyacı** için kurulduğunu yazıyor (okudum: tskgv.org.tr/tarihcemiz, "Ortaklıklar" bölümü).
+- **Kuruluş tarihi:** 1975; kuruluş günü 14 Kasım 1975 olarak yaygın biçimde veriliyor (aktarım: Anadolu Ajansı/foreks haberi, 14 Kasım 2026). ASELSAN'ın kendi sitesindeki tarihçe sayfası bu oturumda açılmadı (**bağlantı açılmadı**).
+- **Kronolojik uyarı:** TSKGV'nin kendisi **17 Haziran 1987** tarihli 3388 sayılı yasayla kuruldu ve **26 Eylül 1987**'de faaliyete geçti (okudum: tskgv.org.tr). Yani "ASELSAN'ı TSKGV 1975'te kurdu" cümlesi anakronik; 1975'teki kurucu yapı kuvvet komutanlıkları adına kurulan vakıflardır (okudum: aynı sayfa, "kuvvet komutanlıklarının adına kurulan vakıflar yolu ile").
+- **Somut tetik:** Kıbrıs harekâtında muhabere cihazlarında yaşanan sıkıntılar ASELSAN'ın kuruluşuna temel olarak gösteriliyor (okudum: Şen ve Özveren 2024, s. 41, dipnot 9, Şenel 2009, s. 249-250'ye atıfla).
+→ Dürüst hüküm: **Bağ resmî kaynakta var ve zamanlama uyuyor; ancak "ambargo olmasaydı ASELSAN kurulmazdı" biçimindeki kesin nedensellik belgeyle kanıtlanmış değil.**
+
+---
+
+## 9) Nasıl bitti
+
+1. **Kısmi gevşetme, 1975:** Meclis 24 Temmuz 1975'te reddetti; Senato S.2230'u **31 Temmuz 1975'te 47-46** kabul etti; Meclis **2 Ekim 1975'te 237-176**; Ford **6 Ekim 1975**'te imzaladı (PL 94-104) (aktarım: Yiğitaslan 2017, s. 92-93; **okudum**: 89 Stat. 508).
+2. **Tam kaldırma, 1978:** Senato **25 Temmuz 1978, 57-42** (aynı oylamada Türkiye'ye **2,8 milyar dolarlık** silah satışı onaylandı; Byrd-McGovern iki aylık Kıbrıs raporu şartı); Meclis **1 Ağustos 1978, 208-205** (Jim Wright değişikliği); konferans **14 Ağustos**; yürürlükten kaldırma **26 Eylül 1978** (okudum: FRUS 1977-1980, XXI, Belge 121, s. 380-381). Kıyanç Senato tarihini 26 Temmuz 1978 veriyor (**çelişki**, okudum: Kıyanç 2020, s. 226).
+3. **Carter neden istedi:** Yönetim, ambargonun Kıbrıs'ta çözüm getirmediği ve NATO'nun güney kanadını zayıflattığı gerekçesiyle kaldırılması için lobi yaptı (aktarım: FRUS 1977-1980, XXI, Belge 121 özeti; Carter'ın 26 Eylül 1978 açıklaması ve 78-18 sayılı Başkanlık Tespiti aynı belgede künyeleniyor, **metinlerini açmadım**).
+4. **Üsler ne zaman açıldı:** Ambargo kalktıktan sonra ABD tesislerde yeniden faaliyet göstermeye başladı (okudum: Kıyanç 2020, s. 226-227); çerçeve **29 Mart 1980 DECA**, Bakanlar Kurulu onayı **18 Kasım 1980**, Resmî Gazete **1 Şubat 1981, sayı 17238** (okudum: aynı yer, s. 228).
+5. **Türkiye karşılığında ne verdi?** Belgede tek bir "karşılık" yok; iki jest var: Şubat 1976'da Kıbrıs'tan **2.000 asker çekileceğinin** açıklanması ve Denktaş'ın Maraş'a 35.000 Rum göçmen alınması yönündeki açıklaması (okudum: Kıyanç 2020, s. 223, 226). Bunların ambargonun kalkmasında belirleyici olduğu **yorum** düzeyinde.
+
+---
+
+## 10) Tartışma noktaları (iki taraf, kaynaklarıyla)
+
+### (a) Sebep Kıbrıs mıydı, haşhaş mı?
+- **Kıbrıs diyenler:** Kanun metni yalnızca Kıbrıs'ı şart koşuyor (okudum: 88 Stat. 1795, s. 1801-1802); Ford yönetiminin tüm belgeleri Kıbrıs çerçevesinde (okudum: FRUS XXX, Belge 173, 234); Kongre'deki bağlayıcı oylamalar harekâttan sonra (aktarım: Yiğitaslan 2017).
+- **Haşhaş diyenler:** Ecevit (aktarım: Milliyet 18 Ocak 1991; Kasapsaraçoğlu 2020, s. 1352); Başlamışlı 2021 (okudum); Goode 2020 (aktarım); Kongre'deki haşhaş konuşmaları ve Temmuz 1975 oy pazarlığı (aktarım: Yiğitaslan 2017, s. 92-93).
+- **Sentez:** Hukuki gerekçe Kıbrıs, siyasi yakıt haşhaş + Rum lobisi + seçim takvimi + yasama-yürütme çatışması. Bu sentez, tartışmayı kapatmadan izleyiciye iki kamp da bırakır.
+
+### (b) Üslere el koymak doğru muydu, riskli miydi?
+- **Savunanlar:** Egemenlik ve mütekabiliyet vurgusu; karar metni hukuki dayanağı DCA'nın geçersizliğine oturtuyor (okudum: Kıyanç 2020, s. 223); Türk kamuoyu baskısı (okudum: FRUS XXX, Belge 234, s. 779, "steadily mounting domestic pressure").
+- **Risk diyenler:** ABD istihbarat yeteneklerinin kesilmesi ve NATO'nun güney kanadının zayıflaması (okudum: FRUS XXX, Belge 234; Ford Kütüphanesi brifing notu); Türk Silahlı Kuvvetleri içinde bile ilişkilerin bozulmasından endişe eden üst rütbeliler (aktarım: Başlamışlı 2021, s. 703, CIA brifingine atıfla); ABD'nin Türkiye'yi kaybetme kaygısı ve askerî temasların kesilmesi (okudum: Kıyanç 2020, s. 222-223, CIA değerlendirmelerine atıfla).
+
+### (c) Ambargo Türkiye'ye zarar mı verdi, yerli sanayiyi mi başlattı?
+- **Zarar:** 6 milyar dolarlık envanterde yedek parça krizi, uçamayan uçaklar, karaborsa fiyatları, ödenmiş malzemenin bloke edilmesi (okudum: Şen ve Özveren 2024, s. 38-40; Ford Kütüphanesi brifing notu).
+- **Fayda:** Vakıflar ve ASELSAN gibi kurumlar, yerli üretim atılımı, tedarikçi çeşitlenmesi (okudum: tskgv.org.tr; Şen ve Özveren 2024, s. 40-42).
+- **Karşı argüman:** Aynı literatür, alınan alternatif malzemenin daha pahalı ve daha düşük kalitede olduğunu da yazıyor (okudum: Şen ve Özveren 2024, s. 40).
+
+### Video kurgusu önerisi (60-90 sn)
+Kanca: "Kanun metninde haşhaş yok. Peki neden herkes haşhaşı konuşuyor?" → 15 sn: 1971 yasağı ve 1 Temmuz 1974. → 20 sn: Eylül 1974 oylamaları ve 5 Şubat 1975. → 20 sn: 25 Temmuz 1975 kararının **birebir metni** ("el koyma" değil "faaliyeti durdurma"). → 15 sn: 180 milyon dolarlık ödenmiş malzeme + depolama faturası. → Kapanış soru: "Sizce ambargonun asıl sebebi hangisiydi: Kıbrıs mı, haşhaş mı? Ya da üçüncü bir seçenek: Kongre'nin Başkan'a karşı güç gösterisi?"
+
+---
+
+## 11) Tanık ve en acı gerçek
+
+### Tanık (belgeli, birinci elden kayıt)
+**Arthur Hartman**, ABD Dışişleri Bakanlığı Avrupa İşlerinden Sorumlu Yardımcı Bakanı, 1 Ekim 1975 tarihli Beyaz Saray brifingi (Ford Kütüphanesi, John Marsh Files, Kutu 42, "Turkey - Military Aid Embargo (7)"; brifingi Hartman ve Tuğgeneral Charles D. Youree Jr. verdi):
+> "Following the vote July 24 in which the House refused to lift the embargo, the Turks asked us to suspend all monitoring activities in Turkey. The Turkish Government has issued no threats and have taken no irreversible actions. There are 7,000 U.S. troops in Turkey. PX's have been closed and all bases but one are now under Turkish control." (okudum)
+
+Türk tarafından bir katılımcı anlatımı: NATO Daimi Temsilcisi **Ercüment Yavuzalp**'in ABD Büyükelçisi **William B. Macomber** ile görüşmesinde, tesislere el konulmasında ABD askerlerine "dost ve ittifak kuvvetleri" gibi davranılması çağrısı (aktarım: Kıyanç 2020, s. 222, CIA 28 Temmuz 1975 belgesine atıfla).
+Macomber'ın *The Angels' Game: A Handbook of Modern Diplomacy* (Stein and Day, 1975) kitabı bu dönemin tanıklığını içeriyor; **kitabı açmadım**, sayfa vermiyorum.
+
+### En acı gerçek
+İki belgeli kalem var:
+1. **Ödenmiş malzemenin rehin alınması ve depolama faturası:** 180 milyon dolarlık, parası ödenmiş askerî malzeme ABD depolarında bekletildi ve depolama masrafı Türkiye'ye yazıldı (okudum: Ford Kütüphanesi brifing notu, 1 Ekim 1975).
+2. **10 sentlik parça yüzünden yerde kalan filo:** 400 uçağın yarısının, 10 sent değerinde bir parça eksikliği nedeniyle uçamadığı aktarılıyor (okudum: Şen ve Özveren 2024, s. 39, Şenel 2009, s. 249'a atıfla; **tek kaynak zinciri**).
+Belirli bir kazanın (düşen uçak, ölen pilot) ambargoya bağlandığı **belgeli bir vaka bulunamadı**.
+
+---
+
+## 12) Bugünle bağ (belgeli)
+
+- **İncirlik:** Hâlâ faal; ABD Hava Kuvvetleri'nin 39. Hava Üs Kanadı burada konuşlu (okudum: Wikimedia Commons "Incirlik Air Base" kategorisindeki 39th ABW fotoğrafları ve künyeleri). 29 Mart 1980 DECA, tesislerin hukuki çerçevesini oluşturdu (okudum: Kıyanç 2020, s. 228). Üsteki personel sayısı için tek kaynak: Military OneSource, "approximately 1,465 military members" (aktarım, sayfa özeti).
+- **1980 anlaşmasının saydığı tesisler:** Sinop (elektromanyetik izleme), Pirinçlik (radar/uzay izleme), İncirlik, Yamanlar, Şahintepe, Elmadağ, Karataş, Mahmurdağ, Alemdağ, Kürecik (muhabere), Belbaşı (sismik), Kargaburun (radyo seyrüseferi) (okudum: Kıyanç 2020, s. 228). Bunlardan hangilerinin **bugün** hangi statüde olduğu bu oturumda tek tek doğrulanmadı.
+- **ASELSAN:** Bugün BIST'te işlem görüyor; hisselerinin %74,20'si TSKGV'ye ait (okudum: tskgv.org.tr, "Ortaklıklar" bölümü).
+- **TSKGV:** 1987'de kuruldu, bugün 80 şirket, 15 şube ve 19 ofisle faaliyet gösterdiğini kendi sitesinde yazıyor (okudum: tskgv.org.tr).
+
+---
+
+## 13) Görsel listesi (yalnızca lisansı doğrulanmış dosyalar)
+
+| # | Ne gösteriyor / tarih | Kaynak (Commons dosya adı) | Lisans |
+|---|---|---|---|
+| 1 | **Ford ve Kissinger, Beyaz Saray bahçesinde sohbet ederken, 16 Ağustos 1974** (Kıbrıs krizi sırasında) | `File:Ford and Kissinger conversing, on grounds of White House, 16 Aug 1974.jpg` (Foto: Thomas J. O'Halloran) | Kamu malı |
+| 2 | Ford ve Kissinger, Camp David, **5 Temmuz 1975** | `File:Photograph of President Gerald Ford Meeting with Secretary of State and National Security Adviser Henry Kissinger at Camp David - NARA - 7330156.jpg` | Kamu malı (NARA) |
+| 3 | Ford, Kissinger ve Rockefeller, **28 Nisan 1975** | `File:Ford Kissinger Rockefeller.jpg` (Foto: David Hume Kennerly) | Kamu malı |
+| 4 | **Helsinki, 30 Temmuz 1975**: Ford, Kissinger, Brejnev, Gromiko (Ford'un Demirel ile haşhaş konusunu görüştüğü zirve) | `File:Henry Kissinger, Leonid Brezhnev, President Gerald Ford, and Andrei Gromyko.jpg` | Kamu malı |
+| 5 | **Bülent Ecevit, Nisan 1974, Paris** | `File:Bülent Ecevit, Monet House visit, Paris, April 1974 (16033721490).jpg` | No restrictions (kamu malı benzeri) |
+| 6 | **Carter ve Ecevit, 31 Mayıs 1978** | `File:Carter ecevit.jpg` | Kamu malı (ABD fotoğrafı) |
+| 7 | Jimmy Carter resmî portre, **31 Ocak 1977** | `File:Jimmy Carter.jpg` | Kamu malı (Beyaz Saray) |
+| 8 | ABD Kongresi, Capitol batı cephesi (dönem fotoğrafı değil, 1997) | `File:United States Capitol west front edit2.jpg` | Kamu malı |
+| 9 | **İncirlik'te Türk Hava Kuvvetleri F-4E Phantom II (73-1042), 24 Şubat 2014** | `File:140224-F-IM659-121 Turkish F-4E Phantom II (73-1042) jpg.jpg` | Kamu malı (USAF) |
+| 10 | Türk F-4 Phantom (tarih belirsiz) | `File:DF-ST-98-01611.jpg` | Kamu malı (DoD) |
+| 11 | Türk Hava Kuvvetleri F-100 Super Sabre'ler (tarih belirsiz) | `File:Turkish F-100 Super Sabre's.webp` | CC BY-SA 4.0 |
+| 12 | Haşhaş tarlası (temsili, Almanya, 2020; Türkiye 1974 fotoğrafı değil) | `File:Mohnfeld in Sachsen 2H1A1384WI.jpg` | CC BY-SA 4.0 |
+
+**Bulunamadı (uygun lisanslı):** Ford-Demirel ikili fotoğrafı (Helsinki 1975), 1974 Kıbrıs çıkarmasına ait serbest lisanslı fotoğraf, ASELSAN 1975 kuruluş görseli, Karamürsel, Sinop, Diyarbakır Pirinçlik ve Belbaşı tesislerinin dönem fotoğrafları.
+**Not:** Siyah-beyaz tercihi nedeniyle 1 ve 4 numaralı görseller öne alınmalı; ancak dosyaların siyah-beyaz olduğunu künyelerden doğrulayamadım, bu yüzden "siyah-beyaz" diye etiketlemedim.
+
+---
+
+## 14) Doğrulanamayanlar
+
+1. **Ecevit'in "harekâttan 20 gün önce Senato kararı çıktı"** ifadesi: bağlayıcı Eagleton oylamaları harekâttan sonradır (aktarım: Yiğitaslan 2017, s. 66-67). İfade, harekât öncesi girişimlerle kısmen desteklenebilir, oylama tarihiyle çelişiyor.
+2. **"21 üs"** sayısı: Türk kaynaklarında yaygın, karar metninde ve ABD belgelerinde sayı yok.
+3. **"Kaç uçak uçamadı"** sorusunun resmî rakamı: yalnızca "400 uçağın yarısı" aktarımı var; resmî kaynak veya komutan açıklaması bulunamadı.
+4. **"Ford ambargo kararını iki kez veto etti"** ifadesi: Ford, ambargo hükmü içeren **sürekli ödenek kararlarını** 14 ve 17 Ekim 1974'te veto etti; yasayı (PL 93-559) veto etmedi, imzaladı (okudum: 1668849.pdf; aktarım: Yiğitaslan 2017, s. 68-69).
+5. **ASELSAN'ı 1975'te kuran tüzel kişi:** resmî kaynak "kuvvet komutanlıkları adına kurulan vakıflar" diyor; "TSKGV kurdu" ifadesi anakronik (okudum: tskgv.org.tr).
+6. **Libya'nın "1,1 milyar dolar" yardımı:** kaynakta Van depremi bağlamında ve tarih uyumsuzluğuyla geçiyor, kullanılmadı.
+7. **Kissinger'ın birebir alıntısı:** kendi metnini açmadım, bu yüzden doğrudan alıntı vermedim.
+8. **Carter'ın 26 Eylül 1978 konuşmasının metni:** künyesi doğrulandı, metni açılmadı.
+9. **Rum lobisinin oyları "belirleyici" biçimde yönlendirdiği** iddiası: seçmen kaygısı belgeli, nedensellik yorum.
+10. **"ABD üslerinde Türk bayrağı çekildi"** anlatısı: yalnızca forum/sosyal medya kaynaklarında; belgeye dayandırılamadı.
+
+---
+
+## 15) Kontrol özeti
+
+- **Kontrol edilen bilgi sayısı:** 52 (tarih, oy sayısı, tutar, isim, karar metni, alıntı).
+- **Birincil belgeden birebir doğrulanan:** 21 (ABD kanun metinleri, FRUS belgeleri, Ford Kütüphanesi dosyaları, TSKGV resmî sayfası).
+- **Akademik kaynaktan doğrulanan:** 18.
+- **Çıkarılan veya düzeltilen:** 6 (a) "Ford ambargo kararını iki kez veto etti" ifadesi düzeltildi; (b) "TSKGV 1975'te ASELSAN'ı kurdu" düzeltildi; (c) Libya 1,1 milyar dolar rakamı çıkarıldı; (d) "el koyma" ifadesi karar metnine göre düzeltildi; (e) sosyal medyadaki F-4 teslim rakamları çıkarıldı; (f) "uçak düştü/şehit" tipi doğrulanmamış kayıp anlatıları çıkarıldı.
+- **Tek kaynaklı kalan:** 9 (400 uçak/10 sent, karaborsa fiyatı, İtalya'dan 18 F-104S, diğer ülke tedarik listesi, 2.000 asker çekme açıklaması, Denktaş-Maraş açıklaması, 52 milyon dolarlık ilk parti, Carter'ın gerekçesi, İncirlik personel sayısı).
+- **Bağlantı açılmadı:** ASELSAN resmî tarihçe sayfası, Incirlik.af.mil tarihçe sayfası, presidency.ucsb.edu sayfaları (403), CQ Almanac (ödeme duvarı), Indiana Law makalesi (PDF bozuk).
+- **Kaynak çelişkisi olarak bırakılanlar:** Senato 1978 oylaması 25 mi 26 Temmuz mu; üs sayısı 21 mi "biri hariç hepsi" mi; ödenmiş malzeme 52/180/185 milyon dolar.
+
+---
+
+## 16) Kaynakça
+
+**Birincil belgeler (okudum)**
+1. *Foreign Assistance Act of 1974*, Public Law 93-559, 88 Stat. 1795, 30 Aralık 1974, md. 22 (Section 620(x)). https://www.congress.gov/93/statute/STATUTE-88/STATUTE-88-Pg1795.pdf
+2. Public Law 93-571, 88 Stat. 1868, 31 Aralık 1974, md. 5 (PL 93-448'in 6. maddesini değiştirir). https://www.congress.gov/93/statute/STATUTE-88/STATUTE-88-Pg1868.pdf
+3. Public Law 94-104, 89 Stat. 508, 6 Ekim 1975 (kısmi gevşetme). https://www.congress.gov/94/statute/STATUTE-89/STATUTE-89-Pg508.pdf
+4. FRUS 1969-1976, Cilt XXX, *Greece; Cyprus; Turkey, 1973-1976*, Belge 173 (5 Şubat 1975, Ford açıklaması), s. 591. https://history.state.gov/historicaldocuments/frus1969-76v30/d173
+5. FRUS 1969-1976, Cilt XXX, Belge 234 (NSSM 227 yanıtı, 20 Ağustos 1975), s. 778-780. https://history.state.gov/historicaldocuments/frus1969-76v30/d234
+6. FRUS 1977-1980, Cilt XXI, *Cyprus; Turkey; Greece*, Belge 121 (1978 oylamaları), s. 380-381. https://history.state.gov/historicaldocuments/frus1977-80v21/d121
+7. Gerald R. Ford Presidential Library, White House Records Office: Legislation Case Files, Kutu 17, "12/30/74 S3394 Foreign Assistance Act of 1974" (enrolled bill raporu ve imza açıklaması metni). https://www.fordlibrarymuseum.gov/library/document/0055/1668849.pdf
+8. Gerald R. Ford Presidential Library, John Marsh Files, Kutu 42, "Turkey - Military Aid Embargo (7)" (1 Ekim 1975 Beyaz Saray brifing notu; 180 milyon dolar, 7.000 asker, depolama masrafı). https://www.fordlibrarymuseum.gov/library/document/0067/7787174.pdf
+9. Gerald R. Ford Presidential Library, Ron Nessen Papers, Kutu 30, "Turkey - Arms Embargo" (Ekim 1975 basın brifingi). https://www.fordlibrarymuseum.gov/library/document/0204/1511990.pdf
+10. Gerald R. Ford Presidential Library, "Address on U.S. Foreign Policy", 10 Nisan 1975 (Kongre ortak oturumu konuşma metni, s. 7-8). https://www.fordlibrarymuseum.gov/library/document/0204/7348031.pdf
+11. TSKGV, "Tarihçemiz" ve "Ortaklıklar" (ASELSAN 1975; TSKGV 1987). https://tskgv.org.tr/tarihcemiz
+
+**Akademik (okudum)**
+12. Başlamışlı, Macide (2021). "ABD'nin Türkiye'ye Yönelik Ambargo Kararına İlişkin Haşhaş Sorunu Yerine 1974 Kıbrıs Krizini Ön Plana Çıkarma Girişimi", *Asia Minor Studies*, Cilt 9, Sayı 1, s. 695-712. https://dergipark.org.tr/tr/download/article-file/1403105
+13. Kıyanç, Sinan (2020). "Soğuk Savaş Yıllarında Türkiye'deki ABD Üs ve Tesisleri", *Atatürk Araştırma Merkezi Dergisi*, Cilt XXXVI, Sayı 101 (Bahar 2020), s. 203-252. https://atamdergi.gov.tr/tam-metin/296/tur
+14. Şen, Onur ve Özveren, Mustafa (2024). "Ekonomik Yaptırımların Yerli Üretim ile İlişkisi: 1975-78 Silah Ambargosu'ndan CAATSA'ya Bir Çıkarım", *Ankara Üniversitesi SBF Dergisi*, Cilt 79, No. 1, s. 27-60, DOI: 10.33630/ausbf.956772. https://dergipark.org.tr/en/download/article-file/1840549
+15. Yiğitaslan, Berçin (2017). *The Ford Administration against an Assertive Congress: The Case of the Turkish Arms Embargo*, Yüksek Lisans Tezi, İhsan Doğramacı Bilkent Üniversitesi, Tarih Bölümü, Ocak 2017. https://repository.bilkent.edu.tr/bitstreams/3559e350-fbc6-4931-84f3-ed95f80535b7/download
+16. Arslan, Recep (2025). "Türkiye-Libya Ekonomik Münasebetleri (1970-1980)", *Avrasya Beşeri Bilim Araştırmaları Dergisi*, Cilt 5, Sayı 2, s. 97-124, DOI: 10.7596/abbad.311225.008. https://dergipark.org.tr/tr/download/article-file/5426441
+
+**Aktarım yoluyla kullanılanlar (açmadım veya yalnızca özet gördüm)**
+17. Goode, James F. (2020). *The Turkish Arms Embargo: Drugs, Ethnic Lobbies, and U.S. Domestic Politics*, University Press of Kentucky (aktarım: Strategy Bridge tanıtımı ve Başlamışlı'nın atıfları).
+18. Watanabe, Paul Y. *Ethnic Groups, Congress, and American Foreign Policy* (aktarım: kütüphane kaydı ve Yiğitaslan'ın atıfları).
+19. Kasapsaraçoğlu, M. (2020) (aktarım: Başlamışlı 2021, s. 702, Ecevit-Birand röportajı).
+20. Şenel, Ş. (2009) (aktarım: Şen ve Özveren 2024, s. 39-41).
+21. Armaoğlu, Fahir, *Belgelerle 1960-1971 Krizi* / ilgili cilt (aktarım: Kıyanç 2020, s. 223, 228; karar metni ve DECA künyeleri).
+22. *The New York Times*, 1 Ekim 1974 ("Senate, 57 to 20, Votes to Cut Off U.S. Aid to Turkey") ve 11 Temmuz 1975 (52 milyon dolar) başlık özetleri; *The Washington Post*, 26 Temmuz 1978 ve 2 Ağustos 1978 başlık özetleri.
+23. Anadolu Ajansı/foreks, 14 Kasım 2026, ASELSAN'ın 51. kuruluş yıl dönümü haberi (kuruluş günü 14 Kasım 1975).
+
+---
+
+**Base44 Superagent Derin Araştırma Raporu (model: Automatic, Base44)**

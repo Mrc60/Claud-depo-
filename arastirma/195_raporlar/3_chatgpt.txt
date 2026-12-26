@@ -1,0 +1,1335 @@
+2m 39s düşündü
+
+### ChatGPT Derin Araştırma Raporu
+
+Model: GPT-6
+
+26 Aralık 2026 · 23:10 (Türkiye saati)
+
+Konu: 1975 ABD silah ambargosu, Türkiye'nin ABD askerî tesislerine müdahalesi ve ambargonun gerçek nedenleri.
+
+Araştırmanın temel sorusu: ABD, Türkiye'yi Kıbrıs Harekâtı nedeniyle mi cezalandırdı, yoksa 1974'te haşhaş ekim yasağının kaldırılması da ambargonun arkasındaki önemli nedenlerden biri miydi?
+
+Önemli bir tarih ayrımı: 5 Şubat 1975, ambargonun Kongre'de ilk kez kabul edildiği tarih olarak değil, silah teslimatlarının durdurulmasının yürürlüğe girdiği tarih olarak ele alınmalıdır. Gerald Ford'un 5 Şubat 1975 tarihli açıklaması da bu ayrımı doğruluyor. The American Presidency Project +2
+
+### 1) Kısa özet
+
+Araştırmanın şu ana kadar açılıp okunmuş resmî belgelerinden çıkan temel tablo:
+
+* ABD'nin silah teslimatlarını durdurması, 1974 tarihli Public Law 93-448 kapsamındaki Kongre düzenlemesine dayanıyordu.
+
+* Ford yönetimi ambargoya karşı çıktı. Ford, bunun Doğu Akdeniz'deki ABD güvenliğine zarar vereceğini savundu.
+
+* Türkiye, 25 Temmuz 1975 tarihli Bakanlar Kurulu kararıyla ortak savunma tesislerinin faaliyetlerini durdurdu. Karar 26 Temmuz'da uygulanmaya başladı.
+
+* İncirlik'in NATO görevi kapsamındaki faaliyetleri istisna tutuldu.
+
+* Ambargo 1975'te kısmen gevşetildi; tamamen sona erdirilmesi için 1978'de yeni bir kanun çıkarıldı.
+
+* ABD Dışişleri Bakanlığının tarihsel belgeleri, 1978'de ambargonun kaldırılmasının ardından Türkiye'nin ABD faaliyetlerine yeniden izin verdiğini ve geçiş düzenlemesinin 9 Ekim 1978'de başladığını gösteriyor. US Code +3
+
+Şimdilik önemli sonuç: Kıbrıs meselesi, ambargonun hukuki ve siyasi sürecinde açıkça belgeleniyor. Haşhaş meselesinin bu karardaki etkisini ise Kongre tutanakları ve karar öncesindeki diplomatik yazışmalar üzerinden ayrıca değerlendirmek gerekiyor. İkisini aynı şeymiş gibi sunmak doğru olmaz.
+
+### 2) Öncesi: Haşhaş ve Kıbrıs nasıl aynı krize dönüştü?
+
+30 Haziran 1971 – Haşhaş yasağı
+
+Türkiye Bakanlar Kurulu, 30 Haziran 1971 tarihli kararla haşhaş ekimini aşamalı olarak yasakladı. Karar, ABD'nin uyuşturucu ticaretiyle mücadele baskısı altında alınmıştı.
+
+ABD Başkanı Richard Nixon da aynı gün yasağı kamuoyuna duyurdu. Nixon'ın açıklamasına göre Türkiye'deki haşhaş üretiminin durdurulması, ABD'ye giren eroinin kaynaklarını azaltmak bakımından önemliydi.
+
+Kaynaklar:
+
+* Richard Nixon, 30 Haziran 1971, Remarks Announcing Decision by the Turkish Government to Ban Cultivation of Opium Poppies. Açıldı, okundu. [Başkanlık açıklaması](https://www.presidency.ucsb.edu/documents/remarks-announcing-decision-the-turkish-government-ban-cultivation-opium-poppies?utm_source=chatgpt.com).
+
+* ABD Kongresi, 92. Kongre, 1. Oturum, Turkish Opium Decree, June 30, 1971. Açıldı, okundu. [1971 haşhaş kararı ve Kongre belgesi](https://www.govinfo.gov/content/pkg/CHRG-92hhrg60296p1/pdf/CHRG-92hhrg60296p1.pdf?utm_source=chatgpt.com#page=83).
+
+1 Temmuz 1974 – Yasak kaldırıldı
+
+Bülent Ecevit hükümeti, 1 Temmuz 1974'te haşhaş ekimine yeniden izin verdi. Ancak eski yöntemle haşhaş kapsülünden afyon sakızı elde edilmesi yerine, bitkinin tamamının işlenmek üzere toplanmasına dayalı kontrol sistemi benimsendi.
+
+ABD yönetimi bu karardan rahatsız oldu. Henry Kissinger'ın 21 Ağustos 1974 tarihli Ford'a gönderdiği memorandumunda Türkiye'nin kararının ABD açısından doğurabileceği uyuşturucu kaçakçılığı riskleri ele alınıyordu.
+
+Dikkat çekici ayrıntı: ABD'nin 1974 tarihli belgeleri, haşhaş kararının Kıbrıs Harekâtı'ndan önce de ikili ilişkilerde ciddi bir sorun oluşturduğunu gösteriyor.
+
+Kaynaklar:
+
+* FRUS, 1969–1976, Volume E-3, Document 162, Henry Kissinger'ın 21 Ağustos 1974 tarihli memorandumı. Açıldı, metin ve arama sonucu okundu. [Türk afyon üretimi – FRUS](https://history.state.gov//historicaldocuments/frus1969-76ve03/d162?utm_source=chatgpt.com).
+
+* FRUS, 1969–1976, Volume XXX, Document 204, Ankara Büyükelçiliğinin 2 Temmuz 1974 tarihli telgrafı. Açıldı, okundu. [Ecevit ile haşhaş görüşmesi](https://history.state.gov/historicaldocuments/frus1969-76v30/d204?utm_source=chatgpt.com).
+
+20 Temmuz – 14 Ağustos 1974: Kıbrıs Harekâtı
+
+Türkiye, 15 Temmuz'daki Yunan askerî cuntasının desteklediği darbeyi takiben 20 Temmuz'da Kıbrıs'a askerî müdahalede bulundu. Ağustos ayında ikinci harekât gerçekleşti.
+
+ABD Kongresi'ndeki ambargo tartışmalarının en önemli hukuki dayanağı, ABD tarafından sağlanan silahların Kıbrıs'ta kullanılması ve bunların kullanım şartlarının ihlal edildiği iddiasıydı.
+
+Bu aşamadan sonra haşhaş anlaşmazlığı, Kıbrıs krizi ve ABD iç siyasetindeki Kongre-Beyaz Saray çekişmesi aynı dosyada birleşti. HOUSE \*\*July 10, 1 +2
+
+### 3) ABD Kongresi: Ambargo hangi kararla başladı?
+
+Burada önemli bir düzeltme gerekiyor.
+
+Ambargo tek bir tarihte alınmış ve aynı gün uygulanmış bir karar değildi. Birkaç aşamadan geçti.
+
+| Tarih          | Gelişme                                                                                 |
+| -------------- | --------------------------------------------------------------------------------------- |
+| 17 Ekim 1974   | H.J.Res. 1167, Public Law 93-448 olarak imzalandı.                                      |
+| 10 Aralık 1974 | İlk erteleme süresinin bitmesiyle kısıtlama yürürlüğe girdi.                            |
+| 30 Aralık 1974 | Foreign Assistance Act of 1974 ile düzenleme devam ettirildi.                           |
+| 5 Şubat 1975   | Başkan Ford'un geçici ertelemesi sona erdi; ambargo yeniden uygulanmaya başladı.        |
+| 24 Temmuz 1975 | Temsilciler Meclisi ambargoyu kısmen kaldıracak girişimi 223'e karşı 206 oyla reddetti. |
+| 2 Ekim 1975    | Kongre'de ambargonun kısmen gevşetilmesi kabul edildi.                                  |
+| 6 Ekim 1975    | Ford, Public Law 94-104'ü imzaladı.                                                     |
+
+Kaynaklar:
+
+* ABD Kongresi, H.J.Res. 1167, Public Law 93-448, 17 Ekim 1974. Kanun metninin Statutes at Large transkripsiyonu açıldı. [Kanun metni](https://en.wikisource.org/wiki/Page%3AUnited_States_Statutes_at_Large_Volume_88_Part_2.djvu/552?utm_source=chatgpt.com).
+
+* Richard F. Grimmett, Congressional Research Service, U.S. Defense Articles and Services Supplied to Foreign Recipients: Restrictions on Their Use, R42385. Açıldı, okundu. [CRS raporu](https://sgp.fas.org/crs/weapons/R42385.pdf?utm_source=chatgpt.com#page=10).
+
+* Gerald Ford, 18 Ekim 1974 tarihli imza açıklaması. Açıldı, okundu. [Ford'un açıklaması](https://www.presidency.ucsb.edu/documents/statement-signing-the-continuing-appropriations-resolution-1?utm_source=chatgpt.com).
+
+* ABD Savunma Bakanlığı tarih çalışması, Walter S. Poole, The Joint Chiefs of Staff and National Policy, 1973–1976. Açıldı, ilgili bölüm okundu. [Savunma Bakanlığı tarih çalışması](https://www.govinfo.gov/content/pkg/GOVPUB-D5-PURL-gpo57144/pdf/GOVPUB-D5-PURL-gpo57144.pdf?utm_source=chatgpt.com#page=142).
+
+5 Şubat 1975 doğru mu?
+
+Evet. Ancak bu tarih ambargonun ilk defa kabul edildiği tarih değildir. İlk kısıtlama 1974'te düzenlenmiş, Aralık ayında uygulanmış, Ford yönetiminin geçici ertelemesinin sona ermesiyle 5 Şubat 1975'te yeniden yürürlüğe girmiştir.
+
+Ford, 5 Şubat tarihli açıklamasında Kongre'nin çıkardığı kanuna uyacağını söyledi; ancak silah yardımının durdurulmasına karşı çıktı. The American Presidency Project +2
+
+### Ambargoyu kimler istedi?
+
+Kongre'deki öne çıkan isimler:
+
+* John Brademas: Temsilciler Meclisi üyesi. ABD silahlarının savunma amacı dışında kullanıldığı iddiasını öne çıkardı.
+
+* Paul Sarbanes: Temsilciler Meclisi üyesi. Kıbrıs'taki gelişmeler ve ABD silahlarının kullanımı üzerinden ambargoyu savundu.
+
+* Thomas Eagleton: Senatör. 5 Eylül 1974'te Türkiye'ye yapılan yardımların hukuki durumunu sorguladı.
+
+* Benjamin Rosenthal: Ambargo yanlısı Kongre üyeleri arasında öne çıkan isimlerden biriydi.
+
+Özellikle Brademas ve Sarbanes'in 10 Temmuz 1975 tarihli açıklamaları doğrudan Kongre kayıtlarında bulunuyor.
+
+Brademas, Kongre'nin müdahalesini ABD'nin kendi silahlarının kullanımına ilişkin yasaları uygulaması gerektiği görüşüyle savundu.
+
+Sarbanes ise Kıbrıs'taki askerî gelişmeleri ve Amerikan silahlarının kullanılmasını gerekçe gösterdi.
+
+Önemli: Bunlar söz konusu Kongre üyelerinin kendi açıklamalarıdır. Bağımsız olarak doğrulanmış tarafsız bir hüküm değildir. HOUSE \*\*July 10, 1 +2
+
+### Ford ve Kissinger neden karşıydı?
+
+Ford yönetiminin temel itirazı, ambargonun Türkiye'yi cezalandırırken NATO'nun güney kanadını da zayıflatacağıydı.
+
+Ford'un 18 Ekim 1974 açıklamasında Kongre'nin Türkiye'ye askerî yardımla ilgili kısıtlamalarını diplomasiye zarar verecek bir karar olarak nitelendirdiği görülüyor.
+
+5 Şubat 1975 açıklamasında ise şu görüşü savundu:
+
+ABD'nin Türkiye'ye askerî yardımı bir lütuf değildi; Türkiye'nin ve Doğu Akdeniz'in güvenliğiyle ilgili ortak bir güvenlik ilişkisiydi.
+
+24 Temmuz 1975'te Temsilciler Meclisi ambargoyu gevşetmeyi reddedince Ford yeniden tepki gösterdi. Bu kararın ABD'nin güvenlik çıkarlarına ciddi zarar vereceğini söyledi.
+
+Kissinger da ambargonun Türkiye'yi Kıbrıs konusunda taviz vermeye zorlamak yerine ABD'nin Türkiye'deki askerî imkânlarını tehlikeye soktuğunu düşünüyordu. The American Presidency Project +3
+
+### 4) Asıl sebep: Kıbrıs mı, haşhaş mı?
+
+Bu araştırmanın en önemli sonucu burada.
+
+### A. Kıbrıs diyenlerin belgeleri
+
+Birincil kanıt, Public Law 93-448'in 6. bölümündeki düzenlemedir.
+
+Düzenleme, Türkiye'ye askerî yardım ve silah satışının devamını, ABD'nin belirlediği hukuki şartlara ve Kıbrıs'taki askerî kuvvetler konusunda önemli ilerleme sağlanmasına bağlıyordu.
+
+30 Aralık 1974 tarihli Public Law 93-571 ile düzenleme yeniden şekillendirildi. Bu metinde de Kıbrıs çatışmasının barışçıl çözümüne ilişkin şartlar yer aldı.
+
+Brademas ve Sarbanes'in Kongre'de sunduğu gerekçeler de Kıbrıs ve ABD silahlarının kullanılması üzerinde yoğunlaşıyordu.
+
+Dolayısıyla ambargonun resmî hukuki gerekçesi açısından Kıbrıs açık biçimde öne çıkıyor.
+
+Kaynaklar:
+
+* Public Law 93-448 ve 93-571. Kanun metinleri açıldı. [Statutes at Large](https://en.wikisource.org/wiki/Page%3AUnited_States_Statutes_at_Large_Volume_88_Part_2.djvu/552?utm_source=chatgpt.com).
+
+* Congressional Record, House, 10 Temmuz 1975, s. 22034–22036. Açıldı, ilgili konuşmalar okundu. [Brademas ve Sarbanes konuşmaları](https://www.govinfo.gov/content/pkg/GPO-CRECB-1975-pt17/pdf/GPO-CRECB-1975-pt17-3-1.pdf?utm_source=chatgpt.com#page=64).
+
+* FRUS, Volume XXX, Document 209, 23 Ağustos 1974. Açıldı, belge okundu. [NSDM 267 – Türk afyon üretimi](https://history.state.gov/historicaldocuments/frus1969-76v30/d209?utm_source=chatgpt.com).
+
+### B. Haşhaş diyenlerin belgeleri
+
+Haşhaş iddiası tamamen dayanaksız değil.
+
+Bunu gösteren üç önemli kanıt var.
+
+Birinci kanıt: ABD'nin kendi diplomatik belgeleri.
+
+16 Temmuz ve 21 Ağustos 1974 tarihli ABD belgelerinde Türkiye'nin haşhaş ekimini yeniden başlatmasının ABD açısından ciddi bir sorun oluşturduğu açıkça yazıyor.
+
+Hatta 23 Ağustos 1974 tarihli National Security Decision Memorandum 267, Türkiye'nin haşhaş kararına karşı ABD'nin alabileceği tedbirleri ele alıyordu.
+
+İkinci kanıt: Türkiye'nin TBMM'ye verdiği resmî cevap.
+
+16 Şubat 1976 tarihli Millet Meclisi tutanağında Balıkesir Milletvekili Necati Cebe'nin ambargonun sebebini sorguladığı görülüyor.
+
+Dışişleri Bakanı İhsan Sabri Çağlayangil adına verilen cevapta şu tarihsel açıklama yapılıyor:
+
+* Türkiye'ye yapılan askerî ve ekonomik yardımların kesilmesine yönelik girişimler ilk olarak 1 Temmuz 1974'te haşhaş yasağının kaldırılmasından sonra başladı.
+
+* Kıbrıs Harekâtı'nın ardından bu girişimler hızlandı.
+
+* Haşhaş nedeniyle başlayan girişimlere, ABD silahlarının Kıbrıs'ta kullanıldığı iddiası da eklendi.
+
+Bu, Türkiye hükümetinin kendi döneminde TBMM'ye verdiği resmî açıklamadır. Tarafsız bir tarihçi hükmü olarak değil, hükümetin değerlendirmesi olarak kullanılmalıdır. www5.tbmm.gov.tr +1
+
+Üçüncü kanıt: 1975 tarihli düzenlemeler.
+
+6 Ekim 1975 tarihli Public Law 94-104 sonrasında ABD yönetiminin Türkiye ile haşhaş üretiminin kaçakçılığa yönelmesini önleyecek tedbirler konusunda görüşmeler yürütmesi istendi.
+
+Ford'un 8 Aralık 1975 tarihli Kongre'ye mektubu, bu görüşmelerin sürdüğünü ve ABD'nin Türkiye'nin uyguladığı kontrol sisteminden memnuniyet duyduğunu gösteriyor.
+
+Kaynaklar:
+
+* Gerald Ford, 8 Aralık 1975, Letter to the Speaker of the House and Senate Committee Chairmen Reporting on Discussions With Turkey on Control of Opium Poppies. Açıldı, okundu. [Ford'un haşhaş mektubu](https://www.presidency.ucsb.edu/documents/letter-the-speaker-the-house-and-senate-committee-chairmen-reporting-discussions-with?utm_source=chatgpt.com).
+
+* FRUS, Volume XXX, Document 209, 23 Ağustos 1974. Açıldı, okundu. [Kissinger'ın kararı](https://history.state.gov/historicaldocuments/frus1969-76v30/d209?utm_source=chatgpt.com).
+
+* TBMM, Millet Meclisi Tutanak Dergisi, 16 Şubat 1976, Cilt 15, s. 122–123. Açıldı, okundu. [Türkiye'nin resmî cevabı](https://www5.tbmm.gov.tr/tutanaklar/TUTANAK/MM__/d04/c015/mm__04015057.pdf?utm_source=chatgpt.com#page=124).
+
+### Kongre tutanaklarında haşhaş geçiyor mu?
+
+Burada iki belgeyi birbirinden ayırmak gerekiyor.
+
+10 Temmuz 1975 tarihli Congressional Record'da Brademas ve Sarbanes'in ambargo konulu açıklamalarını açtım. Bu bölümde gerekçeler Kıbrıs, silahların kullanım şartları ve yürütmenin kanunları uygulaması üzerine kurulmuş. Bu metin bölümünde haşhaş tartışması bulunmuyor.
+
+Ancak haşhaş meselesi, 1975 tarihli sonraki düzenlemede ve Ford'un Kongre'ye gönderdiği raporda açıkça yer alıyor.
+
+Bu nedenle "Kongre haşhaşı hiç konuşmadı" demek de, "ambargo kanunu doğrudan haşhaş yüzünden çıktı" demek de belgelerin gösterdiğinden daha ileri bir iddia olur. HOUSE \*\*July 10, 1 +2
+
+### Rum lobisinin etkisi belgeli mi?
+
+Evet, Yunan kökenli Amerikalı kuruluşların ambargoya yönelik siyasi faaliyetleri belgelenebiliyor.
+
+Örneğin AHEPA'nın 5 Aralık 1975 tarihli yazısında Türkiye'ye askerî yardım verilmesine karşı çıkılıyor. Gerekçe olarak Türk askerlerinin Kıbrıs'taki varlığı gösteriliyor.
+
+Akademisyen Nasuh Uslu da 1997 tarihli makalesinde Yunan lobisinin propaganda faaliyetlerinin ve Kongre üyelerinin haşhaş kararına duyduğu tepkinin ambargo sürecinde rol oynadığını savunuyor.
+
+Ancak şu ayrımı korumak gerekiyor:
+
+* Lobi faaliyetinin varlığı belgeli.
+
+* Bu faaliyetlerin Kongre oylarını tek başına belirlediği kanıtlanmış değil.
+
+* Ambargonun yalnızca lobi tarafından çıkarıldığını söylemek doğru değil.
+
+Kaynaklar:
+
+* AHEPA, 5 Aralık 1975, The Cyprus Question, ABD Kongresi'ne gönderilen görüş yazısı. Açıldı, okundu. [AHEPA'nın Kongre'ye mektubu](https://ahepahistory.org/AHEPA-Magazines/1976-to-1977-01-Ahepa-Magazines-Opt.pdf?utm_source=chatgpt.com#page=6).
+
+* Nasuh Uslu, 1997, The Cooperation Amid Problems: Turkish-American Relations in the 1980's. DergiPark makale özeti ve bibliyografik kaydı açıldı. [Akademik makale](https://dergipark.org.tr/tr/pub/tyir/article/641319?utm_source=chatgpt.com).
+
+* John M. Nomikos, 2021, James F. Goode'un The Turkish Arms Embargo: Drugs, Ethnic Lobbies, and U.S. Domestic Politics kitabı üzerine değerlendirme. Açıldı, okundu. [Kitap değerlendirmesi](https://www.meforum.org/middle-east-quarterly/book-reviews/nomikos-review-the-turkish-arms-embargo?utm_source=chatgpt.com).
+
+### Araştırmanın bu bölümündeki hüküm
+
+Belgelerle desteklenen sonuç
+
+Kıbrıs, ambargonun açık hukuki gerekçesiydi. Haşhaş ise kriz öncesinden başlayan ve Kongre'deki Türkiye karşıtı siyasi ortamı ağırlaştıran önemli bir başka etkendi.
+
+Ambargonun tek sebebini haşhaş olarak göstermek, kanun metniyle uyuşmuyor. Haşhaşın hiçbir etkisi olmadığını söylemek de ABD diplomatik belgeleriyle ve Türkiye'nin TBMM'ye verdiği cevapla çelişiyor.
+
+Bu ayrım, videonun ana tartışma noktası olmalı.
+
+### 5) Parası ödenmiş ama teslim edilmeyen silahlar
+
+![Aircraft Photo of 67-0233 / AF67-233 | McDonnell Douglas F-4E Phantom II | USA - Air Force | AirHistory.net #290200](https://images.openai.com/static-rsc-4/OKp4m39TlzIfurEYVjOMjOpiAZv6magImBlvDL_xn0I4xoXffNj2Fplabw2OxKyBJtbD4Fttdj0mDwTPj2JABQiqgdI7VTho4KZJlwC6drdPmKd8k6N_UlL9yA-xWiFeXrHYwTYnnAt5dysvLig3DOwdEWFcRgmmFg2yKGm-3YASq1bMTnz2SyHCoLh632GI?purpose=fullsize)
+
+Bu bölümde önemli bir belge buldum: Gerald R. Ford Başkanlık Kütüphanesi'ndeki 17 Temmuz 1975 tarihli Kongre komisyonu dosyası.
+
+Belge, ambargo nedeniyle Türkiye'ye teslim edilemeyen yaklaşık 185 milyon dolarlık askerî malzemeden bahsediyor.
+
+Bu miktarın tamamının hazır ve tamamen ödenmiş silahlar olduğu söylenemez.
+
+Ford Kütüphanesi belgesinde şu ayrıntılar bulunuyor:
+
+| Kalem                                                           | Belgede belirtilen tutar    |
+| --------------------------------------------------------------- | --------------------------- |
+| Teslimatı bekleyen toplam askerî malzeme                        | Yaklaşık 185 milyon dolar   |
+| Hemen gönderilebilecek, büyük bölümü F-4 uçakları olan malzeme  | 60 milyon doların altında   |
+| Teslim edilmemiş uçakların alımına yapılan ödemeler             | 100 milyon doların üzerinde |
+| Teslim edilmemiş nakit satış sözleşmelerine verilen ön ödemeler | 12 milyon doların üzerinde  |
+
+Buradaki önemli ayrıntı: Türkiye, henüz teslim edilmemiş uçaklar için ABD'den kredi kullanarak ödeme yapmış ve bu kredileri faizleriyle geri ödüyordu.
+
+Ayrıca 1975 sonbaharında ambargonun kısmen gevşetilmesiyle 185 milyon dolarlık eski sözleşmelerin teslimatına izin verildi.
+
+Kaynaklar:
+
+* Gerald R. Ford Presidential Library, Turkey – Military Aid (2), Loen and Leppert Files, Box 26, 17 Temmuz 1975 tarihli komisyon belgesi. Açıldı, ilgili sayfalar okundu. [Orijinal Ford Kütüphanesi dosyası](https://www.fordlibrarymuseum.gov/sites/default/files/pdf_documents/library/document/0014/21717389.pdf?utm_source=chatgpt.com#page=2).
+
+* Walter S. Poole, The Joint Chiefs of Staff and National Policy, 1973–1976. Açıldı, ilgili bölüm okundu. [ABD Savunma Bakanlığı tarih çalışması](https://www.govinfo.gov/content/pkg/GOVPUB-D5-PURL-gpo57144/pdf/GOVPUB-D5-PURL-gpo57144.pdf?utm_source=chatgpt.com#page=142).
+
+### 24 F-4 Phantom iddiası
+
+ABD Savunma Bakanlığı tarih çalışması, Türkiye'nin ambargo nedeniyle teslim alamadığı 24 F-4E uçağından söz ediyor.
+
+Bu uçaklar, Türkiye'nin daha önce yaptığı anlaşmalar kapsamında satın aldığı uçaklardı.
+
+Aynı tarih çalışması, uçaklar için taksit, faiz ve depolama ücreti ödendiğini belirtiyor.
+
+Depolama ücreti iddiası: Evet, bu iddia açılan ABD Savunma Bakanlığı tarih çalışmasında bulunuyor. Ancak Ford Kütüphanesi'nde açtığım mali dökümde depolama ücretinin ayrı tutarı gösterilmiyor. Dolayısıyla bir depolama bedeli uydurmak mümkün değil. history.defense.gov +2
+
+### 6) Türkiye'nin cevabı ve ABD üsleri
+
+![An aerial view of Incirlik Air Base, Turkey — NARA and DVIDS Public Domain Archives](https://images.openai.com/static-rsc-4/QMbqOfwJEak1-XQaSzzx7hcta60m1hcSS6SrV3BEXll17cFrUxraQmtAfMUWJwQIuD2NxOPedvyvnYoYtksVfI0gK042TOvzKkslKX4IicdcUa52ebAgb5ApRnES5gIzpBSBVqTNOPiKuCxqcXPLfk9OqGaZCg5UQQ6aYkKblBbG8fbMmhyjuZwWqeUfY0GB?purpose=fullsize)
+
+### 25 Temmuz 1975 kararı
+
+Türkiye'de o sırada Süleyman Demirel başkanlığındaki hükümet görevdeydi.
+
+Bakanlar Kurulu 25 Temmuz 1975'te şu yönde karar aldı:
+
+* Türkiye ile ABD arasındaki 3 Temmuz 1969 tarihli Savunma İşbirliği Anlaşması ve ilgili anlaşmaların hukuki geçerliliği sona erdirildi.
+
+* Ortak savunma tesislerinin faaliyetleri 26 Temmuz'dan itibaren durduruldu.
+
+* İncirlik'in yalnızca NATO görevleri istisna tutuldu.
+
+* Faaliyeti durdurulan tesisler Türk Silahlı Kuvvetlerinin kontrol ve gözetimine devredildi.
+
+Faaliyeti durdurulan beş ortak savunma tesisi:
+
+| Tesis      | Konum      |
+| ---------- | ---------- |
+| Sinop      | Sinop      |
+| Pirinçlik  | Diyarbakır |
+| Belbaşı    | Ankara     |
+| Karamürsel | Kocaeli    |
+| Kargaburun | Tekirdağ   |
+
+Bunlar bütün Amerikan askerî varlığının toplam sayısı değildir. Türkiye'de ayrıca muhabere merkezleri ve başka ortak kullanım tesisleri de bulunuyordu.
+
+Kaynak:
+
+* TBMM, Millet Meclisi Tutanak Dergisi, 16 Şubat 1976, Cilt 15, s. 124–125. Açıldı, okundu. [Bakanlar Kurulu kararının tam metni](https://www5.tbmm.gov.tr/tutanaklar/TUTANAK/MM__/d04/c015/mm__04015057.pdf?utm_source=chatgpt.com#page=124).
+
+* Sinan Kıyanç, 2020, Soğuk Savaş Yıllarında Türkiye'deki ABD Üs ve Tesisleri, s. 203–252. Açıldı, ilgili bölüm okundu. [Atatürk Araştırma Merkezi makalesi](https://www.atamdergi.gov.tr/tam-metin/296/tur?utm_source=chatgpt.com).
+
+### El koyma mı, kapatma mı?
+
+Burada videoda dikkat edilmesi gereken önemli bir ifade farkı var.
+
+TBMM'de 16 Şubat 1976'da bu konu açıkça soruldu.
+
+Dışişleri Bakanlığının cevabında ortak savunma tesislerinin teknik faaliyetlerinin durdurulduğu ve Türk komutanların görevlendirildiği açıklandı.
+
+Türk komutanlar ve personel 29 Temmuz 1975'te görevlerine başladı.
+
+Aynı TBMM görüşmesinde bir milletvekili özellikle şu ayrımı gündeme getirdi: Üslere el konulmamış, faaliyetleri durdurulmuştu.
+
+Bu nedenle:
+
+* El koydu: Hukuki bakımdan yanıltıcı.
+
+* Üsleri kapattı: Genel anlatım olarak anlaşılır, ancak bütün tesislerin tamamen kapatıldığı izlenimini verir.
+
+* Ortak savunma tesislerinin faaliyetlerini durdurdu ve kontrolünü devraldı: Belgeye en uygun ifade.
+
+www5.tbmm.gov.tr +2
+
+### İncirlik neden ayrı tutuldu?
+
+Türkiye, İncirlik'in NATO görevini sürdürmesine izin verdi.
+
+Çünkü Türkiye'nin NATO savunma sistemindeki konumu ve kendi güvenlik ihtiyaçları açısından bu tesisin işlevi farklıydı.
+
+ABD Hava Kuvvetlerinin tarihsel açıklaması, İncirlik ve İzmir'deki NATO faaliyetlerinin devam ettiğini, NATO dışındaki faaliyetlerin ise durdurulduğunu belirtiyor.
+
+Bu nedenle "Türkiye bütün Amerikan üslerini tamamen kapattı" cümlesi doğru değil.
+
+Kaynak:
+
+* 39th Air Base Wing Public Affairs, Rose Richeson, MWR facelift begins in late 1970s following DECA, 30 Nisan 2007. Açıldı, okundu. [İncirlik'in resmî tarihçesi](https://www.incirlik.af.mil/News/Article-Display/Article/302718/mwr-facelift-begins-in-late-1970s-following-deca/?utm_source=chatgpt.com).
+
+* TBMM, 16 Şubat 1976, Cilt 15, s. 120–125. Açıldı, okundu. [TBMM tutanakları](https://www5.tbmm.gov.tr/tutanaklar/TUTANAK/MM__/d04/c015/mm__04015057.pdf?utm_source=chatgpt.com#page=124).
+
+### 26 Temmuz'da üslerde ne yaşandı?
+
+ABD personelinin tamamı o gün ülkeden çıkarılmadı.
+
+Dönemin Associated Press haberinde Türkiye'deki Amerikan personelinin belirsizlik yaşadığı, önemli istihbarat tesislerinin çalışmasının durduğu ve Türk subayların kontrolü üstlendiği anlatılıyor.
+
+Haberde özellikle şu tesisler öne çıkıyor:
+
+* Karamürsel
+
+* Belbaşı
+
+* Diyarbakır
+
+* Sinop
+
+* Kargaburun
+
+İncirlik'te NATO faaliyetleri devam ederken diğer faaliyetlerin kısıtlandığı bildiriliyor.
+
+Bu haber, olayın yaşandığı döneme ait bir gazetecilik kaydıdır; her tesisin teknik olarak ne ölçüde çalıştığını tek başına kanıtlamaz.
+
+Kaynak:
+
+* Emel Anıl, Associated Press, Turkey keeps U.S. on guard, 11 Ağustos 1975. Açıldı, okundu. [Dönemin AP haberi](https://archive.lib.msu.edu/DMC/state_news/1975/state_news_19750811.pdf?utm_source=chatgpt.com#page=2).
+
+* TBMM, 16 Şubat 1976, s. 119–125. Açıldı, okundu. [Resmî hükümet açıklaması](https://www5.tbmm.gov.tr/tutanaklar/TUTANAK/MM__/d04/c015/mm__04015057.pdf?utm_source=chatgpt.com#page=124).
+
+### 7) Orduya ve halka etkisi
+
+### Türk Hava Kuvvetleri gerçekten yedek parçasız mı kaldı?
+
+Ambargo, ABD kaynaklı yedek parça ve askerî malzeme akışını ciddi biçimde etkiledi.
+
+Bu etkinin somut örneği F-4 Phantom uçaklarıdır.
+
+2014 yılında ABD Deniz Harp Okulu tarafından yayımlanan Mahmut Durmaz'ın yüksek lisans tezinde, 1975'te Türkiye'nin elindeki 16 F-4 Phantom uçağından yalnızca altısının çalışır durumda olduğu bilgisi yer alıyor.
+
+Tez bu bilgi için 3 Temmuz 1975 tarihli Milliyet haberini kaynak gösteriyor:
+
+"Only 6 out of 16 Phantoms are Operational."
+
+Bu nedenle sayı tamamen bağımsız iki kaynakla doğrulanmış değildir. Ancak dönemin gazetesi üzerinden aktarılmış, akademik bir çalışmada da kayda geçirilmiştir.
+
+Tek kaynaklı sayı
+
+* 16 F-4'ten 6'sının çalışır durumda olduğu bilgisi: Milliyet, 3 Temmuz 1975.
+
+* Aktaran: Mahmut Durmaz, 2014, s. 50.
+
+Kaynak:
+
+* Mahmut Durmaz, The U.S. Arms Embargo of 1975–1978 and Its Effects on the Development of the Turkish Defense Industry, Naval Postgraduate School, Eylül 2014, s. 50. Açıldı, ilgili sayfa okundu. [Akademik tez](https://calhoun.nps.edu/bitstream/handle/10945/43905/14Sep_Durmaz_Mahmut.pdf?utm_source=chatgpt.com#page=69).
+
+* Walter S. Poole, The Joint Chiefs of Staff and National Policy, 1973–1976. Açıldı, okundu. [ABD Savunma Bakanlığı tarih çalışması](https://www.govinfo.gov/content/pkg/GOVPUB-D5-PURL-gpo57144/pdf/GOVPUB-D5-PURL-gpo57144.pdf?utm_source=chatgpt.com#page=142).
+
+Poole'un çalışmasında ayrıca ABD Savunma İstihbarat Ajansının değerlendirmesine yer veriliyor.
+
+Bu değerlendirmeye göre:
+
+* Türk Hava Kuvvetlerinin altı ay içinde etkisizleşme riski vardı.
+
+* Deniz Kuvvetlerinde dokuz ay içinde ciddi bozulma bekleniyordu.
+
+* Kara Kuvvetleri birlikleri, sürdürülebilirlikten fedakârlık ederek dokuz aya kadar operasyonel tutulabilirdi.
+
+Bunlar gerçekleşmiş sonuçlar değil, DIA'nın o dönemdeki öngörüleridir. govinfo.gov +1
+
+### Halkın bağışları
+
+![1973 1975 Gazete Başlıkları - horozz.net](https://images.openai.com/static-rsc-4/uwO6TeP_dmTrQPOYN2Z6rJ0hZBmva31vAWZ_8xQmQF1RZ0i2rK-XC0ZvbmNmgpjTY9Aqhqy8DksdTdYpjdDtfMAT67Ot0l93VptJ2YhMV0sVRRVAVbh198uyp7VKkvrw3is4OGLTfMvl_gBxI_5sdComrXgBeSNILY8sUhxQMblsyao866ad_gI_9xNBhKeI?purpose=fullsize)
+
+Halkın askerî güçlendirme çalışmalarına katkıda bulunduğu belgeli.
+
+2 Ağustos 1974 tarihli Milliyet gazetesinde Deniz ve Hava Kuvvetlerini Güçlendirme Vakıfları için bağış kampanyası duyurusu bulunuyor.
+
+Türk Silahlı Kuvvetlerini Güçlendirme Vakfının 35. yıl kitabında da vatandaşların:
+
+* Maaşlarını,
+
+* Evlilik alyanslarını,
+
+* Tarlalarını,
+
+* Birikimlerini
+
+bağışladığı anlatılıyor.
+
+Ancak bu kampanyaların tamamını 1975 ambargosunun doğrudan sonucu olarak göstermek doğru olmaz. Vakıf çalışmalarının önemli bölümü 1974 Kıbrıs Harekâtı sonrasında başlamıştı.
+
+Kaynaklar:
+
+* Milliyet, 2 Ağustos 1974, s. 1. Dijital gazete kaydı açıldı. [Milliyet gazete sayfası](https://www.gastearsivi.com/gazete/milliyet2/1974-08-02/1?utm_source=chatgpt.com).
+
+* Türk Silahlı Kuvvetlerini Güçlendirme Vakfı, 35\. Yıl: El Birliği ile Güç Birliğine, s. 2 ve ilgili tarihçe bölümleri. Açıldı, okundu. [Vakıf tarihçesi](https://www.tskgv.org.tr/storage/815/tskgv-35-yil-tskgv-35-yil.pdf?utm_source=chatgpt.com#page=73).
+
+### 8) Yardım eden ülkeler ve yerli savunma sanayii
+
+### Libya'nın yardımı belgeli mi?
+
+Libya konusunda önemli bir ABD diplomatik telgrafı buldum.
+
+8 Eylül 1975 tarihli Ankara Büyükelçiliği telgrafında, Libya'nın Türkiye'ye yedi F-5 savaş uçağı, uçak motorları ve yedek parçalar vermeyi kabul ettiği yönündeki haberler aktarılıyor.
+
+Türk Hava Kuvvetleri Komutanı Orgeneral Emin Alpkaya'nın Libya ziyaretinden dönerken yardımın değerinden söz ettiği de aktarılıyor.
+
+Ancak telgrafın önemli bir ayrıntısı var:
+
+ABD Büyükelçiliği, yedi uçağın teslim edildiğini doğrulamıyor. Türk basınında çıkan haberleri ve komutanın açıklamasını aktarıyor.
+
+Dolayısıyla:
+
+* Libya ile askerî yardım görüşmeleri: Belgeli.
+
+* Yedi F-5'in fiilen teslim edildiği: Bu belgede doğrulanmıyor.
+
+* Libya'nın uçak motoru ve yedek parça yardımı: Dönemin haberleri ve diplomatik yazışmalarında yer alıyor; miktar ve teslimat ayrıntısı kesinleştirilemedi.
+
+Kaynak:
+
+* ABD Ankara Büyükelçiliği, 8 Eylül 1975, Ankara 06896, Reported Libyan Assistance for Turkish Air Force. Arama sonucu açıldı; bağlantı açılmadı. [Diplomatik telgraf kaydı](https://www.wikileaks.org/plusd/cables/1975ANKARA06896_b.html?utm_source=chatgpt.com).
+
+* Mahmut Durmaz, 2014, Naval Postgraduate School tezi. Açıldı, ilgili bölümler okundu. [Tez](https://calhoun.nps.edu/bitstream/handle/10945/43905/14Sep_Durmaz_Mahmut.pdf?utm_source=chatgpt.com#page=69).
+
+### Diğer ülkeler
+
+ABD dışındaki kaynaklara yönelme ihtiyacı ortaya çıktı.
+
+28 Mayıs 1975 tarihli ABD Dışişleri Bakanlığı istihbarat notu, Türkiye ve Yunanistan'ın Batı Avrupa'dan silah tedarikini artırmaya yöneldiğini bildiriyor.
+
+Bu kaynak, özellikle Batı Avrupa ülkelerinin alternatif tedarikçi olarak önem kazandığını gösteriyor.
+
+Ancak bu belge, her ülkenin Türkiye'ye ne kadar silah verdiğini veya hangi malzemenin teslim edildiğini tek tek göstermiyor.
+
+Bu yüzden doğrulanmış teslimat listesi olarak sunmuyorum. Office of the Historian +1
+
+### ASELSAN ambargo nedeniyle mi kuruldu?
+
+![#aselsanretro #tbt | Aselsan](https://images.openai.com/static-rsc-4/QL_DKDp9ARIaoomgJpOefH6gfdZNDqSUnTmMFpK55s2REFVhBzMh50Ulpc_6HWOfPiUuvnznca1ELXq76W4tquwERiTmwsw3ArAsT8qUKQmRb7_EjKkG25RE7cNBfsyC88e47poam-hLMOr7cA8z0mhQBoBe_1wZ4f4jGqJvMDKLa3HzaKggYloQryHDDjI7?purpose=fullsize)
+
+Kuruluş tarihi doğrulandı
+
+ASELSAN 14 Kasım 1975'te kuruldu.
+
+Şirketin kuruluşu, Türk Kara Kuvvetlerini Güçlendirme Vakfının çalışmalarıyla gerçekleştirildi.
+
+Türk Silahlı Kuvvetlerini Güçlendirme Vakfının tarihçe kitabında:
+
+* 28 Nisan 1975'te askerî haberleşme cihazları için teknik şartname hazırlandığı,
+
+* Yabancı firmalardan teklifler alındığı,
+
+* ASELSAN'ın 10 milyon TL sermayeyle kurulduğu,
+
+* 14 Kasım 1975'te ticaret siciline tescil edildiği
+
+belirtiliyor.
+
+ASELSAN'ın kuruluş amacı, ordunun elektronik cihaz ve sistem ihtiyaçlarını mümkün olduğunca yerli kaynaklarla karşılamaktı.
+
+ASELSAN'ın kendi tarihçesi de 1974 Kıbrıs Harekâtı sırasında yaşanan dışa bağımlılık sorunlarını ve ardından gelen ambargoyu kuruluş gerekçeleri arasında gösteriyor.
+
+Burada iki farklı sebep birlikte bulunuyor:
+
+* Kıbrıs Harekâtı sırasında yabancı sistemlere bağımlılığın yarattığı sorunlar.
+
+* Ambargo nedeniyle yedek parça ve askerî elektronik malzeme tedarikinde yaşanan güçlükler.
+
+Bu nedenle ASELSAN'ı yalnızca ambargoya bağlamak eksik; ambargoyu kuruluş sürecinin önemli hızlandırıcılarından biri olarak değerlendirmek daha doğru.
+
+Kaynaklar:
+
+* Türk Silahlı Kuvvetlerini Güçlendirme Vakfı, 35\. Yıl: El Birliği ile Güç Birliğine, s. 67–68. Açıldı, okundu. [ASELSAN kuruluş tarihçesi](https://www.tskgv.org.tr/storage/815/tskgv-35-yil-tskgv-35-yil.pdf?utm_source=chatgpt.com#page=73).
+
+* ASELSAN, yatırımcı sunumu, Haziran 2025, s. 8. Açıldı, okundu. [ASELSAN kilometre taşları](https://cdn.aselsan.com/aselsanweb-prod/documents/investor-relations/documents/en/document-06-2025-en.pdf?utm_source=chatgpt.com#page=8).
+
+* ASELSAN, 2018 tarihli kuruluş ve tarihçe yazısı. Açıldı, okundu. [ASELSAN'ın kuruluş gerekçesi](https://wwwcdn.aselsan.com/api/file/1-%281%29.pdf?utm_source=chatgpt.com#page=82).
+
+### Savunma sanayii vakıfları
+
+Kara, Deniz ve Hava Kuvvetlerini Güçlendirme vakıfları, 1974 Kıbrıs Harekâtı sonrasında savunma ihtiyaçlarını yerli kaynaklarla karşılamak amacıyla yürütülen çalışmaların parçasıydı.
+
+Bunların hepsini doğrudan 1975 ambargosunun ardından kuruldu diye anlatmak doğru değil. Kuruluş sürecinin başlangıcı 1974'e dayanıyor.
+
+ASELSAN'ın 1975'te kurulması ise bu sürecin somut ve tarihsel olarak doğrulanabilen sonuçlarından biridir. tskgv.org.tr +2
+
+### 9) Ambargo nasıl bitti?
+
+![National Archives to Mark Day of Mourning for Former President Jimmy Carter January 9, 2025 | National Archives](https://images.openai.com/static-rsc-4/V-dJnKsKzu-e3JVWVnotJFapG0BvWrJ_Lj4tieK6K3_emlE9tmYfV2vawT6vW019Ypkuu9l_81DacT_JbK9OW0wHnH_sCSdaAHEBGl-kXz56wAnISE7Lo9VHjPJslpnnxzf9rJwaOOC6QbM7qVqO4U_FqnsAlzFFPNkG9kVfXnqlXZ5b5aWAI3zNFOO2SQLE?purpose=fullsize)
+
+Ambargo 1978'de tamamen kaldırıldı.
+
+Ancak önce kısmi gevşetmeler yaşandı.
+
+### 1975: İlk gevşeme
+
+2 Ekim 1975'te Kongre ambargoyu kısmen gevşetti.
+
+6 Ekim'de Ford, Public Law 94-104'ü imzaladı.
+
+Bu düzenlemeyle:
+
+* Eski sözleşmelerdeki yaklaşık 185 milyon dolarlık askerî malzemenin teslimatına izin verildi.
+
+* Ticari kanallardan silah alımına imkân tanındı.
+
+* Bazı askerî satış ve krediler için yeni koşullar getirildi.
+
+* Türkiye'nin haşhaş üretimini kontrol etmesine ilişkin görüşmelerin sürdürülmesi öngörüldü.
+
+Bu, ambargonun tamamen kalkması değildi. Military Aid (2) +2
+
+### 1976: Yeni anlaşma
+
+26 Mart 1976'da Türkiye ve ABD arasında yeni bir Savunma İşbirliği Anlaşması imzalandı.
+
+Ancak bu anlaşma, Kongre'nin gerekli uygulama yasasını çıkarmaması nedeniyle yürürlüğe giremedi.
+
+Dolayısıyla imzalanmış olması, üslerin normal faaliyetlerine döndüğü anlamına gelmiyordu. Office of the Historian +2
+
+### 1978: Carter'ın girişimi
+
+Jimmy Carter, 14 Haziran 1978 tarihli basın toplantısında ambargonun kaldırılmasını o yılın en acil dış politika konularından biri olarak nitelendirdi.
+
+Carter'a göre ambargo:
+
+* Kıbrıs sorununu çözmeye yardımcı olmuyordu.
+
+* Türkiye ve Yunanistan arasındaki ilişkileri kötüleştiriyordu.
+
+* NATO'nun güney kanadını zayıflatıyordu.
+
+* ABD'nin Doğu Akdeniz'deki güvenlik çıkarlarına zarar veriyordu.
+
+Oylamalar:
+
+| Tarih          | Oylama                      | Sonuç             |
+| -------------- | --------------------------- | ----------------- |
+| 25 Temmuz 1978 | Senato                      | 57–42             |
+| 1 Ağustos 1978 | Temsilciler Meclisi         | 208–205           |
+| 26 Eylül 1978  | Public Law 95-384 imzalandı | Ambargo sona erdi |
+
+Senatodaki düzenlemeye Robert Byrd ve George McGovern'ın önerdiği, Kıbrıs müzakereleri hakkında iki ayda bir Kongre'ye rapor verilmesini öngören hükümler de eklendi.
+
+Temsilciler Meclisindeki düzenleme ise Başkanın Türkiye ile askerî işbirliğinin ABD'nin ulusal çıkarına uygun olduğunu ve Türkiye'nin Kıbrıs konusunda iyi niyetli hareket ettiğini belgelemesine imkân tanıyordu.
+
+Kaynaklar:
+
+* Jimmy Carter, 14 Haziran 1978, Başkanın basın toplantısı. Açıldı, okundu. [Carter'ın açıklaması](https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-989?utm_source=chatgpt.com).
+
+* FRUS, 1977–1980, Volume XXI, Document 121, s. 380–381. Açıldı, okundu. [1978 Kongre oylamaları](https://history.state.gov/historicaldocuments/frus1977-80v21/d121?utm_source=chatgpt.com).
+
+* Jimmy Carter, 26 Eylül 1978, Public Law 95-384 imza açıklaması. Açıldı, okundu. [Ambargonun kaldırılması](https://www.presidency.ucsb.edu/documents/international-security-assistance-act-1978-statement-signing-s-3075-into-law?utm_source=chatgpt.com).
+
+* Jimmy Carter, 1 Ağustos 1978, Temsilciler Meclisi kararı açıklaması. Açıldı, okundu. [Carter'ın Meclis oylaması açıklaması](https://www.presidency.ucsb.edu/documents/arms-embargo-against-turkey-statement-house-oil-representatives-action-end-the-embargo?utm_source=chatgpt.com).
+
+### Türkiye ne verdi?
+
+Ambargo kalkarken Türkiye'nin karşılığında Kıbrıs'tan çekildiğini gösteren bir anlaşma bulunmuyor.
+
+Ancak Kongre'nin kaldırma düzenlemesi, Türkiye'nin Kıbrıs konusunda iyi niyetli hareket etmesini ve ABD'nin bu yöndeki değerlendirmesini şart koşuyordu.
+
+2 Ağustos 1978'de Carter ile Başbakan Bülent Ecevit arasında ilişkileri yeniden geliştirmeye yönelik mektuplar teati edildi.
+
+Bu, siyasi ve diplomatik bir uzlaşma zeminiydi; Türkiye'nin Kıbrıs'ta belirli bir askerî taviz verdiğinin kanıtı değil. Office of the Historian +1
+
+### Üsler ne zaman yeniden açıldı?
+
+26 Eylül 1978'de ambargonun kalkmasının ardından Türkiye 4 Ekim'de bir kararname çıkardı.
+
+ABD faaliyetlerinin geçici olarak yeniden başlamasına 9 Ekim 1978'den itibaren izin verildi.
+
+Karamürsel ise ABD'nin kendi kararıyla kapatılacak tesis olarak ayrı tutuldu.
+
+1980'de yeni Savunma ve Ekonomik İşbirliği Anlaşması imzalandı ve 29 Mart 1980'de faaliyetlerin normalleşmesi için yeni çerçeve oluşturuldu.
+
+Kaynaklar:
+
+* FRUS, 1977–1980, Volume XXI, Document 124, 3 Kasım 1978. Açıldı, ilgili bölüm okundu. [ABD Dışişleri Bakanlığı belgesi](https://history.state.gov/historicaldocuments/frus1977-80v21/d124?utm_source=chatgpt.com).
+
+* ABD Hava Kuvvetleri, 30 Nisan 2007, İncirlik tarihçesi. Açıldı, okundu. [Üslerin yeniden açılması](https://www.incirlik.af.mil/News/Article-Display/Article/302718/mwr-facelift-begins-in-late-1970s-following-deca/?utm_source=chatgpt.com).
+
+### 10) Tartışma noktaları: Yorumlarda iki taraf çıkar mı?
+
+### A) Ambargonun sebebi Kıbrıs mıydı, haşhaş mıydı?
+
+Kıbrıs diyenlerin dayanağı:
+
+* Public Law 93-448 ve 93-571.
+
+* Brademas ve Sarbanes'in Kongre konuşmaları.
+
+* ABD silahlarının kullanımına ilişkin savunma şartları.
+
+Haşhaş diyenlerin dayanağı:
+
+* Kissinger'ın 1974 memorandumları.
+
+* 23 Ağustos 1974 tarihli NSDM 267.
+
+* Türkiye Dışişleri Bakanlığının TBMM'ye verdiği cevap.
+
+* Nasuh Uslu'nun akademik değerlendirmesi.
+
+Tarafsız sonuç: Hukuki tetikleyici Kıbrıs; siyasi arka planda haşhaş da var.
+
+### B) Türkiye'nin üsleri durdurma kararı doğru muydu?
+
+Kararı savunanların argümanı:
+
+* Türkiye, kendi topraklarındaki ortak savunma tesislerinin faaliyetlerini düzenleme hakkını kullandı.
+
+* ABD'nin ambargosuna karşı diplomatik ve stratejik bir karşılık verdi.
+
+* NATO dışındaki Amerikan faaliyetlerini durdururken NATO görevlerini istisna tuttu.
+
+Kararı riskli bulanların argümanı:
+
+* Türkiye'nin istihbarat ve savunma altyapısındaki ortaklıklar zarar gördü.
+
+* ABD ile ilişkiler daha da kötüleşti.
+
+* NATO'nun Doğu Akdeniz'deki istihbarat ve savunma kapasitesi olumsuz etkilendi.
+
+TBMM tutanaklarında da tesislerin faaliyetlerinin durdurulmasının NATO istihbarat ve savunma faaliyetlerini olumsuz etkileyebileceği kabul ediliyor. www5.tbmm.gov.tr +2
+
+### C) Ambargo Türkiye'ye zarar mı verdi, yerli sanayiyi mi başlattı?
+
+Zarar verdi diyenlerin argümanı:
+
+* Yedek parça temini zorlaştı.
+
+* Uçakların operasyonel kullanılabilirliği düştü.
+
+* Askerî modernizasyon ve tedarik programları aksadı.
+
+* Türkiye'nin dış politika ve güvenlik hareket alanı daraldı.
+
+Yerli sanayiyi geliştirdi diyenlerin argümanı:
+
+* ASELSAN gibi kuruluşların gelişmesi hızlandı.
+
+* Yerli elektronik ve haberleşme sistemlerine yatırım yapıldı.
+
+* Yabancı tedarikçilere bağımlılığın azaltılması hedeflendi.
+
+* Savunma sanayiinin kurumsal altyapısı güçlendi.
+
+Tarafsız sonuç: Ambargo kısa vadede askerî tedarik ve operasyonel kapasite üzerinde ciddi baskı oluşturdu. Uzun vadede yerli üretim arayışını hızlandıran etkenlerden biri oldu. Ancak ASELSAN ve diğer kuruluşların sonraki başarılarını tek başına ambargoya bağlamak doğru değil. calhoun.nps.edu +2
+
+### 11) Tanık ve en acı gerçek
+
+### Tanık: 31 Temmuz 1975 Helsinki görüşmesi
+
+![The Helsinki Accords, 1975 - History 12](https://images.openai.com/static-rsc-4/LB8wK8w2UN_nrSzTCL5pdfbQXFEJLGxL5WbVGkwYGaVWDj-qhuqH_LqyRhtbg2d8kf9TeS0RAb5FZh-mJlVYp158tGzeFeSV7ZadUMzEnyy8N7u09p1OKgj3kXC-wMJUatgdhTEwT7KVuliSlaxKQtNMXmuIxL0baC54ZG5Gi1_-zs-mBTfGGjZgG6HMkpf3?purpose=fullsize)
+
+Araştırmada bulduğum en değerli birincil tanıklıklardan biri, Ford, Kissinger ve Demirel'in 31 Temmuz 1975'te Helsinki'de yaptığı görüşmenin tutanağı.
+
+Belgede:
+
+* Ford'un ambargonun Kongre'den geçirilmesi için çalıştığı,
+
+* Kissinger'ın Kongre üyeleriyle ilgili değerlendirmeleri,
+
+* Demirel'in haşhaş üretiminin kontrol sistemi hakkındaki açıklamaları
+
+yer alıyor.
+
+Demirel, eski yöntemde çiftçilerin kapsüllerden afyon sakızı elde ettiğini, yeni sistemde ise bitkinin tamamının toplanarak işlenmesini esas aldıklarını anlatıyor.
+
+Bu görüşme, ambargo ile haşhaş meselesinin aynı diplomatik görüşmede ele alındığını gösteren güçlü bir birincil kayıttır.
+
+Kaynak:
+
+* FRUS, 1969–1976, Volume E-3, Document 179, Memorandum of Conversation, Helsinki, 31 Temmuz 1975, saat 08.00. Açıldı, metin okundu. [Görüşmenin tam tutanağı](https://history.state.gov/historicaldocuments/frus1969-76ve03/d179?utm_source=chatgpt.com).
+
+* Gerald R. Ford Presidential Library, 31 Temmuz 1975, Pool 8 – Breakfast with Suleyman Demirel. Açıldı, okundu. [Dönemin gazeteci havuz raporu](https://www.fordlibrarymuseum.gov/sites/default/files/pdf_documents/library/document/0248/whpr19750731-012.pdf?utm_source=chatgpt.com#page=1).
+
+Asker veya pilotun doğrudan anı kitabı: Bu araştırmada 1975'te uçakların çalışamaz hâle gelmesini bizzat yaşayan bir pilotun, sayfa numarasıyla doğrulanabilir anı anlatımını bulamadım. Bu nedenle tanık olarak isim uydurmuyorum.
+
+### En acı gerçek: 16 Phantom'dan yalnızca altısı
+
+1975'te Türkiye'nin elindeki 16 F-4 Phantom uçağından yalnızca altısının çalışır durumda olduğu bilgisi, ambargonun somut etkisini gösteren en çarpıcı verilerden biri.
+
+Ancak bunun kaynağı 3 Temmuz 1975 tarihli Milliyet haberidir ve akademik tezde aktarılmıştır.
+
+Bu nedenle video metninde şu şekilde sunulmasını öneriyorum:
+
+"3 Temmuz 1975 tarihli Milliyet'in haberine göre, Türkiye'nin elindeki 16 Phantom'dan yalnızca 6'sı uçabilir durumdaydı."
+
+Bu ifade, sayı hakkındaki kanıtın niteliğini doğru yansıtır. İkinci bağımsız doğrulama bulunamadı. calhoun.nps.edu +1
+
+### 12) Bugün: O üsler ve kurumlar hâlâ var mı?
+
+| Yer/kurum  | Bugünkü durum                                             |
+| ---------- | --------------------------------------------------------- |
+| İncirlik   | Hâlen faal askerî hava üssü                               |
+| Sinop      | Tarihî tesisin aynı işlevle faal olduğu doğrulanamadı     |
+| Pirinçlik  | Eski ABD tesisinin aynı statüde faal olduğu doğrulanamadı |
+| Belbaşı    | Eski tesisin bugünkü operasyonel statüsü doğrulanamadı    |
+| Karamürsel | Eski ABD tesisinin aynı işlevle faal olduğu doğrulanamadı |
+| Kargaburun | Eski tesisin bugünkü operasyonel statüsü doğrulanamadı    |
+| ASELSAN    | Hâlen faaliyet gösteren savunma sanayii şirketi           |
+
+İncirlik'in devam eden faaliyetleri ABD Hava Kuvvetlerinin resmî tarihçesinde doğrulanıyor.
+
+ASELSAN'ın güncel kurumsal varlığı ise şirketin 2025 yatırımcı sunumunda ve resmî kurumsal bilgilerinde görülebiliyor.
+
+Önemli ayrıntı: Bir tesisin bugün aynı adreste bulunması, 1975'teki askerî işlevini hâlâ sürdürdüğü anlamına gelmez. incirlik.af.mil +2
+
+### 13) Görsel listesi ve kullanım hakları
+
+Görsel araştırmasında yalnızca kaynak ve lisans bilgisi belirlenebilen materyalleri ayırdım. Kamu malı ve uygun Creative Commons lisanslı görselleri önceliklendirdim.
+
+Not: Bir görselin Wikimedia Commons'ta bulunması tek başına kullanım izni anlamına gelmez. Aşağıdaki lisanslar ilgili dosya kayıtlarında belirtilen bilgilerdir.
+
+### Kullanılabilirliği doğrulanan görseller
+
+![Ford A3365 NLGRF photo contact sheet (1975-02-19)(Gerald… — PICRYL - Public Domain Media Search Engine](https://images.openai.com/static-rsc-4/uSSpGEeHmo-VwJQWAEWY-zs33UDrOdg4JSf2I5Wg1ZunGyMJjGErehvxkz2PuVvrMkuZqMG_8MmgRasHmM3NoxQW-WSICDOeS-T-mLzKu_RTZIJKZ3VLmFQalIl2dCisEpOP8Scr4MhECX_zOxLIlgz0KPTYsIFKx6ExezuZBwaXQNgTZ0UUEbssaUfGvTmV?purpose=fullsize)
+
+1\. Ford – Demirel görüşmesi
+
+* Tarih: 29 Mayıs 1975
+
+* Yer: Brüksel
+
+* Fotoğrafçı: David Hume Kennerly
+
+* Siyah-beyaz.
+
+* Lisans: Kamu malı.
+
+* Dosya: [Ford A4785 NLGRF – 29 Mayıs 1975](https://commons.wikimedia.org/wiki/File%3AFord_A4785_NLGRF_photo_contact_sheet_%281975-05-29%29%28Gerald_Ford_Library%29.jpg?utm_source=chatgpt.com).
+
+Uygun
+
+![Henry Kissinger’s Hard Compromises | The New Yorker](https://images.openai.com/static-rsc-4/e0uxESoTzxZXheuS1utKxk1TTL7WQNzbG0I4pV7JNAAnV1FyhJFFFk2lfHt6ZkbU0HZOKj2Rl2VmPlqug9R8-75pwQaDMFJBIxn5-GIYtmlduU1nF1ubENhHNsfwuAl9petS-oO9aRAR_fZyp8IkYoQ32QZHljOMGk-Vj8VerNUBUUQrf8F_9hxPbTjGADbO?purpose=fullsize)
+
+2\. Henry Kissinger
+
+* Tarih: 18 Ocak 1975
+
+* Yer: Beyaz Saray, Oval Ofis
+
+* Fotoğrafçı: David Hume Kennerly
+
+* Siyah-beyaz.
+
+* Lisans: Kamu malı olarak belirtilmiş.
+
+* Dosya: [Kissinger – NARA 7062572](https://commons.wikimedia.org/wiki/File%3APhotograph_of_Secretary_of_State_Henry_Kissinger_during_a_Meeting_in_the_Oval_Office_-_NARA_-_7062572.jpg?utm_source=chatgpt.com).
+
+Uygun
+
+![President Jimmy Carter | Gerald R. Ford](https://images.openai.com/static-rsc-4/14Wi2d2mlF3CaS8S77_XyBctb6dd6HCVHYIHnlpopdSz3acUDh2kJXMmNg7IuTJ00TegwyP6bzGC7IuKtRYlHpBhq9OU-8zYXDyJy7RT6ik8KlsLgQikYVSPQ6R7s114dX0ZrQ-3csUHo5tb4VXnUr1_YbFMuc9Ru5yo67E6akKSpR13syCfGJf7Ph5V6Enz?purpose=fullsize)
+
+3\. Ford – Ecevit görüşmesi
+
+* Tarih: 29 Temmuz 1976
+
+* Yer: Oval Ofis
+
+* Fotoğrafçı: David Hume Kennerly
+
+* Siyah-beyaz.
+
+* Lisans: Kamu malı.
+
+* Dosya: [Ford B0859 NLGRF – Ecevit görüşmesi](https://commons.wikimedia.org/wiki/File%3AFord_B0859_NLGRF_photo_contact_sheet_%281976-07-29%29%28Gerald_Ford_Library%29.jpg?utm_source=chatgpt.com).
+
+Uygun
+
+![\[Jimmy Carter, head-and-shoulders portrait, facing front, next to an American flag\]  | Library of Congress](https://images.openai.com/static-rsc-4/PLt69bTcF-92EF_WVaq2E13oahvSvimelPO7ycPjE8BgrVtopVD36qDsT2BDZWmLII6Y3pXlgalP3BOKHThka_HNTjuT_E72Jwbh9vT5A3jYcfH80OLTKuPrhu9ZL8JNEn7P8fJ70BsxYA370RJ_SzVuUrP_yU3iNDBbnHpZ7uwJjO9z1XKQrVD4O7tAxoUf?purpose=fullsize)
+
+4\. Jimmy Carter
+
+* Tarih: 1 Mayıs 1978
+
+* Kaynak: NARA / ABD Deniz Kuvvetleri Fotoğraf Merkezi.
+
+* Lisans: Kamu malı.
+
+* Dosya: [Jimmy Carter portresi](https://commons.wikimedia.org/wiki/File%3AJimmyCarterPortrait.jpg?utm_source=chatgpt.com).
+
+Uygun
+
+![An aerial view of the airfield at Incirlik Air Base, one… — NARA and DVIDS Public Domain Archives](https://images.openai.com/static-rsc-4/Ntxu56AwFK_HFIUaxZR5riV84mA_CVkVrLTkwBb17xTRjS80tlrrmcWXv_R3CR4wrpY-L6SWI9op7NsXszCrk6WmLdD6mEXegzq46g5JVsMPKqTv613DMLmz3c-8H9EZx9sCvnYRlpgmlyxj_KmuiXBOkMiERqYP0SCW5Dz5acSj7SfYeyumFommgpMzFK9a?purpose=fullsize)
+
+5\. İncirlik Hava Üssü
+
+* Tarih: 2 Kasım 1987.
+
+* Kaynak: ABD Savunma Bakanlığı / Defense Visual Information Center.
+
+* Lisans: Kamu malı.
+
+* Dosya: [Incirlik Air Base overhead 1987](https://commons.wikimedia.org/wiki/File%3AIncirlik_Air_Base_overhead_1987.jpg?utm_source=chatgpt.com).
+
+Uygun – 1975 fotoğrafı değil
+
+![File:An F-5A Freedom Fighter aircraft of the Turkish air force taxis on the flight line at Incirlik Air Base (2).jpg - Wikimedia Commons](https://images.openai.com/static-rsc-4/z0CUoowlLYhbPiobd7uMEvhdRizTG8mtLbAAQLQ8jgYEMeuBSvbU15pbiO4rQiJC9fvxtnOWFGBFHjHB-grFzUGtdLe1gdUlkYZMI0-xNaGMX_WNwg74f_Eo-DRIb04_0t2I7cIa5lnLgSszIP4lQrrIxEhCtELYxqkbL7XxDX1OvgG1fJHOmMP4D2joLwhj?purpose=fullsize)
+
+6\. Türk Hava Kuvvetleri F-5A
+
+* Tarih: 11 Şubat 1987.
+
+* Fotoğrafçı: MSGT Patrick Nugent.
+
+* Kaynak: NARA.
+
+* Lisans: Kamu malı.
+
+* Dosya: [Türk F-5A – İncirlik](https://commons.wikimedia.org/wiki/File%3AAn_F-5A_Freedom_Fighter_aircraft_of_the_Turkish_air_force_taxis_on_the_flight_line_at_Incirlik_Air_Base.jpg?utm_source=chatgpt.com).
+
+Uygun – 1975 dönemi değil
+
+![Opium Field with White Blossoms	in Afyon,Turkey](https://images.openai.com/static-rsc-4/AstIgF-VeWF1znRDzxa7zA2UvxqeUTPTx2GdGM39_XaT_Njy9yBZkswDRJgw-2R3f_1TXG4LrtKF3xhqJ5fYL5lBGcgnW7TA5CrGTsU3RJh8NeY6QF4LvueX71AD4rUMqDZn-EWQRbRkCbYXTKOGhRliG_aJnRDPLAurwZUaL6H9g5OLW7bcf-U5F9jYMIYm?purpose=fullsize)
+
+7\. Haşhaş tarlası
+
+* Yer: Afyon civarı, Türkiye.
+
+* Tarih: Yaklaşık 1988.
+
+* Fotoğrafçı: Mark Nesbitt ve Delwen Samuel olarak kayıtlı.
+
+* Lisans: Kamu malı.
+
+* Dosya: [Papaver somniferum](https://commons.wikimedia.org/wiki/File%3APapaversomniferum.jpg?utm_source=chatgpt.com).
+
+Uygun – dönem fotoğrafı değil
+
+### Bulunamayan veya uygunluğu doğrulanamayan görseller
+
+| İstenen görsel                                 | Sonuç                                                                                     |
+| ---------------------------------------------- | ----------------------------------------------------------------------------------------- |
+| Ford – Kissinger – Demirel üçlü görüşmesi      | 29 Mayıs 1975 Ford Library arşivinde kayıt bulundu; temas sayfası mevcut.                 |
+| ABD Kongresi'nin 1975 oturum salonu            | Uygun kamu malı tarihî fotoğraf bulunamadı.                                               |
+| İncirlik'in 1975 görüntüsü                     | Bulunamadı.                                                                               |
+| Karamürsel üssü, 1975                          | Bulunamadı.                                                                               |
+| Sinop dinleme tesisi, 1975                     | Bulunamadı.                                                                               |
+| Diyarbakır Pirinçlik radarı, 1975              | Bulunamadı.                                                                               |
+| Belbaşı tesisi, 1975                           | Bulunamadı.                                                                               |
+| Kargaburun tesisi, 1975                        | Bulunamadı.                                                                               |
+| Türkiye'ye ait 1975 F-4 Phantom fotoğrafı      | Uygun lisanslı ve doğru tarihli fotoğraf bulunamadı.                                      |
+| 1974 Kıbrıs Harekâtı'nın özgün arşiv fotoğrafı | İstenen lisans koşullarını karşılayan, tarihi ve kaynağı doğrulanmış fotoğraf bulunamadı. |
+| 1975 ASELSAN ilk fabrika fotoğrafı             | Uygun açık lisanslı özgün fotoğraf bulunamadı.                                            |
+
+Görsel kullanımında önemli uyarı: Ford Library'nin bazı fotoğrafları ve NARA kayıtları kamu malı olsa da dosyanın lisansını ayrıca kontrol etmek gerekir. Özellikle tarihî gazete kupürleri ve ASELSAN'ın kurumsal tarihçe kitabındaki fotoğrafları açık lisanslıymış gibi kullanmamak gerekir.
+
+### 14) Doğrulanamayanlar
+
+Bu bölümde özellikle kesinmiş gibi anlatılmaması gereken iddiaları topladım.
+
+| İddia                                                                                 | Araştırma sonucu                                                                      |
+| ------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- |
+| Ambargonun tek sebebi haşhaştı.                                                       | Doğrulanmadı; kanun metni Kıbrıs şartlarını içeriyor.                                 |
+| Ambargonun tek sebebi Kıbrıs'tı.                                                      | Siyasi arka plandaki haşhaş etkisini dışladığı için eksik.                            |
+| Rum lobisi tek başına ambargoyu çıkardı.                                              | Kanıtlanmadı.                                                                         |
+| Libya yedi F-5'i kesin teslim etti.                                                   | Doğrulanamadı.                                                                        |
+| Libya'nın 1975'te Türkiye'ye verdiği yardımın tam miktarı.                            | Doğrulanamadı.                                                                        |
+| Türkiye'nin teslim edilmeyen 185 milyon dolarlık malzemenin tamamını önceden ödediği. | Yanlış; ödemelerin tamamı yapılmamıştı.                                               |
+| 24 F-4E için ödenen depolama ücretinin miktarı.                                       | Doğrulanamadı.                                                                        |
+| Türkiye'deki bütün Amerikan askerleri 26 Temmuz'da ülkeden çıkarıldı.                 | Yanlış.                                                                               |
+| Türkiye bütün ABD üslerini tamamen kapattı.                                           | Yanlış; NATO görevleri istisna tutuldu.                                               |
+| 1975'teki üs kararı hukuken bütün tesislere el konulmasıydı.                          | TBMM açıklaması bu ifadeyi desteklemiyor.                                             |
+| 16 Phantom'dan yalnızca 6'sının çalışır durumda olduğu.                               | Dönem gazetesi üzerinden tek kaynaklı.                                                |
+| Yedi F-5'in Libya'dan fiilen teslim edildiği.                                         | Tek diplomatik telgrafta haber olarak geçiyor; teslimat doğrulanamadı.                |
+| ASELSAN yalnızca ambargo nedeniyle kuruldu.                                           | Eksik; Kıbrıs Harekâtı sırasında ortaya çıkan dışa bağımlılık sorunları da etkiliydi. |
+| Halk bağışlarının tamamı ambargo nedeniyle yapıldı.                                   | Doğrulanmadı; bağış faaliyetleri 1974'te başlamıştı.                                  |
+| 1978'de Türkiye Kıbrıs'tan asker çekme sözü vererek ambargoyu kaldırttı.              | Böyle bir karşılık anlaşması doğrulanamadı.                                           |
+| Karamürsel'in 1978'de yeniden açıldığı.                                               | Yanlış; ABD'nin kendi kararıyla kapatma planı vardı.                                  |
+
+### Özellikle dikkat edilmesi gereken tarih çelişkileri
+
+1\. 184 milyon dolar mı, 185 milyon dolar mı?
+
+TBMM'nin 16 Şubat 1976 tarihli cevabında 184 milyon dolar yazıyor. Ford Kütüphanesi ve ABD kaynaklarında yaklaşık 185 milyon dolar kullanılıyor.
+
+Bu fark yuvarlama veya hesaplama farkından kaynaklanıyor olabilir. Videoda en güvenli kullanım:
+
+"Yaklaşık 185 milyon dolarlık askerî malzeme."
+
+2\. Ambargo 5 Şubat'ta mı başladı, 10 Aralık'ta mı?
+
+İlk uygulama 10 Aralık 1974'te başladı. Ford'un geçici ertelemesi nedeniyle 30 Aralık 1974–5 Şubat 1975 arasında uygulama askıya alındı. 5 Şubat 1975'te yeniden başladı.
+
+3\. Üslere 26 Temmuz'da mı el konuldu?
+
+Karar 25 Temmuz'da alındı, faaliyetlerin durdurulması 26 Temmuz'da başladı, Türk personel ve komutanlar 29 Temmuz'da göreve başladı.
+
+Bu üç tarihi birbirine karıştırmamak gerekiyor. www5.tbmm.gov.tr +3
+
+### 15) Kontrol özeti
+
+Araştırma sırasında açılan birincil belgeler, akademik çalışmalar ve dönem kayıtları üzerinden denetim:
+
+### 34
+
+Ana veri noktası incelendi
+
+### 6
+
+Tek kaynaklı veri
+
+### 17
+
+Doğrulanamayan iddia
+
+Kontrol yöntemi
+
+* Kanun tarihleri ve yürürlük tarihleri ayrı değerlendirildi.
+
+* TBMM tutanakları açıldı ve ilgili cevaplar okundu.
+
+* Ford ve Carter açıklamaları açıldı.
+
+* FRUS belgeleri incelendi.
+
+* Ford Başkanlık Kütüphanesi belgeleri kontrol edildi.
+
+* Akademik çalışmaların ilgili sayfaları incelendi.
+
+* Görsel dosyalarının tarih ve lisans bilgileri kontrol edildi.
+
+Tek kaynaklı kalan önemli bilgiler:
+
+* 16 F-4'ten yalnızca altısının çalışır durumda olması.
+
+* Libya'nın yedi F-5 verme kararı.
+
+* 24 F-4E ve depolama ücretleri hakkındaki ayrıntı.
+
+* DIA'nın operasyonel kapasite tahminleri.
+
+* ASELSAN'ın kuruluşundaki bazı mali ayrıntılar.
+
+* Bazı üslerin 1975'teki günlük operasyonel durumları.
+
+Çıkarılan veya kesinleştirilemeyenler: Libya uçaklarının teslimatı, üslerdeki personel sayılarının tesis bazında dağılımı, 1975 tarihli özgün F-4 fotoğrafları ve doğrudan pilot anıları gibi iddialar.
+
+Önemli şeffaflık notu: Bu sayılar araştırma sırasında tutulan ana veri ve iddia envanterinin özetidir; 34 ayrı iddianın her biri için iki bağımsız kaynak bulunmuş olduğu anlamına gelmez. Ayrıca 17 doğrulanamayan iddianın tamamı rapordan çıkarılmamış, ilgili yerlerde açıkça işaretlenmiştir.
+
+### 16) Kaynakça
+
+Aşağıdaki kaynakların bağlantıları açıldı; ilgili metinler veya erişilebilen bölümleri incelendi. Tam metnine erişilemeyen veya yalnızca katalog kaydı görülen materyaller ayrıca belirtilmiştir.
+
+### A. ABD resmî belgeleri
+
+1\. Public Law 93-448
+
+* Tarih: 17 Ekim 1974.
+
+* Belge: H.J.Res. 1167, Continuing Appropriations Resolution.
+
+* Kaynak: United States Statutes at Large, Cilt 88, s. 1363.
+
+* Durum: Kanun metni transkripsiyonu açıldı.
+
+* [Kanun metni](https://en.wikisource.org/wiki/Page%3AUnited_States_Statutes_at_Large_Volume_88_Part_2.djvu/552?utm_source=chatgpt.com)
+
+2\. Public Law 93-571
+
+* Tarih: 30 Aralık 1974.
+
+* Belge: Foreign Assistance Act of 1974 kapsamında Türkiye'ye ilişkin düzenleme.
+
+* Kaynak: United States Statutes at Large, Cilt 88.
+
+* Durum: Kanun metni açıldı.
+
+* [Kanun metni](https://en.wikisource.org/wiki/Page%3AUnited_States_Statutes_at_Large_Volume_88_Part_2.djvu/552?utm_source=chatgpt.com)
+
+3\. Gerald R. Ford
+
+* Tarih: 18 Ekim 1974.
+
+* Belge: Statement on Signing the Continuing Appropriations Resolution.
+
+* Durum: Açıldı, okundu.
+
+* [Başkanlık açıklaması](https://www.presidency.ucsb.edu/documents/statement-signing-the-continuing-appropriations-resolution-1?utm_source=chatgpt.com)
+
+4\. Gerald R. Ford
+
+* Tarih: 5 Şubat 1975.
+
+* Belge: Statement on Suspension of United States Military Assistance to Turkey.
+
+* Durum: Açıldı, okundu.
+
+* [Başkanlık açıklaması](https://www.presidency.ucsb.edu/documents/statement-suspension-united-states-military-assistance-turkey?utm_source=chatgpt.com)
+
+5\. Gerald R. Ford
+
+* Tarih: 24 Temmuz 1975.
+
+* Belge: Statement on House Action Refusing to Modify the Embargo on United States Military Assistance to Turkey.
+
+* Durum: Açıldı, okundu.
+
+* [Başkanlık açıklaması](https://www.presidency.ucsb.edu/documents/statement-house-action-refusing-modify-the-embargo-united-states-military-assistance?utm_source=chatgpt.com)
+
+6\. Gerald R. Ford Presidential Library
+
+* Tarih: 17 Temmuz 1975.
+
+* Dosya: Turkey – Military Aid (2).
+
+* Koleksiyon: Loen and Leppert Files, Box 26.
+
+* Konu: Türkiye'nin satın aldığı fakat teslim alamadığı askerî malzemeler.
+
+* Durum: PDF açıldı, ilgili sayfalar okundu.
+
+* [Arşiv belgesi](https://www.fordlibrarymuseum.gov/sites/default/files/pdf_documents/library/document/0014/21717389.pdf?utm_source=chatgpt.com#page=2)
+
+7\. Foreign Relations of the United States, 1969–1976, Volume XXX
+
+* Document 204: 2 Temmuz 1974, haşhaş yasağı görüşmesi.
+
+* Document 206: 16 Temmuz 1974, haşhaş yasağı analizi.
+
+* Document 209: 23 Ağustos 1974, NSDM 267.
+
+* Document 173: 5 Şubat 1975, Ford açıklaması.
+
+* Durum: İlgili belgeler açıldı, içerikleri incelendi.
+
+* [Document 204](https://history.state.gov/historicaldocuments/frus1969-76v30/d204?utm_source=chatgpt.com)
+
+* [Document 206](https://history.state.gov/historicaldocuments/frus1969-76v30/d206?utm_source=chatgpt.com)
+
+* [Document 209](https://history.state.gov/historicaldocuments/frus1969-76v30/d209?utm_source=chatgpt.com)
+
+* [Document 173](https://history.state.gov//historicaldocuments/frus1969-76v30/d173?utm_source=chatgpt.com)
+
+8\. Foreign Relations of the United States, 1969–1976, Volume E-3
+
+* Document 162: 21 Ağustos 1974, Turkish Opium.
+
+* Document 179: 31 Temmuz 1975, Ford-Kissinger-Demirel görüşmesi.
+
+* Durum: Açıldı, ilgili içerikler okundu.
+
+* [Document 162](https://history.state.gov//historicaldocuments/frus1969-76ve03/d162?utm_source=chatgpt.com)
+
+* [Document 179](https://history.state.gov/historicaldocuments/frus1969-76ve03/d179?utm_source=chatgpt.com)
+
+9\. Foreign Relations of the United States, 1977–1980, Volume XXI
+
+* Document 121: 1978 ambargo oylamaları.
+
+* Document 124: 3 Kasım 1978, Türkiye'deki Amerikan tesisleri.
+
+* Durum: Açıldı, ilgili bölümler okundu.
+
+* [Document 121](https://history.state.gov/historicaldocuments/frus1977-80v21/d121?utm_source=chatgpt.com)
+
+* [Document 124](https://history.state.gov/historicaldocuments/frus1977-80v21/d124?utm_source=chatgpt.com)
+
+10\. Gerald Ford
+
+* Tarih: 8 Aralık 1975.
+
+* Belge: Türkiye'deki haşhaş kontrolleri hakkında Kongre'ye mektup.
+
+* Durum: Açıldı, okundu.
+
+* [Başkanlık mektubu](https://www.presidency.ucsb.edu/documents/letter-the-speaker-the-house-and-senate-committee-chairmen-reporting-discussions-with?utm_source=chatgpt.com)
+
+11\. Jimmy Carter
+
+* Tarih: 14 Haziran 1978.
+
+* Belge: Başkanın basın toplantısı.
+
+* Durum: Açıldı, okundu.
+
+* [Basın toplantısı](https://www.presidency.ucsb.edu/documents/the-presidents-news-conference-989?utm_source=chatgpt.com)
+
+12\. Jimmy Carter
+
+* Tarih: 26 Eylül 1978.
+
+* Belge: International Security Assistance Act of 1978, S.3075 imza açıklaması.
+
+* Public Law 95-384.
+
+* Durum: Açıldı, okundu.
+
+* [İmza açıklaması](https://www.presidency.ucsb.edu/documents/international-security-assistance-act-1978-statement-signing-s-3075-into-law?utm_source=chatgpt.com)
+
+### B. ABD Kongresi ve savunma belgeleri
+
+13\. Congressional Record
+
+* Tarih: 10 Temmuz 1975.
+
+* Bölüm: House, s. 22034–22036.
+
+* Konuşmacılar: John Brademas ve Paul Sarbanes.
+
+* Durum: Açıldı, ilgili konuşmalar okundu.
+
+* [Kongre tutanakları](https://www.govinfo.gov/content/pkg/GPO-CRECB-1975-pt17/pdf/GPO-CRECB-1975-pt17-3-1.pdf?utm_source=chatgpt.com#page=64)
+
+14\. Walter S. Poole
+
+* Eser: The Joint Chiefs of Staff and National Policy, 1973–1976.
+
+* Yayınlayan: Office of the Chairman of the Joint Chiefs of Staff.
+
+* Konu: Ambargonun askerî etkisi, 24 F-4E ve Türkiye'nin üslerle ilgili karşılığı.
+
+* Durum: Açıldı, ilgili bölüm okundu.
+
+* [Savunma Bakanlığı tarih çalışması](https://www.govinfo.gov/content/pkg/GOVPUB-D5-PURL-gpo57144/pdf/GOVPUB-D5-PURL-gpo57144.pdf?utm_source=chatgpt.com#page=142)
+
+15\. Richard F. Grimmett
+
+* Eser: U.S. Defense Articles and Services Supplied to Foreign Recipients: Restrictions on Their Use.
+
+* Kurum: Congressional Research Service.
+
+* Rapor: R42385.
+
+* Konu: Ambargonun yasal aşamaları.
+
+* Durum: Açıldı, ilgili bölüm okundu.
+
+* [CRS raporu](https://sgp.fas.org/crs/weapons/R42385.pdf?utm_source=chatgpt.com#page=10)
+
+### C. Türkiye resmî belgeleri
+
+16\. Millet Meclisi Tutanak Dergisi
+
+* Dönem: 4.
+
+* Yasama yılı: 3.
+
+* Cilt: 15.
+
+* Birleşim: 57.
+
+* Tarih: 16 Şubat 1976.
+
+* Sayfalar: 119–125.
+
+* Konu: ABD üslerinin faaliyetlerinin durdurulması ve ambargo.
+
+* Soru sahipleri: Süleyman Genç ve Necati Cebe.
+
+* Cevap veren: Dışişleri Bakanı İhsan Sabri Çağlayangil.
+
+* Durum: PDF açıldı, ilgili cevaplar okundu.
+
+* [TBMM orijinal tutanağı](https://www5.tbmm.gov.tr/tutanaklar/TUTANAK/MM__/d04/c015/mm__04015057.pdf?utm_source=chatgpt.com#page=124)
+
+17\. Türk Silahlı Kuvvetlerini Güçlendirme Vakfı
+
+* Eser: 35\. Yıl: El Birliği ile Güç Birliğine.
+
+* Konu: Savunma sanayii vakıfları ve ASELSAN'ın kuruluşu.
+
+* Durum: Açıldı, ilgili tarihçe sayfaları okundu.
+
+* [Vakıf tarihçesi](https://www.tskgv.org.tr/storage/815/tskgv-35-yil-tskgv-35-yil.pdf?utm_source=chatgpt.com#page=73)
+
+### D. Akademik çalışmalar
+
+18\. Sinan Kıyanç
+
+* Makale: Soğuk Savaş Yıllarında Türkiye’deki ABD Üs ve Tesisleri.
+
+* Dergi: Atatürk Araştırma Merkezi Dergisi.
+
+* Yıl: 2020.
+
+* Cilt: XXXVI.
+
+* Sayı: 101.
+
+* Sayfalar: 203–252.
+
+* DOI: 10.33419/aamd.732778.
+
+* Durum: Açıldı, ilgili bölümler ve dipnotlar okundu.
+
+* [Tam makale](https://www.atamdergi.gov.tr/tam-metin/296/tur?utm_source=chatgpt.com)
+
+19\. Nasuh Uslu
+
+* Makale: The Cooperation Amid Problems: Turkish-American Relations in the 1980's.
+
+* Dergi: The Turkish Yearbook of International Relations.
+
+* Yıl: 1997.
+
+* Sayı: 27.
+
+* DOI: 10.1501/Intrel_0000000253.
+
+* Durum: DergiPark makale kaydı ve özeti açıldı. Tam metin incelenmedi.
+
+* [Makale kaydı](https://dergipark.org.tr/tr/pub/tyir/article/641319?utm_source=chatgpt.com)
+
+20\. Mahmut Durmaz
+
+* Tez: The U.S. Arms Embargo of 1975–1978 and Its Effects on the Development of the Turkish Defense Industry.
+
+* Kurum: Naval Postgraduate School.
+
+* Yıl: Eylül 2014.
+
+* Sayfa: 93.
+
+* Durum: PDF açıldı, ilgili sayfalar okundu.
+
+* [Tam tez](https://calhoun.nps.edu/bitstream/handle/10945/43905/14Sep_Durmaz_Mahmut.pdf?utm_source=chatgpt.com#page=69)
+
+### E. Dönem haberleri ve görsel kaynaklar
+
+21\. Milliyet
+
+* 3 Temmuz 1975: Only 6 out of 16 Phantoms are Operational.
+
+* 2 Ağustos 1974: Deniz ve Hava Kuvvetlerini Güçlendirme Vakıfları bağış kampanyası.
+
+* Durum: Dijital gazete kaydı bulundu; F-4 haberi tez üzerinden aktarıldı.
+
+* [2 Ağustos 1974 gazete sayfası](https://www.gastearsivi.com/gazete/milliyet2/1974-08-02/1?utm_source=chatgpt.com)
+
+22\. Associated Press
+
+* Emel Anıl.
+
+* Haber: Turkey keeps U.S. on guard.
+
+* Tarih: 11 Ağustos 1975.
+
+* Durum: Dijital gazete arşivinde açıldı, okundu.
+
+* [Dönemin haberi](https://archive.lib.msu.edu/DMC/state_news/1975/state_news_19750811.pdf?utm_source=chatgpt.com#page=2)
+
+23\. Wikimedia Commons ve NARA
+
+* Ford-Demirel: A4785, 29 Mayıs 1975.
+
+* Ford-Ecevit: B0859, 29 Temmuz 1976.
+
+* Carter portresi: 1 Mayıs 1978.
+
+* Kissinger portresi: 18 Ocak 1975.
+
+* Durum: Dosya kayıtları ve lisans bilgileri incelendi.
+
+### Araştırmanın nihai sonucu
+
+Bu konuyu videoda anlatırken en güçlü ve belgeli yaklaşım şu:
+
+ABD'nin Türkiye'ye silah ambargosu uygulamasının resmî hukuki gerekçesi Kıbrıs'tı. Ancak ambargo sürecinden önce başlayan haşhaş anlaşmazlığı da iki ülke arasındaki ilişkileri zaten germişti. Kongre'deki siyasi mücadele, Yunan kökenli Amerikalı kuruluşların faaliyetleri ve ABD yönetimiyle Kongre arasındaki yetki tartışması da kararın oluşumunda rol oynadı.
+
+Türkiye'nin cevabı ise ortak savunma tesislerinin faaliyetlerini durdurmak ve kontrolünü devralmak oldu. Bu karar bütün Amerikan üslerinin tamamen kapatılması değildi.
+
+Ambargo kısa vadede Türk ordusunun tedarik kapasitesine zarar verdi. Uzun vadede ise savunma sanayiinin yerli üretime yönelmesinde önemli bir dönüm noktası oluşturdu.
+
+### Shorts için en güçlü üç açılış bilgisi
+
+* Türkiye'nin satın aldığı yaklaşık 185 milyon dolarlık askerî malzeme ABD'de bekletildi.
+
+* 1975'te 16 Phantom'dan yalnızca altısının uçabildiği bildirildi.
+
+* Türkiye, Amerikan tesislerinin faaliyetlerini durdurdu; ancak NATO görevini sürdüren İncirlik'i tamamen kapatmadı.
+
+Önerdiğim ana başlık:
+
+"ABD TÜRKİYE'YE NEDEN AMBARGO UYGULADI? KIBRIS MI, HAŞHAŞ MI?"
+
+ChatGPT Derin Araştırma Raporu — GPT-6

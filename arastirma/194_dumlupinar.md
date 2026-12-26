@@ -1,7 +1,8 @@
 # #194 Dumlupınar denizaltısı, 4 Nisan 1953 — araştırma notu (Claude raporu, Hesap 3, 26.12.2026)
 
 ## Görsel özeti
-Taranmadı. Raporlarda 8 USS Blower fotoğrafı (Commons, US Navy, kamu malı; aynı geminin ABD dönemi) + USS Bowfin kıç torpido dairesi (CC BY-SA, temsilî) + Dumlupınar arması (CC0). Türk bayraklı Dumlupınar, Naboland, Kurtaran, Çelebioğlu, Özben, şamandıra: raporlarda serbest görsel yok. Tekrar taraması, gereken sahne sayısı ve eksikler tarama sonrası yazılacak.
+Tur 1 (26.12 23:30, 3 pano açıldı): 25 aday, 9 kullanılabilir (0 belge): USS Blower 6 (Dumlupınarın kendisi, ABD dönemi 1944-46), MS Naboland 1 (çarpan gemi, CC BY-SA 4.0), USS Bluebird 2 (Kurtaranın kendisi, ABD dönemi; 1950de Türkiyeye devredildi, DANFS + NavSource). Elenen 16: 9 günümüz renkli kurtarma çanı fotoğrafı ve 2 benzeri (gerekirse 1i günümüz diye renkli sorulur), harita 1915, Fransız kruvazörü, Uluç Ali Reis (başka denizaltı), blower2 = blower5 aynı fotoğraf, Sperry (başka denizaltılar). 24 sorgunun 18i CEVAPSIZ (Commons arama yoğun): 'görsel yok' denemez, tur 2 gerekli. Tekrar taraması: 6 indirilen, 0 eski bölüm tekrarı. Ses 119,6 sn: ~16-20 sahne gerekir. Eksik sahneler: telefonlu şamandıra, denizaltı içi, dalgıç, kurtarma çanı (dönem), Boğaz, Meclis, mahkeme, kapanış.
+Tarama öncesi not: Taranmadı. Raporlarda 8 USS Blower fotoğrafı (Commons, US Navy, kamu malı; aynı geminin ABD dönemi) + USS Bowfin kıç torpido dairesi (CC BY-SA, temsilî) + Dumlupınar arması (CC0). Türk bayraklı Dumlupınar, Naboland, Kurtaran, Çelebioğlu, Özben, şamandıra: raporlarda serbest görsel yok. Tekrar taraması, gereken sahne sayısı ve eksikler tarama sonrası yazılacak.
 
 ## Kaynaklar (KIS = kaynak — ben okudum)
 - TBM = TBMM Tutanak Dergisi, IX. Dönem, S. Sayısı 170 (11-15.4.1953) — ben okudum
