@@ -1,40 +1,27 @@
 {
  "bolum": "193",
- "tur": "3",
+ "tur": "4",
  "min_w": 500,
  "sorgular": [
-  "Rüstem Pasha",
-  "Rustem Pasha grand vizier Suleiman miniature",
-  "Erzurum engraving",
-  "Ottoman kaftan 16th century",
-  "Ottoman defter register manuscript",
-  "Bursa engraving",
-  "Muradiye Bursa old photograph",
-  "Melchior Lorck woman Turkish",
-  "Ottoman butcher baker guild miniature Surname",
-  "Matrakçı Nasuh"
+  "Rüstem Pasha"
  ],
  "incele": [],
  "indir": [
   {
-   "file": "File:Portrait Of Sultan Selim II.jpg",
-   "ad": "selim2"
+   "file": "File:-Wohlgerissene und geschnittene Figuren ... - MET MM42321.jpg",
+   "ad": "lorck_kadin"
   },
   {
-   "file": "File:Melchior Lorck - A Janissar walking.jpg",
-   "ad": "lorck_yeniceri_yuruyen"
+   "file": "File:Ottoman kaftan Inside of Topkapi palace Museum 2.jpg",
+   "ad": "kaftan"
   },
   {
-   "file": "File:Melchior Lorck - A Janissar.jpg",
-   "ad": "lorck_yeniceri_arka"
+   "file": "File:Ottoman kaftan Inside of Topkapi palace Museum 3.jpg",
+   "ad": "kaftan2"
   },
   {
-   "file": "File:Melchior Lorck - A Janissary (Yeniceri).jpg",
-   "ad": "lorck_yeniceri_yan"
-  },
-  {
-   "file": "File:Melchior Lorck - A Janissary general on horseback.jpg",
-   "ad": "lorck_atli"
+   "file": "File:Mosquée du sultan Mourad Ier à Broussa - Texier Charles Félix Marie - 1882.jpg",
+   "ad": "bursa_texier"
   }
  ]
 }
