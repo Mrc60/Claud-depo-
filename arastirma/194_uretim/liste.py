@@ -1,0 +1,26 @@
+N=' · ABD Donanması, kamu malı';PD='Kamu malı';D="Dumlupınar (o tarihte USS Blower)"
+S=[
+("Denizin dibinde sağ kalan|22 denizci,|telefonla yardım istiyordu.",0,'bas',.51,1,.5,"Dumlupınar denizaltısı, Türkiye'ye verilmeden önce, önden",D+", 1946"+N,PD),
+("Onları yukarıya bağlayan kabloyu ise,|kurtarmaya gelen gemi|yanlışlıkla",5.1,'bluebird',.5,1,.5,"Kurtaran gemisi, Türkiye'ye verilmeden önce","Kurtaran (o tarihte USS Bluebird)"+N,PD),
+("kopardı.|Yıl 1953,|Dumlupınar Denizaltısı|NATO",9.7,'b1944',.5,1,.5,"Dumlupınar denizaltısı denizde",D+", 1944"+N,PD),
+("tatbikatından dönüyordu.|4 Nisan gecesi,|Çanakkale Boğazı'nda",15.06,'harita',.5,1,.5,"Çanakkale Boğazı haritası, 1915","Çanakkale Boğazı haritası, 1915 · The Great War, Commons, kamu malı",PD),
+("İsveç gemisi Naboland'la|çarpıştı ve|dakikalar içinde battı.",19.96,'nabo_a',.5,1,.5,"Çarpışan İsveç gemisi Naboland","Naboland, kartpostal · Commons","CC BY-SA 4.0"),
+("Köprü üstünden|denize düşenlerin 5'i kurtuldu.|İçeride sağ kalan 22",24.82,'yan',.45,1,.6,"Dumlupınar'ın köprü üstü, yandan",D+", 1946"+N,PD),
+("kişi ise|denizaltının arka bölümüne|sığındı. Suyun yüzüne,",29.62,'yatakhane',.5,1,.5,"Başka bir denizaltının yatakhanesi, 1943","Bir Amerikan denizaltısının içi, 1943 (temsilî) · Truman Library, kamu malı",PD),
+("içinde telefon olan|bir şamandıra gönderdiler.|Sabah ahizeyi kaldıranlara,",34.32,'teknisyen',.5,1,.5,"Başka bir denizaltıda çalışan denizci, 1943","Bir Amerikan denizaltısında denizci, 1943 (temsilî) · Truman Library, kamu malı",PD),
+("Astsubay Selami Özben|cevap verdi.|Elektrik kesikti|ve denizaltı yan yatmıştı.",39.56,'iskele',.38,1,.5,"Dumlupınar denizaltısı denizde, uzaktan",D+", 1944"+N,PD),
+("Gazeteler, onların|son sözünün|vatan sağ olsun|olduğunu yazdı.",45.88,'motor',.6,1,.5,"Başka bir denizaltının makine dairesi, 1943","Bir Amerikan denizaltısının makine dairesi, 1943 (temsilî) · Truman Library, kamu malı",PD),
+("Kurtarma gemisi|ancak yaklaşık 10 saat sonra|geldi. İçeridekiler,",50.66,'bluebird_b',.5,1,.5,"Kurtaran gemisi, Türkiye'ye verilmeden önce, arka tarafı","Kurtaran (o tarihte USS Bluebird)"+N,PD),
+("aşağıya indirilecek|bir kurtarma çanıyla|çıkarılacaktı.|Bir araştırmaya göre donanma,",56.0,'can_guverte',.5,1,.5,"Bir kurtarma çanı, gemi güvertesinde, 1939","Kurtarma çanı, USS Falcon, 1939 (temsilî)"+N,PD),
+("daha önce bir tatbikatta|bunu başarmıştı. Ama bu kez,|gemi yerini almaya",61.38,'can_deniz',.55,1,.5,"Bir kurtarma çanı suda, 1939 Squalus kurtarması","Kurtarma çanı, Squalus denizaltısı kurtarması, 1939 (temsilî)"+N,PD),
+("çalışırken,|şamandıranın kablosu koptu|ve telefon sustu.",65.96,'squalus',.77,1,.5,"Kurtarma gemileri denizde, 1939","Squalus kurtarmasında gemiler, 1939 (temsilî)"+N,PD),
+("Dalgıçlar defalarca daldı,|fakat güçlü akıntıda|çanı bağlayamadı.",70.6,'bogaz',.62,1,.5,"Çanakkale Boğazı, 1922","Çanakkale Boğazı, 1922 · Agence Rol, BnF, Commons, kamu malı",PD),
+("7 Nisan'da kurtarma durduruldu.|81 denizci|şehit oldu.",76.12,'sancak',.55,1,.5,"Dumlupınar denizaltısı denizde",D+N,PD),
+("Üstelik, o günkü kanun|onları şehit saymıyordu.|Meclis,",81.18,'meclis',.5,1,.5,"Türkiye Büyük Millet Meclisi binası, Ankara","TBMM binası, Ankara · Commons, kamu malı",PD),
+("kazadan 12 gün sonra|özel bir kanun çıkardı.|Mahkemede ise",85.74,'kanun',.5,1,.0,"Dumlupınar şehitleri için çıkarılan 6083 sayılı Kanun","6083 sayılı Kanun, 16 Nisan 1953 · TBMM",PD),
+("iki kaptan vardı.|İsveçli kaptan|6 ay hapis cezası aldı.",90.34,'nabo_b',.5,1,.5,"İsveç gemisi Naboland","Naboland, kartpostal · Commons","CC BY-SA 4.0"),
+("Dumlupınar'ın komutanı|beraat etti.|Ancak dava yeniden görüldü.",95.14,'havuz',.5,1,.5,"Dumlupınar denizaltısı havuzda, Türkiye'ye verilmeden önce",D+", havuzda"+N,PD),
+("1955'te mahkeme|bu kez komutanı da suçlu buldu|ve 1 yıl 8 ay|hapis cezası verdi.",100.48,'b1944_b',.5,1,.5,"Dumlupınar denizaltısı denizde",D+", 1944"+N,PD),
+("Sizce o 22 denizci|kurtarılabilir miydi?|Yoksa o günün imkânlarıyla",107.44,'cizim',.5,1,.5,"Kurtarma çanının içini gösteren çizim","Kurtarma çanı kesit çizimi (temsilî)"+N,PD),
+("yapılabilecek bir şey|kalmamış mıydı?|Düşüncelerinizi yorumlarda paylaşın.|Kaynaklar video açıklamasında.",112.66,'sperry',.5,1,.5,"Bir donanma gemisi ve yanında denizaltılar, 1950","USS Sperry ve denizaltılar, 1950"+N,PD)]
+SON=119.6
