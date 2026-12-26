@@ -547,7 +547,7 @@
     }
    ],
    "image": {
-    "local": "assets/belgeler/193_lorck_kanuni.jpg",
+    "local": "assets/belgeler/193_lorck_suleyman.jpg",
     "fit": "doldur",
     "hiz": 1.0,
     "genis": true,
@@ -628,7 +628,7 @@
     }
    ],
    "image": {
-    "local": "assets/belgeler/193_kanuni_portre.jpg",
+    "local": "assets/belgeler/193_suleyman_portre.jpg",
     "fit": "doldur",
     "hiz": 1.0,
     "genis": true,

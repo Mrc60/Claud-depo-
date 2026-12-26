@@ -5,8 +5,8 @@ Y='assets/yedek/193_';B='assets/belgeler/'
 PC={ # ad:(kaynak, kesim)
 'hunername':(Y+'hunername_168b.jpg',(.03,.03,.97,.585)),'otag':(B+'163_kusatma_oncesi.jpg',(.04,.33,.92,.955)),'nahcivan':(Y+'nahcivan592r.jpg',(.05,.05,.92,.945)),
 'mustafa1548':(Y+'mustafa_kanuni_1548.jpg',(.01,.01,.90,.985)),'taht':(Y+'suleymanname412a.jpg',(.03,.02,.97,.98)),'tahmasp':(Y+'tahmasp_altissimo.jpg',(.01,.125,.99,.99)),
-'vezir':(B+'125_rycaut_vezir.jpg',(.02,.09,.98,.97)),'atli':(B+'125_lorck_atli.jpg',(.03,.03,.97,.97)),'lorck_kanuni':(Y+'lorck_kanuni.jpg',(.03,.02,.97,.87)),
-'yeniceri_yan':(Y+'lorck_yeniceri_yan.jpg',(.05,.03,.94,.965)),'kanuni_portre':(Y+'kanuni_portre.jpg',(.01,.01,.99,.99)),'solak':(Y+'mohac_solak.jpg',(.01,.01,.99,.99)),
+'vezir':(B+'125_rycaut_vezir.jpg',(.02,.09,.98,.97)),'atli':(B+'125_lorck_atli.jpg',(.03,.03,.97,.97)),'lorck_suleyman':(Y+'lorck_kanuni.jpg',(.03,.02,.97,.87)),
+'yeniceri_yan':(Y+'lorck_yeniceri_yan.jpg',(.05,.03,.94,.965)),'suleyman_portre':(Y+'kanuni_portre.jpg',(.01,.01,.99,.99)),'solak':(Y+'mohac_solak.jpg',(.01,.01,.99,.99)),
 'kadin':(Y+'lorck_kadin.jpg',(.04,.03,.96,.97)),'mort':(Y+'mort_mustapha.jpg',(.14,.14,.868,.80)),'kaftan':(Y+'kaftan.jpg',(.05,.0,.95,.86)),'defter':(B+'110_ulufe.jpg',(0,0,1,1)),
 'yeniceri_arka':(Y+'lorck_yeniceri_arka.jpg',(.05,.04,.94,.965)),'sandukalar':(B+'121_turbe_sandukalar_1903.jpg',(.01,.01,.99,.99)),'carsi':(B+'120_sokak_kalabalik_gravur.jpg',(.01,.02,.99,.93)),
 'pagani':(Y+'pagani_kanuni.jpg',(.16,.13,.86,.80)),'selim2':(Y+'selim2.jpg',(.02,.02,.98,.98)),'turbe_ic':(Y+'turbe5970.jpg',(.0,.0,1,1)),
