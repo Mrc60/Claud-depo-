@@ -1,52 +1,96 @@
 {
- "bolum": "194",
- "tur": "2",
+ "bolum": "194-195",
+ "tur": "3",
  "min_w": 600,
  "sorgular": [
-  "Dumlupınar denizaltı",
-  "submarine rescue chamber 1939",
-  "Squalus submarine 1939 rescue",
-  "submarine torpedo room 1944",
-  "navy diver helmet 1943",
-  "deep sea diver US Navy",
-  "Dardanelles 1950",
-  "Turkish Navy 1950",
-  "Celal Bayar 1953",
-  "Türkiye Büyük Millet Meclisi 1950",
-  "submarine crew bunks 1943",
-  "submarine telephone buoy",
-  "Dumlupınar şehitliği",
-  "Çanakkale Nara"
+  "Süleyman Demirel 1975",
+  "Karamürsel Air Station",
+  "Sinop Diogenes Station",
+  "Submarine rescue chamber 1939",
+  "Turkish Navy 1950"
  ],
  "incele": [
-  "File:MS Naboland.jpg",
-  "File:USS Bluebird ASR-19 at the Neow submarine base.jpg",
-  "File:USS Bluebird ASR-19.jpg"
+  "File:USS Wandank (AT-26) and USS Falcon (ASR-2).jpg",
+  "File:Ford A4785 NLGRF photo contact sheet (1975-05-29)(Gerald Ford Library).jpg",
+  "File:Ford B0859 NLGRF photo contact sheet (1976-07-29)(Gerald Ford Library).jpg",
+  "File:Ford and Kissinger conversing, on grounds of White House, 16 Aug 1974.jpg",
+  "File:Photograph of President Gerald Ford Meeting with Secretary of State and National Security Adviser Henry Kissinger at Camp David - NARA - 7330156.jpg",
+  "File:Ford Kissinger Rockefeller.jpg",
+  "File:Henry Kissinger, Leonid Brezhnev, President Gerald Ford, and Andrei Gromyko.jpg",
+  "File:Photograph of Secretary of State Henry Kissinger during a Meeting in the Oval Office - NARA - 7062572.jpg",
+  "File:Bülent Ecevit, Monet House visit, Paris, April 1974 (16033721490).jpg",
+  "File:Carter ecevit.jpg",
+  "File:JimmyCarterPortrait.jpg",
+  "File:Incirlik Air Base overhead 1987.jpg",
+  "File:An F-5A Freedom Fighter aircraft of the Turkish air force taxis on the flight line at Incirlik Air Base.jpg",
+  "File:DF-ST-98-01611.jpg",
+  "File:Turkish F-100 Super Sabre's.webp",
+  "File:Papaversomniferum.jpg"
  ],
  "indir": [
   {
-   "file": "File:MS Naboland.jpg",
-   "ad": "naboland"
+   "file": "File:USS Wandank (AT-26) and USS Falcon (ASR-2).jpg",
+   "ad": "194_can_squalus"
   },
   {
-   "file": "File:Starboard view of Blower (SS-325), possibly during her shakedown period off the New England coast, 13 November 1944.jpg",
-   "ad": "blower_sancak"
+   "file": "File:Ford A4785 NLGRF photo contact sheet (1975-05-29)(Gerald Ford Library).jpg",
+   "ad": "195_ford_demirel_temas"
   },
   {
-   "file": "File:Blower (SS-325) docked in (ARD-32) at Mare Island on 1 August 1946. YD-33 is aft of Blower while Eldorado (AGC-11) is to the right.jpg",
-   "ad": "blower_havuz"
+   "file": "File:Ford B0859 NLGRF photo contact sheet (1976-07-29)(Gerald Ford Library).jpg",
+   "ad": "195_ford_ecevit_temas"
   },
   {
-   "file": "File:USS Bluebird ASR-19.jpg",
-   "ad": "kurtaran_bluebird"
+   "file": "File:Ford and Kissinger conversing, on grounds of White House, 16 Aug 1974.jpg",
+   "ad": "195_ford_kissinger1974"
   },
   {
-   "file": "File:USS Bluebird ASR-19 at the Neow submarine base.jpg",
-   "ad": "kurtaran_us"
+   "file": "File:Photograph of President Gerald Ford Meeting with Secretary of State and National Security Adviser Henry Kissinger at Camp David - NARA - 7330156.jpg",
+   "ad": "195_ford_kissinger_camp"
   },
   {
-   "file": "File:Submarine Rescue Chamber-USN.jpg",
-   "ad": "can_usn"
+   "file": "File:Ford Kissinger Rockefeller.jpg",
+   "ad": "195_ford_rockefeller"
+  },
+  {
+   "file": "File:Henry Kissinger, Leonid Brezhnev, President Gerald Ford, and Andrei Gromyko.jpg",
+   "ad": "195_helsinki1975"
+  },
+  {
+   "file": "File:Photograph of Secretary of State Henry Kissinger during a Meeting in the Oval Office - NARA - 7062572.jpg",
+   "ad": "195_kissinger_oval"
+  },
+  {
+   "file": "File:Bülent Ecevit, Monet House visit, Paris, April 1974 (16033721490).jpg",
+   "ad": "195_ecevit1974"
+  },
+  {
+   "file": "File:Carter ecevit.jpg",
+   "ad": "195_carter_ecevit1978"
+  },
+  {
+   "file": "File:JimmyCarterPortrait.jpg",
+   "ad": "195_carter"
+  },
+  {
+   "file": "File:Incirlik Air Base overhead 1987.jpg",
+   "ad": "195_incirlik1987"
+  },
+  {
+   "file": "File:An F-5A Freedom Fighter aircraft of the Turkish air force taxis on the flight line at Incirlik Air Base.jpg",
+   "ad": "195_turk_f5"
+  },
+  {
+   "file": "File:DF-ST-98-01611.jpg",
+   "ad": "195_turk_f4"
+  },
+  {
+   "file": "File:Turkish F-100 Super Sabre's.webp",
+   "ad": "195_turk_f100"
+  },
+  {
+   "file": "File:Papaversomniferum.jpg",
+   "ad": "195_hashas1988"
   }
  ]
 }

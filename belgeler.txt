@@ -1,13 +1,12 @@
-# #190 Erzincan: Vakit gazetesi sayfaları, görsel taraması (TEK1 24.12 19:45 'Tara'; Hesap 3)
-vakit_1939_12_28.pdf https://commons.wikimedia.org/wiki/Special:FilePath/Vakit%201939%20birincikanun%2028.pdf
-vakit_1939_12_29.pdf https://commons.wikimedia.org/wiki/Special:FilePath/Vakit%201939%20birincikanun%2029.pdf
-vakit_1939_12_30.pdf https://commons.wikimedia.org/wiki/Special:FilePath/Vakit%201939%20birincikanun%2030.pdf
-vakit_1939_12_31.pdf https://commons.wikimedia.org/wiki/Special:FilePath/Vakit%201939%20birincikanun%2031.pdf
-vakit_1940_01_01.pdf https://commons.wikimedia.org/wiki/Special:FilePath/Vakit%201940%20ikincikanun%201.pdf
-vakit_1940_01_02.pdf https://commons.wikimedia.org/wiki/Special:FilePath/Vakit%201940%20ikincikanun%202.pdf
-vakit_1940_01_03.pdf https://commons.wikimedia.org/wiki/Special:FilePath/Vakit%201940%20ikincikanun%203.pdf
-vakit_1940_01_04.pdf https://commons.wikimedia.org/wiki/Special:FilePath/Vakit%201940%20ikincikanun%204.pdf
-vakit_1940_01_05.pdf https://commons.wikimedia.org/wiki/Special:FilePath/Vakit%201940%20ikincikanun%205.pdf
-vakit_1940_01_06.pdf https://commons.wikimedia.org/wiki/Special:FilePath/Vakit%201940%20ikincikanun%206.pdf
-vakit_1940_01_07.pdf https://commons.wikimedia.org/wiki/Special:FilePath/Vakit%201940%20ikincikanun%207.pdf
-vakit_1940_01_08.pdf https://commons.wikimedia.org/wiki/Special:FilePath/Vakit%201940%20ikincikanun%208.pdf
+# #194 Dumlupınar: ABD Donanması kamu malı fotoğrafları (TEK1 26.12 23:13 görsel onayı; Hesap 3)
+squalus_sayfa.html https://ibiblio.org/hyperwar/OnlineLibrary/photos/sh-usn/usnsh-s/ss192-j.htm
+nh97292.jpg https://ibiblio.org/hyperwar/OnlineLibrary/photos/images/h97000/h97292.jpg
+nh57508.jpg https://ibiblio.org/hyperwar/OnlineLibrary/photos/images/h57000/h57508.jpg
+nh57505.jpg https://ibiblio.org/hyperwar/OnlineLibrary/photos/images/h57000/h57505.jpg
+nh85832.jpg https://ibiblio.org/hyperwar/OnlineLibrary/photos/images/h85000/h85832.jpg
+nh57503.jpg https://ibiblio.org/hyperwar/OnlineLibrary/photos/images/h57000/h57503.jpg
+g43486.jpg https://history.navy.mil/content/history/nhhc/our-collections/photography/numerical-list-of-images/nara-series/80-g/80-G-40000/80-g-43486-submariners-in-the-torpedo-room/_jcr_content/mediaitem/image.img.jpg/1503081526283.jpg
+dvids1.html https://dvidshub.net/image/5319963/uss-squalus-uss-falcon-rescue-diver
+tru57.html https://trumanlibrary.gov/print/pdf/node/151733
+tru60.html https://trumanlibrary.gov/print/pdf/node/151731
+tru_uyku.html https://trumanlibrary.gov/print/pdf/node/151732
