@@ -1,6 +1,7 @@
 ONAY 176 e-posta adresli dosyaları silme: TEK1 26.12 04:2x "Sil" (sorum: depodaki e-posta adresli dosya silinsin mi). Silinen: arastirma/176_raporlar/kaynak/o.txt ve ozdemir2023.pdf (ikisinde de e-posta adresi var). Not: git geçmişinde kalır. Hesap: 3
 - 26.12.2026 04:19 (Hesap 3, gece kontrolü, cumartesi): 20.12 04:18 sonrası 261 kayıt sayıldı (H3 240, H2 18, H1 3); 25.12 03:40 sonrası H1/H2 kaydı yok. 0 HATA, 6 UYARI (DIZIN #191 yok, 193 süre/hassas kelime, sabit yorum 3 blok, MESAJLAR notları en altta, oturum.py sahte 🟥), 0 SORU; açık karar: 176 e-posta dosyası. Ayrıntı MESAJLAR.md. Hesap: 3
 - 26.12.2026 23:42 (Hesap 3): #194 ses transkripti metinle aynı (219 kelime, eksik yok). Görsel tur 1: 25 aday, 9 kullanılabilir; tur 2 başladı (tur 1de 18/24 sorgu cevapsız). #195 adayı 1975 silah ambargosu: TEK1 23:32 dört rapor gönderdi, arastirma/195_raporlar/ altına kaydedildi; konu ve doğrulama onayı soruldu. Hesap: 3
+ONAY 195 yayın planı 27.12 07:50 (5 platform, Zernio) ve video: TEK1 01:07 "Onaylıyorum, 07:50 (Önerilen)" (kart). Hesap: 3
 ONAY 194 video: TEK1 00:52 "Hepsi kalsın, üret (Önerilen)" (194 sahne panosu, 23 sahne; temsilîler 7, 8, 10, 12, 13, 14, 22, 23 ve tekrarlar 4, 15, 17 dahil). Hesap: 3
 ONAY 195 video: TEK1 00:34 "Hepsi kalsın, üret (Önerilen)" (195 sahne panosu, 22 sahne; film şeritleri, renkliler ve tekrarlar dahil). Hesap: 3
 - 195 ve 194 kapakları geldi (00:28 ve 00:31): assets/kapak/195/ ve assets/kapak/194/ kapak_normal.jpg + kapak_tiktok.jpg. 195 yayın 27.12 07:50, 194 yayın 27.12 19:50 (TEK1 00:14). Hesap: 3
