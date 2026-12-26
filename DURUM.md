@@ -1,3 +1,4 @@
+- 26.12 04:0x: 193 video üretimde (24 sahne, 125,4 sn). Hesap: 3
 ONAY 193 sahneler (24 sahne, 6 tekrar, 7 temsili, renkli minyatürler) ve video: TEK1 26.12 03:52 "Hepsi kalsın" (sorum: 24 sahne ve renkli minyatürler uygun mu; onay verirsen video 25-30 dk). Hesap: 3
 ONAY tek tık düğme kuralı bütün kurallara: TEK1 26.12 03:52 "tüm kurallara belleğe yaz bildir hepsi yapsın". Hesap: 3
 - 26.12 03:4x: 193 görsel turları bitti (153 aday, 42 kullanılabilir); 24 sahnelik pano TEK1 onayında (arastirma/193_sahne_listesi.md, üretim betiği arastirma/193_uretim). Karar: 6 tekrar + 7 temsili + renkli minyatür. Hesap: 3

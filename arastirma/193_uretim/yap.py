@@ -14,6 +14,14 @@ PC={ # ad:(kaynak, kesim)
 for a,(s,k) in PC.items():
     i=Image.open(s).convert('RGB');w,h=i.size;i.crop((int(w*k[0]),int(h*k[1]),int(w*k[2]),int(h*k[3]))).save(B+'193_'+a+'.jpg',quality=94)
 exec(open('/tmp/k193/liste.py').read())
+import cv2
+TT='TEK1 26.12 03:52 "Hepsi kalsın" (sahne panosu)'
+def onay(ad,kun):
+    o={}
+    if ad in('otag','vezir','atli','defter','sandukalar','carsi'):o['tekrar']=TT
+    if 'temsilî' in kun or ad=='kadin':o['temsili']=TT
+    if cv2.cvtColor(cv2.imread(B+'193_'+ad+'.jpg'),cv2.COLOR_BGR2HSV)[...,1].mean()>12:o['renkli']=TT
+    return o
 W=[]
 for a,b,w in json.load(open('/tmp/k193/words.json')):
     w=w.strip()
@@ -38,7 +46,8 @@ for n,s in enumerate(S):
     x=min(max(s[3]*w-cw/2,0),w-cw);y=(h-ch)*s[5]
     im={'local':f,'fit':'doldur','hiz':.5 if s[2]=='defter' else 1.0,'genis':True,'kirp':[round(v,4) for v in(x/w,y/h,(x+cw)/w,(y+ch)/h)],'odak_y':s[5]}
     im.update(baslik=s[7],kaynak=s[7],lisans=s[8])
-    if s[9]:im['onay']=s[9]
+    o_=onay(s[2],s[7])
+    if o_:im['onay']=o_
     c=s[0].replace('|',' ')
     say=c
     for a,b in SES.items():say=say.replace(a,b)
@@ -47,4 +56,4 @@ sen=re.sub(r'\[.*?\]\s*','',open('arastirma/193_senaryo.txt').read()).split();so
 print('\nses metni farkı',[(a,b) for a,b in zip(sen,soy) if a!=b],len(sen)==len(soy))
 d=json.load(open('episodes/192_sakir_zumre.json'));eski=set(d)
 d.update(surum=1,episode=193,slug='sehzade_mustafa',title='Şehzade Mustafa hain miydi, ordunun sevgisinin kurbanı mı?',acilis='BABASININ ÇADIRINDA\nBOĞDURULDU',notlar=[],sources=KAY,dis_ses={'file':'assets/ses/193_sehzade_mustafa.mp3','kesimler':kes},segments=segs)
-print('anahtar farkı',eski^set(d));json.dump(d,open('/tmp/k193/ep.json','w'),ensure_ascii=False,indent=1)
+print('anahtar farkı',eski^set(d));json.dump(d,open('episodes/193_sehzade_mustafa.json','w'),ensure_ascii=False,indent=1)

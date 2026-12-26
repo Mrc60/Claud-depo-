@@ -1,0 +1,1207 @@
+{
+ "series": "Sıradan Değil",
+ "voice": "ana",
+ "takip_cagrisi": false,
+ "surum": 1,
+ "acilis_y": 360,
+ "episode": 193,
+ "slug": "sehzade_mustafa",
+ "title": "Şehzade Mustafa hain miydi, ordunun sevgisinin kurbanı mı?",
+ "youtube_title": "",
+ "youtube_description": "",
+ "sources": [
+  "Atçıl 2016 (Osmanlı Araştırmaları 48)",
+  "Demirtaş 2010 (Bilimname XVIII)",
+  "Turan, Mustafa Çelebi (TDV İslâm Ansiklopedisi)",
+  "Afyoncu, Rüstem Paşa (TDV İslâm Ansiklopedisi)",
+  "Gökbilgin 1955 (Tarih Dergisi VIII/11-12)",
+  "Eğri 2016 (Uludağ Üniversitesi)",
+  "Önkal 1997 (Türk Dünyası İncelemeleri II)"
+ ],
+ "acilis": "BABASININ ÇADIRINDA\nBOĞDURULDU",
+ "dis_ses": {
+  "file": "assets/ses/193_sehzade_mustafa.mp3",
+  "kesimler": [
+   [
+    [
+     0,
+     5.6
+    ]
+   ],
+   [
+    [
+     5.6,
+     10.28
+    ]
+   ],
+   [
+    [
+     10.28,
+     15.5
+    ]
+   ],
+   [
+    [
+     15.5,
+     20.1
+    ]
+   ],
+   [
+    [
+     20.1,
+     26.2
+    ]
+   ],
+   [
+    [
+     26.2,
+     33.3
+    ]
+   ],
+   [
+    [
+     33.3,
+     39.86
+    ]
+   ],
+   [
+    [
+     39.86,
+     45.3
+    ]
+   ],
+   [
+    [
+     45.3,
+     50.9
+    ]
+   ],
+   [
+    [
+     50.9,
+     55.8
+    ]
+   ],
+   [
+    [
+     55.8,
+     60.7
+    ]
+   ],
+   [
+    [
+     60.7,
+     66.8
+    ]
+   ],
+   [
+    [
+     66.8,
+     71.76
+    ]
+   ],
+   [
+    [
+     71.76,
+     76.5
+    ]
+   ],
+   [
+    [
+     76.5,
+     81.26
+    ]
+   ],
+   [
+    [
+     81.26,
+     85.8
+    ]
+   ],
+   [
+    [
+     85.8,
+     90.4
+    ]
+   ],
+   [
+    [
+     90.4,
+     96.1
+    ]
+   ],
+   [
+    [
+     96.1,
+     100.66
+    ]
+   ],
+   [
+    [
+     100.66,
+     105.22
+    ]
+   ],
+   [
+    [
+     105.22,
+     109.74
+    ]
+   ],
+   [
+    [
+     109.74,
+     114.78
+    ]
+   ],
+   [
+    [
+     114.78,
+     119.4
+    ]
+   ],
+   [
+    [
+     119.4,
+     125.38
+    ]
+   ]
+  ]
+ },
+ "segments": [
+  {
+   "say": "Şehzade Mustafa, kılıcını nöbetçilere bıraktı ve babasının çadırına girdi.",
+   "caption": "Şehzade Mustafa, kılıcını nöbetçilere bıraktı ve babasının çadırına girdi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kanuni çadırının önünde; Mustafa olayını anlatan minyatür",
+   "bolumler": [
+    {
+     "start": 0.0,
+     "end": 1.5,
+     "n": 2
+    },
+    {
+     "start": 1.5,
+     "end": 3.22,
+     "n": 3
+    },
+    {
+     "start": 3.22,
+     "end": 5.22,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/193_hunername.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.3475,
+     0.0,
+     0.8925,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Hünername II, 168b, 1588 · Topkapı Sarayı Müzesi, Commons, kamu malı (minyatür)",
+    "kaynak": "Hünername II, 168b, 1588 · Topkapı Sarayı Müzesi, Commons, kamu malı (minyatür)",
+    "lisans": "Kamu malı",
+    "onay": {
+     "renkli": "TEK1 26.12 03:52 \"Hepsi kalsın\" (sahne panosu)"
+    }
+   }
+  },
+  {
+   "say": "O çadırdan sağ çıkamadı. Yıl 1553 idi.",
+   "caption": "O çadırdan sağ çıkamadı. Yıl 1553 idi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kanuni'nin otağı ve ordugâhı, 1568 minyatürü",
+   "bolumler": [
+    {
+     "start": 5.6,
+     "end": 7.96,
+     "n": 4
+    },
+    {
+     "start": 7.96,
+     "end": 9.66,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/193_otag.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.3702,
+     0.0,
+     1.0,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Zigetvar önünde otağ, Nüzhet-i Esrâr, 1568-69 · Topkapı Sarayı Müzesi, Commons, kamu malı (minyatür)",
+    "kaynak": "Zigetvar önünde otağ, Nüzhet-i Esrâr, 1568-69 · Topkapı Sarayı Müzesi, Commons, kamu malı (minyatür)",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 26.12 03:52 \"Hepsi kalsın\" (sahne panosu)",
+     "renkli": "TEK1 26.12 03:52 \"Hepsi kalsın\" (sahne panosu)"
+    }
+   }
+  },
+  {
+   "say": "Babası Kanuni Sultan Süleyman, İran seferi için Konya Ereğlisindeydi.",
+   "caption": "Babası Kanuni Sultan Süleyman, İran seferi için Konya Ereğlisi'ndeydi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kanuni ordusuyla İran (Nahçıvan) seferinde",
+   "bolumler": [
+    {
+     "start": 10.28,
+     "end": 12.6,
+     "n": 4
+    },
+    {
+     "start": 12.6,
+     "end": 13.52,
+     "n": 3
+    },
+    {
+     "start": 13.52,
+     "end": 15.06,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/193_nahcivan.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.0287,
+     0.0,
+     0.8713,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Nahçıvan seferi, Süleymanname 592r, 1558 · Topkapı Sarayı Müzesi, Commons, kamu malı (minyatür)",
+    "kaynak": "Nahçıvan seferi, Süleymanname 592r, 1558 · Topkapı Sarayı Müzesi, Commons, kamu malı (minyatür)",
+    "lisans": "Kamu malı",
+    "onay": {
+     "renkli": "TEK1 26.12 03:52 \"Hepsi kalsın\" (sahne panosu)"
+    }
+   }
+  },
+  {
+   "say": "Otuz sekiz yaşındaki Mustafa, onun hayattaki en büyük oğluydu.",
+   "caption": "38 yaşındaki Mustafa, onun hayattaki en büyük oğluydu.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Şehzade Mustafa, 1548 tasviri",
+   "bolumler": [
+    {
+     "start": 15.52,
+     "end": 17.4,
+     "n": 3
+    },
+    {
+     "start": 17.42,
+     "end": 18.4,
+     "n": 2
+    },
+    {
+     "start": 18.4,
+     "end": 19.64,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/193_mustafa1548.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.0,
+     0.0169,
+     1.0,
+     0.9605
+    ],
+    "odak_y": 0.3,
+    "baslik": "Şehzade Mustafa, Süleymanname 477b, 1558 · Topkapı Sarayı Müzesi, Commons, kamu malı (minyatür)",
+    "kaynak": "Şehzade Mustafa, Süleymanname 477b, 1558 · Topkapı Sarayı Müzesi, Commons, kamu malı (minyatür)",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Ama hakkında ağır bir suçlama vardı: Babası yaşarken tahta göz dikmek.",
+   "caption": "Ama hakkında ağır bir suçlama vardı: Babası yaşarken tahta göz dikmek.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kanuni tahtında",
+   "bolumler": [
+    {
+     "start": 20.12,
+     "end": 21.0,
+     "n": 2
+    },
+    {
+     "start": 21.0,
+     "end": 22.94,
+     "n": 4
+    },
+    {
+     "start": 23.16,
+     "end": 24.22,
+     "n": 2
+    },
+    {
+     "start": 24.22,
+     "end": 25.62,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/193_taht.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.0,
+     0.0,
+     1.0,
+     1.0
+    ],
+    "odak_y": 0.4,
+    "baslik": "Sultan Süleyman tahtta, Süleymanname 412a, 1558 · Topkapı Sarayı Müzesi, Commons, kamu malı (minyatür)",
+    "kaynak": "Sultan Süleyman tahtta, Süleymanname 412a, 1558 · Topkapı Sarayı Müzesi, Commons, kamu malı (minyatür)",
+    "lisans": "Kamu malı",
+    "onay": {
+     "renkli": "TEK1 26.12 03:52 \"Hepsi kalsın\" (sahne panosu)"
+    }
+   }
+  },
+  {
+   "say": "Bir de İran Şahına yazdığı söylenen mektup vardı. Oysa bu mektubu anlatan imzasız ihbara göre,",
+   "caption": "Bir de İran Şahı'na yazdığı söylenen mektup vardı. Oysa bu mektubu anlatan imzasız ihbara göre,",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "İran Şahı Tahmasb",
+   "bolumler": [
+    {
+     "start": 26.2,
+     "end": 28.14,
+     "n": 5
+    },
+    {
+     "start": 28.14,
+     "end": 29.36,
+     "n": 3
+    },
+    {
+     "start": 29.36,
+     "end": 31.5,
+     "n": 4
+    },
+    {
+     "start": 31.5,
+     "end": 33.04,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/193_tahmasp.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.1676,
+     0.0,
+     0.8324,
+     1.0
+    ],
+    "odak_y": 0.3,
+    "baslik": "Şah Tahmasb, Cristofano dell'Altissimo, 16. yüzyıl · Commons, kamu malı",
+    "kaynak": "Şah Tahmasb, Cristofano dell'Altissimo, 16. yüzyıl · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "renkli": "TEK1 26.12 03:52 \"Hepsi kalsın\" (sahne panosu)"
+    }
+   }
+  },
+  {
+   "say": "onu yazan Mustafa değildi. Sadrazam Rüstem Paşa, şehzadenin mührünü taklit ettirmişti.",
+   "caption": "onu yazan Mustafa değildi. Sadrazam Rüstem Paşa, şehzadenin mührünü taklit ettirmişti.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Atlı bir Osmanlı sadrazamı (Rüstem Paşa değil)",
+   "bolumler": [
+    {
+     "start": 33.32,
+     "end": 35.36,
+     "n": 4
+    },
+    {
+     "start": 35.36,
+     "end": 37.16,
+     "n": 3
+    },
+    {
+     "start": 37.16,
+     "end": 38.1,
+     "n": 2
+    },
+    {
+     "start": 38.1,
+     "end": 39.22,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/193_vezir.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.3033,
+     0.0,
+     0.7967,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Osmanlı veziriazamı, Rycaut gravürü, 1678 (temsilî) · Commons, kamu malı",
+    "kaynak": "Osmanlı veziriazamı, Rycaut gravürü, 1678 (temsilî) · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 26.12 03:52 \"Hepsi kalsın\" (sahne panosu)",
+     "temsili": "TEK1 26.12 03:52 \"Hepsi kalsın\" (sahne panosu)"
+    }
+   }
+  },
+  {
+   "say": "Mustafa tahtı elbette istiyordu. Erzurum Beylerbeyinden destek de istemişti.",
+   "caption": "Mustafa tahtı elbette istiyordu. Erzurum Beylerbeyi'nden destek de istemişti.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Atlı bir Osmanlı kumandanı (beylerbeyi değil)",
+   "bolumler": [
+    {
+     "start": 39.86,
+     "end": 42.32,
+     "n": 4
+    },
+    {
+     "start": 42.48,
+     "end": 43.66,
+     "n": 2
+    },
+    {
+     "start": 43.66,
+     "end": 45.02,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/193_atli.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.0915,
+     0.0,
+     0.9085,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Osmanlı kumandanı, Melchior Lorck, 16. yüzyıl (temsilî) · Commons, kamu malı",
+    "kaynak": "Osmanlı kumandanı, Melchior Lorck, 16. yüzyıl (temsilî) · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 26.12 03:52 \"Hepsi kalsın\" (sahne panosu)",
+     "temsili": "TEK1 26.12 03:52 \"Hepsi kalsın\" (sahne panosu)"
+    }
+   }
+  },
+  {
+   "say": "Ama babasının ölümünden sonrası için. Asıl tehlike ordudan geldi.",
+   "caption": "Ama babasının ölümünden sonrası için. Asıl tehlike ordudan geldi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Yaşlı Kanuni, 1559 gravürü",
+   "bolumler": [
+    {
+     "start": 45.34,
+     "end": 47.02,
+     "n": 3
+    },
+    {
+     "start": 47.02,
+     "end": 48.18,
+     "n": 2
+    },
+    {
+     "start": 48.44,
+     "end": 50.34,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/193_lorck_kanuni.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.1261,
+     0.0,
+     0.8739,
+     1.0
+    ],
+    "odak_y": 0.4,
+    "baslik": "Sultan Süleyman, Melchior Lorck, 1559 · Commons, kamu malı",
+    "kaynak": "Sultan Süleyman, Melchior Lorck, 1559 · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "renkli": "TEK1 26.12 03:52 \"Hepsi kalsın\" (sahne panosu)"
+    }
+   }
+  },
+  {
+   "say": "Askerler padişahın yaşlandığını söylüyor, tahtta Mustafayı görmek istiyordu.",
+   "caption": "Askerler padişahın yaşlandığını söylüyor, tahtta Mustafa'yı görmek istiyordu.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Yeniçeri, 16. yüzyıl gravürü",
+   "bolumler": [
+    {
+     "start": 50.92,
+     "end": 52.36,
+     "n": 2
+    },
+    {
+     "start": 52.36,
+     "end": 53.96,
+     "n": 2
+    },
+    {
+     "start": 53.96,
+     "end": 55.8,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/193_yeniceri_yan.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.0,
+     0.0238,
+     1.0,
+     0.9762
+    ],
+    "odak_y": 0.5,
+    "baslik": "Yeniçeri, Melchior Lorck, 16. yüzyıl · Commons, kamu malı",
+    "kaynak": "Yeniçeri, Melchior Lorck, 16. yüzyıl · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "renkli": "TEK1 26.12 03:52 \"Hepsi kalsın\" (sahne panosu)"
+    }
+   }
+  },
+  {
+   "say": "Bir Osmanlı tarihçisine göre Kanuni ilk haberlere inanmadı,",
+   "caption": "Bir Osmanlı tarihçisine göre Kanuni ilk haberlere inanmadı,",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kanuni portresi, 16. yüzyıl",
+   "bolumler": [
+    {
+     "start": 55.82,
+     "end": 58.52,
+     "n": 4
+    },
+    {
+     "start": 58.52,
+     "end": 60.34,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/193_kanuni_portre.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.1513,
+     0.0,
+     0.8487,
+     1.0
+    ],
+    "odak_y": 0.3,
+    "baslik": "Sultan Süleyman, 16. yüzyıl yağlıboya · Commons, kamu malı",
+    "kaynak": "Sultan Süleyman, 16. yüzyıl yağlıboya · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "renkli": "TEK1 26.12 03:52 \"Hepsi kalsın\" (sahne panosu)"
+    }
+   }
+  },
+  {
+   "say": "bunlar iftiradır dedi. Sonra ordunun başına geçti ve oğlunu yanına çağırdı.",
+   "caption": "bunlar iftiradır dedi. Sonra ordunun başına geçti ve oğlunu yanına çağırdı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kanuni at üstünde, askerlerinin arasında",
+   "bolumler": [
+    {
+     "start": 60.74,
+     "end": 62.48,
+     "n": 3
+    },
+    {
+     "start": 62.64,
+     "end": 64.38,
+     "n": 4
+    },
+    {
+     "start": 64.38,
+     "end": 66.36,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/193_solak.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.0415,
+     0.0,
+     0.9585,
+     1.0
+    ],
+    "odak_y": 0.3,
+    "baslik": "Sultan Süleyman ve solaklar, Süleymanname, 1558 · Topkapı Sarayı Müzesi, Commons, kamu malı (minyatür)",
+    "kaynak": "Sultan Süleyman ve solaklar, Süleymanname, 1558 · Topkapı Sarayı Müzesi, Commons, kamu malı (minyatür)",
+    "lisans": "Kamu malı",
+    "onay": {
+     "renkli": "TEK1 26.12 03:52 \"Hepsi kalsın\" (sahne panosu)"
+    }
+   }
+  },
+  {
+   "say": "Annesi Mahidevran, gitme diye uyardı. Mustafa yine de gitti.",
+   "caption": "Annesi Mahidevran, gitme diye uyardı. Mustafa yine de gitti.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "16. yüzyılda bir kadın (Mahidevran değil)",
+   "bolumler": [
+    {
+     "start": 66.82,
+     "end": 68.02,
+     "n": 2
+    },
+    {
+     "start": 68.02,
+     "end": 69.7,
+     "n": 3
+    },
+    {
+     "start": 69.7,
+     "end": 71.26,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/193_kadin.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.0463,
+     0.0,
+     0.9537,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Örtülü kadın, Melchior Lorck, 16. yüzyıl (temsilî) · Metropolitan Müzesi, Commons",
+    "kaynak": "Örtülü kadın, Melchior Lorck, 16. yüzyıl (temsilî) · Metropolitan Müzesi, Commons",
+    "lisans": "CC0",
+    "onay": {
+     "temsili": "TEK1 26.12 03:52 \"Hepsi kalsın\" (sahne panosu)"
+    }
+   }
+  },
+  {
+   "say": "Çadırda cellatlar üzerine atıldı ve onu boğdular. Bir araştırmaya",
+   "caption": "Çadırda cellatlar üzerine atıldı ve onu boğdular. Bir araştırmaya",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Mustafa'nın öldürülüşü, 18. yüzyıl gravürü",
+   "bolumler": [
+    {
+     "start": 71.76,
+     "end": 73.72,
+     "n": 4
+    },
+    {
+     "start": 73.72,
+     "end": 75.62,
+     "n": 3
+    },
+    {
+     "start": 75.72,
+     "end": 76.5,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/193_mort.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.1517,
+     0.0,
+     0.8483,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Mustafa'nın ölümü, N. Hallé ve Duflos gravürü, 18. yüzyıl · Commons, kamu malı",
+    "kaynak": "Mustafa'nın ölümü, N. Hallé ve Duflos gravürü, 18. yüzyıl · Commons, kamu malı",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "göre padişahın ona vereceği hediyeler o gün deftere yazılmıştı.",
+   "caption": "göre padişahın ona vereceği hediyeler o gün deftere yazılmıştı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Topkapı Sarayı'nda bir Osmanlı kaftanı (günümüz)",
+   "bolumler": [
+    {
+     "start": 76.5,
+     "end": 79.12,
+     "n": 5
+    },
+    {
+     "start": 79.12,
+     "end": 80.92,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/193_kaftan.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.2014,
+     0.0,
+     0.7986,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Osmanlı kaftanı, Topkapı Sarayı Müzesi (günümüz, temsilî) · Waran18, Commons",
+    "kaynak": "Osmanlı kaftanı, Topkapı Sarayı Müzesi (günümüz, temsilî) · Waran18, Commons",
+    "lisans": "CC0",
+    "onay": {
+     "temsili": "TEK1 26.12 03:52 \"Hepsi kalsın\" (sahne panosu)",
+     "renkli": "TEK1 26.12 03:52 \"Hepsi kalsın\" (sahne panosu)"
+    }
+   }
+  },
+  {
+   "say": "İdamdan sonra yanına şu not düşüldü: Hazinede kaldı.",
+   "caption": "İdamdan sonra yanına şu not düşüldü: Hazinede kaldı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Osmanlı defteri, 1652 (o günkü defter değil)",
+   "bolumler": [
+    {
+     "start": 81.26,
+     "end": 82.3,
+     "n": 2
+    },
+    {
+     "start": 82.3,
+     "end": 84.0,
+     "n": 4
+    },
+    {
+     "start": 84.0,
+     "end": 85.54,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/193_defter.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "genis": true,
+    "kirp": [
+     0.2929,
+     0.0,
+     0.7071,
+     1.0
+    ],
+    "odak_y": 0.2,
+    "baslik": "Yeniçeri ulufe defteri, 1652 (temsilî) · Commons, kamu malı",
+    "kaynak": "Yeniçeri ulufe defteri, 1652 (temsilî) · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 26.12 03:52 \"Hepsi kalsın\" (sahne panosu)",
+     "temsili": "TEK1 26.12 03:52 \"Hepsi kalsın\" (sahne panosu)"
+    }
+   }
+  },
+  {
+   "say": "Yeniçeriler o gün yemek yemedi. Rüstem Paşa görevden alındı,",
+   "caption": "Yeniçeriler o gün yemek yemedi. Rüstem Paşa görevden alındı,",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Yeniçeri, 16. yüzyıl gravürü",
+   "bolumler": [
+    {
+     "start": 85.84,
+     "end": 88.3,
+     "n": 5
+    },
+    {
+     "start": 88.5,
+     "end": 90.22,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/193_yeniceri_arka.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.0,
+     0.0,
+     1.0,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Yeniçeri, Melchior Lorck, 1579 · Commons, kamu malı",
+    "kaynak": "Yeniçeri, Melchior Lorck, 1579 · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "renkli": "TEK1 26.12 03:52 \"Hepsi kalsın\" (sahne panosu)"
+    }
+   }
+  },
+  {
+   "say": "iki yıl sonra yeniden sadrazam oldu. Mustafanın küçük oğlu Mehmed de boğduruldu.",
+   "caption": "iki yıl sonra yeniden sadrazam oldu. Mustafa'nın küçük oğlu Mehmed de boğduruldu.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Bir türbede şehzade sandukaları, 1903",
+   "bolumler": [
+    {
+     "start": 90.44,
+     "end": 93.22,
+     "n": 6
+    },
+    {
+     "start": 93.4,
+     "end": 95.1,
+     "n": 5
+    },
+    {
+     "start": 95.1,
+     "end": 95.84,
+     "n": 1
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/193_sandukalar.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.2385,
+     0.0,
+     0.7615,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Bir türbede şehzade sandukaları, 1903 (temsilî) · Brooklyn Museum, Commons",
+    "kaynak": "Bir türbede şehzade sandukaları, 1903 (temsilî) · Brooklyn Museum, Commons",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 26.12 03:52 \"Hepsi kalsın\" (sahne panosu)",
+     "temsili": "TEK1 26.12 03:52 \"Hepsi kalsın\" (sahne panosu)"
+    }
+   }
+  },
+  {
+   "say": "Bursaya gönderilen annesine esnaf et ve ekmek vermedi. On",
+   "caption": "Bursa'ya gönderilen annesine esnaf et ve ekmek vermedi. On",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Bir Osmanlı çarşısı, 1897 gravürü (Bursa değil)",
+   "bolumler": [
+    {
+     "start": 96.2,
+     "end": 97.92,
+     "n": 3
+    },
+    {
+     "start": 97.92,
+     "end": 100.26,
+     "n": 5
+    },
+    {
+     "start": 100.4,
+     "end": 100.66,
+     "n": 1
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/193_carsi.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.2507,
+     0.0,
+     0.5893,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Çarşı sokağı, 1897 (temsilî) · Commons, kamu malı",
+    "kaynak": "Çarşı sokağı, 1897 (temsilî) · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 26.12 03:52 \"Hepsi kalsın\" (sahne panosu)",
+     "temsili": "TEK1 26.12 03:52 \"Hepsi kalsın\" (sahne panosu)"
+    }
+   }
+  },
+  {
+   "say": "yıllık kira borcu, ancak padişahın emriyle ödendi. Mustafanın",
+   "caption": "yıllık kira borcu, ancak padişahın emriyle ödendi. Mustafa'nın",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kanuni, 16. yüzyıl gravürü",
+   "bolumler": [
+    {
+     "start": 100.66,
+     "end": 101.94,
+     "n": 3
+    },
+    {
+     "start": 101.94,
+     "end": 104.64,
+     "n": 4
+    },
+    {
+     "start": 104.82,
+     "end": 105.22,
+     "n": 1
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/193_pagani.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.0906,
+     0.0,
+     0.9094,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Sultan Süleyman, Matteo Pagani, 16. yüzyıl · Commons, kamu malı",
+    "kaynak": "Sultan Süleyman, Matteo Pagani, 16. yüzyıl · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "renkli": "TEK1 26.12 03:52 \"Hepsi kalsın\" (sahne panosu)"
+    }
+   }
+  },
+  {
+   "say": "türbesi ise kardeşi İkinci Selim tahta çıkınca yapılabildi.",
+   "caption": "türbesi ise kardeşi İkinci Selim tahta çıkınca yapılabildi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "İkinci Selim, Nigârî minyatürü",
+   "bolumler": [
+    {
+     "start": 105.32,
+     "end": 106.32,
+     "n": 2
+    },
+    {
+     "start": 106.32,
+     "end": 108.5,
+     "n": 5
+    },
+    {
+     "start": 108.5,
+     "end": 109.36,
+     "n": 1
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/193_selim2.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.1177,
+     0.0,
+     0.9823,
+     1.0
+    ],
+    "odak_y": 0.3,
+    "baslik": "İkinci Selim, Nigârî, 16. yüzyıl · Topkapı Sarayı Müzesi, Commons, kamu malı (minyatür)",
+    "kaynak": "İkinci Selim, Nigârî, 16. yüzyıl · Topkapı Sarayı Müzesi, Commons, kamu malı (minyatür)",
+    "lisans": "Kamu malı",
+    "onay": {
+     "renkli": "TEK1 26.12 03:52 \"Hepsi kalsın\" (sahne panosu)"
+    }
+   }
+  },
+  {
+   "say": "Sizce Şehzade Mustafa tahta göz diken bir hain miydi, yoksa",
+   "caption": "Sizce Şehzade Mustafa tahta göz diken bir hain miydi, yoksa",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Şehzade Mustafa türbesinin içi, Bursa (günümüz)",
+   "bolumler": [
+    {
+     "start": 109.74,
+     "end": 111.48,
+     "n": 3
+    },
+    {
+     "start": 111.48,
+     "end": 112.6,
+     "n": 3
+    },
+    {
+     "start": 112.6,
+     "end": 114.78,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/193_turbe_ic.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.6017,
+     0.0,
+     0.9983,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Şehzade Mustafa Türbesi, Bursa (günümüz) · Dosseman, Commons",
+    "kaynak": "Şehzade Mustafa Türbesi, Bursa (günümüz) · Dosseman, Commons",
+    "lisans": "CC BY-SA 4.0",
+    "onay": {
+     "renkli": "TEK1 26.12 03:52 \"Hepsi kalsın\" (sahne panosu)"
+    }
+   }
+  },
+  {
+   "say": "ordunun ona duyduğu sevginin kurbanı mıydı? Düşüncelerinizi yorumlarda",
+   "caption": "ordunun ona duyduğu sevginin kurbanı mıydı? Düşüncelerinizi yorumlarda",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Yürüyen yeniçeri, 16. yüzyıl gravürü",
+   "bolumler": [
+    {
+     "start": 114.78,
+     "end": 116.2,
+     "n": 3
+    },
+    {
+     "start": 116.2,
+     "end": 118.12,
+     "n": 3
+    },
+    {
+     "start": 118.14,
+     "end": 119.4,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/193_yeniceri_yuruyen.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.0,
+     0.025,
+     1.0,
+     0.975
+    ],
+    "odak_y": 0.5,
+    "baslik": "Yeniçeri, Melchior Lorck, 1581 · Commons, kamu malı",
+    "kaynak": "Yeniçeri, Melchior Lorck, 1581 · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "renkli": "TEK1 26.12 03:52 \"Hepsi kalsın\" (sahne panosu)"
+    }
+   }
+  },
+  {
+   "say": "paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "caption": "paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Muradiye türbeleri, Bursa (günümüz)",
+   "bolumler": [
+    {
+     "start": 119.42,
+     "end": 120.44,
+     "n": 1
+    },
+    {
+     "start": 120.44,
+     "end": 122.5,
+     "n": 3
+    },
+    {
+     "start": 122.6,
+     "end": 124.38,
+     "n": 4
+    },
+    {
+     "start": 124.38,
+     "end": 125.28,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/193_muradiye.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.152,
+     0.0,
+     0.548,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Muradiye türbeleri, Bursa, 2007 · Dosseman, Commons",
+    "kaynak": "Muradiye türbeleri, Bursa, 2007 · Dosseman, Commons",
+    "lisans": "CC BY-SA 4.0",
+    "onay": {
+     "renkli": "TEK1 26.12 03:52 \"Hepsi kalsın\" (sahne panosu)"
+    }
+   }
+  }
+ ],
+ "notlar": []
+}
