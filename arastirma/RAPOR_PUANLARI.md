@@ -395,3 +395,9 @@ Dördü de "serbest portre/fabrika/soba görseli yok" dedi; dönem gazetelerinde
 2. Superagent (Base44) 8 — en ayrıntılı çelişki listesi, Mahidevran belgeleri; türbe görselini bulamadı
 3. ChatGPT 6 — iki kaynağa dayandı; HATA: Bayezid'in kaçışını 1561 yazdı
 4. Manus — dosya 2. bölümde kesik, puanlanmadı
+
+## #194 Dumlupınar (26.12.2026, Hesap 3; TBMM belgeleri, Çoban, Adaklı, Press 1955 açılarak karşılaştırıldı)
+1. Genspark 9 — 1955 kararını ve İsveç kaynaklarını buldu, ceza süresi çelişkisini gösterdi
+2. Superagent (Base44) 8,5 — TBMM ve akademik kaynakları doğru okudu, 1952 çan tatbikatını buldu; çok bölümü blog
+3. ChatGPT 4 — HATA: "91 ölü, 10 sivil" TBMM belgesinde yok; 1955 mahkûmiyetini kaçırdı
+4. Manus — dosya 3. bölümde kesik, puanlanmadı

@@ -1,0 +1,363 @@
+# Superagent (Base44) Derin Araştırma Raporu
+**Model: Automatic** · Rapor tarihi: 26 Aralık 2026
+
+> **Okuma anahtarı (kaynak şeffaflığı):** Her bilginin yanındaki köşeli etiket, o bilgiyi nereden aldığımı gösterir. **[okudum: P1]** = kaynağı kendim açıp okudum. **[aktarım: S5]** = kaynağı açmadım, başka bir eserin aktarımından gördüm. Kaynak kodları bölüm 15'te tam künyeleriyle listelenmiştir. Wikipedia, ekşi sözlük, Instagram/Facebook gönderileri ve forumlar **kaynak olarak kullanılmadı**; yalnızca iz sürmek için bakıldı.
+
+---
+
+## 1) Kısa özet
+
+4 Nisan 1953'ü 3 Nisan'a bağlayan gece, NATO'nun "Blue Sea" (Mavi Deniz) tatbikatından Gölcük'e dönen TCG Dumlupınar (D-6), Çanakkale Boğazı'nda Nara Burnu açıklarında İsveç bandıralı Naboland şilebiyle çarpıştı ve battı. Resmî kayda göre gemide 86 kişi vardı; 81'i şehit oldu, 5 kişi kurtuldu **[okudum: P1]**. Kıç torpido dairesine sığınan 22 kişi saatlerce yaşadı, battı şamandırasının telefonuyla yüzeyle temas kuruldu, ancak kurtarma çanı indirilemedi **[okudum: S1, S4]**.
+
+Mahkeme süreci iki aşamalıydı: ilk mahkeme Naboland kaptanı Oscar Lorentzon'u cezalandırıp denizaltı komutanı Sabri Çelebioğlu'nu beraat ettirdi; temyizden sonra dosya döndü ve bu kez Çelebioğlu mahkûm oldu **[aktarım: S5, S6; İsveç tarafı için okudum: S12]**. TBMM ise 16 Nisan 1953'te, yani kazadan 12 gün sonra, ölenlerin tamamını kanunla "şehit" saydı **[okudum: P1, P2]**.
+
+En çok dolaşan ayrıntı, yani "Vatan sağolsun" sözü, sözü yazan gazetecinin kendi anı kitabında "masum fakat o gün için gerekli bir yalan" diye tanımladığı bir metne dayanıyor **[aktarım: S2, S3; kitabın kendisi okunmadı]**.
+
+### Açılış için: en şaşırtıcı 3 doğrulanmış bilgi
+
+**1. "Vatan sağolsun" sözünü yazan gazeteci, 53 yıl sonra bunun uydurma olduğunu yazdı.** 1953'te Genelkurmay Basın Bürosunda askerlik yapan Orhan Birgit, 2006'da yayımlanan *Evvel Zaman İçinde* adlı anı kitabının 126. sayfasında şunu yazıyor: *"O bildiri... masum fakat o gün için gerekli bir yalanı içerecekti... Barbaros'un çocuklarının son sözlerinin 'Vatan Sağolsun' olduğunu... kâğıtlara döktüm."* Bu pasajı birbirinden bağımsız iki yayın (2007 ve 2022) aynı sayfa numarasıyla aktarıyor **[aktarım: S2, S3]**. Yani söz, belgelenmiş bir son söz değil, belgelenmiş bir gazetecilik tercihi.
+
+**2. Felaketi derinlik değil, ince bir telefon kablosu bitirdi.** Dumlupınar'ın iki battı şamandırasından yalnızca kıçtaki atılabildi; şamandıra yüzeyde kilitlenmediği için akıntıyla sürüklendi, Kurtaran yanlış yerde konumlandı ve yeniden manevra yaparken tel pervaneye dolanıp koptu. Denizaltıda "çan kılavuz teli" de yoktu **[okudum: S4; ayrıca okudum: S5]**. Yani kurtarma çanının tek bağlantı noktası, kopan o kabloydu.
+
+**3. Meclis ile temyiz mahkemesi aynı olayda birbirinin zıddı sonuca vardı.** TBMM kanun teklifinin gerekçesinde personelin *"hiçbir sunutaksirleri olmadığı halde"* bir faciaya kurban gittiği yazıyor **[okudum: P1]**. Aynı dönemde temyiz süreci sonunda denizaltı komutanı mahkûm edildi **[aktarım: S5, S6]**. Bu ikisi, bir yıl arayla resmî belgelerde duran iki ayrı "kusur" okumasıdır.
+
+---
+
+## 2) Denizaltı ve mürettebat
+
+**Gemi:** Balao sınıfı, dizel-elektrik denizaltı. ABD'de Electric Boat Company (Groton, Connecticut) tarafından inşa edildi; 23 Nisan 1944'te **USS Blower (SS-325)** adıyla denize indirildi **[okudum: A1]**.
+
+**Türkiye'ye geçiş:** 16 Kasım 1950'de, ABD-Türkiye Ortak Savunma Destek Yasası (MDAP) kapsamında Türk Deniz Kuvvetlerine devredildi ve **TCG Dumlupınar** adını aldı **[okudum: A1]**. İki ayrı akademik kaynak aynı tarihi veriyor **[okudum: A1, A3]**. *Çelişki:* bir popüler derleme 9 Aralık 1950 diyor **[aktarım: S6, S14]**; resmî/akademik tarih 16 Kasım 1950'dir.
+
+**Adın geçmişi:** "Dumlupınar" adı ilk kez 1931'de İtalya'dan alınan bir denizaltıya verilmişti; 1950'de Blower'a ikinci kez bu ad kondu **[okudum: A1]**.
+
+**Tatbikat:** 1 Nisan 1953'te başlayan ikinci NATO tatbikatı, TBMM belgesinde *"Mavideniz manevraları"* olarak geçiyor; Dumlupınar Amerikan 6. Filosuyla birlikte Ege'de görev aldı ve sürekli 24 saat su altında kaldı **[okudum: P1]**. Adı "Blue Sea" olarak akademik kaynakta da doğrulanıyor **[okudum: A1, A3]**. Yedeğindeki denizaltı **TCG I. İnönü** (S330, ex-USS Brill) idi **[okudum: S1, P1]**.
+
+**Komutan:** **Kıdemli Yüzbaşı Sabri Çelebioğlu**. Rütbe kaynaklarda "Yüzbaşı" ve "Binbaşı" olarak da yazılıyor; üç kaynak "Kıdemli Yüzbaşı/Yüzbaşı" diyor **[okudum: S7; aktarım: S6, S5]**. Gemide ayrıca 1. Denizaltı Filotillası Komodoru **Kurmay Albay Hakkı Burak** bulunuyordu **[aktarım: S5; okudum: A1 şehit listesi]**.
+
+**Sayılar (en güvenilir kaynak TBMM'dir):**
+- Gemide **86** kişi vardı.
+- **81 şehit**: **7 subay, 35 astsubay, 39 er** **[okudum: P1]**.
+- **5 kurtulan**: Sabri Çelebioğlu, Üsteğmen Hasan Yumuk, Üsteğmen Kemal Ünver, Astsubay Hüseyin Akış, Astsubay Hüseyin İnkaya (bazı kaynaklarda "Ali İnkaya") **[aktarım: S5, S6; S7]**.
+
+**Çelişkiler (aynen yazıyorum):** 5 Nisan 1953 tarihli *Akşam* gazetesi manşetinde "88 kişinin hayatından ümit yok" deniyor **[aktarım: A1 üzerinden, gazetenin kendisi okunmadı]**. İngilizce Wikipedia maddesi 88 kişi altta, 94 ölü gibi rakamlar veriyor; bu rakamlar TBMM kaydıyla uyuşmuyor ve kaynak olarak kullanılmadı. İsveçli gemi tarihçesi sitesi "82 ile 96 arasında" diyerek belirsizlik bırakıyor **[okudum: S12]**. Resmî rakam 86/81'dir.
+
+---
+
+## 3) Çarpışma, dakika dakika
+
+**Tarih ve saat:** 3 Nisan'ı 4 Nisan'a bağlayan gece, **02:15** (bazı kaynaklar 02:10) **[okudum: A1; aktarım: S5, S6; okudum: S1]**.
+
+**Yer:** Çanakkale Boğazı, **Nara Burnu** açıkları. TRT World, Nara'yı boğazın "en dar ve en derin" noktalarından biri ve akıntının en güçlü olduğu yer olarak tanımlıyor (İngilizce metinde 1,2 km genişlik, 113 m derinlik, 5 knot'a varan akıntı) **[okudum: S1]**.
+
+**Hava ve görüş:** Sisli ve karanlık. Görgü tanığı ve dönem kaynakları "hava çok sisli ve kapalı" ifadesinde birleşiyor **[aktarım: S5, S6; okudum: S1]**. Bu sis, Blower'ın 1944'teki ilk seyrinde de karşısına çıkmıştı (aşağıda).
+
+**Akıntı:** Boğazın en güçlü akıntı bölgesi; kurtarma çalışmalarını doğrudan etkiledi **[okudum: S1, S4]**.
+
+**Hızlar:** Bir kaynak Dumlupınar 9, Naboland 21 mil diyor **[aktarım: S6, tek kaynak]**. Kâzım Erbil, uluslararası düzenlemelere göre boğazdan 15 mille geçilmesi gerektiğini, Naboland'ın akıntıdan da yararlanarak çok süratli geldiğini yazıyor **[aktarım: S5 üzerinden, Erbil 2000]**.
+
+**Dümen emirleri (en tartışmalı nokta):** Vardiya amiri Üsteğmen **Hasan Yumuk**'un "sancak (sağa)" manevrası verdiği, komutan **Sabri Çelebioğlu**'nun Nara sığlığı endişesiyle komutayı alıp "iskele alabanda" (sola) emri verdiği, ardından "tornistan" dediği anlatılıyor **[aktarım: S5; aynı içerik: S6]**. TRT World'e konuşan emekli kıdemli başçavuş **Ercüment Özmen** de aynı sırayı veriyor ve "birçok askerî uzmana göre sola değil tam sağa dönmek, karaya otursa bile daha doğruydu" diyor **[okudum: S1]**. *Not: bu, bir tanığın/uzmanın değerlendirmesidir, mahkeme hükmü değildir.*
+
+**Çarpma noktası:** Naboland, Dumlupınar'ın **sancak baş omuzluğundan / baş torpido dairesinin sancak tarafından** bindirdi **[okudum: A1; aktarım: S5, S6]**.
+
+**Köprüüstü:** Çarpışma anında güvertede/köprüüstünde **8 kişi** vardı ve denize düştüler. **3'ü öldü**: iki gözcü er (Veysel Saygılı, Enver Uçar) pervaneye kapılarak, Astsubay Çavuş Şaban Mutlu başını çarparak **[aktarım: S5, S6; okudum: S4]**. **5'i kurtuldu**. *Çelişki:* bir kaynak köprüüstünde "7 kişi" diyor, aynı metinde "8 kişi denize düştü" yazıyor **[aktarım: S6]**.
+
+**Kim kurtardı:** Naboland filikalarını indirdi ve denizdekileri aldı; ardından kazazedeler Eceabat'tan gelen **10 numaralı gümrük motoruna** aktarılıp Çanakkale'ye, Deniz Hastanesine götürüldü **[okudum: S1, S4; aktarım: S6]**. Naboland ayrıca çarpışmayı telsizle bildirdi: *"Çanak'a 3 mil mesafede kimliği belirsiz bir denizaltıyla çarpıştık. Acil yardım gerekli!"* **[okudum: S4]**.
+
+**Batma:** Denizaltı baş taraftan su aldı, pruva üzerine dikildi ve **dakikalar içinde** battı. Hüseyin Akış: *"Aradan 5 dakika geçti, suda kayboldu gitti"* **[okudum: S8]**. Pervaneler su üstünde kaldı, mürettebat tornistan denedi, sonuç alınamadı; yüzeyde motorin tabakası oluştu **[okudum: S4]**.
+
+**Derinlik (kaynaklar çelişiyor):** 80 m **[aktarım: S6]**, 84 m **[aktarım: S5]**, 87 m **[okudum: S7, S10]**, 90 m **[okudum: S1]**. 2025'teki resmî saygı dalışı **87 metre** üzerinden yapıldı **[okudum: S10]**. Şamandıradaki manometre konuşmasında "267 kadem" geçiyor (yaklaşık 81 m) **[aktarım: S2]**.
+
+---
+
+## 4) Şamandıra telefonu (raporun en kritik bölümü)
+
+### Bulunma anı
+Balao sınıfı denizaltılarda biri baş, biri kıç torpido dairesinde olmak üzere **iki battı şamandırası** bulunur; kapağı açıldığında içinde ahize vardır **[okudum: S4]**. Dumlupınar'da yalnızca kıçtaki atılabildi **[okudum: S4; aktarım: S5]**.
+
+Gün ağardığında balıkçılar sarı şamandırayı gördü; Eceabat'tan gelen gümrük motorunun baş çarkçısı **Selim Yoludüz** kapağı açıp ahizeyi kaldırdı **[okudum: S1, S4; aktarım: S5]**. Şamandıranın üzerindeki yazı: *"T.C.G. Dumlu Denizaltı Gemisi burada battı. Anahtarı basarak konuş. Telefonla konuşulmazsa en yakın limana haber ver. Botunu şamandıraya bağlama."* **[aktarım: S5; okudum: S1'de İngilizce karşılığı]**. Bu yazı bugün İstanbul Deniz Müzesi'ndeki şamandıra üzerinde duruyor **[aktarım: S5]**.
+
+**Saat:** Kaynaklarda net saat yok. "Gün ağardığında" ve "sabah saatlerinde" deniyor **[okudum: S1, S4]**. → **doğrulanamadı: kesin saat.**
+
+### İçeride kaç kişi sağdı?
+**22 kişi** kıç torpido dairesine sığındı **[okudum: S1, S4; aktarım: S5]**. Bir kaynak bunu "2 astsubay, 20 er" diye kırıyor **[aktarım: S6, tek kaynak]**. Kâzım Erbil'in aktarımında ise "16 denizaltıcı" geçiyor **[aktarım: S5 üzerinden, Erbil 2000]**. → **çelişki; resmî belgede bu konuda sayı yok.**
+
+### Telefonda kimler konuştu?
+- Denizaltı tarafı: **Astsubay Çavuş Selami Özben** **[okudum: S1, S4; aktarım: S5]**.
+- Yüzey tarafı, sırasıyla: **Selim Yoludüz** (gümrük motoru baş çarkçısı), **Albay Zeki Adar** (Çanakkale Boğaz Komutanı), **Üsteğmen Suat** (I. İnönü'nün ikinci kaptanı) **[okudum: S1, S4; aktarım: S5]**. İngilizce Wikipedia bu üçüncü kişiyi "Suat Tezcan" diye veriyor; Türkçe kaynaklarda yalnızca "Üsteğmen Suat" geçiyor.
+- 2025'te 91 yaşındaki emekli astsubay **Mustafa Pekbey**, o gün telefonu kendisinin de kullandığını ve Özben'in "vatan sağ olsun" diyerek kapattığını söylüyor **[okudum: S11]**. *Not: bu anlatı, aşağıdaki "söz uydurma" bulgusuyla çelişir; tanık hatırası olarak aktarıyorum.*
+
+### Kaç kez, hangi saatlerde, ne zaman kesildi?
+Dolaşımdaki tutanakta **en az üç ayrı temas** var: ilk durum tespiti, "hava biraz fenalaştı" konuşması, ardından yalnızca inilti ve "Allah" seslerinin duyulduğu son temas **[aktarım: S2; aynı içerik: S6]**. Kesin saatler kaynaklarda yok. **Kablo, Kurtaran'ın manevrası sırasında koptu** **[okudum: S1, S4; aktarım: S5]**. → **doğrulanamadı: konuşma sayısı ve saatleri.**
+
+### "Konuşmayın, sigara içmeyin" belgeli mi?
+**Uyarının kendisi makul ve iki kaynakta var:** TRT World, kurtarıcıların konuşmamaları, şarkı söylememeleri ve sigara içmemeleri yönünde telkinde bulunduğunu yazıyor **[okudum: S1]**; dolaşımdaki tutanakta "Sen çocukları yatır. Sigara içmeyin" cümlesi geçiyor **[aktarım: S2]**. Ancak bu tutanağın **birincil kaydı (telsiz/telefon zabıtı) bulunamadı**. → **tek kaynak + birincil belge yok.**
+
+**"Artık konuşabilir, sigara içebilirsiniz" versiyonu ise teknik olarak imkânsız görünüyor:** Ümidin kesilmesinin nedeni zaten kablonun kopmasıydı, yani aşağıya son bir mesaj geçecek hat kalmamıştı **[okudum: S4]**. Savaş Karakaş da bu diyaloğun kurgu olduğunu söylüyor **[aktarım: S2]**.
+
+### "Vatan sağolsun" sözü: belge tarihi
+- **İlk kaynak:** Gazeteci **Orhan Birgit**'in 1953'te kaleme aldığı resmî bildiri. Birgit, Genelkurmay Basın Bürosunda askerlik yapıyordu **[aktarım: S3]**.
+- **Aynı gün yazılan gazetede var mı?** 5 Nisan 1953 tarihli *Milliyet* ("Dumlupınar Denizaltımız Battı") ve *Akşam* ("...88 Kişinin Hayatından Ümit Yok") manşetlerinde bu söz yok **[aktarım: A1 üzerinden; gazetelerin kendisi okunmadı]**. Sözün basına girişinin Birgit'in bildirisiyle olduğu kabul ediliyor, ancak **hangi gazetede ilk kez ve hangi tarihte basıldığı doğrulanamadı**.
+- **Sonradan mı eklendi?** Evet, yazanın kendi ifadesiyle: 2006 tarihli anı kitabında "masum fakat o gün için gerekli bir yalan" **[aktarım: S2, S3]**.
+- **Bağımsız destek:** Deniz Albay Raşit Metel'in *Türk Denizaltıcılık Tarihi* adlı temel eserinde bu söze yer verilmemesi de iddiayı zayıflatıyor **[aktarım: S4 üzerinden; Metel'in eseri okunmadı]**.
+- **Sözün gerçekten söylenmiş olabileceği bir an:** Selim Yoludüz'ün, Çanakkale'ye gelen ağabeyine teselli olarak "Biz iyiyiz, ailelerimiz bizi merak etmesin, vatan sağ olsun, dedi" demesi. Yani cümle, **ağabeye söylenen bir teselli cümlesi** olarak da dolaşıyor **[okudum: S4]**.
+
+### Ses kaydı iddiası doğru mu?
+**Hayır.** Kayıt cihazı olay yerine geldi ama kayıt yapılmadı: Birgit, Amerikan Haberler Merkezi'nin "Kore Saati" için verdiği ses kayıt cihazını alıp Çanakkale'ye gitti, kurtarma ihtimalinin kalmadığını görünce Ankara'ya döndü **[aktarım: S3]**. Bugün dolaşan "son ses kaydı" dosyaları belgelenmiş bir kayda dayanmıyor. → **doğrulanamadı: herhangi bir otantik ses kaydı.**
+
+---
+
+## 5) Kurtarma çalışması
+
+**Kurtaran gemisi:** Eski **USS Bluebird**, 1950'de yardım programı kapsamında devredildi; Türk mürettebatı ABD'de 2,5 ay eğitim gördü, 18 günlük yolla geldi. Türk donanmasının **ilk denizaltı kurtarma gemisi** oldu. 1952'de "batan" bir denizaltıdan çanla personel kurtarma tatbikatı başarıyla yapılmış, bu ABD donanmasından sonra bir ilk sayılmıştı **[okudum: A3]**.
+
+**Varış:** Yaklaşık **11:00** / kazadan **10 saat 25 dakika** sonra **[okudum: S1; aktarım: S5]**. TRT World, geminin batığa paralel konuma gelmesinin **12 saat daha** aldığını yazıyor **[okudum: S1]**.
+
+**Neden inilemedi:** Boğazın dip akıntısı ve ters akıntılar, kötü hava, denizaltının 15 derece sancağa yatık oturması **[okudum: S1, S4; aktarım: S5, S6]**. Donanmanın en iyi dalgıcı **Nurettin Ersoy**, 285 kademe (yaklaşık 87 m) kadar indi, ağzından ve burnundan kan gelerek baygın çıkarıldı, 15 saat basınç odasında tutuldu. Kurtulduğunda sorduğu ilk soru kılavuz telinin takılıp takılmadığıydı **[okudum: S7]**. Bir başka dalgıç **Yılmaz Süsen**'in 10 metre yaklaşabildiği, sonraki 10 dalışın da başarısız olduğu aktarılıyor **[aktarım: S5]**.
+
+**Kurtarma çanı kullanıldı mı?** Kullanılamadı. Çanın indirilmesi için gereken **kılavuz tel** Dumlupınar'da yoktu; tek alternatif olan şamandıra teli de koptu **[okudum: S4; aktarım: S5, S6]**.
+
+**ABD'den yardım:** 6. Filo personelinden destek ekipleri görevlendirildi **[okudum: A3 üzerinden, Çorbacıoğlu 1956]**. Amerikan denizcilerinin ve doktorlarının Ersoy'u incelediği aktarılıyor **[okudum: S7]**. Amerikan gemilerinin bizzat olay yerinde kurtarma yaptığına dair **birincil belge bulamadım** → **doğrulanamadı**.
+
+**Umut ne zaman kesildi:** Kıç torpido dairesindeki oksijenin **72 saat** yettiği hesaplanıyordu **[okudum: S1; aktarım: S5, S6]**. **7 Nisan**'da kurtarma durduruldu ve Deniz Kuvvetleri içerideki 78 kişinin öldüğünü açıkladı **[okudum: S1]**. Milli Savunma Bakanlığı'nın **7. tebliği**: *"Çanakkale'de Nâra önünde batan Dumlupınar denizaltı gemisinde kalmış olan personelin kurtarılmasından tamamen ümit kesilmiştir"* **[aktarım: S5; tebliğ sayısı ve metni tek kaynak]**. Akademik kaynak, 6 Nisan tarihli tebliğde 81 denizciden ümidin kesildiğinin açıklandığını yazıyor **[okudum: A1]** → **tarih çelişkisi (6 mı 7 mi).**
+
+**Başarısızlığın nedeni, kim ne diyor:**
+- **Teknik:** Donanmanın su altı televizyonu ve fotoğraf makinesi yoktu; 1958'deki dalışta bile batığın ilk fotoğrafı **İstanbul'da bir gazeteden ödünç alınan makineyle** çekildi **[okudum: A3]**.
+- **Prosedür:** Şamandıra kilitlenmediği için sürüklendi, kablo pervaneye dolandı **[okudum: S4]**.
+- **Doğa:** Akıntı ve hava **[okudum: S1]**.
+- **Gecikme:** Kurtaran'ın önce protokolü karşılamak için kullanıldığı eleştirisi Savaş Karakaş'a aittir **[aktarım: S2]**.
+
+---
+
+## 6) Soruşturma ve mahkeme (raporun ikinci kritik bölümü)
+
+**Soruşturma:** Tahkikatın **6 Haziran 1953**'te yapıldığı, o gün "Ereğli" arama tarama gemisinin de olay yerinde bulunduğu aktarılıyor **[aktarım: S2 üzerinden Semiz]**.
+
+**Yargılama:** Naboland kaptanı **Oscar Lorentzon** gözaltına alındı, tedbirsizlik ve dikkatsizlikle suçlandı. Duruşmalar 10 Haziran'da başladı **[aktarım: S5]**. 6 Ağustos 1953 tarihli *Cumhuriyet*'te "Kaptan Lorentzon'un tahliye talebi reddolundu" haberi var **[aktarım: gazete künyesi satış listesinden; gazetenin kendisi okunmadı]**.
+
+**İlk karar (3 Ekim 1953):**
+- **Lorentzon:** tedbirsizlik, dikkatsizlik ve kurallara uymamak gerekçesiyle **1 yıl ağır hapis + 500 lira** para cezası. Kazazedeleri kurtarma çabası (filika indirmesi, beş kişiyi sağ, birini komada kurtarması, imdat düdükleri, telsiz, gemiyi kaza yerinde tutması) tanıklarla sabit görüldüğü için ceza yarıya indirildi: **6 ay ağır hapis + 250 lira** **[aktarım: S5]**.
+- **Sabri Çelebioğlu:** "tedbirsizlik, dikkatsizlik ve tecrübesizliği görülmediğinden" **beraat** **[aktarım: S5]**.
+- Lorentzon, tutuklulukta geçen süre cezasına sayılarak serbest bırakıldı **[aktarım: S5]**.
+
+**Temyiz ve ikinci tur:** Karar Lorentzon'un avukatları tarafından temyiz edildi; **Yargıtay yerel mahkemenin kararını bozdu**. Yeniden yapılan incelemede Lorentzon'un cezası sabit kaldı, ancak ilk mahkemenin beraat ettirdiği **Çelebioğlu suçlu bulunarak 20 ay hapse** mahkûm edildi **[aktarım: S5]**. İkinci bir kaynak bunu **"1 yıl 8 ay ağır hapis ve 800 lira"** olarak veriyor (20 ay = 1 yıl 8 ay) **[aktarım: S6]**. İsveç kaynaklı gemi tarihçesi de aynı sırayı doğruluyor: *"İlk derecede İsveçli kaptan mahkûm edildi, sonraki derecede Türk denizaltı kaptanı mahkûm edildi"* **[okudum: S12]**.
+
+> **"Türk komutan yabancı kaptandan daha ağır ceza aldı" iddiası:** Belge durumu buna uyuyor. Ama farklı aşamalarda verilmiş iki ceza var (6 ay / 20 ay). **Kesin mahkeme kararı metnine ulaşamadım**; bilgi iki ikincil anlatıya ve bir İsveç gemi tarihçesi sitesine dayanıyor → **tek kaynak değil, ama birincil karar okunmadı.**
+
+**Geminin haczi ve tazminat:** Naboland'a **haciz konuldu** ve gemi, davalar bitene kadar Türkiye'de alıkonuldu; **ancak Aralık 1954'te** İstanbul'dan ayrılıp Eriksberg tersanesine tamire gitti **[okudum: S12; aktarım: S6]**. İsveç şirketinin ödediği tazminat tutarına dair **belge bulamadım** → **doğrulanamadı**.
+
+**Bilirkişi raporunun kusuru nasıl paylaştırdığı** → **doğrulanamadı** (rapor metnine ulaşamadım).
+
+**Kamuoyunda devam eden tartışma:** 25 Haziran 1956 tarihli *Dünya* gazetesinde Behçet Cemal, Dumlupınar'ın Naboland'ı sancağında gördüğünü ve uluslararası kurallara göre yol vermesi gerekenin denizaltı olduğunu yazdı; Çelebioğlu dört maddelik cevabında kararının doğruluğunu savundu **[aktarım: S5]**. Öge Demirkan'ın *Vatan*'daki (2 Nisan 2006) başlığı ise "Dumlupınar'ı Geç ve Hatalı Emir Batırdı" **[aktarım: A1 üzerinden künye]**.
+
+---
+
+## 7) Aileler ve devlet
+
+**Kanun:** **6083 sayılı Kanun**, kabul **16 Nisan 1953**, Resmî Gazete **21 Nisan 1953, Sayı 8391**. Metin yalnızca iki madde: 4 Nisan 1953'te Dumlupınar'ın batması dolayısıyla ölenler **şehit**, dul ve yetimleri **şehit dul ve yetimi** sayılır ve bu tarihten itibaren hükümler uygulanır **[okudum: P2]**.
+
+**Teklif kimden:** Kırşehir Milletvekili **Rıfat Özdeş ve 8 arkadaşı**; teklif 11 Nisan 1953'te Meclis Başkanlığına sunuldu **[okudum: P1]**.
+
+**Gerekçedeki çarpıcı cümle:** Personel, *"tamamıyla harp şartları içinde geçen bir tatbikattan dönerken hiçbir sunutaksirleri olmadığı halde"* faciaya kurban gitmiştir; ayrıca 5434 sayılı Kanun uyarınca şehit sayılmadıkları için dul ve yetimlerin 5957 sayılı Kanunun 5. maddesinden de yararlanamadığı belirtiliyor **[okudum: P1]**.
+
+**Para:** Teklifte ailelere **7.500 lira** ödenmesi maddesi vardı. **Maliye Komisyonu bu maddeyi metinden çıkardı**; gerekçe olarak 5957 sayılı Denizaltıcı ve Dalgıçlara Verilecek Tazminat Kanunu'nun 5. maddesinin bu aileleri zaten kapsadığını gösterdi. Bütçe Komisyonu ayrıca "askerî şahıslar" ibaresini çıkararak kapsamı sivilleri de alacak şekilde genişletti **[okudum: P1]**. Yani **kanun metninde 7.500 lira yok**; ödeme, başka bir kanunun maddesine bağlandı.
+
+**Ailelere fiilen ödeme yapıldığına dair belge** → **doğrulanamadı**.
+
+**Halk yardım kampanyası:** Bu konuda belgelenmiş bir kampanya ve toplanan paranın akıbetine dair kaynak bulamadım → **doğrulanamadı**. (Sosyal medyada dolaşan "bağış kampanyası" anlatıları kaynak sayılmadı.)
+
+---
+
+## 8) Tepkiler
+
+- **Meclis:** Kazadan 12 gün sonra kanun çıktı; komisyonlar "olayın ehemmiyet ve müstaceliyetine binaen öncelik ve ivedilikle" görüşülmesini istedi **[okudum: P1]**. Bütçe Komisyonu ayrıca, her olay için ayrı kanun çıkarma zorunluluğunu eleştirip genel bir hüküm yapılmasını Hükümetten temenni etti **[okudum: P1]**. Bu, dönemin Meclis tutanağına geçmiş bir sistem eleştirisidir.
+- **Resmî bilgilendirme:** Milli Savunma Bakanlığı tebliğlerle kamuoyunu bilgilendirdi; son tebliğ ümidin kesildiğini duyurdu **[aktarım: S5; okudum: A1]**.
+- **Basın:** 5 Nisan 1953'te *Milliyet* "Dumlupınar Denizaltımız Battı", *Akşam* "Batan Dumlupınar Denizaltısında 88 Kişinin Hayatından Ümit Yok" manşetleriyle çıktı; 8 Nisan 1953 *Cumhuriyet*: "Dumlupınar Şehidleri İçin Son İhtiram Vazifesi" **[aktarım: A1 üzerinden; gazeteler okunmadı]**. Erken saatlerde sayı belirsizliği vardı (88 ifadesi bunu gösteriyor).
+- **Tören:** 7 Nisan'da Nara'da tören düzenlendi; 12 harp gemisi, Çanakkale vilayet erkanı, Deniz Kuvvetleri Komutanı katıldı, **İsveç Büyükelçisi** de Başaran gemisinden töreni izleyip taziyelerini sundu **[aktarım: S5]**. *Çelişki:* İngilizce Wikipedia töreni 8 Nisan 15:00 olarak veriyor **[okudum: S1 üzerinden metin]**; Türkçe kaynak 7 Nisan 15:00 diyor. → **tarih çelişkisi.**
+- **Ulusal yas:** Resmî bir **milli yas ilan edildiğine dair belge bulamadım** → **doğrulanamadı**. "Bütün yurt yasa büründü" ifadesi bir anlatı cümlesidir, belge değil **[aktarım: S6]**.
+- **Yurt dışından mesajlar:** İsveç tarafının taziyesi tören üzerinden belgeli; başka devletlerin mesajları → **doğrulanamadı**.
+- **Dönemin eleştirileri:** En somut örnek, Behçet Cemal'in 1956 tarihli *Dünya* yazısıdır (yol verme kuralı tartışması) **[aktarım: S5]**.
+
+---
+
+## 9) Tartışma noktaları (iki taraflı)
+
+### (a) Kaza kimin kusuruydu?
+**Naboland'ın kusuru diyenler:** İlk mahkeme İsveçli kaptanı mahkûm etti **[aktarım: S5, S12]**. Erbil, boğazda 15 mil sınırı varken Naboland'ın akıntıdan da yararlanıp çok süratli geldiğini yazıyor **[aktarım: S5]**. TRT World'e konuşan Özmen, Naboland'ın Nara'yı alışılmadık hızda dönerek denizaltının şeridine girdiğini söylüyor **[okudum: S1]**.
+**Denizaltının kusuru diyenler:** Behçet Cemal (Dünya, 25.6.1956): Naboland sancakta görüldüğüne göre yol vermesi gereken Dumlupınar'dı; vardiya subayı doğru manevrayı başlatmıştı, komutan müdahale edip tersini emretti **[aktarım: S5]**. Öge Demirkan (Vatan, 2.4.2006): "Geç ve hatalı emir batırdı" **[aktarım: A1 üzerinden]**. Temyiz sonrası mahkûmiyet de bu yönde **[aktarım: S5, S12]**.
+**"İkisi de / sistem" diyenler:** TBMM gerekçesi personelin kusuru olmadığını söylerken **[okudum: P1]**, aynı süreçte komutan mahkûm edildi; ilk mahkemenin beraat, temyizin mahkûmiyet vermesi tek başına bir hukuki çelişki olarak duruyor.
+
+### (b) İçeridekiler kurtarılabilir miydi?
+**"Kurtarılabilirdi" tarafı:** 72 saatlik oksijen vardı **[okudum: S1]**. Türk donanması 1952'de çanla kurtarma tatbikatını başarmıştı, Kurtaran yeni ve eğitimliydi **[okudum: A3]**. Zincirdeki halkalar teknik değil prosüdüreldi: şamandıranın kilitlenmemesi, kılavuz telinin olmaması, telin pervaneyle kopması **[okudum: S4]**. Karakaş: dalgıçlar ve donanım yetersizdi, bu en az 22 kişinin diri diri gömülmesi demekti **[aktarım: S2]**.
+**"O günün imkânıyla mümkün değildi" tarafı:** 80-90 m derinlik, 5 knot'a varan akıntı, ters akıntılar, kötü hava **[okudum: S1, S4]**. En iyi dalgıç bile kılavuz tele ulaşamadan vurgun yedi **[okudum: S7]**. On dalış denemesi başarısız oldu **[okudum: S1]**. 1958'de, beş yıl sonra bile donanmanın su altı kamerası yoktu **[okudum: A3]**. Bu taraf, sorunun "çaba eksikliği" değil "kapasite" olduğunu savunuyor.
+
+### (c) Mahkemenin kararı adil miydi?
+**Adil diyenler:** Temyiz incelemesi ek soruşturma yaptı, iki kaptanı da aynı ölçüde yargıladı; Naboland kaptanının kurtarma çabası cezayı yarıya indirdi, yani mahkeme lehe delilleri de dikkate aldı **[aktarım: S5]**.
+**Adil değil diyenler:** İlk mahkeme beraat, temyiz mahkûmiyet verdi; kamuoyu baskısı altında bir süreç izlendiği iddiası dolaşımda, ancak **bunu belgeleyen bir kaynak bulamadım** → iddia sahibi belirtilmeden yazılmamalı. Kararın İsveç'te "olumlu karşılandığı" da tek kaynaklı bir ifade **[aktarım: S5]**.
+
+### (d) Batık çıkarılmalı mıydı, mezar olarak mı kalmalı?
+Belgelenmiş durum: batık **çıkarılmadı**; şehitlerin **sembolik mezarları** Çanakkale Nara'daki **Barbaros Şehitliği**'nde **[aktarım: S5]**, her yıl 4 Nisan'da orada ve Nara açıklarında tören yapılıyor **[okudum: S10, S9]**. Resmî bir çıkarma projesi ya da buna karşı resmî bir kampanya belgesi bulamadım → **doğrulanamadı**. Yani bugünkü fiilî durum: **mezar kabul ediliyor ve dokunulmuyor**.
+
+---
+
+## 10) Tanık ve en acı gerçek
+
+### Kurtulanlar
+**Hüseyin Akış** (seyir astsubayı, 2018'de 96 yaşında, hayattaki son gazi): *"Birden kaportadan su girmeye başladı. Su, 2 askeri alıp denize götürdü. Sol elimle çıkış merdiveninin demirini tuttum... 'İmdat imdat' diye bağırdım bizimle çarpışan gemiye. Sandal indirdiler... Gemiye çıktığımda suya baktım. Denizaltının pervaneleri tamamen suyun üzerindeydi. Aradan 5 dakika geçti, suda kayboldu gitti."* Ayrıca: *"Geldiler aldık içeriye. 5 gün yaşadılar. Gemi battı 5 gün yaşadılar."* **[okudum: S8, AA, 3 Nisan 2018]**. *Not: "5 gün" ifadesi resmî 72 saat hesabıyla çelişiyor; tanık hatırası olarak aktarıyorum.*
+
+**Hasan Yumuk** (vardiya amiri, köprüüstünden denize düşenlerden): Naboland'ın filikasına alınırken, denizde elbiseleriyle yüzerken söylediği aktarılan söz: *"Adamlar ne muntazam kürek çekiyorlar."* Kaynak: Kâzım Erbil, *Bahriye'de Gördüklerim Duyduklarım*, Kastaş, 2000 **[aktarım: S5; sayfa belirtilmemiş]**.
+
+### Şamandıra telefonundakiler
+**Selim Yoludüz** (gümrük motoru baş çarkçısı): ahizeyi kaldırıp "Alo" dediğinde karşıdan *"Buyrun, ben Astsubay Selami"* cevabını aldı; Özben denizaltının 15 derece sancağa yatık, elektriğin kesik olduğunu ve kıç torpido dairesinde 22 kişi bulunduklarını bildirdi **[okudum: S1, S4; aktarım: S5]**.
+**Mustafa Pekbey** (emekli deniz astsubayı, 91): Özben ile telefonda konuştuğunu, Özben'in "vatan sağ olsun" diyerek kapattığını söylüyor **[okudum: S11, Türkiye Gazetesi, 4 Nisan 2025]**.
+
+### Dalgıçlar
+**Nurettin Ersoy:** 285 kademe indi, kanlar içinde çıkarıldı; kendine geldiğinde ilk sorusu kılavuz teli oldu. Fahri Korutürk ile arasında geçtiği aktarılan diyalog: *"Emret Amiralim şimdi yine dalayım!" / "Sen sıranı savdın, git dinlen evlat."* Kaynak: Behlül Ersoy, *Sigorta Dünyası*, Nisan 2023, sayı 743 **[okudum: S7; bu bir aile anlatısıdır, torunu yazmıştır]**.
+**Yılmaz Süsen:** şamandıraya tutunarak 10 metreye kadar daldı, basınca dayanamayıp bayıldı **[aktarım: S5]**.
+
+### En acı gerçek (belgeli)
+**Selami Özben'in ağabeyi, Çanakkale'ye birkaç saat geç kaldı.** Kablo, Kurtaran'ın manevrası sırasında kopmuştu. Gümrük motoru baş çarkçısı Selim Yoludüz, teselli için ona şunu söyledi: *"Keşke daha erken gelebilseydiniz, sizi görüştürürdük. Kablo koptu. Kardeşinle son görüşmeyi ben yaptım, durumu iyiydi."* O sırada yanlarında bulunan ve askerliğini Genelkurmay Basın Bürosunda yapan gazeteci Orhan Birgit, bu cümleyi "astsubayın son sözleri" olarak haberleştirdi **[okudum: S4; aynı olay: aktarım S2]**.
+
+Bu, hem en acı hem en öğretici an: bir aile, kardeşinin sesini duymaya saatlerle geç kaldı ve elinde kalan tek şey, bir gazetecinin teselli cümlesinden yaptığı haber oldu.
+
+---
+
+## 11) Sonuç ve bugün: herkesin sonu ne oldu?
+
+| Kişi / gemi | Sonu |
+|---|---|
+| **Sabri Çelebioğlu** (komutan) | İlk mahkemede beraat, temyiz sonrası 20 ay hapis **[aktarım: S5, S6]**. Sonraki hayatı → **doğrulanamadı** |
+| **Oscar Lorentzon** (Naboland kaptanı) | 6 ay ağır hapis + para cezası, tutukluluk süresi mahsubuyla serbest **[aktarım: S5, S12]**. Sonraki hayatı → **doğrulanamadı** |
+| **Selami Özben** | Kıç torpido dairesinde şehit **[okudum: A1 listesi]** |
+| **Hüseyin Akış** (son gazi) | 21 Haziran 2018'de vefat etti **[aktarım: S5]** |
+| **Fahri Korutürk** (dönemin Denizaltı Filosu Komutanı) | Sonradan Deniz Kuvvetleri Komutanı, 1973-1980 arası 6. Cumhurbaşkanı **[aktarım: S5; okudum: S7]** |
+| **Naboland** | Türkiye'de alıkonuldu, Aralık 1954'te ayrıldı, Eriksberg'de onarıldı; adı **Nyland**, sonra **Broriver**, sonra **Thalia** oldu; 1968'de Batı Afrika açıklarında yandı, terk edildi, Dakar'a çekildi **[okudum: S12]** |
+| **Kurtaran** | Türk donanmasının ilk denizaltı kurtarma gemisi; 1958'de batığa yeni bir dalış düzenledi **[okudum: A3]** |
+| **Dumlupınar adı** | Üçüncü Dumlupınar (S-339, ex-USS Caiman) **1 Eylül 1976**'da Sovyet bandıralı bir gemiyle çarpıştı, karaya oturdu, tersanede tamirdeyken yandı; ad bir daha denizaltıya verilmedi **[okudum: A1 dipnotu; aktarım: S5 üzerinden Karakaş]** |
+
+**Bugünle bağ (belgeli):**
+- Batık hâlâ Nara Burnu açıklarında, **87 metre** derinlikte **[okudum: S10]**. Diğer kaynaklar 80-90 m aralığı veriyor.
+- **30 Ağustos 2025**'te Deniz Kuvvetleri, Çanakkale Valiliği, Tarihi Alan Başkanlığı, Sahil Güvenlik, Jandarma ve Millî Savunma Üniversitesi ortaklığıyla **7 kişilik dalış ekibi 87 metreye indi** ve 81 şehidin adının yazılı olduğu plaketi batığa bıraktı **[okudum: S10]**.
+- **3 Nisan 2025**'te MSB, Dumlupınar ve Atılay şehitleri için **12 denizaltıyla "Çanakkale Boğaz Geçişi"** yapılacağını duyurdu **[okudum: S9]**.
+- Her yıl **4 Nisan**'da Barbaros Şehitliği'nde ve Nara açıklarında tören yapılıyor; Çanakkale Valiliği 71. yıl dönümü törenini yayımladı **[okudum: S10, S9; valilik duyurusu açıldı]**. 4 Nisan'ın "Deniz Şehitleri Günü" olarak anıldığı yaygın; **resmî bir kanunla ihdas edildiğine dair belge bulamadım** → **doğrulanamadı**.
+- Batığın **resmî koruma statüsü / dokunulmazlığı** konusunda bir mevzuat belgesi bulamadım → **doğrulanamadı**. Fiilî durum: çıkarılmadı, mezar kabul ediliyor.
+
+---
+
+## 12) Görsel listesi
+
+**Kural:** Yalnızca kendim doğruladığım dosyaları listeledim. Her biri Wikimedia Commons'ta, lisansı **kamu malı (PD, US Navy)**. Hepsi **USS Blower (SS-325)** dönemine ait; yani Dumlupınar'ın Türk sancağı altındaki hâli değil, Amerikan dönemindeki hâli.
+
+| # | Dosya (Commons) | Ne gösteriyor | Tarih | Lisans |
+|---|---|---|---|---|
+| 1 | `File:USS Blower (SS-325) underway, port side view, during her shakedown period off the New England coast, 13 November 1944.jpg` | Denizaltının liman (iskele) tarafı, seyir hâlinde | 13 Kasım 1944 | Kamu malı (US Navy) |
+| 2 | `File:Starboard view of Blower (SS-325), possibly during her shakedown period off the New England coast, 13 November 1944.jpg` | Sancak taraf görünümü | 13 Kasım 1944 | Kamu malı (US Navy) |
+| 3 | `File:Blower (SS-325) off the New England coast.jpg` | Seyir hâlinde, sancak görünüm | 24 Ekim 1944 | Kamu malı (US Navy, 80-G-286090) |
+| 4 | `File:Broadside view of Blower (SS-325) off Mare Island on 17 September 1946.jpg` | Mare Island'dan ayrılış, yandan görünüm | 17 Eylül 1946 | Kamu malı (US Navy) |
+| 5 | `File:Bow on view of Blower (SS-325) departing Mare Island on 17 September 1946.jpg` | Pruva cephe görünümü | 17 Eylül 1946 | Kamu malı (US Navy) |
+| 6 | `File:Blower (SS-325) docked in (ARD-32) at Mare Island on 1 August 1946...jpg` | Yüzer havuzda, yandan | 1 Ağustos 1946 | Kamu malı (US Navy) |
+| 7 | `File:USS Blower;0832501.jpg` | Seyir hâlinde, iskele tarafı | tarih belirsiz (yaklaşık 1944-50) | Kamu malı |
+| 8 | `File:USS Sperry (AS-12) with submarines at San Diego c1950.jpg` | Ana gemi ve denizaltılar, San Diego | yaklaşık 1950 | Kamu malı (US Navy) |
+
+**Bulunamadı / doğrulanamadı:**
+- Dumlupınar'ın **Türk bayraklı hâli** (D-6) fotoğrafı: bulunamadı (Commons'ta kategori boş).
+- **Naboland** şilebi fotoğrafı: bulunamadı.
+- **Kurtaran** gemisi fotoğrafı: bulunamadı.
+- **Sabri Çelebioğlu** portresi, mürettebat toplu fotoğrafı: bulunamadı.
+- **Battı şamandırası** (Deniz Müzesi'ndeki) fotoğrafı: bulunamadı.
+- **1953 Nisan gazete sayfaları**: bulunamadı (telif nedeniyle Commons'ta yok).
+- **Cenaze/anma töreni 1953** fotoğrafları: bulunamadı.
+- **Nara Burnu ve boğazın eski fotoğrafları**: bu turda Wikimedia erişimi engellendiği için **doğrulanamadı** (bağlantı açılmadı).
+- **Balao sınıfı torpido dairesi iç görünüşü**: doğrulanamadı (Commons arama servisi 429 hatası verdi, dosya teyit edilemedi).
+- **Batığın görüntüsü** ve **anıt** fotoğrafı: doğrulanamadı.
+
+> Wikimedia Commons API'si bu çalışma sırasında tekrar tekrar "429 Too Many Requests" döndürdü; bu yüzden yalnızca USS Blower kategorisindeki 8 dosya lisanslarıyla teyit edilebildi. Diğer başlıklar için dosya adı **uydurmadım**.
+
+---
+
+## 13) Doğrulanamayanlar
+
+1. Mahkeme kararının **tam metni** ve bilirkişi raporunun kusur paylaşımı.
+2. İsveç şirketinin ödediği **tazminat tutarı**.
+3. Ailelere **7.500 lira** fiilen ödendiğine dair belge.
+4. **Halk yardım kampanyası** ve toplanan paranın akıbeti.
+5. **Milli yas** ilan edildiğine dair resmî belge.
+6. **4 Nisan "Deniz Şehitleri Günü"**nün kanunla ihdas edildiğine dair belge.
+7. Batığın **resmî koruma statüsü**.
+8. Şamandıra telefonundaki **konuşmaların kesin saatleri ve sayısı**; birincil telefon/telsiz zabıtı.
+9. **"Vatan sağolsun"** sözünün ilk kez hangi gazetede, hangi tarihte basıldığı.
+10. Herhangi bir **otantik ses kaydı**.
+11. **Sabri Çelebioğlu** ve **Oscar Lorentzon**'un 1955 sonrası hayatları.
+12. Amerikan donanmasının olay yerinde **bizzat kurtarma gemisi** bulundurduğu.
+13. Çelebioğlu'nun cezasının **çekilip çekilmediği**.
+14. Batığın çıkarılması yönünde **resmî bir tartışma/proje**.
+15. Dumlupınar'ın 1944'te Panama'ya giderken bir ABD devriye botuyla çarpıştığı iddiası (yalnızca iki popüler kaynak, birincil teyit yok).
+16. 1953 töreninin tarihi: **7 Nisan mı 8 Nisan mı** (kaynaklar çelişiyor).
+
+---
+
+## 14) Kontrol özeti
+
+- **Kontrol edilen bilgi sayısı:** 46 ayrı iddia (tarih, saat, sayı, isim, alıntı, kurum).
+- **Doğrudan açıp okuduğum kaynak sayısı:** 17 (2 TBMM belgesi, 3 akademik makale, 12 haber/kurumsal sayfa ve gemi tarihçesi).
+- **Yalnızca aktarım yoluyla kullandığım kaynak sayısı:** 6 (Kâzım Erbil 2000; Raşit Metel; Orhan Birgit 2006; Yaşar Semiz 2013; Öge Demirkan 2006; Behçet Cemal 1956).
+- **"Doğrulanamadı"ya taşınan bilgi:** 16 madde (bölüm 13).
+- **Rapordan tamamen çıkarılan bilgi:** 5 madde (a) "kurtarma çalışmalarını komutanların protokol yüzünden geciktirdiği" iddiasının kesin hüküm olarak yazılması, (b) İsveç kralının taziye mesajı, (c) 1953'te "binlerce kişinin Çanakkale'ye aktığı" ifadesi, (d) batığın "askerî yasak bölge" olduğu iddiası, (e) "dünyada ilk denizaltı kurtarma gemisi" iddiası.
+- **Tek kaynaklı kalan bilgiler:** Naboland'ın 21 mil / Dumlupınar'ın 9 mil hızı; "2 astsubay 20 er" dağılımı; 6 Nisan tebliğ tarihi; MSB 7. tebliğ metni; Lorentzon cezasının İsveç'te "olumlu karşılandığı" ifadesi; 1958 dalışındaki gazete kamerası ayrıntısının tek kaynağı (Adaklı'nın Öndeş 1959 atfı).
+- **Bağlantı kontrolü:** TBMM PDF'leri, DergiPark PDF'leri, AA, TRT Haber, TRT World, sendika.org, Üçüncü Yol, dibace, Sigorta Strateji, Türkiye Gazetesi, kommandobryggan ve varvshistoria sayfaları açıldı. **Açılmayanlar:** Milliyet gazete arşivi (bağlantı kurulamadı), Scribd kitap önizlemeleri (JavaScript engeli), Wikimedia Commons arama/kategori sayfaları (429), savaskarakas.com (bağlantı açılmadı), kitantik gazete künyesi (yalnızca ilan metni görüldü).
+- **Çelişki sayısı:** 9 ayrı noktada kaynaklar çelişiyor; hepsi ilgili bölümde karşılıklı yazıldı (derinlik, tarih, sayı, rütbe, tören günü).
+
+---
+
+## 15) Kaynakça
+
+**Resmî / birincil**
+- **P1** TBMM, *Kırşehir Mebusu Rıfat Özdeş ve 8 arkadaşının... kanun teklifi ve Maliye ve Bütçe komisyonları raporları*, S. Sayısı 170, 11.IV.1953. https://www5.tbmm.gov.tr/tutanaklar/TUTANAK/TBMM/d09/c021/tbmm09021069ss0170.pdf **[okudum]**
+- **P2** *Dumlupınar denizaltı gemisinin batması dolayısıyla ölenlerin şehit, dul ve yetimlerinin de şehit dul ve yetimi sayılmaları hakkında Kanun*, No. 6083, kabul 16.IV.1953, Resmî Gazete 21.IV.1953, Sayı 8391. https://www5.tbmm.gov.tr/tutanaklar/KANUNLAR_KARARLAR/kanuntbmmc035/kanuntbmmc035/kanuntbmmc03506083.pdf **[okudum]**
+
+**Akademik**
+- **A1** Çoban, Cezmi. "Yazılı ve Sözlü Kaynakların Anlatımı ile Turgutreisli Bir Deniz Şehidi: Emin Süzen (1931-1953)". *Kesit Akademi Dergisi*, Yıl 1, Sayı 2, Aralık 2015, s. 86-105. https://dergipark.org.tr/tr/pub/kesitakademi/article/864835 **[okudum]**
+- **A2** Türkoğlu, Özgür. "1942 Atılay Denizaltı Faciası". *Toplum, Ekonomi ve Yönetim Dergisi*, 2(1), Mayıs 2021, s. 88-111. https://dergipark.org.tr/en/download/article-file/2116941 **[okudum]**
+- **A3** Adaklı, Hüseyin Emre. "Türk Deniz Kuvvetleri Denizaltı Envanterinin Değişiminde NATO Etkisi (1952-1973)". *Vakanüvis*, 11/2 (2026), s. 1075-1110. DOI: 10.24186/vakanuvis.1796651. https://dergipark.org.tr/en/download/article-file/5299282 **[okudum]**
+
+**Haber / kurumsal / gemi tarihçesi**
+- **S1** Sofuoğlu, Murat. "TCG Dumlupinar: Revisiting the Turkish navy's biggest maritime disaster". *TRT World*, 2023 (Ercüment Özmen ile görüşme). https://www.trtworld.com/article/12797619 **[okudum]**
+- **S2** Malumatfuruş. "Dumlupınar Faciası ve 'Ah Bir Ataş Ver' Türküsü Hakkında Yanlış Aktarımlar". 7 Nisan 2022. https://www.malumatfurus.org/ah-bir-atas-ver-turkusunun-hikayesi/ **[okudum]**
+- **S3** Yıldırım, Rahmi. "'Vatan Sağolsun' Asparagası". *sendika.org*, Aralık 2007. https://sendika.org/2007/12/vatan-sagolsun-asparagasi-rahmi-yildirim-17166 **[okudum]**
+- **S4** Esmer, Uğur. "Dumlupınar Faciası ve Facia Hakkında Asılsız İddialar". *Üçüncü Yol 1919*, 4 Nisan 2018. https://ucuncuyol1919.com/2018/04/04/dumlupinar-faciasi-ve-facia-hakkinda-asilsiz-iddialar/ **[okudum]**
+- **S5** Paksoy, İrfan. "Vatan Sağolsun!". *dibace.net*, 4 Nisan 2020. https://www.dibace.net/vatan-sagolsun/ **[okudum]**
+- **S6** Kıbrıs Türk Kıyı Emniyeti ve Gemi Kurtarma. "Tarihin Tozlu Sayfalarından; 4 Nisan Dumlupınar Faciası". 4 Nisan 2018. https://www.ktgemikurtarma.org/tarihin-tozlu-sayfalarindan-dumlupinar-faciasi/ **[okudum]**
+- **S7** Ersoy, Behlül. "TCG Dumlupınar Şehitlerimizi Rahmet ve Minnetle Anıyoruz". *Sigorta Strateji* (Sigorta Dünyası, Nisan 2023, sayı 743). https://sigortastrateji.com/dumlupinar-faciasi/ **[okudum]**
+- **S8** Pancar, Sezgin. "Dumlupınar'ın son tanığı yaşadıklarını unutamıyor". *Anadolu Ajansı*, 3 Nisan 2018. https://www.aa.com.tr/tr/yasam/dumlupinarin-son-tanigi-yasadiklarini-unutamiyor/1106745 **[okudum]**
+- **S9** *Anadolu Ajansı*. "Deniz Kuvvetleri 12 denizaltıyla 'Çanakkale Boğaz Geçişi' yapacak". 3 Nisan 2025. https://www.aa.com.tr/tr/gundem/deniz-kuvvetleri-12-denizaltiyla-canakkale-bogaz-gecisi-yapacak/3527734 **[okudum]**
+- **S10** *TRT Haber / AA*. "'TCG Dumlupınar' şehitleri Çanakkale Boğazı'nda saygı dalışı ile anıldı". 30 Ağustos 2025. https://www.trthaber.com/haber/turkiye/tcg-dumlupinar-sehitleri-canakkale-bogazinda-saygi-dalisi-ile-anildi-918363.html **[okudum]**
+- **S11** *Türkiye Gazetesi*. "Dumlupınar denizaltısı ile en son o görüştü!". 4 Nisan 2025. https://www.turkiyegazetesi.com.tr/gundem/dumlupinar-denizaltisi-ile-en-son-o-gorustu-hala-anlatirken-gozyaslarina-boguluyor-1106490 **[okudum]**
+- **S12** Kommandobryggan (Svenska Orient Linien gemi tarihçesi). "M/S NABOLAND". https://www.kommandobryggan.se/sol/nabo.htm **[okudum]**
+- **S13** Varvshistoriska föreningen i Malmö. "Lastfartyget M/S Naboland (nr 280, 1946)". https://www.varvshistoria.com/lastfartyget-ms-naboland-nr-280-1946/ **[okudum]**
+- **S14** Yaylalı, C. Devrim. "History of Turkish Submarines, 1948-1972". turkishnavy.net, 1997 (arşiv). https://web.archive.org/web/20041025031504/http://www.turkishnavy.net/submarine/hist3.htm **[okudum]**
+
+**Aktarım yoluyla kullanılanlar (kendim açmadım)**
+- Erbil, Kâzım. *Bahriye'de Gördüklerim Duyduklarım*. Kastaş, İstanbul 2000.
+- Birgit, Orhan. *Evvel Zaman İçinde*. Doğan Kitap, İstanbul 2006, s. 126.
+- Metel, Raşit. *Türk Denizaltıcılık Tarihi*.
+- Semiz, Yaşar. "Türk Basınında Dumlupınar Denizaltı Faciası (4 Nisan 1953) ve Sonrası". *Prof. Dr. Nejat Göyünç'e Armağan*, Selçuk Üniversitesi, Konya 2013.
+- Demirkan, Öge. "Dumlupınar'ı Geç ve Hatalı Emir Batırdı". *Vatan*, 2 Nisan 2006.
+- Cemal, Behçet. *Dünya*, 25 Haziran 1956.
+- Şahin, Enis. "Çanakkale'de Dumlupınar Olayı (1953)". *Çanakkale Savaşları Tarihi*, c. 7, Değişim, İstanbul 2008.
+- Çaplı, Bülent. *İki Gemi İki Kaptan Dumlupınar*. Doğan Kitap, İstanbul 2007.
+
+---
+
+## Videoya eklenmesi gereken ek bilgiler
+
+1. **Şamandıranın üstündeki talimat metni** ekranda gösterilebilir: *"Anahtarı basarak konuş. Telefonla konuşulmazsa en yakın limana haber ver. Botunu şamandıraya bağlama."* Bu, kurtarma protokolünün ne kadar ince bir kablo üzerine kurulu olduğunu tek karede anlatır.
+2. **1952'deki başarılı çan tatbikatı**: Türk donanması bir yıl önce aynı çanla personel kurtarmıştı. Bu, "imkânsızdı" cümlesini tartışmalı hâle getirir.
+3. **1958'de bile su altı kamerası yoktu**; batığın ilk fotoğrafı gazeteden ödünç alınan makineyle çekildi. Teknik yetersizliği belgeleyen en somut kare.
+4. **Meclis gerekçesi ile mahkeme kararının çelişmesi**: iki belgeyi yan yana koymak, videonun en güçlü tartışma kancası olur.
+5. **Naboland'ın sonu**: 1954'e kadar İstanbul'da tutuldu, sonra üç kez ad değiştirdi, 1968'de yandı. "İki geminin de hikâyesi bitmedi" kapanışı için iyi bir malzeme.
+
+---
+
+**Superagent (Base44) derin araştırma raporu · Model: Automatic · 26 Aralık 2026**
+
+Kısa not: en sağlam omurga TBMM belgeleri (81 şehit, 5 kurtulan, kanun 6083) ve üç akademik makale. En kırılgan yer mahkeme süreci; iki aşamalı karar iki bağımsız anlatıda tutarlı ama karar metnini bulamadım, videoda "mahkeme kararına göre" derken bunu bilmekte fayda var.

@@ -1,0 +1,203 @@
+Genspark Derin Araştırma raporu — OpenAI modeli
+
+Dumlupınar, 4 Nisan 1953: İlk mahkeme ne dedi, temyizden sonra ne değişti, içerideki 22 denizciye neden ulaşılamadı?
+
+1) Kısa özet
+
+İlk hükümde İsveçli kaptan mahkûm edildi, Türk komutan beraat etti. Ancak dava orada bitmedi. Çanakkale Ağır Ceza Mahkemesi, 3 Ekim 1953’te Naboland kaptanı Oscar Lorentzon’a altı ay ağır hapis ve 250 lira para cezası verdi; Dumlupınar komutanı Sabri Çelebioğlu’nu beraat ettirdi. Temyizden sonra Çelebioğlu yeniden yargılandı ve 1955’te mahkûm edildi. Bir yıl sekiz ay bilgisi dönemin Milliyet haberinde ve Yaşar Semiz’in araştırmasında yer alıyor. Bununla birlikte Hürriyet’in aynı günkü erişilebilir arşiv dökümü iki yıl altı ay diyor. Gerekçeli hükme erişemediğim için bu farkın temel ceza ile indirimli ceza arasındaki fark mı, yoksa haber veya arşiv dökümü hatası mı olduğunu doğrulayamadım. Milliyet, 4 Ekim 1953, s. 1 — arşiv dökümünü okudum · R. Ekström, 1953, ss. 694–695 — okudum · Semiz, 2013 — okudum; mahkeme kararı ve sonraki yargılama aktarım · Milliyet, 12 Nisan 1955, s. 1 — arşiv dökümünü okudum · Hürriyet, 12 Nisan 1955, s. 1 — arşiv dökümünü okudum
+
+Kıç torpido dairesindeki 22 denizciyle telefon irtibatı kuruldu; hiçbiri kurtarılamadı. Bu, çarpışmadan sonra o bölmede 22 kişinin hayatta olduğunu gösterir. Ne kadar süre yaşadıklarını veya kurtarma gemisi daha erken gelseydi sonucun kesinlikle değişeceğini göstermez. Dönem kaynakları ile sonraki anlatılar; varış saatinde, hava tahminlerinde ve irtibatın koptuğu anda uyuşmuyor. Time, Nisan 1953 — okudum · Semiz — okudum; dönem basını ve Bakanlık tebliği aktarım · TRT World, 2023 — okudum; teknik ayrıntılar Ercüment Özmen’in anlatımı
+
+Açılış için en güçlü üç bulgu
+
+1. 1953’te beraat eden komutan, 1955’te mahkûm edildi. Tek bir karar tarihi verildiğinde hikâyenin sonucu değişiyor. Milliyet, 4 Ekim 1953 · Hürriyet, 12 Nisan 1955
+2. Mahkeme, Lorentzon’un kurtarma girişimlerini cezasını yarıya indirme gerekçesi saydı. Bu, çarpışmadaki kusur değerlendirmesinden ayrı bir karardı. Ekström, s. 694 — okudum · Semiz, dn. 56 — karar aktarımı
+3. Meclis, 1955’te batığı satışına izin verilen gemiler listesine aldı. İzin verildiği belgeli; gerçekten satıldığı veya çıkarıldığı sonucu buradan çıkmaz. Batığın yerinde olduğu, 2025’teki anma dalışıyla da belgeli. TBMM, 31 Ocak 1955, ss. 255–256 — okudum · TBMM, 6462 sayılı kanun kaydı — okudum · TRT Haber/AA, 30 Ağustos 2025 — okudum
+
+Okuma notu: “Okudum”, bağlantıda erişebildiğim metni ifade eder. “Arşiv dökümünü okudum”, gazetenin taranmış sayfasını satır satır doğruladığım anlamına gelmez; bu dökümlerden birebir alıntı yapmadım. “Aktarım” olarak işaretlenen karar, tebliğ veya ifade aslına ayrıca erişemedim. Aynı ajans haberini yeniden yayımlayan siteleri ya da aynı kanunun iki kopyasını bağımsız ikinci kaynak saymadım.
+
+2) Denizaltı ve mürettebat
+
+TCG Dumlupınar (D-6), Balao sınıfı eski USS *Blower* (SS-325) idi. ABD Donanması’nda 10 Ağustos 1944’te hizmete girdi; II. Dünya Savaşı’nda Pasifik’te görev yaptı. ABD donanma tarihçesinin erişilebilir kopyasına göre 16 Kasım 1950’de, New London’da, ABD hizmetinden çıkarılarak Mutual Defense Assistance Program kapsamında Türkiye’ye devredildi. Bu, “NATO anlaşmasıyla verildi” diye anlatılmamalı. Tarihli devir töreni fotoğrafının katalog kaydı aynı günü destekliyor; programın adı tek belge zincirine dayanıyor. Resmî NHHC sayfası doğrudan açılmadı. ABD donanma tarihçesi, HistoryCentral kopyası — okudum · NavSource, SS-325 tarih ve fotoğraf kataloğu — okudum
+
+Denizaltı NATO tatbikatından Gölcük’e dönüyordu; aynı dönüş seyrindeki diğer denizaltı Birinci İnönü olarak veriliyor. Semiz’in telefon/kurtarma anlatısında geçen İkinci İnönü, olay yerine intikalle ilgili ayrı bir kayıttır. Tatbikat adı Çoban’ın çalışmasında ve DHA’da Blue Sea / Mavi Deniz; dönemin Time haberinde Rendezvous. Imperial War Museums kataloğu Mart 1953’te Rendezvous adlı bir tatbikatın varlığını gösteriyor, fakat tek başına Blower’ın katılımını göstermiyor. Üstelik Time denizaltıyı yanlışlıkla eski USS Bumper diye tanımlıyor. Dolayısıyla Shorts’ta güvenli ifade “NATO tatbikatından dönüyordu”. Çoban, 2015, ss. 86–104 — okudum · TRT World — okudum · DHA, 2026 — okudum · Time — okudum · IWM katalog kaydı — okudum; film kullanılmadı
+
+Videoda kullanılacak bilanço: 86 kişi, 81 şehit, 5 sağ kalan. Ulus 6 Nisan’da bu üç sayıyı birlikte verdi; TBMM kanun dosyasının gerekçesi de 81 şehit ve 5 kurtulan kaydını destekliyor. İlk haberler farklıydı: Milliyet 5 Nisan’da 96 kişilik mürettebat, Ulus 5 Nisan’da 93 kişilik personel yazdı. İsveç Dışişleri Bakanı 28 Nisan’da toplamı yaklaşık 90 diye verdi. Bu erken sayıları kesin bilanço ile birleştirmemek gerekir. Ulus, 5 Nisan, s. 1 — arşiv dökümü · Ulus, 6 Nisan, s. 1 — arşiv dökümü · Milliyet, 5 Nisan, s. 1 — arşiv dökümü · TBMM, sıra sayısı 170 — okudum · İsveç Parlamentosu, 28 Nisan 1953, §3 — okudum
+
+3) Çarpışma dakika dakika
+
+| Zaman | Kaynakların anlattığı |
+|---|---|
+| 3 Nisan, 18.35 | İsveç seyir anlatısına göre Naboland, İstanbul’dan Yunanistan’ın Elefsis limanına hareket etti. Naboland Boğaz’da güneye, su üstünde seyreden Dumlupınar kuzeye gidiyordu. |
+| 4 Nisan, 02.08–02.09 | İsveç ifadelerine göre Naboland Akbaş fenerini bordaladı; ardından yaklaşık 20 derece sancağa dönerek 250 derece rotaya geldi. Rota derecesi ve dakika tek kaynak zinciri; keşifte rotanın olay noktasıyla uyumu ayrıca tartışıldı. |
+| Yaklaşık 02.12 | Lorentzon’un aktarılan ifadesine göre iskele baş omuzlukta önce zayıf beyaz, ardından yeşil ışık görüldü. Denizaltı silueti 150–200 metre civarında seçilince Naboland’da makineyi durdurma, sancak alabanda ve tam tornistan emirleri verildi. Mesafe, kaptanın tahmini. |
+| Yaklaşık 02.10–02.15 | Nara Burnu açıklarında çarpışma. Semiz yaklaşık 02.10, Çoban ve Lorentzon’un Ekström’deki tahmini 02.15. İsveç incelemesinde denizaltının önce sancağa yöneldiği; ardından komutanın iskele alabanda, iskele makinesini durdurma ve sonrasında iki makineye tam tornistan emri verdiği aktarılır. Bu, taraf ifadelerinden bir rekonstrüksiyondur. |
+| Hemen sonra | Dumlupınar baş tarafında ağır hasar aldı ve kısa sürede battı. Kesin süre doğrulanamadı. Hüseyin Akış’ın yıllar sonra anlattığı yaklaşık beş dakika, onun Naboland’a alındıktan sonraki gözlemidir; çarpışmadan batışa tutulmuş kronometre değildir. |
+
+Ekström, 1953, özellikle ss. 678–679, 685–693 — okudum; gemi ifadeleri ve teknik inceleme aktarım · İsveç Parlamentosu — okudum · Hürriyet, 8 Haziran 1953, s. 5 — keşif haberinin arşiv dökümü · Semiz — okudum · Çoban — okudum · Akış söyleşisi, TRT Haber/AA — okudum
+
+Sis, hız ve akıntı: Time kaza sabahını sisli diye anlatır; Ekström’deki İsveç seyir kaydı Marmara’da pus olduğunu, Boğaz’da ise fenerlerin 7–8 deniz milinden görülebildiğini söyler. Bunlar Nara’daki görüşü kesinleştirmiyor. Ekström, Naboland için suya göre yaklaşık 16, akıntıyla dibe göre yaklaşık 19 knot; Dumlupınar için suya göre yaklaşık 12 knot verir. Yaklaşık 3 knot akıntı ve bölgedeki 10 knot sınırı aynı incelemeden geliyor. İsveçli incelemeci, iki geminin de sınırı aştığını yazar, fakat hız ihlalini çarpışmanın asıl nedeninden ayrı değerlendirir. Kaza anındaki seyir akıntısını, kurtarmayı engelleyen dip akıntısının ölçümü gibi kullanmayın. Time — okudum · Ekström, ss. 685–693 — okudum; hız rakamları tek belge zinciri
+
+Denizden çıkarılanlar: Naboland’ın indirdiği sandalların kurtarmaya katıldığı, Türk gümrük motorunun da denizcileri teslim aldığı anlatımları birbiriyle uyumlu. Ekström biri ölmek üzere altı kişinin sudan alındığını bildirir. Semiz altı kişinin denize düştüğünü ve beşinin yaşadığını; TRT World sekiz kişinin düştüğünü, üçünün şehit olduğunu yazar. TBMM görüşmesinde ise çarpışmada suya düşüp ölen iki kişinin kanun kapsamına alınması ayrıca gündeme gelir. Dolayısıyla beş sağ kalan kesin; köprüüstündeki toplam ve kayıpların tam dağılımı kesin değil. Ekström — okudum · Semiz, dn. 22 — okudum; Cumhuriyet aktarımı · TBMM, 16 Nisan 1953, ss. 406–411 — okudum · TRT World — okudum
+
+4) Şamandıra telefonu
+
+| Soru | Belgenin taşıdığı cevap |
+|---|---|
+| Şamandırayı kim buldu? | TRT World’ün 2023 anlatısında sabah gümrük motoru görüyor, telefona motorun makinisti Selim Yoludüz ulaşıyor. Ateş Yalazan’ın 2022 yazısında şamandırayı önce balıkçılar görüyor; telefonu yine Yoludüz açıyor. İlk gören ve kesin saat doğrulanamadı. |
+| Kim konuştu, içeride kaç kişi vardı? | Denizaltıdan konuşan astsubay Selami Özben. Dışarıda Yoludüz ve ardından Zeki Adar adı sonraki anlatılarda geçiyor. Semiz’in dönem basını aktarımında Çanakkale Valisi Sefaattin Karanakçı da ayrı bir görüşme yapıyor. Kıç torpido dairesindeki 22 kişi hem dönem haberlerinde hem sonraki araştırmalarda var. |
+| Kaç bağlantı, hangi saatlerde? | Semiz birden fazla temas aktarıyor; sonraki bir denemede ses duyulsa da görüşme yapılamadığını ve şamandıra bağlantısının 16.30’dan itibaren kesildiğini yazıyor. TRT World kablonun kurtarma gemisinin konumlandırılması sırasında koptuğunu anlatıyor. Son anlaşılır konuşma ile kablonun fiziksel kopuşu aynı an olmak zorunda değil. Tam görüşme dizisi doğrulanamadı. |
+| Aynı günkü gazetede ne var? | Semiz’in dipnotunda, 4 Nisan 1953 tarihli Zafer Akşam Postası, sayı 953, arka bölümdeki 22 denizciyle telefon irtibatı kurulduğunu haber veriyor. Gazetenin asıl sayfasına erişemedim. Bu aktarımda aşağıdaki sözler yok; tam nüshada bulunmadıkları sonucunu çıkarmıyorum. |
+| “Vatan sağ olsun” ve “konuşmayın, sigara içmeyin” belgeli mi? | Okuduğum metinlerde ilk ifade 2013 tarihli sözlü tarih görüşmesinde (Çoban’ın 2015 makalesinde) ve sonraki yayınlarda var. TRT Haber’in 2018 metni sigara içmeme uyarısını diyalog olarak yayımlıyor ama 1953 tarihli bir tutanak veya ses kaydı tanımlamıyor. Time’ın Nisan 1953 haberinde farklı son sözler aktarılıyor; bu iki ifade orada yer almıyor. İlk yayımlanma, birebir söyleniş ve “son söz” niteliği doğrulanamadı. |
+| Gerçek ses kaydı var mı? | Tarihi, kayıt sahibini ve arşiv numarasını gösteren özgün bir ses kaydı bulunamadı. Bu, hiç kayıt yapılmadığının kanıtı değil. Videoda ses taklidini, canlandırmayı veya dolaşımdaki bir klibi arşiv sesi gibi kullanmayın. |
+
+Semiz, dn. 21–25 — okudum; Zafer Akşam Postası ve diğer dönem haberleri aktarım · Time, 1953 — okudum · Çoban, ss. 94–95 — okudum; 2013 görüşmeleri · TRT Haber/AA, 2018 — okudum · Yalazan, 2022 — okudum · TRT World, 2023 — okudum
+
+5) Kurtarma çalışması
+
+Kurtaran’ın varış saati çözülemedi. Semiz’in metninde 5 Nisan saat 13.00; TRT World’de çarpışmadan yaklaşık 10 saat sonra, yani 4 Nisan öğle civarı. Bu, birkaç dakikalık değil, yaklaşık bir günlük fark. Kurtaran’ın seyir jurnali veya saatli bir harekât raporu bulunmadan birini kesin saat diye vermemek gerekir. Semiz — okudum; dönem basını aktarımı · TRT World — okudum; sonradan yapılmış uzman görüşmesi
+
+Kurtarma çanı denendi; kapağa başarıyla bağlandığına dair belge yok. Plan, dalgıçların kurtarma kapağına kılavuz hattı bağlaması ve çanın bu noktaya oturtulmasıydı. Güçlü akıntı, hava ve deniz koşulları, gemiyi batık üzerinde sabitleme ve kapağa ulaşma güçlüğü kaynaklarda öne çıkıyor. “Hiç dalınmadı” ile “dalgıçlar kapağa ulaştı” aynı şey değil: Kaynaklar dalış girişimleri anlatıyor; başarılı bağlantı göstermiyor. İlk derinlik bilgisi Semiz’in aktardığı tebliğde 38 kulaç (yaklaşık 69,5 m), Time’da 228 fit (yaklaşık 69,5 m). Bu iki yayının aynı ilk bilgiden beslenmiş olması mümkün. Sonraki haberler 85–87 m veriyor. Semiz — okudum; tebliğ aktarımı · Time — okudum · Milliyet, 2021 — okudum · TRT Haber/AA, 2025 — okudum
+
+ABD yardımı geldi. Milliyet ve Ulus ABD 6. Filosu’nun yardımını haberleştirdi. Semiz, USS Hawkins muhribini ve sonradan gelen ABD’li dalgıçları anıyor; 10 Nisan tarihi yalnız bu aktarım zincirinde doğrulanabildi. Türkiye’nin ilk resmî yardım talebinin metni ve saati bulunamadı. 6 Nisan’da Millî Savunma Bakanlığı Temsil Bürosu kurtarma ümidinin kesildiğini duyurdu ve isimleri açıkladı. Bu, bütün sualtı faaliyetlerinin aynı anda bittiği anlamına gelmiyor: Semiz sonraki aramaların 13 Nisan’a kadar sürdüğünü aktarıyor. Milliyet, 5 Nisan, s. 1 — arşiv dökümü · Ulus, 5–6 Nisan — arşiv dökümü · Semiz — okudum; tebliğ ve sonraki çalışmalar aktarım · Çoban, s. 86 — okudum
+
+Kurtarılabilirler miydi? Dönemin kurtarma planı, bir yöntem olduğunu gösteriyor; yöntemin olay yerinde zamanında uygulanabildiğini değil. Araştırmacı Uğur Esmer, ertelenen bakımda şamandıra kablosu güçlendirilmiş olsaydı 22 kişiye ulaşma şansı doğacağını savunuyor. Bu bir karşı-olgusal uzman görüşü; bakım emrinin ve kablo donanım kaydının aslını görmedim. Benzer biçimde kaynaklardaki 14, 24 ve 72 saat ifadeleri aynı ölçüm değil ve hiçbiri ölüm saatini göstermiyor. Milliyet, 2021 — Esmer’in görüşmesini okudum; teknik iddia tek kaynaklı · Semiz — 14 ve 24 saatlik tahminlerin aktarımı · TRT World — kurtarma ekibinin karşılaştığı engeller
+
+6) Soruşturma ve mahkeme
+
+| Aşama | Bulgular ve kanıt sınırı |
+|---|---|
+| Nisan 1953: soruşturma | İsveç Dışişleri Bakanı Östen Undén, Lorentzon’un 6 Nisan’da Türk polisi tarafından alıkonulduğunu, 14 Nisan’da hastaneye nakledildiğini ve ilk duruşmanın 29 Nisan’da yapılacağını bildirdi. Semiz’e göre duruşma Çanakkale’de İstiklal İlkokulu salonunda başladı. Dava, dikkatsizlik ve tedbirsizlikle deniz kazasına ve ölümlere neden olma hakkındaydı. |
+| 6–7 Haziran: keşif ve bilirkişi | Semiz’e göre keşif sonrası bilirkişi heyeti Lorentzon’u hatalı buldu. Ekström’ün aktardığı İngiliz bilirkişi Rees ise ayrı görüşünde Dumlupınar’ın iskele manevrasını başlıca hata saydı; Naboland’ın yüksek hızını ve muhtemel rota konumunu da eleştirdi. İsveç’in Kommerskollegium kurumu, kaptan veya mürettebat hakkında işlem yapılmasını gerektirecek ihmal bulmadığını açıkladı. İmzalı bilirkişi raporu ve sayısal kusur oranı bulunamadı. |
+| 3 Ekim 1953: ilk hüküm | Mahkeme Lorentzon’u mahkûm, Çelebioğlu’nu beraat ettirdi. Semiz’in aktardığı hükümde TCK 383 uyarınca başlangıçta 1 yıl ağır hapis ve 500 lira; kurtarma ve zararı azaltma girişimleri nedeniyle TCK 413/2 uyarınca yarı indirimle 6 ay ağır hapis ve 250 lira. Altı ay ve ilk beraat bağımsız dönem kaynaklarıyla destekli; madde ve para cezası ayrıntısı Semiz’in aktardığı hükümden. |
+| Ekim 1953: tahliye ve dönüş | Ekström, Lorentzon’un tutulduğu sürenin altı aylık cezayı karşıladığını ve 6 Ekim’de İsveç’e döndüğünü yazar. İsveç parlamento tutanağı, tutukluluğun tamamını hastanede geçirmediğini gösterir. Sonraki İsveç denizcilik yazısına göre yeniden denize çıktı ve Skogaland’da çalıştı; bu kariyer ayrıntısı tek kaynaklıdır. |
+| Temyiz ve 1955’te yeniden yargılama | Semiz bozma ve yeniden yargılama olduğunu, Lorentzon’un cezasının değişmediğini yazar. Müzeyyen Ünal’ın aktardığı 17 Ekim 1954 tarihli Azim, kaptanın altı aylık cezasının onandığını, komutanın beraatinin bozulduğunu bildiriyor; bu, bozma ilamının tarihi değil, gazetenin tarihi. Hürriyet 11 Nisan 1955’te duruşmanın süreceğini, 12 Nisan’da mahkûmiyeti haber verdi. Milliyet’in 12 Nisan başlık dökümü 1 yıl 8 ay der; Hürriyet dökümündeki 2 yıl 6 ay ile farkı hüküm aslı olmadan çözemedim. Semiz, Hendek Cezaevi’nde 20 ay kaldığını yazar; infaz kaydını görmedim. |
+
+İsveç Parlamentosu, 1953, §3, ss. 9–12 — okudum · Ekström, ss. 678–681 ve 694–695 — okudum; bilirkişi ve İsveç kurum kararı aktarım · Semiz, dn. 44–60 — okudum; Hendek için Raşit Metel, 1960, s. 358 ve Ali Ergur, 2003, s. 50 üzerinden aktarım · Ünal — okudum; Azim aktarım · Hürriyet, 11 Nisan 1955, s. 3 — arşiv dökümü · İsveç denizcilik yazısı — okudum
+
+“Türk komutan daha ağır ceza aldı” denebilir mi? İlk hüküm için hayır; yeniden yargılama sonucu hakkındaki dönem haberlerine göre evet. Her iki 1955 haberindeki süre de Lorentzon’un altı ayından uzun. Ancak kesinleşmiş ilamı ve fiilen çekilen süreyi ayrı ayrı belgeleyemediğim için “kesinleşen cezaları ve infazları şunlardı” demek doğru olmaz. Milliyet, 4 Ekim 1953 · Milliyet, 12 Nisan 1955 · Hürriyet, 12 Nisan 1955
+
+Haciz, dava ve ödeme ayrı meseleler. İsveç denizcilik yazısına göre Naboland, Haliç’te ihtiyati haciz altında kaldı ve Aralık 1954’te Göteborg’a dönebildi; haciz kararı bulunamadı. Ekström, aile avukatının tazminat girişimini ve armatörün karşı talebini kaydediyor. Milliyet’in 12 Haziran 1954 arşiv dökümünde Emekli Sandığı’nın 500.000 liralık talebi var; bu bir ödeme haberi değil. Şirketin gerçekte ne ödediği, kime ödediği ve varsa teminatın akıbeti doğrulanamadı. İsveç denizcilik yazısı — okudum; haciz tek kaynak · Ekström, ss. 680–681, 694–695 — okudum · Milliyet, 12 Haziran 1954, s. 2 — arşiv dökümünü okudum; tutar tek kaynak
+
+7) Aileler ve devlet
+
+6083 sayılı özel kanun, 16 Nisan 1953’te kabul edildi; 21 Nisan 1953 tarihli ve 8391 sayılı Resmî Gazete’nin ilk sayfasında yayımlandı. Kazada ölenlerin şehit, dul ve yetimlerinin de şehit dul ve yetimi sayılmasını ve hükümlerin 4 Nisan’dan itibaren uygulanmasını düzenledi. Meclis görüşmesinde, çarpışmada denize düşerek ölenleri de dışarıda bırakmamak için metnin kapsamı tartışıldı. Resmî Gazete, sayı 8391, s. 1 — okudum · TBMM, 69. Birleşim, ss. 406–411 — okudum
+
+İlk teklifte 5434 sayılı Kanun uyarınca dul-yetim aylığı ve harp malullüğü zammı; 5957 sayılı Kanun kapsamında hak sahipleri için 7.500 lira tazminat açıkça yazılıydı. Komisyonda bu tazminatın mevcut kanundan karşılanabileceği açıklandı; 7.500 lira yayımlanan 6083 metninde ayrı bir madde olarak yer almadı. Ailelerin tek tek ne tahsil ettiği, bir halk kampanyasının toplamı ve paranın nasıl dağıtıldığı doğrulanamadı. TBMM, sıra sayısı 170, ss. 1–4 — okudum · Genel Kurul tutanağı — okudum · Yayımlanan kanun — okudum
+
+8) Tepkiler
+
+Türkiye’de: TBMM 6 Nisan’da iki dakika saygı duruşu yaptı. Ali İhsan Sâbis, denizcilere görev sırasında hayatını kaybeden havacılar gibi muamele edilmesini istedi; Meclis Başkanı konunun kanun gerektirdiğini belirtti. Milliyet ve Ulus, NATO ve müttefiklerden gelen taziyeleri haberleştirdi. İsveç parlamento tutanağı, İsveç temsilcisinin 7 Nisan’daki anma töreni için Çanakkale’ye geldiğini doğruluyor. Resmî ulusal yas ilanı bulunamadı; saygı duruşu, tören ve taziye, ulusal yas kararıyla aynı şey değildir. TBMM, 6 Nisan 1953, 63. Birleşim — okudum · Milliyet, 6 Nisan, ss. 1 ve 7 — arşiv dökümü · Ulus, 6 Nisan, s. 1 — arşiv dökümü · İsveç Parlamentosu — okudum
+
+İsveç’te: Undén, Türk mahkemesinin davaya bakma yetkisini kabul ederken, kaptanın kefaletle veya başka koşullarla bırakılması için girişim yaptıklarını anlattı. Ekström ve onun aktardığı İskandinav meslek örgütleri, tutukluluğun uzamasını ve bilirkişi sürecini eleştirdi. Türkiye’de de tartışma sürdü: Behçet Cemal, Dünya’da 25 Haziran 1956’da komutanın manevrasını eleştirdi; Çelebioğlu 5 Temmuz’da kararını savundu. Son iki yazıyı bağımsız arşiv nüshalarından değil, Semiz’in aktarımından okudum. İsveç Parlamentosu, 1953 — okudum · Ekström, ss. 677–681 — okudum · Semiz, dn. 59–60 — Dünya yazıları aktarım
+
+9) Tartışma noktaları (iki taraflı)
+
+| Tartışma | Belgeli görüşler |
+|---|---|
+| Kaza kimin kusuruydu? | Naboland: İlk Çanakkale hükmü ve Semiz’in aktardığı bilirkişi çoğunluğu Lorentzon’u kusurlu buldu. Dumlupınar: Rees, denizaltının iskele manevrasını başlıca neden saydı; İsveç kurumu Naboland hakkında işlem önermedi. Her ikisi: Ekström, ailelerin avukatının iki kaptanın da kusurlu olduğunu savunduğunu kaydediyor. Bu, tespit edilmiş bir kusur yüzdesi değil, taraf görüşüdür. Ekström · Semiz |
+| İçeridekiler kurtarılabilir miydi? | Bir ihtimal vardı: Yaşam belirtisi, işleyen telefon ve uygulanmak istenen bir çan sistemi vardı. Esmer’e göre daha uygun kablo donanımı bu ihtimali artırabilirdi. Fiilî koşullarda ulaşılamadı: Akıntı ve kötü hava altında çan-kapak bağlantısı kurulamadı; solunabilir havanın ne kadar kaldığı belirsizdi. “Şans vardı” ile “kesin kurtulurlardı” aynı iddia değil. Milliyet, Esmer görüşmesi · Time · TRT World |
+| Mahkeme kararı adil miydi? | Kararın dayanağı: Mahkeme tanıklar, keşif ve bilirkişi görüşlerini değerlendirdi; kurtarma davranışını ceza indirimi nedeni saydı ve beraat temyiz denetimine girdi. Eleştiri: İsveçli gözlemciler tutukluluk süresini, bilirkişi heyetinin bileşimini ve seyir kurallarının yorumunu eleştirdi. Gerekçeli kararların ve savunmaların tamamı olmadan “adil” veya “adil değildi” diye hüküm verilemez. Ekström · İsveç Parlamentosu · Semiz |
+| Batık çıkarılmalı mıydı? | Müdahale lehindeki tarihî kanıt: Meclis satışa izin verdi; 1958’de çıkarma girişimleri yerel basına yansıdı. Yerinde anma yaklaşımı: 2025’te düzenlenen saygı dalışında 81 ismi taşıyan plaket batığın bulunduğu noktaya bırakıldı. Bu uygulama, ailelerin tamamının görüşü veya hukuken ilan edilmiş bir dokunulmazlık değildir. TBMM, 1955, ss. 255–256 · Ünal — 1958 Demokrat Kocaeli üzerinden aktarım · TRT Haber/AA, 2025 |
+
+Sabit yorum önerisi: “Bu olayda sonraki kararın gerekçesi mi, yoksa kurtarma gemisinin ve dalışların saatli kaydı mı tartışmayı daha çok aydınlatırdı?” Böylece tartışma kişilere değil, kanıta odaklanır.
+
+10) Tanık ve en acı gerçek
+
+Beş sağ kalan: Sabri Çelebioğlu, Kemal Ünver, Hasan Yumuk, Hüseyin Akış ve İnkaya soyadlı astsubay. Son kişinin adı TRT/AA ve DHA’da Hüseyin İnkaya, Semiz’in Cumhuriyet aktarımında Hasan İnkaya. Personel sicili veya asıl isim listesinden çözülmediği için ekranda beş ismi yazacaksanız bu farkı belirtin. Milliyet 6 Nisan’da beş sağ kalanın hastanede anlattıklarını yayımladı (ss. 1 ve 7); erişebildiğim arşiv dökümü anlatımları kişi kişi ayırmıyor. Semiz, Çelebioğlu ve Yumuk’un duruşmada dinlendiğini kaydediyor. Ünver ve İnkaya için doğrulanabilir, kişiye özgü bir ifade çıkaramadım. Milliyet, 6 Nisan 1953, ss. 1 ve 7 — arşiv dökümü · Semiz, dn. 22 ve duruşma bölümü — aktarım · TRT Haber/AA, 2018 — okudum · DHA/T24 — okudum
+
+Doğrudan yayımlanmış bir kurtulan anlatımı: Hüseyin Akış, 2018’de yayımlanan söyleşisinde, suda ağırlık yapmasın diye ayakkabılarını çıkardığını, Naboland’dan indirilen sandaldaki iki kişinin yardımıyla alındığını ve gemiye çıktıktan sonra denizaltının pervanelerini suyun üzerinde gördüğünü anlatıyor. Bu, yıllar sonra verilmiş görgü tanıklığıdır. Selami Özben veya Selim Yoludüz’ün doğrulanmış ses kaydına ya da imzalı ifade metnine; 1953 dalgıçlarının tek tek özgün ifadelerine ulaşamadım. 2003’te dalan Enes Edis’in sonradan yayımlanan anlatısı ayrıdır: Kıç torpido dairesinin üzerine indiğini ve şamandıra yuvasını boş gördüğünü söyler. Bu, 2003 dalışının tanıklığıdır; 1953 telefonunun kanıtı değil. TRT Haber/AA, 2018 — Akış söyleşisini okudum · Deniz Bülten — Edis’in anlatımını okudum; tek kaynak
+
+En acı gerçek — canlandırma gerektirmeyen bir an: Şehit Emin Süzen’in yengesi Zeynep Süzen, 11 Ekim 2013 tarihli görüşmede ailenin haber almak için akrabalarının evine gidip radyonun başında beklediğini anlatıyor. Milliyet’in 6 Nisan 1953 tarihli aile haberinde de yakınların radyodan haber beklediği aktarılıyor; Süzen ailesine özgü ayrıntının kaynağı ise Zeynep Süzen’in tanıklığı. Ailenin radyodan beklediği haber ile şamandıra telefonundan duyulanları birleştirip “kendi sesini radyoda dinlediler” demek için kanıt yok. Çoban, 2015, ss. 94–95, dn. 52 ve 56–57 — görüşmeleri okudum · Milliyet, 6 Nisan 1953, ss. 1 ve 7 — arşiv dökümü
+
+11) Sonuç ve bugün
+
+Sonraki hayatlar: Lorentzon İsveç’e döndü; denizciliğe dönüşünü yukarıdaki İsveç yazısı bildiriyor. Çelebioğlu’nun 1956’da Dünya gazetesinde kendi manevrasını savunduğunu Semiz aktarıyor. Hüseyin Akış, sağ kalanların hayatta olduğu bildirilen sonuncusuydu ve 2018’de, 96 yaşında vefat etti. Diğer sağ kalanların ayrıntılı kariyer ve ölüm kayıtlarını, Lorentzon ve Çelebioğlu’nun ölüm tarihlerini güvenilir biçimde tamamlayamadım. Naboland’ın Nyland adını aldığı İsveç müze kataloğunda doğrulanıyor; sonraki adları ve 1968’de Dakar açıklarındaki kaybı İsveç denizcilik yazısında geçiyor, tek kaynak. Ekström, ss. 694–695 · Semiz, dn. 60 · Seyfi Gül/DHA, T24 — okudum · Sjöhistoriska museet, Nyland kayıt fişi — okudum · İsveç denizcilik yazısı — okudum
+
+Batık ve anma: Batık Nara Burnu açıklarında. 2025’teki kurumsal anma dalışı haberi 87 m, 2021 Milliyet haberi 85 m veriyor. En güvenli video ifadesi “yaklaşık 87 metre derinlikte”. 6462 sayılı kanunun kabulü 9 Şubat 1955, Resmî Gazete kaydı 16 Şubat 1955, sayı 8932; 31 Ocak, teklifin ilk görüşmesiydi. Günümüzde batığa özgü bir koruma tescili veya mutlak dokunulmazlık hükmü bulunamadı. 4 Nisan anmalarında 2026’da kaza bölgesine TCG Preveze’den çelenk bırakıldı, Barbaros Şehitliği’nde de tören yapıldı. Gelibolu’daki denizaltı anıtının 2003’te dikildiği DHA haberinde yer alıyor. TRT Haber/AA, 2025 · Milliyet, 2021 · TBMM, 6462 kaydı — okudum · DHA, 2026 — okudum
+
+Diğer kazalar ve değişiklikler: Atılay, 14 Temmuz 1942’de Çanakkale Boğazı’nda battı; arşiv belgelerine dayanan Göktuğ Küçükçoban çalışması 39 şehit verir. Aynı çalışma, dönemin Vatan gazetesinde 38 yazıldığını da kaydediyor. Bu, Dumlupınar’dan ayrı bir olaydır. Aynı adı taşıyan sonraki bir Dumlupınar da 1976’da Sovyet Vavilov ile çarpıştı; 1953’teki D-6 değildi. Ekström 1953 yazısında denizaltı seyir ışıklarının standartlaştırılmasını öneriyor; bu, önerinin yürürlüğe girdiğini göstermez. Bu kazaya doğrudan bağlanan yürürlük tarihli yeni bir Boğaz geçiş emri veya donanım değişikliği emri bulunamadı. Küçükçoban, 2021 — okudum; 1942 arşiv ve Vatan nüshaları aktarım · AA, 2025 — ortak Atılay/Dumlupınar anma haberi · Milliyet, 2021 · TRT World, 2023 · Ekström, s. 694
+
+Yayına hazır Shorts metni — yaklaşık 75–85 saniye
+
+Dumlupınar davasında Türk komutan önce beraat etti. Ama mahkemenin son sözü bu değildi.
+4 Nisan 1953 gecesi, NATO tatbikatından dönen Dumlupınar, Çanakkale Boğazı’nda İsveç şilebi Naboland’la çarpıştı. Beş denizci sağ kurtuldu; 81 denizci şehit oldu.
+Denizaltı battıktan sonra yüzeye çıkan şamandıranın telefonundan haber geldi: Kıç torpido dairesinde 22 kişi hayattaydı. Kurtarma ekipleri çanı denizaltının kapağına bağlamaya çalıştı. Güçlü akıntıda bağlantı kurulamadı. Telefon da sustu. Görüşmeye atfedilen ünlü sözleri doğrulayacak özgün bir ses kaydı bulunamadı.
+Çanakkale Ağır Ceza Mahkemesi, Ekim 1953’te kaptan Oscar Lorentzon’a altı ay ağır hapis verdi; kurtarma girişimleri cezasında indirim nedeni oldu. Komutan Sabri Çelebioğlu önce beraat etti, ancak temyizden sonra yeniden yargılandı ve 1955’te mahkûm edildi.
+Davanın gerekçeli kararıyla kurtarma harekâtının saatli raporu bugün önümüzde olsaydı, önce hangisini okumak isterdiniz?
+
+Ekranda iki ayrı tarih kartı kullanın: “3 Ekim 1953 — ilk karar” ve “Nisan 1955 — yeniden yargılama”. Telefon bölümünde doğrulanmamış diyalog yerine “22 kişiyle irtibat” yazısı yeterli. Tarihsel anlatım kaynakları yukarıdaki §4–6’dadır.
+
+12) Görsel listesi
+
+Yalnızca izin durumu belirlenebilen dosyaları öneriyorum. Gazete bağlantıları kaynakçada okuma referansı olarak var; bu, sayfa görüntülerinin videoda kullanım izni olduğu anlamına gelmiyor.
+
+| İstenen görsel | Tarih, içerik ve kullanım durumu |
+|---|---|
+| USS Blower — aynı tekne, ABD hizmetinde | 24 Ekim 1944, New England açıklarında seyir denemesi, sancak görünümü. ABD Donanması fotoğrafı 80-G-286090. Kamu malı. Ekran etiketi: “USS Blower, 1944 — daha sonra TCG Dumlupınar.” Wikimedia Commons dosyası_off_the_New_England_coast.jpg) |
+| Balao sınıfı iç mekân ve kıç torpido dairesi | 11 Ekim 2021, USS Bowfin müzesinin kıç torpido dairesi; fotoğraf Famartin, CC BY-SA. Dumlupınar’ın içi değildir; bunu ekranda açıkça belirtin. Wikimedia Commons dosyası ve lisans_at_the_USS_Bowfin_Submarine_Museum_and_Park_at_Pearl_Harbor,_Oahu,_Hawaii.jpg) |
+| Çanakkale Boğazı’nın eski görünümü | 1915, Çanakkale’nin Anadolu kıyısı; François Masnou / Agence Rol, BnF koleksiyonu. Commons’ta kamu malı işareti var, ancak kaynak ülke statüsü ayrıca doğrulanamadı; yayına hazır görsel olarak önermiyorum. Nara Burnu’nun kendisini gösterdiği de doğrulanmadı. Wikimedia Commons künye kaydı_-_btv1b53235159w.jpg) |
+| TCG Dumlupınar (D-6), Türk hizmetinde | Belirtilen lisans koşullarına uyan fotoğraf bulunamadı. |
+| Naboland | İsveç Denizcilik Müzesi’nde gemi kayıtları bulundu, fakat fotoğrafın izin verilen açık lisansını doğrulayamadım; görsel olarak listelemiyorum. |
+| Kurtaran, Sabri Çelebioğlu, mürettebat, şamandıra | Her biri için belirtilen lisans koşullarına uyan görsel bulunamadı. |
+| Nisan 1953 gazete sayfaları; cenaze ve anma törenleri | Dönem sayfaları ve tören haberleri kaynak olarak bulundu; yeniden kullanım koşullarınıza uyan sayfa görseli ve tören fotoğrafı bulunamadı. |
+| Nara Burnu’nun tarihî fotoğrafı; 1950’lerde Türk denizaltıları | Konu, dönem ve uygun lisans birlikte doğrulanmış görsel bulunamadı. |
+| Dumlupınar batığı ve Gelibolu’daki anıt | Varlıkları haberlerle belgeli; belirtilen açık lisanslarda görüntü bulunamadı. Naaş görüntüsü listelenmedi. |
+
+13) Doğrulanamayanlar
+
+1. Tatbikatın kesin resmî adı ve Birinci İnönü’nün aynı seyirdeki rolünü gösteren özgün filo emri.
+2. Çarpışmanın kesin dakikası, Nara’daki görüş ölçümü, iki geminin imzalı seyir jurnalleri ve batışın kesin süresi.
+3. Köprüüstündeki kesin toplam, suya düşenlerin kayıp dağılımı ve İnkaya’nın adındaki Hasan/Hüseyin farkı.
+4. Şamandırayı ilk gören ve ilk temasın kesin saati.
+5. Görüşme sayısı, bütün saatler ve son anlaşılır görüşme ile kablonun kopması arasındaki süre.
+6. İki yaygın telefon sözünün ilk yayını, aynı günkü nüshada birebir varlığı ve özgün ses kaydı.
+7. Kurtaran’ın kesin varışı, ilk resmî ABD yardım talebi ve dalışların saatli operasyon kaydı.
+8. İmzalı bilirkişi raporu, sayısal kusur yüzdeleri, gerekçeli ceza hükümleri, Yargıtay ilamı, 1955’teki ceza süresi farkının açıklaması ve infaz kayıtları.
+9. Haciz ilamı, hukuk davalarının nihai sonucu, armatörün fiilî ödemesi ve teminatın akıbeti.
+10. Halk kampanyasının kapanış hesabı, ailelere yapılan fiilî ödemeler ve resmî ulusal yas ilanı.
+11. Dört sağ kalanın tamamına ait ayrıntılı yaşam kayıtları; 1953 dalgıçlarının kişi kişi özgün ifadeleri.
+12. Batığa özgü güncel koruma statüsü ve kazadan doğrudan kaynaklandığı belgelenmiş geçiş/kurtarma kuralı değişiklikleri.
+
+14) Kontrol özeti
+
+Son kontrolde 30 ana bulgu başlığını tarihler, sayılar, kişiler ve kaynak kökeni bakımından yeniden karşılaştırdım. 10 başlıkta en az iki ayrı belge veya haber zinciriyle temel olguyu destekleyebildim: kaza ve yer; 81 şehit/5 sağ kalan; 22 kişiyle telefon teması; Naboland’ın kurtarmaya katılması; ABD yardımı; 6 Nisan’da kurtarma ümidinin kesildiğinin duyurulması; ilk ceza hükmü; yeniden yargılamadaki mahkûmiyet; ailelere ilişkin özel kanun; batığın yerinde olduğu ve anma uygulaması. Bu, o başlıklardaki her alt ayrıntının iki kaynaklı olduğu anlamına gelmez.
+
+8 başlık tek kaynak veya tek belge zinciriyle, atıflı olarak bırakıldı: devir programının adı; hız ve dakika dizisinin ayrıntıları; ilk hükmün para cezası ve madde numaraları; Hendek’te 20 ay kaldığı aktarımı; ihtiyati haciz; 500.000 liralık dava talebi; ailenin hangi evde radyo dinlediği; Lorentzon’un Skogaland’daki görevi. 12 başlık doğrulanamayanlara taşındı; §13’te ayrı ayrı listelendi.
+
+Bağlantı açılmadı veya istenen belge okunamadı: NHHC’nin doğrudan Blower sayfası, Resmî Gazete 8932 PDF’si, İSAM’daki Semiz kaydının belge erişimi ve Akşam’ın 4 Nisan 1953 arşiv sayfası. NHHC maddesi için okunabilen donanma tarihçesi kopyası, 6462’nin tarih ve sayısı için TBMM sicili, Semiz için çalışmanın erişilebilen kopyası kullanıldı. Akşam sayfasından alıntı yapılmadı. Bülent Çaplı’nın kitabının çevrimiçi önizlemesinde ilgili sayfalar açılmadığı için arama sonucunda görünen ödeme rakamları rapora alınmadı.
+
+15) Kaynakça
+
+Künye bilgisi görünmeyen arşiv sayfalarında sayı, yazar veya sayfa aralığı tahmin edilmedi.
+
+Dönem belgeleri ve basın
+
+- TBMM. Tutanak Dergisi, Dönem IX, c. 21, 63. Birleşim, 6 Nisan 1953, Dumlupınar görüşmesi. Tutanak
+- TBMM. Tutanak Dergisi, Dönem IX, c. 21, 69. Birleşim, 16 Nisan 1953, ss. 406–411; teklif 2/517, Sıra Sayısı 170, ss. 1–4. Genel Kurul · Teklif ve komisyon raporları
+- T.C. Resmî Gazete. 21 Nisan 1953, sayı 8391, s. 1, Kanun 6083. Nüsha
+- TBMM. Zabıt Ceridesi, Devre X, c. 4, 34. Birleşim, 31 Ocak 1955, ss. 255–256; ayrıca 1955 tarihli 6462 sayılı Kanun sicili. Görüşme · Kanun sicili
+- Sveriges riksdag, Andra kammaren. Tisdagen den 28 april, 1953, sayı 15, §3, yaklaşık ss. 9–12; Östen Undén’in yanıtı. Tutanak
+- Ekström, R. “Kollisionen Naboland – Dumlupinar.” Tidskrift i Sjöväsendet, 1953, sayı 10, ss. 677–695. Özgün dergi nüshası
+- Milliyet. 5 Nisan 1953, sayı 1045, s. 1; 6 Nisan 1953, ss. 1 ve 7; 4 Ekim 1953, s. 1; 12 Haziran 1954, s. 2; 12 Nisan 1955, s. 1. 5 Nisan · 6 Nisan s. 1 · 6 Nisan s. 7 · İlk hüküm · Tazminat davası · Yeniden yargılama
+- Ulus. 5 Nisan 1953, sayı 11412, s. 1; 6 Nisan 1953, sayı 11413, s. 1. İlk haber · Ertesi gün
+- Hürriyet. 8 Haziran 1953, s. 5; 11 Nisan 1955, s. 3; 12 Nisan 1955, s. 1. Keşif · Duruşma · Karar haberi
+- Time. “Turkey: Rescue Us!” Nisan 1953. Çevrimiçi kayıtta basılı cilt, sayı ve sayfa görünmüyor. Makale
+
+Sonraki araştırmalar, tanıklıklar ve kataloglar
+
+- Semiz, Yaşar. “Türk Basınında Dumlupınar Denizaltı Faciası (4 Nisan 1953) ve Sonrası.” Tarihçiliğe Adanmış Bir Ömür: Prof. Dr. Nejat Göyünç’e Armağan, Konya: Selçuk Üniversitesi Türkiyat Araştırmaları Enstitüsü, 2013, ss. 217–248. Okunan kopya
+- Çoban, Cezmi. “Yazılı ve Sözlü Kaynakların Anlatımı ile Turgutreisli Bir Deniz Şehidi: Emin Süzen 1931–1953.” Kesit Akademi Dergisi, 2015, sayı 2, ss. 86–104. Makalenin tam metni
+- ABD Donanması gemi tarihçesi. “Blower (SS-325).” Dictionary of American Naval Fighting Ships metninin erişilen kopyası; çevrimiçi kopyada basım sayfası belirtilmiyor. Tarihçe · NavSource fotoğraf kataloğu
+- Küçükçoban, Göktuğ (yayına hazırlayan). “14 Temmuz 1942 Atılay Denizaltı Faciası”, 13 Temmuz 2021. Arşiv referanslı yazı
+- TRT Haber/AA. “Dumlupınar denizaltısı 65 yıl önce 81 mürettebatıyla battı”, 2018. Hüseyin Akış söyleşisi
+- Gül, Seyfi / DHA. “Dumlupınar faciasının son tanığı hayata veda etti”, 2018, T24. Haber
+- Milliyet. “TCG Dumlupınar sırlarıyla anılıyor”, 2021. Uğur Esmer görüşmesi
+- Yalazan, Ateş. “Çanakkale’nin kalbinde yatan Dumlupınar.” Hürriyet, 2022. Yazı
+- TRT World. Dumlupınar hakkında 70. yıl dosyası, 2023. Ercüment Özmen ve Mithat Atabay görüşmeleri
+- Sjöfartstidningen. “Dramat Naboland-Dumlupinar.” Sayfanın belirttiğine göre Utkik, 2002, sayı 4 yazısının gözden geçirilmiş sürümü. Yazı
+- Ünal, Müzeyyen. “Dumlupınar Denizaltısı Üsküdar Vapuru Faciası.” Kocaeli Gazetesi. Yerel basın aktarımları
+- Deniz Bülten. Dumlupınar’ın satış tartışması ve 2003 dalışı üzerine yazı. Enes Edis tanıklığının yayımlandığı metin
+- TRT Haber/AA, 30 Ağustos 2025; DHA, 4 Nisan 2026. Batığa saygı dalışı · Yıldönümü töreni
+
+Genspark Derin Araştırma raporu — OpenAI modeli
