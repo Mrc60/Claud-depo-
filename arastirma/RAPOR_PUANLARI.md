@@ -401,3 +401,9 @@ Dördü de "serbest portre/fabrika/soba görseli yok" dedi; dönem gazetelerinde
 2. Superagent (Base44) 8,5 — TBMM ve akademik kaynakları doğru okudu, 1952 çan tatbikatını buldu; çok bölümü blog
 3. ChatGPT 4 — HATA: "91 ölü, 10 sivil" TBMM belgesinde yok; 1955 mahkûmiyetini kaçırdı
 4. Manus — dosya 3. bölümde kesik, puanlanmadı
+
+## #195 1975 silah ambargosu (26.12.2026, Hesap 3; FRUS 9 belge, TBMM 16.2.1976 ve dört akademik kaynak açılarak karşılaştırıldı)
+1. Genspark 9 — haşhaşla ambargoyu ayrı tuttu, 11 Temmuz kararını doğru verdi, belgeleri doğru okudu
+2. ChatGPT 8,5 — TBMM 1976 cevabını ve beş tesisin adını bulan tek rapor; kapsamlı görsel listesi
+3. Superagent (Base44) 7,5 — karar metni birebir doğru; Ecevit'in sözünü fazla eledi, 180 milyonu "Beyaz Saray notu" saydı (gazi örgütü açıklaması)
+4. Manus — dosya 3. bölümde kesik, puanlanmadı; 307-90 oyu diğer kaynaklarla çelişiyor
