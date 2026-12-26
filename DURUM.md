@@ -1,3 +1,4 @@
+- 26.12 03:4x: 193 görsel turları bitti (153 aday, 42 kullanılabilir); 24 sahnelik pano TEK1 onayında (arastirma/193_sahne_listesi.md, üretim betiği arastirma/193_uretim). Karar: 6 tekrar + 7 temsili + renkli minyatür. Hesap: 3
 - 192 PLANLANDI: 26.12.2026 06:50, Zernio 6b2f0185bea9f269585f9149 (YT, TT, IG, FB, Pinterest); r297, TESLİM-192-OK-1339f3, iki TEK1 kapağı; kapanış sorusu YT/IG/FB ilk yorumda, TikTok 06:57 görev trig_01XgYZeMaFmmVRfjkgwQvsea. Hesap: 3
 ONAY 192 yayın planı (YT, TT, IG, FB, Pinterest): TEK1 26.12 02:41 "192 yi sabah yayınla 06 50 de" = 26.12.2026 06:50. Hesap: 3
 ONAY 193 görsel taraması tur 2 ve indirme: TEK1 26.12 00:35 "2 başlat" + 02:29 "iş sıradaki". Hesap: 3
