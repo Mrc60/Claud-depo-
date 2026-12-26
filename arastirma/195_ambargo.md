@@ -35,7 +35,11 @@ Taranmadı (ayrı onay). Raporlarda 12 kadar Commons adayı: Ford-Kissinger (197
 - Haşhaş yüzünden yardımı kesme kararı Senato'da Kıbrıs harekâtından 9 gün önce, 11 Temmuz 1974'te geçmişti; ama yürürlüğe giren ambargonun şartı Kıbrıs'tı | anahtar: haşhaş
 
 ## Eklenmeyen vurucular
-- Senaryo aşamasında doldurulacak. Adaylar: 16 oyluk haşhaş pazarlığı (Rangel), Ford'un anılarındaki sert sözü, Libya, halkın bir günlük yevmiye bağışı, ASELSAN, 1978'de 3 oy farkla (208-205) kalkması.
+- Haşhaş 1975 yazında oy pazarlığına girdi: Rangel, uyuşturucu konusunda adım atılırsa oy getirebileceğini söyledi (F233 on oy, YIG on altı oy; sayı çelişkili) | girmedi: süre
+- Ford anılarında Meclis'in ret oyunu Kongre'nin en sorumsuz dış politika kararı saydı (YIG aktarımı) | girmedi: tek kaynak
+- Libya'nın malzeme desteği (SEN, F217) | girmedi: miktar ve tarih belirsiz
+- Beş tesisin adı: Sinop, Pirinçlik, Belbaşı, Karamürsel, Kargaburun (MMT) | girmedi: ezber listesi gibi duruyor
+- 24 uçak sayısı, 400 uçağın yarısı, 16 Phantom'un 6'sı, bağışlar | girmedi: tek kaynak
 
 ## Doğrulama
 | iddia | kaynak 1 | kaynak 2 | durum |
@@ -55,7 +59,7 @@ Taranmadı (ayrı onay). Raporlarda 12 kadar Commons adayı: Ford-Kissinger (197
 | Tesisler Türk Silahlı Kuvvetlerinin kontrol ve gözetimine verildi | MMT | F234, KIY | okundu |
 | Faaliyeti durdurulan ortak savunma tesisleri: Sinop, Pirinçlik, Belbaşı, Karamürsel, Kargaburun (5) | MMT | F124 (Karamürsel) | okundu |
 | Ford 31 Temmuz 1975'te Helsinki'de 50 milyon dolarlık yardım seçeneğini açtı, Demirel istemedi | F233 | WPO, TIM, YIG | okundu |
-| Demirel: "Gururumuz incindi, yardım verilmesini istemiyoruz. Dostluk istiyoruz" (çeviri) | F233 | - | çıkarıldı (birebir söz tek kaynak ama resmî görüşme tutanağı; metne girecekse TEK1 onayı sorulur) |
+| Demirel: "Gururumuz incindi, bize yardım verilmesini istemiyoruz, dostluk istiyoruz" (çeviri, resmî görüşme tutanağı; tek kaynak, TEK1 onayı 26.12 23:48) | F233 | yardımı istemediği: WPO, TIM, YIG | okundu |
 | Haşhaş 1975 yazında yeniden pazarlık konusu oldu (Rangel'in oyları) | F233 | YIG | okundu |
 | Ambargo 6 Ekim 1975 kanunuyla kısmen gevşedi; haşhaş kanunda şart değil, görüşme isteği olarak geçti | P104 | MMT | okundu |
 | Bekleyen malzemenin değeri yaklaşık 185 milyon dolar (TBMM: 184) | KIY | MMT | okundu |
