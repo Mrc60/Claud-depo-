@@ -19,6 +19,8 @@ Taranmadı. Raporlarda 8 USS Blower fotoğrafı (Commons, US Navy, kamu malı; a
 - BIR = Uğur Kutay, BirGün, 6.10.2012 (Orhan Birgit'in kitabından alıntı) — ben okudum (WebFetch özetiyle)
 - MAL = Malumatfuruş, 2022 (aynı kitap, 2006, Doğan Kitap) — ben okudum (arama sonucundaki bölüm)
 - TGA = Türkiye Gazetesi, 2026 (Ulunay, Milliyet 7.4.1953 aktarımı) — ben okudum (WebFetch özetiyle)
+- ATA = Dr. Mithat Atabay, Çanakkale Travel, 2019 — ben okudum (WebFetch özetiyle)
+- UNA = Müzeyyen Ünal, Kocaeli Gazetesi (Azim 17.10.1954 haberi) — ben okudum (arama sonucundaki bölüm)
 - okunmadı: Yaşar Semiz 2013 (yumpu açılmadı), Burhan Arslan 2015 (sayfa 404; yalnız arama parçası), Ekström 1953, 1953 gazeteleri (gastearsivi.com 403), Birgit'in kitabının kendisi, mahkeme kararları
 
 ## Vurucu bilgiler
@@ -26,18 +28,18 @@ Taranmadı. Raporlarda 8 USS Blower fotoğrafı (Commons, US Navy, kamu malı; a
 - Denizin dibinde 22 kişi sağdı ve telefonla konuşuyordu | anahtar: yirmi iki
 - Tek bağ olan telefon kablosunu kurtarma gemisi, manevra yaparken kopardı | anahtar: kablo
 - Türk donanması bir yıl önce kurtarma çanıyla batmış denizaltıdan adam çıkarma tatbikatını başarmıştı | anahtar: çan
-- Meclis, kazadan 12 gün sonra ölenleri özel kanunla şehit saydı; mevcut kanuna göre şehit sayılmıyorlardı | anahtar: şehit sayılmıyordu
+- Meclis, kazadan 12 gün sonra ölenleri özel kanunla şehit saydı; mevcut kanuna göre şehit sayılmıyorlardı | anahtar: şehit saymıyordu
 - en acı gerçek: 22 kişi saatlerce yardım bekledi, sesleri yukarıdan duyuluyordu, kablo kopunca ses kesildi
 
 ## Eklenmeyen vurucular
-(taslak; senaryo yazılınca kesinleşecek)
-- "Vatan sağ olsun" sözü: Milliyet 7.4.1953'te var (TGA), tanıklar ve kardeşi de söylendiğini anlatıyor; gazeteci Orhan Birgit ise 2006 kitabında bu son sözü bildiriye kendisinin yazdığını söylüyor (BIR, MAL aynı kitap). Karar TEK1'in
-- Meclis'te Cezmi Türk: teknik hata mı, meslekî hata mı, disiplinsizlik mi diye sordu, salonda gürültü çıktı (TUT s.407-408): tek kaynak, birincil
-- Şehit Emin Süzen'in annesi, oğlunun ter kokulu gömleğiyle vakit geçirdiğini söylermiş (COB s.94, yengesinin anlatımı 2013): tek kaynak
-- 1958 dalışında donanmanın su altı fotoğraf makinesi yoktu, gazeteden alındı (ADA s.1091): tek kaynak
-- İsveç'te Lorentzon'u binlerce kişi karşıladı (SJO): tek kaynak
-- İngiliz bilirkişi suçu denizaltı komutanında gördü (SJO; Genspark Ekström aktarımı)
-- Dalgıç Nurettin Ersoy yarı baygın çıkarıldı (GUR, HAB): iki kaynak, süreye bakılacak
+(ikinci tarama 26.12: TBM, TUT, COB, ADA baştan sona; TRT, DIB, HAB, GUR, ATA özetleri)
+- Gazeteci Orhan Birgit, "vatan sağ olsun" son sözünü bildiriye kendisinin yazdığını söylüyor (BIR, MAL; ikisi de aynı kitap): TEK1 "gazeteler yazdı" diye olsun dedi, itiraf girmedi
+- Meclis'te bir milletvekili "teknik hata mı, meslekî hata mı, disiplinsizlik mi" diye sordu, salonda gürültü çıktı (TUT s.407-408): tek kaynak
+- Şehit Emin Süzen'in annesi, vaktini oğlunun ter kokulu gömleğiyle geçirdiğini söylermiş (COB s.94, yengesinin 2013 anlatımı): tek kaynak
+- Mahkeme komutana önce iki yıl altı ay verdi, tatbikattan yorgun döndüğünü göz önüne alıp bir yıl sekiz aya indirdi (Burhan Arslan 2015, Türk Yurdu, arama parçası): tek kaynak, tam metin açılmadı; TEK1e soruldu
+- Dalgıç Nurettin Ersoy yaklaşık 85-87 metreye indi, baygın çıkarıldı, 15 saat basınç odasında kaldı (GUR, HAB, ATA): süre için girmedi
+- 1958'de donanmanın su altı fotoğraf makinesi yoktu, gazeteden alındı (ADA s.1091): tek kaynak
+- İngiliz bilirkişi suçu denizaltı komutanında gördü (SJO): tek kaynak, kişiye kusur isnadı
 
 ## Doğrulama
 | iddia | kaynak 1 | kaynak 2 | durum |
@@ -50,14 +52,14 @@ Taranmadı. Raporlarda 8 USS Blower fotoğrafı (Commons, US Navy, kamu malı; a
 | Kurtaran yaklaşık 10 saat sonra vardı | TRT | DIB (10 sa 25 dk), GUR | okundu |
 | Şamandıra kablosu Kurtaran'ın manevrasında koptu | TRT | DIB, HAB | okundu |
 | Dalgıçlar akıntı yüzünden çanı bağlayamadı, dalışlar başarısız | TRT | GUR, HAB | okundu |
-| Türk donanması 1952'de çanla kurtarma eğitimini başarmıştı | ADA (Alp Kun, Donanma Dergisi 1952) | tek kaynak; ikincisi aranacak | çıkarıldı (ikinci kaynak ya da TEK1 onayı gerek) |
+| Türk donanması 1952'de çanla kurtarma eğitimini başarmıştı | ADA (Alp Kun, Donanma Dergisi 1952) | tek kaynak, "bir araştırmaya göre" | okundu (TEK1 onayı 26.12 kart "Onaylıyorum, girsin") |
 | 7 Nisan'da kurtarma bitti | TRT | GUR | okundu |
 | Lorentzon 1953'te mahkûm oldu, ceza altı ay | DIB | SJO, HAB | okundu |
-| Çelebioğlu ilk davada beraat etti | DIB | niyazikaptan.com.tr (karar metni aktarımı), PRE (1953te sorumlu kaptan sayıldı) | okundu |
+| Çelebioğlu ilk davada beraat etti | DIB | UNA (Temyiz beraati bozdu, Azim 17.10.1954) | okundu |
 | Çelebioğlu Nisan 1955'te 1 yıl 8 ay ceza aldı | PRE | CUM, SJO (20 ay), HAB | okundu |
 | Mevcut kanuna göre şehit sayılmıyorlardı, 6083 ile sayıldılar | TBM | KAN, TUT | okundu |
 | Batık yaklaşık 87 m derinlikte | HAB | GUR 85 m, TRT 90 m | okundu ("seksen metreden derin") |
-| Milliyet'te 7.4.1953'te "Vatan sağ olsun" | TGA | ChatGPT raporu Ulus 6.4.1953 (açılmadı) | çıkarıldı (TEK1 kararı) |
+| Milliyet'te 7.4.1953'te "Vatan sağ olsun" | TGA | DIB ("tüm gazetelerde manşet") | okundu ("gazeteler yazdı"; TEK1 kart kararı 26.12) |
 | Köprüüstünde kaç kişi vardı | TRT 8 | TUT "iki şehidimiz daha" | çıkarıldı (çelişki) |
 | Dümen emirleri ve kusur | TRT, HAB (komutanın ifadesi) | COB dn.49 | çıkarıldı (kişiye kusur isnadı; yalnız mahkeme kararı kullanılacak) |
 | Sis | DIB sisli | İsveç kaydı görüş iyi | çıkarıldı (çelişki) |
@@ -66,5 +68,5 @@ Taranmadı. Raporlarda 8 USS Blower fotoğrafı (Commons, US Navy, kamu malı; a
 
 ## Rapor düzeltmeleri
 - ChatGPT: "96 kişi vardı, 91 öldü, 10'u sivildi" YANLIŞ. TBMM belgesinde sivil kayıp ve 91 sayısı yok; 81 şehit yazıyor. "Komutan daha ağır ceza aldı iddiası yanlış" da YANLIŞ: 1955 kararını görmemiş.
-- Genspark'taki Hürriyet "iki yıl altı ay" ile Milliyet "bir yıl sekiz ay" farkı: Burhan Arslan (arama parçası) önce iki sene altı ay ve 1.200 lira, sonra "fakat Sabri Çelebioğlu'nun..." diye devam ediyor; indirim görünüyor, tam metin açılmadı. Kullanılacak sayı bir yıl sekiz ay.
+- Genspark'taki Hürriyet "iki yıl altı ay" ile Milliyet "bir yıl sekiz ay" farkı: Burhan Arslan (arama parçası) önce iki sene altı ay ve 1.200 lira, sonra NATO tatbikatından yorgun dönmesi göz önünde tutularak bir sene sekiz ay ve 800 lira. İki sayı böylece açıklanıyor. Kullanılacak sayı bir yıl sekiz ay.
 - Manus dosyası 3. bölümde bitiyor.

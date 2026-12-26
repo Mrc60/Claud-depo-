@@ -178,6 +178,9 @@ Yeni konu/görsel seçmeden önce buraya bak: konu tekrarı ve görsel tekrarı.
 | 188 | Medreseleri kim kapattı? | MEDRESELERİ / KİM KAPATTI? | 18 |
 | 189 | Sarıkamış'ta 90 bin şehit doğru mu? | 90 BİN ŞEHİT / DOĞRU MU? | 19 |
 | 190 | Erzincan depreminde mahkûmlar neden kaçmadı? | MAHKÛMLAR KAÇMADI / ENKAZA KOŞTU | 22 |
+| 191 | Mısır'daki esir kamplarından neden kör döndüler? | SAVAŞTAN DÖNDÜLER / GÖZLERİ GÖRMÜYORDU | 23 |
+| 192 | Türk ordusunun bombasını yapan fabrika neden soba yaptı? | BOMBA DA YAPTI / SOBA DA | 22 |
+| 193 | Şehzade Mustafa hain miydi, ordunun sevgisinin kurbanı mı? | BABASININ ÇADIRINDA / BOĞDURULDU | 24 |
 
 ## Birden fazla bölümde kullanılan görseller
 
@@ -218,12 +221,12 @@ Yeni konu/görsel seçmeden önce buraya bak: konu tekrarı ve görsel tekrarı.
 - 080_uydu1974b_916.jpg: 080, 186
 - 084_emirgan_916.jpg: 084, 160
 - 084_uskudar_kiz_916.jpg: 084, 160
-- 087_gadmer_iskele.jpg: 087, 180
+- 087_gadmer_iskele.jpg: 087, 180, 191
 - 087_kadinlar1920.jpg: 087, 136
 - 087_ogrenciler.jpg: 087, 160
 - 087_pera_sokak1913.jpg: 087, 124
 - 087_uc_kadin1914.jpg: 087, 124
-- 090_bakanlik.jpg: 090, 174
+- 090_bakanlik.jpg: 090, 174, 192
 - 090_doktorlar1926.jpg: 090, 174
 - 090_gelin.jpg: 090, 137
 - 090_sutdamlasi.jpg: 090, 174
@@ -249,11 +252,13 @@ Yeni konu/görsel seçmeden önce buraya bak: konu tekrarı ve görsel tekrarı.
 - 105_suleymaniye_loc.jpg: 105, 188
 - 106_ankara1940.jpg: 106, 180
 - 107_kadin_isciler.jpg: 107, 152
+- 108_mk_portre.jpg: 172, 191
 - 110_galata_hamal.jpg: 110, 122
 - 110_sirkeci_sebah.jpg: 110, 180
 - 113_karakol.jpg: 113, 122
 - 115_cuzdan_mavi.jpg: 115, 183
 - 115_cuzdan_pembe.jpg: 115, 183
+- 116_istanbul1950.jpg: 116, 192
 - 120_carsi_1880.jpg: 120, 122
 - 120_esnaf_dukkani_sebah.jpg: 120, 122
 - 123_bnf_angora_yol.jpg: 123, 187
@@ -276,6 +281,7 @@ Yeni konu/görsel seçmeden önce buraya bak: konu tekrarı ve görsel tekrarı.
 - 136_kuvayi_milliye_1919.jpg: 136, 187
 - 136_milisler_1920.jpg: 136, 187
 - 137_tbmm_salon_1922_sb.jpg: 137, 188
+- 141_a20_sdasm.jpg: 141, 192
 - 144_ismet_portre.jpg: 144, 149
 - 144_istiklal_heyet.jpg: 144, 149
 - 146_galicya1916.jpg: 146, 189
@@ -283,21 +289,23 @@ Yeni konu/görsel seçmeden önce buraya bak: konu tekrarı ve görsel tekrarı.
 - 146_ordu_fesli.jpg: 146, 189
 - 146_siper_piyade.jpg: 146, 181
 - 146_siper_sag_kanat.jpg: 146, 189
+- 146_yarali_tahliye.jpg: 146, 191
 - 147_tbmm_bina_1940lar.jpg: 147, 179
 - 148_isgal_1919.jpg: 148, 178
 - 150_mahkeme_turkiye_renkli.jpg: 150, 183
 - 150_tbmm_bina.jpg: 157, 171
 - 150_tbmm_genelkurul.jpg: 150, 171, 183
 - 150_tbmm_genelkurul2.jpg: 150, 171, 183
-- 158_izmir_genel.jpg: 158, 187
+- 158_izmir_genel.jpg: 158, 187, 191
 - 158_meclis_1920.jpg: 158, 187
 - 164_meclis_bina.jpg: 164, 183, 190
 - 170_ulema1878.jpg: 170, 188
-- 172_osmanli_asker_bain.jpg: 172, 189
+- 172_osmanli_asker_bain.jpg: 172, 189, 191
 - 175_bakirkoy_1931_sb.jpg: 175, 179
 - 175_gazi_bina.jpg: 175, 179
 - 175_gazi_ders.jpg: 175, 179
 - 175_rg_1924_tevhid.jpg: 175, 188
+- 188_ince_minareli_1901.jpg: 188, 191
 - File:An early Republican family, 1920s. (15001811137).jpg: 026, 028
 - File:Atatürk'ün 993 814 seri numaralı nüfus cüzdanı.jpg: 021, 024
 - File:CH-NB - Türkei, Anatolien- Menschen - Annemarie Schwarzenbach - SLA-Schwarzenbach-A-5-02-189.jpg: 037, 039
@@ -496,3 +504,6 @@ Yeni konu/görsel seçmeden önce buraya bak: konu tekrarı ve görsel tekrarı.
 - **188 Medreseleri kim kapattı?**: 188_hoca_1873.jpg, 188_gok_medrese_detay.jpg, 132_meclis_angora.jpg, 188_gok_medrese_on.jpg, 175_rg_1924_tevhid.jpg, 188_cifte_minareli.jpg, 188_vasif_1923.jpg, 188_vasif_altay.jpg, 188_ince_minareli_1901.jpg, 105_suleymaniye_loc.jpg, 132_kahn_giris_sb.jpg, 188_softa1.jpg, 188_tutanak_s820.jpg, 137_tbmm_salon_1922_sb.jpg, 133_kahn_teras_sb.jpg, 127_suleymaniye_kulliye.jpg, 188_softa2.jpg, 170_ulema1878.jpg
 - **189 Sarıkamış'ta 90 bin şehit doğru mu?**: 189_enver_portre.jpg, 172_osmanli_asker_bain.jpg, 146_gecit_toreni.jpg, 189_harita37.jpg, 189_erzurum_kar.jpg, 189_enver_araba.jpg, 189_kislik.jpg, 189_bardiz_cizim.jpg, 189_hafizhakki_b.jpg, 189_allahuekber.jpg, 189_orman_kar.jpg, 189_divik.jpg, 189_esirler_kars.jpg, 070_galata1913.jpg, 189_bati_kisla.jpg, 146_ordu_fesli.jpg, 146_siper_sag_kanat.jpg, 189_enver_bnf.jpg, 146_galicya1916.jpg
 - **190 Erzincan depreminde mahkûmlar neden kaçmadı?**: 190_sinop_bina.jpg, 190_sinop_kogus.jpg, 190_erzincan_1916.jpg, 190_erzincan_meydan.jpg, 190_vakit_29.jpg, 124_hapishane_kapisi.jpg, 190_tokat_vakit.jpg, 190_yardim_yuk.jpg, 190_firat_erzincan.jpg, 190_yardim_giysi.jpg, 190_ankara_kizilay.jpg, 190_anit_2581.jpg, 190_inonu_saydam_1939.jpg, 190_tutanak_103.jpg, 164_meclis_bina.jpg, 190_gar_1938.jpg, 190_okyar.jpg, 091_koy1905.jpg, 134_meclis_bahce.jpg, 190_sinop_cikis.jpg, 190_anit_2580.jpg, 190_anit_2579.jpg
+- **191 Mısır'daki esir kamplarından neden kör döndüler?**: 087_gadmer_iskele.jpg, 146_yarali_tahliye.jpg, 191_maadi_istasyon.jpg, 191_kudus_esir_b.jpg, 158_izmir_genel.jpg, 191_dikenli_tel.jpg, 191_kudus_esir_sira.jpg, 191_cenin_esirler.jpg, 191_kahire_hastane.jpg, 188_ince_minareli_1901.jpg, 108_mk_portre.jpg, 191_eason_a.jpg, 172_osmanli_asker_bain.jpg, 191_kudus_avlu.jpg, 191_seref_osmanli.jpg, 191_tutanak_s330.jpg, 191_tel_orgu.jpg, 191_sehitlik_dua.jpg, 158_meclis_balkon_1922_sb.jpg, 191_beysan_esirler.jpg, 191_esir_kafile_a.jpg, 191_gelibolu_esirler.jpg, 191_sehitlik_kitabe.jpg
+- **192 Türk ordusunun bombasını yapan fabrika neden soba yaptı?**: 192_fabrika_1937.jpg, 192_soba_1932.jpg, 192_zumre_kolaj.jpg, 192_marshall_haydarpasa.jpg, 192_vakit_manset_1932.jpg, 141_a20_sdasm.jpg, 192_fabrika_1935.jpg, 192_fabrika_ici_1932.jpg, 192_tan_manset_1937.jpg, 192_fabrika_dis_1932.jpg, 192_metaksas.jpg, 046_bogaz_sb.jpg, 192_halic1955.jpg, 192_film_k58.jpg, 111_merkez_bankasi_1940_sb.jpg, 192_film_k55.jpg, 107_erkek_isciler_sb.jpg, 192_truman.jpg, 164_meclis_bina_sb.jpg, 192_soba_ilan_1932.jpg, 090_bakanlik.jpg, 116_istanbul1950.jpg
+- **193 Şehzade Mustafa hain miydi, ordunun sevgisinin kurbanı mı?**: 193_hunername.jpg, 193_otag.jpg, 193_nahcivan.jpg, 193_mustafa1548.jpg, 193_taht.jpg, 193_tahmasp.jpg, 193_vezir.jpg, 193_atli.jpg, 193_lorck_suleyman.jpg, 193_yeniceri_yan.jpg, 193_suleyman_portre.jpg, 193_solak.jpg, 193_kadin.jpg, 193_mort.jpg, 193_kaftan.jpg, 193_defter.jpg, 193_yeniceri_arka.jpg, 193_sandukalar.jpg, 193_carsi.jpg, 193_pagani.jpg, 193_selim2.jpg, 193_turbe_ic.jpg, 193_yeniceri_yuruyen.jpg, 193_muradiye.jpg
