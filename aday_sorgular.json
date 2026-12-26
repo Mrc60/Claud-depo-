@@ -1,121 +1,40 @@
 {
  "bolum": "193",
- "min_w": 600,
+ "tur": "3",
+ "min_w": 500,
  "sorgular": [
-  "Selim II portrait Ottoman sultan",
-  "Selim II enthronement miniature",
-  "Rüstem Pasha grand vizier portrait",
-  "Matrakçı Nasuh Erzurum",
-  "Matrakçı Nasuh Konya",
-  "Janissary Nicolay engraving 1568",
-  "Melchior Lorck janissary",
-  "Suleymanname tent army encampment",
-  "Ottoman imperial tent miniature 16th century",
-  "Ottoman army campaign 1553 miniature",
-  "Hürrem Sultan portrait",
-  "Mihrimah Sultan portrait",
-  "Execution of Prince Mustafa Ottoman",
-  "Ottoman defter manuscript page",
-  "Ottoman miniature market shopkeepers 16th century",
-  "Surname-i Hümayun bakers butchers",
-  "Janissary cauldron kazan",
-  "Ottoman imperial seal 16th century",
-  "Amasya engraving",
-  "Bursa engraving 19th century"
+  "Rüstem Pasha",
+  "Rustem Pasha grand vizier Suleiman miniature",
+  "Erzurum engraving",
+  "Ottoman kaftan 16th century",
+  "Ottoman defter register manuscript",
+  "Bursa engraving",
+  "Muradiye Bursa old photograph",
+  "Melchior Lorck woman Turkish",
+  "Ottoman butcher baker guild miniature Surname",
+  "Matrakçı Nasuh"
  ],
  "incele": [],
  "indir": [
   {
-   "file": "File:Şehzade Mustafa.jpg",
-   "ad": "mustafa_800"
+   "file": "File:Portrait Of Sultan Selim II.jpg",
+   "ad": "selim2"
   },
   {
-   "file": "File:Bursa Şehzade Mustafa Türbesi 5970.jpg",
-   "ad": "turbe5970"
+   "file": "File:Melchior Lorck - A Janissar walking.jpg",
+   "ad": "lorck_yeniceri_yuruyen"
   },
   {
-   "file": "File:Suleyman enthroned, receiving Barbarossa. Süleymanname, 1558.jpg",
-   "ad": "barbaros"
+   "file": "File:Melchior Lorck - A Janissar.jpg",
+   "ad": "lorck_yeniceri_arka"
   },
   {
-   "file": "File:Sultan Suleyman I. Süleymanname. Hazine. 1517, folio 412a.jpg",
-   "ad": "suleymanname412a"
+   "file": "File:Melchior Lorck - A Janissary (Yeniceri).jpg",
+   "ad": "lorck_yeniceri_yan"
   },
   {
-   "file": "File:1526-Sultan Suleiman with his solaks (cropped) during the Battle of Mohacs (double page)-Suleymanname.jpg",
-   "ad": "mohac_solak"
-  },
-  {
-   "file": "File:Hunername 170a Mustafa (cropped).jpg",
-   "ad": "hunername170a"
-  },
-  {
-   "file": "File:Hunername 171a Mehmed.jpg",
-   "ad": "hunername171a"
-  },
-  {
-   "file": "File:Melchior Lorck Sultan Suleiman.jpg",
-   "ad": "lorck_kanuni"
-  },
-  {
-   "file": "File:Mihrimah Sultan (Cameria).jpg",
-   "ad": "mihrimah"
-  },
-  {
-   "file": "File:İmparator Süleyman’ın Kızı Cameria (Mihrimah Sultan).jpg",
-   "ad": "cameria"
-  },
-  {
-   "file": "File:Matteo Pagani Sulimano Imperator de Turchi.jpg",
-   "ad": "pagani_kanuni"
-  },
-  {
-   "file": "File:Portrait of Shah Tahmasp I. Inscribed \"Tammas Pers\". Painted by Cristofano dell'Altissimo, dated 1552-1568.jpg",
-   "ad": "tahmasp_altissimo"
-  },
-  {
-   "file": "File:Shah Tahmasp of Iran. Painting by Sahifa Banu, Mughal, early 17th century.jpg",
-   "ad": "tahmasp_sahifa"
-  },
-  {
-   "file": "File:Shah Tahmasp, circa 1531.jpg",
-   "ad": "tahmasp1531"
-  },
-  {
-   "file": "File:Portrait of Shah Tahmasp at the Celebration of Id. Cartier Hafiz. Circa 1531.jpg",
-   "ad": "tahmasp_bayram"
-  },
-  {
-   "file": "File:Janissary Recruitment in the Balkans-Suleymanname.jpg",
-   "ad": "devsirme"
-  },
-  {
-   "file": "File:Mahidevran Turbesi1.jpg",
-   "ad": "mahidevran_turbe"
-  },
-  {
-   "file": "File:Muradiye Tarihi mezarlığı Bursa - panoramio.jpg",
-   "ad": "muradiye_mezarlik"
-  },
-  {
-   "file": "File:Bursa Muradiye tombs in 2007 1430.jpg",
-   "ad": "muradiye2007"
-  },
-  {
-   "file": "File:Bursa Muradiye tombs in 2003 0732.jpg",
-   "ad": "muradiye2003"
-  },
-  {
-   "file": "File:Istanbul, Topkapi Palace Museum MS Hazine 1517 fol. 592r Campaign on Nachivan in the South Caucasus.png",
-   "ad": "nahcivan592r"
-  },
-  {
-   "file": "File:Ottoman deli with a captured Qizilbash warrior in Nakhchivan, 1554.png",
-   "ad": "nahcivan_deli"
-  },
-  {
-   "file": "File:Istanbul, Topkapi Palace Museum MS Hazine 1517 fol 471v Süleymanname Elkas Mirza Suleiman I uncropped.png",
-   "ad": "elkas"
+   "file": "File:Melchior Lorck - A Janissary general on horseback.jpg",
+   "ad": "lorck_atli"
   }
  ]
 }
