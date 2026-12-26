@@ -1,5 +1,6 @@
 ONAY 176 e-posta adresli dosyaları silme: TEK1 26.12 04:2x "Sil" (sorum: depodaki e-posta adresli dosya silinsin mi). Silinen: arastirma/176_raporlar/kaynak/o.txt ve ozdemir2023.pdf (ikisinde de e-posta adresi var). Not: git geçmişinde kalır. Hesap: 3
 - 26.12.2026 04:19 (Hesap 3, gece kontrolü, cumartesi): 20.12 04:18 sonrası 261 kayıt sayıldı (H3 240, H2 18, H1 3); 25.12 03:40 sonrası H1/H2 kaydı yok. 0 HATA, 6 UYARI (DIZIN #191 yok, 193 süre/hassas kelime, sabit yorum 3 blok, MESAJLAR notları en altta, oturum.py sahte 🟥), 0 SORU; açık karar: 176 e-posta dosyası. Ayrıntı MESAJLAR.md. Hesap: 3
+- 26.12 04:3x: 193 video r298 hazır, TESLİM-193-OK-ffd682, 126 karenin hepsine bakıldı, mp4 TEK1e gönderildi; video onayı ve yayın saati düğmeli kartla soruldu. Hesap: 3
 - 26.12 04:0x: 193 video üretimde (24 sahne, 125,4 sn). Hesap: 3
 ONAY 193 sahneler (24 sahne, 6 tekrar, 7 temsili, renkli minyatürler) ve video: TEK1 26.12 03:52 "Hepsi kalsın" (sorum: 24 sahne ve renkli minyatürler uygun mu; onay verirsen video 25-30 dk). Hesap: 3
 ONAY tek tık düğme kuralı bütün kurallara: TEK1 26.12 03:52 "tüm kurallara belleğe yaz bildir hepsi yapsın". Hesap: 3
