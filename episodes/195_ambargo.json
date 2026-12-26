@@ -1,0 +1,1118 @@
+{
+ "series": "Sıradan Değil",
+ "voice": "ana",
+ "takip_cagrisi": false,
+ "surum": 1,
+ "acilis_y": 360,
+ "episode": 195,
+ "slug": "ambargo",
+ "title": "Amerika Türkiye'ye silah ambargosunu neden koydu?",
+ "youtube_title": "",
+ "youtube_description": "",
+ "sources": [
+  "FRUS 1969-1976, XXX, Belge 173, 204, 208, 217, 227, 228, 233, 234 (ABD Dışişleri Bakanlığı)",
+  "FRUS 1977-1980, XXI, Belge 121, 124 (ABD Dışişleri Bakanlığı)",
+  "Millet Meclisi Tutanak Dergisi, 16 Şubat 1976",
+  "Kıyanç 2020 (ATAM Dergisi 101)",
+  "Yiğitaslan 2017 (Bilkent, yüksek lisans tezi)",
+  "Başlamışlı 2021 (Asia Minor Studies 9/1)",
+  "Şen ve Özveren 2024 (AÜ SBF Dergisi 79/1)"
+ ],
+ "acilis": "PARASINI ÖDEDİK\nVERMEDİLER",
+ "dis_ses": {
+  "file": "assets/ses/195_ambargo.mp3",
+  "kesimler": [
+   [
+    [
+     0,
+     4.62
+    ]
+   ],
+   [
+    [
+     4.62,
+     9.3
+    ]
+   ],
+   [
+    [
+     9.3,
+     13.95
+    ]
+   ],
+   [
+    [
+     13.95,
+     18.64
+    ]
+   ],
+   [
+    [
+     18.64,
+     23.93
+    ]
+   ],
+   [
+    [
+     23.93,
+     28.6
+    ]
+   ],
+   [
+    [
+     28.6,
+     33.34
+    ]
+   ],
+   [
+    [
+     33.34,
+     38.0
+    ]
+   ],
+   [
+    [
+     38.0,
+     42.98
+    ]
+   ],
+   [
+    [
+     42.98,
+     47.78
+    ]
+   ],
+   [
+    [
+     47.78,
+     52.56
+    ]
+   ],
+   [
+    [
+     52.56,
+     58.1
+    ]
+   ],
+   [
+    [
+     58.1,
+     62.92
+    ]
+   ],
+   [
+    [
+     62.92,
+     67.78
+    ]
+   ],
+   [
+    [
+     67.78,
+     73.24
+    ]
+   ],
+   [
+    [
+     73.24,
+     79.4
+    ]
+   ],
+   [
+    [
+     79.4,
+     84.54
+    ]
+   ],
+   [
+    [
+     84.54,
+     89.74
+    ]
+   ],
+   [
+    [
+     89.74,
+     94.7
+    ]
+   ],
+   [
+    [
+     94.7,
+     101.16
+    ]
+   ],
+   [
+    [
+     101.16,
+     107.08
+    ]
+   ],
+   [
+    [
+     107.08,
+     114.83
+    ]
+   ]
+  ]
+ },
+ "segments": [
+  {
+   "say": "Türkiye, parasını ödediği savaş uçaklarını alamıyordu. Üstüne bir de",
+   "caption": "Türkiye, parasını ödediği savaş uçaklarını alamıyordu. Üstüne bir de",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Türk Hava Kuvvetleri'nin F-4 savaş uçağı",
+   "bolumler": [
+    {
+     "start": 0.0,
+     "end": 1.72,
+     "n": 3
+    },
+    {
+     "start": 1.72,
+     "end": 3.7,
+     "n": 3
+    },
+    {
+     "start": 3.7,
+     "end": 4.62,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/195_s_f4.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.4948,
+     0.0,
+     0.8652,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Türk F-4'ü havada yakıt ikmalinde, 1990'lar · ABD Savunma Bakanlığı, Commons, kamu malı",
+    "kaynak": "Türk F-4'ü havada yakıt ikmalinde, 1990'lar · ABD Savunma Bakanlığı, Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "renkli": "TEK1 27.12 00:34 \"Hepsi kalsın, üret\" (sahne panosu)"
+    }
+   }
+  },
+  {
+   "say": "o uçaklar için depo ücreti isteniyordu. Uçakları vermeyen ülke,",
+   "caption": "o uçaklar için depo ücreti isteniyordu. Uçakları vermeyen ülke,",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Türk F-5'i pistte",
+   "bolumler": [
+    {
+     "start": 4.62,
+     "end": 5.6,
+     "n": 3
+    },
+    {
+     "start": 5.6,
+     "end": 7.42,
+     "n": 3
+    },
+    {
+     "start": 7.44,
+     "end": 9.08,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/195_s_f5.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.3838,
+     0.0,
+     0.7562,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Türk F-5'i İncirlik'te, 1987 · ABD Savunma Bakanlığı, Commons, kamu malı",
+    "kaynak": "Türk F-5'i İncirlik'te, 1987 · ABD Savunma Bakanlığı, Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "renkli": "TEK1 27.12 00:34 \"Hepsi kalsın, üret\" (sahne panosu)"
+    }
+   }
+  },
+  {
+   "say": "NATOdaki müttefiki Amerikaydı. 5 Şubat 1975te",
+   "caption": "NATO'daki müttefiki Amerika'ydı. 5 Şubat 1975'te",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Başkan Ford ve Dışişleri Bakanı Kissinger Beyaz Saray bahçesinde",
+   "bolumler": [
+    {
+     "start": 9.36,
+     "end": 10.48,
+     "n": 2
+    },
+    {
+     "start": 10.48,
+     "end": 11.9,
+     "n": 1
+    },
+    {
+     "start": 11.9,
+     "end": 13.95,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/195_s_ford_kissinger.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.3326,
+     0.0,
+     0.7074,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Ford ve Kissinger, Beyaz Saray, 1974 · Beyaz Saray fotoğrafı, Gerald R. Ford Library, kamu malı",
+    "kaynak": "Ford ve Kissinger, Beyaz Saray, 1974 · Beyaz Saray fotoğrafı, Gerald R. Ford Library, kamu malı",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Amerikan Kongresinin kararıyla Türkiyeye silah teslimatı durdu.",
+   "caption": "Amerikan Kongresi'nin kararıyla Türkiye'ye silah teslimatı durdu.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Amerikan Kongresi toplantı hâlinde, film şeridi",
+   "bolumler": [
+    {
+     "start": 14.0,
+     "end": 16.1,
+     "n": 3
+    },
+    {
+     "start": 16.1,
+     "end": 17.84,
+     "n": 3
+    },
+    {
+     "start": 17.84,
+     "end": 18.38,
+     "n": 1
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/195_s_kongre_a.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.0,
+     0.0026,
+     1.0,
+     0.9974
+    ],
+    "odak_y": 0.5,
+    "baslik": "ABD Kongresi, 15 Ocak 1975, film şeridi · David Hume Kennerly · Beyaz Saray fotoğrafı, Gerald R. Ford Library, kamu malı",
+    "kaynak": "ABD Kongresi, 15 Ocak 1975, film şeridi · David Hume Kennerly · Beyaz Saray fotoğrafı, Gerald R. Ford Library, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "renkli": "TEK1 27.12 00:34 \"Hepsi kalsın, üret\" (sahne panosu)"
+    }
+   }
+  },
+  {
+   "say": "Depo ücretini de Başbakan Demirel, Amerikan Başkanı Forda kendisi anlattı.",
+   "caption": "Depo ücretini de Başbakan Demirel, Amerikan Başkanı Ford'a kendisi anlattı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Demirel ve Ford, Brüksel'de görüşmede, film şeridi",
+   "bolumler": [
+    {
+     "start": 18.68,
+     "end": 19.84,
+     "n": 3
+    },
+    {
+     "start": 19.84,
+     "end": 21.3,
+     "n": 2
+    },
+    {
+     "start": 21.3,
+     "end": 22.54,
+     "n": 3
+    },
+    {
+     "start": 22.54,
+     "end": 23.8,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/195_s_bruksel.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.0007,
+     0.0,
+     0.9993,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Demirel ve Ford, Brüksel, 29 Mayıs 1975, film şeridi · David Hume Kennerly · Beyaz Saray fotoğrafı, Gerald R. Ford Library, kamu malı",
+    "kaynak": "Demirel ve Ford, Brüksel, 29 Mayıs 1975, film şeridi · David Hume Kennerly · Beyaz Saray fotoğrafı, Gerald R. Ford Library, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "renkli": "TEK1 27.12 00:34 \"Hepsi kalsın, üret\" (sahne panosu)"
+    }
+   }
+  },
+  {
+   "say": "Bu silah ambargosunun kanundaki şartı Kıbrıstı. Kongre,",
+   "caption": "Bu silah ambargosunun kanundaki şartı Kıbrıs'tı. Kongre,",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kıbrıs kıyısı ve gemiler, Temmuz 1974 uydu fotoğrafı",
+   "bolumler": [
+    {
+     "start": 23.98,
+     "end": 25.32,
+     "n": 3
+    },
+    {
+     "start": 25.32,
+     "end": 26.7,
+     "n": 2
+    },
+    {
+     "start": 26.7,
+     "end": 28.38,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/195_s_uydu_a.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.0002,
+     0.0,
+     0.9998,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Kıbrıs kıyısı, Temmuz 1974, ABD keşif uydusu · Commons, kamu malı",
+    "kaynak": "Kıbrıs kıyısı, Temmuz 1974, ABD keşif uydusu · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 27.12 00:34 \"Hepsi kalsın, üret\" (sahne panosu)"
+    }
+   }
+  },
+  {
+   "say": "adadaki askerler konusunda ilerleme görmek istiyordu. Ama Türkiyeye yardımı",
+   "caption": "adadaki askerler konusunda ilerleme görmek istiyordu. Ama Türkiye'ye yardımı",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kıbrıs açıklarında gemiler, Temmuz 1974 uydu fotoğrafı",
+   "bolumler": [
+    {
+     "start": 28.64,
+     "end": 30.14,
+     "n": 3
+    },
+    {
+     "start": 30.14,
+     "end": 32.0,
+     "n": 3
+    },
+    {
+     "start": 32.0,
+     "end": 33.34,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/195_s_uydu_b.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.0,
+     0.0003,
+     1.0,
+     0.9997
+    ],
+    "odak_y": 0.5,
+    "baslik": "Kıbrıs açıkları, Temmuz 1974, ABD keşif uydusu · Commons, kamu malı",
+    "kaynak": "Kıbrıs açıkları, Temmuz 1974, ABD keşif uydusu · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 27.12 00:34 \"Hepsi kalsın, üret\" (sahne panosu)"
+    }
+   }
+  },
+  {
+   "say": "kesme girişimleri daha önce, haşhaş yüzünden başlamıştı. Türkiye",
+   "caption": "kesme girişimleri daha önce, haşhaş yüzünden başlamıştı. Türkiye",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Haşhaş çiçeği ve kapsülü",
+   "bolumler": [
+    {
+     "start": 33.38,
+     "end": 35.4,
+     "n": 4
+    },
+    {
+     "start": 35.4,
+     "end": 37.64,
+     "n": 3
+    },
+    {
+     "start": 37.64,
+     "end": 38.0,
+     "n": 1
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/195_s_hashas.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.3118,
+     0.0,
+     0.6883,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Haşhaş, 1988 · Commons, kamu malı",
+    "kaynak": "Haşhaş, 1988 · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "renkli": "TEK1 27.12 00:34 \"Hepsi kalsın, üret\" (sahne panosu)"
+    }
+   }
+  },
+  {
+   "say": "haşhaş ekimi yasağını kaldırınca, Senato yardımın kesilmesini öngören bir",
+   "caption": "haşhaş ekimi yasağını kaldırınca, Senato yardımın kesilmesini öngören bir",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Haşhaş kararını yayımlayan Resmî Gazete, 1 Temmuz 1974",
+   "bolumler": [
+    {
+     "start": 38.04,
+     "end": 40.5,
+     "n": 4
+    },
+    {
+     "start": 40.5,
+     "end": 42.18,
+     "n": 3
+    },
+    {
+     "start": 42.18,
+     "end": 42.98,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/195_s_rg.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "genis": true,
+    "kirp": [
+     0.1547,
+     0.0,
+     0.8453,
+     0.9
+    ],
+    "odak_y": 0.0,
+    "baslik": "Resmî Gazete, 1 Temmuz 1974",
+    "kaynak": "Resmî Gazete, 1 Temmuz 1974",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 27.12 00:34 \"Hepsi kalsın, üret\" (sahne panosu)"
+    }
+   }
+  },
+  {
+   "say": "karar aldı. O gün, Kıbrıs harekâtına daha dokuz gün vardı.",
+   "caption": "karar aldı. O gün, Kıbrıs harekâtına daha 9 gün vardı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Dönemin Başbakanı Ecevit, 1974",
+   "bolumler": [
+    {
+     "start": 43.02,
+     "end": 44.56,
+     "n": 4
+    },
+    {
+     "start": 44.56,
+     "end": 45.88,
+     "n": 2
+    },
+    {
+     "start": 45.88,
+     "end": 47.26,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/195_s_ecevit.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.156,
+     0.0,
+     0.844,
+     1.0
+    ],
+    "odak_y": 0.3,
+    "baslik": "Bülent Ecevit, 1974 · Commons, kamu malı",
+    "kaynak": "Bülent Ecevit, 1974 · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 27.12 00:34 \"Hepsi kalsın, üret\" (sahne panosu)"
+    }
+   }
+  },
+  {
+   "say": "Başkan Ford ambargoya karşıydı, fakat Kongreyi ikna edemedi.",
+   "caption": "Başkan Ford ambargoya karşıydı, fakat Kongre'yi ikna edemedi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Ford Oval Ofis'te Kissinger ve Rockefeller ile",
+   "bolumler": [
+    {
+     "start": 47.82,
+     "end": 48.52,
+     "n": 2
+    },
+    {
+     "start": 48.52,
+     "end": 50.1,
+     "n": 2
+    },
+    {
+     "start": 50.1,
+     "end": 51.22,
+     "n": 2
+    },
+    {
+     "start": 51.22,
+     "end": 52.08,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/195_s_oval.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.601,
+     0.0,
+     0.959,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Ford, Kissinger ve Rockefeller, Oval Ofis, 28 Nisan 1975 · Beyaz Saray fotoğrafı, Gerald R. Ford Library, kamu malı",
+    "kaynak": "Ford, Kissinger ve Rockefeller, Oval Ofis, 28 Nisan 1975 · Beyaz Saray fotoğrafı, Gerald R. Ford Library, kamu malı",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "24 Temmuzda Temsilciler Meclisi, ambargoyu gevşetmeyi reddetti. Türkiyenin",
+   "caption": "24 Temmuz'da Temsilciler Meclisi ambargoyu gevşetmeyi reddetti. Türkiye'nin",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Temsilciler Meclisi salonu, 1975, renkli film şeridi",
+   "bolumler": [
+    {
+     "start": 52.6,
+     "end": 55.02,
+     "n": 4
+    },
+    {
+     "start": 55.02,
+     "end": 56.54,
+     "n": 2
+    },
+    {
+     "start": 56.54,
+     "end": 58.1,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/195_s_kongre_b.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.0,
+     0.0015,
+     1.0,
+     0.9985
+    ],
+    "odak_y": 0.5,
+    "baslik": "Temsilciler Meclisi salonu, 10 Nisan 1975, film şeridi · Beyaz Saray fotoğrafı, Gerald R. Ford Library, kamu malı",
+    "kaynak": "Temsilciler Meclisi salonu, 10 Nisan 1975, film şeridi · Beyaz Saray fotoğrafı, Gerald R. Ford Library, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "renkli": "TEK1 27.12 00:34 \"Hepsi kalsın, üret\" (sahne panosu)"
+    }
+   }
+  },
+  {
+   "say": "cevabı ertesi gün geldi. Hükümet, Amerikalıların kullandığı ortak",
+   "caption": "cevabı ertesi gün geldi. Hükümet, Amerikalıların kullandığı ortak",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Başbakan Demirel, Ford'un yanında, film şeridi",
+   "bolumler": [
+    {
+     "start": 58.14,
+     "end": 60.28,
+     "n": 4
+    },
+    {
+     "start": 60.34,
+     "end": 61.86,
+     "n": 2
+    },
+    {
+     "start": 61.86,
+     "end": 62.92,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/195_s_demirel_a.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.0,
+     0.0,
+     1.0,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Demirel ve Ford, Helsinki, 31 Temmuz 1975, film şeridi · David Hume Kennerly · Beyaz Saray fotoğrafı, Gerald R. Ford Library, kamu malı",
+    "kaynak": "Demirel ve Ford, Helsinki, 31 Temmuz 1975, film şeridi · David Hume Kennerly · Beyaz Saray fotoğrafı, Gerald R. Ford Library, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "renkli": "TEK1 27.12 00:34 \"Hepsi kalsın, üret\" (sahne panosu)"
+    }
+   }
+  },
+  {
+   "say": "savunma tesislerinin faaliyetini durdurdu ve bu tesisleri Türk Silahlı",
+   "caption": "savunma tesislerinin faaliyetini durdurdu ve bu tesisleri Türk Silahlı",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kararı anlatan Meclis tutanağı, 16 Şubat 1976",
+   "bolumler": [
+    {
+     "start": 62.96,
+     "end": 64.18,
+     "n": 2
+    },
+    {
+     "start": 64.18,
+     "end": 65.46,
+     "n": 2
+    },
+    {
+     "start": 65.46,
+     "end": 67.78,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/195_s_tutanak.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "yaklas": {
+     "hedef": [
+      0.71,
+      0.37
+     ],
+     "son": 0.45
+    },
+    "baslik": "Millet Meclisi Tutanak Dergisi, 16 Şubat 1976 · TBMM",
+    "kaynak": "Millet Meclisi Tutanak Dergisi, 16 Şubat 1976 · TBMM",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Kuvvetlerinin denetimine verdi. İncirlikte ise sadece NATO görevi sürdü.",
+   "caption": "Kuvvetleri'nin denetimine verdi. İncirlik'te ise sadece NATO görevi sürdü.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "İncirlik üssü havadan, 1987",
+   "bolumler": [
+    {
+     "start": 67.82,
+     "end": 69.8,
+     "n": 3
+    },
+    {
+     "start": 69.98,
+     "end": 71.06,
+     "n": 2
+    },
+    {
+     "start": 71.06,
+     "end": 73.02,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/195_s_incirlik.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.0768,
+     0.0,
+     0.9232,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "İncirlik, 1987 · ABD Savunma Bakanlığı, Commons, kamu malı",
+    "kaynak": "İncirlik, 1987 · ABD Savunma Bakanlığı, Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "renkli": "TEK1 27.12 00:34 \"Hepsi kalsın, üret\" (sahne panosu)"
+    }
+   }
+  },
+  {
+   "say": "31 Temmuzda Ford, Helsinkide Demirele elli milyon dolarlık yardım seçeneğini açtı.",
+   "caption": "31 Temmuz'da Ford, Helsinki'de Demirel'e 50 milyon dolarlık yardım seçeneğini açtı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Ford ile Demirel'in Helsinki'deki kahvaltılı görüşmesi, film şeridi",
+   "bolumler": [
+    {
+     "start": 73.28,
+     "end": 75.7,
+     "n": 4
+    },
+    {
+     "start": 75.7,
+     "end": 77.6,
+     "n": 4
+    },
+    {
+     "start": 77.6,
+     "end": 79.2,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/195_s_helsinki_a.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.0,
+     0.0002,
+     1.0,
+     0.9998
+    ],
+    "odak_y": 0.5,
+    "baslik": "Ford ve Demirel görüşmesi, Helsinki, 31 Temmuz 1975, film şeridi · David Hume Kennerly · Beyaz Saray fotoğrafı, Gerald R. Ford Library, kamu malı",
+    "kaynak": "Ford ve Demirel görüşmesi, Helsinki, 31 Temmuz 1975, film şeridi · David Hume Kennerly · Beyaz Saray fotoğrafı, Gerald R. Ford Library, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "renkli": "TEK1 27.12 00:34 \"Hepsi kalsın, üret\" (sahne panosu)"
+    }
+   }
+  },
+  {
+   "say": "Demirel kabul etmedi. Amerikan tutanağına göre cevabı şuydu: Gururumuz",
+   "caption": "Demirel kabul etmedi. Amerikan tutanağına göre cevabı şuydu: Gururumuz",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Demirel ve Ford yürürken; altta Demirel yakından, film şeridi",
+   "bolumler": [
+    {
+     "start": 79.44,
+     "end": 81.1,
+     "n": 3
+    },
+    {
+     "start": 81.22,
+     "end": 82.62,
+     "n": 3
+    },
+    {
+     "start": 82.62,
+     "end": 84.54,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/195_s_helsinki_b.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.0,
+     0.0,
+     1.0,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Demirel ve Ford, Helsinki, 31 Temmuz 1975, film şeridi · David Hume Kennerly · Beyaz Saray fotoğrafı, Gerald R. Ford Library, kamu malı",
+    "kaynak": "Demirel ve Ford, Helsinki, 31 Temmuz 1975, film şeridi · David Hume Kennerly · Beyaz Saray fotoğrafı, Gerald R. Ford Library, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "renkli": "TEK1 27.12 00:34 \"Hepsi kalsın, üret\" (sahne panosu)"
+    }
+   }
+  },
+  {
+   "say": "incindi, bize yardım verilmesini istemiyoruz, dostluk istiyoruz.",
+   "caption": "incindi. Bize yardım verilmesini istemiyoruz. Dostluk istiyoruz.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Demirel yakından, film şeridi",
+   "bolumler": [
+    {
+     "start": 84.58,
+     "end": 85.6,
+     "n": 1
+    },
+    {
+     "start": 85.66,
+     "end": 88.06,
+     "n": 4
+    },
+    {
+     "start": 88.08,
+     "end": 89.22,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/195_s_helsinki_c.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.0,
+     0.0,
+     1.0,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Demirel, Helsinki, 31 Temmuz 1975, film şeridi · David Hume Kennerly · Beyaz Saray fotoğrafı, Gerald R. Ford Library, kamu malı",
+    "kaynak": "Demirel, Helsinki, 31 Temmuz 1975, film şeridi · David Hume Kennerly · Beyaz Saray fotoğrafı, Gerald R. Ford Library, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "renkli": "TEK1 27.12 00:34 \"Hepsi kalsın, üret\" (sahne panosu)"
+    }
+   }
+  },
+  {
+   "say": "Kongre, ambargoyu o sonbahar biraz gevşetti. Tamamen kalkması ise",
+   "caption": "Kongre, ambargoyu o sonbahar biraz gevşetti. Tamamen kalkması ise",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kongre'de izleyiciler ve Ford, film şeridi",
+   "bolumler": [
+    {
+     "start": 89.78,
+     "end": 91.88,
+     "n": 4
+    },
+    {
+     "start": 91.88,
+     "end": 93.28,
+     "n": 2
+    },
+    {
+     "start": 93.4,
+     "end": 94.7,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/195_s_kongre_c.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.0,
+     0.0006,
+     1.0,
+     0.9994
+    ],
+    "odak_y": 0.5,
+    "baslik": "ABD Kongresi, 15 Ocak 1975, film şeridi · David Hume Kennerly · Beyaz Saray fotoğrafı, Gerald R. Ford Library, kamu malı",
+    "kaynak": "ABD Kongresi, 15 Ocak 1975, film şeridi · David Hume Kennerly · Beyaz Saray fotoğrafı, Gerald R. Ford Library, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "renkli": "TEK1 27.12 00:34 \"Hepsi kalsın, üret\" (sahne panosu)"
+    }
+   }
+  },
+  {
+   "say": "1978i buldu. Durdurulan tesislere de ancak o zaman yeniden izin çıktı.",
+   "caption": "1978'i buldu. Durdurulan tesislere de ancak o zaman yeniden izin çıktı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Başkan Carter ve Başbakan Ecevit, Beyaz Saray, 1978",
+   "bolumler": [
+    {
+     "start": 94.74,
+     "end": 97.02,
+     "n": 2
+    },
+    {
+     "start": 97.02,
+     "end": 98.68,
+     "n": 3
+    },
+    {
+     "start": 98.68,
+     "end": 99.58,
+     "n": 3
+    },
+    {
+     "start": 99.58,
+     "end": 100.54,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/195_s_carter.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.0982,
+     0.0,
+     0.9018,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Carter ve Ecevit, Beyaz Saray, 1978 · Commons, kamu malı",
+    "kaynak": "Carter ve Ecevit, Beyaz Saray, 1978 · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "renkli": "TEK1 27.12 00:34 \"Hepsi kalsın, üret\" (sahne panosu)"
+    }
+   }
+  },
+  {
+   "say": "Sizce Amerika bu ambargoyu Kıbrıs yüzünden mi koydu, yoksa haşhaş yüzünden mi?",
+   "caption": "Sizce Amerika bu ambargoyu Kıbrıs yüzünden mi koydu, yoksa haşhaş yüzünden mi?",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Ford ve Kissinger, Helsinki, 1975",
+   "bolumler": [
+    {
+     "start": 101.2,
+     "end": 103.14,
+     "n": 4
+    },
+    {
+     "start": 103.14,
+     "end": 104.64,
+     "n": 4
+    },
+    {
+     "start": 104.64,
+     "end": 106.9,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/195_s_helsinki_fk.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.4731,
+     0.0,
+     0.8469,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Ford ve Kissinger, Helsinki, 1975 · David Hume Kennerly · Beyaz Saray fotoğrafı, Gerald R. Ford Library, kamu malı",
+    "kaynak": "Ford ve Kissinger, Helsinki, 1975 · David Hume Kennerly · Beyaz Saray fotoğrafı, Gerald R. Ford Library, kamu malı",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "caption": "Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Dışişleri Bakanı Kissinger, Ford ile görüşürken, Temmuz 1975",
+   "bolumler": [
+    {
+     "start": 107.12,
+     "end": 109.58,
+     "n": 3
+    },
+    {
+     "start": 109.58,
+     "end": 111.32,
+     "n": 3
+    },
+    {
+     "start": 111.32,
+     "end": 113.58,
+     "n": 4
+    },
+    {
+     "start": 113.58,
+     "end": 114.64,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/195_s_camp.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.1726,
+     0.0,
+     0.5474,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Ford ve Kissinger, Camp David, 5 Temmuz 1975 · Beyaz Saray fotoğrafı, Gerald R. Ford Library, kamu malı",
+    "kaynak": "Ford ve Kissinger, Camp David, 5 Temmuz 1975 · Beyaz Saray fotoğrafı, Gerald R. Ford Library, kamu malı",
+    "lisans": "Kamu malı"
+   }
+  }
+ ],
+ "notlar": []
+}
