@@ -2,7 +2,7 @@
  "series": "Sıradan Değil",
  "voice": "ana",
  "takip_cagrisi": false,
- "surum": 1,
+ "surum": 2,
  "acilis_y": 360,
  "episode": 194,
  "slug": "dumlupinar",
@@ -190,12 +190,12 @@
    "image": {
     "local": "assets/belgeler/194_s_bas.jpg",
     "fit": "doldur",
-    "hiz": 1.0,
+    "hiz": 0.5,
     "genis": true,
     "kirp": [
-     0.3194,
+     0.3263,
      0.0,
-     0.7006,
+     0.6937,
      1.0
     ],
     "odak_y": 0.5,

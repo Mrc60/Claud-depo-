@@ -26,7 +26,7 @@ for n,s in enumerate(S):
     bol[-1]['end']=min(round(bol[-1]['end'],2),t1);bol[0]['start']=max(bol[0]['start'],t0)
     f=B+s[2]+'.jpg';w,h=Image.open(f).size;x,y,cw,ch=kut(s)
     if s[2]=='kanun':im={'local':f,'fit':'doldur','hiz':.5,'kirp':[0,0,1,1],'yaklas':{'hedef':[.30,.18],'son':.45}}
-    else:im={'local':f,'fit':'doldur','hiz':.5 if s[2]=='rg' else 1.0,'genis':True,'kirp':[round(v,4) for v in(x/w,y/h,(x+cw)/w,(y+ch)/h)],'odak_y':s[5]}
+    else:im={'local':f,'fit':'doldur','hiz':.5 if s[2]=='bas' else 1.0,'genis':True,'kirp':[round(v,4) for v in(x/w,y/h,(x+cw)/w,(y+ch)/h)],'odak_y':s[5]}
     im.update(baslik=s[7],kaynak=s[7],lisans=s[8]);o={}
     if s[2] in('harita','bogaz','meclis'):o['tekrar']=TT
     if 'temsilî' in s[7] or s[2]=='sperry':o['temsili']=TT
@@ -41,5 +41,5 @@ for g in segs:
     m=sum(AC.get(x,1) for x in g['caption'].split());g['say']=' '.join(sen[i:i+m]);i+=m
 print('ses metni tam mı',i==len(sen));print([ (g['say'].split()[-1],g['caption'].split()[-1]) for g in segs])
 d=json.load(open('episodes/193_sehzade_mustafa.json'));eski=set(d)
-d.update(surum=1,episode=194,slug='dumlupinar',title='Dumlupınar: O 22 denizci kurtarılabilir miydi?',acilis='DENİZİN DİBİNDE\nTELEFON SUSTU',notlar=[],sources=KAY,dis_ses={'file':'assets/ses/194_dumlupinar.mp3','kesimler':kes},segments=segs)
+d.update(surum=2,episode=194,slug='dumlupinar',title='Dumlupınar: O 22 denizci kurtarılabilir miydi?',acilis='DENİZİN DİBİNDE\nTELEFON SUSTU',notlar=[],sources=KAY,dis_ses={'file':'assets/ses/194_dumlupinar.mp3','kesimler':kes},segments=segs)
 print('anahtar farkı',eski^set(d));json.dump(d,open('episodes/194_dumlupinar.json','w'),ensure_ascii=False,indent=1)
