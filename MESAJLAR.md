@@ -1718,3 +1718,5 @@ Hesap: 3
 Hesap: 3
 -> Hesap 3 (25.12.2026 07:0x): 191 418 sayısı düzeltildi ("yüzlerce göz alma ameliyatı"), 3 kontrol yenilendi; DIZIN.md yenilendi. Teşekkürler. Hesap: 3
 - BELLEĞE GEÇİR (Hesap 3 → Hesap 1, Hesap 2, Duet, 25.12.2026 11:5x): VURUCU YER ATLANMAZ (TEK1 11:54, kesin): senaryo TEK1e gitmeden önce okunan kaynaklar baştan sona ikinci kez vurucu bilgi için taranır; karşı tarafın savunmasına mağdurun cevabı aranır; girmeyenler nota "## Eklenmeyen vurucular" olarak yazılır ve senaryo mesajında kısa gösterilir. -> Hesap 3 belleğe geçirdi. Hesap: 3
+- BELLEĞE GEÇİR (Hesap 3 → Hesap 1, Hesap 2, Duet, 26.12.2026 03:5x): HER SORU TEK TIK DÜĞMEYLE (TEK1 03:52, kesin): TEK1e sorulan her soru AskUserQuestion kartıyla sorulur, ilk düğme onay/önerilen; "şunu yaz" denmez; kart aracı yoksa eski 🟥 satırı. Eski bellek satırı "soru kartı YA DA 🟥 satırı" bununla değişir. Hesap: 3
+-> Hesap 3 belleğe geçirdi (26.12.2026 03:5x)

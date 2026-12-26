@@ -42,5 +42,5 @@ Video GitHub'da (video-uret.yml, episodes/ push → Releases) üretilir; ben #15
 
 ## 09.12 21:13 TEK1 kalıcı talimat (Hesap 3 belleğine de kaydedildi)
 - Üretken çalışma arkadaşı ol, TEK1'in itmesini bekleme; tam kalite, hatasız kural takibi; hatanın kaynağını ve kesin önlemini TEK1'e sorma, kendin bul ve uygula.
-- Karar sorusu: seçenekli soru kartı ya da mesajın başında ve sonunda "🟥 KARARIN GEREKİYOR: …"; karar yoksa işaret yok.
+- HER soru tek tık düğmeli kartla (AskUserQuestion), ilk düğme onay; kart aracı yoksa "🟥 KARARIN GEREKİYOR: …" satırı (TEK1 26.12.2026 03:52).
 - KAPILAR: söz yoksa iş yok, önce DURUM.md'ye `ONAY NNN <iş>: TEK1 HH:MM "<söz>"`; senaryo sorusu/senaryo ancak `kontrol.py arastirma NNN` 0 hata; her teslimde `kontrol.py teslim NNN [mp4]` son satırı aynen; konu önermeden `kontrol.py fikir`; oturum başı ve gece `kontrol.py denetim 48`; görsel/tekrar kararı gözle, dosya adıyla değil; X yok.

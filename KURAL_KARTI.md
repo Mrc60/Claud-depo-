@@ -8,7 +8,7 @@ Yeni kural gelince: ayrıntı dosyasına + bu karta (tek satır) + MESAJLAR.md "
 - Oturum başı: `python3 oturum.py N` → bu kart → değişen kurallar → bekleyen BELLEĞE GEÇİR notları → CLAUDE.md, HAFIZA.md, INCE_AYARLAR.md, DURUM.md, MESAJLAR.md, DEVIR.md, git log. Okuma damgası 1,5 saatte eskir; özet/aradan sonra yeniden `oturum.py`.
 - TEK1'in o iş için açık sözü yoksa iş YOK; başlamadan DURUM.md'ye `ONAY NNN <iş>: TEK1 HH:MM "<söz>"`. Onay sadece söylenen işi kapsar. Söz işin adını taşımıyorsa tek cümle sor; "Sıradaki içerik" = konu adayı sun. `kontrol.py denetim` ONAY ŞÜPHELİ uyarısı verir (14.12.2026).
 - Rapor: başta "[SS:DD] Claude raporu", sonda "Hesap: N"; ne yapıldı / ne kontrol edildi / ne edilemedi / onay gerekiyor mu.
-- Karar sorusu: soru kartı ya da mesajın başında VE sonunda "🟥 KARARIN GEREKİYOR: …". Karar yoksa işaret yok.
+- ⛔ HER soru tek tıkla cevaplanan düğmeli kartla (AskUserQuestion), ilk düğme onay; TEK1'e "şunu yaz" denmez (26.12, kesin). Sadece kart aracı yoksa mesajın başında VE sonunda "🟥 KARARIN GEREKİYOR: …". Karar yoksa işaret yok.
 - Karar mesajında görsel sayısı (17.12): karar satırının altına/üstüne "Görsel: elimizde X aday, Y kullanılabilir (Z belge), W elendi; bakılmamış N" satırı.
 - Kısa, sade Türkçe; metinler kopyalanabilir blokta; sadece telefon/tablet adımı; şifre/anahtar isteme-gösterme; ücretli işte maliyet + ücretsiz alternatif.
 - Tahmin yok, uydurma yok; emin değilsen "emin değilim". Hatanı TEK1 bulmadan söyle (hata, sebep, önlem) ve kalıcı yere yaz. TEK1'in bir videoda söylediği düzeltme o an KURAL olur.
