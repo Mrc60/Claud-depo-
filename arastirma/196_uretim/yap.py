@@ -45,5 +45,5 @@ if len(sen)==len(cap):
     for g in segs:
         m=len(g['caption'].split());g['say']=' '.join(sen[i:i+m]);i+=m
 d=json.load(open('episodes/195_ambargo.json'));eski=set(d)
-d.update(surum=1,episode=196,slug='ankara_kecisi',title='Ankara keçisi Türkiye\'den nasıl kaçırıldı?',acilis='ANKARA KEÇİSİNİ\nKAÇIRDILAR',notlar=[],sources=KAY,dis_ses={'file':'assets/ses/196_ankara_kecisi.mp3','kesimler':kes},segments=segs)
+d.update(surum=2,acilis_y=1150,episode=196,slug='ankara_kecisi',title='Ankara keçisi Türkiye\'den nasıl kaçırıldı?',acilis='ANKARA KEÇİSİNİ\nKAÇIRDILAR',notlar=[],sources=KAY,dis_ses={'file':'assets/ses/196_ankara_kecisi.mp3','kesimler':kes},segments=segs)
 print('anahtar farkı',eski^set(d));json.dump(d,open('episodes/196_ankara_kecisi.json','w'),ensure_ascii=False,indent=1)
