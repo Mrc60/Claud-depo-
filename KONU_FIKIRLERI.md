@@ -196,3 +196,6 @@ Bilgiler henüz doğrulanmadı. Sıra TEK1'in kararı. Görsel: Commons taramas�
 | 166 | Seydibeşir esir kampı (Mısır): krizol havuzunda 15 bin Türk esirin kör edildiği iddiası; 1921 TBMM önergesi, tıbbî açıklama trahom/pellagra; Kızılhaç raporu 1917 (Gutenberg 10589) | SEÇİLDİ #191 (TEK1 23.12.2026 20:43, kendi fikri); kontrol: kanalda yok; kaynak özetleri görüldü, okunmadı; görsel taranmadı (Kızılhaç raporunda fotoğraf var olabilir) |
 | 167 | Mehmet Akif 1925-1936: İstiklal Marşı şairi neden Mısıra gitti, polis takibi, cenazesi (#113 Akif-Abdülhamid ile kişi aynı, konu ayrı) | ÖNERİLDİ 26.12.2026 22:5x (Hesap 3); 90. ölüm yıl dönümü 27.12.2026; DergiPark Teke 2025 ve ISAM bildirisi arama özetinde görüldü, okunmadı; görsel taranmadı |
 | 168 | Baltacı Mehmed Paşa ile Katerina: Prut 1711, rüşvet mi iftira mı (Mit Avı) | ÖNERİLDİ 26.12.2026 22:5x (Hesap 3); TDV 2 madde + DergiPark arama özetinde görüldü, okunmadı; görsel taranmadı |
+| 169 | Ankara keçisi: tiftik tekeli nasıl elden gitti | SEÇİLDİ #196 (TEK1 27.12.2026, konu kartı) |
+| 170 | Reji kolcuları 1883-1925: tütününü satan köylü kaçakçı sayıldı (yakın: #114, #116, #159) | ÖNERİLDİ 27.12.2026 (Hesap 3), seçilmedi; DergiPark makaleleri arama özetinde görüldü, okunmadı; görsel taranmadı |
+| - | Çernobil çayı (158) ve Muavenet (154) | YENİDEN ÖNERİLDİ 27.12.2026 (Hesap 3), seçilmedi |
