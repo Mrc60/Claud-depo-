@@ -1,37 +1,23 @@
 {
  "bolum": "196",
- "tur": "3",
+ "tur": "4",
  "min_w": 600,
  "sorgular": [
-  "Bosphorus boat 1900",
-  "Sublime Porte Constantinople",
-  "Karoo farm 1900"
+  "Ottoman weaver loom 1900"
  ],
  "incele": [],
  "indir": [
   {
-   "file": "File:Cecil Rhodes ww.jpg",
-   "ad": "196_rhodes"
+   "file": "File:Vue générale du Palais de Dolma-Bagtché au Bospore - DPLA - d1e5b9bc85c0c52979804151991d5ab5.jpg",
+   "ad": "196_bogaz_kayik"
   },
   {
-   "file": "File:The near East; Dalmatia, Greece and Constantinople (1913) (14788614633).jpg",
-   "ad": "196_istanbul_sokak_a"
+   "file": "File:The near East; Dalmatia, Greece and Constantinople (1913) (14765577671).jpg",
+   "ad": "196_istanbul_kayiklar"
   },
   {
-   "file": "File:The near East; Dalmatia, Greece and Constantinople (1913) (14765582131).jpg",
-   "ad": "196_istanbul_sokak_b"
-  },
-  {
-   "file": "File:Cape Town, South Africa; The docks at Cape Town. Photograph Wellcome V0037943.jpg",
-   "ad": "196_kap_rihtim"
-  },
-  {
-   "file": "File:R.M.S. Dunottar Castle en Arundal Castle in de haven van Kaapstad, RP-F-F01156-I.jpg",
-   "ad": "196_kap_gemi"
-  },
-  {
-   "file": "File:South Africa and its future (1903) (14781965042).jpg",
-   "ad": "196_kap_harita"
+   "file": "File:The Sublime Porte - DPLA - 2dc1e17dc2373cd630f0ad7baae4f5f2.jpg",
+   "ad": "196_babiali"
   }
  ]
 }
