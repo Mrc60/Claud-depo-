@@ -1,36 +1,54 @@
 {
- "bolum": "194-195",
- "tur": "4",
+ "bolum": "196",
+ "tur": "1",
  "min_w": 600,
  "sorgular": [
-  "submarine torpedo room 1944",
-  "navy diver helmet 1943",
-  "Dardanelles Çanakkale 1950",
-  "submarine control room 1944",
-  "navy sound powered telephone 1944",
-  "United States Capitol 1975",
-  "United States Senate 1974",
-  "Karamursel air base",
-  "Sinop radar",
-  "Turkish Air Force F-4 Phantom 1970s",
-  "Cyprus 1974 Turkish",
-  "Helsinki 1975 conference Ford",
-  "Istanbul 1953",
-  "poppy field Turkey Afyon"
+  "Angora goat",
+  "Angora goats flock",
+  "Angora goat 1900",
+  "Angora goat engraving",
+  "mohair",
+  "mohair South Africa",
+  "Angora goat Karoo",
+  "Angora goat farm Texas",
+  "Ankara keçisi",
+  "tiftik keçisi",
+  "Angora Turkey 1880s",
+  "Angora Ankara engraving 19th century",
+  "Vue d'Angora",
+  "Ankara 1917",
+  "Anatolian shepherd goats 1900",
+  "Turkish weaver loom",
+  "Salts Mill Saltaire",
+  "Titus Salt",
+  "Port Elizabeth harbour 19th century",
+  "Bradford mill weaving 1900"
  ],
  "incele": [],
  "indir": [
   {
-   "file": "File:USNHC - NH 97291.jpg",
-   "ad": "194_can_cizim"
+   "file": "File:16, Angora Goat, Charles Catton's Animals (1788).jpg",
+   "ad": "196_catton1788"
   },
   {
-   "file": "File:Ford A4791 NLGRF photo contact sheet (1975-05-29)(Gerald Ford Library).jpg",
-   "ad": "195_ford_temas4791"
+   "file": "File:EB1911 Male Angora Goat.jpg",
+   "ad": "196_eb1911"
   },
   {
-   "file": "File:US 6th Fleet warships at Istanbul in March 1950.jpg",
-   "ad": "195_altinci_filo1950"
+   "file": "File:NSRW Angora Goat.jpg",
+   "ad": "196_nsrw"
+  },
+  {
+   "file": "File:Photos 131824 full.jpg",
+   "ad": "196_yz1900"
+  },
+  {
+   "file": "File:Large flock of Angora goats in Arizona, ca.1900 (CHS-4640).jpg",
+   "ad": "196_arizona1900"
+  },
+  {
+   "file": "File:Angora Goat(GN05530).jpg",
+   "ad": "196_gn05530"
   }
  ]
 }
