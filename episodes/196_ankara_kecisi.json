@@ -1,0 +1,915 @@
+{
+ "series": "Sıradan Değil",
+ "voice": "ana",
+ "takip_cagrisi": false,
+ "surum": 1,
+ "acilis_y": 360,
+ "episode": 196,
+ "slug": "ankara_kecisi",
+ "title": "Ankara keçisi Türkiye'den nasıl kaçırıldı?",
+ "youtube_title": "",
+ "youtube_description": "",
+ "sources": [
+  "Tan 2014 (OTAM 35)",
+  "Kaynar 2023 (Politik Ekonomik Kuram)",
+  "Ak 2021 (Akademik Bakış 14/28)",
+  "Kaya 2021 (Selçuk Üni. SBMYO Dergisi 24/1)",
+  "Gönenç 2024 (DTCF Dergisi 64/2)",
+  "Cronwright-Schreiner, The Angora Goat, 1898",
+  "Practical Angora Goat Raising, C. P. Bailey & Sons, 1905",
+  "Thompson, A Manual of Angora Goat Raising, 1903",
+  "Black, A New Industry, 1900",
+  "Textile Exchange, Materials Market Report 2025"
+ ],
+ "acilis": "ANKARA KEÇİSİNİ\nKAÇIRDILAR",
+ "dis_ses": {
+  "file": "assets/ses/196_ankara_kecisi.mp3",
+  "kesimler": [
+   [
+    [
+     0,
+     5.28
+    ]
+   ],
+   [
+    [
+     5.28,
+     11.2
+    ]
+   ],
+   [
+    [
+     11.2,
+     15.72
+    ]
+   ],
+   [
+    [
+     15.72,
+     20.68
+    ]
+   ],
+   [
+    [
+     20.68,
+     27.36
+    ]
+   ],
+   [
+    [
+     27.36,
+     32.06
+    ]
+   ],
+   [
+    [
+     32.06,
+     37.6
+    ]
+   ],
+   [
+    [
+     37.6,
+     44.34
+    ]
+   ],
+   [
+    [
+     44.34,
+     48.9
+    ]
+   ],
+   [
+    [
+     48.9,
+     54.24
+    ]
+   ],
+   [
+    [
+     54.24,
+     60.2
+    ]
+   ],
+   [
+    [
+     60.2,
+     67.4
+    ]
+   ],
+   [
+    [
+     67.4,
+     74.56
+    ]
+   ],
+   [
+    [
+     74.56,
+     79.12
+    ]
+   ],
+   [
+    [
+     79.12,
+     86.54
+    ]
+   ],
+   [
+    [
+     86.54,
+     91.48
+    ]
+   ],
+   [
+    [
+     91.48,
+     98.68
+    ]
+   ],
+   [
+    [
+     98.68,
+     106.44
+    ]
+   ]
+  ]
+ },
+ "segments": [
+  {
+   "say": "Dört keçi, kömür tozuna bulanmış halde İstanbul sokaklarından kaçırılıyordu.",
+   "caption": "Dört keçi, kömür tozuna bulanmış halde İstanbul sokaklarından kaçırılıyordu.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kaçırılan dört keçiden ikisi, 1901",
+   "bolumler": [
+    {
+     "start": 0.0,
+     "end": 1.7,
+     "n": 4
+    },
+    {
+     "start": 1.7,
+     "end": 2.72,
+     "n": 2
+    },
+    {
+     "start": 2.72,
+     "end": 4.02,
+     "n": 2
+    },
+    {
+     "start": 4.02,
+     "end": 5.1,
+     "n": 1
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/196_s_iki_keci.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.2919,
+     0.0,
+     0.6081,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Bailey'nin kaçırdığı keçilerden ikisi, 1901 · Practical Angora Goat Raising, 1905, kamu malı",
+    "kaynak": "Bailey'nin kaçırdığı keçilerden ikisi, 1901 · Practical Angora Goat Raising, 1905, kamu malı",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Boğazı da bir kayıkta, samanın altında geçmişlerdi. Yıl 1901.",
+   "caption": "Boğaz'ı da bir kayıkta, samanın altında geçmişlerdi. Yıl 1901.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Boğaz kayıkçıları ve Galata, gravür",
+   "bolumler": [
+    {
+     "start": 5.38,
+     "end": 7.14,
+     "n": 4
+    },
+    {
+     "start": 7.14,
+     "end": 9.24,
+     "n": 3
+    },
+    {
+     "start": 9.24,
+     "end": 10.98,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/196_s_kayikci.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.351,
+     0.0,
+     0.729,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Galata Kulesi ve Boğaz kayıkçıları, gravür, 1883 · E. De Amicis, Commons, kamu malı",
+    "kaynak": "Galata Kulesi ve Boğaz kayıkçıları, gravür, 1883 · E. De Amicis, Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 27.12 23:51 \"Hepsi kalsın, üret\" (sahne panosu)"
+    }
+   }
+  },
+  {
+   "say": "Bunlar, yurt dışına çıkarılması yasak olan Ankara keçileriydi. Onları",
+   "caption": "Bunlar, yurt dışına çıkarılması yasak olan Ankara keçileriydi. Onları",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kaçırılan teke Beibazar",
+   "bolumler": [
+    {
+     "start": 11.28,
+     "end": 12.36,
+     "n": 3
+    },
+    {
+     "start": 12.36,
+     "end": 13.74,
+     "n": 3
+    },
+    {
+     "start": 13.74,
+     "end": 15.72,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/196_s_beibazar.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.5272,
+     0.0,
+     0.9528,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Bailey'nin kaçırdığı teke 'Beibazar', 1901 · Practical Angora Goat Raising, 1905, kamu malı",
+    "kaynak": "Bailey'nin kaçırdığı teke 'Beibazar', 1901 · Practical Angora Goat Raising, 1905, kamu malı",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "kaçıran Amerikalı Doktor Bailey, bunu sonradan kendisi anlattı. Bu keçinin",
+   "caption": "kaçıran Amerikalı Doktor Bailey, bunu sonradan kendisi anlattı. Bu keçinin",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Doktor W. C. Bailey",
+   "bolumler": [
+    {
+     "start": 15.74,
+     "end": 16.82,
+     "n": 2
+    },
+    {
+     "start": 16.82,
+     "end": 18.8,
+     "n": 4
+    },
+    {
+     "start": 18.8,
+     "end": 20.68,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/196_s_bailey.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.1597,
+     0.0,
+     0.8403,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Dr. W. C. Bailey · G. F. Thompson, 1903, kamu malı",
+    "kaynak": "Dr. W. C. Bailey · G. F. Thompson, 1903, kamu malı",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "tiftik denen tüyünden dokunan sof kumaşı, yüzyıllarca Ankaranın servetiydi.",
+   "caption": "tiftik denen tüyünden dokunan sof kumaşı, yüzyıllarca Ankara'nın servetiydi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Tiftik lülesi",
+   "bolumler": [
+    {
+     "start": 20.72,
+     "end": 22.02,
+     "n": 3
+    },
+    {
+     "start": 22.02,
+     "end": 23.82,
+     "n": 3
+    },
+    {
+     "start": 23.82,
+     "end": 24.6,
+     "n": 1
+    },
+    {
+     "start": 24.6,
+     "end": 26.1,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/196_s_lule.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.0783,
+     0.0,
+     0.9217,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Tiftik lülesi · G. F. Thompson, 1903, kamu malı",
+    "kaynak": "Tiftik lülesi · G. F. Thompson, 1903, kamu malı",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "1838de Albay Henderson, Güney Afrikaya on iki teke ve bir",
+   "caption": "1838'de Albay Henderson, Güney Afrika'ya on iki teke ve bir",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Cape Town rıhtımı, Güney Afrika",
+   "bolumler": [
+    {
+     "start": 27.46,
+     "end": 29.74,
+     "n": 3
+    },
+    {
+     "start": 29.74,
+     "end": 30.5,
+     "n": 2
+    },
+    {
+     "start": 30.5,
+     "end": 32.06,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/196_s_kap_rihtim.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.0564,
+     0.0,
+     0.4636,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Cape Town rıhtımı, 19. yüzyıl sonu · Wellcome Collection, CC BY 4.0",
+    "kaynak": "Cape Town rıhtımı, 19. yüzyıl sonu · Wellcome Collection, CC BY 4.0",
+    "lisans": "CC BY 4.0"
+   }
+  },
+  {
+   "say": "dişi keçi götürdü. Tekelerin hepsi kısırlaştırılmıştı, kimin yaptığı bilinmiyor.",
+   "caption": "dişi keçi götürdü. Tekelerin hepsi kısırlaştırılmıştı, kimin yaptığı bilinmiyor.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Ankara keçileri, gravür",
+   "bolumler": [
+    {
+     "start": 32.08,
+     "end": 33.56,
+     "n": 3
+    },
+    {
+     "start": 33.56,
+     "end": 36.0,
+     "n": 3
+    },
+    {
+     "start": 36.0,
+     "end": 37.24,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/196_s_gravur1870.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.4822,
+     0.0,
+     0.9178,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Ankara keçileri, gravür, 1870'ler · Commons, kamu malı",
+    "kaynak": "Ankara keçileri, gravür, 1870'ler · Commons, kamu malı",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Ama dişi keçi yolda bir erkek oğlak doğurdu. Güney Afrikadaki sürüler o oğlakla başladı.",
+   "caption": "Ama dişi keçi yolda bir erkek oğlak doğurdu. Güney Afrika'daki sürüler o oğlakla başladı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Güney Afrika'da tiftik keçileri",
+   "bolumler": [
+    {
+     "start": 37.68,
+     "end": 39.26,
+     "n": 4
+    },
+    {
+     "start": 39.26,
+     "end": 41.06,
+     "n": 4
+    },
+    {
+     "start": 41.14,
+     "end": 42.6,
+     "n": 3
+    },
+    {
+     "start": 42.6,
+     "end": 43.92,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/196_s_mimoza.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.2788,
+     0.0,
+     0.8413,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Güney Afrika'da Ankara keçileri · Cronwright-Schreiner, The Angora Goat, 1898, kamu malı",
+    "kaynak": "Güney Afrika'da Ankara keçileri · Cronwright-Schreiner, The Angora Goat, 1898, kamu malı",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Osmanlı Devleti 1880lerin başında ihracı yasakladı.",
+   "caption": "Osmanlı Devleti 1880'lerin başında ihracı yasakladı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Bâbıâli, Osmanlı hükümetinin kapısı",
+   "bolumler": [
+    {
+     "start": 44.42,
+     "end": 45.9,
+     "n": 2
+    },
+    {
+     "start": 45.92,
+     "end": 47.36,
+     "n": 2
+    },
+    {
+     "start": 47.36,
+     "end": 48.5,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/196_s_babiali.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.2943,
+     0.0,
+     0.7057,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Bâbıâli kapısı, İstanbul, 19. yüzyıl · DPLA, Commons, kamu malı",
+    "kaynak": "Bâbıâli kapısı, İstanbul, 19. yüzyıl · DPLA, Commons, kamu malı",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Ama 1895te İngiliz elçisi araya girdi, saray özel izin verdi.",
+   "caption": "Ama 1895'te İngiliz elçisi araya girdi, saray özel izin verdi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "İstanbul'daki İngiliz Elçiliği, gravür",
+   "bolumler": [
+    {
+     "start": 48.96,
+     "end": 50.86,
+     "n": 2
+    },
+    {
+     "start": 50.86,
+     "end": 52.98,
+     "n": 4
+    },
+    {
+     "start": 53.02,
+     "end": 54.24,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/196_s_elcilik.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.3304,
+     0.0,
+     0.6696,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "İstanbul'daki İngiliz Elçiliği, gravür, R. Walsh, 1836 · Commons, kamu malı",
+    "kaynak": "İstanbul'daki İngiliz Elçiliği, gravür, R. Walsh, 1836 · Commons, kamu malı",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Keçileri alan tüccarın mektubuna göre vali, köylüye satmayın diye haber gönderdi,",
+   "caption": "Keçileri alan tüccarın mektubuna göre vali, köylüye satmayın diye haber gönderdi,",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Anadolu'da çoban ve keçiler, 1901",
+   "bolumler": [
+    {
+     "start": 54.28,
+     "end": 56.08,
+     "n": 3
+    },
+    {
+     "start": 56.08,
+     "end": 57.74,
+     "n": 3
+    },
+    {
+     "start": 57.74,
+     "end": 58.94,
+     "n": 3
+    },
+    {
+     "start": 58.94,
+     "end": 60.06,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/196_s_coban.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.1473,
+     0.0,
+     0.4727,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Anadolu'da çoban ve Ankara keçileri, 1901 · Practical Angora Goat Raising, 1905, kamu malı",
+    "kaynak": "Anadolu'da çoban ve Ankara keçileri, 1901 · Practical Angora Goat Raising, 1905, kamu malı",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "tüccarın adamı tutuklandı. İstanbul engelleri kaldırttı ve yüz altmıştan fazla keçi gemiye yüklendi.",
+   "caption": "tüccarın adamı tutuklandı. İstanbul engelleri kaldırttı ve yüz altmıştan fazla keçi gemiye yüklendi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Cape Town limanında gemiler",
+   "bolumler": [
+    {
+     "start": 60.26,
+     "end": 62.22,
+     "n": 3
+    },
+    {
+     "start": 62.22,
+     "end": 63.98,
+     "n": 3
+    },
+    {
+     "start": 63.98,
+     "end": 65.9,
+     "n": 5
+    },
+    {
+     "start": 65.9,
+     "end": 66.94,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/196_s_kap_gemi.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.0771,
+     0.0,
+     0.6429,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Cape Town limanında gemiler, 1896 · Commons, kamu malı",
+    "kaynak": "Cape Town limanında gemiler, 1896 · Commons, kamu malı",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Güney Afrika ise aynı keçi dışarı çıkmasın diye baş başına yüz sterlin vergi öngören kanun çıkardı.",
+   "caption": "Güney Afrika ise aynı keçi dışarı çıkmasın diye baş başına yüz sterlin vergi öngören kanun çıkardı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Port Elizabeth'te şampiyon keçi ve sahibi, 1897",
+   "bolumler": [
+    {
+     "start": 67.46,
+     "end": 69.14,
+     "n": 5
+    },
+    {
+     "start": 69.14,
+     "end": 70.6,
+     "n": 3
+    },
+    {
+     "start": 70.6,
+     "end": 72.24,
+     "n": 4
+    },
+    {
+     "start": 72.24,
+     "end": 74.38,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/196_s_sampiyon.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.0388,
+     0.0,
+     0.9612,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Port Elizabeth şampiyonu, 1897 · Cronwright-Schreiner, The Angora Goat, 1898, kamu malı",
+    "kaynak": "Port Elizabeth şampiyonu, 1897 · Cronwright-Schreiner, The Angora Goat, 1898, kamu malı",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Ankara, İngilterenin makineleriyle de yarışamadı. On dokuzuncu yüzyılın",
+   "caption": "Ankara, İngiltere'nin makineleriyle de yarışamadı. On dokuzuncu yüzyılın",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Tiftik işleyen fabrika, ABD, 1911",
+   "bolumler": [
+    {
+     "start": 74.64,
+     "end": 76.04,
+     "n": 2
+    },
+    {
+     "start": 76.04,
+     "end": 76.92,
+     "n": 2
+    },
+    {
+     "start": 76.92,
+     "end": 79.12,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/196_s_fabrika.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.5863,
+     0.0,
+     0.9737,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Tiftik fabrikası, ABD, 1911 (temsilî) · Northwest, 1911, kamu malı",
+    "kaynak": "Tiftik fabrikası, ABD, 1911 (temsilî) · Northwest, 1911, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "temsili": "TEK1 27.12 23:51 \"Hepsi kalsın, üret\" (sahne panosu)"
+    }
+   }
+  },
+  {
+   "say": "başında tezgâhlarda yaklaşık on bin kişi çalışıyordu. Yüzyılın sonunda geriye birkaç tezgâh kaldı.",
+   "caption": "başında tezgâhlarda yaklaşık on bin kişi çalışıyordu. Yüzyılın sonunda geriye birkaç tezgâh kaldı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Türk dokuma tezgâhı ve dokuyucular",
+   "bolumler": [
+    {
+     "start": 79.14,
+     "end": 80.48,
+     "n": 2
+    },
+    {
+     "start": 80.48,
+     "end": 82.56,
+     "n": 5
+    },
+    {
+     "start": 82.56,
+     "end": 84.18,
+     "n": 2
+    },
+    {
+     "start": 84.18,
+     "end": 86.32,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/196_s_tezgah.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.2977,
+     0.0,
+     0.7023,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Türk halı tezgâhı ve dokuyucular (temsilî) · Rosa Belle Holt, Commons, kamu malı",
+    "kaynak": "Türk halı tezgâhı ve dokuyucular (temsilî) · Rosa Belle Holt, Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "temsili": "TEK1 27.12 23:51 \"Hepsi kalsın, üret\" (sahne panosu)"
+    }
+   }
+  },
+  {
+   "say": "Bugün dünyadaki tiftiğin yarısından fazlası Güney Afrikada üretiliyor.",
+   "caption": "Bugün dünyadaki tiftiğin yarısından fazlası Güney Afrika'da üretiliyor.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Güney Afrika'da Ankara keçileri",
+   "bolumler": [
+    {
+     "start": 86.58,
+     "end": 88.2,
+     "n": 3
+    },
+    {
+     "start": 88.2,
+     "end": 89.52,
+     "n": 2
+    },
+    {
+     "start": 89.52,
+     "end": 90.96,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/196_s_uc_keci.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.0354,
+     0.0,
+     0.3646,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Güney Afrika'da üç Ankara keçisi · Cronwright-Schreiner, The Angora Goat, 1898, kamu malı",
+    "kaynak": "Güney Afrika'da üç Ankara keçisi · Cronwright-Schreiner, The Angora Goat, 1898, kamu malı",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Sizce Ankara keçisini bize yabancılar mı kaybettirdi, yoksa o izni veren kendi yönetimimiz mi?",
+   "caption": "Sizce Ankara keçisini bize yabancılar mı kaybettirdi, yoksa o izni veren kendi yönetimimiz mi?",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Ankara keçisi, gravür, 1868",
+   "bolumler": [
+    {
+     "start": 91.54,
+     "end": 93.06,
+     "n": 3
+    },
+    {
+     "start": 93.06,
+     "end": 94.98,
+     "n": 4
+    },
+    {
+     "start": 94.98,
+     "end": 96.88,
+     "n": 4
+    },
+    {
+     "start": 96.88,
+     "end": 98.12,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/196_s_gravur1868.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.5639,
+     0.0,
+     0.9161,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Ankara keçisi, gravür, 1868 · Practical Angora Goat Raising, 1905, kamu malı",
+    "kaynak": "Ankara keçisi, gravür, 1868 · Practical Angora Goat Raising, 1905, kamu malı",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "caption": "Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Ankara, 1717 gravürü",
+   "bolumler": [
+    {
+     "start": 98.74,
+     "end": 101.3,
+     "n": 3
+    },
+    {
+     "start": 101.3,
+     "end": 103.54,
+     "n": 3
+    },
+    {
+     "start": 103.64,
+     "end": 105.3,
+     "n": 4
+    },
+    {
+     "start": 105.3,
+     "end": 106.3,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/196_s_tournefort.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.3377,
+     0.0,
+     0.7023,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Ankara, J. P. de Tournefort, 1717, gravür · Commons, kamu malı",
+    "kaynak": "Ankara, J. P. de Tournefort, 1717, gravür · Commons, kamu malı",
+    "lisans": "Kamu malı"
+   }
+  }
+ ],
+ "notlar": []
+}
