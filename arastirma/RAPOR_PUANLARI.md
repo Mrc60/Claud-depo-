@@ -407,3 +407,9 @@ Dördü de "serbest portre/fabrika/soba görseli yok" dedi; dönem gazetelerinde
 2. ChatGPT 8,5 — TBMM 1976 cevabını ve beş tesisin adını bulan tek rapor; kapsamlı görsel listesi
 3. Superagent (Base44) 7,5 — karar metni birebir doğru; Ecevit'in sözünü fazla eledi, 180 milyonu "Beyaz Saray notu" saydı (gazi örgütü açıklaması)
 4. Manus — dosya 3. bölümde kesik, puanlanmadı; 307-90 oyu diğer kaynaklarla çelişiyor
+
+## #196 Ankara keçisi (27.12.2026, Hesap 3; altı akademik makale, 1898-1905 tarihli dört kitap, Meclis-i Âyan tutanağı ve Textile Exchange raporu açılarak karşılaştırıldı)
+1. Genspark 9 — 1889 kalkış/dönüş, 165/223/500 sayı farkı ve kaynak bağımlılığı doğru ayrılmış; en yeni üretim verisini veren tek rapor. 1895 tutuklama olayını ve 1901 kömür tozlu kaçırmayı görmedi
+2. ChatGPT 8,5 — yasak tarihleri arşiv numarasıyla doğru; en geniş görsel listesi. Hediye anlatısını temkinli verdi
+3. Manus 6,5 — 1918 tutanağının sayfasını buldu, Bailey 1901'i andı ama açmadı; "kaçak çıkış belgesi yok" dedi (Tan'da İnebolu ihbarı ve Bailey'nin kendi anlatımı var), 1836 tarihini de taşıdı
+4. Perplexity 6 — yasağın 1902'de geri geldiğini yazdı (yanlış, 2 Eylül 1889); kısır teke hikâyesinin en erken izini 1932 gösterdi (yanlış, 1853-1857)

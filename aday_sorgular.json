@@ -1,54 +1,70 @@
 {
  "bolum": "196",
- "tur": "1",
+ "tur": "2",
  "min_w": 600,
  "sorgular": [
-  "Angora goat",
-  "Angora goats flock",
-  "Angora goat 1900",
-  "Angora goat engraving",
-  "mohair",
-  "mohair South Africa",
-  "Angora goat Karoo",
-  "Angora goat farm Texas",
-  "Ankara keçisi",
-  "tiftik keçisi",
-  "Angora Turkey 1880s",
-  "Angora Ankara engraving 19th century",
-  "Vue d'Angora",
-  "Ankara 1917",
-  "Anatolian shepherd goats 1900",
-  "Turkish weaver loom",
-  "Salts Mill Saltaire",
-  "Titus Salt",
-  "Port Elizabeth harbour 19th century",
-  "Bradford mill weaving 1900"
+  "Philip Currie ambassador",
+  "Cecil Rhodes portrait",
+  "Constantinople street 1900",
+  "Constantinople carriage 1900",
+  "Bosphorus boat 1900",
+  "Galata bridge 1900",
+  "Sublime Porte Constantinople",
+  "Cape Town docks 1890s",
+  "Port Elizabeth South Africa 1900",
+  "woollen mill weaving room 1900",
+  "tiftik",
+  "Karoo farm 1900"
  ],
  "incele": [],
  "indir": [
   {
-   "file": "File:16, Angora Goat, Charles Catton's Animals (1788).jpg",
-   "ad": "196_catton1788"
+   "file": "File:Part of a flock of Angora goats which are used to \"eat out\" fire breaks in forest reserves, ca.1915 (CHS-818).jpg",
+   "ad": "196_suru_agil"
   },
   {
-   "file": "File:EB1911 Male Angora Goat.jpg",
-   "ad": "196_eb1911"
+   "file": "File:Large herd of Angora goats in a field near Moenave, close to Tuba City, Arizona, ca.1900 (CHS-3891).jpg",
+   "ad": "196_arizona2"
   },
   {
-   "file": "File:NSRW Angora Goat.jpg",
-   "ad": "196_nsrw"
+   "file": "File:Animal husbandry (1920) (18008629160).jpg",
+   "ad": "196_surucu_aile"
   },
   {
-   "file": "File:Photos 131824 full.jpg",
-   "ad": "196_yz1900"
+   "file": "File:Mammaliatheirva00figu orig 0280b.png",
+   "ad": "196_gravur_1870"
   },
   {
-   "file": "File:Large flock of Angora goats in Arizona, ca.1900 (CHS-4640).jpg",
-   "ad": "196_arizona1900"
+   "file": "File:The world's inhabitants; or, Mankind, animals, and plants; being a popular account of the races and nations of mankind, past and present, and the animals and plants inhabiting the great continents and (14598005628).jpg",
+   "ad": "196_abdulhamid_gravur"
   },
   {
-   "file": "File:Angora Goat(GN05530).jpg",
-   "ad": "196_gn05530"
+   "file": "File:Vue d'Angora (Ancyre) - J. Delbet phot.; procèdé Poitevin; Imp. Lemercier rue de Seine 57 Paris. LCCN2009631562.jpg",
+   "ad": "196_delbet_ankara"
+  },
+  {
+   "file": "File:Tournefort Relation T2 p442 Angora.jpg",
+   "ad": "196_tournefort_ankara"
+  },
+  {
+   "file": "File:The war and the Bagdad Railway; the story of Asia Minor and its relation to the present conflict (1917) (14766277741).jpg",
+   "ad": "196_ankara_1917a"
+  },
+  {
+   "file": "File:1917-Bentderesi-Ankara.jpg",
+   "ad": "196_bentderesi_1917"
+  },
+  {
+   "file": "File:Turkish loom and weavers.jpg",
+   "ad": "196_turk_tezgahi"
+  },
+  {
+   "file": "File:Titus Salt LCCN2001696719.jpg",
+   "ad": "196_titus_salt"
+  },
+  {
+   "file": "File:Titus Salt at The Harrogate Club 17 September 2022 (41e).JPG",
+   "ad": "196_titus_salt2"
   }
  ]
 }
