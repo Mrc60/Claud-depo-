@@ -27,12 +27,13 @@ Depo taraması (episodes + YEDEK.md): keçi, tiftik, sof konulu görsel 0; yan s
 - 1901'de bir Amerikalı dört keçiyi saman yüklü kayığın altında, kömür tozuna bulanmış halde, kapalı arabayla İstanbul sokaklarından geçirip kaçırdı | anahtar: kömür tozu
 - 1838'de Güney Afrika'ya giden on iki tekenin on ikisi de kısırdı; soy, yolda doğan tek erkek oğlakla başladı | anahtar: oğlak
 - 1895'te Ankara valisi köylüye "satmayın" dedi, alıcının adamı tutuklandı; İngiliz elçisi araya girince İstanbul valilere engelleri kaldırma emri verdi | anahtar: elçi
-- Osmanlı'nın yasağı delindi; keçiyi alan Güney Afrika ise kendi keçisine baş başına yüz sterlin çıkış vergisi koydu | anahtar: yüz sterlin
+- Osmanlı'nın yasağı delindi; keçiyi alan Güney Afrika ise baş başına yüz sterlin çıkış vergisi öngören kanun çıkardı (THO 1903: henüz yürürlükte değil) | anahtar: yüz sterlin
 - Bugün dünya tiftiğinin yarısından fazlası Güney Afrika'dan, yüzde sekizi Türkiye'den | anahtar: yarısından fazlası
 - en acı gerçek: Ankara'nın üreticisi, tüccarı ve valisi "bu keçi giderse biz biteriz" diye dilekçe verdi; kendi devleti özel izin verdi, on bin kişinin çalıştığı tezgâhlar yüzyıl biterken birkaç taneye indi
 
 ## Eklenmeyen vurucular
 (ikinci tarama 27.12)
+- v2 kısaltmada çıkanlar (TEK1 27.12 21:07 "kısalt"): 1838 sonrası binlerce keçinin gitmesi, tiftik fiyatının düşmesi, telgrafın ayrıntısı
 - 1895 sevkiyatındaki 50 keçiyi, Güney Afrika'nın ünlü sömürgecisi Cecil Rhodes satın aldı (SCH s.211-212): senaryoda yer varsa girer, tek birincil kaynak
 - Sultan II. Abdülhamid, yasak sürerken 1899'da Viyana'daki saray hayvanat bahçesine 14 Ankara keçisi hediye etti (GO2 s.255, dönem gazetesi): tek kaynak
 - 1849'da dokuz keçi Amerika'ya gitti; padişah hediyesi olduğu anlatılır, bir başka anlatı zorla alındığını söyler (GO2 dn.3): çelişki var, senaryoya girerse "anlatılır"
