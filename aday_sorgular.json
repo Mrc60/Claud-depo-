@@ -1,70 +1,37 @@
 {
  "bolum": "196",
- "tur": "2",
+ "tur": "3",
  "min_w": 600,
  "sorgular": [
-  "Philip Currie ambassador",
-  "Cecil Rhodes portrait",
-  "Constantinople street 1900",
-  "Constantinople carriage 1900",
   "Bosphorus boat 1900",
-  "Galata bridge 1900",
   "Sublime Porte Constantinople",
-  "Cape Town docks 1890s",
-  "Port Elizabeth South Africa 1900",
-  "woollen mill weaving room 1900",
-  "tiftik",
   "Karoo farm 1900"
  ],
  "incele": [],
  "indir": [
   {
-   "file": "File:Part of a flock of Angora goats which are used to \"eat out\" fire breaks in forest reserves, ca.1915 (CHS-818).jpg",
-   "ad": "196_suru_agil"
+   "file": "File:Cecil Rhodes ww.jpg",
+   "ad": "196_rhodes"
   },
   {
-   "file": "File:Large herd of Angora goats in a field near Moenave, close to Tuba City, Arizona, ca.1900 (CHS-3891).jpg",
-   "ad": "196_arizona2"
+   "file": "File:The near East; Dalmatia, Greece and Constantinople (1913) (14788614633).jpg",
+   "ad": "196_istanbul_sokak_a"
   },
   {
-   "file": "File:Animal husbandry (1920) (18008629160).jpg",
-   "ad": "196_surucu_aile"
+   "file": "File:The near East; Dalmatia, Greece and Constantinople (1913) (14765582131).jpg",
+   "ad": "196_istanbul_sokak_b"
   },
   {
-   "file": "File:Mammaliatheirva00figu orig 0280b.png",
-   "ad": "196_gravur_1870"
+   "file": "File:Cape Town, South Africa; The docks at Cape Town. Photograph Wellcome V0037943.jpg",
+   "ad": "196_kap_rihtim"
   },
   {
-   "file": "File:The world's inhabitants; or, Mankind, animals, and plants; being a popular account of the races and nations of mankind, past and present, and the animals and plants inhabiting the great continents and (14598005628).jpg",
-   "ad": "196_abdulhamid_gravur"
+   "file": "File:R.M.S. Dunottar Castle en Arundal Castle in de haven van Kaapstad, RP-F-F01156-I.jpg",
+   "ad": "196_kap_gemi"
   },
   {
-   "file": "File:Vue d'Angora (Ancyre) - J. Delbet phot.; procèdé Poitevin; Imp. Lemercier rue de Seine 57 Paris. LCCN2009631562.jpg",
-   "ad": "196_delbet_ankara"
-  },
-  {
-   "file": "File:Tournefort Relation T2 p442 Angora.jpg",
-   "ad": "196_tournefort_ankara"
-  },
-  {
-   "file": "File:The war and the Bagdad Railway; the story of Asia Minor and its relation to the present conflict (1917) (14766277741).jpg",
-   "ad": "196_ankara_1917a"
-  },
-  {
-   "file": "File:1917-Bentderesi-Ankara.jpg",
-   "ad": "196_bentderesi_1917"
-  },
-  {
-   "file": "File:Turkish loom and weavers.jpg",
-   "ad": "196_turk_tezgahi"
-  },
-  {
-   "file": "File:Titus Salt LCCN2001696719.jpg",
-   "ad": "196_titus_salt"
-  },
-  {
-   "file": "File:Titus Salt at The Harrogate Club 17 September 2022 (41e).JPG",
-   "ad": "196_titus_salt2"
+   "file": "File:South Africa and its future (1903) (14781965042).jpg",
+   "ad": "196_kap_harita"
   }
  ]
 }

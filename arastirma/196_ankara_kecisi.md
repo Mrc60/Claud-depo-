@@ -1,7 +1,9 @@
 # #196 Ankara keçisi (tiftik keçisi) — araştırma notu (Claude raporu, Hesap 3, 27.12.2026)
 
 ## Görsel özeti
-Tur 1 sürüyor (27.12 12:07'de başladı): 6 dosya adıyla, 20 sorgu. Pano açılmadan sayı verilmez.
+İki tur bitti (27.12 12:55, 16 pano açıldı): 191 aday, 33 kullanılabilir (1 harita, belge 0), 158 elendi (günümüz renkli, konu dışı, küçük, bir tekrar: II. Abdülhamid gravürü #142). 6 görselin asıl dosyası tur 3 ile iniyor. Süre ~100 sn için gereken yaklaşık 18-20 sahne.
+Kitaplardan (kamu malı, archive.org): Bailey 1905 (kaçırılan keçiler, Anadolu çobanı, İstanbul'da tiftik taşıyan hamal, hepsi 1901), Thompson 1903 (Dr. W. C. Bailey), Cronwright-Schreiner 1898 (Güney Afrika keçileri), Black 1900, Northwest 1911. Commons: Ankara 1717 gravürü (Tournefort), Ankara 1917, Bentderesi 1917, Titus Salt, Arizona sürüsü 1900, Kap rıhtımı, Cecil Rhodes.
+Olmayanlar: sof dokuma tezgâhı (yalnız küçük bir halı tezgâhı fotoğrafı var), İngiliz elçisi Philip Currie, Ankara valisi Memduh Paşa. Cevapsız sorgular tur 3'te yeniden aranıyor.
 Depo taraması (episodes + YEDEK.md): keçi, tiftik, sof konulu görsel 0; yan sahneye uyabilecek tekrar adayları: Ankara kıyafetli kadınlar 1873 (#126, #160), Ankara kıyafetleri 1873 (#061), Ankara Kalesi 1922 (#132), bozkırdan Ankara ve kale 1923 (#123), Ankara'ya giden yol 1920'ler (#123, #187). Hepsi tekrar; kullanım TEK1 onayı ister.
 
 ## Kaynaklar (KIS = kaynak — ben okudum)
