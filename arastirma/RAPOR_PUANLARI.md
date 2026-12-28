@@ -420,3 +420,8 @@ Dördü de "serbest portre/fabrika/soba görseli yok" dedi; dönem gazetelerinde
 3. ChatGPT 8,5 — Milliyet 29.4.1952 sözünü birebir verdi (doğrulanacak); 30 Temmuz yazışmasını öne çıkardı; tanık Doğan yok
 4. Perplexity 6 — "bizi siz vurun" sözünün en erken kaydını 2020 saydı (diğer üç rapor 1952 Milliyet diyor); Enver ve Kadri'nin ailesi bilinmiyor dedi (tutanakta akrabalık var); kaynak numaraları kaynakçayla tutmuyor
 5. Manus — sadece özet geldi, puanlanmadı
+
+## Tur: #198 Hanedan sürgünü (28.12.2026, 3 rapor; kaynaklar açılıp karşılaştırıldı)
+1. Superagent (Base44) 9 — Meclis tutanağını gerçekten okumuş, Muhtar Bey ve Ragıb Bey'in sözleri tutanakla birebir tuttu; 2 küçük hata (6. madde tartışmasız değil; halifenin itiraz beyanının zamanı)
+2. ChatGPT 8 — 1952 gerekçesini ve Vakit 1924 anlatımını buldu, ikisi de doğru çıktı; tutanağı açmadı, bir yerde blog dizinini kaynak gösterdi
+3. Manus — sadece özet geldi, puanlanmadı
