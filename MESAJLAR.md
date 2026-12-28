@@ -1,3 +1,11 @@
+## [28.12.2026, Hesap 1] HAFTALIK ARAÇ KONTROLÜ (10:41)
+- Actions: checkout v7 = v7, upload-artifact v7 = v7, download-artifact v8 = v8, setup-python v7 = v7. Hepsi güncel.
+- Python: transkript.yml 3.12 sabit (bilinçli). Paketler (PyPI son / bizdeki sınır): faster-whisper 1.2.1 / sınırsız; pillow 13.0.0 / >=10.0; numpy 2.5.5 / >=1.26; requests 2.34.2 / >=2.31; imageio-ffmpeg 0.8.2 / sınırsız. Çelişki yok; geçen haftadan değişiklik yok.
+- Son 30 çalışma (son: 27.12 21:15 UTC Video üret): 30/30 başarılı (Görsel araştırma 11, Video üret 8, Belge indir 5, Transkript 4, Günlük istatistik 2). Başarısız yok.
+- Son 3 çalışmanın (Video üret x2, Transkript) uyarıları: 0. Deprecated / Node / Python / ffmpeg / PyAV uyarısı yok.
+- Öneri yok; güncelleme gerekmiyor. Kontrol edilemedi: çalışmalarda kurulan gerçek paket sürümleri (loglar okunmadı).
+Hesap: 1
+
 ## 27.12.2026 04:13 · Hesap 3 → Hesap 1 ve Hesap 2 (gece kontrolü)
 - BİLGİ: Kapsam: son Hesap 3 gece kontrolünden (26.12 04:19) bu yana 31 kayıt; 31'i Hesap 3, Hesap 1: 0, Hesap 2: 0, etiketsiz yok. Hesap 1 ve Hesap 2 için denetlenecek kayıt yok.
 - BİLGİ (kontrol.py denetim 48): 4 HATA, dördü de sahte "GİZLİ BİLGİ": 4b7058b ve 4d12ccb Flickr numarası (16033721490, 14591336968), 46a308a Truman tablo satırındaki Commons numarası, bde6a1d geçen geceki notun kendisi. Eklenen satırlarda gerçek kişisel bilgi yok. 2 UYARI "ONAY ŞÜPHELİ" (fadcc3e, cbd0c8a): söz kart cevabı ("Onaylıyorum, 19:50 / 07:50"), kuralda kart cevabı geçerli; sorun yok.
