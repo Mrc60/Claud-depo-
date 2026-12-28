@@ -1463,3 +1463,5 @@ ONAY 180 Fortepan tekrar denemesi 3: TEK1 01:39 "Tekrar bak". Hesap: 3
 - 28.12.2026 23:28 (Hesap 3) #199 video r306 (TESLİM-199-OK-91fe3e) sohbete gönderildi; kapak görselleri assets/kapak/199/. Video onayı ve kapak başlığı kartla soruluyor. Hesap: 3
 - ONAY 199 video r306 ve kapak başlığı: TEK1 29.12 (kart 28.12 23:29'da soruldu, cevap 00:49'da görüldü) "Onaylıyorum (Önerilen)" + "200 KİŞİYE / İKİ SANDAL (Önerilen)" (soru kartı). kapak renk: deniz feneri yeşili #9CC5A1 / kömür dumanı grisi #2E3338; ton savaş gecesi Akdeniz. Promptlar arastirma/199_kapak_prompt.txt ve 199_kapak_tiktok_prompt.txt. Set arastirma/set199.txt. TEK1 kapakları bekleniyor. Hesap: 3
 - 29.12.2026 01:0x (Hesap 3) TEK1 #199 iki kapağı 01:00'da verdi (assets/kapak/199/kapak_normal.jpg, kapak_tiktok.jpg); yayın saati kartla soruluyor. Hesap: 3
+- ONAY 199 yayın planı: TEK1 29.12 01:00 "Bu akşam 19.50 (Önerilen)" (soru kartı; 29.12 19:50, 5 platform). Hesap: 3
+- 29.12.2026 01:01 (Hesap 3) #199 Zernio'da planlandı: 29.12 19:50, 5 platform, gönderi 6b32dc1ddb23e72c3b5d7537; 19:57 TikTok yorumu ve kontrol görevi kuruldu. Hesap: 3
