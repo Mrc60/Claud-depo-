@@ -1,7 +1,7 @@
 # #199 Refah faciası 1941 — araştırma notu (Claude raporu, Hesap 3, 28.12.2026)
 
 ## Görsel özeti
-Görsel taranmadı (TEK1 onayı bekleniyor). Raporlarda 11 aday (Commons adları); Refah'ın dönem fotoğrafı hiçbir raporda bulunamadı. 1 aday kullanılmaz (Mersin limanı 2016, günümüz). Depo (tekrar/yedek adayları): 180_bagdadbahn_turkei (Toros viyadüğü), 180_taurus_harita_1930, 094/164/194/197 TBMM binası 1940'lar, 168 Karabekir portreleri, 047_iskenderun, 194 Amerikan denizaltısı içi (temsilî), 186_muze_maket (başka gemi, kullanılmaz). Süre ~110 sn için ~20 sahne gerekir; RİSK: geminin gerçek fotoğrafı yok, yarım model + 1941 gazetesi var.
+Seçilen 27 sahne (TEK1 onayı 28.12): 8 yeni gerçek (Refah'ın fotoğrafı Cumhuriyet 27.6.1941), 11 temsilî, 3 gazete, 3 tekrar, 3 renkli günümüz (temsilî ikisi ayrıca tekrar görsel). Liste ve künye: arastirma/199_uretim/liste.py. Tekrar taraması: 20 yeni kırpım, 1 tekrar (k_mersin = #037, onaylı).
 
 ## Kaynaklar (KIS = kaynak — ben okudum)
 - ZC41 = TBMM Zabıt Ceridesi, Devre VI, c.20, 73. inikat, 4.7.1941, s.31-33 — ben okudum (tamamı)
@@ -16,11 +16,11 @@ Görsel taranmadı (TEK1 onayı bekleniyor). Raporlarda 11 aday (Commons adları
 
 ## Vurucu bilgiler
 - Gemi torpilden sonra 4 saat yüzdü, buna rağmen 200 kişiden 32'si kurtuldu (ZC41 s.31, GER s.1, KUC s.104) | anahtar: dört saat
-- 200 kişiye iki filika vardı, can salı yoktu; biri patlamada yok oldu (KUC s.103-104, YAL s.190-193, OGU s.159) | anahtar: iki filika
+- 200 kişiye iki filika vardı, can salı yoktu; biri patlamada yok oldu (KUC s.103-104, YAL s.190-193, OGU s.159) | anahtar: iki can kurtaran sandalı
 - Berç Türker, Meclis: torpil yiyen vapur deniz üzerinde 4 saat durmuştur, tahlisiye vesaiti, simitleri bulunsaydı "bu çocuklar kurtulurdu. Vicdanım bunu söylüyor" (ZC42 s.234) | anahtar: bu çocuklar kurtulurdu
 - Recep Peker aynı oturumda: haziranda Akdeniz'de 48 saatlik seyahat gençler için "bir nimettir, bir zevktir" (ZC42 s.224) | anahtar: zevk olduğunu
 - Kafile komutanı Yarbay Zeki Işın geminin uygun olmadığını söyledi, emir geri alınmadı; filikaya binmedi (YAL s.191-193, OGU s.159) | anahtar: Zeki Işın
-- en acı gerçek: Devlet önce yetimlere şehit yetimi zammı verdi, sonra "hukuken şehit sayılmazlar" diyerek zammı kesti ve verilen fazlayı geri istemeye başladı; şehit sayılmaları on yıl sonra, 1951'de oldu (GER s.1-2, YAL s.205-206) | anahtar: geri istemeye
+- en acı gerçek: Devlet önce yetimlere şehit yetimi zammı verdi, sonra "hukuken şehit sayılmazlar" diyerek zammı kesti ve verilen fazlayı geri istemeye başladı; şehit sayılmaları on yıl sonra, 1951'de oldu (GER s.1-2, YAL s.205-206) | anahtar: geri istedi
 
 ## Eklenmeyen vurucular
 (ikinci tarama yapıldı 28.12: ZC42 kelime taraması + Çalışlar'ın konuşması, YAL s.187-210, OGU s.156-164, GER)

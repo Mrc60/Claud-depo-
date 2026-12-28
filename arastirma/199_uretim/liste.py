@@ -1,0 +1,32 @@
+# (altyazı parçaları, başlangıç, görsel, x merkez, görünen, künye, lisans, işaret)
+SON=147.7;PD='Kamu malı';C27='Cumhuriyet, 27 Haziran 1941, s. 1 · İstanbul Üniversitesi gazete arşivi, kamu malı'
+C42='Cumhuriyet, 3 Şubat 1942 · İstanbul Üniversitesi gazete arşivi, kamu malı';C44='Cumhuriyet, 14 Ocak 1944, s. 1 · İstanbul Üniversitesi gazete arşivi, kamu malı'
+S=[
+("Refah gemisi, vurulduktan|sonra tam 4 saat|boyunca batmadı. Ama",0.0,'gemi',.50,"Refah gemisi, 1941 gazetesindeki fotoğrafı","Refah vapuru, "+C27,PD,'Y'),
+("içindeki 200 kişiden|yalnızca 32'si|kurtulabildi.",5.05,'filika1',.5,"Can kurtaran sandalında kazazede denizciler, 1941 (temsilî)","Can kurtaran sandalında denizciler, 1941 (Kormoran, temsilî) · Commons, kamu malı",PD,'T'),
+("Peki 4 saat boyunca|batmayan bir gemide|neden bu kadar çok|insan hayatını kaybetti?",9.72,'yukgemi',.6,"Bacası tüten eski yük gemisi (temsilî)","Koranton yük gemisi (temsilî) · State Library of Queensland, kamu malı",PD,'T'),
+("Yıl 1941,|II. Dünya Savaşı|sürüyordu. Türkiye ise|savaşın dışındaydı.",16.05,'pire',.5,"Pire Limanı'nda bombardıman, Nisan 1941","Pire Limanı, Nisan 1941 · Commons, kamu malı",PD,'R'),
+("İngiltere'de Türkiye için|yapılan denizaltıları|teslim almaya giden|denizciler",22.8,'oruc',.5,"Türkiye için İngiltere'de yapılan Oruç Reis denizaltısı, 1942","Oruç Reis denizaltısı, 1942 · Commons, kamu malı",PD,'Y'),
+("ve pilot adayları,|Mersin'de 40 yıllık|bir yük gemisine|bindirildi.",27.68,'bahriye',.5,"Türk bahriyelileri, 1923 (temsilî)","Bahriye subay ve erleri, 1923 (temsilî) · Commons, kamu malı",PD,'T'),
+("Gemide yalnızca iki|can kurtaran sandalı vardı.|Kafile komutanı|Yarbay Zeki Işın,",32.9,'filika2',.52,"Can kurtaran sandalı, 1941 (temsilî)","Can kurtaran sandalı, 1941 (Robin Moor, temsilî) · Commons, kamu malı",PD,'T'),
+("geminin bu yolculuğa|uygun olmadığını söyledi.|Ancak emir|değişmedi.",38.7,'plaket',.42,"Refah'ın fabrika plaketi ve şehitler albümü (günümüz)","Refah'ın fabrika plaketi ve şehitler albümü (günümüz) · Cobija, Commons, CC0",'CC0','G'),
+("23 Haziran akşamı|Refah yola çıktı.|Aynı gece korkunç",43.7,'mersin',.70,"Mersin iskelesi ve sahili, 1900 dolayları","Mersin, 1900 dolayları · Matson Koleksiyonu, Library of Congress, kamu malı",PD,'R'),
+("bir patlama meydana geldi.|Sandallardan biri|parçalandı. Telsiz",48.45,'periskop3',.70,"Torpillenen gemi, periskoptan (temsilî)","Torpillenen gemi, periskoptan, II. Dünya Savaşı (temsilî) · ABD Deniz Kuvvetleri, kamu malı",PD,'T'),
+("sustu.|Artık kimse yardım|çağıramıyordu.|Zeki Işın ve kaptan|son sandala binmedi.",53.02,'acik',.42,"Mersin açıklarında yük gemisi, 1900 dolayları (temsilî)","Mersin açıkları, 1900 dolayları (temsilî) · Library of Congress, kamu malı",PD,'T'),
+("Gemide kalmayı|tercih ettiler.|O sandalla kurtulan|28 kişi Adana kıyısına|ulaştığında",59.7,'sal',.5,"Denizde salda kurtarılmayı bekleyen denizciler, 1943 (temsilî)","Saldaki denizciler, 1943 (temsilî) · Nationaal Archief, CC0",'CC0','T'),
+("Türkiye faciadan|haberdar oldu.|Olay Meclis'e taşındı.",66.15,'manset',.5,"Cumhuriyet, 27 Haziran 1941, ilk sayfa","İlk sayfa, "+C27,PD,'B'),
+("Recep Peker, yazın|Akdeniz'de iki günlük|yolculuğun gençler için|bir zevk olduğunu",71.03,'peker',.5,"Recep Peker","Recep Peker · Commons, kamu malı",PD,'Y'),
+("söyledi. Ancak|kurtarma araçlarının|yetersizliğini de|suç saydı.",76.27,'peker42',.5,"Recep Peker, 1942 gazetesindeki portresi","Recep Peker, "+C42,PD,'Y'),
+("Berç Türker ise,|can simitleri olsaydı|bu çocuklar kurtulurdu.|Vicdanım bunu|söylüyor dedi.",81.23,'meclis41',.5,"Meclis genel kurulu, Haziran 1941","Meclis genel kurulu, "+C27,PD,'Y'),
+("İki bakan istifa etti.|Ancak Meclis haklarında|soruşturma açmadı.",88.23,'bakanlar',.5,"İstifa eden iki bakanın portreleri, 1942 gazetesi","İstifa eden bakanlar, "+C42,PD,'Y'),
+("Mahkeme kurtarma araçlarının|yetersizliğini kabul etti.|Buna rağmen",93.38,'durusma',.5,"Refah davasında mahkeme salonu, 1944 gazetesi","Refah davası, "+C44,PD,'Y'),
+("yargılanan 8 kişinin|tamamı beraat etti.|Fakat facianın ardından",98.03,'beraat',.5,"Maznunların hepsi beraet ettiler, 14 Ocak 1944","Karar haberi, "+C44,PD,'B'),
+("geride kalan aileler için|acı bitmedi. Devlet,|yetimlere verilen|şehit yetimi zammını,",103.39,'kadincocuk',.5,"Kadınlar ve çocuklar, 1935 (temsilî)","Kapadokya'da kadınlar ve çocuklar, 1935 (temsilî) · Whiting ve Matson, Library of Congress, kamu malı",PD,'TR'),
+("ölenler şehit sayılmaz|diyerek kesti. Üstelik|daha önce ödenen|fazla paraları|geri istedi.",109.73,'kemer',.45,"Kemer altında oturan kadın, İstanbul, 1933 (temsilî)","İstanbul, 1933-34 (temsilî) · Annemarie Schwarzenbach, İsviçre Ulusal Kütüphanesi, kamu malı",PD,'TR'),
+("Hayatını kaybedenlerin|şehit sayılması için|10 yıl geçmesi gerekti.",116.58,'anit',.47,"Mersin'deki Refah Şehitleri Anıtı (günümüz)","Refah Şehitleri Anıtı, Mersin (günümüz) · Nedim Ardoğa, Commons, CC BY-SA 3.0",'CC BY-SA 3.0','G'),
+("İlgili kanun ancak|1951'de çıktı.|Peki,",121.43,'meclis2',.45,"TBMM binası, 1940'ların sonu","TBMM binası, 1940'ların sonu · DGPI arşivi, Commons",'Kısıtlamasız (DGPI)','R'),
+("bütün bu insanların|ölümüne neden olan|torpidoyu kim ateşledi?|Refah",125.93,'periskop1',.47,"Batan yük gemisi, periskoptan (temsilî)","Batan yük gemisi, periskoptan, II. Dünya Savaşı (temsilî) · Commons, kamu malı",PD,'T'),
+("gemisini kimin vurduğu|bugün hâlâ kesin olarak|bilinmiyor. Sizce",130.58,'mayin',.5,"Gazete haberi: torpillendiği mi, mayına mı çarptığı malum değil, 1941","Refah haberi, "+C27,PD,'B'),
+("bu faciada asıl sorumlu|gemiyi vuranlar mı,|yoksa o gençleri",135.53,'filika3',.5,"Denizde şişme botta bekleyen havacılar (temsilî)","Şişme botta kazazedeler, 1939-45 (temsilî) · Royal Air Force, IWM CH 6156, kamu malı",PD,'T'),
+("iki sandalla denize|çıkaranlar mı?|Düşüncelerinizi yorumlarda paylaşın.|Kaynaklar video|açıklamasında.",140.63,'anit2',.5,"Refah Şehitleri Anıtı (günümüz)","Refah Şehitleri Anıtı, Mersin (günümüz) · Cobija, Commons, CC0",'CC0','G'),
+]

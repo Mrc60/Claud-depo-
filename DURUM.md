@@ -1456,3 +1456,7 @@ ONAY 180 Fortepan tekrar denemesi 3: TEK1 01:39 "Tekrar bak". Hesap: 3
 - 28.12.2026 22:1x (Hesap 3) TEK1 #199 sesini gönderdi (assets/ses/199_refah.mp3, dokunulmadı); transkript başlatıldı. Hesap: 3
 - 28.12.2026 22:2x (Hesap 3) #199 transkript geldi: TEK1 metni değiştirmiş (2 ara soru dahil), v2 olarak işlenecek. Görsel tur 6 (sal, periskop kareleri) başlatıldı. Hesap: 3
 - 28.12.2026 22:40 (Hesap 3) #199: Refah'ın gerçek fotoğrafı bulundu (Cumhuriyet 27.6.1941, İÜ nek arşivi, 300 dpi); 28 sahnelik taslak arastirma/199_uretim/taslak.py. TEK1 onayı sorulacak (10 temsilî, 3 tekrar, 3 gazete, 3 günümüz). Hesap: 3
+- ONAY 199 sahneler + video üretimi: TEK1 28.12 22:39 "Hepsi kalsın, üret (Önerilen)" (soru kartı: 28 sahne, 12 temsilî, 3 gazete, 3 tekrar, 3 renkli günümüz). Hesap: 3
+- ONAY 199 kapanış soru dışındaki iki ara soru ve ses: TEK1 28.12 22:39 "Olduğu gibi kullan (Önerilen)" (soru kartı: "İki soru kalır, hız değişmez"). Hesap: 3
+- ONAY 199 ses düzeltmesi + video üretimi: TEK1 28.12 22:4x "Kes ve üret (Önerilen)" (soru kartı: "Geminin komutanı" sözü sesten çıkar, 1,07 sn). Asıl ses 199_refah_asil.mp3. Kısalma yüzünden 57. sn civarındaki periskop2 sahnesi (temsilî) çıktı: 27 sahne. Hesap: 3
+- ONAY 199 tekrar sahneler (21 ve 22) + video üretimi: TEK1 28.12 22:59 "Kalsın, üret (Önerilen)" (soru kartı; panoda tekrar oldukları yazılmamıştı, HATA Hesap 3: işaret tek harf olduğu için temsilî işareti tekrarı gizledi; önlem: iki işaret birden yazılır). Hesap: 3
