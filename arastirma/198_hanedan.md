@@ -20,7 +20,7 @@ Görsel taranmadı (TEK1 onayı bekleniyor). Raporlarda 30 ad (26 Superagent + 4
 - okunmadı: Nigâr 1964, Bardakçı, Vakit 1924 asılları, Naciye Sultan hatıratı aslı, Dürrüşehvar hatıratı aslı (yukarıdaki çalışmalar üzerinden)
 
 ## Vurucu bilgiler
-- Meclis'te "Lâkin kadınlara dokunmayalım" denildi: Trabzon Mebusu Muhtar Bey ve dört arkadaşı kadınların kalmasını istedi, teklif reddedildi (ZAB s.65-67) | anahtar: dokunmayalım
+- Meclis'te "Lâkin kadınlara dokunmayalım" denildi: Trabzon Mebusu Muhtar Bey ve dört arkadaşı kadınların kalmasını istedi, teklif reddedildi (ZAB s.65-67) | anahtar: dokunulmasın
 - Kütahya Mebusu Ragıb Bey: sekiz yüz yıl sonra bile hak iddia edilir, dökülecek kanlar gözümün önünden sinema şeridi gibi geçiyor (ZAB s.67) | anahtar: sekiz yüz
 - Halifeye saatler verildi; "Ben hain değilim, milletime hizmetim vardır. Ölsem gidemem" (KAR s.1262, Vali Haydar Bey'in gazetecilere anlatımı) | anahtar: hain değilim
 - Kadınlar 28, erkekler 50 yıl dönemedi; 1952 gerekçesinde devlet kadınların saltanat ve hilafet iddia edecek durumda olmadığını, çoğunun perişan olduğunu yazdı (GER, KEL, AFK) | anahtar: yirmi sekiz
