@@ -1,36 +1,13 @@
 {
  "bolum": "198",
- "tur": "4",
+ "tur": "5",
  "min_w": 500,
- "sorgular": [
-  "Medina 1910s mosque",
-  "wagon-lits 1920s",
-  "Enver Pasha Naciye",
-  "Grand National Assembly 1924",
-  "Istanbul women 1920s",
-  "Promenade des Anglais 1920s"
- ],
+ "sorgular": [],
  "incele": [],
  "indir": [
   {
-   "file": "File:13-2-29, soupe populaire (Paris, 3e arrondissement) - btv1b53210706d.jpg",
-   "ad": "corba_kuyruk_1929"
-  },
-  {
-   "file": "File:3-12-27, soupe populaire (Paris, 3e arrondissement) - btv1b53191794s.jpg",
-   "ad": "corba_kapi_1927"
-  },
-  {
-   "file": "File:3-12-27, soupe populaire (Paris, 3e arrondissement) - btv1b531917779.jpg",
-   "ad": "corba_genel_1927"
-  },
-  {
-   "file": "File:18. Atget Eugène, Chiffonniers.jpg",
-   "ad": "atget_kagitcilar"
-  },
-  {
-   "file": "File:AbdulmecidII.jpg",
-   "ad": "halife_yakin"
+   "file": "File:Abolition of the Caliphate, The Last Caliph, Le Petit Journal illustré, 16 March 1924.jpg",
+   "ad": "petit_journal_1924"
   }
  ]
 }
