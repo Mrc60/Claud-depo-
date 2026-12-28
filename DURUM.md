@@ -1427,3 +1427,4 @@ ONAY 180 Fortepan tekrar denemesi 3: TEK1 01:39 "Tekrar bak". Hesap: 3
 - 28.12.2026 18:57 (Hesap 3) #197 kapakları TEK1 verdi: "Verdiğimi gibi kullan"; assets/kapak/197/kapak_normal.jpg ve kapak_tiktok.jpg (sadece PNG->JPG). Yayın saati soruluyor. Hesap: 3
 - ONAY 197 yayın planı: TEK1 28.12 18:58 "19 50" (soru kartı: ne zaman yayınlansın; 28.12 19:50, 5 platform). Hesap: 3
 - 28.12.2026 18:58 (Hesap 3) #197 Zernio planlandı 28.12 19:50 (post 6b32871873dd0842fec9f0ae): YT (ilk yorum), TT (kapak_tiktok), IG reel (ilk yorum, AI etiketi yok), FB reel (AI etiketi, ilk yorum), Pinterest. TikTok yorum görevi trig_017YMwU9P83vFbK5iRkAuVUX (19:57). Hesap: 3
+- ONAY 198 konu + araştırma promptu: TEK1 28.12 19:08 "Hanedan sürgünü 1924 (Önerilen)" (soru kartı: 'Seçince araştırma promptunu yazarım'). Prompt arastirma/198_prompt.txt; raporlar bekleniyor. Görsel ve kaynak taraması onayı YOK. Hesap: 3
