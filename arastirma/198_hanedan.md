@@ -8,6 +8,7 @@ Görsel taranmadı (TEK1 onayı bekleniyor). Raporlarda 30 ad (26 Superagent + 4
 - ZAB = TBMM Zabıt Ceridesi, Devre II, c.7, 3 Mart 1340 (1924), 2. celse, s.65-69 — ben okudum (s.65-69)
 - KEL = 5958 sayılı kanun (16.6.1952, RG 23.6.1952/8142), TBMM Kanunlar, s.860-861 — ben okudum
 - GER = 1952 kanun tasarısı gerekçesi, TBMM 9. Dönem, S. Sayısı 201 — ben okudum (gerekçe ve İçişleri raporu)
+- TUT = TBMM Tutanak Dergisi, 9. Dönem, c.16, 85. Birleşim, 16 Haziran 1952, s.233-236 — ben okudum (Hamdullah Suphi Tanrıöver'in konuşması ve oylama)
 - AFK = 1803 sayılı Af Kanunu, m.8, TBMM Kanunlar — ben okudum (m.8)
 - KAR = İsrafil Karataş, 2024, Vakanüvis 9/2, s.1261-1265 (Vakit gazetesi, Mart 1924) — ben okudum (bu sayfalar)
 - UCA = Lâle Uçan, 2019, Son Halife Abdülmecid Efendi'nin Hayatı, İstanbul Üni. doktora tezi, s.273-282 — ben okudum (bu sayfalar)
@@ -24,6 +25,7 @@ Görsel taranmadı (TEK1 onayı bekleniyor). Raporlarda 30 ad (26 Superagent + 4
 - Halifeye saatler verildi; "Ben hain değilim, milletime hizmetim vardır. Ölsem gidemem" (KAR s.1262, Vali Haydar Bey'in gazetecilere anlatımı) | anahtar: hain değilim
 - Kadınlar 28, erkekler 50 yıl dönemedi; 1952 gerekçesinde devlet kadınların saltanat ve hilafet iddia edecek durumda olmadığını, çoğunun perişan olduğunu yazdı (GER, KEL, AFK) | anahtar: yirmi sekiz
 - Son halifenin naaşı yaklaşık on yıl Paris Camii'nde bekledi, Türkiye'ye getirilemedi, 1954'te Medine'ye defnedildi (UCA s.281-282, TDV) | anahtar: on yıl
+- Hamdullah Suphi Tanrıöver Meclis'te anlattı: Paris'te hanedandan iki sultan hanım, akşamları evlerin önüne atılan yiyecek artıklarını ararken görüldü; Ermeni asıllı eski vatandaşlarımız kendi aralarında toplanıp onlara ev tuttu (TUT s.234, Paris Başkonsolosundan naklen) | anahtar: yiyecek artık
 - en acı gerçek: Naciye Sultan: "Kadındım, siyasetle hiç alakam yoktu. Memleketimi seviyordum. Fakat buna rağmen kanun bizi burada yaşamaktan mahrum ediyordu" (MIL s.123, hatıratından)
 
 ## Eklenmeyen vurucular
@@ -35,7 +37,14 @@ Görsel taranmadı (TEK1 onayı bekleniyor). Raporlarda 30 ad (26 Superagent + 4
 - Çatalca'daki Musevi görevlinin sözleri (UCA s.276, Nigâr'dan): tek hat
 - 1952 gerekçesi: Gazi Osman Paşa'nın torunları da dönemeyenler arasındaydı (GER)
 
+- Nilüfer Hanımsultan: "Vatanımı kurtarana karşı ölünceye kadar yalnız minnettarlık hissi taşırım" (TUT s.234-235, Illustration'dan naklen)
+- New York'ta iki genç Amerikan askerliğini reddetti: "askerliğimizi memleketimizde yapacağız" (TUT s.235)
+- 1939'da Meclis beş çocuğun adını tek tek yazarak dönüş izni verdi (GER s.2; Genspark 3662 s. kanun)
+- Dürrüşehvar 1945 mektubu: "Kendi memleketimde bir dakika bile yabancı kalmayı arzu etmem" (Nigâr s.55-56, Genspark raporundan, okunmadı): GİRMEZ
+
 ## Çelişkiler ve rapor hataları
+- Genspark hatası: 2. maddenin "tabidirler" düzeltmesini Ragıb Bey'e bağladı; tutanakta teklif eden Kütahya Mebusu Receb Bey (ZAB s.68).
+- Genspark uyarısı doğru: 1952'de yalnız kadınlar değil, hanedan kadınlarından doğan erkekler de dönebildi (KEL m.2).
 - Süre: kanun en çok 10 gün; halifeye "beş saat" (KAR, Vakit) / "derhal" (MIL, AYT); şehzadelere 24-72 saat (SON, UCA) / 24 saat (MIL). Senaryoda "saatler" denir.
 - Para: halifeye 15.000 lira, diğerlerine 1.000 lira (KAR, AYT); 2.000 sterlin kişi başı (MIL, UCA dipnotu) / zarfta toplam 2.000 sterlin (UCA metni). Tutar metne girmez.
 - Tebliğ saati: 20.00 (UCA) / 23.00 (KAR). Saat girmez, "o gece" denir.
@@ -62,6 +71,7 @@ Görsel taranmadı (TEK1 onayı bekleniyor). Raporlarda 30 ad (26 Superagent + 4
 | Çoğu kısa sürede döneceğini umuyordu | SON s.85-86 | MIL s.137 (Naciye Sultan'ın yıllar süren umudu) | okundu |
 | Kadınlar 1952'de dönebildi | KEL | GER, MIL s.136-137 | okundu |
 | 1952 gerekçesi: kadınlar saltanat ve hilafet iddia edemez, çoğu perişan | GER s.2 | KEL (kapsam) | okundu |
+| İki sultan hanımın Paris'te yiyecek artığı aradığı Meclis'te anlatıldı (sözü söyleyene dayandırılır) | TUT s.234 | GER s.2 ("pek sefil ve perişan") | okundu |
 | Erkekler 1974 affıyla dönebildi | AFK m.8 | ATM s.158, AYT dn.33 | okundu |
 | Halifenin naaşı yaklaşık on yıl Paris Camii'nde bekledi, 1954'te Medine'ye defnedildi | UCA s.281-282 | TDV | okundu |
 | Naciye Sultan'ın "Kadındım, siyasetle hiç alakam yoktu" sözü | MIL s.123 | hatırat (MIL üzerinden) | okundu |
