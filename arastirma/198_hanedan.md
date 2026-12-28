@@ -15,6 +15,7 @@ Görsel taranmadı (TEK1 onayı bekleniyor). Raporlarda 30 ad (26 Superagent + 4
 - MIL = Neval Milanlıoğlu, 2011, Emine Naciye Sultan'ın Hayatı, Marmara Üni. YL tezi, s.122-125, 136-137 — ben okudum (bu sayfalar)
 - SON = Cahide Sınmaz Sönmez, 2014, Tarihin Peşinde 12, s.83-117 — ben okudum (araçla çıkarılmış özet, s.85-90)
 - TDV = Cevdet Küçük, Abdülmecid Efendi, TDV İslâm Ansiklopedisi — ben okudum (araçla çıkarılmış özet)
+- ATM = Türkiye Cumhuriyeti Tarihi-II, Atatürk Araştırma Merkezi, 2023, s.157-158 — ben okudum (bu sayfalar)
 - okunmadı: Nigâr 1964, Bardakçı, Vakit 1924 asılları, Naciye Sultan hatıratı aslı, Dürrüşehvar hatıratı aslı (yukarıdaki çalışmalar üzerinden)
 
 ## Vurucu bilgiler
@@ -54,14 +55,14 @@ Görsel taranmadı (TEK1 onayı bekleniyor). Raporlarda 30 ad (26 Superagent + 4
 | 431 sayılı kanun 3 Mart 1924'te kabul edildi | KAN | ZAB s.69 | okundu |
 | Kanun erkek, kadın bütün üyeleri, damatları ve kadınlardan doğanları çıkardı | KAN m.2 | ZAB s.68 | okundu |
 | Vatandaşlıkları kaldırıldı, en çok on gün verildi | KAN m.3-4 | ZAB s.68 | okundu |
-| Kadınların kalması teklif edildi, reddedildi | ZAB s.65-67 | ChatGPT raporunda ATAM 2023 s.157 (okunmadı); ZAB birincil belge | okundu |
+| Kadınların kalması teklif edildi, reddedildi | ZAB s.65-67 | ATM s.157 | okundu |
 | Halife aynı gece saraydan çıkarıldı, sabaha karşı Çatalca'ya götürülüp trene bindirildi | UCA s.274-276 | KAR s.1262-1263, AYT s.24 | okundu |
 | Halifeye saatler verildi, "Ölsem gidemem" dedi | KAR s.1262 | MIL s.123-124 (derhal çıkarılma) | okundu |
 | 155 hanedan üyesi çıkarıldı | MIL s.122 | UCA s.276 dn.258, SON s.85 | okundu |
 | Çoğu kısa sürede döneceğini umuyordu | SON s.85-86 | MIL s.137 (Naciye Sultan'ın yıllar süren umudu) | okundu |
 | Kadınlar 1952'de dönebildi | KEL | GER, MIL s.136-137 | okundu |
 | 1952 gerekçesi: kadınlar saltanat ve hilafet iddia edemez, çoğu perişan | GER s.2 | KEL (kapsam) | okundu |
-| Erkekler 1974 affıyla dönebildi | AFK m.8 | SON özet, AYT dn.33 | okundu |
+| Erkekler 1974 affıyla dönebildi | AFK m.8 | ATM s.158, AYT dn.33 | okundu |
 | Halifenin naaşı yaklaşık on yıl Paris Camii'nde bekledi, 1954'te Medine'ye defnedildi | UCA s.281-282 | TDV | okundu |
 | Naciye Sultan'ın "Kadındım, siyasetle hiç alakam yoktu" sözü | MIL s.123 | hatırat (MIL üzerinden) | okundu |
 | "Mezarlık bekçisi oldu", "dilendi" | - | - | çıkarıldı |
