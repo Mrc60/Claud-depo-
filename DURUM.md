@@ -1423,3 +1423,4 @@ ONAY 180 Fortepan tekrar denemesi 3: TEK1 01:39 "Tekrar bak". Hesap: 3
 - ONAY 190 video v2 (ekrandaki görsel yazıları kaldırıldı): TEK1 25.12 00:26 "kaldır o yazıları sen görsel koy devam et". Hesap: 3
 - 25.12.2026 00:50 (Hesap 3) #190 video v2 r294 (ekranda görsel yazısı yok) TEK1'e gönderildi (TESLİM-190-OK-0ac621); video onayı ve 26.12 20:00 planı bekleniyor. Hesap: 3
 - ONAY 197 sahneler + video üretimi: TEK1 28.12 18:19 "Hepsi kalsın, üret (Önerilen)" (soru kartı; 8 temsilî, 4 tekrar, 2 renkli, açılış SINIRDA SON MEKTUP). 197_saracoglu_1942 SALT kaynaklı çıktı, çıkarıldı. Hesap: 3
+- ONAY 197 video r304 ve kapak başlığı: TEK1 28.12 18:50 "Onaylıyorum (Önerilen)" + "Boraltan Köprüsü" (soru kartı). kapak renk: demiryolu pası turuncusu #D0683A / ray çeliği grisi #3F474D; ton sisli sınır istasyonu. Kapaklar ve yayın saati bekleniyor. Hesap: 3
