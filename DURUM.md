@@ -1425,3 +1425,5 @@ ONAY 180 Fortepan tekrar denemesi 3: TEK1 01:39 "Tekrar bak". Hesap: 3
 - ONAY 197 sahneler + video üretimi: TEK1 28.12 18:19 "Hepsi kalsın, üret (Önerilen)" (soru kartı; 8 temsilî, 4 tekrar, 2 renkli, açılış SINIRDA SON MEKTUP). 197_saracoglu_1942 SALT kaynaklı çıktı, çıkarıldı. Hesap: 3
 - ONAY 197 video r304 ve kapak başlığı: TEK1 28.12 18:50 "Onaylıyorum (Önerilen)" + "Boraltan Köprüsü" (soru kartı). kapak renk: demiryolu pası turuncusu #D0683A / ray çeliği grisi #3F474D; ton sisli sınır istasyonu. Kapaklar ve yayın saati bekleniyor. Hesap: 3
 - 28.12.2026 18:57 (Hesap 3) #197 kapakları TEK1 verdi: "Verdiğimi gibi kullan"; assets/kapak/197/kapak_normal.jpg ve kapak_tiktok.jpg (sadece PNG->JPG). Yayın saati soruluyor. Hesap: 3
+- ONAY 197 yayın planı: TEK1 28.12 18:58 "19 50" (soru kartı: ne zaman yayınlansın; 28.12 19:50, 5 platform). Hesap: 3
+- 28.12.2026 18:58 (Hesap 3) #197 Zernio planlandı 28.12 19:50 (post 6b32871873dd0842fec9f0ae): YT (ilk yorum), TT (kapak_tiktok), IG reel (ilk yorum, AI etiketi yok), FB reel (AI etiketi, ilk yorum), Pinterest. TikTok yorum görevi trig_017YMwU9P83vFbK5iRkAuVUX (19:57). Hesap: 3
