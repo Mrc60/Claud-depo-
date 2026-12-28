@@ -1455,3 +1455,4 @@ ONAY 180 Fortepan tekrar denemesi 3: TEK1 01:39 "Tekrar bak". Hesap: 3
 - 28.12.2026 22:10 (Hesap 3) #199 görsel tur 4: iyi adaylar 1941 filika fotoğrafları (Kormoran, Robin Moor; temsilî), Peker portresi. Tur 5 başlatıldı. Hesap: 3
 - 28.12.2026 22:1x (Hesap 3) TEK1 #199 sesini gönderdi (assets/ses/199_refah.mp3, dokunulmadı); transkript başlatıldı. Hesap: 3
 - 28.12.2026 22:2x (Hesap 3) #199 transkript geldi: TEK1 metni değiştirmiş (2 ara soru dahil), v2 olarak işlenecek. Görsel tur 6 (sal, periskop kareleri) başlatıldı. Hesap: 3
+- 28.12.2026 22:40 (Hesap 3) #199: Refah'ın gerçek fotoğrafı bulundu (Cumhuriyet 27.6.1941, İÜ nek arşivi, 300 dpi); 28 sahnelik taslak arastirma/199_uretim/taslak.py. TEK1 onayı sorulacak (10 temsilî, 3 tekrar, 3 gazete, 3 günümüz). Hesap: 3
