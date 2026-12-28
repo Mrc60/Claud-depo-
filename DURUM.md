@@ -1460,3 +1460,4 @@ ONAY 180 Fortepan tekrar denemesi 3: TEK1 01:39 "Tekrar bak". Hesap: 3
 - ONAY 199 kapanış soru dışındaki iki ara soru ve ses: TEK1 28.12 22:39 "Olduğu gibi kullan (Önerilen)" (soru kartı: "İki soru kalır, hız değişmez"). Hesap: 3
 - ONAY 199 ses düzeltmesi + video üretimi: TEK1 28.12 22:4x "Kes ve üret (Önerilen)" (soru kartı: "Geminin komutanı" sözü sesten çıkar, 1,07 sn). Asıl ses 199_refah_asil.mp3. Kısalma yüzünden 57. sn civarındaki periskop2 sahnesi (temsilî) çıktı: 27 sahne. Hesap: 3
 - ONAY 199 tekrar sahneler (21 ve 22) + video üretimi: TEK1 28.12 22:59 "Kalsın, üret (Önerilen)" (soru kartı; panoda tekrar oldukları yazılmamıştı, HATA Hesap 3: işaret tek harf olduğu için temsilî işareti tekrarı gizledi; önlem: iki işaret birden yazılır). Hesap: 3
+- 28.12.2026 23:28 (Hesap 3) #199 video r306 (TESLİM-199-OK-91fe3e) sohbete gönderildi; kapak görselleri assets/kapak/199/. Video onayı ve kapak başlığı kartla soruluyor. Hesap: 3
