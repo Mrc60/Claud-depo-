@@ -1,6 +1,6 @@
 {
  "bolum": "197",
- "tur": "3",
+ "tur": "4",
  "min_w": 600,
  "sorgular": [
   "Turkish State Railways steam locomotive",
@@ -10,73 +10,6 @@
   "gold pocket watch 1930s",
   "prisoners train barred window 1940s"
  ],
- "incele": [
-  "File:No-nb bldsa 6d158.jpg"
- ],
- "indir": [
-  {
-   "file": "File:Akyaka 1997.jpg",
-   "ad": "197_akyaka_1997"
-  },
-  {
-   "file": "File:Liberation of Soviet POWs near Hamar Norway May 1945.jpg",
-   "ad": "197_hamar_1945"
-  },
-  {
-   "file": "File:Liberated Russian Prisoners in England- Everyday Life at Their Camp in Worthing, Sussex, England, UK, 1945 D23936.jpg",
-   "ad": "197_worthing_a"
-  },
-  {
-   "file": "File:Liberated Russian Prisoners in England- Everyday Life at Their Camp in Worthing, Sussex, England, UK, 1945 D23934.jpg",
-   "ad": "197_worthing_b"
-  },
-  {
-   "file": "File:Liberated Russian Prisoners in England- Everyday Life at Their Camp in Worthing, Sussex, England, UK, 1945 D23940.jpg",
-   "ad": "197_worthing_c"
-  },
-  {
-   "file": "File:Russian displaced persons and former prisoners of war about to leave transit camps near Hamburg for the Russian zone of occupation from where they will be repatriated to the Soviet Union, 31 May 1945. BU7034.jpg",
-   "ad": "197_hamburg_vagon"
-  },
-  {
-   "file": "File:Soviet POWs at Fredriksskans.jpg",
-   "ad": "197_fredriksskans"
-  },
-  {
-   "file": "File:Two emaciated Soviet POWs liberated at Hemer.jpg",
-   "ad": "197_hemer_ikili"
-  },
-  {
-   "file": "File:Mehmet Şükrü Saracoğlu.jpg",
-   "ad": "197_saracoglu_b"
-  },
-  {
-   "file": "File:Şükrü Saracoğlu (1942).jpg",
-   "ad": "197_saracoglu_1942"
-  },
-  {
-   "file": "File:The Yalta Conference, February 1945 NAM229.jpg",
-   "ad": "197_yalta_stalin_churchill"
-  },
-  {
-   "file": "File:The Yalta Conference, 1945 NAM240.jpg",
-   "ad": "197_yalta_masa"
-  },
-  {
-   "file": "File:Stalin and Molotov cph.3c35316.jpg",
-   "ad": "197_stalin_molotov"
-  },
-  {
-   "file": "File:Vyacheslav Molotov Anefo2.jpg",
-   "ad": "197_molotov"
-  },
-  {
-   "file": "File:Potsdam Stalin Truman Gromyko Byrnes Molotov 1945 Jul 18.png",
-   "ad": "197_potsdam"
-  },
-  {
-   "file": "File:No-nb bldsa 6d158.jpg",
-   "ad": "197_leninakan_gar"
-  }
- ]
+ "incele": [],
+ "indir": []
 }
