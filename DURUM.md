@@ -1448,3 +1448,4 @@ ONAY 180 Fortepan tekrar denemesi 3: TEK1 01:39 "Tekrar bak". Hesap: 3
 - 28.12.2026 21:27 (Hesap 3) #199 senaryo v1 yazıldı (arastirma/199_senaryo.txt, ~139 sn, metin/kaynak 0 hata); TEK1 onayına sunuldu. Görsel tur 1 sürüyor. Hesap: 3
 - ONAY 199 senaryo v1: TEK1 28.12 21:27 "Onaylıyorum (Önerilen)" (soru kartı). TEK1 sesi bekleniyor; görsel tur 1 (çalışma 821) sürüyor. Hesap: 3
 - 28.12.2026 21:33 (Hesap 3) TEK1 #198 kapaklarını verdi (assets/kapak/198/kapak_normal.jpg, kapak_tiktok.jpg; PNG->JPG). Yayın saati soruluyor. #199 görsel tur 1: 11 dosya indi, 8 sorgu cevapsız (Commons yoğun); tur 2 başlatıldı. Hesap: 3
+- 28.12.2026 21:48 (Hesap 3) #198 yükleme seti arastirma/set198.txt hazır; yayın saati TEK1'den bekleniyor. #199 görsel tur 2: Commons araması yine cevapsız, tur 3 başlatıldı. Hesap: 3

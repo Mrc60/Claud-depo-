@@ -1,30 +1,12 @@
 {
  "bolum": "199",
- "tur": 2,
+ "tur": 3,
  "min_w": 500,
  "sorgular": [
-  "Mersin 1930",
-  "torpedoed ship lifeboat 1941",
-  "Turkish sailors 1941",
-  "Port Said 1941"
+  "lifeboat 1941",
+  "Mersin harbour",
+  "Recep Peker"
  ],
  "incele": [],
- "indir": [
-  {
-   "file": "File:Recep Peker.jpg",
-   "ad": "r_peker"
-  },
-  {
-   "file": "File:Berç Türker.jpg",
-   "ad": "r_berc"
-  },
-  {
-   "file": "File:Berç Keresteciyan.jpg",
-   "ad": "r_berc2"
-  },
-  {
-   "file": "File:Fevzi Çakmak.jpg",
-   "ad": "r_cakmak"
-  }
- ]
+ "indir": []
 }
