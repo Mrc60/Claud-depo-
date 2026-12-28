@@ -18,12 +18,14 @@ Görsel taranmadı (TEK1 onayı bekleniyor). Raporlarda 11 aday (Commons adları
 - Gemi torpilden sonra 4 saat yüzdü, buna rağmen 200 kişiden 32'si kurtuldu (ZC41 s.31, GER s.1, KUC s.104) | anahtar: dört saat
 - 200 kişiye iki filika vardı, can salı yoktu; biri patlamada yok oldu (KUC s.103-104, YAL s.190-193, OGU s.159) | anahtar: iki filika
 - Berç Türker, Meclis: torpil yiyen vapur deniz üzerinde 4 saat durmuştur, tahlisiye vesaiti, simitleri bulunsaydı "bu çocuklar kurtulurdu. Vicdanım bunu söylüyor" (ZC42 s.234) | anahtar: bu çocuklar kurtulurdu
-- Recep Peker aynı oturumda: haziranda Akdeniz'de 48 saatlik seyahat gençler için "bir nimettir, bir zevktir" (ZC42 s.224) | anahtar: zevktir
+- Recep Peker aynı oturumda: haziranda Akdeniz'de 48 saatlik seyahat gençler için "bir nimettir, bir zevktir" (ZC42 s.224) | anahtar: zevk olduğunu
 - Kafile komutanı Yarbay Zeki Işın geminin uygun olmadığını söyledi, emir geri alınmadı; filikaya binmedi (YAL s.191-193, OGU s.159) | anahtar: Zeki Işın
-- en acı gerçek: Devlet önce yetimlere şehit yetimi zammı verdi, sonra "hukuken şehit sayılmazlar" diyerek zammı kesti ve verilen fazlayı geri istemeye başladı; şehit sayılmaları on yıl sonra, 1951'de oldu (GER s.1-2, YAL s.205-206) | anahtar: geri istedi
+- en acı gerçek: Devlet önce yetimlere şehit yetimi zammı verdi, sonra "hukuken şehit sayılmazlar" diyerek zammı kesti ve verilen fazlayı geri istemeye başladı; şehit sayılmaları on yıl sonra, 1951'de oldu (GER s.1-2, YAL s.205-206) | anahtar: geri istemeye
 
 ## Eklenmeyen vurucular
-(ilk okuma; senaryo öncesi ikinci tarama yapılacak)
+(ikinci tarama yapıldı 28.12: ZC42 kelime taraması + Çalışlar'ın konuşması, YAL s.187-210, OGU s.156-164, GER)
+- İzzeddin Çalışlar: "çürük ve lâzımgelen emniyet vesaiti olmayan bir vapurun tahsisi", daha iyi gemiler elde vardı (ZC42 s.231)
+- Berç Türker: "bizim mücehhez, yeni vapurlarımız varken nasıl olur" (ZC42 s.221)
 - Hasan Fehmi Ataç: "vekiller birer birer kamaraları muayene edecek değiller ya" (ZC42 s.231); Ali Rıza Türel: vekiller "bu kadar ufak tefek hâdise ile meşgul olamazlar" (ZC42 s.219): ikisi de girişte değil, Meclis bölümünde seçenek
 - Peker'in kendisi de "hâdisede suç vardır. Bu suç, tahlisiye eksiklerinin tamamlanmaması suçudur" dedi (ZC42 s.224): denge için güçlü
 - Hilmi Uran: "yüz bu kadar Türk çocuğunun yersiz ve lüzumsuz şekilde bir teseyyübün... kurbanı olup olmadığı endişesi" (ZC41 s.32)
@@ -34,6 +36,7 @@ Görsel taranmadı (TEK1 onayı bekleniyor). Raporlarda 11 aday (Commons adları
 
 ## Çelişkiler ve rapor hataları
 - Kayıp: 167 (YAL) / 168 (KUC) / gerekçede 136 (askerî, eksik); kurtulan 32 (ZC41, KUC) / 34 (YAL, Kaymaklı'dan). Senaryoda "iki yüz kişiden sadece otuz ikisi kurtuldu" (bakanın Meclis açıklaması).
+- Karataş'a varış: ZC41 "25 haziran sabahı" (36 saat) / YAL ve OGU "24 Haziran 19.00" (20 saat). Saat ve gün metne girmez.
 - Saat: 22.30 (ZC41) / 23 (GER). "O gece" ya da "beş saat sonra" denir.
 - Gerekçede kaza tarihi "23.IV.1941" dizgi hatası; kanun metni 23.VI.1941 (TUT51).
 - Mahkeme: KUC "13 Aralık 1944" yanlış; dönem gazetesi 14.1.1944 kararı "bugün" diye veriyor (CUM44). Karar Mersin Liman Reisi hakkında çoğunlukla, diğerleri oybirliğiyle.
