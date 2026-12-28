@@ -1,7 +1,8 @@
-# #197 Boraltan 1945 — 3 KONTROL (senaryo v1) — Hesap 3, 28.12.2026
-senaryo_md5: d6dd8c0b22cdffbb53a017be876aa277
+# #197 Boraltan 1945 — 3 KONTROL (senaryo v2, TEK1 metni 17:24) — Hesap 3, 28.12.2026
+senaryo_md5: 33d6462b2c3debdcfd3caac021c20e6c
 
 ## 1. KAYNAK
+- v2: TEK1'in 17:24 metni TBM s.203-206, KOS s.168-172, YIL s.130-131, MAL ile yeniden karşılaştırıldı. Düzeltilen: (a) "Sovyetler, kendilerine sığınan bu askerlerin" -> Türkiyeye sığınan (TBM); (b) "Türkiye'ye sığınan bir subayımızı" -> kendilerine, yani Sovyetlere sığınan (TBM "Rusya'ya iltica etmiş"); (c) "Başbakanlığa yazdılar" -> bildirildi (yazıyı valilik ve İçişleri yazdı, KOS, MAL); (d) "büyük ihtimalle öldürülecekti" -> mektupta yazdığı (tahmin dili yok). Ekler kesmesiz, 195 yazıyla. İki ara soru çıkarıldı (TEK1 11.12 kuralı), TEK1'e soruldu.
 - Her cümle TBM (tutanak s.203-207), KOS (s.162-181), YIL (s.128-131) metinlerinde yeniden bulundu; tablo 197_kaynak_tablosu.md.
 - Mektubun sözleri iki sürümde farklı dolaşıyor ("bu yolculuk hayatımızın sonudur" / "iki üç saat sonra hayatımızın sonudur"); aslı görülmedi, bu yüzden tırnaklı alıntı yok, içerik anlatıldı.
 - "195 Azerbaycan Türkü", 146, 80, 407 yazılmadı (çelişkili). "Çoğu Yozgat kampında": listede kampta kalmayan iki kişi var.
