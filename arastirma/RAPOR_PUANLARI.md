@@ -413,3 +413,10 @@ Dördü de "serbest portre/fabrika/soba görseli yok" dedi; dönem gazetelerinde
 2. ChatGPT 8,5 — yasak tarihleri arşiv numarasıyla doğru; en geniş görsel listesi. Hediye anlatısını temkinli verdi
 3. Manus 6,5 — 1918 tutanağının sayfasını buldu, Bailey 1901'i andı ama açmadı; "kaçak çıkış belgesi yok" dedi (Tan'da İnebolu ihbarı ve Bailey'nin kendi anlatımı var), 1836 tarihini de taşıdı
 4. Perplexity 6 — yasağın 1902'de geri geldiğini yazdı (yanlış, 2 Eylül 1889); kısır teke hikâyesinin en erken izini 1932 gösterdi (yanlış, 1853-1857)
+
+## #197 Boraltan 1945 (28.12.2026, Hesap 3; ÖN PUAN: raporlar birbiriyle karşılaştırıldı, kaynaklar henüz açılmadı, doğrulamadan sonra kesinleşecek)
+1. Genspark 9 — kaynağın sınırını en iyi ayıran rapor; vatandaşlık tarihini tutanak görüntüsünden düzeltti (1.IX.1947); Bekir Doğan tanıklığını hiç anmadı
+2. Superagent (Base44) 8,5 — 30 Temmuz 1945 İçişleri yazısını ve 2020 tanığını birlikte verdi, en geniş görsel listesi
+3. ChatGPT 8,5 — Milliyet 29.4.1952 sözünü birebir verdi (doğrulanacak); 30 Temmuz yazışmasını öne çıkardı; tanık Doğan yok
+4. Perplexity 6 — "bizi siz vurun" sözünün en erken kaydını 2020 saydı (diğer üç rapor 1952 Milliyet diyor); Enver ve Kadri'nin ailesi bilinmiyor dedi (tutanakta akrabalık var); kaynak numaraları kaynakçayla tutmuyor
+5. Manus — sadece özet geldi, puanlanmadı
