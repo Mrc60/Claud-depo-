@@ -1,7 +1,9 @@
 # #197 Boraltan 1945 — araştırma notu (Claude raporu, Hesap 3, 28.12.2026)
 
 ## Görsel özeti
-TUR SÜRÜYOR (tur 1, 29 sorgu + 11 indirme). Sayı panolar açılınca yazılır. Raporlarda 26 aday; depoda uygun tekrar adayları: Feridun Cemal Erkin 1964 (#182), Kars 1919 (#047), TBMM binası 1940'lar (#094, #147, #164), İnönü 1938 (#111), Saracoğlu (YEDEK).
+Tur 1 bitti (28.12 16:02, 6 pano + 11 indirilen açıldı): 73 aday, 19 kullanılabilir (2 harita, belge 0), 54 elendi (konu dışı, günümüz, küçük: Hasan Saka 180 px, İsveç iadesi 425 px; Radyo dergisi #033 tekrarı). İndirilen 8'i kontrol.py gorsel 0 hata; diğer 11'i (Akyaka 1997, Hamar 1945, Worthing 1945 x6, Hamburg yük vagonu 1945, Fredriksskans vagon 1945, Hemer ikili) henüz indirilmedi, tekrar taraması indirince. Tur 2 SÜRÜYOR (17 sorgu; tur 1'de 11'i cevapsızdı).
+Olayın kendi fotoğrafı YOK: mültecileri gösteren sahneler 1945'te başka ülkelerdeki Sovyet esir ve mültecileri = TEMSİLİ, TEK1 onayı gerekir. Konunun kendi görselleri: Akyaka (Kızılçakçak) garı 1997 ve günümüz, 1942 haritası (Sarıkamış-Kars-Leninakan demiryolu), Saracoğlu, Meclis tutanağı s.204.
+Depo (tekrar): Erkin 1964 (#182), Kars 1919 (#047), TBMM binası 1940'lar (#094, #147, #164), İnönü 1938 (#111); Saracoğlu grup fotoğrafı (YEDEK).
 
 ## Kaynaklar (KIS = kaynak — ben okudum)
 - KOS = İsmail Köse, 2016, Atatürk Araştırma Merkezi Dergisi 32(93), s.149-186 (Cumhuriyet Arşivi ve ATASE belgeleri) — ben okudum (s.154-182)
