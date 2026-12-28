@@ -1,23 +1,83 @@
 {
- "bolum": "196",
- "tur": "4",
+ "bolum": "197",
+ "tur": "1",
  "min_w": 600,
  "sorgular": [
-  "Ottoman weaver loom 1900"
+  "Kars railway 1940s",
+  "Kars Gyumri railway bridge",
+  "Akyaka Kars railway station",
+  "Kızılçakçak",
+  "Doğukapı railway",
+  "Kars Turkey 1940s",
+  "Iğdır 1940s",
+  "Aras river Turkey border old",
+  "Yozgat 1930s",
+  "Yozgat 1940s",
+  "Turkish soldiers 1940s",
+  "Turkish border guard 1940s",
+  "Turkish army 1941",
+  "Turkish railways 1940s train",
+  "Turkish steam locomotive 1940s",
+  "Soviet prisoners of war 1945 repatriation",
+  "Soviet prisoners of war Turkestan legion",
+  "Azerbaijani Legion 1943",
+  "Red Army Azerbaijani soldiers 1942",
+  "Yalta Conference 1945 Stalin",
+  "Molotov Vinogradov 1945",
+  "Şükrü Saracoğlu 1940s",
+  "Hasan Saka 1945",
+  "Kılıç Ali",
+  "Ziyad Ebüzziya",
+  "Şevket Mocan",
+  "Rükneddin Nasuhioğlu",
+  "Leninakan station 1940s",
+  "freight wagon prisoners 1945"
  ],
  "incele": [],
  "indir": [
   {
-   "file": "File:Vue générale du Palais de Dolma-Bagtché au Bospore - DPLA - d1e5b9bc85c0c52979804151991d5ab5.jpg",
-   "ad": "196_bogaz_kayik"
+   "file": "File:Yalta Conference (Churchill, Roosevelt, Stalin) (B&W).jpg",
+   "ad": "197_yalta"
   },
   {
-   "file": "File:The near East; Dalmatia, Greece and Constantinople (1913) (14765577671).jpg",
-   "ad": "196_istanbul_kayiklar"
+   "file": "File:Soviet POWs.jpg",
+   "ad": "197_sovyet_esir"
   },
   {
-   "file": "File:The Sublime Porte - DPLA - 2dc1e17dc2373cd630f0ad7baae4f5f2.jpg",
-   "ad": "196_babiali"
+   "file": "File:Azerbaijani Legioners - Signal-4 1944.jpg",
+   "ad": "197_azeri_lejyon"
+  },
+  {
+   "file": "File:Sukru Saracoglu.jpg",
+   "ad": "197_saracoglu"
+  },
+  {
+   "file": "File:Hasan Bey Saka.jpg",
+   "ad": "197_saka_a"
+  },
+  {
+   "file": "File:Hasan Hüsnü Saka.jpg",
+   "ad": "197_saka_b"
+  },
+  {
+   "file": "File:Liberated Soviet POWs at Hemer.jpg",
+   "ad": "197_hemer_esir"
+  },
+  {
+   "file": "File:USSR Turkey border in 1942, during World War II.jpg",
+   "ad": "197_sinir_1942"
+  },
+  {
+   "file": "File:Turkey and Union of Soviet Socialist Republics (USSR)- Border Zones - DPLA - 8a78017d24cf61fb97a8bd0dee6d3ddc.jpg",
+   "ad": "197_sinir_1946"
+  },
+  {
+   "file": "File:Baltic extration - 1946.jpg",
+   "ad": "197_isvec_iade"
+  },
+  {
+   "file": "File:Akyaka Tren Garı.jpg",
+   "ad": "197_akyaka_gar"
   }
  ]
 }
