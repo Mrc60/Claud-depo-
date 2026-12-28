@@ -6,6 +6,7 @@ ONAY 176 e-posta adresli dosyaları silme: TEK1 26.12 04:2x "Sil" (sorum: depoda
 - 27.12 19:58: #194 Dumlupınar YAYINDA (5 platform): YT Fia9ia-XjZ0, TikTok 7724027252756860181, IG 18160264456535832, FB 122121865389516389, Pinterest 278097345739048329. Kapanış sorusu YT/IG/FB ilk yorumda görüldü, TikTok yorumu 7724025495394108166 yazıldı. Sabitleme TEK1'de. #196 ses bekliyor. Hesap: 3
 - 28.12 06:58: #196 Ankara keçisi YAYINDA (5 platform): YT iZSE4onujW8, TikTok 7724197344777866497, IG 18119417402575321, FB 122121926307516389. Pinterest 278097345739065805. Kapanış sorusu YT/IG/FB ilk yorumda görüldü, TikTok yorumu 7724177448568963848 yazıldı. Sabitleme TEK1'de. Hesap: 3
 - 28.12 00:35: 196 Zernio planı kuruldu: post 6b3183900084c5fd5c1b07f6, 28.12 06:50, 5 platform; video 196_ankara_kecisi_r303.mp4 (TESLİM-196-OK-c2e6e5), set arastirma/set196.txt (0 hata); 06:57 yayın kontrolü + TikTok sorusu hatırlatması. Hesap: 3
+ONAY 197 ses: TEK1 28.12 18:10 mp3 + "Ses hızını yüzde 2 artır". Sadece atempo 1.02, başka işlem yok; transkript başladı 18:11. Hesap: 3
 ONAY 197 senaryo v3 (kısaltılmış, 185 kelime, GEÇERLİ METİN; v1 ve v2 geçersiz): TEK1 28.12 17:31 kart "Onaylıyorum (Önerilen)". Ses bekleniyor. Hesap: 3
 ONAY 197 senaryo v2 (TEK1 metni 17:24, düzeltilmiş, 206 kelime, v1 geçersiz): TEK1 28.12 17:25 kart "Onaylıyorum (Önerilen)". Ses bekleniyor. Hesap: 3
 ONAY 197 senaryo v1 (192 kelime): TEK1 28.12 16:28 kart "Onaylıyorum (Önerilen)". Ses TEK1'de. Görsel tur 3 iniyor. Hesap: 3
