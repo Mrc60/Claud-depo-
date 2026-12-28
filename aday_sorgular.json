@@ -1,38 +1,33 @@
 {
  "bolum": "198",
- "tur": "2",
+ "tur": "3",
  "min_w": 500,
  "sorgular": [
-  "Hamdullah Suphi Tanrıöver",
-  "Neslişah Sultan",
-  "Simplon Orient Express",
-  "Mosquée de Paris 1926",
   "soupe populaire Paris",
-  "Ottoman dynasty exile",
-  "Promenade des Anglais Nice 1920s",
-  "Jannat al-Baqi"
+  "chiffonnier Paris Atget",
+  "Medina 1900s photograph",
+  "Enver Pasha wife Naciye",
+  "Nice Promenade des Anglais 1925",
+  "wagon-lits train 1920s",
+  "Istanbul women 1920s"
  ],
  "incele": [],
  "indir": [
   {
-   "file": "File:Naciye Sultan ve Enver Paşa'nın düğünü(1).jpg",
-   "ad": "naciye_dugun"
+   "file": "File:Son Excellence Hamdullah Suphi, Député d'Antalya - A37140.jpg",
+   "ad": "hamdullah_1920ler"
   },
   {
-   "file": "File:Osmanoglou-sabiha-2.jpg",
-   "ad": "sabiha_portre"
+   "file": "File:Vue de la mosquée (de Paris, le 12 août 1926) - btv1b53166726k.jpg",
+   "ad": "paris_camii_1926"
   },
   {
-   "file": "File:Caliph Abdülmecid dethronment.jpg",
-   "ad": "hal_1924"
+   "file": "File:Paris - La mosquée arabe de Paris - btv1b9025763b.jpg",
+   "ad": "paris_camii_b"
   },
   {
-   "file": "File:Aff ciwl orient express4 jw.jpg",
-   "ad": "orient_afis"
-  },
-  {
-   "file": "File:Orientexpress1883.JPG",
-   "ad": "orient_1883"
+   "file": "File:Paris - La mosquée arabe de Paris - btv1b9025761h.jpg",
+   "ad": "paris_camii_c"
   }
  ]
 }
