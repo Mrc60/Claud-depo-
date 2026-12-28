@@ -1,35 +1,32 @@
 {
  "bolum": "199",
- "tur": 5,
+ "tur": 6,
  "min_w": 500,
  "sorgular": [
-  "life raft survivors 1942",
-  "periscope view ship sinking",
-  "Turkish children 1940s",
-  "Mersin Turkey 1930s",
-  "Ankara Adliye Sarayı"
+  "Ankara Adliye Sarayı",
+  "Mersin 1940"
  ],
  "incele": [],
  "indir": [
   {
-   "file": "File:Kormoran survivors.jpg",
-   "ad": "s_filika1"
+   "file": "File:Royal Air Force 1939-1945- Coastal Command CH6156.jpg",
+   "ad": "u_sisme"
   },
   {
-   "file": "File:SS Robin Moor - Captain Edward Myers' lifeboat.jpg",
-   "ad": "s_filika2"
+   "file": "File:Cornelis van der Slot, Nick Hoogendam en Basil Dominic Izzi verbleven 83 dagen o, Bestanddeelnr 935-0164.jpg",
+   "ad": "u_sal"
   },
   {
-   "file": "File:StateLibQld 1 140903 King Gruffyd (ship).jpg",
-   "ad": "s_yukgemi"
+   "file": "File:Japanese Cargo Ship Sinking.jpg",
+   "ad": "u_periskop1"
   },
   {
-   "file": "File:StateLibQld 1 196639 Koranton (ship).jpg",
-   "ad": "s_yukgemi2"
+   "file": "File:Sinking after being torpedoed 02.jpg",
+   "ad": "u_periskop2"
   },
   {
-   "file": "File:Turkish Naval Department Officers and Personnel 1923.jpg",
-   "ad": "s_bahriye23"
+   "file": "File:80-G-28884.jpg",
+   "ad": "u_periskop3"
   }
  ]
 }
