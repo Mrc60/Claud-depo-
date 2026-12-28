@@ -1452,3 +1452,4 @@ ONAY 180 Fortepan tekrar denemesi 3: TEK1 01:39 "Tekrar bak". Hesap: 3
 - 28.12.2026 21:58 (Hesap 3) #199 görsel tur 3: Mersin 6, Peker 14 aday; LOC'tan 2 Mersin fotoğrafı (1900 civarı). Tur 4 başlatıldı. Hesap: 3
 - ONAY 198 yayın planı: TEK1 28.12 22:04 "06 50" (soru kartı: ne zaman yayınlansın; 29.12 06:50, 5 platform). Hesap: 3
 - 28.12.2026 22:05 (Hesap 3) #198 Zernio planlandı 29.12 06:50 (post 6b32b2dd63308b5e6b945eb7): YT (ilk yorum), TT (kapak_tiktok), IG reel (ilk yorum, AI etiketi yok), FB reel (AI etiketi, ilk yorum), Pinterest. TikTok yorum görevi 06:57. Hesap: 3
+- 28.12.2026 22:10 (Hesap 3) #199 görsel tur 4: iyi adaylar 1941 filika fotoğrafları (Kormoran, Robin Moor; temsilî), Peker portresi. Tur 5 başlatıldı. Hesap: 3

@@ -1,35 +1,35 @@
 {
  "bolum": "199",
- "tur": 4,
+ "tur": 5,
  "min_w": 500,
  "sorgular": [
-  "ship lifeboat survivors 1941",
-  "life raft torpedoed",
-  "merchant ship torpedoed 1941",
-  "Port Said harbour ships",
-  "Turkish naval officers"
+  "life raft survivors 1942",
+  "periscope view ship sinking",
+  "Turkish children 1940s",
+  "Mersin Turkey 1930s",
+  "Ankara Adliye Sarayı"
  ],
  "incele": [],
  "indir": [
   {
-   "file": "File:RECEP PEKER.jpg",
-   "ad": "r_peker"
+   "file": "File:Kormoran survivors.jpg",
+   "ad": "s_filika1"
   },
   {
-   "file": "File:Recep Peker 1.jpg",
-   "ad": "r_peker1"
+   "file": "File:SS Robin Moor - Captain Edward Myers' lifeboat.jpg",
+   "ad": "s_filika2"
   },
   {
-   "file": "File:Recep Peker 2.jpg",
-   "ad": "r_peker2"
+   "file": "File:StateLibQld 1 140903 King Gruffyd (ship).jpg",
+   "ad": "s_yukgemi"
   },
   {
-   "file": "File:Recep Peker 3.jpg",
-   "ad": "r_peker3"
+   "file": "File:StateLibQld 1 196639 Koranton (ship).jpg",
+   "ad": "s_yukgemi2"
   },
   {
-   "file": "File:Mersin harbor.jpg",
-   "ad": "r_mersin"
+   "file": "File:Turkish Naval Department Officers and Personnel 1923.jpg",
+   "ad": "s_bahriye23"
   }
  ]
 }
