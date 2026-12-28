@@ -1436,3 +1436,4 @@ ONAY 180 Fortepan tekrar denemesi 3: TEK1 01:39 "Tekrar bak". Hesap: 3
 - #198 görsel tur 2 bitti (Hamdullah Suphi, Paris Camii 1926, Naciye Sultan düğün); tur 3 başlatıldı: Paris yoksulluk, Medine, Nice, tren. Hesap: 3
 - #198 görsel tur 3 bitti (Paris çorba kuyruğu 1927/1929, Paris Camii, Hamdullah Suphi indi); tur 4 (son tur): Medine, tren, Meclis 1924. Hesap: 3
 - ONAY 199 konu + araştırma promptu: TEK1 28.12 20:34 "Refah faciası 1941 (Önerilen)" (soru kartı: "Seçince hemen araştırma promptunu yazarım"). Prompt arastirma/199_prompt.txt; raporlar bekleniyor, görsel taranmadı. Hesap: 3
+- #198 görsel turları bitti; sahne taslağı arastirma/198_uretim/taslak.py (26 sahne: 2 temsilî, 2 belge, 8 tekrar). TEK1 onayı istenecek. Hesap: 3
