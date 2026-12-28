@@ -1431,3 +1431,5 @@ ONAY 180 Fortepan tekrar denemesi 3: TEK1 01:39 "Tekrar bak". Hesap: 3
 - 28.12.2026 19:4x (Hesap 3) #198 raporları geldi (Superagent, ChatGPT, Manus özeti); 9 kaynak açılıp okundu, not arastirma/198_hanedan.md. Görsel arama ve senaryo için TEK1 onayı bekleniyor. Hesap: 3
 - ONAY 198 görsel arama + senaryo: TEK1 28.12 19:39 "İkisini de başlat (Önerilen)" (soru kartı). Hesap: 3
 - ONAY 198 senaryoya Naciye Sultan sözünü ekleme: TEK1 28.12 19:43 "Naciye Sultan sözünü ekle (Önerilen)" (soru kartı). Hesap: 3
+- #197 Boraltan YAYINDA 28.12.2026 19:50 (5 platform, Zernio 6b32871873dd0842fec9f0ae): YouTube https://www.youtube.com/watch?v=Ln_b49FKmMY · TikTok https://www.tiktok.com/@siradan.degil/video/7724398346793700660 · Instagram https://www.instagram.com/reel/Dhf-RCryclS/ · Facebook https://www.facebook.com/reel/2304917100073802 · Pinterest https://www.pinterest.com/pin/278097345739084320/ . TikTok kapanış sorusu 19:58 yazıldı (yorum 7724396812144362258). Sabitleme TEK1'de. Hesap: 3
+- #198 görsel tur 1: 30 sorgunun 26'sı cevapsız (Commons yoğun), tarama EKSİK; tur 2 başlatıldı. Hesap: 3

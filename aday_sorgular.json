@@ -1,87 +1,38 @@
 {
  "bolum": "198",
- "min_w": 600,
+ "tur": "2",
+ "min_w": 500,
  "sorgular": [
-  "Abdulmejid II caliph 1924",
-  "Abdulmecid II exile Switzerland Territet",
-  "Abdülmecid Efendi Nice",
-  "Naciye Sultan",
-  "Naciye Sultan Enver",
-  "Ottoman dynasty exile 1924",
-  "Osmanoğlu sultan hanım",
-  "Neslişah Sultan",
-  "Mukbile Sultan",
-  "Sabiha Sultan",
-  "Ulviye Sultan",
-  "Fehime Sultan",
-  "Ottoman princess 1920s",
-  "Caliph Abdulmejid Agence Rol",
-  "calife Abdul Medjid 1924",
   "Hamdullah Suphi Tanrıöver",
-  "Türkiye Büyük Millet Meclisi 1924",
-  "Turkish parliament 1923 Ankara",
-  "Simplon Orient Express 1920s",
-  "Orient Express 1924 train",
-  "Çatalca station",
-  "Paris 1930s poor street",
-  "soup kitchen Paris 1930s",
-  "Nice promenade 1920s",
-  "Paris mosque 1926",
-  "Grande Mosquée de Paris 1926",
-  "Dolmabahçe Palace 1920s",
-  "Topkapı harem women 1909",
-  "Resimli Gazete 1924",
-  "Türk kadınları 1920s Istanbul"
+  "Neslişah Sultan",
+  "Simplon Orient Express",
+  "Mosquée de Paris 1926",
+  "soupe populaire Paris",
+  "Ottoman dynasty exile",
+  "Promenade des Anglais Nice 1920s",
+  "Jannat al-Baqi"
  ],
  "incele": [],
  "indir": [
   {
-   "file": "File:Caliph Abdülmecid II getting into his boat as crowds watch, 1923 LCCN2011649924 (cropped).tif",
-   "ad": "kayik_1923"
+   "file": "File:Naciye Sultan ve Enver Paşa'nın düğünü(1).jpg",
+   "ad": "naciye_dugun"
   },
   {
-   "file": "File:Caliph Abdülmecid walking with entourage of soldiers, officials and a brass band as women watch LCCN2011649919 (cropped).tif",
-   "ad": "yuruyus_1923"
+   "file": "File:Osmanoglou-sabiha-2.jpg",
+   "ad": "sabiha_portre"
   },
   {
-   "file": "File:Halife Abdülmecid Efendi ve kızı Dürrüşehvar Sultan.jpg",
-   "ad": "halife_kizi"
+   "file": "File:Caliph Abdülmecid dethronment.jpg",
+   "ad": "hal_1924"
   },
   {
-   "file": "File:1923 11 17 Resimli Gazete Halife Abdulmecid.jpg",
-   "ad": "resimli_1923"
+   "file": "File:Aff ciwl orient express4 jw.jpg",
+   "ad": "orient_afis"
   },
   {
-   "file": "File:1919 12 01 Inci Durru Sehvar Sultan.jpg",
-   "ad": "durru_1919"
-  },
-  {
-   "file": "File:Princess Durru Shehvar.jpg",
-   "ad": "durru_1923"
-  },
-  {
-   "file": "File:Ömer Faruk ve Abdülmecit.jpg",
-   "ad": "omer_faruk"
-  },
-  {
-   "file": "File:Sabiha Sultan and Omer Faruk Efendi.jpg",
-   "ad": "sabiha_faruk"
-  },
-  {
-   "file": "File:Caliph Abdulmecid II of the Ottoman Empire.jpg",
-   "ad": "halife_1931"
-  },
-  {
-   "file": "File:Portrait Caliph Abdulmecid II.jpg",
-   "ad": "halife_portre"
-  },
-  {
-   "file": "File:Durrusehvar.jpg",
-   "ad": "durru_genc"
-  },
-  {
-   "file": "File:Noul calif - Abdul Medjid, cu fiica sa Prinţesa Durri Chehvâr Sultana.jpg",
-   "ad": "halife_kizi_romen"
+   "file": "File:Orientexpress1883.JPG",
+   "ad": "orient_1883"
   }
  ]
 }
