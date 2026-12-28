@@ -1,62 +1,30 @@
 {
  "bolum": "199",
- "tur": 1,
+ "tur": 2,
  "min_w": 500,
  "sorgular": [
-  "Refah şilebi",
-  "Mersin 1930s port",
-  "Mersin harbour 1940",
-  "Turkish Navy 1941",
-  "lifeboat torpedoed ship 1941",
-  "Port Said 1941 ships",
-  "Toros Ekspresi",
-  "Fevzi Çakmak 1941"
+  "Mersin 1930",
+  "torpedoed ship lifeboat 1941",
+  "Turkish sailors 1941",
+  "Port Said 1941"
  ],
  "incele": [],
  "indir": [
   {
-   "file": "File:Refah tragedy in Cumhuriyet.jpg",
-   "ad": "r_cumhuriyet"
+   "file": "File:Recep Peker.jpg",
+   "ad": "r_peker"
   },
   {
-   "file": "File:Refah şilebi yarım gemi modeli.JPG",
-   "ad": "r_model"
+   "file": "File:Berç Türker.jpg",
+   "ad": "r_berc"
   },
   {
-   "file": "File:Refah şilebi fabrika plaketi ve şehitler albümü.JPG",
-   "ad": "r_plaket"
+   "file": "File:Berç Keresteciyan.jpg",
+   "ad": "r_berc2"
   },
   {
-   "file": "File:Refah monument, Mersin.jpg",
-   "ad": "r_anit"
-  },
-  {
-   "file": "File:Refah monument from the south, Mersin.JPG",
-   "ad": "r_anit_guney"
-  },
-  {
-   "file": "File:Refah Şehitleri Anıtı.jpg",
-   "ad": "r_anit2"
-  },
-  {
-   "file": "File:Saffet Arıkan.jpg",
-   "ad": "r_arikan"
-  },
-  {
-   "file": "File:Cevdet Kerim İncedayı.jpg",
-   "ad": "r_incedayi"
-  },
-  {
-   "file": "File:Turkish submarine Oruc Reis 1942.jpg",
-   "ad": "r_oruc"
-  },
-  {
-   "file": "File:Turkish submarine Oruc Reis DzKK.jpg",
-   "ad": "r_oruc2"
-  },
-  {
-   "file": "File:Turkish submarine Murad Reis 1942.jpg",
-   "ad": "r_murad"
+   "file": "File:Fevzi Çakmak.jpg",
+   "ad": "r_cakmak"
   }
  ]
 }
