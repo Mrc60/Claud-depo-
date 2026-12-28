@@ -1422,3 +1422,4 @@ ONAY 180 Fortepan tekrar denemesi 3: TEK1 01:39 "Tekrar bak". Hesap: 3
 - 25.12.2026 00:18 (Hesap 3) #190 video r293 TEK1'e gönderildi (TESLİM-190-OK-029f87); video onayı ve yayın saati bekleniyor. kapak renk: kış şafağı moru #7B5EA7 / yıkık kerpiç kahvesi #5B4033. Hesap: 3
 - ONAY 190 video v2 (ekrandaki görsel yazıları kaldırıldı): TEK1 25.12 00:26 "kaldır o yazıları sen görsel koy devam et". Hesap: 3
 - 25.12.2026 00:50 (Hesap 3) #190 video v2 r294 (ekranda görsel yazısı yok) TEK1'e gönderildi (TESLİM-190-OK-0ac621); video onayı ve 26.12 20:00 planı bekleniyor. Hesap: 3
+- ONAY 197 sahneler + video üretimi: TEK1 28.12 18:19 "Hepsi kalsın, üret (Önerilen)" (soru kartı; 8 temsilî, 4 tekrar, 2 renkli, açılış SINIRDA SON MEKTUP). 197_saracoglu_1942 SALT kaynaklı çıktı, çıkarıldı. Hesap: 3
