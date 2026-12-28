@@ -1442,3 +1442,4 @@ ONAY 180 Fortepan tekrar denemesi 3: TEK1 01:39 "Tekrar bak". Hesap: 3
 - ONAY 198 sahneler + video üretimi + ses %2: TEK1 28.12 20:49 "Hepsi kalsın, üret (Önerilen)" + "Yüzde 2 hızlandır" (soru kartı). Hesap: 3
 - #198 video üretimi başlatıldı (29 sahne, ses %2 hızlı 156,1 sn; bolum 0 hata). Hesap: 3
 - ONAY 198 kapak başlığı: TEK1 28.12 21:03 "SARAYDAN / SÜRGÜNE (Önerilen)" (soru kartı). kapak renk: Boğaz sabahı mavisi #7FB2C4 / saray kadifesi vişnesi #8C2F45; ton sisli saray sabahı. Hesap: 3
+- 28.12.2026 21:11 (Hesap 3) #199 Refah raporları geldi (Superagent, Genspark, ChatGPT, Perplexity, Manus özeti); 8 kaynak açılıp okundu, not arastirma/199_refah.md, arastirma kapısı 0 hata. Görsel arama ve senaryo için TEK1 onayı bekleniyor. #198 video r305 üretildi, kontrol ediliyor. Hesap: 3

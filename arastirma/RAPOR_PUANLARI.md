@@ -426,3 +426,11 @@ Dördü de "serbest portre/fabrika/soba görseli yok" dedi; dönem gazetelerinde
 2. Superagent (Base44) 9 — Meclis tutanağını gerçekten okumuş, Muhtar Bey ve Ragıb Bey'in sözleri tutanakla birebir tuttu; 2 küçük hata (6. madde tartışmasız değil; halifenin itiraz beyanının zamanı)
 3. ChatGPT 8 — 1952 gerekçesini ve Vakit 1924 anlatımını buldu, ikisi de doğru çıktı; tutanağı açmadı, bir yerde blog dizinini kaynak gösterdi
 4. Manus — sadece özet geldi, puanlanmadı
+
+## Tur: #199 Refah faciası (28.12.2026, 5 rapor; kaynaklar açılıp karşılaştırıldı)
+1. Genspark 9,5 — 1951 gerekçesini ve Meclis kayıtlarını açmış, çelişkileri tek tek ayırmış
+2. Superagent (Base44) 9 — üç makaleyi baştan sona okumuş, 18 maddelik doğrulanamayan listesi var; Meclis tutanağını açmamış
+3. ChatGPT 8 — 14.1.1944 gazetesini bulup mahkeme tarihini düzeltti; "telsizi yoktu" yanlış
+4. Perplexity 5 — "136 ölü" ve "komisyon bakanları kusursuz buldu" yanlış
+5. Manus — sadece özet geldi, puanlanmadı
+Not: Berç Türker'in "bu çocuklar kurtulurdu" sözünü hiçbir rapor vermedi, tutanakta bulundu.
