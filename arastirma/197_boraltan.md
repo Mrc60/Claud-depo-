@@ -16,17 +16,17 @@ Depo (tekrar): Erkin 1964 (#182), Kars 1919 (#047), TBMM binası 1940'lar (#094,
 - okunmadı: Erkin 1987, Son Saat 1950 asılları, Milliyet 29.4.1952 (site 403), Dikbaş röportajı 1990 (Köse üzerinden), İSAM mektup aslı (tez üzerinden)
 
 ## Vurucu bilgiler
-- Teslim edilenlerden Enver, 6 Ağustos 1945'te, sınıra birkaç saat kala son mektubunu yazdı: "Şimdi Kars'tan hududa doğru gidiyoruz... iki üç saat sonra hayatımızın sonudur"; saatini ve yüzüğünü komisere verdi | anahtar: mektup
+- Teslim edilenlerden Enver, 6 Ağustos 1945'te, sınıra birkaç saat kala son mektubunu yazdı: "Şimdi Kars'tan hududa doğru gidiyoruz... iki üç saat sonra hayatımızın sonudur"; saatini ve yüzüğünü komisere verdi | anahtar: mektub
 - Devlet biliyordu: 30 Temmuz 1945 yazısında "giderlerse öldürülecekleri" ve kaçamazlarsa intihar edecekleri Başbakanlığa bildirildi; yedi gün sonra teslim edildiler | anahtar: intihar
 - Teslim Boraltan köprüsünde değil, Kars'ta tren yolu kapısında yapıldı | anahtar: tren
 - Türkiye karşılığında bir subay ve iki er istedi, Sovyetler "izlerini bulamadık" dedi; Türkiye kalanları vermedi | anahtar: iki er
-- Kamptakilere "savaş bitti, serbestsiniz" denildi, öğlen kamyonlar geldi (Bayram Kara, 1990; tek hat) | anahtar: serbest
+- Trende "nasıl olsa öleceğiz" diyerek paralarını halka dağıttıkları anlatıldı (Tezel 1950, Kılıç Ali 1952) | anahtar: paralarını
 - en acı gerçek: Enver ve Adem hiç kampta kalmamıştı; akrabalarının evinden "Ankara'ya göndereceğiz" denilerek alındılar ve 195 kişilik listeye kondular
 
 ## Eklenmeyen vurucular
+- Kamptakilere "savaş bitti, serbestsiniz" denildi, öğlen kamyonlar geldi (Bayram Kara 1990, KOS s.178-179): TEK KAYNAK, TEK1'e soruldu
 (ikinci tarama 28.12, Köse s.154-182 ve tez s.128-131 baştan sona)
-- Trendeki adam: ağlayarak yıllardır Sivas'ta yaşadığını, çocukları olduğunu söyledi (Beria Tezel, Son Saat 17.4.1950). Süre KOS'ta "altı", YIL'da "sekiz" yıl: senaryoda "yıllardır". Senaryoya girebilir
-- "Nasıl olsa öleceğiz" diyerek para ve eşyalarını halka dağıttılar (Memduh Tezel 1950; Kılıç Ali 1952): senaryoya girebilir
+- (senaryoya girmedi, süre ve tanıklık karışıklığı: adam 195 kişiden ayrı, sonradan götürülen biri olabilir) Trendeki adam: ağlayarak yıllardır Sivas'ta yaşadığını, çocukları olduğunu söyledi (Beria Tezel, Son Saat 17.4.1950). Süre KOS'ta "altı", YIL'da "sekiz" yıl: senaryoda "yıllardır". Senaryoya girebilir
 - Teslim edenlere "Yarın çocuklarınızın yüzüne nasıl bakabileceksiniz?" dediler (Son Saat 15.4.1950, YIL s.129): tek hat
 - Kamp komutanlığı arkadan kelepçelemeyi teklif etti, İçişleri reddetti (KOS s.169-170, MAL)
 - Yaz sıcağında demir parmaklıklı vagonda yemeyi ve içmeyi reddettiler (Bayram Kara, KOS s.179): tek hat
