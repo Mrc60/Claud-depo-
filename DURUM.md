@@ -1430,3 +1430,4 @@ ONAY 180 Fortepan tekrar denemesi 3: TEK1 01:39 "Tekrar bak". Hesap: 3
 - ONAY 198 konu + araştırma promptu: TEK1 28.12 19:08 "Hanedan sürgünü 1924 (Önerilen)" (soru kartı: 'Seçince araştırma promptunu yazarım'). Prompt arastirma/198_prompt.txt; raporlar bekleniyor. Görsel ve kaynak taraması onayı YOK. Hesap: 3
 - 28.12.2026 19:4x (Hesap 3) #198 raporları geldi (Superagent, ChatGPT, Manus özeti); 9 kaynak açılıp okundu, not arastirma/198_hanedan.md. Görsel arama ve senaryo için TEK1 onayı bekleniyor. Hesap: 3
 - ONAY 198 görsel arama + senaryo: TEK1 28.12 19:39 "İkisini de başlat (Önerilen)" (soru kartı). Hesap: 3
+- ONAY 198 senaryoya Naciye Sultan sözünü ekleme: TEK1 28.12 19:43 "Naciye Sultan sözünü ekle (Önerilen)" (soru kartı). Hesap: 3

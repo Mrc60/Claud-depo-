@@ -27,6 +27,8 @@ ATM = Türkiye Cumhuriyeti Tarihi-II, Atatürk Araştırma Merkezi, 2023, s.157-
 | Son halife Abdülmecid Efendiye o gece sadece saatler verildi. | KAR s.1262, MIL s.123 | KAR 'beş saat içinde hududu terk etmek mecburiyetinde'; MIL 'derhal hudut dışına çıkarılması' |
 | Vali, onun ben hain değilim, ölsem gidemem dediğini anlattı. | KAR s.1262, AYT s.23 | KAR 'Ben hain değilim, milletime hizmetim vardır. Ölsem gidemem'; AYT 'Öfkeye kapılan Abdülmecit valiyi kovdu' (söz yalnız KAR; valiye bağlandı) |
 | Sabaha karşı ailesiyle saraydan çıkarıldı, Çatalcadan trene bindirildi. | UCA s.275-276, KAR s.1263, AYT s.24 | KAR 'sabah saat 5.30'da kafile... Çatalca'ya hareket'; UCA 'sabaha doğru' |
+| Naciye Sultan üç çocuğuyla sürgüne gitti. | MIL s.125, AYT liste | MIL 'çocukları Mahpeyker, Türkân, Ali, kocası Kâmil'; AYT çıkarılanlar listesi no 144-147 Kâmil, Naciye, Türkan, Mahpeyker |
+| Yıllar sonra hatıratında, kadındım, siyasetle hiç alakam yoktu, memleketimi seviyordum diye yazdı. | MIL s.123, AYT liste | MIL 'Kadındım, siyasetle hiç alakam yoktu. Memleketimi seviyordum' (Vatan, 15 Ocak 1953). SÖZ TEK KAYNAK, sahibine bağlandı, TEK1 28.12 kartla ekletti; AYT yalnız sürgün edildiğini doğrular |
 | Yüz elli beş kişilik aileden çoğu, kısa sürede döneceğini umuyordu. | SON s.85-86, MIL s.122 | SON 'pek çoğu bu durumun kısa sürede son bulacağı ümidiyle'; MIL '155 kişi' |
 | Ama kadınlar yirmi sekiz yıl, erkekler elli yıl bekledi. | KEL m.2, AFK m.8, ATM s.158 | 16.6.1952; 15.5.1974 |
 | Son halife ise hiç dönemedi. | UCA s.281-282, TDV | 'sürgünde hayata veda etmiştir' |
