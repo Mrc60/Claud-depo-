@@ -1439,3 +1439,5 @@ ONAY 180 Fortepan tekrar denemesi 3: TEK1 01:39 "Tekrar bak". Hesap: 3
 - #198 görsel turları bitti; sahne taslağı arastirma/198_uretim/taslak.py (26 sahne: 2 temsilî, 2 belge, 8 tekrar). TEK1 onayı istenecek. Hesap: 3
 - #198 TEK1 sesi 28.12 20:40 gönderdi (assets/ses/198_hanedan.mp3, dokunulmadı); transkript başlatıldı. Hesap: 3
 - #198 TEK1 sesi 159,2 sn; metin v2'den farklı (TEK1 değiştirmiş), v3 olarak işlendi, 3 kontrol + kaynak tablosu yenilendi. 29 sahnelik pano TEK1'e soruldu (2 temsilî, 11 tekrar, 2 belge, 14 yeni). Hesap: 3
+- ONAY 198 sahneler + video üretimi + ses %2: TEK1 28.12 20:49 "Hepsi kalsın, üret (Önerilen)" + "Yüzde 2 hızlandır" (soru kartı). Hesap: 3
+- #198 video üretimi başlatıldı (29 sahne, ses %2 hızlı 156,1 sn; bolum 0 hata). Hesap: 3

@@ -1,6 +1,6 @@
 import os,sys
 from PIL import Image
-T='/tmp/198/';B='assets/belgeler/';O=sys.argv[1] if len(sys.argv)>1 else '/tmp/198/k_'
+T='/tmp/198/';B='assets/belgeler/';O=sys.argv[1] if len(sys.argv)>1 else 'assets/belgeler/198_s_'
 def k(ad,f,box=None):
     if not os.path.exists(f):print('YOK',f);return
     a=Image.open(f).convert('L').convert('RGB');w,h=a.size

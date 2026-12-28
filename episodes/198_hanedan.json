@@ -1,0 +1,1483 @@
+{
+ "series": "Sıradan Değil",
+ "voice": "ana",
+ "takip_cagrisi": false,
+ "surum": 1,
+ "acilis_y": 560,
+ "episode": 198,
+ "slug": "hanedan",
+ "title": "Osmanlı ailesi neden ülkeden çıkarıldı?",
+ "youtube_title": "Osmanlı ailesi neden ülkeden çıkarıldı?",
+ "youtube_description": "Osmanlı ailesi neden ülkeden çıkarıldı?",
+ "sources": [
+  "431 sayılı Kanun, 3 Mart 1924",
+  "TBMM Zabıt Ceridesi, 3 Mart 1924, s. 65-69",
+  "TBMM Tutanak Dergisi, 16 Haziran 1952, s. 233-236",
+  "5958 sayılı Kanun ve gerekçesi, 1952",
+  "1803 sayılı Af Kanunu, 1974, m. 8",
+  "Karataş 2024, Vakanüvis",
+  "Milanlıoğlu 2011, Emine Naciye Sultan'ın Hayatı, Marmara Üni. YL tezi",
+  "Uçan 2019, tez",
+  "Aytepe 2002",
+  "Sınmaz Sönmez 2014",
+  "ATAM, Türkiye Cumhuriyeti Tarihi II, 2023",
+  "TDV İslâm Ansiklopedisi, Abdülmecid Efendi"
+ ],
+ "acilis": "SARAYDAN\nSÜRGÜNE",
+ "dis_ses": {
+  "file": "assets/ses/198_hanedan.mp3",
+  "kesimler": [
+   [
+    [
+     0.0,
+     4.51
+    ]
+   ],
+   [
+    [
+     4.51,
+     9.43
+    ]
+   ],
+   [
+    [
+     9.43,
+     14.02
+    ]
+   ],
+   [
+    [
+     14.02,
+     18.68
+    ]
+   ],
+   [
+    [
+     18.68,
+     23.77
+    ]
+   ],
+   [
+    [
+     23.77,
+     28.28
+    ]
+   ],
+   [
+    [
+     28.28,
+     33.04
+    ]
+   ],
+   [
+    [
+     33.04,
+     39.31
+    ]
+   ],
+   [
+    [
+     39.31,
+     45.2
+    ]
+   ],
+   [
+    [
+     45.2,
+     49.75
+    ]
+   ],
+   [
+    [
+     49.75,
+     55.93
+    ]
+   ],
+   [
+    [
+     55.93,
+     63.33
+    ]
+   ],
+   [
+    [
+     63.33,
+     69.31
+    ]
+   ],
+   [
+    [
+     69.31,
+     75.98
+    ]
+   ],
+   [
+    [
+     75.98,
+     80.54
+    ]
+   ],
+   [
+    [
+     80.54,
+     85.49
+    ]
+   ],
+   [
+    [
+     85.49,
+     91.42
+    ]
+   ],
+   [
+    [
+     91.42,
+     98.04
+    ]
+   ],
+   [
+    [
+     98.04,
+     102.94
+    ]
+   ],
+   [
+    [
+     102.94,
+     107.5
+    ]
+   ],
+   [
+    [
+     107.5,
+     112.16
+    ]
+   ],
+   [
+    [
+     112.16,
+     117.01
+    ]
+   ],
+   [
+    [
+     117.01,
+     121.67
+    ]
+   ],
+   [
+    [
+     121.67,
+     127.25
+    ]
+   ],
+   [
+    [
+     127.25,
+     132.94
+    ]
+   ],
+   [
+    [
+     132.94,
+     140.39
+    ]
+   ],
+   [
+    [
+     140.39,
+     145.49
+    ]
+   ],
+   [
+    [
+     145.49,
+     150.78
+    ]
+   ],
+   [
+    [
+     150.78,
+     156.05
+    ]
+   ]
+  ]
+ },
+ "segments": [
+  {
+   "say": "Paris sokaklarında Osmanlı hanedanından iki kadın, akşamları",
+   "caption": "Paris sokaklarında Osmanlı Hanedanı'ndan iki kadın, akşamları",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Paris'te halka çorba dağıtılan yerin önünde battaniyeye sarılı kadın, 1927 (temsilî)",
+   "bolumler": [
+    {
+     "start": 0.0,
+     "end": 2.04,
+     "n": 3
+    },
+    {
+     "start": 2.04,
+     "end": 3.69,
+     "n": 3
+    },
+    {
+     "start": 3.69,
+     "end": 4.51,
+     "n": 1
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/198_s_corba.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.5629,
+     0.0,
+     0.9571,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Halk çorbası dağıtımı, Paris, 3 Aralık 1927 (temsilî) · Agence Rol, BnF, kamu malı",
+    "kaynak": "Halk çorbası dağıtımı, Paris, 3 Aralık 1927 (temsilî) · Agence Rol, BnF, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "temsili": "TEK1 28.12 20:49 \"Hepsi kalsın, üret\" (sahne panosu, soru kartı)"
+    }
+   }
+  },
+  {
+   "say": "evlerin önüne bırakılan yiyecek artıklarını ararken görüldü. Bu manzara,",
+   "caption": "evlerin önüne bırakılan yiyecek artıklarını ararken görüldü. Bu manzara,",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Paris'te atık ayıklayanlar (temsilî)",
+   "bolumler": [
+    {
+     "start": 4.51,
+     "end": 5.41,
+     "n": 2
+    },
+    {
+     "start": 5.41,
+     "end": 6.96,
+     "n": 3
+    },
+    {
+     "start": 6.96,
+     "end": 8.61,
+     "n": 2
+    },
+    {
+     "start": 8.61,
+     "end": 9.43,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/198_s_kagit.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.2879,
+     0.0,
+     0.7521,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Paris'te atık toplayıcılar (temsilî) · Eugène Atget, kamu malı",
+    "kaynak": "Paris'te atık toplayıcılar (temsilî) · Eugène Atget, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "temsili": "TEK1 28.12 20:49 \"Hepsi kalsın, üret\" (sahne panosu, soru kartı)"
+    }
+   }
+  },
+  {
+   "say": "1952 yılında Türkiye Büyük Millet Meclisinde anlatıldı.",
+   "caption": "1952 yılında Türkiye Büyük Millet Meclisi'nde anlatıldı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Hamdullah Suphi Tanrıöver, 1920'ler",
+   "bolumler": [
+    {
+     "start": 9.75,
+     "end": 11.18,
+     "n": 2
+    },
+    {
+     "start": 11.18,
+     "end": 13.02,
+     "n": 4
+    },
+    {
+     "start": 13.02,
+     "end": 13.63,
+     "n": 1
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/198_s_hamdullah.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.1841,
+     0.0,
+     0.6159,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Hamdullah Suphi, Ankara, 1922 · Frédéric Gadmer, Albert-Kahn Müzesi, CC BY-SA 4.0",
+    "kaynak": "Hamdullah Suphi, Ankara, 1922 · Frédéric Gadmer, Albert-Kahn Müzesi, CC BY-SA 4.0",
+    "lisans": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "say": "Ama asıl çarpıcı olan şu. Yirmi sekiz yıl önce aynı Mecliste,",
+   "caption": "Ama asıl çarpıcı olan şu. 28 yıl önce aynı Meclis'te,",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "İlk Meclis binasının terasında milletvekilleri, 1922",
+   "bolumler": [
+    {
+     "start": 14.14,
+     "end": 16.24,
+     "n": 5
+    },
+    {
+     "start": 16.39,
+     "end": 17.69,
+     "n": 3
+    },
+    {
+     "start": 17.69,
+     "end": 18.68,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/198_s_teras.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.3066,
+     0.0,
+     0.7334,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Birinci TBMM, terasta mebuslar, Ankara, 1922 · Frédéric Gadmer, Albert-Kahn Müzesi, CC BY-SA 4.0",
+    "kaynak": "Birinci TBMM, terasta mebuslar, Ankara, 1922 · Frédéric Gadmer, Albert-Kahn Müzesi, CC BY-SA 4.0",
+    "lisans": "CC BY-SA 4.0",
+    "onay": {
+     "tekrar": "TEK1 28.12 20:49 \"Hepsi kalsın, üret\" (sahne panosu, soru kartı)"
+    }
+   }
+  },
+  {
+   "say": "bu kadınların ülkeden gönderilmemesi için itiraz edilmişti. Tarih,",
+   "caption": "bu kadınların ülkeden gönderilmemesi için itiraz edilmişti. Tarih,",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "İlk Meclis binası, Ankara",
+   "bolumler": [
+    {
+     "start": 18.73,
+     "end": 20.24,
+     "n": 3
+    },
+    {
+     "start": 20.24,
+     "end": 21.41,
+     "n": 2
+    },
+    {
+     "start": 21.41,
+     "end": 23.06,
+     "n": 2
+    },
+    {
+     "start": 23.06,
+     "end": 23.75,
+     "n": 1
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/198_s_meclis1.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.3473,
+     0.0,
+     0.7527,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Birinci TBMM binası, Ankara · Bain News Service, LOC, kamu malı",
+    "kaynak": "Birinci TBMM binası, Ankara · Bain News Service, LOC, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 28.12 20:49 \"Hepsi kalsın, üret\" (sahne panosu, soru kartı)"
+    }
+   }
+  },
+  {
+   "say": "3 Mart 1924. Halifelik kaldırıldı. Osmanlı",
+   "caption": "3 Mart 1924. Halifelik kaldırıldı. Osmanlı",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Son halife Abdülmecid Efendi",
+   "bolumler": [
+    {
+     "start": 23.77,
+     "end": 25.96,
+     "n": 3
+    },
+    {
+     "start": 25.96,
+     "end": 27.75,
+     "n": 2
+    },
+    {
+     "start": 27.82,
+     "end": 28.28,
+     "n": 1
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/198_s_halife.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.1705,
+     0.0,
+     0.9295,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Halife Abdülmecid Efendi · Sébah, Commons, kamu malı",
+    "kaynak": "Halife Abdülmecid Efendi · Sébah, Commons, kamu malı",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "hanedanının bütün üyelerinin Türkiye dışına çıkarılması kararlaştırıldı.",
+   "caption": "Hanedanı'nın bütün üyelerinin Türkiye dışına çıkarılması kararlaştırıldı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Abdülmecid Efendi ve kızı Dürrüşehvar Sultan",
+   "bolumler": [
+    {
+     "start": 28.31,
+     "end": 29.49,
+     "n": 2
+    },
+    {
+     "start": 29.49,
+     "end": 31.1,
+     "n": 3
+    },
+    {
+     "start": 31.1,
+     "end": 32.67,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/198_s_babakiz.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.1561,
+     0.0,
+     0.7239,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Abdülmecid Efendi ve kızı Dürrüşehvar Sultan · Commons, kamu malı",
+    "kaynak": "Abdülmecid Efendi ve kızı Dürrüşehvar Sultan · Commons, kamu malı",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Üstelik karar yalnızca erkekleri değil, kadınları, damatları ve çocukları da kapsıyordu.",
+   "caption": "Üstelik karar yalnızca erkekleri değil, kadınları, damatları ve çocukları da kapsıyordu.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Abdülmecid Efendi ailesiyle",
+   "bolumler": [
+    {
+     "start": 33.18,
+     "end": 34.57,
+     "n": 3
+    },
+    {
+     "start": 34.57,
+     "end": 36.65,
+     "n": 3
+    },
+    {
+     "start": 36.65,
+     "end": 38.25,
+     "n": 4
+    },
+    {
+     "start": 38.25,
+     "end": 38.88,
+     "n": 1
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/198_s_aile.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.1305,
+     0.0,
+     0.9095,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Abdülmecid Efendi ve ailesi · Commons, kamu malı",
+    "kaynak": "Abdülmecid Efendi ve ailesi · Commons, kamu malı",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Hepsi vatandaşlıktan çıkarılacaktı. Trabzon milletvekili Muhtar Bey itiraz etti.",
+   "caption": "Hepsi vatandaşlıktan çıkarılacaktı. Trabzon Milletvekili Muhtar Bey itiraz etti.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Büyük Millet Meclisi'nde oturum, 1921",
+   "bolumler": [
+    {
+     "start": 39.43,
+     "end": 40.71,
+     "n": 2
+    },
+    {
+     "start": 40.71,
+     "end": 42.59,
+     "n": 2
+    },
+    {
+     "start": 42.59,
+     "end": 43.98,
+     "n": 3
+    },
+    {
+     "start": 43.98,
+     "end": 44.9,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/198_s_oturum.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.4877,
+     0.0,
+     0.9123,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Büyük Millet Meclisi'nde oturum, 1 Mart 1921 · Esad Nedim, Commons, kamu malı",
+    "kaynak": "Büyük Millet Meclisi'nde oturum, 1 Mart 1921 · Esad Nedim, Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 28.12 20:49 \"Hepsi kalsın, üret\" (sahne panosu, soru kartı)"
+    }
+   }
+  },
+  {
+   "say": "Erkekler gitsin ama kadınlara dokunulmasın. Kütahya milletvekili",
+   "caption": "Erkekler gitsin ama kadınlara dokunulmasın. Kütahya Milletvekili",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Meclis tutanağı, 3 Mart 1924, s. 67",
+   "bolumler": [
+    {
+     "start": 45.45,
+     "end": 46.82,
+     "n": 3
+    },
+    {
+     "start": 46.82,
+     "end": 48.62,
+     "n": 2
+    },
+    {
+     "start": 48.63,
+     "end": 49.75,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/198_s_zabit.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "yaklas": {
+     "hedef": [
+      0.29,
+      0.57
+     ],
+     "son": 0.45
+    },
+    "baslik": "TBMM Zabıt Ceridesi, 3 Mart 1924, s. 67",
+    "kaynak": "TBMM Zabıt Ceridesi, 3 Mart 1924, s. 67",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Ragıb Bey ise başka bir tehlikeye dikkat çekti. Aradan sekiz yüz yıl geçse bile bir gün",
+   "caption": "Ragıb Bey ise başka bir tehlikeye dikkat çekti. Aradan 800 yıl geçse bile bir gün",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "İlk Meclis'in toplantı salonu, 1922",
+   "bolumler": [
+    {
+     "start": 49.8,
+     "end": 51.53,
+     "n": 5
+    },
+    {
+     "start": 51.53,
+     "end": 53.04,
+     "n": 3
+    },
+    {
+     "start": 53.04,
+     "end": 54.49,
+     "n": 3
+    },
+    {
+     "start": 54.49,
+     "end": 55.93,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/198_s_salon.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.4114,
+     0.0,
+     0.8286,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "TBMM toplantı salonu, 1922 · Frédéric Gadmer, Albert-Kahn Müzesi, CC BY-SA 4.0",
+    "kaynak": "TBMM toplantı salonu, 1922 · Frédéric Gadmer, Albert-Kahn Müzesi, CC BY-SA 4.0",
+    "lisans": "CC BY-SA 4.0",
+    "onay": {
+     "tekrar": "TEK1 28.12 20:49 \"Hepsi kalsın, üret\" (sahne panosu, soru kartı)"
+    }
+   }
+  },
+  {
+   "say": "biri çıkıp hak iddia edebilir, yeniden kan dökülebilirdi. Kadınların kalması yönündeki teklif reddedildi.",
+   "caption": "biri çıkıp hak iddia edebilir, yeniden kan dökülebilirdi. Kadınların kalması yönündeki teklif reddedildi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "İlk Meclis binası, bayrak direği, 1922",
+   "bolumler": [
+    {
+     "start": 55.96,
+     "end": 57.22,
+     "n": 4
+    },
+    {
+     "start": 57.22,
+     "end": 58.76,
+     "n": 3
+    },
+    {
+     "start": 58.76,
+     "end": 61.14,
+     "n": 3
+    },
+    {
+     "start": 61.14,
+     "end": 63.16,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/198_s_kahn1.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.2115,
+     0.0,
+     0.6285,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Birinci TBMM binası, Ankara, 1922 · Frédéric Gadmer, Albert-Kahn Müzesi, CC BY-SA 4.0",
+    "kaynak": "Birinci TBMM binası, Ankara, 1922 · Frédéric Gadmer, Albert-Kahn Müzesi, CC BY-SA 4.0",
+    "lisans": "CC BY-SA 4.0",
+    "onay": {
+     "tekrar": "TEK1 28.12 20:49 \"Hepsi kalsın, üret\" (sahne panosu, soru kartı)"
+    }
+   }
+  },
+  {
+   "say": "O gece son halife Abdülmecid Efendiye gitmesi için yalnızca birkaç saat verildi.",
+   "caption": "O gece son halife Abdülmecid Efendi'ye gitmesi için yalnızca birkaç saat verildi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Halifeye kararın bildirilmesi, Fransız dergi çizimi, 1924",
+   "bolumler": [
+    {
+     "start": 63.41,
+     "end": 64.92,
+     "n": 4
+    },
+    {
+     "start": 64.92,
+     "end": 67.12,
+     "n": 4
+    },
+    {
+     "start": 67.12,
+     "end": 68.41,
+     "n": 3
+    },
+    {
+     "start": 68.41,
+     "end": 69.24,
+     "n": 1
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/198_s_journal.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.1088,
+     0.0,
+     0.6912,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Son Halife, Le Petit Journal illustré, 16 Mart 1924 (çizim, siyah-beyaza çevrildi) · kamu malı",
+    "kaynak": "Son Halife, Le Petit Journal illustré, 16 Mart 1924 (çizim, siyah-beyaza çevrildi) · kamu malı",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Valinin anlattığına göre Abdülmecid Efendi, ben hain değilim, ölsem de gidemem diyordu.",
+   "caption": "Valinin anlattığına göre Abdülmecid Efendi, ben hain değilim, ölsem de gidemem diyordu.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Halife Abdülmecid Efendi, yakın portre",
+   "bolumler": [
+    {
+     "start": 69.45,
+     "end": 70.94,
+     "n": 3
+    },
+    {
+     "start": 70.94,
+     "end": 73.25,
+     "n": 4
+    },
+    {
+     "start": 73.25,
+     "end": 75.1,
+     "n": 4
+    },
+    {
+     "start": 75.1,
+     "end": 75.61,
+     "n": 1
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/198_s_yakin.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.1568,
+     0.0,
+     0.9432,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Halife Abdülmecid Efendi · Commons, kamu malı",
+    "kaynak": "Halife Abdülmecid Efendi · Commons, kamu malı",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Ama karar verilmişti. Sabaha karşı ailesiyle birlikte saraydan",
+   "caption": "Ama karar verilmişti. Sabaha karşı ailesiyle birlikte saraydan",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Dolmabahçe Sarayı, Boğaz'dan",
+   "bolumler": [
+    {
+     "start": 76.14,
+     "end": 77.98,
+     "n": 3
+    },
+    {
+     "start": 77.98,
+     "end": 80.04,
+     "n": 4
+    },
+    {
+     "start": 80.04,
+     "end": 80.54,
+     "n": 1
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/198_s_saray.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.0942,
+     0.0,
+     0.5058,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Dolmabahçe Sarayı, Boğaz'dan · Sébah & Joaillier, kamu malı",
+    "kaynak": "Dolmabahçe Sarayı, Boğaz'dan · Sébah & Joaillier, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 28.12 20:49 \"Hepsi kalsın, üret\" (sahne panosu, soru kartı)"
+    }
+   }
+  },
+  {
+   "say": "çıkarıldı. Çatalcadan trene bindirilerek ülke dışına gönderildi.",
+   "caption": "çıkarıldı. Çatalca'dan trene bindirilerek ülke dışına gönderildi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Orient Express afişi, 19. yüzyıl sonu",
+   "bolumler": [
+    {
+     "start": 80.59,
+     "end": 81.29,
+     "n": 1
+    },
+    {
+     "start": 81.29,
+     "end": 83.47,
+     "n": 3
+    },
+    {
+     "start": 83.47,
+     "end": 85.22,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/198_s_afis.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.0871,
+     0.0,
+     0.9129,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Orient Express afişi (siyah-beyaza çevrildi) · Jules Chéret, kamu malı",
+    "kaynak": "Orient Express afişi (siyah-beyaza çevrildi) · Jules Chéret, kamu malı",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Naciye Sultan da üç çocuğuyla sürgüne gidenler arasındaydı. Yıllar sonra hatıratında",
+   "caption": "Naciye Sultan da üç çocuğuyla sürgüne gidenler arasındaydı. Yıllar sonra hatıratında",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Naciye Sultan ve Enver Paşa'nın düğünü",
+   "bolumler": [
+    {
+     "start": 85.55,
+     "end": 86.59,
+     "n": 3
+    },
+    {
+     "start": 86.59,
+     "end": 87.88,
+     "n": 3
+    },
+    {
+     "start": 87.88,
+     "end": 89.65,
+     "n": 2
+    },
+    {
+     "start": 89.65,
+     "end": 91.42,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/198_s_naciye.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.0973,
+     0.0,
+     0.9027,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Naciye Sultan ve Enver Paşa'nın düğünü · Boghos Tarkulian, kamu malı",
+    "kaynak": "Naciye Sultan ve Enver Paşa'nın düğünü · Boghos Tarkulian, kamu malı",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "kadın olduğunu, siyasetle hiçbir ilgisinin bulunmadığını ve memleketini sevdiğini yazacaktı.",
+   "caption": "kadın olduğunu, siyasetle hiçbir ilgisinin bulunmadığını ve memleketini sevdiğini yazacaktı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Çırağan Sarayı, 19. yüzyıl sonu",
+   "bolumler": [
+    {
+     "start": 91.47,
+     "end": 92.79,
+     "n": 2
+    },
+    {
+     "start": 92.8,
+     "end": 94.37,
+     "n": 3
+    },
+    {
+     "start": 94.37,
+     "end": 96.39,
+     "n": 3
+    },
+    {
+     "start": 96.39,
+     "end": 97.82,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/198_s_ciragan.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.2476,
+     0.0,
+     0.6524,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Çırağan Sarayı · Sébah albümü, kamu malı",
+    "kaynak": "Çırağan Sarayı · Sébah albümü, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 28.12 20:49 \"Hepsi kalsın, üret\" (sahne panosu, soru kartı)"
+    }
+   }
+  },
+  {
+   "say": "Yüz elli beş kişilik hanedan ailesinin çoğu bunun kısa süreceğini düşünüyordu.",
+   "caption": "155 kişilik hanedan ailesinin çoğu bunun kısa süreceğini düşünüyordu.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Galata rıhtımında Gülcemal vapuru",
+   "bolumler": [
+    {
+     "start": 98.16,
+     "end": 99.61,
+     "n": 3
+    },
+    {
+     "start": 99.61,
+     "end": 101.12,
+     "n": 3
+    },
+    {
+     "start": 101.12,
+     "end": 102.69,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/198_s_galata.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.3295,
+     0.0,
+     0.6705,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Galata rıhtımı ve Gülcemal vapuru (tarih belirsiz) · Commons, telif kısıtlaması yok",
+    "kaynak": "Galata rıhtımı ve Gülcemal vapuru (tarih belirsiz) · Commons, telif kısıtlaması yok",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 28.12 20:49 \"Hepsi kalsın, üret\" (sahne panosu, soru kartı)"
+    }
+   }
+  },
+  {
+   "say": "Ama kadınlar yirmi sekiz yıl, erkekler elli yıl bekledi.",
+   "caption": "Ama kadınlar 28 yıl, erkekler 50 yıl bekledi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Nice sahili, kartpostal",
+   "bolumler": [
+    {
+     "start": 103.2,
+     "end": 105.34,
+     "n": 4
+    },
+    {
+     "start": 105.35,
+     "end": 106.65,
+     "n": 3
+    },
+    {
+     "start": 106.65,
+     "end": 107.5,
+     "n": 1
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/198_s_nice.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.4089,
+     0.0,
+     0.8311,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Nice, Promenade des Anglais, kartpostal · Commons, kamu malı",
+    "kaynak": "Nice, Promenade des Anglais, kartpostal · Commons, kamu malı",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Son halife Abdülmecid Efendi ise bir daha Türkiyeye dönemedi.",
+   "caption": "Son halife Abdülmecid Efendi ise bir daha Türkiye'ye dönemedi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Halife Abdülmecid Efendi görevden alındığı gün, 1924",
+   "bolumler": [
+    {
+     "start": 107.51,
+     "end": 108.51,
+     "n": 2
+    },
+    {
+     "start": 108.51,
+     "end": 110.06,
+     "n": 3
+    },
+    {
+     "start": 110.06,
+     "end": 111.14,
+     "n": 3
+    },
+    {
+     "start": 111.14,
+     "end": 112.02,
+     "n": 1
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/198_s_hal.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.3163,
+     0.0,
+     0.6837,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Halife Abdülmecid Efendi ve yanındakiler, 1924 · Commons, kamu malı",
+    "kaynak": "Halife Abdülmecid Efendi ve yanındakiler, 1924 · Commons, kamu malı",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Naaşı Paristeki camide yaklaşık on yıl kaldı. Sonunda",
+   "caption": "Naaşı Paris'teki camide yaklaşık 10 yıl kaldı. Sonunda",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Paris Camii, 1926",
+   "bolumler": [
+    {
+     "start": 112.27,
+     "end": 114.1,
+     "n": 3
+    },
+    {
+     "start": 114.1,
+     "end": 116.49,
+     "n": 4
+    },
+    {
+     "start": 116.49,
+     "end": 117.01,
+     "n": 1
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/198_s_cami.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.0346,
+     0.0,
+     0.8054,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Paris Camii, 12 Ağustos 1926 · Agence Rol, BnF, kamu malı",
+    "kaynak": "Paris Camii, 12 Ağustos 1926 · Agence Rol, BnF, kamu malı",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Medineye defnedildi. Ve yıllar sonra, 1952de",
+   "caption": "Medine'ye defnedildi. Ve yıllar sonra, 1952'de",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Medine, tren istasyonu önü, 1914",
+   "bolumler": [
+    {
+     "start": 117.06,
+     "end": 118.93,
+     "n": 2
+    },
+    {
+     "start": 119.0,
+     "end": 120.43,
+     "n": 3
+    },
+    {
+     "start": 120.43,
+     "end": 121.67,
+     "n": 1
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/198_s_medine.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.6594,
+     0.0,
+     0.9806,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Medine Hicaz Demiryolu istasyonu, 1914 · kamu malı",
+    "kaynak": "Medine Hicaz Demiryolu istasyonu, 1914 · kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 28.12 20:49 \"Hepsi kalsın, üret\" (sahne panosu, soru kartı)"
+    }
+   }
+  },
+  {
+   "say": "Meclis yeniden bu konuyu görüştü. Kadınların Türkiyeye dönmesine izin verildi.",
+   "caption": "Meclis yeniden bu konuyu görüştü. Kadınların Türkiye'ye dönmesine izin verildi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "İkinci Meclis binası, 1940'ların sonu",
+   "bolumler": [
+    {
+     "start": 121.71,
+     "end": 123.16,
+     "n": 4
+    },
+    {
+     "start": 123.16,
+     "end": 124.69,
+     "n": 2
+    },
+    {
+     "start": 124.69,
+     "end": 125.92,
+     "n": 2
+    },
+    {
+     "start": 125.92,
+     "end": 127.02,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/198_s_meclis2.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.242,
+     0.0,
+     0.658,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "TBMM binası, Ankara, 1940'ların sonu · DGPI arşivi, kısıtlamasız",
+    "kaynak": "TBMM binası, Ankara, 1940'ların sonu · DGPI arşivi, kısıtlamasız",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 28.12 20:49 \"Hepsi kalsın, üret\" (sahne panosu, soru kartı)"
+    }
+   }
+  },
+  {
+   "say": "Gerekçe ise dikkat çekiciydi. Kadınlar taht veya halifelik iddiasında bulunamazdı.",
+   "caption": "Gerekçe ise dikkat çekiciydi. Kadınlar taht veya halifelik iddiasında bulunamazdı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "1952 kanun tasarısı gerekçesi",
+   "bolumler": [
+    {
+     "start": 127.35,
+     "end": 129.55,
+     "n": 4
+    },
+    {
+     "start": 129.55,
+     "end": 131.57,
+     "n": 4
+    },
+    {
+     "start": 131.57,
+     "end": 132.94,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/198_s_gerekce.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "yaklas": {
+     "hedef": [
+      0.42,
+      0.46
+     ],
+     "son": 0.45
+    },
+    "baslik": "1952 kanun tasarısı gerekçesi, TBMM S. Sayısı 201, s. 2",
+    "kaynak": "1952 kanun tasarısı gerekçesi, TBMM S. Sayısı 201, s. 2",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Oysa Muhtar Bey, daha 1924te kadınların siyasi güçlerinin kalmayacağını savunmuştu.",
+   "caption": "Oysa Muhtar Bey, daha 1924'te kadınların siyasi güçlerinin kalmayacağını savunmuştu.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "İlk Meclis binasının girişi, 1922",
+   "bolumler": [
+    {
+     "start": 133.0,
+     "end": 134.9,
+     "n": 3
+    },
+    {
+     "start": 134.9,
+     "end": 137.2,
+     "n": 3
+    },
+    {
+     "start": 137.2,
+     "end": 138.41,
+     "n": 2
+    },
+    {
+     "start": 138.41,
+     "end": 139.94,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/198_s_giris.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.4138,
+     0.0,
+     0.8262,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Birinci TBMM girişi, Ankara, 1922 · Frédéric Gadmer, Albert-Kahn Müzesi, CC BY-SA 4.0",
+    "kaynak": "Birinci TBMM girişi, Ankara, 1922 · Frédéric Gadmer, Albert-Kahn Müzesi, CC BY-SA 4.0",
+    "lisans": "CC BY-SA 4.0",
+    "onay": {
+     "tekrar": "TEK1 28.12 20:49 \"Hepsi kalsın, üret\" (sahne panosu, soru kartı)"
+    }
+   }
+  },
+  {
+   "say": "Şimdi asıl soru şu. Sizce bütün ailenin gönderilmesi gerekli miydi,",
+   "caption": "Şimdi asıl soru şu. Sizce bütün ailenin gönderilmesi gerekli miydi,",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Dürrüşehvar Sultan, çocukluğu",
+   "bolumler": [
+    {
+     "start": 140.49,
+     "end": 142.3,
+     "n": 4
+    },
+    {
+     "start": 142.41,
+     "end": 143.76,
+     "n": 3
+    },
+    {
+     "start": 143.76,
+     "end": 145.22,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/198_s_durru.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.1652,
+     0.0,
+     0.7948,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Dürrüşehvar Sultan · Sébah & Joaillier, kamu malı",
+    "kaynak": "Dürrüşehvar Sultan · Sébah & Joaillier, kamu malı",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "yoksa kadınlar ve çocuklar kalabilir miydi? Düşüncelerinizi yorumlarda paylaşın.",
+   "caption": "yoksa kadınlar ve çocuklar kalabilir miydi? Düşüncelerinizi yorumlarda paylaşın.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Dürrüşehvar Sultan, 1919",
+   "bolumler": [
+    {
+     "start": 145.59,
+     "end": 147.08,
+     "n": 4
+    },
+    {
+     "start": 147.08,
+     "end": 148.36,
+     "n": 2
+    },
+    {
+     "start": 148.57,
+     "end": 150.76,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/198_s_durru19.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.0834,
+     0.0,
+     0.9166,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Dürrüşehvar Sultan, İnci dergisi, 1 Aralık 1919 · kamu malı",
+    "kaynak": "Dürrüşehvar Sultan, İnci dergisi, 1 Aralık 1919 · kamu malı",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "caption": "Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Halife Abdülmecid Efendi halkın arasında, 1923",
+   "bolumler": [
+    {
+     "start": 151.04,
+     "end": 153.13,
+     "n": 3
+    },
+    {
+     "start": 153.29,
+     "end": 154.92,
+     "n": 4
+    },
+    {
+     "start": 154.92,
+     "end": 155.88,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/198_s_yuruyus.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.2771,
+     0.0,
+     0.7229,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Halife Abdülmecid Efendi, 1923 · Carpenter Koleksiyonu, LOC, kamu malı",
+    "kaynak": "Halife Abdülmecid Efendi, 1923 · Carpenter Koleksiyonu, LOC, kamu malı",
+    "lisans": "Kamu malı"
+   }
+  }
+ ],
+ "notlar": []
+}

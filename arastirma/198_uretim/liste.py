@@ -1,0 +1,33 @@
+# zamanlar sesin aslına göre (1.02'ye bölünür)
+H=1.02;SON=156.05;PD='Kamu malı';BY='CC BY-SA 4.0'
+S=[
+("Paris sokaklarında Osmanlı|Hanedanı'ndan iki kadın,|akşamları",0,'corba',.76,"Paris'te halka çorba dağıtılan yerin önünde battaniyeye sarılı kadın, 1927 (temsilî)","Halk çorbası dağıtımı, Paris, 3 Aralık 1927 (temsilî) · Agence Rol, BnF, kamu malı",PD),
+("evlerin önüne|bırakılan yiyecek artıklarını|ararken görüldü.|Bu manzara,",4.6,'kagit',.52,"Paris'te atık ayıklayanlar (temsilî)","Paris'te atık toplayıcılar (temsilî) · Eugène Atget, kamu malı",PD),
+("1952 yılında|Türkiye Büyük Millet Meclisi'nde|anlatıldı.",9.62,'hamdullah',.40,"Hamdullah Suphi Tanrıöver, 1920'ler","Hamdullah Suphi, Ankara, 1922 · Frédéric Gadmer, Albert-Kahn Müzesi, CC BY-SA 4.0",BY),
+("Ama asıl çarpıcı olan şu.|28 yıl önce|aynı Meclis'te,",14.3,'teras',.52,"İlk Meclis binasının terasında milletvekilleri, 1922","Birinci TBMM, terasta mebuslar, Ankara, 1922 · Frédéric Gadmer, Albert-Kahn Müzesi, CC BY-SA 4.0",BY),
+("bu kadınların ülkeden|gönderilmemesi için|itiraz edilmişti.|Tarih,",19.05,'meclis1',.55,"İlk Meclis binası, Ankara","Birinci TBMM binası, Ankara · Bain News Service, LOC, kamu malı",PD),
+("3 Mart 1924.|Halifelik kaldırıldı.|Osmanlı",24.25,'halife',.55,"Son halife Abdülmecid Efendi","Halife Abdülmecid Efendi · Sébah, Commons, kamu malı",PD),
+("Hanedanı'nın bütün|üyelerinin Türkiye dışına|çıkarılması kararlaştırıldı.",28.85,'babakiz',.44,"Abdülmecid Efendi ve kızı Dürrüşehvar Sultan","Abdülmecid Efendi ve kızı Dürrüşehvar Sultan · Commons, kamu malı",PD),
+("Üstelik karar yalnızca|erkekleri değil, kadınları,|damatları ve çocukları da|kapsıyordu.",33.7,'aile',.52,"Abdülmecid Efendi ailesiyle","Abdülmecid Efendi ve ailesi · Commons, kamu malı",PD),
+("Hepsi vatandaşlıktan|çıkarılacaktı. Trabzon|Milletvekili Muhtar Bey|itiraz etti.",40.1,'oturum',.70,"Büyük Millet Meclisi'nde oturum, 1921","Büyük Millet Meclisi'nde oturum, 1 Mart 1921 · Esad Nedim, Commons, kamu malı",PD),
+("Erkekler gitsin ama|kadınlara dokunulmasın.|Kütahya Milletvekili",46.1,'zabit',.5,"Meclis tutanağı, 3 Mart 1924, s. 67","TBMM Zabıt Ceridesi, 3 Mart 1924, s. 67",PD),
+("Ragıb Bey ise başka bir|tehlikeye dikkat çekti.|Aradan 800 yıl|geçse bile bir gün",50.75,'salon',.62,"İlk Meclis'in toplantı salonu, 1922","TBMM toplantı salonu, 1922 · Frédéric Gadmer, Albert-Kahn Müzesi, CC BY-SA 4.0",BY),
+("biri çıkıp hak iddia|edebilir, yeniden kan|dökülebilirdi. Kadınların kalması|yönündeki teklif reddedildi.",57.05,'kahn1',.42,"İlk Meclis binası, bayrak direği, 1922","Birinci TBMM binası, Ankara, 1922 · Frédéric Gadmer, Albert-Kahn Müzesi, CC BY-SA 4.0",BY),
+("O gece son halife|Abdülmecid Efendi'ye gitmesi için|yalnızca birkaç saat|verildi.",64.6,'journal',.40,"Halifeye kararın bildirilmesi, Fransız dergi çizimi, 1924","Son Halife, Le Petit Journal illustré, 16 Mart 1924 (çizim, siyah-beyaza çevrildi) · kamu malı",PD),
+("Valinin anlattığına göre|Abdülmecid Efendi, ben hain|değilim, ölsem de gidemem|diyordu.",70.7,'yakin',.55,"Halife Abdülmecid Efendi, yakın portre","Halife Abdülmecid Efendi · Commons, kamu malı",PD),
+("Ama karar verilmişti.|Sabaha karşı ailesiyle birlikte|saraydan",77.5,'saray',.30,"Dolmabahçe Sarayı, Boğaz'dan","Dolmabahçe Sarayı, Boğaz'dan · Sébah & Joaillier, kamu malı",PD),
+("çıkarıldı.|Çatalca'dan trene bindirilerek|ülke dışına gönderildi.",82.15,'afis',.5,"Orient Express afişi, 19. yüzyıl sonu","Orient Express afişi (siyah-beyaza çevrildi) · Jules Chéret, kamu malı",PD),
+("Naciye Sultan da|üç çocuğuyla sürgüne|gidenler arasındaydı.|Yıllar sonra hatıratında",87.2,'naciye',.5,"Naciye Sultan ve Enver Paşa'nın düğünü","Naciye Sultan ve Enver Paşa'nın düğünü · Boghos Tarkulian, kamu malı",PD),
+("kadın olduğunu,|siyasetle hiçbir ilgisinin|bulunmadığını ve memleketini|sevdiğini yazacaktı.",93.25,'ciragan',.45,"Çırağan Sarayı, 19. yüzyıl sonu","Çırağan Sarayı · Sébah albümü, kamu malı",PD),
+("155 kişilik hanedan|ailesinin çoğu bunun|kısa süreceğini düşünüyordu.",100.0,'galata',.5,"Galata rıhtımında Gülcemal vapuru","Galata rıhtımı ve Gülcemal vapuru (tarih belirsiz) · Commons, telif kısıtlaması yok",PD),
+("Ama kadınlar 28 yıl,|erkekler 50 yıl|bekledi.",105.0,'nice',.62,"Nice sahili, kartpostal","Nice, Promenade des Anglais, kartpostal · Commons, kamu malı",PD),
+("Son halife|Abdülmecid Efendi ise|bir daha Türkiye'ye|dönemedi.",109.65,'hal',.5,"Halife Abdülmecid Efendi görevden alındığı gün, 1924","Halife Abdülmecid Efendi ve yanındakiler, 1924 · Commons, kamu malı",PD),
+("Naaşı Paris'teki camide|yaklaşık 10 yıl kaldı.|Sonunda",114.4,'cami',.42,"Paris Camii, 1926","Paris Camii, 12 Ağustos 1926 · Agence Rol, BnF, kamu malı",PD),
+("Medine'ye defnedildi.|Ve yıllar sonra,|1952'de",119.35,'medine',.82,"Medine, tren istasyonu önü, 1914","Medine Hicaz Demiryolu istasyonu, 1914 · kamu malı",PD),
+("Meclis yeniden bu konuyu|görüştü. Kadınların|Türkiye'ye dönmesine|izin verildi.",124.1,'meclis2',.45,"İkinci Meclis binası, 1940'ların sonu","TBMM binası, Ankara, 1940'ların sonu · DGPI arşivi, kısıtlamasız",PD),
+("Gerekçe ise dikkat çekiciydi.|Kadınlar taht veya halifelik|iddiasında bulunamazdı.",129.8,'gerekce',.5,"1952 kanun tasarısı gerekçesi","1952 kanun tasarısı gerekçesi, TBMM S. Sayısı 201, s. 2",PD),
+("Oysa Muhtar Bey,|daha 1924'te kadınların|siyasi güçlerinin|kalmayacağını savunmuştu.",135.6,'giris',.62,"İlk Meclis binasının girişi, 1922","Birinci TBMM girişi, Ankara, 1922 · Frédéric Gadmer, Albert-Kahn Müzesi, CC BY-SA 4.0",BY),
+("Şimdi asıl soru şu.|Sizce bütün ailenin|gönderilmesi gerekli miydi,",143.2,'durru',.48,"Dürrüşehvar Sultan, çocukluğu","Dürrüşehvar Sultan · Sébah & Joaillier, kamu malı",PD),
+("yoksa kadınlar ve çocuklar|kalabilir miydi?|Düşüncelerinizi yorumlarda paylaşın.",148.4,'durru19',.5,"Dürrüşehvar Sultan, 1919","Dürrüşehvar Sultan, İnci dergisi, 1 Aralık 1919 · kamu malı",PD),
+("Kaynaklar video açıklamasında.|Beğenmeyi ve takip etmeyi|lütfen unutmayalım.",153.8,'yuruyus',.5,"Halife Abdülmecid Efendi halkın arasında, 1923","Halife Abdülmecid Efendi, 1923 · Carpenter Koleksiyonu, LOC, kamu malı",PD)]
+S=[(a,round(b/H,2),*r) for a,b,*r in S]
