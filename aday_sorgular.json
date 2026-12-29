@@ -1,14 +1,27 @@
 {
  "bolum": "200",
- "tur": 1,
+ "tur": 2,
  "min_w": 500,
  "sorgular": [
-  "Turkish Parliament Ankara 1960s",
-  "wedding Turkey 1950s",
-  "Turkish family 1930s",
-  "Courthouse Istanbul",
-  "Turkish woman 1970s"
+  "TBMM genel kurul",
+  "Ankara Palace of Justice",
+  "Turkish couple portrait",
+  "Turkish village woman 1960s",
+  "Istanbul 1980s people"
  ],
  "incele": [],
- "indir": []
+ "indir": [
+  {"file": "File:Karamanli wedding ceremony.jpg", "ad": "a_karamanli_dugun"},
+  {"file": "File:Turkish bride.jpg", "ad": "a_gelin"},
+  {"file": "File:The wedding of the daughter of İzzettin Çalışlar.jpg", "ad": "a_calislar_dugun"},
+  {"file": "File:Inonu family.jpg", "ad": "a_inonu_aile"},
+  {"file": "File:Turkish Court of Cassation.jpg", "ad": "a_yargitay"},
+  {"file": "File:They were divorced (NYPL Hades-449054-1157607).jpg", "ad": "a_bosandilar"},
+  {"file": "File:Decree absolute certified exemplified court order judgment family court.jpg", "ad": "a_bosanma_belgesi"},
+  {"file": "File:Bursa Bölge Adliye Mahkemeleri (20221115).jpg", "ad": "a_bursa_adliye"},
+  {"file": "File:Kurdish wedding in Hakkari.jpg", "ad": "a_hakkari_dugun"},
+  {"file": "File:Portrait of a Turkish woman while weving a carpet.jpg", "ad": "a_hali_kadin"},
+  {"file": "File:Karapınar Yaylası 03 04 1988 Familien-Frühstück.jpg", "ad": "a_1988_aile"},
+  {"file": "File:Just divorced.jpg", "ad": "a_just_divorced"}
+ ]
 }
