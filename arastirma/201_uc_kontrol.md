@@ -1,5 +1,5 @@
-# #201 Medine — 3 KONTROL (senaryo v1) — Hesap 3, 29.12.2026
-senaryo_md5: 2a2163bb4b38c625161fce56b5b50173
+# #201 Medine — 3 KONTROL (senaryo v2, TEK1 metni 20:26) — Hesap 3, 29.12.2026
+senaryo_md5: 47922bcdbc9600c4497ffeac5e6e9c9a
 
 ## 1. KAYNAK
 - Cümleler Beyoğlu, Sonyel, Köse, Türkmen ve Barlak metinlerinden yeniden açılıp karşılaştırıldı; tablo 201_kaynak_tablosu.md.
@@ -8,6 +8,9 @@ senaryo_md5: 2a2163bb4b38c625161fce56b5b50173
 - Tek kaynaklı iki cümle: "tek kelime etmeden geri verdi" ve "zavallı askerler çok güçsüz düştü" (ikisi de Bassett raporu, Sonyel). TEK1 19:42 onayladı. Emrin 13 Ocak'ta verildiği iki kaynakta.
 - Kullanılmayan çelişkiler: 850 ölü, anlaşma madde sayısı, Ziya'nın hapsedilmesi, iradeyi teslimden önce reddettiği iddiası.
 SONUÇ: TEMİZ
+
+- v2 (TEK1'in 20:26 metni) kaynaklarla yeniden karşılaştırıldı: yeni bilgi yok. "Subaya dönerek" kaynakta yok, çıkarıldı. "Mezbahaya göndermeye hakkınız yok" sözün sadeleştirilmiş hâli, dolaylı aktarım.
+- Ses kuralı için: kesme işaretleri, ünlem, ara soru ("ne oldu?") ve "öldüğünü" kaldırıldı.
 
 ## 2. HUKUK
 - Türbeyi havaya uçurma sözü Yüzbaşı Ziya'nın raporuna, 150 sayısı Emin Bey'e dayandırıldı.
