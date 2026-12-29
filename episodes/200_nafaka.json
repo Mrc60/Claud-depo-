@@ -1,0 +1,1275 @@
+{
+ "series": "Sıradan Değil",
+ "voice": "ana",
+ "takip_cagrisi": false,
+ "surum": 1,
+ "acilis_y": 360,
+ "episode": 200,
+ "slug": "nafaka",
+ "title": "Süresiz nafaka: 1 yıldan ömür boyuna",
+ "youtube_title": "Süresiz nafaka: 1 yıldan ömür boyuna",
+ "youtube_description": "Süresiz nafaka: 1 yıldan ömür boyuna",
+ "sources": [
+  "743 sayılı Türk Kanunu Medenisi, 1926, m. 144",
+  "3444 sayılı Kanun, 4 Mayıs 1988",
+  "TBMM Tutanak Dergisi, 4 Mayıs 1988, s. 390-413",
+  "Anayasa Mahkemesi, E.2011/136, K.2012/72",
+  "Anayasa Mahkemesi, E.2025/156, K.2026/131 (Resmî Gazete, 30 Eylül 2026)",
+  "Bulut, Adalet Dergisi 2024/1",
+  "Kadın Dayanışma Vakfı, 2024 Yoksulluk Nafakası Araştırması"
+ ],
+ "acilis": "ÖMÜR BOYU\nNAFAKA",
+ "dis_ses": {
+  "file": "assets/ses/200_nafaka.mp3",
+  "kesimler": [
+   [
+    [
+     0.0,
+     4.52
+    ]
+   ],
+   [
+    [
+     4.52,
+     11.5
+    ]
+   ],
+   [
+    [
+     11.5,
+     16.06
+    ]
+   ],
+   [
+    [
+     16.06,
+     20.96
+    ]
+   ],
+   [
+    [
+     20.96,
+     27.64
+    ]
+   ],
+   [
+    [
+     27.64,
+     32.22
+    ]
+   ],
+   [
+    [
+     32.22,
+     38.9
+    ]
+   ],
+   [
+    [
+     38.9,
+     43.5
+    ]
+   ],
+   [
+    [
+     43.5,
+     48.28
+    ]
+   ],
+   [
+    [
+     48.28,
+     53.72
+    ]
+   ],
+   [
+    [
+     53.72,
+     58.98
+    ]
+   ],
+   [
+    [
+     58.98,
+     63.48
+    ]
+   ],
+   [
+    [
+     63.48,
+     69.28
+    ]
+   ],
+   [
+    [
+     69.28,
+     75.5
+    ]
+   ],
+   [
+    [
+     75.5,
+     80.08
+    ]
+   ],
+   [
+    [
+     80.08,
+     85.0
+    ]
+   ],
+   [
+    [
+     85.0,
+     89.5
+    ]
+   ],
+   [
+    [
+     89.5,
+     94.04
+    ]
+   ],
+   [
+    [
+     94.04,
+     99.0
+    ]
+   ],
+   [
+    [
+     99.0,
+     103.7
+    ]
+   ],
+   [
+    [
+     103.7,
+     108.35
+    ]
+   ],
+   [
+    [
+     108.35,
+     112.88
+    ]
+   ],
+   [
+    [
+     112.88,
+     118.5
+    ]
+   ],
+   [
+    [
+     118.5,
+     123.7
+    ]
+   ]
+  ]
+ },
+ "segments": [
+  {
+   "say": "Türkiyede hiçbir kusuru olmayan bir insan bile, boşandığı eşine",
+   "caption": "Türkiye'de hiçbir kusuru olmayan bir insan bile, boşandığı eşine",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "İstanbul'da bir boşanma davası, 20. yüzyıl başı",
+   "bolumler": [
+    {
+     "start": 0.0,
+     "end": 1.72,
+     "n": 3
+    },
+    {
+     "start": 1.72,
+     "end": 3.56,
+     "n": 4
+    },
+    {
+     "start": 3.56,
+     "end": 4.52,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/200_s_dava.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "genis": true,
+    "kirp": [
+     0.2874,
+     0.0,
+     0.7126,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "İstanbul'da bir boşanma davası (ABD konsolosluk mahkemesi, 20. yüzyıl başı) · Commons, kamu malı",
+    "kaynak": "İstanbul'da bir boşanma davası (ABD konsolosluk mahkemesi, 20. yüzyıl başı) · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 29.12 15:38 \"Hepsi kalsın, üret\" (sahne panosu, soru kartı)"
+    }
+   }
+  },
+  {
+   "say": "ömür boyu nafaka ödeyebiliyor. Oysa bu nafaka eskiden en fazla bir yıl sürüyordu.",
+   "caption": "ömür boyu nafaka ödeyebiliyor. Oysa bu nafaka eskiden en fazla bir yıl sürüyordu.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Yeni evli çift, 1930'lar (temsilî)",
+   "bolumler": [
+    {
+     "start": 4.52,
+     "end": 5.58,
+     "n": 3
+    },
+    {
+     "start": 5.58,
+     "end": 6.74,
+     "n": 1
+    },
+    {
+     "start": 6.96,
+     "end": 8.8,
+     "n": 4
+    },
+    {
+     "start": 8.8,
+     "end": 9.94,
+     "n": 4
+    },
+    {
+     "start": 9.94,
+     "end": 10.6,
+     "n": 1
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/200_s_kibris.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "genis": true,
+    "kirp": [
+     0.0275,
+     0.0,
+     0.9725,
+     1.0
+    ],
+    "odak_y": 0.05,
+    "baslik": "Düğün fotoğrafı, Lefkoşa, 1930'lar (temsilî) · Commons, kamu malı",
+    "kaynak": "Düğün fotoğrafı, Lefkoşa, 1930'lar (temsilî) · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 29.12 15:38 \"Hepsi kalsın, üret\" (sahne panosu, soru kartı)",
+     "temsili": "TEK1 29.12 15:38 \"Hepsi kalsın, üret\" (sahne panosu, soru kartı)"
+    }
+   }
+  },
+  {
+   "say": "1926da Medeni Kanun İsviçreden alındı. İsviçrede",
+   "caption": "1926'da Medeni Kanun İsviçre'den alındı. İsviçre'de",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Medeni Kanun'un kabul edildiği eski Meclis salonu (günümüz)",
+   "bolumler": [
+    {
+     "start": 11.7,
+     "end": 13.56,
+     "n": 3
+    },
+    {
+     "start": 13.56,
+     "end": 15.32,
+     "n": 2
+    },
+    {
+     "start": 15.32,
+     "end": 16.06,
+     "n": 1
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/200_s_meclis.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.2091,
+     0.0,
+     0.6309,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "II. TBMM binası, Cumhuriyet Müzesi, 2023 (günümüz) · Gargarapalvin, Commons, CC BY-SA 4.0",
+    "kaynak": "II. TBMM binası, Cumhuriyet Müzesi, 2023 (günümüz) · Gargarapalvin, Commons, CC BY-SA 4.0",
+    "lisans": "CC BY-SA 4.0",
+    "onay": {
+     "renkli": "TEK1 29.12 15:38 \"Hepsi kalsın, üret\" (sahne panosu, soru kartı), renkli fotoğraf",
+     "benzer": "TEK1 29.12 15:38 \"Hepsi kalsın, üret\" (sahne panosu, soru kartı), aynı fotoğrafın iki ayrı bölümü (3-9, 15-20) panoda gösterildi"
+    }
+   }
+  },
+  {
+   "say": "bu nafakanın süre sınırı yoktu. Türkiye ise bir yıl sınırı koydu.",
+   "caption": "bu nafakanın süre sınırı yoktu. Türkiye ise bir yıl sınırı koydu.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "1926 tarihli Medeni Kanun, 144. madde",
+   "bolumler": [
+    {
+     "start": 16.06,
+     "end": 16.86,
+     "n": 2
+    },
+    {
+     "start": 16.86,
+     "end": 18.42,
+     "n": 3
+    },
+    {
+     "start": 18.42,
+     "end": 19.78,
+     "n": 4
+    },
+    {
+     "start": 19.78,
+     "end": 20.82,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/200_s_m144.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "yaklas": {
+     "hedef": [
+      0.5,
+      0.42
+     ],
+     "son": 0.95
+    },
+    "baslik": "743 sayılı Türk Kanunu Medenisi, m. 144 · TBMM, resmî belge",
+    "kaynak": "743 sayılı Türk Kanunu Medenisi, m. 144 · TBMM, resmî belge",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Boşanınca yoksul düşen bir ev kadınının, hayatını yeniden kurmak için yalnızca bir yılı vardı.",
+   "caption": "Boşanınca yoksul düşen bir ev kadınının, hayatını yeniden kurmak için yalnızca bir yılı vardı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Köylü bir kadın, Kapadokya, 1935 (temsilî)",
+   "bolumler": [
+    {
+     "start": 20.96,
+     "end": 22.54,
+     "n": 3
+    },
+    {
+     "start": 22.54,
+     "end": 24.38,
+     "n": 4
+    },
+    {
+     "start": 24.38,
+     "end": 25.66,
+     "n": 3
+    },
+    {
+     "start": 25.66,
+     "end": 27.14,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/200_s_kadin35.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.0,
+     0.0003,
+     1.0,
+     0.9997
+    ],
+    "odak_y": 0.5,
+    "baslik": "Kapadokya'da köylü bir kadın, 1935 (temsilî) · Matson, Library of Congress, kamu malı",
+    "kaynak": "Kapadokya'da köylü bir kadın, 1935 (temsilî) · Matson, Library of Congress, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 29.12 15:38 \"Hepsi kalsın, üret\" (sahne panosu, soru kartı)",
+     "temsili": "TEK1 29.12 15:38 \"Hepsi kalsın, üret\" (sahne panosu, soru kartı)"
+    }
+   }
+  },
+  {
+   "say": "Bu sınır altmış iki yıl değişmedi. 1988de",
+   "caption": "Bu sınır 62 yıl değişmedi. 1988'de",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Ankara'da Atatürk Bulvarı, 1952",
+   "bolumler": [
+    {
+     "start": 27.64,
+     "end": 29.3,
+     "n": 4
+    },
+    {
+     "start": 29.3,
+     "end": 30.38,
+     "n": 1
+    },
+    {
+     "start": 31.22,
+     "end": 32.22,
+     "n": 1
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/200_s_ankara52.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.2393,
+     0.0,
+     0.8007,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Ankara, Atatürk Bulvarı ve Büyük Tiyatro, 1952 · Basın Yayın Genel Müdürlüğü, Commons",
+    "kaynak": "Ankara, Atatürk Bulvarı ve Büyük Tiyatro, 1952 · Basın Yayın Genel Müdürlüğü, Commons",
+    "lisans": "Kısıtlamasız (DGPI)"
+   }
+  },
+  {
+   "say": "hükümet bir yılı adaletsiz buldu ve kanuna iki kelime ekledi. Süresiz olarak.",
+   "caption": "hükümet bir yılı adaletsiz buldu ve kanuna iki kelime ekledi. Süresiz olarak.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Köylü anne ve çocuğu, 1960'lar (temsilî)",
+   "bolumler": [
+    {
+     "start": 32.22,
+     "end": 33.54,
+     "n": 3
+    },
+    {
+     "start": 33.54,
+     "end": 35.0,
+     "n": 3
+    },
+    {
+     "start": 35.0,
+     "end": 37.36,
+     "n": 4
+    },
+    {
+     "start": 37.36,
+     "end": 38.42,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/200_s_annecocuk.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.2159,
+     0.0,
+     0.7841,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Köylü anne ve çocuğu, Türkiye, 1960'lar (temsilî, renkliden çevrildi) · Etnografiska museet, CC0",
+    "kaynak": "Köylü anne ve çocuğu, Türkiye, 1960'lar (temsilî, renkliden çevrildi) · Etnografiska museet, CC0",
+    "lisans": "CC0",
+    "onay": {
+     "tekrar": "TEK1 29.12 15:38 \"Hepsi kalsın, üret\" (sahne panosu, soru kartı)",
+     "temsili": "TEK1 29.12 15:38 \"Hepsi kalsın, üret\" (sahne panosu, soru kartı)"
+    }
+   }
+  },
+  {
+   "say": "Madde Mecliste okunduğunda kimse söz istemedi. Ama aynı gün",
+   "caption": "Madde Meclis'te okunduğunda kimse söz istemedi. Ama aynı gün",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Meclis tutanağı, 4 Mayıs 1988",
+   "bolumler": [
+    {
+     "start": 39.06,
+     "end": 39.98,
+     "n": 2
+    },
+    {
+     "start": 39.98,
+     "end": 41.26,
+     "n": 2
+    },
+    {
+     "start": 41.26,
+     "end": 43.5,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/200_s_t413.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "kirp": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "yaklas": {
+     "hedef": [
+      0.5,
+      0.4
+     ],
+     "son": 0.95
+    },
+    "baslik": "TBMM Tutanak Dergisi, 4 Mayıs 1988, s. 413 · resmî belge",
+    "kaynak": "TBMM Tutanak Dergisi, 4 Mayıs 1988, s. 413 · resmî belge",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "iki milletvekili birbirinin tam tersini söylemişti. Ali Şahin,",
+   "caption": "iki milletvekili birbirinin tam tersini söylemişti. Ali Şahin,",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Eski Meclis salonunun sıraları (günümüz)",
+   "bolumler": [
+    {
+     "start": 43.54,
+     "end": 44.74,
+     "n": 2
+    },
+    {
+     "start": 44.74,
+     "end": 46.22,
+     "n": 3
+    },
+    {
+     "start": 46.22,
+     "end": 48.28,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/200_s_meclis.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.4691,
+     0.0,
+     0.8909,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "II. TBMM binası, Cumhuriyet Müzesi, 2023 (günümüz) · Gargarapalvin, Commons, CC BY-SA 4.0",
+    "kaynak": "II. TBMM binası, Cumhuriyet Müzesi, 2023 (günümüz) · Gargarapalvin, Commons, CC BY-SA 4.0",
+    "lisans": "CC BY-SA 4.0",
+    "onay": {
+     "tekrar": "TEK1 29.12 15:38 \"Hepsi kalsın, üret\" (sahne panosu, soru kartı)",
+     "renkli": "TEK1 29.12 15:38 \"Hepsi kalsın, üret\" (sahne panosu, soru kartı), renkli fotoğraf",
+     "benzer": "TEK1 29.12 15:38 \"Hepsi kalsın, üret\" (sahne panosu, soru kartı), aynı fotoğrafın iki ayrı bölümü (3-9, 15-20) panoda gösterildi"
+    }
+   }
+  },
+  {
+   "say": "süresiz nafaka aile düzenini yıkacaktır diye uyardı. Hasan Namal ise",
+   "caption": "süresiz nafaka aile düzenini yıkacaktır diye uyardı. Hasan Namal ise",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kahvaltıda bir aile, Karapınar, 1988 (temsilî)",
+   "bolumler": [
+    {
+     "start": 48.28,
+     "end": 49.42,
+     "n": 2
+    },
+    {
+     "start": 49.42,
+     "end": 51.16,
+     "n": 3
+    },
+    {
+     "start": 51.16,
+     "end": 52.5,
+     "n": 2
+    },
+    {
+     "start": 52.5,
+     "end": 53.72,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/200_s_aile88.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.0673,
+     0.0,
+     0.4727,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Karapınar Yaylası, Nisan 1988 (temsilî) · Volker Höhfeld, Commons, CC BY-SA 4.0",
+    "kaynak": "Karapınar Yaylası, Nisan 1988 (temsilî) · Volker Höhfeld, Commons, CC BY-SA 4.0",
+    "lisans": "CC BY-SA 4.0",
+    "onay": {
+     "temsili": "TEK1 29.12 15:38 \"Hepsi kalsın, üret\" (sahne panosu, soru kartı)",
+     "renkli": "TEK1 29.12 15:38 \"Hepsi kalsın, üret\" (sahne panosu, soru kartı), renkli fotoğraf"
+    }
+   }
+  },
+  {
+   "say": "mahkemelerin verdiği nafakaları gülünç denecek kadar az buldu. Yıllar sonra",
+   "caption": "mahkemelerin verdiği nafakaları gülünç denecek kadar az buldu. Yıllar sonra",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "10 liralık madeni para, 1986",
+   "bolumler": [
+    {
+     "start": 53.72,
+     "end": 54.88,
+     "n": 2
+    },
+    {
+     "start": 54.88,
+     "end": 56.48,
+     "n": 3
+    },
+    {
+     "start": 56.48,
+     "end": 57.92,
+     "n": 3
+    },
+    {
+     "start": 57.92,
+     "end": 58.98,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/200_s_onlira.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.6156,
+     0.0,
+     0.9044,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "10 lira, 1986 · AKS.9955, Commons, CC BY-SA 4.0",
+    "kaynak": "10 lira, 1986 · AKS.9955, Commons, CC BY-SA 4.0",
+    "lisans": "CC BY-SA 4.0",
+    "onay": {
+     "renkli": "TEK1 29.12 15:38 \"Hepsi kalsın, üret\" (sahne panosu, soru kartı), renkli fotoğraf"
+    }
+   }
+  },
+  {
+   "say": "iki tarafın derdi de dosyalara girdi. Bursada bir adam, emekli",
+   "caption": "iki tarafın derdi de dosyalara girdi. Bursa'da bir adam, emekli",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Bursa'da adliye binası (günümüz)",
+   "bolumler": [
+    {
+     "start": 58.98,
+     "end": 60.38,
+     "n": 4
+    },
+    {
+     "start": 60.38,
+     "end": 61.9,
+     "n": 2
+    },
+    {
+     "start": 61.9,
+     "end": 63.48,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/200_s_bursa.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.5091,
+     0.0,
+     0.9309,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Bursa Bölge Adliye Mahkemesi, 2022 (günümüz) · Kadı Kadı, Commons, CC BY-SA 2.0",
+    "kaynak": "Bursa Bölge Adliye Mahkemesi, 2022 (günümüz) · Kadı Kadı, Commons, CC BY-SA 2.0",
+    "lisans": "CC BY-SA 2.0",
+    "onay": {
+     "renkli": "TEK1 29.12 15:38 \"Hepsi kalsın, üret\" (sahne panosu, soru kartı), renkli fotoğraf"
+    }
+   }
+  },
+  {
+   "say": "aylığından başka geliri olmadığını söyledi ve eski eşine ödediği iki yüz elli lira nafakanın",
+   "caption": "aylığından başka geliri olmadığını söyledi ve eski eşine ödediği 250 lira nafakanın",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Yaşlı bir köylü, 1920'ler (temsilî)",
+   "bolumler": [
+    {
+     "start": 63.48,
+     "end": 64.82,
+     "n": 3
+    },
+    {
+     "start": 64.82,
+     "end": 66.12,
+     "n": 2
+    },
+    {
+     "start": 66.12,
+     "end": 67.82,
+     "n": 4
+    },
+    {
+     "start": 67.82,
+     "end": 69.28,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/200_s_yasli.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.0708,
+     0.0,
+     0.8292,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Yaşlı bir Türk köylüsü, 1920'ler (temsilî, renkliden çevrildi) · Frédéric Gadmer, Albert Kahn Müzesi, CC BY-SA 4.0",
+    "kaynak": "Yaşlı bir Türk köylüsü, 1920'ler (temsilî, renkliden çevrildi) · Frédéric Gadmer, Albert Kahn Müzesi, CC BY-SA 4.0",
+    "lisans": "CC BY-SA 4.0",
+    "onay": {
+     "tekrar": "TEK1 29.12 15:38 \"Hepsi kalsın, üret\" (sahne panosu, soru kartı)",
+     "temsili": "TEK1 29.12 15:38 \"Hepsi kalsın, üret\" (sahne panosu, soru kartı)"
+    }
+   }
+  },
+  {
+   "say": "kaldırılmasını istedi. Dosyaya bakan mahkeme, süresiz sözünü Anayasa Mahkemesine taşıdı.",
+   "caption": "kaldırılmasını istedi. Dosyaya bakan mahkeme, süresiz sözünü Anayasa Mahkemesi'ne taşıdı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Bir mahkeme salonu (günümüz)",
+   "bolumler": [
+    {
+     "start": 69.28,
+     "end": 70.84,
+     "n": 2
+    },
+    {
+     "start": 71.16,
+     "end": 72.58,
+     "n": 3
+    },
+    {
+     "start": 72.58,
+     "end": 73.74,
+     "n": 2
+    },
+    {
+     "start": 73.74,
+     "end": 75.5,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/200_s_mahkeme1.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.125,
+     0.0,
+     0.875,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Türkiye'de bir mahkeme salonu (günümüz) · Vikiçizer, CC BY-SA 3.0",
+    "kaynak": "Türkiye'de bir mahkeme salonu (günümüz) · Vikiçizer, CC BY-SA 3.0",
+    "lisans": "CC BY-SA 3.0",
+    "onay": {
+     "tekrar": "TEK1 29.12 15:38 \"Hepsi kalsın, üret\" (sahne panosu, soru kartı)",
+     "renkli": "TEK1 29.12 15:38 \"Hepsi kalsın, üret\" (sahne panosu, soru kartı), renkli fotoğraf"
+    }
+   }
+  },
+  {
+   "say": "Ama Anayasa Mahkemesi 2012de kuralı korudu.",
+   "caption": "Ama Anayasa Mahkemesi 2012'de kuralı korudu.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Anayasa Mahkemesi binası (günümüz)",
+   "bolumler": [
+    {
+     "start": 75.8,
+     "end": 77.4,
+     "n": 3
+    },
+    {
+     "start": 77.4,
+     "end": 79.84,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/200_s_aym1.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.2418,
+     0.0,
+     0.5582,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Anayasa Mahkemesi binası, Ankara (günümüz) · Murat Karabulut (VOA), kamu malı",
+    "kaynak": "Anayasa Mahkemesi binası, Ankara (günümüz) · Murat Karabulut (VOA), kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 29.12 15:38 \"Hepsi kalsın, üret\" (sahne panosu, soru kartı)",
+     "renkli": "TEK1 29.12 15:38 \"Hepsi kalsın, üret\" (sahne panosu, soru kartı), renkli fotoğraf",
+     "benzer": "TEK1 29.12 15:38 \"Hepsi kalsın, üret\" (sahne panosu, soru kartı), aynı fotoğrafın iki ayrı bölümü (3-9, 15-20) panoda gösterildi"
+    }
+   }
+  },
+  {
+   "say": "Öte yanda nafakasını alamayanlar vardı. Bir vakıf 2024te",
+   "caption": "Öte yanda nafakasını alamayanlar vardı. Bir vakıf 2024'te",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kucağında bebeğiyle bir anne, 1960'lar (temsilî)",
+   "bolumler": [
+    {
+     "start": 80.08,
+     "end": 81.46,
+     "n": 3
+    },
+    {
+     "start": 81.46,
+     "end": 82.94,
+     "n": 2
+    },
+    {
+     "start": 83.0,
+     "end": 85.0,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/200_s_anneyakin.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.1384,
+     0.0,
+     0.7016,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Köylü anne ve bebeği, Türkiye, 1960'lar (temsilî, renkliden çevrildi) · Etnografiska museet, CC0",
+    "kaynak": "Köylü anne ve bebeği, Türkiye, 1960'lar (temsilî, renkliden çevrildi) · Etnografiska museet, CC0",
+    "lisans": "CC0",
+    "onay": {
+     "tekrar": "TEK1 29.12 15:38 \"Hepsi kalsın, üret\" (sahne panosu, soru kartı)",
+     "temsili": "TEK1 29.12 15:38 \"Hepsi kalsın, üret\" (sahne panosu, soru kartı)"
+    }
+   }
+  },
+  {
+   "say": "yüz elli beş dava dosyasını inceledi. Bağlanan yoksulluk nafakası",
+   "caption": "155 dava dosyasını inceledi. Bağlanan yoksulluk nafakası",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Hâkim kürsüsünde dava dosyaları (günümüz)",
+   "bolumler": [
+    {
+     "start": 85.06,
+     "end": 86.78,
+     "n": 3
+    },
+    {
+     "start": 86.78,
+     "end": 88.28,
+     "n": 2
+    },
+    {
+     "start": 88.28,
+     "end": 89.5,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/200_s_mahkeme2b.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.3617,
+     0.0,
+     0.6383,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Mahkeme kürsüsünde dosyalar (günümüz) · Vikiçizer, CC BY-SA 3.0",
+    "kaynak": "Mahkeme kürsüsünde dosyalar (günümüz) · Vikiçizer, CC BY-SA 3.0",
+    "lisans": "CC BY-SA 3.0",
+    "onay": {
+     "tekrar": "TEK1 29.12 15:38 \"Hepsi kalsın, üret\" (sahne panosu, soru kartı)",
+     "renkli": "TEK1 29.12 15:38 \"Hepsi kalsın, üret\" (sahne panosu, soru kartı), renkli fotoğraf"
+    }
+   }
+  },
+  {
+   "say": "ayda ortalama bin yüz yetmiş dokuz liraydı. Üstelik nafakaların",
+   "caption": "ayda ortalama 1.179 liraydı. Üstelik nafakaların",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "İstanbul Adliyesi'nin içi (günümüz)",
+   "bolumler": [
+    {
+     "start": 89.58,
+     "end": 91.8,
+     "n": 3
+    },
+    {
+     "start": 91.8,
+     "end": 93.32,
+     "n": 2
+    },
+    {
+     "start": 93.32,
+     "end": 94.04,
+     "n": 1
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/200_s_caglayan.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.3891,
+     0.0,
+     0.8109,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "İstanbul Adalet Sarayı, 2021 (günümüz) · Justinianus, Commons, CC BY-SA 4.0",
+    "kaynak": "İstanbul Adalet Sarayı, 2021 (günümüz) · Justinianus, Commons, CC BY-SA 4.0",
+    "lisans": "CC BY-SA 4.0",
+    "onay": {
+     "renkli": "TEK1 29.12 15:38 \"Hepsi kalsın, üret\" (sahne panosu, soru kartı), renkli fotoğraf"
+    }
+   }
+  },
+  {
+   "say": "yüzde kırk dördü ödenmemişti. Anayasa Mahkemesi 2026da",
+   "caption": "yüzde 44'ü ödenmemişti. Anayasa Mahkemesi 2026'da",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Sırtı dönük bir kadın, Kapadokya, 1935 (temsilî)",
+   "bolumler": [
+    {
+     "start": 94.04,
+     "end": 96.52,
+     "n": 3
+    },
+    {
+     "start": 96.52,
+     "end": 97.64,
+     "n": 2
+    },
+    {
+     "start": 97.64,
+     "end": 99.0,
+     "n": 1
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/200_s_kadin35b.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.0,
+     0.0002,
+     1.0,
+     0.9998
+    ],
+    "odak_y": 0.5,
+    "baslik": "Kapadokya'da köylü bir kadın, 1935 (temsilî) · Matson, Library of Congress, kamu malı",
+    "kaynak": "Kapadokya'da köylü bir kadın, 1935 (temsilî) · Matson, Library of Congress, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 29.12 15:38 \"Hepsi kalsın, üret\" (sahne panosu, soru kartı)",
+     "temsili": "TEK1 29.12 15:38 \"Hepsi kalsın, üret\" (sahne panosu, soru kartı)"
+    }
+   }
+  },
+  {
+   "say": "bu kez tersine karar verdi ve süresiz sözünü iptal etti.",
+   "caption": "bu kez tersine karar verdi ve süresiz sözünü iptal etti.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Anayasa Mahkemesi binası, amblemli cephe (günümüz)",
+   "bolumler": [
+    {
+     "start": 99.0,
+     "end": 100.4,
+     "n": 4
+    },
+    {
+     "start": 100.4,
+     "end": 101.8,
+     "n": 3
+    },
+    {
+     "start": 101.8,
+     "end": 103.14,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/200_s_aym1.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.6418,
+     0.0,
+     0.9582,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Anayasa Mahkemesi binası, Ankara (günümüz) · Murat Karabulut (VOA), kamu malı",
+    "kaynak": "Anayasa Mahkemesi binası, Ankara (günümüz) · Murat Karabulut (VOA), kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 29.12 15:38 \"Hepsi kalsın, üret\" (sahne panosu, soru kartı)",
+     "renkli": "TEK1 29.12 15:38 \"Hepsi kalsın, üret\" (sahne panosu, soru kartı), renkli fotoğraf",
+     "benzer": "TEK1 29.12 15:38 \"Hepsi kalsın, üret\" (sahne panosu, soru kartı), aynı fotoğrafın iki ayrı bölümü (3-9, 15-20) panoda gösterildi"
+    }
+   }
+  },
+  {
+   "say": "Nafaka hakkı ise kalkmadı. Karar, 30 Haziran 2027de",
+   "caption": "Nafaka hakkı ise kalkmadı. Karar, 30 Haziran 2027'de",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Ankara Adliyesi, 2003 (günümüz)",
+   "bolumler": [
+    {
+     "start": 103.7,
+     "end": 104.84,
+     "n": 3
+    },
+    {
+     "start": 104.84,
+     "end": 106.52,
+     "n": 2
+    },
+    {
+     "start": 106.52,
+     "end": 108.35,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/200_s_adliye03.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.3391,
+     0.0,
+     0.7609,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Ankara Adalet Sarayı, 2003 (günümüz) · Dosseman, Commons, CC BY-SA 4.0",
+    "kaynak": "Ankara Adalet Sarayı, 2003 (günümüz) · Dosseman, Commons, CC BY-SA 4.0",
+    "lisans": "CC BY-SA 4.0",
+    "onay": {
+     "renkli": "TEK1 29.12 15:38 \"Hepsi kalsın, üret\" (sahne panosu, soru kartı), renkli fotoğraf"
+    }
+   }
+  },
+  {
+   "say": "yürürlüğe girecek. Sizce nafakanın bir süresi olmalı mı,",
+   "caption": "yürürlüğe girecek. Sizce nafakanın bir süresi olmalı mı,",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Bir duruşma salonu (günümüz)",
+   "bolumler": [
+    {
+     "start": 108.54,
+     "end": 110.02,
+     "n": 2
+    },
+    {
+     "start": 110.34,
+     "end": 111.44,
+     "n": 2
+    },
+    {
+     "start": 111.44,
+     "end": 112.88,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/200_s_adliye.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.0,
+     0.0,
+     1.0,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "İstanbul Anadolu Adliyesi'nde bir duruşma salonu (günümüz) · Prætor, Commons, CC0",
+    "kaynak": "İstanbul Anadolu Adliyesi'nde bir duruşma salonu (günümüz) · Prætor, Commons, CC0",
+    "lisans": "CC0",
+    "onay": {
+     "tekrar": "TEK1 29.12 15:38 \"Hepsi kalsın, üret\" (sahne panosu, soru kartı)",
+     "renkli": "TEK1 29.12 15:38 \"Hepsi kalsın, üret\" (sahne panosu, soru kartı), renkli fotoğraf"
+    }
+   }
+  },
+  {
+   "say": "yoksa ihtiyaç sürdükçe ödenmeli mi? Düşüncelerinizi yorumlarda paylaşın.",
+   "caption": "yoksa ihtiyaç sürdükçe ödenmeli mi? Düşüncelerinizi yorumlarda paylaşın.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kadınlar ve çocuklar, Kapadokya, 1935 (temsilî)",
+   "bolumler": [
+    {
+     "start": 112.88,
+     "end": 114.7,
+     "n": 3
+    },
+    {
+     "start": 114.7,
+     "end": 115.74,
+     "n": 2
+    },
+    {
+     "start": 115.74,
+     "end": 116.78,
+     "n": 1
+    },
+    {
+     "start": 116.78,
+     "end": 118.32,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/200_s_kadincocuk.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.0,
+     0.0005,
+     1.0,
+     0.9995
+    ],
+    "odak_y": 0.5,
+    "baslik": "Kapadokya'da kadınlar ve çocuklar, 1935 (temsilî) · Whiting ve Matson, Library of Congress, kamu malı",
+    "kaynak": "Kapadokya'da kadınlar ve çocuklar, 1935 (temsilî) · Whiting ve Matson, Library of Congress, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 29.12 15:38 \"Hepsi kalsın, üret\" (sahne panosu, soru kartı)",
+     "temsili": "TEK1 29.12 15:38 \"Hepsi kalsın, üret\" (sahne panosu, soru kartı)"
+    }
+   }
+  },
+  {
+   "say": "Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "caption": "Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Ankara Adliyesi'nin önünde yürüyen insanlar (günümüz)",
+   "bolumler": [
+    {
+     "start": 118.58,
+     "end": 120.64,
+     "n": 3
+    },
+    {
+     "start": 120.78,
+     "end": 121.54,
+     "n": 2
+    },
+    {
+     "start": 121.54,
+     "end": 122.94,
+     "n": 3
+    },
+    {
+     "start": 122.94,
+     "end": 123.5,
+     "n": 1
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/200_s_sihhiye.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.2391,
+     0.0,
+     0.6609,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Ankara Adalet Sarayı, Sıhhiye, 2013 (günümüz) · LoudHmen, Commons, CC BY-SA 3.0",
+    "kaynak": "Ankara Adalet Sarayı, Sıhhiye, 2013 (günümüz) · LoudHmen, Commons, CC BY-SA 3.0",
+    "lisans": "CC BY-SA 3.0",
+    "onay": {
+     "renkli": "TEK1 29.12 15:38 \"Hepsi kalsın, üret\" (sahne panosu, soru kartı), renkli fotoğraf"
+    }
+   }
+  }
+ ],
+ "notlar": []
+}

@@ -1474,3 +1474,4 @@ ONAY 180 Fortepan tekrar denemesi 3: TEK1 01:39 "Tekrar bak". Hesap: 3
 - ONAY 200 tek kaynak: TEK1 29.12 11:39 "Hepsi kalsın (Önerilen)" (soru kartı: 8 cümle, tutanak/AYM kararı/vakıf raporu). Hesap: 3
 - ONAY 200 senaryo v1: TEK1 29.12 11:39 "Onaylıyorum (Önerilen)"; ses TEK1'den bekleniyor, görsel arama sürüyor (kullanılabilir 19, gereken ~24). Hesap: 3
 - 200 ses geldi: TEK1 29.12 15:28 (assets/ses/200_nafaka.mp3, dokunulmadı); transkript ve sahne panosu yapılıyor. Hesap: 3
+- ONAY 200 video: TEK1 29.12 15:38 "Hepsi kalsın, üret (Önerilen)" + açılış "ÖMÜR BOYU / NAFAKA (Önerilen)" (soru kartı, 24 sahne panosu; 13 tekrar, 8 temsilî, 11 renkli, 2 belge). Hesap: 3
