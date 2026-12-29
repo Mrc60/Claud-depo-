@@ -118,7 +118,7 @@ Hiçbir fikrin bilgisi doğrulanmadı; görsel taraması yapılmadı. Sıra TEK1
 | 98 | Kurtuluş Savaşı'nda Sovyet altını | ÖNERİLDİ 01.12, seçilmedi |
 | 99 | Şehzade Mustafa neden boğduruldu (Hürrem, Rüstem Paşa, Kanuni) | SEÇİLDİ #193 (TEK1 26.12 00:06 "1"); önce SAKLA (TEK1 24.12.2026 20:11 "o da içerik olur unutmayalım"); kanalda yapılmadı, sırası henüz verilmedi |
 | 100 | Sultan Abdülaziz: intihar mı cinayet mi (1876, 1881 Yıldız Mahkemesi) | ÖNERİLDİ 01.12, seçilmedi |
-| 101 | Mimar Sinan'ın kafatası neden mezardan çıkarıldı (1935) | KAYITLI (TEK1 01.12: "2 kaydet"); FB riski orta (ırk araştırması, erken Cumhuriyet); doğrulama/görsel yapılmadı |
+| 101 | Mimar Sinan'ın kafatası neden mezardan çıkarıldı (1935) | KAYITLI (TEK1 01.12: "2 kaydet"); YENİDEN ÖNERİLDİ 29.12.2026 18:3x (Hesap 3); FB riski orta (ırk araştırması, erken Cumhuriyet); doğrulama/görsel yapılmadı |
 | 102 | Vaka-i Hayriye (1826): hayırlı olay mı katliam mı | ÖNERİLDİ 01.12, seçilmedi |
 | 103 | Kuyucu Murat Paşa: kahraman mı zalim mi | ÖNERİLDİ 01.12, seçilmedi |
 | 104 | Ahmet Kaya: 1999 ödül töreni, dava, Paris'te ölüm | BEKLİYOR: TEK1 01.12 10:05 "Bu Ahmet Kaya kalsın" (gerçek görsel 5, gereken ~23; izin ya da yeni görsel gelirse yapılır; ses, metin, kaynak hazır: #135). İlk karar TEK1 01.12 00:46 "bunu işleyelim". Renkli görsel onayı: TEK1 01.12 00:51 "Renkli olabilir sorun yok serbest". FB riski yüksek (TEK1'e söylendi) |
@@ -216,5 +216,4 @@ Bilgiler henüz doğrulanmadı. Sıra TEK1'in kararı. Görsel: Commons taramas�
 | - | 29.12.2026 18:3x: Zeus Sunağı, Barış Gönüllüleri, Truva hazinesi, Baltacı listesi TEK1 "Değiştir" (konu kartı), seçilmedi | Hesap 3 |
 | 184 | Fahreddin Paşa: Medine'yi ateşkesten sonra da teslim etmedi, 72 gün; kutsal emanetler İstanbul'a; yıl dönümü 10-13 Ocak | ÖNERİLDİ 29.12.2026 18:3x (Hesap 3); TDV maddesi + DergiPark arama özetinde görüldü, okunmadı; görsel taranmadı; teslim günü çelişkili (10 / 13 Ocak 1919) |
 | 185 | Halide Edip: 1919'da Amerikan mandasını savundu, sonra cephede onbaşı oldu | ÖNERİLDİ 29.12.2026 18:3x (Hesap 3); Atatürk Ansiklopedisi, Belleten, DergiPark, YÖK tezi arama özetinde görüldü, okunmadı; görsel taranmadı |
-| 186 | Sultan Abdülaziz: intihar mı cinayet mi; Mithat Paşa Taif'te 1884'te boğduruldu | ÖNERİLDİ 29.12.2026 18:3x (Hesap 3); 4 DergiPark makalesi arama özetinde görüldü, okunmadı; ölüm yöntemi anlatılmaz; görsel taranmadı |
-| 187 | Ali Kemal 1922: Millî Mücadele karşıtı gazeteci yargılanmadan İzmit'te linç edildi | ÖNERİLDİ 29.12.2026 18:3x (Hesap 3); KTB maddesi + YÖK tezi arama özetinde görüldü, okunmadı; siyasi dağıtım riski; görsel taranmadı |
+| 186 | Ali Kemal 1922: Millî Mücadele karşıtı gazeteci yargılanmadan İzmit'te linç edildi | ÖNERİLDİ 29.12.2026 18:3x (Hesap 3); KTB maddesi + YÖK tezi arama özetinde görüldü, okunmadı; siyasi dağıtım riski; görsel taranmadı |
