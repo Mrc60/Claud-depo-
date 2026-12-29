@@ -1470,3 +1470,4 @@ ONAY 180 Fortepan tekrar denemesi 3: TEK1 01:39 "Tekrar bak". Hesap: 3
 - 29.12.2026 09:34 (Hesap 3) TEK1 09:32 "Sıradaki içerik": 4 konu kartla sunuluyor (nafaka, 147'ler, alaturka yasağı, hac 1947). kontrol.py fikir 0 hata. Araştırma başlamadı. Hesap: 3
 - ONAY 200 konu + araştırma promptu: TEK1 29.12 09:37 "Süresiz nafaka (Önerilen)" (soru kartı: "Seçince araştırma promptunu yazarım"). Prompt arastirma/200_prompt.txt; raporlar bekleniyor, görsel taranmadı. Hesap: 3
 - #200 (29.12 10:3x): 5 rapor geldi, kaynaklar açıldı, not arastirma/200_nafaka.md; görsel arama ve senaryo TEK1 onayı bekliyor. Hesap: 3
+- ONAY 200 görsel arama + senaryo: TEK1 29.12 10:21 "İkisini de başlat (Önerilen)" (soru kartı: "Görsel aramasını ve senaryoyu başlatayım mı?"). Hesap: 3

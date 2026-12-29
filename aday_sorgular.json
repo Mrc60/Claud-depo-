@@ -1,32 +1,14 @@
 {
- "bolum": "199",
- "tur": 6,
+ "bolum": "200",
+ "tur": 1,
  "min_w": 500,
  "sorgular": [
-  "Ankara Adliye Sarayı",
-  "Mersin 1940"
+  "Turkish Parliament Ankara 1960s",
+  "wedding Turkey 1950s",
+  "Turkish family 1930s",
+  "Courthouse Istanbul",
+  "Turkish woman 1970s"
  ],
  "incele": [],
- "indir": [
-  {
-   "file": "File:Royal Air Force 1939-1945- Coastal Command CH6156.jpg",
-   "ad": "u_sisme"
-  },
-  {
-   "file": "File:Cornelis van der Slot, Nick Hoogendam en Basil Dominic Izzi verbleven 83 dagen o, Bestanddeelnr 935-0164.jpg",
-   "ad": "u_sal"
-  },
-  {
-   "file": "File:Japanese Cargo Ship Sinking.jpg",
-   "ad": "u_periskop1"
-  },
-  {
-   "file": "File:Sinking after being torpedoed 02.jpg",
-   "ad": "u_periskop2"
-  },
-  {
-   "file": "File:80-G-28884.jpg",
-   "ad": "u_periskop3"
-  }
- ]
+ "indir": []
 }
