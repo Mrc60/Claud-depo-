@@ -21,16 +21,16 @@ okunmadı: Yargıtay 2. HD E.2024/7639 (sadece raporda), 2/4195 sayılı teklif,
 | Boşanınca yoksul düşen bir ev kadınının, hayatını yeniden kurmak için yalnızca bir yılı vardı. | K743 m.144, BUL (sonuç bölümü) | kanun metni; BUL'un örneği: ev hanımının 'bir yıllık nafaka ile hayat düzenini tekrar oluşturması' |
 | Bu sınır altmış iki yıl değişmedi. | K743, K3444 | 17.2.1926 - 4.5.1988 |
 | 1988de hükümet bir yılı adaletsiz buldu ve kanuna iki kelime ekledi. Süresiz olarak. | SS25 madde 6 gerekçesi, K3444 m.6 | 'bir yıllık kaydın adalete uygun düşmediği nazara alınıp'; 'süresiz olarak nafaka isteyebilir' |
-| Madde Mecliste okunduğunda kimse söz istemedi. | TUT88 s.413 tek kaynak, TEK1 onayı 11:39 | 'Madde üzerinde söz isteyen?. Yok, Oylarınıza sunuyorum ... Kabul edilmiştir' (oylama yalnız tutanakta) |
-| Ama aynı gün iki milletvekili birbirinin tam tersini söylemişti. | TUT88 s.396 ve s.413 tek kaynak, TEK1 onayı 11:39 | tasarının tümü ve 4. madde üzerindeki konuşmalar (birincil, tek kaynak) |
-| Ali Şahin, süresiz nafaka aile düzenini yıkacaktır diye uyardı. | TUT88 s.396 tek kaynak, TEK1 onayı 11:39 | 'Süresiz nafaka, aile düzenini yıkacaktır.' (birincil, tek kaynak) |
-| Hasan Namal ise mahkemelerin verdiği nafakaları gülünç denecek kadar az buldu. | TUT88 s.413 tek kaynak, TEK1 onayı 11:39 | 'Tatbikatta mahkemelerin verdiği nafakalar gülünç denecek kadar az miktardadır.' (birincil, tek kaynak) |
+| Madde Mecliste okunduğunda kimse söz istemedi. | TUT88 s.413 tek kaynak, onaylı 11:39 | 'Madde üzerinde söz isteyen?. Yok, Oylarınıza sunuyorum ... Kabul edilmiştir' (oylama yalnız tutanakta) |
+| Ama aynı gün iki milletvekili birbirinin tam tersini söylemişti. | TUT88 s.396 ve s.413 tek kaynak, onaylı 11:39 | tasarının tümü ve 4. madde üzerindeki konuşmalar (birincil, tek kaynak) |
+| Ali Şahin, süresiz nafaka aile düzenini yıkacaktır diye uyardı. | TUT88 s.396 tek kaynak, onaylı 11:39 | 'Süresiz nafaka, aile düzenini yıkacaktır.' (birincil, tek kaynak) |
+| Hasan Namal ise mahkemelerin verdiği nafakaları gülünç denecek kadar az buldu. | TUT88 s.413 tek kaynak, onaylı 11:39 | 'Tatbikatta mahkemelerin verdiği nafakalar gülünç denecek kadar az miktardadır.' (birincil, tek kaynak) |
 | Yıllar sonra iki tarafın derdi de dosyalara girdi. | anlatım | geçiş |
-| Bursada bir adam, emekli aylığından başka geliri olmadığını söyledi ve eski eşine ödediği iki yüz elli lira nafakanın kaldırılmasını istedi. | AYM12 itiraz gerekçesi tek kaynak, TEK1 onayı 11:39 | 'davacının BAĞKUR emekli maaşı aldığı ve başkaca geliri olmadığı ... anlatılarak nafakanın kaldırılması talep edilmiştir' (birincil, tek kaynak) |
+| Bursada bir adam, emekli aylığından başka geliri olmadığını söyledi ve eski eşine ödediği iki yüz elli lira nafakanın kaldırılmasını istedi. | AYM12 itiraz gerekçesi tek kaynak, onaylı 11:39 | 'davacının BAĞKUR emekli maaşı aldığı ve başkaca geliri olmadığı ... anlatılarak nafakanın kaldırılması talep edilmiştir' (birincil, tek kaynak) |
 | Dosyaya bakan mahkeme, süresiz sözünü Anayasa Mahkemesine taşıdı. Ama Anayasa Mahkemesi 2012de kuralı korudu. | AYM12 hüküm, AYM26 par.28 | 'itirazın REDDİNE ... 17.5.2012'; 'kuralın Anayasa'ya aykırı olmadığı sonucuna ulaşmıştır' |
-| Öte yanda nafakasını alamayanlar vardı. Bir vakıf 2024te yüz elli beş dava dosyasını inceledi. | KDV s.3 tek kaynak, TEK1 onayı 11:39 | '16 farklı ilde ... görülmüş 155 adet' |
-| Bağlanan yoksulluk nafakası ayda ortalama bin yüz yetmiş dokuz liraydı. | KDV s.40 tek kaynak, TEK1 onayı 11:39 | 'Hükmedilen ortalama yoksulluk nafakası: 1.179,40 TL' (yoksulluk nafakası bağlanan 36 dosya) |
-| Üstelik nafakaların yüzde kırk dördü ödenmemişti. | KDV s.41 tek kaynak, TEK1 onayı 11:39 | 'hükmedilen nafakaların yüzde 44'ü nafaka yükümlüleri tarafından ödenmemiştir' |
+| Öte yanda nafakasını alamayanlar vardı. Bir vakıf 2024te yüz elli beş dava dosyasını inceledi. | KDV s.3 tek kaynak, onaylı 11:39 | '16 farklı ilde ... görülmüş 155 adet' |
+| Bağlanan yoksulluk nafakası ayda ortalama bin yüz yetmiş dokuz liraydı. | KDV s.40 tek kaynak, onaylı 11:39 | 'Hükmedilen ortalama yoksulluk nafakası: 1.179,40 TL' (yoksulluk nafakası bağlanan 36 dosya) |
+| Üstelik nafakaların yüzde kırk dördü ödenmemişti. | KDV s.41 tek kaynak, onaylı 11:39 | 'hükmedilen nafakaların yüzde 44'ü nafaka yükümlüleri tarafından ödenmemiştir' |
 | Anayasa Mahkemesi 2026da bu kez tersine karar verdi ve süresiz sözünü iptal etti. | AYM26 hüküm, TMK m.175 dipnotu | ibarenin 'Anayasa'ya aykırı olduğuna ve İPTALİNE', 4.6.2026 |
 | Nafaka hakkı ise kalkmadı. | AYM26 par.31, TMK m.175 | yalnız iki kelime iptal; 'belirli bir süreyle sınırlandırılabileceği gibi ... yaşam boyunca nafakaya hükmedilebilmesine imkân' |
 | Karar, 30 Haziran 2027de yürürlüğe girecek. | AYM26 par.35, TMK m.175 dipnotu | 30.9.2026 yayım + dokuz ay |
