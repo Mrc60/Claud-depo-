@@ -19,7 +19,7 @@ Taranmadı (Commons araması TEK1 onayı bekliyor). Raporlarda 25 aday; depoda y
 - Osmanlı mütarekeyi imzaladı, hükümet teslim ol dedi; Paşa 72 gün daha Medine'yi vermedi (BEY, KOS, TRK) | anahtar: yetmiş iki
 - Paşa'yı düşman değil kendi subayları Harem-i Şerif'te yakalayıp teslim etti (BEY, BAR; BEY: yanlarına ip aldılar) | anahtar: kendi subayları
 - Cephaneyi Harem'e yığdı; elçi yüzbaşı, Paşa'nın teslim etmektense türbeyi havaya uçurmaya kararlı olduğunu yazdı (SON, BEY, TRK) | anahtar: cephane
-- Elçi yüzbaşının Paşa'ya sözü: bu emirden sonra askerinizi "mezbahaneye göndermek hakkından mahrumsunuz" (SON, BEY) | anahtar: hakkından mahrum
+- Elçi yüzbaşının Paşa'ya sözü: bu emirden sonra askerinizi "mezbahaneye göndermek hakkından mahrumsunuz" (SON, BEY) | anahtar: mezbaha
 - en acı gerçek: asker günde 80 gram unla yaşıyordu; kurmay başkanı günde 150 kişinin öldüğünü söyledi ve bunu söylediği için görevden alındı (SON, BEY, BAR) | anahtar: yüz elli
 
 ## Doğrulama
