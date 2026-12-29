@@ -434,3 +434,11 @@ Dördü de "serbest portre/fabrika/soba görseli yok" dedi; dönem gazetelerinde
 4. Perplexity 5 — "136 ölü" ve "komisyon bakanları kusursuz buldu" yanlış
 5. Manus — sadece özet geldi, puanlanmadı
 Not: Berç Türker'in "bu çocuklar kurtulurdu" sözünü hiçbir rapor vermedi, tutanakta bulundu.
+
+## Tur: #200 Süresiz nafaka (29.12.2026, 5 rapor; kaynaklar açılıp karşılaştırıldı)
+1. Superagent (Base44) 9,5 — 1988 tutanağını gerçekten okumuş, Ulutürk ve Ali Şahin'in sözleri tutanakla tuttu; Hasan Namal'ı görmemiş; Antalya dosyasındaki evlilik süresi karar metninde yok
+2. ChatGPT 8 — kanun metinleri doğru, 6. maddede kimsenin söz almadığını doğru buldu; tümü üzerindeki iki itirazı kaçırdı; sadece ilk 7 bölüm geldi, araç adı raporda yazmıyor
+3. Perplexity 7 — AYM oy bilgileri ve karşı oy adları doğru; 1988 konuşmalarını bulamadı; kaynak listesinde çok sayıda avukat sayfası
+4. Genspark 7 — temkinli ve dürüst; 1926 kanun metnini açamadı
+5. Manus — sadece özet geldi, puanlanmadı
+Not: Hasan Namal'ın "gülünç denecek kadar az" sözünü hiçbir rapor vermedi, tutanakta bulundu.
