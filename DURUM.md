@@ -1469,6 +1469,8 @@ ONAY 180 Fortepan tekrar denemesi 3: TEK1 01:39 "Tekrar bak". Hesap: 3
 - 29.12.2026 01:01 (Hesap 3) #199 Zernio'da planlandı: 29.12 19:50, 5 platform, gönderi 6b32dc1ddb23e72c3b5d7537; 19:57 TikTok yorumu ve kontrol görevi kuruldu. Hesap: 3
 - 29.12.2026 06:57 (Hesap 3) #198 yayında, 5 platform: YT https://www.youtube.com/watch?v=BOhmlSXTP-s · TT https://www.tiktok.com/@siradan.degil/video/7724568373375421703 · IG https://www.instagram.com/reel/DhhJvmMtVdH/ · FB https://www.facebook.com/reel/1182403120831858 · Pin https://www.pinterest.com/pin/278097345739101485/ · TikTok kapanış sorusu 06:57 görevinde. Hesap: 3
 - 29.12.2026 09:34 (Hesap 3) TEK1 09:32 "Sıradaki içerik": 4 konu kartla sunuluyor (nafaka, 147'ler, alaturka yasağı, hac 1947). kontrol.py fikir 0 hata. Araştırma başlamadı. Hesap: 3
+- ONAY 201 senaryo v2 (TEK1 metni, ses düzeltmeli): TEK1 29.12 21:01 "Onaylıyorum (Önerilen)" (soru kartı). Ses TEK1'de. Hesap: 3
+- 201 görsel 2. tur bitti: 131 adaya bakıldı, 33 görsel tekrar taramasından geçti (0 tekrar). Zayıf: Paşa portresi (iki portre Twitter kaynaklı, kullanılmaz), hasta/aç asker. 3. tur 8 sorgu gönderildi. Hesap: 3
 - 201 görsel 1. tur bitti (115 aday, 10 pano açıldı, 3 sorgu cevapsız); 2. tur: 29 seçilen indiriliyor + 8 sorgu. Hesap: 3
 - ONAY 201 senaryo v1 + tek kaynaklı iki cümle: TEK1 29.12 19:42 "Onaylıyorum (Önerilen)" (soru kartı). Ses TEK1'de. Hesap: 3
 - ONAY 201 görsel arama + senaryo: TEK1 29.12 19:30 "İkisini de başlat (Önerilen)" (soru kartı: "Görsel aramayı ve senaryoyu başlatayım mı?"). 1. tur gönderildi. Hesap: 3
