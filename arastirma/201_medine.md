@@ -1,7 +1,7 @@
 # #201 Medine'yi teslim etmeyen paşa — araştırma notu (Claude raporu, Hesap 3, 29.12.2026)
 
 ## Görsel özeti
-Taranmadı (Commons araması TEK1 onayı bekliyor). Raporlarda 25 aday; depoda yaklaşık 10 tekrar aday: Medine istasyonu 1914 (#142, #198), Hicaz treni (#142), Hicaz heyeti 1908 (#142), Vahdettin portreleri (#118), Malta sürgünleri ve Polverista (#148), Osmanlı askerleri (#146, #172), Türk esirler 1917-18 (#191). Lisanslar açılıp bakılmadı, kullanılabilir sayısı henüz yok. Eksik olabilecek: hasta/aç asker, Mescid-i Nebevî 1900-1919, Emir Ali. DİKKAT: Ömer Fahreddin Türkkan'ı Fahrettin Altay ile karıştırma.
+4 turda 151 aday, bütün panolar açıldı; 31 sahne için 28 ayrı görsel seçildi: 22 yeni, 6 eski bölümden tekrar (118 x2, 172 x2, 191 x2; tekrar taraması gorsel: 0 hata). Belge 0. Temsilî 7 sahne (12, 17, 19, 20, 22, 26, 29): asker, hastane, esir fotoğrafları Medine'den değil. Elenen: Twitter kaynaklı iki portre, 141 px portre, Raemaekers çizimi, aynalı mescid, küçük sahra hastanesi. Medine'de aç/hasta asker fotoğrafı bulunamadı (Commons). Dört Medine fotoğrafı ve genel görünüm LOC tam boy (tile.loc.gov). Paşa'nın Emir Suud'la iki fotoğrafında Commons kaynağı "bilinmiyor", tarih 1914 yazıyor (Paşa Medine'ye 1916'da geldi, tarih şüpheli); açıklamada tarih yazılmaz.
 
 ## Kaynaklar (KIS = kaynak — ben okudum)
 - BEY = Süleyman Beyoğlu, "Medine'nin Tahliyesi", Atatürk Araştırma Merkezi Dergisi 78, 2010 (atamdergi.gov.tr) — ben okudum (makalenin tamamı; dipnotların bir bölümü hariç)
