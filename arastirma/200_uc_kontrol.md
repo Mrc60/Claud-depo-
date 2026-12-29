@@ -1,11 +1,11 @@
 # #200 Süresiz nafaka — 3 KONTROL (senaryo v1) — Hesap 3, 29.12.2026
-senaryo_md5: 58be065bec046ec54a665cf7586b77c7
+senaryo_md5: 9c37e1e15951284f2a7e55b8a9cfba74
 
 ## 1. KAYNAK
 - Kanun metinleri (1926, 1988, 2001), 4.5.1988 tutanağı ve iki Anayasa Mahkemesi kararı açılıp cümlelerle karşılaştırıldı; tablo 200_kaynak_tablosu.md.
 - Tek kaynaklı yerler sahibine bağlı: Şahin ve Namal'ın sözleri ile oylama (resmî tutanak), Bursa dosyası (karardaki anlatım), vakıf araştırması (bianet aynı raporun aktarımı).
-- Vakıf raporu sayfa okuma aracıyla okundu, dosya elimde değil.
-- Çıkarılanlar: 2021 dava sayısı (sayılar uyuşmuyor), Antalya dosyasındaki evlilik süresi, 105.000 TL kararı.
+- Vakıf raporunun kendisi açıldı, 155 dosya / 1.179,40 TL / yüzde 44 metinde bulundu. Ortalama, yoksulluk nafakası bağlanan 36 dosyanın ortalaması; yüzde 44 bütün nafaka türleri için.
+- Çıkarılanlar: 2021 dava sayısı (rakam doğru ama yanıltıcı), Antalya dosyasındaki evlilik süresi, 105.000 TL kararı.
 - "Kimse söz istemedi" yalnız 6. madde içindir; tasarının tümünde konuşan vardı, hemen ardından söylendi.
 SONUÇ: TEMİZ
 

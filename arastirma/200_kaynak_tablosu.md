@@ -8,7 +8,7 @@ TMK = 4721 sayılı Türk Medenî Kanunu m.175-176 (mevzuat.gov.tr) — ben okud
 AYM12 = AYM E.2011/136, K.2012/72, 17.5.2012 (RG 26.6.2012, 28335) — ben okudum (itiraz gerekçesi, hüküm, karşı oy)
 AYM26 = AYM E.2025/156, K.2026/131, 4.6.2026 (RG 30.9.2026, 33386) — ben okudum (15 sayfa, görüntüden OCR; çoğunluk gerekçesinin tamamı, karşı oyun büyük bölümü)
 BUL = Bulut, Adalet Dergisi 2024/1, s.593 vd. (yoksulluk nafakasında süre) — ben okudum (s.594-596, 1988 sonrası ve öneriler bölümü)
-KDV = Kadın Dayanışma Vakfı, 2024 Yoksulluk Nafakası Araştırması — sayfa okuma aracıyla okundu (s.3, 31, 33, 39-48; tam metin elimde değil)
+KDV = Kadın Dayanışma Vakfı, 2024 Yoksulluk Nafakası Araştırması (Eylül 2024), s.3, 31, 38-43 — ben okudum
 BIA = bianet, KDV raporu haberi (300370) — arama sonucundaki metin okundu; KDV'nin aktarımı, bağımsız kaynak sayılmaz
 okunmadı: Yargıtay 2. HD E.2024/7639 (sadece raporda), 2/4195 sayılı teklif, AYM basın duyurusu (site cevap vermedi)
 
@@ -21,7 +21,7 @@ okunmadı: Yargıtay 2. HD E.2024/7639 (sadece raporda), 2/4195 sayılı teklif,
 | Boşanınca yoksul düşen bir ev kadınının, hayatını yeniden kurmak için yalnızca bir yılı vardı. | K743 m.144, BUL (sonuç bölümü) | kanun metni; BUL'un örneği: ev hanımının 'bir yıllık nafaka ile hayat düzenini tekrar oluşturması' |
 | Bu sınır altmış iki yıl değişmedi. | K743, K3444 | 17.2.1926 - 4.5.1988 |
 | 1988de hükümet bir yılı adaletsiz buldu ve kanuna iki kelime ekledi. Süresiz olarak. | SS25 madde 6 gerekçesi, K3444 m.6 | 'bir yıllık kaydın adalete uygun düşmediği nazara alınıp'; 'süresiz olarak nafaka isteyebilir' |
-| Madde Mecliste okunduğunda kimse söz istemedi. | TUT88 s.413, K3444 m.6 | 'Madde üzerinde söz isteyen?. Yok, Oylarınıza sunuyorum ... Kabul edilmiştir' (oylama yalnız tutanakta) |
+| Madde Mecliste okunduğunda kimse söz istemedi. | TUT88 s.413 | 'Madde üzerinde söz isteyen?. Yok, Oylarınıza sunuyorum ... Kabul edilmiştir' (oylama yalnız tutanakta) |
 | Ama aynı gün iki milletvekili birbirinin tam tersini söylemişti. | TUT88 s.396 ve s.413 | tasarının tümü ve 4. madde üzerindeki konuşmalar (birincil, tek kaynak) |
 | Ali Şahin, süresiz nafaka aile düzenini yıkacaktır diye uyardı. | TUT88 s.396 | 'Süresiz nafaka, aile düzenini yıkacaktır.' (birincil, tek kaynak) |
 | Hasan Namal ise mahkemelerin verdiği nafakaları gülünç denecek kadar az buldu. | TUT88 s.413 | 'Tatbikatta mahkemelerin verdiği nafakalar gülünç denecek kadar az miktardadır.' (birincil, tek kaynak) |
@@ -29,8 +29,8 @@ okunmadı: Yargıtay 2. HD E.2024/7639 (sadece raporda), 2/4195 sayılı teklif,
 | Bursada bir adam, emekli aylığından başka geliri olmadığını söyledi ve eski eşine ödediği iki yüz elli lira nafakanın kaldırılmasını istedi. | AYM12 itiraz gerekçesi | 'davacının BAĞKUR emekli maaşı aldığı ve başkaca geliri olmadığı ... anlatılarak nafakanın kaldırılması talep edilmiştir' (birincil, tek kaynak) |
 | Dosyaya bakan mahkeme, süresiz sözünü Anayasa Mahkemesine taşıdı. Ama Anayasa Mahkemesi 2012de kuralı korudu. | AYM12 hüküm, AYM26 par.28 | 'itirazın REDDİNE ... 17.5.2012'; 'kuralın Anayasa'ya aykırı olmadığı sonucuna ulaşmıştır' |
 | Öte yanda nafakasını alamayanlar vardı. Bir vakıf 2024te yüz elli beş dava dosyasını inceledi. | KDV s.3, BIA | '16 farklı ilde ... görülmüş 155 adet' |
-| Ortalama nafaka ayda bin yüz yetmiş dokuz liraydı. | KDV s.40, BIA | 'Hükmedilen ortalama yoksulluk nafakası: 1.179,40 TL' |
-| Üstelik bağlanan nafakaların yüzde kırk dördü ödenmemişti. | KDV s.41, BIA | 'hükmedilen nafakaların yüzde 44'ü nafaka yükümlüleri tarafından ödenmemiştir' |
+| Bağlanan yoksulluk nafakası ayda ortalama bin yüz yetmiş dokuz liraydı. | KDV s.40, BIA | 'Hükmedilen ortalama yoksulluk nafakası: 1.179,40 TL' (yoksulluk nafakası bağlanan 36 dosya) |
+| Üstelik nafakaların yüzde kırk dördü ödenmemişti. | KDV s.41, BIA | 'hükmedilen nafakaların yüzde 44'ü nafaka yükümlüleri tarafından ödenmemiştir' |
 | Anayasa Mahkemesi 2026da bu kez tersine karar verdi ve süresiz sözünü iptal etti. | AYM26 hüküm, TMK m.175 dipnotu | ibarenin 'Anayasa'ya aykırı olduğuna ve İPTALİNE', 4.6.2026 |
 | Nafaka hakkı ise kalkmadı. | AYM26 par.31, TMK m.175 | yalnız iki kelime iptal; 'belirli bir süreyle sınırlandırılabileceği gibi ... yaşam boyunca nafakaya hükmedilebilmesine imkân' |
 | Karar, 30 Haziran 2027de yürürlüğe girecek. | AYM26 par.35, TMK m.175 dipnotu | 30.9.2026 yayım + dokuz ay |

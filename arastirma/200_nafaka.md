@@ -12,7 +12,7 @@ Yeni görsel TARANMADI (TEK1 onayı bekleniyor). Raporlarda kullanılabilir ger�
 - AYM12 = AYM E.2011/136, K.2012/72, 17.5.2012 (RG 26.6.2012, 28335) — ben okudum (itiraz gerekçesi, hüküm, karşı oy)
 - AYM26 = AYM E.2025/156, K.2026/131, 4.6.2026 (RG 30.9.2026, 33386) — ben okudum (15 sayfa, görüntüden OCR; çoğunluk gerekçesinin tamamı, karşı oyun büyük bölümü)
 - BUL = Bulut, Adalet Dergisi 2024/1, s.593 vd. (yoksulluk nafakasında süre) — ben okudum (s.594-596, 1988 sonrası ve öneriler bölümü)
-- KDV = Kadın Dayanışma Vakfı, 2024 Yoksulluk Nafakası Araştırması — sayfa okuma aracıyla okundu (s.3, 31, 33, 39-48; tam metin elimde değil)
+- KDV = Kadın Dayanışma Vakfı, 2024 Yoksulluk Nafakası Araştırması (Eylül 2024), s.3, 31, 38-43 — ben okudum (tam metin 'belgeler' dalından)
 - BIA = bianet, KDV raporu haberi (300370) — arama sonucundaki metin okundu; KDV'nin aktarımı, bağımsız kaynak sayılmaz
 - okunmadı: Yargıtay 2. HD E.2024/7639 (sadece raporda), 2/4195 sayılı teklif, AYM basın duyurusu (site cevap vermedi)
 
@@ -41,7 +41,7 @@ Yeni görsel TARANMADI (TEK1 onayı bekleniyor). Raporlarda kullanılabilir ger�
 | İptal 30 Haziran 2027'de yürürlüğe giriyor, nafaka hakkının kendisi kalkmadı | AYM26 par.31, 35 (yayımdan 9 ay sonra) | NTV haberi | okundu |
 | 29.12.2026 itibarıyla yeni kanun çıkmadı | haber taraması 29.12 (Milli Gazete 25.12, Politikam 27.12) | NTV haberi | okundu |
 | 155 dosyada ortalama 1.179,40 TL, %44 ödenmemiş | KDV s.3, 40, 41 | BIA (aynı araştırmanın aktarımı) | okundu; TEK ARAŞTIRMA, "bir vakfın incelediği dosyalarda" diye verilir |
-| 2021'de 2.976 yoksulluk nafakası davası | KDV'nin s.31 satırında 25.635 "toplam nafaka davası" yazıyor, sayı uyuşmadı | - | çıkarıldı |
+| 2021'de 284.859 boşanma davası, 2.976 ayrı yoksulluk nafakası davası | KDV s.31 (Adalet Bakanlığı istatistiğinden) | tek hat | çıkarıldı (rakam doğru; boşanma davasının içinde istenen nafakalar sayılmadığı için yanıltır) |
 | Antalya dosyasındaki evlilik bir yıldan kısa | sadece Superagent; AYM26 metninde yok | - | çıkarıldı |
 | Yargıtay 105.000 TL / 14 ay kararı | sadece hukuk bürosu sayfası | - | çıkarıldı |
 | 1988'de Meclis'te kimse itiraz etmedi | YANLIŞ: maddede söz alan yok, tümü üzerinde iki itiraz var (TUT88) | - | çıkarıldı |
@@ -52,6 +52,7 @@ Yeni görsel TARANMADI (TEK1 onayı bekleniyor). Raporlarda kullanılabilir ger�
 - 2012 davasını açan Bursa dosyası: emekli BAĞKUR aylığıyla geçinen adam 250 lira nafakanın kaldırılmasını istedi (AYM12 itiraz gerekçesi; davacının anlatımı): gerçek bir ödeyenin hikâyesi, senaryoda GÜÇLÜ SEÇENEK
 - 2012 karşı oyu: yoksulluğun sorumluluğu boşanan birinin üstüne ömür boyu yüklenemez, bu devletin işi (AYM12)
 - 2026 karşı oyu: ölçü zaman değil ihtiyaçtır; çocuk ve ev için işinden vazgeçen eş (AYM26 karşı oy par.4-5)
+- Nafakayı alamayan kadınlarda en önemli sebep olarak malı olmayan eski eşin şiddetinden korkma gösterilmiş (KDV s.41, 43): çok güçlü, ama tek kuruluşun raporu; TEK1'e seçenek olarak söylenir
 - KDV görüşmesi: "3+1 evde 6 kişi yaşıyoruz" (s.47), "uğraştırıyor diye isteyemedim" (s.48)
 - Bulut'un iki örneği: 50 yaşında boşanan ev kadınına bir yıl yetmez; 50'sinde boşanan 90'ına kadar ödesin de olmaz (BUL)
 
