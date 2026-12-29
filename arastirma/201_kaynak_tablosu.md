@@ -32,7 +32,7 @@ okunmadı: Kıcıman ve Kandemir hatıratları (yalnız aktarım), TDV maddesi (
 | 10 Ocak 1919da kendi subayları onu oradan alıp götürdü. | BEY, BAR | 10 Ocak 1919 (KOS 9 Ocak alınış, 10 Ocak Bir-i Derviş) |
 | Yedi binden fazla asker Mısıra esir gitti. | BEY, SON | '491 subay ile 7545 er Mısır'a ... nakledildiler' |
 | Paşanın beklediği padişah emri, eline teslimden üç gün sonra ulaştı. | SON, KOS | 13 Ocak, Bir-i Derviş; padişahın yazılı emri |
-| Okudu ve tek kelime etmeden geri verdi. | SON tek kaynak | 'Mektubu okudu ve tek bir kelime söylemeden Haydar Bey'e iade etti' |
-| Aynı gün İngiliz subaya, zavallı askerler çok güçsüz düştü dedi. | SON tek kaynak | 'les pauvres soldats sont très affaiblis' (Yarbay Bassett'in raporu) |
+| Okudu ve tek kelime etmeden geri verdi. | SON tek kaynak, onaylı 19:42 | 'Mektubu okudu ve tek bir kelime söylemeden Haydar Bey'e iade etti' |
+| Aynı gün İngiliz subaya, zavallı askerler çok güçsüz düştü dedi. | SON tek kaynak, onaylı 19:42 | 'les pauvres soldats sont très affaiblis' (Yarbay Bassett'in raporu) |
 | Sizce Fahreddin Paşa Medineyi bırakmamakla doğru mu yaptı, yoksa emre uyup askerlerini mi kurtarmalıydı? | anlatım | soru |
 | Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım. | anlatım | sabit kapanış |

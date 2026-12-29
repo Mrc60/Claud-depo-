@@ -5,9 +5,9 @@ senaryo_md5: 2a2163bb4b38c625161fce56b5b50173
 - Cümleler Beyoğlu, Sonyel, Köse, Türkmen ve Barlak metinlerinden yeniden açılıp karşılaştırıldı; tablo 201_kaynak_tablosu.md.
 - İlk taslakta sıra yanlıştı: Yüzbaşı Ziya'nın "mezbahane" sözü Paşa'nın "yalnız bir kale değil" cevabından ÖNCE; düzeltildi.
 - İlk taslaktaki "kendisinden değil, askerlerinden söz etti" kaynakta yoktu, çıkarıldı.
-- Tek kaynaklı iki cümle: "tek kelime etmeden geri verdi" ve "zavallı askerler çok güçsüz düştü" (ikisi de Bassett raporu, Sonyel). TEK1 onayı soruluyor. Emrin 13 Ocak'ta verildiği iki kaynakta.
+- Tek kaynaklı iki cümle: "tek kelime etmeden geri verdi" ve "zavallı askerler çok güçsüz düştü" (ikisi de Bassett raporu, Sonyel). TEK1 19:42 onayladı. Emrin 13 Ocak'ta verildiği iki kaynakta.
 - Kullanılmayan çelişkiler: 850 ölü, anlaşma madde sayısı, Ziya'nın hapsedilmesi, iradeyi teslimden önce reddettiği iddiası.
-SONUÇ: TEMİZ (tek kaynaklı iki cümle onaya bağlı)
+SONUÇ: TEMİZ
 
 ## 2. HUKUK
 - Türbeyi havaya uçurma sözü Yüzbaşı Ziya'nın raporuna, 150 sayısı Emin Bey'e dayandırıldı.
