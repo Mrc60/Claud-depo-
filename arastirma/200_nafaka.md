@@ -18,10 +18,10 @@ Yeni görsel TARANMADI (TEK1 onayı bekleniyor). Raporlarda kullanılabilir ger�
 
 ## Vurucu bilgiler
 - Nafaka 1926'dan 1988'e kadar en fazla BİR yıldı (K743 m.144, SS25, AYM26 par.5, BUL s.595) | anahtar: bir yıl
-- "Süresiz" sözünü getiren 6. madde okunduğunda Meclis'te kimse söz istemedi, doğrudan kabul edildi (TUT88 s.413) | anahtar: söz isteyen
+- "Süresiz" sözünü getiren 6. madde okunduğunda Meclis'te kimse söz istemedi, doğrudan kabul edildi (TUT88 s.413) | anahtar: kimse söz istemedi
 - Aynı gün milletvekili Ali Şahin tasarının tümü üzerinde uyardı: "Süresiz nafaka, aile düzenini yıkacaktır" ve sınırlama istedi (TUT88 s.396) | anahtar: Ali Şahin
 - Aynı gün milletvekili Hasan Namal tersini söyledi: mahkemelerin verdiği nafakalar "gülünç denecek kadar az", kusursuz kadın kimseye muhtaç olmasın (TUT88 s.413) | anahtar: gülünç
-- Aynı cümle iki kez AYM'ye gitti: 2012'de "Anayasa'ya uygun", 2026'da "aykırı" dendi (AYM12, AYM26) | anahtar: iki ayrı karar
+- Aynı cümle iki kez AYM'ye gitti: 2012'de "Anayasa'ya uygun", 2026'da "aykırı" dendi (AYM12, AYM26) | anahtar: tersine karar
 - en acı gerçek: iki uçta iki mağdur var. Kusuru olmayan kişi bile ömür boyu ödeyebiliyordu (AYM26 par.27); öte yanda incelenen dosyalarda ortalama nafaka 1.179 lira ve kararların %44'ü hiç ödenmemiş (KDV s.40-41) | anahtar: yüzde kırk dördü
 
 ## Doğrulama
