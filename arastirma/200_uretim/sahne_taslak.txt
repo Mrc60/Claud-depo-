@@ -5,10 +5,10 @@ Kod: Y=yeni gerçek, G=günümüz renkli, T=tekrar, TS=temsilî, B=belge (en faz
 3 eskiden bir yıl | 743 m.144 sayfası | B
 4 1926 Medeni Kanun | c_meclis2_salon (kanunun kabul edildiği bina) | Y G
 5 İsviçreden alındı | 053_hukuk (Ankara Hukuk Mektebi hocaları) | T
-6 Türkiye bir yıl koydu | Ankara 1920ler (SFA022829636 ya da Bankalar) | Y
+6 Türkiye bir yıl koydu | c_meclis2_salon ikinci kadraj (SFA022829636 = 1924 elçilik evleri ve #073 tekrarı, Bankalar = SALT: ikisi elendi) | Y G
 7 ev kadını | 079_kadin1935 | T TS
 8 yalnızca bir yılı vardı | 091_anne_cocuk (1960'lar) | T TS
-9 altmış iki yıl | 107_kadin_isciler | T TS
+9 altmış iki yıl | d_ankara1952 (Ankara, 1952, Basın Yayın Gn. Md., kısıtlama yok, tekrar değil) | Y
 10 1988 hükümet | 157_ozal kadrajda Atatürk tablosu ve tanınan siyasetçi: KULLANILMAZ; a_1988_aile (1988) | Y TS
 11 süresiz olarak | tutanak s.413 | B
 12 Mecliste kimse söz istemedi / iki vekil | konunun gerçek görseli YOK (vekil fotoğrafı bulunamadı); meclis salonu ikinci kadraj
@@ -25,3 +25,4 @@ Kod: Y=yeni gerçek, G=günümüz renkli, T=tekrar, TS=temsilî, B=belge (en faz
 23 AYM 2026 iptal | 152_aym_bina ile aynı foto: ikinci kadraj ya da RG sayfası
 24 hak kalkmadı / 2027 | b_adliye2003 | Y G
 25 soru | 152_dugun_1930lar_kibris | T TS
+Tur 5: 1988 milletvekili araması cevaplı ve boş; Şahin ve Namal fotoğrafı bulunamadı.
