@@ -1467,3 +1467,4 @@ ONAY 180 Fortepan tekrar denemesi 3: TEK1 01:39 "Tekrar bak". Hesap: 3
 - ONAY 199 yayın planı: TEK1 29.12 01:00 "Bu akşam 19.50 (Önerilen)" (soru kartı; 29.12 19:50, 5 platform). Hesap: 3
 - 29.12.2026 01:01 (Hesap 3) #199 Zernio'da planlandı: 29.12 19:50, 5 platform, gönderi 6b32dc1ddb23e72c3b5d7537; 19:57 TikTok yorumu ve kontrol görevi kuruldu. Hesap: 3
 - 29.12.2026 06:57 (Hesap 3) #198 yayında, 5 platform: YT https://www.youtube.com/watch?v=BOhmlSXTP-s · TT https://www.tiktok.com/@siradan.degil/video/7724568373375421703 · IG https://www.instagram.com/reel/DhhJvmMtVdH/ · FB https://www.facebook.com/reel/1182403120831858 · Pin https://www.pinterest.com/pin/278097345739101485/ · TikTok kapanış sorusu 06:57 görevinde. Hesap: 3
+- 29.12.2026 09:34 (Hesap 3) TEK1 09:32 "Sıradaki içerik": 4 konu kartla sunuluyor (nafaka, 147'ler, alaturka yasağı, hac 1947). kontrol.py fikir 0 hata. Araştırma başlamadı. Hesap: 3
