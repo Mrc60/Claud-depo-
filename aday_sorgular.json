@@ -1,61 +1,26 @@
 {
  "bolum": "200",
- "tur": 3,
+ "tur": 4,
  "min_w": 500,
  "sorgular": [
-  "Türkiye Büyük Millet Meclisi binası",
-  "Turkish old man portrait",
-  "Turkish lira coins",
   "Turkey woman 1950s black and white",
-  "Constitutional Court of Turkey"
+  "Turkish wedding couple 1940s",
+  "Women washing clothes Turkey",
+  "Ankara 1926",
+  "elderly woman alone window"
  ],
  "incele": [
-  "File:Ankara Adalet Sarayı - Sıhhiye.jpg",
-  "File:Ankara Palace of Justice in 2003 01.jpg",
-  "File:Bahar (2599760344).jpg",
-  "File:Tarlabaşı, İstanbul (12984576033).jpg",
-  "File:Tarlabaşı, İstanbul (12984439265).jpg",
-  "File:Tarlabaşı, İstanbul (12984854044).jpg",
-  "File:İstanbul sokaklarından portreler, 1980’ler - Portraits from streets of İstanbul, 1980s - Flickr - Salt Research.jpg",
-  "File:Turks Manisa 1923.jpg",
-  "File:İstanbul Adalet Sarayı.jpg"
+  "File:Cumhuriyet Müzesi (II. Türkiye Büyük Millet Meclisi Binası), 2023 33.jpg",
+  "File:Lira Turkey.jpeg"
  ],
  "indir": [
   {
-   "file": "File:Ankara Adalet Sarayı - Sıhhiye.jpg",
-   "ad": "b_sihhiye"
+   "file": "File:Cumhuriyet Müzesi (II. Türkiye Büyük Millet Meclisi Binası), 2023 33.jpg",
+   "ad": "c_meclis2_salon"
   },
   {
-   "file": "File:Ankara Palace of Justice in 2003 01.jpg",
-   "ad": "b_adliye2003"
-  },
-  {
-   "file": "File:Bahar (2599760344).jpg",
-   "ad": "b_bahar"
-  },
-  {
-   "file": "File:Tarlabaşı, İstanbul (12984576033).jpg",
-   "ad": "b_tarla1"
-  },
-  {
-   "file": "File:Tarlabaşı, İstanbul (12984439265).jpg",
-   "ad": "b_tarla2"
-  },
-  {
-   "file": "File:Tarlabaşı, İstanbul (12984854044).jpg",
-   "ad": "b_tarla3"
-  },
-  {
-   "file": "File:İstanbul sokaklarından portreler, 1980’ler - Portraits from streets of İstanbul, 1980s - Flickr - Salt Research.jpg",
-   "ad": "b_cocuklar"
-  },
-  {
-   "file": "File:Turks Manisa 1923.jpg",
-   "ad": "b_manisa1923"
-  },
-  {
-   "file": "File:İstanbul Adalet Sarayı.jpg",
-   "ad": "b_caglayan_ic"
+   "file": "File:Lira Turkey.jpeg",
+   "ad": "c_lira"
   }
  ]
 }

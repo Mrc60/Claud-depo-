@@ -1,7 +1,7 @@
 # #200 Süresiz nafaka — araştırma notu (Claude raporu, Hesap 3, 29.12.2026)
 
 ## Görsel özeti
-Yeni görsel TARANMADI (TEK1 onayı bekleniyor). Raporlarda kullanılabilir gerçek görsel yok denecek kadar az. Depo taraması (episodes başlıkları + YEDEK.md, 29.12): konuya yakın 10 tekrar adayı, büyük boy AÇILMADI: 126/150 İstanbul'da boşanma davası (ABD Konsolosluk Mahkemesi), 053 Ankara Hukuk Mektebi hocaları (Atatürk var mı bakılacak), 137 düğün 1937, 126 düğün 1930'lar (Atatürksüz kopya), 152 düğün Lefkoşa 1930'lar, 107 kadın işçiler 1937, 157 Turgut Özal, 058/150/152 AYM binası, 150/152 günümüz mahkeme salonları (renkli). Belge adayı: 743 m.144 (1926), tutanak s.396 (1988), RG 30.9.2026. Gereken sahne: ~15-18.
+3 tur Commons + depo taraması (29.12): 129 aday, 19 kullanılabilir (4 belge), 108 elendi (alakasız, tekrar, SALT, düşük çözünürlük, Atatürk'lü düğün), 2 bakılacak (II. Meclis salonu, lira banknotları). Yeni ve tekrar olmayan: Bursa adliyesi, Ankara adliyesi (2003, 2013), Çağlayan iç, 1988 Karapınar ailesi. Tekrar: boşanma davası, hukuk hocaları, düğün 1937, Lefkoşa çifti, kadın işçiler, AYM, 3 mahkeme salonu. Belge: 743 m.144, tutanak s.396 ve s.413, RG 30.9.2026. Gereken ~24 sahne; ek arama ses beklenirken sürüyor.
 
 ## Kaynaklar (KIS = kaynak — ben okudum)
 - K743 = 743 sayılı Türk Kanunu Medenisi, 17.2.1926, m.144 (TBMM kanun metni) — ben okudum (madde)
