@@ -2,7 +2,7 @@
  "series": "Sıradan Değil",
  "voice": "ana",
  "takip_cagrisi": false,
- "surum": 1,
+ "surum": 2,
  "acilis_y": 360,
  "episode": 200,
  "slug": "nafaka",
@@ -198,9 +198,9 @@
     "hiz": 0.5,
     "genis": true,
     "kirp": [
-     0.2874,
+     0.2933,
      0.0,
-     0.7126,
+     0.7067,
      1.0
     ],
     "odak_y": 0.5,
@@ -762,9 +762,9 @@
     "hiz": 1.0,
     "genis": true,
     "kirp": [
-     0.0708,
+     0.0752,
      0.0,
-     0.8292,
+     0.8248,
      1.0
     ],
     "odak_y": 0.5,
@@ -939,9 +939,9 @@
     "hiz": 1.0,
     "genis": true,
     "kirp": [
-     0.3617,
+     0.3714,
      0.0,
-     0.6383,
+     0.6286,
      1.0
     ],
     "odak_y": 0.5,

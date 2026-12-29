@@ -36,7 +36,7 @@ if __name__=='__main__':
     for n in(0,1):
         W=Image.new('RGB',(4*300,3*600),'#222');d=ImageDraw.Draw(W)
         for i,s in enumerate(S[n*12:n*12+12]):
-            im=Image.open('/tmp/200/k/'+s[2]+'.jpg').convert('RGB');x,y,cw,ch=kut(s);z=0 if 'B' in s[4] else .06
+            im=Image.open('/tmp/200/k/'+s[2]+'.jpg').convert('RGB');x,y,cw,ch=kut(s);z=0 if 'B' in s[4] else 0
             x+=cw*z;y+=ch*z*(0.05 if s[2]=='kibris' else 1);cw*=1-2*z;ch*=1-2*z
             a=im.crop((int(x),int(y),int(x+cw),int(y+ch))).resize((280,498),Image.LANCZOS);X,Y=i%4*300+10,i//4*600+5
             W.paste(a,(X,Y));d.rectangle((X,Y,X+58,Y+44),fill='#c00');d.text((X+6,Y+2),str(n*12+i+1),font=ft,fill='white')

@@ -49,6 +49,6 @@ i=0;assert len(sen)==len(cap)
 for g in segs:
     m=len(g['caption'].split());g['say']=' '.join(sen[i:i+m]).replace('~',' ');i+=m
 d=json.load(open('episodes/199_refah.json'));eski=set(d)
-d.update(surum=1,acilis_y=int(__import__('os').environ.get('AY','560')),episode=200,slug='nafaka',title='Süresiz nafaka: 1 yıldan ömür boyuna',acilis='ÖMÜR BOYU\nNAFAKA',notlar=[],sources=KAY,dis_ses={'file':'assets/ses/200_nafaka.mp3','kesimler':kes},segments=segs)
+d.update(surum=2,acilis_y=int(__import__('os').environ.get('AY','560')),episode=200,slug='nafaka',title='Süresiz nafaka: 1 yıldan ömür boyuna',acilis='ÖMÜR BOYU\nNAFAKA',notlar=[],sources=KAY,dis_ses={'file':'assets/ses/200_nafaka.mp3','kesimler':kes},segments=segs)
 for q in('youtube_title','youtube_description'):d[q]=d['title']
 print('anahtar farkı',eski^set(d));json.dump(d,open('episodes/200_nafaka.json','w'),ensure_ascii=False,indent=1)
