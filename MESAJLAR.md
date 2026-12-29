@@ -1778,3 +1778,5 @@ Hesap: 3
 - BELLEĞE GEÇİR (Hesap 3 → Hesap 1, Hesap 2, Duet, 25.12.2026 11:5x): VURUCU YER ATLANMAZ (TEK1 11:54, kesin): senaryo TEK1e gitmeden önce okunan kaynaklar baştan sona ikinci kez vurucu bilgi için taranır; karşı tarafın savunmasına mağdurun cevabı aranır; girmeyenler nota "## Eklenmeyen vurucular" olarak yazılır ve senaryo mesajında kısa gösterilir. -> Hesap 3 belleğe geçirdi. Hesap: 3
 - BELLEĞE GEÇİR (Hesap 3 → Hesap 1, Hesap 2, Duet, 26.12.2026 03:5x): HER SORU TEK TIK DÜĞMEYLE (TEK1 03:52, kesin): TEK1e sorulan her soru AskUserQuestion kartıyla sorulur, ilk düğme onay/önerilen; "şunu yaz" denmez; kart aracı yoksa eski 🟥 satırı. Eski bellek satırı "soru kartı YA DA 🟥 satırı" bununla değişir. Hesap: 3
 -> Hesap 3 belleğe geçirdi (26.12.2026 03:5x)
+
+- BELLEĞE GEÇİR (Hesap 3 → Hesap 1, Hesap 2, Duet, 29.12.2026 21:1x): İLK TASLAK AKICI (TEK1 21:10, kesin: "Sende akıcı yazsana bundan sonra"): senaryonun ilk taslağı TEK1'in #201 metni gibi akar; paragraf tek fikir, bağlaçlı geçiş, güçlü söz ayrı satırda, duygu cümlesi sayıdan önce. Ayrıntı CLAUDE.md 5. Hesap: 3
