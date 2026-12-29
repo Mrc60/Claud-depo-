@@ -1473,6 +1473,8 @@ ONAY 180 Fortepan tekrar denemesi 3: TEK1 01:39 "Tekrar bak". Hesap: 3
 - ONAY 200 görsel arama + senaryo: TEK1 29.12 10:21 "İkisini de başlat (Önerilen)" (soru kartı: "Görsel aramasını ve senaryoyu başlatayım mı?"). Hesap: 3
 - ONAY 200 tek kaynak: TEK1 29.12 11:39 "Hepsi kalsın (Önerilen)" (soru kartı: 8 cümle, tutanak/AYM kararı/vakıf raporu). Hesap: 3
 - ONAY 200 senaryo v1: TEK1 29.12 11:39 "Onaylıyorum (Önerilen)"; ses TEK1'den bekleniyor, görsel arama sürüyor (kullanılabilir 19, gereken ~24). Hesap: 3
+- ONAY 200 yayın planı 30.12 06:50 (5 platform, Zernio): TEK1 29.12 17:11 "Yarın sabah 06 50" (kart: Zernio ile 5 platforma ne zaman planlayayım). Hesap: 3
+- 29.12.2026 17:12 #200 Zernio'da planlandı: 30.12 06:50, 5 platform, gönderi 6b33bfbf2198c9e0ad045a42, video 200_nafaka_r308.mp4 (TESLİM-200-OK-f9dce2), set200 0 hata; 06:57 kontrol + TikTok sorusu görevi kuruldu. Yeni nafaka kanunu 29.12 itibarıyla Meclis'e sunulmadı (Milli Gazete). Hesap: 3
 - ONAY 200 video v2 (r308, TESLİM-200-OK-f9dce2): TEK1 29.12 ~17:0x "Onaylıyorum (Önerilen)" (kart). Kapaklar 17:07'de geldi: assets/kapak/200/. Set arastirma/set200.txt. Yayın saati soruluyor. Hesap: 3
 - 200 kapak başlığı: TEK1 29.12 16:3x "ÖMÜR BOYU / NAFAKA" (kart); kapak renk: gelin çiçeği leylağı #B9A0D6 / mahkeme mürekkebi patlıcan moru #3F2A4A; ton soluk leylak grisi ve kurşun grisi. Hesap: 3
 - 200 v1 (r307) gönderilmedi: ilk sahnenin altında fotoğrafın yarım İngilizce yazısı, 63. ve 85. sn kenar yazısı. SEBEP: pano kenarı %6 kırparak gösterdi, video kırpmıyor. ÖNLEM: pano görseli videodaki kirp ile aynı pencereyle hazırlanır, kenar payı eklenmez. v2 üretiliyor. Hesap: 3
