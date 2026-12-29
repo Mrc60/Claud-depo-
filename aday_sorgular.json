@@ -1,26 +1,30 @@
 {
  "bolum": "200",
- "tur": 4,
+ "tur": 5,
  "min_w": 500,
  "sorgular": [
-  "Turkey woman 1950s black and white",
   "Turkish wedding couple 1940s",
-  "Women washing clothes Turkey",
-  "Ankara 1926",
-  "elderly woman alone window"
+  "elderly woman alone window",
+  "Türkiye milletvekili 1988",
+  "Swiss Civil Code"
  ],
  "incele": [
-  "File:Cumhuriyet Müzesi (II. Türkiye Büyük Millet Meclisi Binası), 2023 33.jpg",
-  "File:Lira Turkey.jpeg"
+  "File:Turkije, Ankara, SFA022829636.jpg",
+  "File:Bankalar Street, Ankara (13080311644).jpg",
+  "File:Atatürk Boulevard, Great Theatre (Ankara Opera House), 1952 (17051400276).jpg"
  ],
  "indir": [
   {
-   "file": "File:Cumhuriyet Müzesi (II. Türkiye Büyük Millet Meclisi Binası), 2023 33.jpg",
-   "ad": "c_meclis2_salon"
+   "file": "File:Turkije, Ankara, SFA022829636.jpg",
+   "ad": "d_ankara_evler"
   },
   {
-   "file": "File:Lira Turkey.jpeg",
-   "ad": "c_lira"
+   "file": "File:Bankalar Street, Ankara (13080311644).jpg",
+   "ad": "d_bankalar"
+  },
+  {
+   "file": "File:Atatürk Boulevard, Great Theatre (Ankara Opera House), 1952 (17051400276).jpg",
+   "ad": "d_ankara1952"
   }
  ]
 }
