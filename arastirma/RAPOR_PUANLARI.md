@@ -442,3 +442,11 @@ Not: Berç Türker'in "bu çocuklar kurtulurdu" sözünü hiçbir rapor vermedi,
 4. Genspark 7 — temkinli ve dürüst; 1926 kanun metnini açamadı
 5. Manus — sadece özet geldi, puanlanmadı
 Not: Hasan Namal'ın "gülünç denecek kadar az" sözünü hiçbir rapor vermedi, tutanakta bulundu.
+
+## Tur: #201 Medine müdafaası (29.12.2026, 5 rapor; kaynaklar açılıp karşılaştırıldı)
+1. Superagent (Base44) 9 — iradenin teslimden sonra verildiğini ve TDV yazarı ile Beyoğlu'nun aynı kişi olduğunu buldu; "850 asker öldü" bilgisini Köse'den aldı, Sonyel'deki aynı raporda "can çekişiyordu" yazıyor
+2. Genspark 8,5 — 7, 10, 13 Ocak ayrımı ve Haydar Molla çelişkisi doğru; temkinli; sivil tahliyede 25.000+ rakamını bulamadı
+3. ChatGPT 7,5 — 28.200 tahliye rakamı ve "850 ölü değil hasta" uyarısı doğru; 7 Ocak şartnamesini belirsiz saydı, yanlış
+4. Perplexity 6 — genel çerçeve doğru; Emin Bey'in sözünü 6 Kasım'a koydu (doğrusu 26 Aralık); çok sayıda popüler site
+5. Manus — sadece özet geldi, puanlanmadı
+Not: Paşa'nın teslimden sonra "zavallı askerler çok güçsüz düştü" sözünü hiçbir rapor vermedi, Sonyel'de bulundu.

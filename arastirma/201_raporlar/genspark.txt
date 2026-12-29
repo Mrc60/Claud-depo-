@@ -1,0 +1,224 @@
+Genspark tarih araştırması raporu — OpenAI modeli  
+Bu oturumda modelin sürüm adı gösterilmiyor.
+
+1) Kısa özet
+
+Medine’yi 1916’da savunmak ile 1918’de ateşkes emrinden sonra savunmayı sürdürmek aynı karar değildi. Fahreddin Paşa ilkinde Osmanlı ordusunun görevlendirdiği komutandı. İkincisinde İstanbul’dan bildirilen teslim talimatını uygulamadı; emrin güvenilirliği, kime teslim olacağı ve kutsal şehri hangi yetkiye dayanarak bırakabileceği konusunda itiraz etti. Bir yandan da garnizonda gıda sıkıntısı ve salgın vardı. Belgeler bu iki olguyu birlikte destekliyor; kararın kahramanlık mı, itaatsizlik mi olduğu ise hangi sorumluluğa öncelik verildiğine bağlı bir değerlendirme. Mondros metni, madde 16 · Süleyman Beyoğlu, s. 430–447 · Salâhi R. Sonyel, s. 333–364, 369–371
+
+Açılış için üç doğrulanmış bilgi:
+
+1. Mondros’un 16. maddesinde “Medine”, “İngilizlere” veya “Emir Ali’ye” yazmıyordu. Hicaz dâhil beş bölgedeki garnizonların en yakın İtilaf komutanına teslimi isteniyordu. Bu ifadenin Medine’de kime karşılık geldiği ayrı bir anlaşmazlığa dönüştü. ABD diplomatik belge yayını · İngiliz metin neşri · Sonyel, s. 333–334, 364
+2. “72 gün”, şehrin devir tarihini değil, Paşa’nın çıkarıldığı tarihi verir. 30 Ekim’den 7 Ocak’taki anlaşmaya 69, 10 Ocak’ta Paşa’nın çıkarılmasına 72, 13 Ocak’ta Emir Abdullah’ın şehre girişine 75 takvim günü geçti. Beyoğlu, s. 449, 454–458 · Hasan Barlak, s. 35–39
+3. Paşa’nın ayrılışı halka kendi isteğiyle olmuş gibi duyuruldu. Beyoğlu’nun aktardığı tamim böyle söylüyordu; teslimi anlatan kaynaklar ise Osmanlı subaylarının onu istemediği hâlde götürdüğünü bildiriyor. Burada resmî duyuru ile olay anlatımı aynı şey değil. Beyoğlu, s. 456–457 · TDV, s. 88 · Barlak, s. 35–37; tanıklıkların aktarımı
+
+Kaynak işaretleri: Okudum, bağlantıdaki metni veya belirtilen pasajı açıp inceledim demektir. Aktarım, dayanak belgenin veya hatıratın kendisini değil, adı verilen yazarın neşrini, çevirisini ya da özetini incelediğim anlamına gelir. Tek kaynak etiketli bilgiler ya tek metne ya da farklı yayınlarda tekrarlanan aynı tanıklığa dayanır. Bir belgenin iki ayrı neşrini iki bağımsız olay tanıklığı saymadım.
+
+Genspark’ın ayrı Derin Araştırma ajanını bu sohbetten başlatmak ücretli üyelik gerektiriyor; o ajan için görev oluşturulmadı. Aşağıdaki araştırmayı doğrudan bu sohbette yaptım. Ayrı ajanla çalışmak için ücretli üyeliğe geçerek bu sohbetten başlatabilir veya Derin Araştırma sayfasındaki üyelik adımlarını izleyebilirsiniz.
+
+2) Fahreddin Paşa kimdi?
+
+Ömer Fahreddin, 1868’de, bugün Bulgaristan’da bulunan Rusçuk’ta doğdu. Asıl adı Ömer’di; Soyadı Kanunu’ndan sonra Türkkan soyadını aldı. Kurmay subaydı; savaş sırasında 12. Kolordu ve 4. Ordu komuta kademesinde görev yaptı. 4. Ordu Komutanı Cemal Paşa, Mekke Emiri Şerif Hüseyin’in ayaklanmaya hazırlandığı haberleri üzerine onu Medine’ye gönderdi. TDV, 28 Mayıs 1916’yı gönderilme, 31 Mayıs’ı varış tarihi olarak ayırır. Sonyel 31 Mayıs’ı Medine’ye gidiş tarihi olarak verir; Beyoğlu ise aynı günü gönderilme için kullanır. Shorts’ta en güvenli ifade “Mayıs 1916’nın sonunda Medine’ye gönderildi”. TDV’ye göre 15 Temmuz 1916’da Hicaz Kuvve-i Seferiyyesi komutanlığına tayin edildi; görevi Medine ve çevresinin askerî savunmasını yürütmekti. TDV, s. 87–88; okudum · Sonyel, s. 333, dn. 2; okudum · Beyoğlu, s. 428–429; Cemal Paşa hatıratı Beyoğlu üzerinden aktarım
+
+3) Kuşatmanın başlangıcı — sayı tablosu
+
+Şerif Hüseyin ve oğullarının yürüttüğü ayaklanmada, Medine çevresindeki demiryolu ve telgraf bağlantılarına yönelik ilk hareketler 3 Haziran 1916’da başladı; 5–6 Haziran gecesi Medine karakollarına yapılan saldırı püskürtüldü. Bu tarihler, Şerif Hüseyin’in 27 Haziran tarihli beyannamesinden farklı olayları gösterir. Birleşik Krallık, Hüseyin’e siyasi ve maddi destek verdi; İngiliz subayları Haşimi kuvvetleriyle çalıştı. Emir Ali ve Emir Abdullah Medine cephesinde öne çıktı. T. E. Lawrence İngiliz irtibat subaylarından biriydi; onu bütün kuşatmanın komutanı gibi göstermek yanıltıcı olur. Hicaz demiryoluna ve istasyonlara tekrarlanan baskınlar garnizonun Suriye ile ikmal ve haberleşmesini giderek daralttı. TDV, s. 87–88; okudum · Beyoğlu, s. 428–432; okudum · Barlak, s. 23–29; okudum · Şerif Hüseyin’in beyannamesinin 1917 neşri, Library of Congress; katalog kaydını okudum
+
+| Dönem | Kaynağın saydığı grup | Rakam ve sınırı |
+|---|---|---|
+| Haziran 1916 | Hicaz’daki Osmanlı kuvvetleri | Yaklaşık 15.000; Medine şehir garnizonu veya sivil nüfus değildir. TDV, s. 88 · Beyoğlu, s. 429 |
+| 1917 sonu | Medine’de sayılan bazı birlikler | 3.000 kişi iki piyade alayının altı taburunda; ayrıca dört yüzer değil, yüzer kişilik dört hecin süvari bölüğü ve 150 katırlı birlik mensubu. Başka birimler de listelenir; bunları tam garnizon toplamı diye vermeyin. Tek kaynak 1: Kıcıman, s. 103; Şentürk üzerinden aktarım. Şentürk, s. 157 |
+| Kasım 1918 | Medine kuvvetleri / daha geniş Hicaz garnizonu | Beyoğlu 519 subay, 10.140 er verir. Sonyel’in aktardığı, Ali Necib’e dayanan İngiliz raporu Tebük–Medine arasının tamamı için 550 subay, yaklaşık 11.000 er, 53 sivil memur verir. Kapsamlar aynı değildir; 53 memur şehrin sivil nüfusu değildir. Beyoğlu, s. 458–459 · Sonyel, s. 369, İngiliz raporu aktarımı |
+| 1917 ilkbaharı | Şehirden ayrılan yerli halk | TDV 3.000–4.000 kişi bildirir. Tek kaynak 2: Bu tahmini doğrulayan bağımsız sevk cetveli bulunamadı. Bu sayı şehirde kalan sivil nüfus veya bütün savaş boyunca ayrılanların toplamı değildir. TDV, s. 88 |
+
+4) Kutsal emanetler
+
+Karar, sevk ve refakat ayrı ayrı belgeleniyor. Cemal Paşa’nın Mart 1917’deki ilk talimatı, Medine’nin askerî tahliyesiyle birlikte emanetlerin de alınmasını öngörüyordu. Şehrin tamamen boşaltılmasından vazgeçildi; eşyanın seçimi ve sevki sürdü. Fahreddin Paşa ile Şeyhülharem Zîver Bey seçim ve nakil sürecinde yer aldı. Şentürk’ün okuduğum belge neşrine göre ana sevk 17 Nisan 1917’de Medine’den trenle çıktı ve 24 Nisan gecesi Şam’dan İstanbul yönüne hareket etti. Zîver Bey’in refakati dönem telgraflarında açıkça geçer. Şentürk’ün verdiği 3–4 Mayıs İstanbul varışı ise yol süresinden çıkarılmış bir tahmindir, kesin teslim tarihi değildir. Osmanlı Arşivi belgelerini bağımsız açmadım; burada Şentürk üzerinden aktarım söz konusu: A.VRK. 810/18, A.VRK. 810/16-1, TŞR. HL 5/145. Şentürk, s. 165–172; okudum · TDV, s. 88; naklin genel çerçevesi
+
+“30 parça”, “745 kayıt” ve “2.000 asker” aynı düzeyde kanıtlanmış sayılar değil. TDV 30 parça ve 2.000 asker der. Şentürk’ün incelediği Topkapı Sarayı Müzesi Kütüphanesi, Y.Y. 827 numaralı defterde ise nisan ve eylül sevkleriyle ilişkili kayıtların yanı sıra mücevherli eşya, şallar, bir perde ve 560 yazma eser dâhil 745 sıra numarası vardır. Bir başka nüsha Vakıflar Genel Müdürlüğü Arşivi, 1997 numarada gösterilir. 745, tek trene yüklenen eşyanın sayısı değildir. Zîver Bey’in refakati belgelenmiştir; 2.000 kişilik muhafız birliğinin sevk emri veya mevcudu görülmedi. Videoda bu sayıyı kullanmayın. TDV, s. 88; okudum · Şentürk, s. 182–186, 232–236; defter aktarımı
+
+Topkapı’nın üçüncü avlusundaki Has Oda bugün Mukaddes Emanetler Dairesi. Ancak 1917’de gelen Medine grubu, oradaki bütün koleksiyonla aynı değildir. Dönem envanterindeki Medine eşyasının bir bölümü Hazine ve kütüphane kayıtlarında da izlenir. Belirli bir nesneyi “Fahreddin Paşa’nın getirdiği ve bugün vitrinde duran eşya” diye göstermek için nesnenin envanter numarasını ve güncel teşhir kaydını eşleştirmek gerekir. Millî Saraylar, Topkapı Sarayı; okudum · Şentürk, s. 13–19, 185–205, 232–236; okudum
+
+5) Halkın çıkarılması
+
+1917 ilkbaharında kısmi tahliye uygulandı. İstanbul’un ve 4. Ordu’nun gündemindeki tam askerî tahliye gerçekleşmedi; buna karşılık sivillerin bir bölümü şehirden ayrıldı. Osmanlı’nın atadığı Mekke Emiri Şerif Ali Haydar Paşa ve ailesi trenle Şam yönüne gitti. Mısır ordusundan Albay Sadık Yahya, savaşın hemen ardından hazırladığı raporda, Fahreddin Paşa’nın abluka altındaki halka Suriye’ye göç etmeyi önerdiğini, birçok kişinin ağır eşyasını kilitli ev ve dükkânlarda bıraktığını anlatır. Askerî ihtiyaç için alınan malların kayda geçirildiğini de söyler. Bu, Sadık Yahya’nın bildirdiği uygulamadır; her mal sahibine ödeme yapıldığını kanıtlamaz. Şentürk, s. 163, 165–170; dönem telgrafları aktarımı · TDV, s. 88 · Sonyel, s. 366–367; Sadık Yahya aktarımı
+
+Belgeli mağduriyet, insanların evlerini ve taşıyamadıkları mallarını geride bırakması ve bunların bir bölümünün sonradan yağmalandığına ilişkin rapordur. Ancak tahliye edilen herkesin gönüllü gittiği de, herkesin zorla çıkarıldığı da incelenen metinlerden söylenemez. Sayısı, güzergâhı ve yaşadıkları doğrulanmış sıradan bir Medineli aileyi tespit edemedim. Sonyel, s. 366–367 · Beyoğlu, s. 458; aynı yağma raporunun aktarımı, bağımsız ikinci tanık değil
+
+6) Açlık ve hastalık
+
+- Tayın: Şentürk’ün Kıcıman’dan aktardığına göre 9 Haziran 1918’de un istihkakı 200 grama, ağustosta 100 grama indi. Beyoğlu’nun aktardığı 2 Ocak 1919 tarihli Yüzbaşı Ziya raporunda, aralık sonundaki günlük yiyecek 80 gram un, bir miktar hurma ve pirinç, bazen az et olarak anlatılır. Bunlar farklı tarihler ve kaynaklardır; 80 gram toplam yiyecek değil, un miktarıdır. Şentürk, s. 162, dn. 312–315; Kıcıman ve ATASE aktarımı · Beyoğlu, s. 440–442; Ziya raporu aktarımı
+- Çekirge: 7 Haziran 1918’de çekirgenin gıda olarak tüketilmesini isteyen bir günlük emir yayımlandığı, Kıcıman ve Kandemir’e dayanan aktarımda geçer. Açtığım Şentürk metnindeki kısa bölüm: “Çekirgenin serçe kuşundan ne farkı var? Yalnız tüyü yok…” Bu, 1918 tarihli emrin aslından değil, Şentürk’ün neşrettiği parçadan alıntıdır. Tam emir metnini veya özgün nüshasını açamadım; çekirgenin kaç kişiye ne sıklıkla verildiği de doğrulanmadı. Tek kaynak 3: Okunan metin Şentürk; işaret ettiği hatıratlar Kıcıman, s. 180–182 ve Kandemir, s. 128–130. Şentürk, s. 162, dn. 312
+- Hastalık ve kayıp: Yüzbaşı Ziya, hastanelerin dolu olduğunu ve askerlerin çoğunun İspanyol gribinden etkilendiğini bildirdi. Sonyel’in neşrettiği İngiliz raporu da gribi ve ölümleri kaydeder. İskorbüt aynı neşirde, salgından önce görülen hastalıklar arasında sayılır; tek kaynak 4. Kaymakam Emin Bey’in toplantıda dile getirdiği günde 150 ölüm, bir katılımcının kriz anındaki beyanıdır; sayım cetveli değildir. Sonyel’deki İngiliz raporunda sahile sevk sırasında yaklaşık 100 erin öldüğü belirtilir; bu ayrı bir dönem ve gruptur, tek kaynak 5. Mütareke sonrasına ait güvenilir toplam ölüm sayısı çıkarılamadı. Beyoğlu, s. 440–447 · Sonyel, s. 369–371; İngiliz raporu ve Dr. Şevket’in notları aktarımı · Barlak, s. 35; Emin Bey için aynı hatırat zinciri
+
+7) Teslim emirleri — tarih tablosu
+
+Mondros 30 Ekim 1918’de HMS Agamemnon’da imzalandı; çatışmaların durması için belirlenen zaman 31 Ekim öğleydi. Açıp okuduğum İngiliz metin neşrinde 16. madde şöyledir:
+
+“Surrender of all garrisons in Hedjaz, Assir, Yemen, Syria, and Mesopotamia to the nearest Allied Commander; and the withdrawal of troops from Cicilia, except those necessary to maintain order, as will be determined under Clause V.”
+
+Türkçesi: Hicaz, Asir, Yemen, Suriye ve Mezopotamya’daki bütün garnizonlar en yakın İtilaf komutanına teslim olacak; Kilikya’dan ise beşinci madde uyarınca düzeni sağlamak için gerekli kuvvetler dışındaki birlikler çekilecekti. İngiliz metin neşri, PDF s. 2; okudum · Edward House’un 1918 telgrafı, FRUS, belge 368; okudum
+
+| Tarih | Gönderen, kanal ve talep | Paşa’nın tepkisi / kanıt durumu |
+|---|---|---|
+| 30–31 Ekim 1918 | Sadrazam ve Harbiye Nazırı Ahmed İzzet Paşa imzalı genel telsiz bildirimi. Beyoğlu ilk neşri 30 Ekim akşamına, Sonyel Medine komutanına gönderilen bildirimi 31 Ekim’e tarihler. | İlk bildirim ile teslim talimatının tekrarlarını tek telgraf gibi göstermemek gerekir. Her iki çalışmada da Paşa’nın haberi aldığı ve yakınındaki subaylarla paylaştığı anlatılır. Beyoğlu, s. 430–431 · Sonyel, s. 333, dn. 3 |
+| 4 Kasım | Beyoğlu’na göre İngiliz Yüzbaşı Garland, Yenbu telsiziyle şartları iletti. TDV de Kızıldeniz’deki bir İngiliz torpidosundan bildirim yapıldığını anlatır. | Paşa İngiliz kanalıyla gelen habere güvenmedi ve teslim olmadı. 16. maddenin ilk İngiliz iletisinde bulunup bulunmadığı kesin değil: TDV bildirildiğini söyler; Sonyel, Paşa’nın sonradan o nüshada madde 16’nın bulunmadığını anlattığını aktarır. Beyoğlu, s. 431–432 · TDV, s. 88 · Sonyel, s. 363–364 |
+| 6 Kasım emir; 8 Kasım Medine’ye ulaşması | Ahmed İzzet Paşa, Port Said üzerinden şifreli teslim talimatı gönderdi. Beyoğlu’nun yayımladığı metin, garnizonların “en yakın itilâf kumandanına teslimi” gerektiğini belirtir. | Paşa iletim biçimi ve şifrenin güvenliği konusunda kuşku duydu; emri yerine getirmedi. Aktarım: ATASE 6/13962, Kls. 5102, Dosya 24; Osmanlı Arşivi BEO, Hariciye, gelen, 341321, Beyoğlu üzerinden. Beyoğlu, s. 432–433 · Şentürk, s. 162; Kıcıman aktarımı |
+| Kasım sonu–Aralık başı | İngiliz makamları İstanbul’dan emrin tekrarlanmasını ve muhatabın Emir Ali olarak belirtilmesini istedi. Beyoğlu 28 Kasım ve 26 Aralık tekrarlarını not eder; Şentürk 30 Kasım tarihli bir talimatı aktarır. İngilizler ayrıca İstanbul’a süre ve yaptırım baskısı yaptı. | Paşa, Emir Ali’ye teslimi kabul etmedi. Yayınlarda İngilizlerin verdiği son gün için 15 ve 16 Aralık geçer; tek bir ültimatom tarihiymiş gibi kullanmayın. Sonyel, s. 333–346 · Beyoğlu, s. 433, 438–440 · Şentürk, s. 163 |
+| 18–19 Aralık; 24 Aralık dönüş | Harbiye Nazırı Abdullah Paşa’nın talimatını taşıyan Topçu Yüzbaşı Ziya Bey, 18 Aralık’ta ileri mevziye ulaştı; Beyoğlu Paşa’yla görüşmeyi 19 Aralık gece yarısına tarihler. Ziya 24 Aralık’ta Medine dışındaki karargâha döndü. | Paşa, Medine’nin statüsü nedeniyle ancak padişah iradesiyle teslim olabileceğini söyledi. TDV’nin “yüzbaşıyı hapsetti” anlatısıyla, Ziya’nın görüşmelerini ve geri dönüşünü tarihleyen Beyoğlu ve Sonyel uyuşmaz. Kısa süreli alıkonma ihtimali dışlanamaz; “Ziya’yı hapsetti” kesin olgu olarak kullanılamaz. Beyoğlu, s. 439–442 · Sonyel, s. 346–347, 364; İngiliz kayıtları aktarımı · TDV, s. 88 |
+| Ocak 1919: Haydar Molla ve padişah iradesi | Adliye Nazırı Haydar Molla, Sultan Mehmed Vahdeddin’in iradesini taşıyan heyetin başıydı. Sonyel’in İngiliz kayıtlarında heyet 3 Ocak’ta Port Said’de; Bassett’in tanıklığında Haydar iradeyi Paşa’ya teslimden sonra, 13 Ocak’ta Bi’r-i Derviş’te verdi. | Gerçek kaynak çelişkisi: Kandemir’e dayanan Şentürk anlatısında irade 3 Ocak’ta Medine’ye getirilir ve Paşa baskıyla çıkarıldığını söyleyip reddeder. TDV reddedişi anlatır fakat gün vermez. Beyoğlu’nun aktardığı Haydar’ın 1919 basın beyanına göre, kendisi Medine’ye varmadan Paşa zaten teslim olmuştu. Bassett’e göre Paşa mektubu okuyup söz söylemeden iade etti. Bu yüzden “3 Ocak’ta padişahın yüz yüze tebliğ edilen emrini reddetti” demeyin. Sonyel, s. 358–361; Bassett aktarımı · Beyoğlu, s. 443–445; Haydar’ın dönem beyanı ve Kandemir aktarımı · Şentürk, s. 163; Kandemir aktarımı |
+
+Kullanılabilir kısa ayrım: İstanbul’un hükümet emrine uymadığı belgeleniyor. Padişah iradesinin teslimden önce bizzat tebliğ edildiği ve Paşa’nın o anda ne dediği aynı kesinlikte değil. Ayrıca, iki Osmanlı görevlisini karıştırmayın: Harbiye Nazırı Abdullah Paşa, Haşimi Emir Abdullah değildir; Adliye Nazırı Haydar Molla da Şerif Ali Haydar Paşa değildir.
+
+8) Paşa’nın sözleri — söz ve ilk kaynak tablosu
+
+| Atfedilen söz veya olay | Bulunan en erken iz ve hüküm |
+|---|---|
+| “Türk bayrağını kendi elimle indiremem.” | Bu birebir cümlenin erken kaynağı bulunamadı. Aynı düşünceyi taşıyan farklı bir belge izi var: Şentürk, Mart 1917 yazışmasında Paşa’nın “Osmanlı bayrağının bana kaldırtılmamasına” izin istediği bir metin yayımlar. Ayrıca Barlak, 5 Haziran 1917 beyannamesindeki Osmanlı bayrağının indirilmeyeceği ifadesini aktarır. İkisi de popüler kısa cümlenin aynısı değildir. Şentürk, s. 165, dn. 334; ATASE ve İBB evrakı üzerinden · Barlak, s. 27–28 |
+| “Medine’yi havaya uçururum.” | Bu sözün birebir kaynağı bulunamadı. En erken iz, Aralık 1918 sonu–Ocak 1919 başındaki Yüzbaşı Ziya bildirimleri: Ziya, kutsal mekâna ilişkin bir tehdit veya niyet aktarıyor. İngiliz makamlarının aldığı bilgi ile Osmanlı’ya giden rapor ayrı kanallardır ama ikisi de Ziya’ya dayanır. Barlak’ın Kıcıman’dan aktardığı uzun anlatı sonradan yayımlandı. “Paşa bütün şehri havaya uçuracağını söyledi” bu kayıtların desteklediğinden daha güçlü bir iddiadır. Sonyel, s. 346–347 · Beyoğlu, s. 442, 444 · Barlak, s. 35, dn. 60 |
+| Mescid-i Nebevî’deki konuşma | Barlak, 6 Aralık 1918 tarihli konuşmayı, sancakların getirildiği bir cuma toplantısı olarak anlatıyor; dayanak kuşatmayı yaşamış Nâci Kâşif Kıcıman’ın 1971’de yayımlanan hatıratı. Bu metin ne 1918’de tutulduğu doğrulanmış bir stenogram ne de popüler dolaşımdaki bütün konuşma metinlerinin kanıtı. Beyoğlu’nda “6 Kasım Cuma” ifadesi bulunur; 6 Kasım 1918 çarşamba, 6 Aralık cumadır. Kasım tarihini tekrarlamayın. Barlak, s. 32–35; Kıcıman aktarımı · Beyoğlu, s. 433–434 |
+
+9) Teslim
+
+| Tarih | Ne oldu? |
+|---|---|
+| 7 Ocak 1919 | Bi’r-i Derviş’teki Haşimi karargâhında, Emir Ali, İtilaf adına Yüzbaşı Garland ve Osmanlı heyeti arasında tahliye şartnamesi imzalandı. Beyoğlu’nun yayımladığı nüsha 29’a kadar numaralanır ve Paşa’nın ayrılması için 48 saat yazar; Şentürk 27 madde, TDV ise Paşa’nın karargâha gitmesi için 24 saat verir. Videoya madde sayısını veya saat şartını koymayın. Beyoğlu, s. 449–454; ATASE 6/8356, H.14, s. 93–97 aktarımı · Şentürk, s. 163 · TDV, s. 88 |
+| 10 Ocak 1919 | Ali Necib Bey ve beraberindeki Osmanlı subay ve askerleri, Paşa’yı Ravza yakınında kaldığı yerden isteği dışında çıkardı. Beyoğlu Cüleycile’de Haşimi tarafına teslimi, TDV ve Şentürk Bi’r-i Derviş’teki karargâha götürülmesini öne çıkarır; bunları aynı fiziksel nokta gibi göstermeyin. Sonraki üs veya kabul yeri ile ilk teslim noktası farklı olabilir. Beyoğlu, s. 455–457 · TDV, s. 88 · Barlak, s. 35–37 |
+| 13 Ocak 1919 | Emir Abdullah kuvvetleriyle Medine’ye girdi. Bu, Paşa’nın şehirden çıkarıldığı tarih değil, şehirde Haşimi idaresinin kurulması açısından dönüm noktasıdır. Beyoğlu, s. 458 · TDV, s. 88 · Barlak, s. 36–39 |
+
+Hesap notu: Başlangıç 30 Ekim imza günü, son 10 Ocak Paşa’nın çıkarıldığı gün olduğunda tarih farkı 72. Başlangıç olarak 31 Ekim yürürlük tarihi seçilirse 10 Ocak’la tarih farkı 71. Dolayısıyla ekranda “İmzadan 72 gün sonra, 10 Ocak” yazmak en açık kullanımdır. Mondros, madde 25 · Beyoğlu, s. 457–458
+
+10) Subayların görüşü
+
+Teslimi savunan en açık isim Kaymakam Emin Bey’di. Kurmay başkan vekili olarak gıda ve ilaç kıtlığını, ölümleri ve hükümet emrini gerekçe gösterdi; hükümet emrinin geçerli olması için ayrıca padişah iradesinin gerekmediğini savundu. Fahreddin Paşa onu görevden aldı. Yüzbaşı Ziya erken teslimi savunan bir hükümet elçisiydi; onu garnizonun kendi subaylarından biri gibi sunmayın. Ali Necib Bey, Miralay Abdurrahman, Kaymakam Sabri ve baştabip vekili Yüzbaşı Kemal, teslimi görüşmeye giden heyetteydi. Bu, hepsinin daha önce aynı görüşte olduğunu kanıtlamaz. Beyoğlu, s. 440–449 · Sonyel, s. 346–347, 360–364, 371
+
+Direniş tarafında Paşa’nın görüşü açık. Yüzbaşı Ermenekli Osman Bey, muhalif bildiriyi Paşa’ya getirdi; buradan onun her şartta savaşın sürmesini istediği sonucu çıkarılamaz. Kıcıman da Ziya’nın gelişine sonradan yazdığı hatıratta olumsuz yaklaşır. Emin Bey’in çevresinden bir grubun Emir Ali’nin karargâhına geçtiği belgeleniyor; tüm firarların asker-subay ayrımlı sayısı bulunamadı. Kasım mevcudu ile Mısır’a ulaşanların farkı, firar sayısı değildir. Beyoğlu, s. 446–448, 459 · Sonyel, s. 369–371
+
+11) Sonrası
+
+| Konu | Doğrulanabilen sonuç |
+|---|---|
+| Mısır ve Malta | Fahreddin Paşa savaş esiri olarak Mısır’a, sonra 5 Ağustos 1919’da Malta’ya götürüldü. TDV Mısır’a sevk için 27 Ocak tarihini verir. Sonyel Mısır’da Kasrü’n-Nil, Malta’da San Salvatore kışlasını kaydeder. TDV, s. 88–89 · Sonyel, s. 333, dn. 2 |
+| Mahkeme | Tek kaynak 6: TDV, Paşa Malta’dayken İstanbul’daki Nemrud Mustafa Dîvânıharbi’nin ölüm cezası verdiğini yazar. Mahkeme ilamı, iddianame ve özgül suçlama bulunamadı. Malta’da yargılanıp orada hüküm giydiği söylenemez. TDV, s. 89 |
+| Millî Mücadele ve Kâbil | 24 Eylül 1921’de Ankara’ya geldi. TDV, Malta’dan ayrılışını 8 Nisan 1921, TBMM’nin Kâbil elçiliğine tayinini 9 Kasım 1921, görevin sonunu 12 Mayıs 1926 verir. Sonyel’in 1922–1926 aralığı elçilik hizmeti için verilen yıl aralığıdır; tayin tarihiyle karıştırmayın. TDV, s. 89 · Sonyel, s. 333, dn. 2 |
+| Soyadı, emeklilik, ölüm | Türkkan soyadını aldı. TDV emeklilik tarihini 5 Şubat 1936, ölüm tarihini 22 Kasım 1948 verir. Ölüm günü Sonyel’de de aynıdır. Mezarı İstanbul’da Rumelihisarı Aşiyan Mezarlığı’ndadır. Ölümün gerçekleştiği tam yeri güvenilir bir dönem kaydıyla doğrulayamadım. TDV, s. 87, 89 · Sonyel, s. 333, dn. 2 · Esenler Belediyesi; mezar ve anma |
+| Askerler ve subaylar | Kafileler Yenbu üzerinden Mısır’a sevk edildi. 491 subay ve 7.545 er rakamları Beyoğlu ve Sonyel’de örtüşüyor; bunları iki bağımsız sayım saymak mümkün değil. Sonyel’in yayımladığı raporda bazı hastaların Medine’de bırakıldığı, bazı personelin de şehirde kaldığı belirtilir. Mısır’a sevk, memlekete dönüş demek değildir; bireysel dönüş tarihleri ve Ali Necib’in heyetindeki her subayın sonraki akıbeti doğrulanmadı. Beyoğlu, s. 458–459 · Sonyel, s. 369–370 · Barlak, s. 40–42 |
+
+12) Lakabın kaynağı
+
+“Bu lakabı Lawrence verdi” iddiası doğrulanamadı. TDV’nin 1995 tarihli maddesi “Türk kaplanı” adlandırmasını genel olarak İngilizlere atfeder; bunu Lawrence’a bağlayan tarihli bir belge sunmaz. Esenler Belediyesi’nin 2021 anma ilanı “Çöl Kaplanı”nın yakın dönemde kullanıldığını gösterir, kökenini değil. İncelenen metinler arasındaki en eski saptanan “Türk kaplanı” atfı TDV maddesidir; bu, lakabın tarihteki ilk kullanımı anlamına gelmez. TDV, s. 88–89 · Esenler Belediyesi, 2021
+
+13) Medine’nin elden çıkışı
+
+1919’da yönetim Şerif Hüseyin’in Haşimi Hicaz yönetimine geçti; şehre Emir Abdullah girdi, sonraki idarede Emir Ali rol aldı. 1925’te şehir Abdülaziz İbn Suud’un kuvvetlerine geçti; bu yıl için burada açılıp doğrulanan tek kaynak 7 Britannica’nın Medine maddesidir. 1919’daki Osmanlı–Haşimi devri ile 1925’teki Haşimi–Suudi devrini tek olay gibi anlatmayın. Beyoğlu, s. 457–459 · Barlak, s. 38–41 · Britannica, “Medina”; okudum
+
+1919 yağması hakkında dönem raporu var. Albay Sadık Yahya, şehre 15 Ocak’ta girdiğini ve zorla açılan evler ile çarşıda satılan eşyaları gördüğünü, 10 Şubat 1919 tarihli mektubunda bildirdi. Aynı raporda Abdullah’ın yağmayı engellemeye çalıştığı, ancak başarılı olamadığı da yazılı. 4.850 ev ve 12 gün aynı rapora dayanır; Beyoğlu ve Şentürk’ün tekrarı bağımsız teyit sayılmaz. Güvenli anlatım: “Dönemin Mısırlı bir subayı, devirden sonra evlerin yağmalandığını rapor etti.” Bu, bir halka yönelik suçlama değildir. Sonyel, s. 366–367, belge 16; raporun yayımlanmış aktarımını okudum · Beyoğlu, s. 458; aynı rapor · Şentürk, s. 163–164, dn. 329; aynı rapor
+
+14) Tartışma noktaları — iki taraflı
+
+| Tartışma | Bir değerlendirme | Karşı değerlendirme ve kanıt sınırı |
+|---|---|---|
+| a. Kahramanlık mı, itaatsizlik mi? | Kutsal şehri koruma görevi, teslim muhatabının ilk bildirilerde açık olmaması ve sevk güvenliği endişesi Paşa’nın tutumunu açıklar. | İstanbul’un teslim talimatını öğrendikten sonra uygulamaması da belgeleniyor. 1916 savunmasının askerî başarısı, 1918 sonrasındaki her kararın aynı şekilde değerlendirilmesini gerektirmez. Beyoğlu, s. 430–445 · Sonyel, s. 363–364 |
+| b. Beklemenin askere bedeli neydi? | Silahlı ve güvenli dönüş istemek, savunmayı hemen bırakmamanın anlaşılabilir gerekçelerinden biriydi. | Açlık ve salgın devam ediyordu; bekleme, askerleri bu koşullara daha uzun süre maruz bıraktı. Buna rağmen daha erken teslim kaç hayat kurtarırdı sorusunun sayısal cevabı yok. Beyoğlu, s. 441–442, 449–454 · Sonyel, s. 369–371 |
+| c. Sivillerin çıkarılması gerekli miydi? | Abluka koşullarında insanları çatışmadan uzaklaştırmak ve iaşe baskısını azaltmak savunulabilir gerekçelerdi. | Kentten ayrılmanın bedelini haneler ödedi; evler ve mallar geride kaldı. Kaç kişinin rızasıyla gittiği, ne kadar tazminat ödendiği ve hangi alternatiflerin mümkün olduğu belgelenmeden kesin hüküm verilmemeli. Şentürk, s. 163–169 · Sonyel, s. 366–367 |
+| d. Emanetleri korumak mı, el koymak mı? | Osmanlı yazışmaları seçme, mühürleme, refakat ve kayıt işlemlerini gösteriyor; yöneticilerin beyan ettiği amaç güvenli muhafazaydı. | Eşyanın bir bölümü Medine’deki kutsal mekânlara bağışlanmış veya vakfedilmişti. Güvenlik gerekçesiyle nakil ile kalıcı olarak başka yerde bulundurma hakkı aynı soru değildir. İncelenen kayıtlar bu ikinci soruya tek başına hüküm vermiyor. Şentürk, s. 25–46, 165–186, 232–236 · TDV, s. 88 |
+| e. Subaylar ihanet mi etti, askeri mi kurtardı? | Komutanı isteği dışında götürmeleri, komuta bağlılığı açısından ağır bir adımdı. | Subaylar, hükümetin teslim talimatına ve askerin koşullarına öncelik verdiler. “İhanet” bir tarihsel olgu değil, yorumdur; kaynakların gösterdiği şey, zor kullanılarak gerçekleştirilen bir komuta ve teslim krizidir. Beyoğlu, s. 446–457 · Sonyel, s. 359–364, 371 |
+
+15) Tanık ve en acı gerçek
+
+| Tanık | Somut anlatım, tarih ve erişim |
+|---|---|
+| Yüzbaşı Ziya Bey | 2 Ocak 1919 tarihli raporunda bitkin askerleri, dolu hastaneleri ve 80 gramlık un istihkakını bildirdi. Yaşı doğrulanamadı. Beyoğlu, s. 441–442 üzerinden aktarım; özgün mektubu görmedim. Sonyel, Ziya’nın İngilizlere anlattıklarını da yayımlar: kanallar ayrı, tanık aynı. Beyoğlu · Sonyel, s. 346–347 |
+| Nâci Kâşif Kıcıman | Garnizonun istihbarat subaylarından. Hatıratında un tayınlarını ve komuta içindeki gerilimi anlatır; yayımlanma 1971, yazım tarihi ve olay sırasındaki kesin yaşı doğrulanmadı. Kıcıman s. 180–183, 401–415: Şentürk ve Beyoğlu üzerinden aktarım. Şentürk, s. 162 · Beyoğlu, s. 446–448 |
+| Dr. Şevket | Sonyel’in yayımladığı rapor, doktorun kuşatma sırasında tuttuğu notlara dayanarak Şubat 1918’de yalnızlık ve yıpranma, temmuzda erzak ve belirsizlik, eylülde artan kaygı kaydettiğini anlatır. Yaşı ve defterin özgün sayfa numarası bulunamadı. Sonyel, s. 370–371 üzerinden aktarım. Sonyel |
+| Albay Sadık Yahya | 10 Şubat 1919’da kaleme aldığı rapor, evlerini geride bırakan Medinelileri ve 15 Ocak’ta gördüğünü söylediği yağmanın izlerini anlatır. Yaşı doğrulanamadı. Sonyel, s. 366–367, belge 16 üzerinden aktarım. Sonyel |
+
+En acı gerçek: Açlık ya da hastalıktan ölen adı belirli bir askerin veya tahliye edilen adı belirli sıradan bir ailenin hikâyesini istenen kanıt düzeyinde doğrulayamadım. Onun yerine videoda şu belgeli ayrıntı kullanılabilir: “Komutanlar teslimi görüşürken hastaneler doluydu. Sevk başladığında ise bir İngiliz raporuna göre, yaklaşık yüz er kıyıya ulaşamadan yolda öldü.” İkinci cümle tek rapora dayandığı için atfını kaldırmayın. Beyoğlu, s. 442 · Sonyel, s. 369
+
+16) Sonuç ve bugün
+
+Paşa esaret ve Malta’dan sonra Ankara’ya döndü, Kâbil’de görev yaptı. Ali Necib Bey ve heyeti teslimi yürüttü; tüm heyetin sonraki hayatı için kesin kayıt bulunamadı. Askerlerin büyük bölümü Yenbu üzerinden Mısır’daki esir kamplarına sevk edildi; hepsi aynı akıbeti yaşamadı. 1917’de taşınan eşyanın izi Topkapı’nın envanterlerinde sürülebiliyor; bugünkü teşhir, sevkiyatın tamamı değildir. Tek kaynak 8: Esenler Belediyesi’nin 28 Kasım 2021 tarihli kültür etkinliği ilanı, Paşa’nın “Çöl Kaplanı” adıyla anılmasına belgeli bir örnektir; ilan yalnız anma kültürünün kanıtı olarak kullanıldı. TDV, s. 88–89 · Sonyel, s. 369–370 · Millî Saraylar · Esenler Belediyesi
+
+Kopyalanabilir Shorts metni — yaklaşık 70–80 saniye
+
+Ateşkes imzalandı. Yetmiş iki gün sonra bir Osmanlı paşasını Medine’den kendi subayları çıkardı.
+Fahreddin Paşa, 1916’dan beri Medine’yi, İngiliz desteği alan Şerif Hüseyin’in kuvvetlerine karşı savunuyordu. Ama 30 Ekim 1918’de Mondros imzalandı. 16. madde, Hicaz’daki garnizonların en yakın İtilaf komutanına teslimini istiyordu.
+İstanbul teslim talimatı gönderdi. Paşa önce haberin geldiği kanala güvenmedi. Daha sonra, Medine’yi bırakmak için padişahın emrini istedi. O emrin kendisine ne zaman verildiğini kaynaklar farklı anlatıyor.
+Bu sırada Yüzbaşı Ziya, askerin günlük un payının 80 grama kadar düştüğünü ve hastanelerin dolduğunu bildirdi.
+7 Ocak’ta teslim şartları imzalandı. 10 Ocak’ta Osmanlı subayları Paşa’yı isteği dışında götürdü. 13 Ocak’ta Emir Abdullah şehre girdi. Yani 72 gün, şehrin devrine değil, Paşa’nın çıkarılmasına kadar geçen süreydi.
+Bir komutanın şehri koruma göreviyle askerlerini koruma görevi çatıştığında, hangisi ağır basmalıydı?
+
+Son cümle videonun izleyiciye yönelik tartışma çağrısıdır. Ekran yazısında “80 g un — Yüzbaşı Ziya’nın raporu” ve “7 Ocak: anlaşma / 10 Ocak: Paşa’nın çıkarılması / 13 Ocak: şehre giriş” ayrımlarını koruyun. Mondros metni · Beyoğlu, s. 430–442, 449–458 · Sonyel, s. 358–364
+
+17) Görsel listesi
+
+Kullanılabilir dosyalar: Aşağıdaki dosya sayfalarının kimlik, tarih ve hak alanlarını inceledim. Bir çizimi fotoğraf, bir 1915 gemi görüntüsünü de 1918 imza anı olarak kullanmayın.
+
+| Görsel | Ne gösteriyor, tarih ve kaynak | Lisans |
+|---|---|---|
+| Mescid-i Nebevî | Eski Mescid-i Nebevî, Medine; Commons açıklamasında ve kaynak künyesinde 1908, sayfadaki 2013 tarihi dijital yüklemeye ait. Kaynak: Mir’âtü’l-Haremeyn. Commons dosyası | Dosyada kamu malı, PD–Saudi Arabia |
+| Hicaz ve demiryolu haritası | Osmanlı Türkçesiyle Hicaz Demiryolu haritası; 20. yüzyıl başı, kesin yıl ve haritacı belirsiz. Haritada gösterilen güzergâhı bütünüyle tamamlanmış hat saymayın. Commons dosyası | Kamu malı, PD–Ottoman |
+| Şerif Hüseyin | 1917 Londra neşrindeki portre sayfası; yayın yılı 1917, fotoğraf çekim günü belirsiz. Commons dosyası.png) · Library of Congress baskı kaydı | Kamu malı işareti; Commons sayfasında ayrıca lisans gözden geçirme notu var. Daha açık katalog dayanağı olan sonraki portre: 1924, Matson koleksiyonu, kamu malı / bilinen kısıtlama yok |
+| HMS Agamemnon | Mayıs 1915, Çanakkale. Mondros’un daha sonra imzalandığı geminin kendisi; Mondros’ta çekilmedi, imza anını göstermiyor. Commons dosyası_at_Dardanelles_May_1915.jpg) | Kamu malı, PD–UKGov |
+| 1916 gazete sayfası | Eugène Damblans, Le Petit Journal, supplément illustré, 16 Temmuz 1916, Gallica kaynaklı çizim. Şerif Hüseyin’in oğullarını Mekke bağlamında tasvir eder. Medine değildir; fotoğraf da değildir. Ayrı ayrı Emir Ali veya Abdullah portresi olarak kullanmayın. Commons dosyası | Kamu malı |
+| 1919 dönem karikatürü | Louis Raemaekers, 1919, Medine’nin el değiştirmesini yorumlayan savaş propagandası. Olay yerinden fotoğraf veya teslimin taraflarını doğrulayan belge değildir. Commons dosyası | Kamu malı işareti |
+| Fahreddin Paşa’nın mezarı | Ömer Fahreddin Türkkan’ın Aşiyan Mezarlığı’ndaki mezarı; 10 Temmuz 2024, Kolhisli. Cenaze değil, mezar taşı ve kabir. Commons dosyası | CC BY 4.0; Kolhisli’ye atıf verin, kırpma varsa belirtin |
+
+İstenen ölçütlerle bulunamayanlar:
+
+| İstenen görsel | Sonuç |
+|---|---|
+| Fahreddin Paşa: 1910’lar, Malta, Kâbil | Üç dönem için de yer ve tarihi güvenle belirlenmiş, kabul edilebilir kökenli dosya bulunamadı. Bir portre kaydında eski açıklama 1917, yeni kayıt 1920 diyor ve açıklama Kâbil görevini anıyor; bu, fotoğrafın Kâbil’de çekildiğini kanıtlamıyor. Blog kökenli kartpostalı kullanmayın. Fahrettin Altay başka bir kişidir. |
+| Medine’nin şehir/sur panoraması, Paşa’nın kendi çektiği fotoğraflar, Osmanlı askerleri | Dönem, şehir, fotoğrafçı veya birlik kimliği ile kullanım hakkı birlikte doğrulanmış dosyalar bulunamadı. Mescid-i Nebevî görseli yukarıda. |
+| Medine istasyonu, dönem demiryolu fotoğrafı, baskın görüntüsü | Uygun dosya bulunamadı. Haritayı kullanın; başka istasyonu veya kimliği belirsiz hasarlı treni “Medine baskını” diye göstermeyin. |
+| Emir Abdullah, Emir Ali, T. E. Lawrence | İstenen dönem için ayrı, uygun lisanslı ve kökeni doğrulanmış portreler bulunamadı. İncelenen IWM kaynaklı Lawrence dosyasındaki NC ibaresi nedeniyle dosya önerilmedi. |
+| Mondros’un 1918 imza anı, Ahmed İzzet Paşa, Malta sürgünleri | İstenen koşullarda bulunamadı. İmza anı yerine gemi görselini tarih etiketiyle ve 16. maddenin metnini ayrı bir ekran yazısı olarak kullanın. |
+| Topkapı Mukaddes Emanetler Dairesi, Medine’nin teslimini duyuran 1919 gazete sayfası | Kullanılabilir lisansı ve içerik kimliği birlikte doğrulanmış dosya bulunamadı. Müze sayfası, mekânın kanıtı olarak kullanıldı; görselleri yeniden kullanım için önerilmedi. |
+
+18) Doğrulanamayanlar
+
+1. Medine’nin 1916, 1917 ve 1918’e göre toplam sivil nüfusu ve tahliye edilenlerin eksiksiz listesi.
+2. Emanet treninin 2.000 kişilik askerî refakat emri, kesin İstanbul varış günü ve güncel nesne bazında teşhir listesi.
+3. Tahliye edilen sıradan bir ailenin adı, güzergâhı ve sonraki akıbeti; zorunlu ve gönüllü ayrılışların oranı.
+4. Çekirge tebliğinin özgün nüshası ve tam metni; uygulamanın yaygınlığı.
+5. Mütareke sonrasındaki toplam ölümler, iskorbüt ve gribe göre ayrım, adı ve ölüm nedeni doğrulanmış asker.
+6. Yüzbaşı Ziya’nın hapsedildiği iddiası ve olası alıkonmanın süresi.
+7. Haydar Molla’nın iradeyi teslimden önce elden verdiği iddiası; Paşa’nın o sıradaki birebir cevabı.
+8. “Türk bayrağını kendi elimle indiremem” ve “Medine’yi havaya uçururum” cümlelerinin birebir ilk metinleri; konuşmanın çağdaş tam tutanağı.
+9. Bütün firarilerin sayısı, teslim heyetindeki her subayın sonraki akıbeti ve askerlerin memleketlerine dönüş tarihleri.
+10. Nemrud Mustafa Dîvânıharbi için iddianame, mahkeme ilamı, özgül suçlama ve hüküm tarihi; Paşa’nın kesin ölüm yeri.
+11. “Türk Kaplanı / Çöl Kaplanı” lakabının çağdaş ilk kullanımı; özellikle Lawrence’ın verdiğine dair kanıt.
+12. 1925’teki devrin kesin günü için bağımsız ikinci kayıt; 1919 yağmasının ev sayısı ve süresi için Sadık Yahya’dan bağımsız doğrulama.
+
+19) Kontrol özeti
+
+- 20 ana bölüm tamamlandı. Denetim, rapordaki tarih ve sayı tabloları ile 12 doğrulanamayan iddia grubunu kapsadı. Her bir cümle için ayrı bir atomik iddia sayımı yapılmadığından, “toplam şu kadar tarihsel bilgi denetlendi” diye tahminî bir sayı vermiyorum.
+- 12 iddia grubu kesin anlatımın dışında bırakıldı ve 18. bölüme taşındı. 8 bulgu metin içinde özellikle tek kaynak olarak numaralandırıldı. Aynı hatıratı veya dönem raporunu aktaran yayınlar iki bağımsız teyit sayılmadı.
+- Tarih karşılaştırmasında 7, 10 ve 13 Ocak olayları ile 69, 72 ve 75 günlük farklar ayrı ayrı yeniden hesaplandı. Haydar Molla’nın tebliğ tarihi, Ziya’nın hapsedilmesi, ilk telsizde madde 16’nın bulunması, teslim şartnamesi ve süre konularındaki çelişkiler korunarak yazıldı.
+- Bağlantı açılmadı: ATAM asıl tam metin sayfası ve Belleten asıl tam metin sayfası bu oturumdaki sayfa okumasında açılmadı; aynı makalelerin DergiPark PDF’lerini açıp okudum. 1914–1918 Online Medine maddesinin metni alınamadı. Strohmeier’in Halle PDF’sinde erişim engeline takıldım; yalnız makale özetini gördüm. Kedourie’nin yayıncı kaydı açıldı, tam metin açılmadı. Bu üç metin okunmuş bağımsız teyit sayılmadı.
+
+20) Kaynakça
+
+Olay döneminin belgeleri ve tanıklıkları
+
+- Edward M. House, 1918. “The Special Representative (House) to the Secretary of State,” No. 32, dosya 763.72119/9044, Foreign Relations of the United States, 1918, Supplement 1, Volume I, belge 368, s. 441 vd. Telgrafın yayımlanmış tam metnini okudum. ABD Dışişleri Bakanlığı tarih arşivi
+- Arthur Calthorpe, Hüseyin Rauf, Reşad Hikmet ve Saadullah, 30 Ekim 1918. “The Armistice Convention with Turkey.” Sir Frederick Maurice, The Armistices of 1918, Oxford University Press, 1943, s. 85–87’de neşir. Belgenin yayımlanmış metnini okudum; imzalı nüshayı görmedim. German History in Documents and Images
+- Hüseyin ibn Ali ve Stanley Maude, 1917. The King of Hedjaz and Arab Independence, with a Facsimile of the Proclamation of June 27, 1916. Londra: Hayman, Christy & Lilly. Katalog kaydını okudum; beyannamenin kendisinden alıntı yapmadım. Library of Congress
+- Ahmed İzzet Paşa, Kasım 1918 şifre telgrafı, ATASE 6/13962, Kls. 5102, Dosya 24; 7 Ocak 1919 Medine tahliye şartnamesi, ATASE 6/8356, Dosya H.14, s. 93–97. Aktarım: Beyoğlu, s. 432–433, 449–454. Belge neşri
+- Yüzbaşı Ziya, 2 Ocak 1919 raporu; Haydar Molla, Şubat 1919 basın beyanları; J. R. Bassett, Ocak 1919 görüşme kaydı; Sadık Yahya, 10 Şubat 1919 tarihli mektup. İlk ikisi Beyoğlu, s. 441–445; son ikisi Sonyel, s. 360–361, 366–367 üzerinden aktarım. Beyoğlu · Sonyel
+
+Sonradan yayımlanan tanık anlatıları
+
+- Nâci Kâşif Kıcıman, 1971. Medine Müdafaası: Hicaz Bizden Nasıl Ayrıldı? İstanbul: Sebil Yayınevi. Hatırat; aslı açılmadı. İlgili pasajlar — s. 103, 180–183, 395–415 ve 437–461 — araştırmacıların dipnot ve aktarımlarından izlendi. Beyoğlu · Barlak · Şentürk
+- Feridun Kandemir, Peygamberimizin Gölgesinde Son Türkler (Medine Müdafaası), İstanbul, 1974 baskısı TDV kaynakçasında; Fahreddin Paşa’nın Medine Müdafaası, İstanbul: Yağmur Yayınları, 2005 baskısı Barlak’ta. Sonradan yayımlanan tanık anlatısı; baskılar doğrudan açılmadı. Sayfa numaraları, aktaran yazarın kullandığı baskıya aittir. TDV · Barlak
+
+Sonraki araştırmalar ve kurum kayıtları
+
+- Süleyman Yatak, 1995. “Fahreddin Paşa.” TDV İslâm Ansiklopedisi, c. 12, İstanbul, s. 87–89. Okudum. TDV
+- Salâhi R. Sonyel, 1972. “İngiliz Belgelerine göre Medine Müdafii Fahrettin Paşa.” Belleten, c. 36, sy. 143, s. 333–376. PDF’de kullanılan pasajları ve ilgili belge aktarımlarını okudum. DergiPark PDF
+- Süleyman Beyoğlu, 2010. “Türk-Arap İlişkilerinin Son Kırılma Noktası: Medine’nin Tahliyesi.” Atatürk Araştırma Merkezi Dergisi, c. 26, sy. 78, s. 425–460. PDF’de kullanılan pasajları ve dipnotları okudum. DergiPark PDF
+- Hasan Barlak, 2016. “Fahreddin Paşa’nın Hicaz Cephesinde Bayrak Mücadelesi (Haziran 1916–Ocak 1919).” Studies of the Ottoman Domain, c. 6, sy. 11, s. 20–47. DOI: 10.19039/sotod.20161122497. PDF’de kullanılan pasajları ve dipnotları okudum. DergiPark PDF
+- Abdülmecid Şentürk, Medine’nin Son Emanetleri: Fahreddin Paşa’nın Yağmadan Kurtardığı Teberrükât Eşyası. İstanbul Topkapı Sarayı’nı Sevenler Derneği, ISBN 978-605-69885-0-9. Açılan dijital nüshanın dosya tarihi 2019; basılı nüshanın yılını katalogla kesinleştiremedim. Kullanılan sayfaları okudum: s. 13–19, 157–186, 232–236. Kitap PDF’si
+- Elie Kedourie, 1977. “The Surrender of Medina, January 1919.” Middle Eastern Studies, c. 13, sy. 1, s. 124–143. DOI: 10.1080/00263207708700339. Yayın kaydı okundu; tam metin okunmadı. Yayıncı
+- Millî Saraylar, “Topkapı Sarayı”; Esenler Belediyesi, “Çöl Kaplanı Fahreddin Paşa’yı Anma Programı”, 28 Kasım 2021; Encyclopaedia Britannica, “Medina” özet maddesi. Sayfaları okudum. Topkapı · Anma ilanı · Britannica
+
+Genspark tarih araştırması raporu — OpenAI modeli
