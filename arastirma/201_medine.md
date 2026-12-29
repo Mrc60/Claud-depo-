@@ -46,7 +46,7 @@ Taranmadı (Commons araması TEK1 onayı bekliyor). Raporlarda 25 aday; depoda y
 | Yanlarına ip, göze atmak için kum, kül, biber aldılar | BEY | - | çıkarıldı (tek kaynak; TEK1'e seçenek) |
 | 10 Ocak 1919 teslim, 72 gün | BEY, TRK | BAR, SON (10 Ocak Bir Derviş) | okundu; KOS 9 Ocak alınış, UNA 12 Ocak |
 | 13 Ocak Emir Abdullah şehre girdi | BEY | KOS, BAR | okundu |
-| Padişah iradesi teslimden SONRA verildi (13 Ocak); Paşa okudu, tek kelime etmeden geri verdi | SON (Bassett) | KOS | okundu; "Haydar Molla'yı reddetti" YANLIŞ |
+| Padişah iradesi teslimden SONRA verildi (13 Ocak) | SON (Bassett) | KOS | okundu; "tek kelime etmeden geri verdi" yalnız SON; "Haydar Molla'yı reddetti" YANLIŞ |
 | 491 subay, 7.545 er Mısır'a esir gitti | BEY | SON, KOS | okundu |
 | Yolda yaklaşık 100 asker öldü, bedeviler askeri soydu | SON | KOS | okundu; aynı İngiliz raporu, "İngiliz raporuna göre" |
 | Yağma: mühürlü 4.850 ev | SON (Sadık Yahya mektubu) | KOS (4.800), BEY | okundu; "Mısırlı bir subayın raporuna göre"; halka genelleme yok |
