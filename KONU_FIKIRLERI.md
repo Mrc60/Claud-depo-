@@ -186,7 +186,7 @@ Bilgiler henüz doğrulanmadı. Sıra TEK1'in kararı. Görsel: Commons taramas�
 | 156 | Nusret mayın gemisi: 1962 satıldı, kuru yük gemisi, 1989 Mersin açıklarında battı | ÖNERİLDİ 22.12.2026 (Hesap 3); kaynak okunmadı, görsel taranmadı |
 | 157 | Yavuz zırhlısı 1973 hurdaya; Almanya satın almak istemişti | ÖNERİLDİ 22.12.2026 (Hesap 3); kaynak okunmadı, görsel taranmadı |
 | 158 | Çernobil çayı 1986: bakan kamera önünde çay içti, sonra çaylar gömüldü | ÖNERİLDİ 22.12.2026 (Hesap 3); kaynak okunmadı, görsel taranmadı |
-| 159 | Bergama Zeus Sunağı Berlin'e nasıl gitti: çalındı mı, izin mi verildi | ÖNERİLDİ 22.12.2026 21:2x (Hesap 3); 2 DergiPark makalesi görünüyor (okunmadı), görsel taranmadı |
+| 159 | Bergama Zeus Sunağı Berlin'e nasıl gitti: çalındı mı, izin mi verildi | ÖNERİLDİ 22.12.2026 21:2x (Hesap 3); YENİDEN ÖNERİLDİ 29.12.2026 18:1x (Hesap 3); 2 DergiPark makalesi görünüyor (okunmadı), görsel taranmadı |
 | 160 | 1975 ABD silah ambargosu, Türkiye'nin ABD üslerine el koyması; asıl sebep haşhaş mı Kıbrıs mı | SEÇİLDİ #195 (26.12.2026); ÖNERİLDİ 22.12.2026 21:2x (Hesap 3); DergiPark + Ford açıklaması + CIA belgesi görünüyor (okunmadı), görsel taranmadı |
 | 161 | Çerkez Ethem: hain mi kahraman mı | SEÇİLDİ #187 (TEK1 22.12.2026 seçenekli soru); TDV + DergiPark görünüyor (okunmadı), görsel taranmadı; etnik kavga riski |
 | 162 | EMİNSU: 1960'ta emekli edilen 235 general ve 4000'den fazla subay | ÖNERİLDİ 22.12.2026 21:2x (Hesap 3); OMÜ tezi + DergiPark görünüyor (okunmadı), görsel taranmadı; darbe konusu, FB orta risk |
@@ -195,7 +195,7 @@ Bilgiler henüz doğrulanmadı. Sıra TEK1'in kararı. Görsel: Commons taramas�
 | 165 | Şakir Zümre: bomba fabrikası soba fabrikasına döndü (#99, #130, #141 ile aynı tür, konu ayrı) | SEÇİLDİ #192 (TEK1 23.12.2026 20:31); ÖNERİLDİ 23.12 (Hesap 3); okunmadı, görsel taranmadı |
 | 166 | Seydibeşir esir kampı (Mısır): krizol havuzunda 15 bin Türk esirin kör edildiği iddiası; 1921 TBMM önergesi, tıbbî açıklama trahom/pellagra; Kızılhaç raporu 1917 (Gutenberg 10589) | SEÇİLDİ #191 (TEK1 23.12.2026 20:43, kendi fikri); kontrol: kanalda yok; kaynak özetleri görüldü, okunmadı; görsel taranmadı (Kızılhaç raporunda fotoğraf var olabilir) |
 | 167 | Mehmet Akif 1925-1936: İstiklal Marşı şairi neden Mısıra gitti, polis takibi, cenazesi (#113 Akif-Abdülhamid ile kişi aynı, konu ayrı) | ÖNERİLDİ 26.12.2026 22:5x (Hesap 3); 90. ölüm yıl dönümü 27.12.2026; DergiPark Teke 2025 ve ISAM bildirisi arama özetinde görüldü, okunmadı; görsel taranmadı |
-| 168 | Baltacı Mehmed Paşa ile Katerina: Prut 1711, rüşvet mi iftira mı (Mit Avı) | ÖNERİLDİ 26.12.2026 22:5x (Hesap 3); TDV 2 madde + DergiPark arama özetinde görüldü, okunmadı; görsel taranmadı |
+| 168 | Baltacı Mehmed Paşa ile Katerina: Prut 1711, rüşvet mi iftira mı (Mit Avı) | ÖNERİLDİ 26.12.2026 22:5x ve YENİDEN 29.12.2026 18:1x (Hesap 3); TDV 2 madde + DergiPark arama özetinde görüldü, okunmadı; görsel taranmadı |
 | 169 | Ankara keçisi: tiftik tekeli nasıl elden gitti | SEÇİLDİ #196 (TEK1 27.12.2026, konu kartı) |
 | 170 | Reji kolcuları 1883-1925: tütününü satan köylü kaçakçı sayıldı (yakın: #114, #116, #159) | ÖNERİLDİ 27.12.2026 (Hesap 3), seçilmedi; DergiPark makaleleri arama özetinde görüldü, okunmadı; görsel taranmadı |
 | - | Çernobil çayı (158) ve Muavenet (154) | YENİDEN ÖNERİLDİ 27.12.2026 (Hesap 3), seçilmedi |
@@ -211,3 +211,5 @@ Bilgiler henüz doğrulanmadı. Sıra TEK1'in kararı. Görsel: Commons taramas�
 | 180 | 147'ler 1960: 147 hoca liste ile üniversiteden çıkarıldı, 1962'de geri alındı (yakın: #143 1933 reformu) | ÖNERİLDİ 29.12.2026 09:34 (Hesap 3); arama özetinde görüldü, okunmadı; görsel taranmadı |
 | 108b | Radyoda alaturka yasağı 1934-1936 (108 ile aynı) | YENİDEN ÖNERİLDİ 29.12.2026 09:34 (Hesap 3); arama özetinde görüldü, okunmadı; görsel taranmadı |
 | 181 | Hacca gitmek 1947'ye kadar neden olmadı: yasak mı, döviz yokluğu mu | ÖNERİLDİ 29.12.2026 09:34 (Hesap 3); arama özetinde görüldü, okunmadı; görsel taranmadı; ATAM Dergisi makalesi "resmî yasak kararı alınmadı" diyor; din-siyaset, FB dağıtım riski |
+| 182 | Barış Gönüllüleri 1962-1971: Türkiye'ye gelen Amerikalı gençler, yardım mı casusluk mu (sayı kaynaklarda çelişkili: 1201 / 1460) | ÖNERİLDİ 29.12.2026 18:1x (Hesap 3); 4 DergiPark makalesi arama özetinde görüldü, okunmadı; görsel taranmadı |
+| 183 | Truva hazinesi: Schliemann 1873'te kaçırdı, Osmanlı 1874'te Atina'da dava açtı, 1875'te 50 bin frankla anlaşma | ÖNERİLDİ 29.12.2026 18:1x (Hesap 3); OTAM Sönmez 2011 ve Aslan makaleleri arama özetinde görüldü, okunmadı; görsel taranmadı |
