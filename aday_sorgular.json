@@ -2,58 +2,43 @@
  "bolum": 202,
  "min_w": 450,
  "sorgular": [
-  "Hasan Tahsin Izmir",
-  "Dörtyol",
-  "French troops Cilicia 1919",
-  "Alexandretta 1919 French",
   "Légion d'Orient Cilicie",
-  "Süleyman Fethi Bey",
-  "Behçet Uz",
-  "Rahmi Apak",
-  "Konak Izmir clock tower 1900s",
-  "Çukurova köylü 1920s Cilicia village"
+  "Légion arménienne 1919",
+  "Adana 1919 French occupation",
+  "Mersin 1918 French landing",
+  "Cilicie 1919 village",
+  "Amanus mountains 1900s",
+  "Alexandrette 1918"
  ],
  "incele": [],
  "indir": [
   {
-   "file": "File:Greek flag Turkish quarter of Smyrna, May 1919 Izmir.jpg",
-   "ad": "202_mahalle1919"
+   "file": "File:Dr-behcet-uz.jpg",
+   "ad": "202_behcet_uz"
   },
   {
-   "file": "File:Turkish vinegar seller and two Greek civilians in Smyrna in May 1919 Izmir.jpg",
-   "ad": "202_sirkeci1919"
+   "file": "File:Albay Süleyman Fethi Bey kitabesi.jpg",
+   "ad": "202_fethi_kitabe"
   },
   {
-   "file": "File:Smyrna - Banse Ewald - 1919.jpg",
-   "ad": "202_sarikisla_banse"
+   "file": "File:Izmir First Bullet Monument at Konak Square 2527.jpg",
+   "ad": "202_anit_meydan"
   },
   {
-   "file": "File:SMYRNA-2MAY-1919.jpg",
-   "ad": "202_mayis1919_kalabalik"
+   "file": "File:Commemoration of Hasan Tahsin 02.jpg",
+   "ad": "202_anma2"
   },
   {
-   "file": "File:Greek army Smyrne 1919.jpg",
-   "ad": "202_ordu1919"
+   "file": "File:Commemoration of Hasan Tahsin 04.jpg",
+   "ad": "202_anma4"
   },
   {
-   "file": "File:Greek occupation troops transferred from Smyrna.jpg",
-   "ad": "202_gemi"
+   "file": "File:Statue of Behçet Uz, 2023.jpg",
+   "ad": "202_uz_heykel"
   },
   {
-   "file": "File:Greek unloading ammo at the port of Smyrna.jpg",
-   "ad": "202_cephane"
-  },
-  {
-   "file": "File:İzmir Konak ve Sarıkışla.jpg",
-   "ad": "202_konak_sarikisla"
-  },
-  {
-   "file": "File:Smyrne. Façade de la grande caserne - DPLA - 19298df6444a3c2d1380b5e7c10997f6 (page 1).jpg",
-   "ad": "202_kisla_cephe"
-  },
-  {
-   "file": "File:Caption- Smyrna. (9088059624).jpg",
-   "ad": "202_izmir_deniz"
+   "file": "File:PayasKale.jpg",
+   "ad": "202_payas"
   }
  ]
 }
