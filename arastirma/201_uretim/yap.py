@@ -52,7 +52,7 @@ i=0
 for g in segs:
     m=len(g['caption'].split());g['say']=' '.join(sen[i:i+m]).replace('~',' ');i+=m
 d=json.load(open('episodes/200_nafaka.json'));eski=set(d)
-d.update(surum=1,acilis_y=int(os.environ.get('AY','620')),episode=201,slug='medine',title="Medine'yi teslim etmeyen paşa",acilis='72 GÜN\nTESLİM ETMEDİ',notlar=[],sources=KAY,dis_ses={'file':'assets/ses/201_medine.mp3','kesimler':kes},segments=segs)
+d.update(surum=2,acilis_y=int(os.environ.get('AY','620')),episode=201,slug='medine',title="Medine'yi teslim etmeyen paşa",acilis='72 GÜN\nTESLİM ETMEDİ',notlar=[],sources=KAY,dis_ses={'file':'assets/ses/201_medine.mp3','kesimler':kes},segments=segs)
 for q in('youtube_title','youtube_description'):d[q]=d['title']
 print('anahtar farkı',eski^set(d),{q:v for q,v in d.items() if q not in('segments','sources','dis_ses')})
 json.dump(d,open('/tmp/201/201_medine.json','w'),ensure_ascii=False,indent=1)

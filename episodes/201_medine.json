@@ -2,7 +2,7 @@
  "series": "Sıradan Değil",
  "voice": "ana",
  "takip_cagrisi": false,
- "surum": 1,
+ "surum": 2,
  "acilis_y": 620,
  "episode": 201,
  "slug": "medine",
@@ -560,9 +560,9 @@
     "hiz": 1.0,
     "genis": true,
     "kirp": [
-     0.34,
+     0.348,
      0.0,
-     0.66,
+     0.652,
      1.0
     ],
     "odak_y": 0.5,
