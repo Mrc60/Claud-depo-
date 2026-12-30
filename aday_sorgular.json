@@ -1,71 +1,59 @@
 {
  "bolum": 202,
- "min_w": 500,
+ "min_w": 450,
  "sorgular": [
-  "Smyrna May 1919",
-  "Greek landing Smyrna 1919",
-  "Izmir 1919 occupation",
-  "Evzones Smyrna 1919",
   "Hasan Tahsin Izmir",
-  "Izmir Sarikisla barracks",
-  "Izmir Konak Square clock tower old",
   "Dörtyol",
   "French troops Cilicia 1919",
-  "Alexandretta 1919 French"
+  "Alexandretta 1919 French",
+  "Légion d'Orient Cilicie",
+  "Süleyman Fethi Bey",
+  "Behçet Uz",
+  "Rahmi Apak",
+  "Konak Izmir clock tower 1900s",
+  "Çukurova köylü 1920s Cilicia village"
  ],
  "incele": [],
  "indir": [
   {
-   "file": "File:Hasan Tahsin.jpg",
-   "ad": "202_ht1"
+   "file": "File:Greek flag Turkish quarter of Smyrna, May 1919 Izmir.jpg",
+   "ad": "202_mahalle1919"
   },
   {
-   "file": "File:Osman Nevres.jpg",
-   "ad": "202_ht2"
+   "file": "File:Turkish vinegar seller and two Greek civilians in Smyrna in May 1919 Izmir.jpg",
+   "ad": "202_sirkeci1919"
   },
   {
-   "file": "File:Hasan tahsin2.jpg",
-   "ad": "202_ht3"
+   "file": "File:Smyrna - Banse Ewald - 1919.jpg",
+   "ad": "202_sarikisla_banse"
   },
   {
-   "file": "File:Izmir15Mayis1919.jpg",
-   "ad": "202_izmir15"
+   "file": "File:SMYRNA-2MAY-1919.jpg",
+   "ad": "202_mayis1919_kalabalik"
   },
   {
-   "file": "File:Greek Soldiers in Izmir.jpg",
-   "ad": "202_askerler"
+   "file": "File:Greek army Smyrne 1919.jpg",
+   "ad": "202_ordu1919"
   },
   {
-   "file": "File:Débarquement des Troupes Helleniques à Smyrne.jpg",
-   "ad": "202_debarq"
+   "file": "File:Greek occupation troops transferred from Smyrna.jpg",
+   "ad": "202_gemi"
   },
   {
-   "file": "File:Evzones in front of the headquarters in Smyrna.jpg",
-   "ad": "202_evzon_karargah"
+   "file": "File:Greek unloading ammo at the port of Smyrna.jpg",
+   "ad": "202_cephane"
   },
   {
-   "file": "File:Ceremonial marching of Evzones in occupied Smyrna.jpg",
-   "ad": "202_evzon_yuruyus"
+   "file": "File:İzmir Konak ve Sarıkışla.jpg",
+   "ad": "202_konak_sarikisla"
   },
   {
-   "file": "File:Greek Evzones parading in Izmir.jpg",
-   "ad": "202_evzon_gecit"
+   "file": "File:Smyrne. Façade de la grande caserne - DPLA - 19298df6444a3c2d1380b5e7c10997f6 (page 1).jpg",
+   "ad": "202_kisla_cephe"
   },
   {
-   "file": "File:Chrysostomos of Smyrna.jpg",
-   "ad": "202_hrisostomos"
-  },
-  {
-   "file": "File:IlkKursunAniti.JPG",
-   "ad": "202_anit1"
-  },
-  {
-   "file": "File:Izmir First Bullet Monument at Konak Square 2525.jpg",
-   "ad": "202_anit2"
-  },
-  {
-   "file": "File:First Bullet Monument (1).jpg",
-   "ad": "202_anit3"
+   "file": "File:Caption- Smyrna. (9088059624).jpg",
+   "ad": "202_izmir_deniz"
   }
  ]
 }
