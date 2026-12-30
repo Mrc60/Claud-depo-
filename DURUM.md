@@ -1,3 +1,5 @@
+- ONAY 202 görsel planı + video üretimi: TEK1 31.12 01:4x "Hepsi kalsın (Önerilen)" (soru kartı: "19 sahne böyle kalsın mı? Onaylarsan videoyu üretirim"). kontrol.py bolum 0 hata. Hesap: 3
+- 202 kapaklar geldi (TEK1 31.12 01:47): assets/kapak/202/kapak_normal.jpg, kapak_tiktok.jpg, olduğu gibi. Yayın saati sorulacak. Hesap: 3
 - 202 kapak: TEK1 31.12 01:39 "Sen kapak setlerini ver", kart "İLK KURŞUNU / KİM ATTI? (Önerilen)"; kapak renk: körfez mavisi #5E9FC8 / fişek pirinci kahvesi #6B4A1E; ton soğuk deniz mavisi ve barut dumanı grisi. Görseller assets/kapak/202/ (3 numara tekrar: #136, #187). Hesap: 3
 - 202: ses geldi (TEK1 31.12 01:27, assets/ses/202_ilk_kursun.mp3, dokunulmadı); transkript çalışıyor. Hesap: 3
 - ONAY 202 senaryo v4 + tek kaynaklı Behçet Uz cümlesi + Dörtyol için Kilis/Antep Fransız birliği görselleri: TEK1 31.12 01:20 "Onaylıyorum (Önerilen)" (soru kartı: "#202 İlk kurşun: kısa metin (tahmini 107 saniye) tamam mı? ... Behçet Uz cümlesi tek kaynaklı; Dörtyol fotoğrafı çıkmazsa Kilis ve Antep'ten kullanılır"). Ses bekleniyor (TEK1 alır), arastirma/202_senaryo.txt. Hesap: 3

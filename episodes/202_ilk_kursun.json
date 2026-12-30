@@ -1,0 +1,1082 @@
+{
+ "series": "Sıradan Değil",
+ "voice": "ana",
+ "takip_cagrisi": false,
+ "surum": 1,
+ "acilis_y": 1230,
+ "episode": 202,
+ "slug": "ilk_kursun",
+ "title": "İlk kurşunu kim attı?",
+ "youtube_title": "İlk kurşunu kim attı?",
+ "youtube_description": "İlk kurşunu kim attı?",
+ "sources": [
+  "Vural, Belgelerin Gözünden Hasan Tahsin ve İlk Kurşun Meselesine Yeniden Bakmak, Atatürk Araştırma Merkezi Dergisi 100, 2019",
+  "Vural, Hasan Tahsin ve İlk Kurşun Üzerine Bir Literatür Analizi, Tarih İncelemeleri Dergisi 34/1, 2019",
+  "Güçlü, Mondros Mütarekesi Döneminde Hasan Tahsin Receb, Tarih ve Günce 11, 2022",
+  "İtilaf Devletleri İzmir Soruşturma Komisyonu Raporu, 7 Ekim 1919 (FRUS)",
+  "Seyfeli, Millî Mücadelenin İlk Kurşunu, Atatürk Araştırma Merkezi Dergisi 35, 1996",
+  "Çelik, Millî Mücadelede İlk Kurşun, Atatürk Araştırma Merkezi Dergisi 41, 1998",
+  "Can, Hatay'ın İşgali ve Kurtuluşu, TÜBA, 2023",
+  "Kocal, Miralay Süleyman Fethi Bey, Karatay Sosyal Araştırmalar Dergisi 9, 2022"
+ ],
+ "acilis": "İLK KURŞUNU\nKİM ATTI?",
+ "dis_ses": {
+  "file": "assets/ses/202_ilk_kursun.mp3",
+  "kesimler": [
+   [
+    [
+     0.0,
+     4.95
+    ]
+   ],
+   [
+    [
+     4.95,
+     12.45
+    ]
+   ],
+   [
+    [
+     12.45,
+     17.95
+    ]
+   ],
+   [
+    [
+     17.95,
+     22.46
+    ]
+   ],
+   [
+    [
+     22.46,
+     29.55
+    ]
+   ],
+   [
+    [
+     29.55,
+     34.4
+    ]
+   ],
+   [
+    [
+     34.4,
+     39.25
+    ]
+   ],
+   [
+    [
+     39.25,
+     44.1
+    ]
+   ],
+   [
+    [
+     44.1,
+     49.05
+    ]
+   ],
+   [
+    [
+     49.05,
+     53.6
+    ]
+   ],
+   [
+    [
+     53.6,
+     58.7
+    ]
+   ],
+   [
+    [
+     58.7,
+     65.15
+    ]
+   ],
+   [
+    [
+     65.15,
+     70.55
+    ]
+   ],
+   [
+    [
+     70.55,
+     75.75
+    ]
+   ],
+   [
+    [
+     75.75,
+     82.15
+    ]
+   ],
+   [
+    [
+     82.15,
+     87.2
+    ]
+   ],
+   [
+    [
+     87.2,
+     92.1
+    ]
+   ],
+   [
+    [
+     92.1,
+     97.5
+    ]
+   ],
+   [
+    [
+     97.5,
+     102.03
+    ]
+   ]
+  ]
+ },
+ "segments": [
+  {
+   "say": "İzmirdeki İlk Kurşun Anıtı, gazeteci Hasan Tahsin için dikildi.",
+   "caption": "İzmir'deki İlk Kurşun Anıtı, gazeteci Hasan Tahsin için dikildi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "İlk Kurşun Anıtı, Konak, günümüz",
+   "bolumler": [
+    {
+     "start": 0.0,
+     "end": 0.9,
+     "n": 1
+    },
+    {
+     "start": 0.9,
+     "end": 2.32,
+     "n": 3
+    },
+    {
+     "start": 2.32,
+     "end": 3.66,
+     "n": 3
+    },
+    {
+     "start": 3.66,
+     "end": 4.76,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/202_anit.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.0973,
+     0.0,
+     0.9427,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "İlk Kurşun Anıtı, İzmir (günümüz), Dosseman · Commons, CC BY-SA 4.0",
+    "kaynak": "İlk Kurşun Anıtı, İzmir (günümüz), Dosseman · Commons, CC BY-SA 4.0",
+    "lisans": "CC BY-SA 4.0",
+    "onay": {
+     "renkli": "TEK1 31.12 01:5x \"Hepsi kalsın\" (19 sahnelik pano, soru kartı)",
+     "benzer": "TEK1 31.12 01:5x \"Hepsi kalsın\" (19 sahnelik pano, soru kartı), benzer kareler panoda gösterildi"
+    }
+   }
+  },
+  {
+   "say": "Ama araştırmalara göre, 1919un hiçbir resmî belgesi ilk kurşunu onun attığını yazmıyor.",
+   "caption": "Ama araştırmalara göre, 1919'un hiçbir resmî belgesi ilk kurşunu onun attığını yazmıyor.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Hasan Tahsin (Osman Nevres) portresi",
+   "bolumler": [
+    {
+     "start": 5.0,
+     "end": 6.94,
+     "n": 3
+    },
+    {
+     "start": 7.0,
+     "end": 8.46,
+     "n": 2
+    },
+    {
+     "start": 8.46,
+     "end": 9.78,
+     "n": 2
+    },
+    {
+     "start": 9.78,
+     "end": 10.9,
+     "n": 3
+    },
+    {
+     "start": 10.9,
+     "end": 12.06,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/202_portre.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.0536,
+     0.0,
+     0.9464,
+     1.0
+    ],
+    "odak_y": 0.12,
+    "baslik": "Hasan Tahsin (Osman Nevres) · Commons, kamu malı",
+    "kaynak": "Hasan Tahsin (Osman Nevres) · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "benzer": "TEK1 31.12 01:5x \"Hepsi kalsın\" (19 sahnelik pano, soru kartı), benzer kareler panoda gösterildi"
+    }
+   }
+  },
+  {
+   "say": "Üstelik işgale karşı silahlar, İzmirden beş ay önce Dörtyolda patlamıştı.",
+   "caption": "Üstelik işgale karşı silahlar, İzmir'den 5 ay önce Dörtyol'da patlamıştı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Dörtyol ve İskenderun Körfezi, eski harita",
+   "bolumler": [
+    {
+     "start": 12.46,
+     "end": 13.84,
+     "n": 3
+    },
+    {
+     "start": 13.84,
+     "end": 15.4,
+     "n": 2
+    },
+    {
+     "start": 15.4,
+     "end": 16.88,
+     "n": 4
+    },
+    {
+     "start": 16.88,
+     "end": 17.88,
+     "n": 1
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/202_harita.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.2405,
+     0.0,
+     0.4595,
+     0.62
+    ],
+    "odak_y": 0.5,
+    "baslik": "Hatay haritası, 1930'lar · Commons, kamu malı",
+    "kaynak": "Hatay haritası, 1930'lar · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 31.12 01:5x \"Hepsi kalsın\" (19 sahnelik pano, soru kartı)",
+     "renkli": "TEK1 31.12 01:5x \"Hepsi kalsın\" (19 sahnelik pano, soru kartı)"
+    }
+   }
+  },
+  {
+   "say": "Fransız birlikleri Dörtyolu işgal etmişti. Özerli köyünün muhtarı",
+   "caption": "Fransız birlikleri Dörtyol'u işgal etmişti. Özerli köyünün muhtarı",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Fransız birliği Antep'e girerken, temsilî",
+   "bolumler": [
+    {
+     "start": 18.14,
+     "end": 19.16,
+     "n": 2
+    },
+    {
+     "start": 19.16,
+     "end": 20.1,
+     "n": 2
+    },
+    {
+     "start": 20.1,
+     "end": 22.1,
+     "n": 3
+    },
+    {
+     "start": 22.1,
+     "end": 22.46,
+     "n": 1
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/202_lamothe.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.3022,
+     0.0,
+     0.6978,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Fransız birliği, Antep, 1920 (temsilî) · Commons, kamu malı",
+    "kaynak": "Fransız birliği, Antep, 1920 (temsilî) · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 31.12 01:5x \"Hepsi kalsın\" (19 sahnelik pano, soru kartı)",
+     "temsili": "TEK1 31.12 01:5x \"Hepsi kalsın\" (19 sahnelik pano, soru kartı)"
+    }
+   }
+  },
+  {
+   "say": "Mehmet Ağa saldırıları şikâyet edince, elleri bağlandı ve komutanın kapısında süngülenerek şehit edildi.",
+   "caption": "Mehmet Ağa saldırıları şikâyet edince, elleri bağlandı ve komutanın kapısında süngülenerek şehit edildi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Fransız askerleri Kilis'te, temsilî",
+   "bolumler": [
+    {
+     "start": 22.48,
+     "end": 24.04,
+     "n": 3
+    },
+    {
+     "start": 24.04,
+     "end": 25.44,
+     "n": 2
+    },
+    {
+     "start": 25.44,
+     "end": 26.76,
+     "n": 3
+    },
+    {
+     "start": 26.76,
+     "end": 27.88,
+     "n": 2
+    },
+    {
+     "start": 27.88,
+     "end": 29.55,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/202_kilis.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.1207,
+     0.0,
+     0.4393,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Fransız birlikleri, Kilis, 1919-1920 (temsilî) · Commons, kamu malı",
+    "kaynak": "Fransız birlikleri, Kilis, 1919-1920 (temsilî) · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 31.12 01:5x \"Hepsi kalsın\" (19 sahnelik pano, soru kartı)",
+     "temsili": "TEK1 31.12 01:5x \"Hepsi kalsın\" (19 sahnelik pano, soru kartı)",
+     "benzer": "TEK1 31.12 01:5x \"Hepsi kalsın\" (19 sahnelik pano, soru kartı), benzer kareler panoda gösterildi"
+    }
+   }
+  },
+  {
+   "say": "Bunun üzerine Karakese köylüleri yolu taşlarla kapattı.",
+   "caption": "Bunun üzerine Karakese köylüleri yolu taşlarla kapattı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Taşlı köy yolunda bir köylü, Kilikya, temsilî",
+   "bolumler": [
+    {
+     "start": 29.56,
+     "end": 30.82,
+     "n": 2
+    },
+    {
+     "start": 30.82,
+     "end": 32.24,
+     "n": 2
+    },
+    {
+     "start": 32.24,
+     "end": 33.24,
+     "n": 2
+    },
+    {
+     "start": 33.24,
+     "end": 34.14,
+     "n": 1
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/202_koylu.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.0709,
+     0.0,
+     0.8291,
+     1.0
+    ],
+    "odak_y": 0.12,
+    "baslik": "Kilikya'da köylü, 1920'ler, F. Gadmer (temsilî) · Albert Kahn Müzesi, CC BY-SA 4.0",
+    "kaynak": "Kilikya'da köylü, 1920'ler, F. Gadmer (temsilî) · Albert Kahn Müzesi, CC BY-SA 4.0",
+    "lisans": "CC BY-SA 4.0",
+    "onay": {
+     "tekrar": "TEK1 31.12 01:5x \"Hepsi kalsın\" (19 sahnelik pano, soru kartı)",
+     "temsili": "TEK1 31.12 01:5x \"Hepsi kalsın\" (19 sahnelik pano, soru kartı)",
+     "benzer": "TEK1 31.12 01:5x \"Hepsi kalsın\" (19 sahnelik pano, soru kartı), benzer kareler panoda gösterildi"
+    }
+   }
+  },
+  {
+   "say": "19 Aralık 1918de Mehmet Kara ve arkadaşları, gelen birliği",
+   "caption": "19 Aralık 1918'de Mehmet Kara ve arkadaşları, gelen birliği",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Atlı ve tüfekli direnişçiler, temsilî",
+   "bolumler": [
+    {
+     "start": 34.46,
+     "end": 36.66,
+     "n": 3
+    },
+    {
+     "start": 36.66,
+     "end": 37.58,
+     "n": 3
+    },
+    {
+     "start": 37.58,
+     "end": 38.46,
+     "n": 1
+    },
+    {
+     "start": 38.46,
+     "end": 39.25,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/202_milis.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.3123,
+     0.0,
+     0.7277,
+     1.0
+    ],
+    "odak_y": 0.12,
+    "baslik": "Kuva-yı Milliye atlıları, 1919-1920 (temsilî) · Commons, kamu malı",
+    "kaynak": "Kuva-yı Milliye atlıları, 1919-1920 (temsilî) · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 31.12 01:5x \"Hepsi kalsın\" (19 sahnelik pano, soru kartı)",
+     "temsili": "TEK1 31.12 01:5x \"Hepsi kalsın\" (19 sahnelik pano, soru kartı)"
+    }
+   }
+  },
+  {
+   "say": "ateşle karşıladı. Ve o birlik geri çekildi. Beş ay sonra",
+   "caption": "ateşle karşıladı. Ve o birlik geri çekildi. Beş ay sonra",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Sıra hâlinde Fransız askerleri, Kilis, temsilî",
+   "bolumler": [
+    {
+     "start": 39.32,
+     "end": 40.48,
+     "n": 2
+    },
+    {
+     "start": 40.48,
+     "end": 41.82,
+     "n": 3
+    },
+    {
+     "start": 41.82,
+     "end": 43.28,
+     "n": 2
+    },
+    {
+     "start": 43.28,
+     "end": 44.1,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/202_kilis.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.6407,
+     0.0,
+     0.9593,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Fransız birlikleri, Kilis, 1919-1920 (temsilî) · Commons, kamu malı",
+    "kaynak": "Fransız birlikleri, Kilis, 1919-1920 (temsilî) · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 31.12 01:5x \"Hepsi kalsın\" (19 sahnelik pano, soru kartı)",
+     "temsili": "TEK1 31.12 01:5x \"Hepsi kalsın\" (19 sahnelik pano, soru kartı)",
+     "benzer": "TEK1 31.12 01:5x \"Hepsi kalsın\" (19 sahnelik pano, soru kartı), benzer kareler panoda gösterildi"
+    }
+   }
+  },
+  {
+   "say": "bu kez Yunan askerleri İzmire çıktı. Konakta silah sesleri duyuldu.",
+   "caption": "bu kez Yunan askerleri İzmir'e çıktı. Konak'ta silah sesleri duyuldu.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Yunan askerleri İzmir rıhtımında, 15 Mayıs 1919",
+   "bolumler": [
+    {
+     "start": 44.14,
+     "end": 45.6,
+     "n": 4
+    },
+    {
+     "start": 45.6,
+     "end": 46.84,
+     "n": 2
+    },
+    {
+     "start": 46.98,
+     "end": 47.78,
+     "n": 2
+    },
+    {
+     "start": 47.78,
+     "end": 48.94,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/202_iskele.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.0107,
+     0.0,
+     0.4893,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Yunan ordusunun İzmir'e çıkışı, 15 Mayıs 1919 · IWM Q 14139, kamu malı",
+    "kaynak": "Yunan ordusunun İzmir'e çıkışı, 15 Mayıs 1919 · IWM Q 14139, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 31.12 01:5x \"Hepsi kalsın\" (19 sahnelik pano, soru kartı)"
+    }
+   }
+  },
+  {
+   "say": "Hasan Tahsin de o gün şehit oldu. Ancak o yıl yapılan resmî",
+   "caption": "Hasan Tahsin de o gün şehit oldu. Ancak o yıl yapılan resmî",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Hasan Tahsin yakından",
+   "bolumler": [
+    {
+     "start": 49.14,
+     "end": 50.7,
+     "n": 5
+    },
+    {
+     "start": 50.7,
+     "end": 51.86,
+     "n": 2
+    },
+    {
+     "start": 52.0,
+     "end": 53.24,
+     "n": 4
+    },
+    {
+     "start": 53.24,
+     "end": 53.6,
+     "n": 1
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/202_portre.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.114,
+     0.0,
+     0.846,
+     0.82
+    ],
+    "odak_y": 0.12,
+    "baslik": "Hasan Tahsin (Osman Nevres) · Commons, kamu malı",
+    "kaynak": "Hasan Tahsin (Osman Nevres) · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 31.12 01:5x \"Hepsi kalsın\" (19 sahnelik pano, soru kartı)",
+     "benzer": "TEK1 31.12 01:5x \"Hepsi kalsın\" (19 sahnelik pano, soru kartı), benzer kareler panoda gösterildi"
+    }
+   }
+  },
+  {
+   "say": "soruşturma, ilk kurşunu kimin attığını kesin olarak bulamadı.",
+   "caption": "soruşturma, ilk kurşunu kimin attığını kesin olarak bulamadı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Konak'taki Sarıkışla, eski kartpostal",
+   "bolumler": [
+    {
+     "start": 53.62,
+     "end": 54.8,
+     "n": 1
+    },
+    {
+     "start": 54.8,
+     "end": 55.72,
+     "n": 3
+    },
+    {
+     "start": 55.72,
+     "end": 57.1,
+     "n": 3
+    },
+    {
+     "start": 57.1,
+     "end": 57.84,
+     "n": 1
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/202_kisla.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.2902,
+     0.0,
+     0.5498,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "İzmir, Sarıkışla, eski kartpostal · Commons, kamu malı",
+    "kaynak": "İzmir, Sarıkışla, eski kartpostal · Commons, kamu malı",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "1942de Rahmi Apak, ilk kurşunu Hasan Tahsinin attığını herkesin söylediğini yazdı.",
+   "caption": "1942'de Rahmi Apak, ilk kurşunu Hasan Tahsin'in attığını herkesin söylediğini yazdı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "İzmir'de kalabalık, Mayıs 1919",
+   "bolumler": [
+    {
+     "start": 58.78,
+     "end": 60.88,
+     "n": 3
+    },
+    {
+     "start": 60.88,
+     "end": 61.46,
+     "n": 2
+    },
+    {
+     "start": 61.46,
+     "end": 62.94,
+     "n": 3
+    },
+    {
+     "start": 62.94,
+     "end": 64.3,
+     "n": 2
+    },
+    {
+     "start": 64.3,
+     "end": 64.98,
+     "n": 1
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/202_kalabalik.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.2197,
+     0.0,
+     0.6803,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "İzmir, Mayıs 1919 · Commons, kamu malı",
+    "kaynak": "İzmir, Mayıs 1919 · Commons, kamu malı",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Ama kendisi, adı bilinmeyen bir delikanlının heykelini istedi.",
+   "caption": "Ama kendisi, adı bilinmeyen bir delikanlının heykelini istedi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Adı bilinmeyen genç bir köylü, temsilî",
+   "bolumler": [
+    {
+     "start": 65.2,
+     "end": 66.32,
+     "n": 2
+    },
+    {
+     "start": 66.32,
+     "end": 67.1,
+     "n": 2
+    },
+    {
+     "start": 67.1,
+     "end": 67.98,
+     "n": 2
+    },
+    {
+     "start": 67.98,
+     "end": 68.92,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/202_koylu3.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.0709,
+     0.0,
+     0.8291,
+     1.0
+    ],
+    "odak_y": 0.12,
+    "baslik": "Kilikya'da genç köylü, 1920'ler, F. Gadmer (temsilî) · Albert Kahn Müzesi, CC BY-SA 4.0",
+    "kaynak": "Kilikya'da genç köylü, 1920'ler, F. Gadmer (temsilî) · Albert Kahn Müzesi, CC BY-SA 4.0",
+    "lisans": "CC BY-SA 4.0",
+    "onay": {
+     "tekrar": "TEK1 31.12 01:5x \"Hepsi kalsın\" (19 sahnelik pano, soru kartı)",
+     "temsili": "TEK1 31.12 01:5x \"Hepsi kalsın\" (19 sahnelik pano, soru kartı)",
+     "benzer": "TEK1 31.12 01:5x \"Hepsi kalsın\" (19 sahnelik pano, soru kartı), benzer kareler panoda gösterildi"
+    }
+   }
+  },
+  {
+   "say": "1974te ise anıt, Hasan Tahsin için açıldı. Oysa eski belediye başkanı",
+   "caption": "1974'te ise anıt, Hasan Tahsin için açıldı. Oysa eski belediye başkanı",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "İlk Kurşun Anıtı ve Konak Meydanı, günümüz",
+   "bolumler": [
+    {
+     "start": 70.58,
+     "end": 71.88,
+     "n": 3
+    },
+    {
+     "start": 71.88,
+     "end": 72.96,
+     "n": 3
+    },
+    {
+     "start": 72.96,
+     "end": 73.86,
+     "n": 1
+    },
+    {
+     "start": 74.08,
+     "end": 75.34,
+     "n": 3
+    },
+    {
+     "start": 75.34,
+     "end": 75.75,
+     "n": 1
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/202_meydan.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.0,
+     0.0,
+     0.337,
+     0.9
+    ],
+    "odak_y": 0.12,
+    "baslik": "İlk Kurşun Anıtı ve Konak Meydanı (günümüz), Dosseman · Commons, CC BY-SA 4.0",
+    "kaynak": "İlk Kurşun Anıtı ve Konak Meydanı (günümüz), Dosseman · Commons, CC BY-SA 4.0",
+    "lisans": "CC BY-SA 4.0",
+    "onay": {
+     "renkli": "TEK1 31.12 01:5x \"Hepsi kalsın\" (19 sahnelik pano, soru kartı)",
+     "benzer": "TEK1 31.12 01:5x \"Hepsi kalsın\" (19 sahnelik pano, soru kartı), benzer kareler panoda gösterildi"
+    }
+   }
+  },
+  {
+   "say": "Behçet Uz buna itiraz etmiş, Albay Süleyman Fethi Beyin neyi eksik diye sormuştu.",
+   "caption": "Behçet Uz buna itiraz etmiş, Albay Süleyman Fethi Bey'in neyi eksik diye sormuştu.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Behçet Uz mikrofon başında",
+   "bolumler": [
+    {
+     "start": 75.82,
+     "end": 76.76,
+     "n": 3
+    },
+    {
+     "start": 76.76,
+     "end": 78.6,
+     "n": 3
+    },
+    {
+     "start": 78.6,
+     "end": 79.84,
+     "n": 3
+    },
+    {
+     "start": 79.84,
+     "end": 80.96,
+     "n": 3
+    },
+    {
+     "start": 80.96,
+     "end": 81.98,
+     "n": 1
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/202_uz.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.3442,
+     0.0,
+     0.6558,
+     1.0
+    ],
+    "odak_y": 0.12,
+    "baslik": "Dr. Behçet Uz · Commons, kamu malı",
+    "kaynak": "Dr. Behçet Uz · Commons, kamu malı",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Fethi Bey, yaşasın Venizelos diye bağırmayı reddettiği için süngülenmiş",
+   "caption": "Fethi Bey, yaşasın Venizelos diye bağırmayı reddettiği için süngülenmiş",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Yunan askerleri İzmir'de, 1919",
+   "bolumler": [
+    {
+     "start": 82.2,
+     "end": 83.76,
+     "n": 3
+    },
+    {
+     "start": 83.76,
+     "end": 84.86,
+     "n": 2
+    },
+    {
+     "start": 84.86,
+     "end": 86.18,
+     "n": 2
+    },
+    {
+     "start": 86.18,
+     "end": 87.2,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/202_ordu.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.4302,
+     0.0,
+     0.8098,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Yunan ordusu İzmir'de, 1919 · Commons, kamu malı",
+    "kaynak": "Yunan ordusu İzmir'de, 1919 · Commons, kamu malı",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "ve hayatını kaybetmişti. Sizce ilk kurşun İzmirde",
+   "caption": "ve hayatını kaybetmişti. Sizce ilk kurşun İzmir'de",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Albay Süleyman Fethi Bey ve şehit subaylar kitabesi, günümüz",
+   "bolumler": [
+    {
+     "start": 87.2,
+     "end": 88.28,
+     "n": 2
+    },
+    {
+     "start": 88.28,
+     "end": 89.86,
+     "n": 1
+    },
+    {
+     "start": 90.04,
+     "end": 91.46,
+     "n": 3
+    },
+    {
+     "start": 91.46,
+     "end": 92.1,
+     "n": 1
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/202_kitabe.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.0,
+     0.02,
+     1.0,
+     0.82
+    ],
+    "odak_y": 0.5,
+    "baslik": "Süleyman Fethi Bey kitabesi (günümüz), Satirdan kahraman · Commons, CC BY-SA 4.0",
+    "kaynak": "Süleyman Fethi Bey kitabesi (günümüz), Satirdan kahraman · Commons, CC BY-SA 4.0",
+    "lisans": "CC BY-SA 4.0",
+    "onay": {
+     "renkli": "TEK1 31.12 01:5x \"Hepsi kalsın\" (19 sahnelik pano, soru kartı)"
+    }
+   }
+  },
+  {
+   "say": "Hasan Tahsinle mi anılmalı, yoksa Dörtyolda Karakese köylüleriyle mi?",
+   "caption": "Hasan Tahsin'le mi anılmalı, yoksa Dörtyol'da Karakese köylüleriyle mi?",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "15 Mayıs anması, İlk Kurşun Anıtı, günümüz",
+   "bolumler": [
+    {
+     "start": 92.14,
+     "end": 93.2,
+     "n": 3
+    },
+    {
+     "start": 93.2,
+     "end": 94.82,
+     "n": 2
+    },
+    {
+     "start": 94.82,
+     "end": 96.1,
+     "n": 2
+    },
+    {
+     "start": 96.1,
+     "end": 97.28,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/202_anma.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.145,
+     0.0,
+     0.895,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Hasan Tahsin'i anma töreni (günümüz), BSRF · Commons, CC BY-SA 4.0",
+    "kaynak": "Hasan Tahsin'i anma töreni (günümüz), BSRF · Commons, CC BY-SA 4.0",
+    "lisans": "CC BY-SA 4.0",
+    "onay": {
+     "renkli": "TEK1 31.12 01:5x \"Hepsi kalsın\" (19 sahnelik pano, soru kartı)",
+     "benzer": "TEK1 31.12 01:5x \"Hepsi kalsın\" (19 sahnelik pano, soru kartı), benzer kareler panoda gösterildi"
+    }
+   }
+  },
+  {
+   "say": "Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında.",
+   "caption": "Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Eski İzmir, Konak ve Sarıkışla",
+   "bolumler": [
+    {
+     "start": 97.56,
+     "end": 98.32,
+     "n": 1
+    },
+    {
+     "start": 98.32,
+     "end": 100.04,
+     "n": 2
+    },
+    {
+     "start": 100.04,
+     "end": 101.08,
+     "n": 2
+    },
+    {
+     "start": 101.08,
+     "end": 101.8,
+     "n": 1
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/202_konak.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.2872,
+     0.0,
+     0.7128,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "İzmir, Konak ve Sarıkışla, F. Bonfils · Commons, kamu malı",
+    "kaynak": "İzmir, Konak ve Sarıkışla, F. Bonfils · Commons, kamu malı",
+    "lisans": "Kamu malı"
+   }
+  }
+ ],
+ "notlar": []
+}
