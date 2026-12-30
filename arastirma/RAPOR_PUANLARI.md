@@ -450,3 +450,9 @@ Not: Hasan Namal'ın "gülünç denecek kadar az" sözünü hiçbir rapor vermed
 4. Perplexity 6 — genel çerçeve doğru; Emin Bey'in sözünü 6 Kasım'a koydu (doğrusu 26 Aralık); çok sayıda popüler site
 5. Manus — sadece özet geldi, puanlanmadı
 Not: Paşa'nın teslimden sonra "zavallı askerler çok güçsüz düştü" sözünü hiçbir rapor vermedi, Sonyel'de bulundu.
+
+## Tur: #202 İlk kurşun (31.12.2026, 4 rapor; kaynaklar açılıp karşılaştırıldı)
+1. Superagent (Base44) 9 — en çok ayrıntı; Behçet Uz tartışmasını ve Apak'ın heykeli adsız delikanlı için istediğini tek veren; bir hata: Harp Tarihi Vesikaları'nı taradığını söyleyen kişi Öklem değil Umar
+2. Genspark 8,5 — hüküm cümleleri en temkinli; İtilaf raporunu ve tanıkları doğru aktardı; "Mehmet Kara ve arkadaşları" ayrımını yaptı
+3. ChatGPT 8 — Süleyman Fethi Bey'in ölüm günü çelişkisini verdi; Saatçi Aziz iddiasını atladı
+4. Perplexity 6,5 — ana sonuç doğru; tek görgü tanığının bomba dediğini atladı, kaynaklarının bir bölümü haber sitesi
