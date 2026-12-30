@@ -18,7 +18,7 @@ BAĞIMSIZLIK: VBE, VTA, VLI aynı yazarın üç makalesi; yalnız onlara dayanan
 | Ama araştırmalara göre, 1919un hiçbir resmî belgesi ilk kurşunu onun attığını yazmıyor. | VBE, GUC, FRU | VBE s.383-384 'hiç bir resmî metinde ... ilk kurşunu atan kişi olarak gösterilmemektedir'; FRU md.11 isim vermiyor |
 | Üstelik işgale karşı silahlar, İzmirden beş ay önce Dörtyolda patlamıştı. | SEY, CEL | 19 Aralık 1918; 15 Mayıs 1919'dan yaklaşık beş ay önce |
 | Aralık 1918de Fransız birlikleri Dörtyolu işgal etti. | SEY, CAN | 11 Aralık 1918 |
-| Özerli köyünün muhtarı Mehmet Ağa, köyüne yapılan saldırıları şikâyet etti. Ama elleri bağlandı ve komutanın kapısında süngülendi. | SEY, CAN | SEY s.400-401 'kumandanın kapısı önünde elleri bağlanıp süngülenerek şehit edildiler'; CAN s.197 aynı (şikâyet yeri farklı: Payas / Halep, metinde verilmedi) |
+| Özerli köyünün muhtarı Mehmet Ağa, köyüne yapılan saldırıları şikâyet etti. Ama elleri bağlandı ve komutanın kapısında süngülenerek şehit edildi. | SEY, CAN | SEY s.400-401 'kumandanın kapısı önünde elleri bağlanıp süngülenerek şehit edildiler'; CAN s.197 aynı (şikâyet yeri farklı: Payas / Halep, metinde verilmedi) |
 | Bunun üzerine Karakese köylüleri yolu taşlarla kapattı. 19 Aralıkta, gelen birliği ateşle karşıladılar. | SEY, CEL | 'Özerli olaylarından sonra ... yolları taştan barikatlar kurarak kapattılar ... ateşle karşıladılar' |
 | Başlarında Mehmet Kara vardı. Ve o birlik geri çekilmek zorunda kaldı. | CEL, CAN | CEL 'Mehmet Çavuş (Mehmet Kara) ve müfrezesi', 'geri çekilmek zorunda kalmışlardır'; CAN 'ateş emrini veren ... Kara Mehmet' |
 | Beş ay sonra bu kez Yunan askerleri İzmire çıktı. Konakta silah sesleri duyuldu, ortalık karıştı. | FRU, VTA | FRU md.5 ve 11 |
