@@ -39,7 +39,7 @@ Commons taraması YAPILMADI (ayrı onay). Raporlarda 17 aday dosya adı var (hi�
 | Otel işletmecisi Ömer Lütfi Bengu: ilk kurşun Boşnak İbrahim'in, ikincisi Hasan Tahsin'in | VTA | VBE | okundu; aynı yazar, Gökbel'den |
 | Rahmi Apak 1942: iddiayı "herkes söylüyor" diye aktardı, yağız delikanlıyı öne çıkardı ve onun heykelini istedi | VLI s.284-286 | VBE, VTA | okundu |
 | Ortaç, 6 Eylül 1942 Çınaraltı: Hasan Tahsin'i ilk silahı patlatan diye yazdı, heykelini sordu | VLI | VBE | okundu |
-| 1973'te eski belediye başkanları anıta itiraz etti, bütün şehitler için anıt istedi | VLI s.297-298 | VBE | okundu |
+| 1973'te eski belediye başkanları anıta itiraz etti, bütün şehitler için anıt istedi | VLI s.297-298 | VTA (yalnız "birkaç itiraz" der) | okundu; ayrıntı TEK KAYNAK, TEK1 onayı ister |
 | Anıt 15 Mayıs 1974'te açıldı | VBE s.411 | VLI | okundu |
 | Albay Süleyman Fethi Bey "Zito" demediği için süngülendi, yaralarından kurtulamadı | KOC | VLI (Behçet Uz), VBE (Bayar, Necati) | okundu; söylediği sözün metni, yara sayısı (8 / 22) ve ölüm günü (23 / 25 Mayıs) çelişkili, verilmez |
 | Fransızların kaybı (5-10 ya da 15) | CEL | SEY, CAN, GUN | çıkarıldı (çelişkili) |
@@ -50,6 +50,7 @@ Commons taraması YAPILMADI (ayrı onay). Raporlarda 17 aday dosya adı var (hi�
 
 ## Eklenmeyen vurucular
 - Bağırmaya zorlanan esirler ve 14 yaş altı tutuklular (FRU md.13-14): konu dağılır, gerekirse tek cümle.
+- Tek görgü tanığı kurşun değil bomba attığını, otelci Bengu ilk kurşunu Boşnak İbrahim'in attığını anlattı (VTA): süre için çıkarıldı, TEK1'e gösterilir; tek araştırmacı.
 - 1919'da Ali Nadir Paşa ilk atışın bir Rum'dan gelmesini "pek muhtemel" gördü (VBE): kısa tutulursa taraflı duruyor.
 - Anıt kampanyasına Atina'daki Hrisostomos heykeli ilham verdi (VBE): KOC da yazıyor ama yan konu.
 
