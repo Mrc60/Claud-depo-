@@ -1472,7 +1472,8 @@ ONAY 180 Fortepan tekrar denemesi 3: TEK1 01:39 "Tekrar bak". Hesap: 3
 - 29.12.2026 06:57 (Hesap 3) #198 yayında, 5 platform: YT https://www.youtube.com/watch?v=BOhmlSXTP-s · TT https://www.tiktok.com/@siradan.degil/video/7724568373375421703 · IG https://www.instagram.com/reel/DhhJvmMtVdH/ · FB https://www.facebook.com/reel/1182403120831858 · Pin https://www.pinterest.com/pin/278097345739101485/ · TikTok kapanış sorusu 06:57 görevinde. Hesap: 3
 - 29.12.2026 09:34 (Hesap 3) TEK1 09:32 "Sıradaki içerik": 4 konu kartla sunuluyor (nafaka, 147'ler, alaturka yasağı, hac 1947). kontrol.py fikir 0 hata. Araştırma başlamadı. Hesap: 3
 - ONAY 201 senaryo v2 (TEK1 metni, ses düzeltmeli): TEK1 29.12 21:01 "Onaylıyorum (Önerilen)" (soru kartı). Ses TEK1'de. Hesap: 3
-- ONAY 201 yayın: TEK1 30.12 18:56 "19 50 yayın" (iki kapakla). r309 40-44. sn alt kenarda beyaz tarama şeridi vardı (medina1916), kırpıldı, yeniden üretiliyor. Hesap: 3
+- #201 PLANLANDI: Zernio 6b352fb474fab028ae83f420, 30.12 19:50, 5 platform, r310 (TESLİM-201-OK-3b22ad). TikTok yorumu 19:57 görevinde. Hesap: 3
+- ONAY 201 yayın: TEK1 30.12 18:56 "19 50 yayın" + 19:02 "Yayınla" (iki kapakla). r309 40-44. sn alt kenarda beyaz tarama şeridi vardı (medina1916), kırpıldı, yeniden üretiliyor. Hesap: 3
 - ONAY 201 kapak başlığı: TEK1 30.12 18:3x "KENDİ SUBAYLARI / TESLİM ETTİ (Önerilen)" (kart); kapak renk: çöl akşamı kızılı #E08A5B / kubbe yeşili #1E4D3B; ton taş grisi ve koyu yeşil. Görseller assets/kapak/201/. Hesap: 3
 - ONAY 201 ses + video üretimi: TEK1 30.12 18:12 sesi gönderdi; 29.12 sahne kartında "Hepsi kalsın" (açıklaması: ses gelince videoyu bu görsellerle kurarım). Ses değiştirilmedi. Transkript çalışıyor. Hesap: 3
 - ONAY 201 giriş cümlesi: TEK1 30.12 18:00 "Bu şekilde giriş yazıyorum" (düşman değil, kendi subayları teslim etti). Hesap: 3
