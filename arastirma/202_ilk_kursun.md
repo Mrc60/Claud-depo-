@@ -13,6 +13,7 @@ Commons taraması YAPILMADI (ayrı onay). Raporlarda 17 aday dosya adı var (hi�
 - CAN = Mustafa Can, "Hatay'ın İşgali ve Kurtuluşu", TÜBA Millî Mücadele'nin Yerel Tarihi 4, 2023, s.187-225 — ben okudum (s.194-198, 215)
 - GUN = Nejla Günay, "Osmaniye'nin İşgali ve Kurtuluşu", aynı cilt, s.247 vd. — ben okudum (s.249-250)
 - KOC = Tuba Kocal, "Miralay Süleyman Fethi Bey", Karatay Sosyal Araştırmalar Dergisi 9, 2022 — ben okudum (ilgili bölümler). Dili taraflı, Hasan Tahsin için azınlık iması var; o yorumlar KULLANILMAZ.
+- GUC = Muhammet Güçlü, "Mondros Mütarekesi Döneminde Sermuharrir Olduğu Gazetelerdeki...", Tarih ve Günce 11, 2022, s.3-87 — ben okudum (giriş, ilk kurşun bölümü ve ekler). Vural'dan ayrı yazar: 1919 raporlarında Hasan Tahsin'in adı yalnız bir raporda, ilk kurşunla değil şehit edilmesiyle geçiyor
 - BAĞIMSIZLIK: VBE, VTA, VLI aynı yazarın, tek görüş sayılır. SEY ve CEL aynı 1992 ATASE yazısına ve yerel araştırmaya dayanıyor; CAN bu ikisini de kaynak gösteriyor. Dörtyol'da ilk kurşunu kimin attığına dair o güne ait belge GÖRÜLMEDİ.
 - Açılamadı, metinde kullanılmaz: Nutuk'un Ayvalık bölümü, MSB belgesi, dortyol.bel.tr
 
@@ -33,7 +34,7 @@ Commons taraması YAPILMADI (ayrı onay). Raporlarda 17 aday dosya adı var (hi�
 | Genelkurmay arşivi 1992'de Dörtyol'u ilk direniş yeri olarak yazdı | SEY | CEL | okundu |
 | İzmir'e çıkarma 15 Mayıs 1919 sabahı | FRU md.5 | VTA | okundu |
 | İlk atışlar Konak Meydanı'nın köşesinde; kimin attığı kesin saptanamadı | FRU md.11 | VTA (Kaymakam Arif Bey: anlaşılamadı) | okundu |
-| 1919 resmî metinlerinde ilk kurşunu atan olarak Hasan Tahsin'in adı yok | VBE s.383-384 | FRU (isim yok) | okundu; cümle "araştırmacıya göre" diye kurulur |
+| 1919 resmî metinlerinde ilk kurşunu atan olarak Hasan Tahsin'in adı yok | VBE s.383-384 | GUC (ayrı yazar), FRU (isim yok) | okundu; cümle "araştırmacıya göre" diye kurulur |
 | Hasan Tahsin o gün şehit oldu, gazeteler yazdı | VBE (Ahenk 18, İkdam 24, Tasvir-i Efkâr 26 Mayıs) | KOC, VTA | okundu; öldüğü yer çelişkili |
 | Onu o anda gördüğünü söyleyen tanık, kurşun değil bomba attığını anlattı | VTA (Sevengil) | VLI | okundu; ikisi de aynı yazar, asıl kitap Kozanoğlu 1972 s.154 |
 | Otel işletmecisi Ömer Lütfi Bengu: ilk kurşun Boşnak İbrahim'in, ikincisi Hasan Tahsin'in | VTA | VBE | okundu; aynı yazar, Gökbel'den |
@@ -55,6 +56,7 @@ Commons taraması YAPILMADI (ayrı onay). Raporlarda 17 aday dosya adı var (hi�
 - Anıt kampanyasına Atina'daki Hrisostomos heykeli ilham verdi (VBE): KOC da yazıyor ama yan konu.
 
 ## Riskler
+- Portre: Commons "Osman Nevres.jpg" kullanılır (GUC ek-2 mezar taşındaki resimle aynı poz, kıyafet); "Hasan tahsin2.jpg" (300x200) ve "Hasan Tahsin.jpg" (200x302) küçük ve kimliği doğrulanmadı, ELENDİ.
 - Hasan Tahsin için "atmadı" DENMEZ; "attığını gösteren o güne ait belge bulunamadı" denir. Şehit olduğu tartışmasız.
 - Birlik için etnik ad vurgulanmaz: "Fransız birliği". Hasan Tahsin'in kökenine dair hiçbir ima yok.
 - Şehitli video: kapanışta beğeni/takip isteği yok.
