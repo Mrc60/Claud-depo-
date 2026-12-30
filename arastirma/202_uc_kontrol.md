@@ -1,8 +1,8 @@
 # #202 İlk kurşun — 3 KONTROL (senaryo v1) — Hesap 3, 31.12.2026
-senaryo_md5: e7770cfb91a945dfe3de5d0d6e9d4253
+senaryo_md5: 3a83d05859251402b498b91456968560
 
 ## 1. KAYNAK
-- 16 cümle/cümle grubu kaynağından yeniden açılıp karşılaştırıldı; tablo 202_kaynak_tablosu.md.
+- 15 cümle/cümle grubu kaynağından yeniden açılıp karşılaştırıldı; tablo 202_kaynak_tablosu.md.
 - "Komutana şikâyete gitti" değiştirildi: SEY Payas kumandanı, CAN Halep'teki İngiliz komutanı diyor; metinde sadece "şikâyet etti".
 - Verilmeyen çelişkiler: Fransız kaybı, öldürülen köylü sayısı, Hasan Tahsin'in öldüğü yer, Fethi Bey'in yara sayısı ve ölüm günü, İzmir'deki ölü sayısı.
 - TEK KAYNAK: eski belediye başkanlarının itirazı ve Behçet Uz'un sözü (VLI, 1973 gazetelerini aktarıyor). TEK1 onayı istenir.

@@ -20,13 +20,12 @@ BAĞIMSIZLIK: VBE, VTA, VLI aynı yazarın üç makalesi; yalnız onlara dayanan
 | Fransız birlikleri Dörtyolu işgal etmişti. | SEY, CAN | 11 Aralık 1918 |
 | Özerli köyünün muhtarı Mehmet Ağa saldırıları şikâyet edince, elleri bağlandı ve komutanın kapısında süngülenerek şehit edildi. | SEY, CAN | SEY s.400-401 'şikayete gittiler. Fakat kumandanın kapısı önünde elleri bağlanıp süngülenerek şehit edildiler'; CAN s.197 aynı (şikâyet yeri farklı, metinde yok) |
 | Bunun üzerine Karakese köylüleri yolu taşlarla kapattı. 19 Aralık 1918de Mehmet Kara ve arkadaşları, gelen birliği ateşle karşıladı. | SEY, CEL | SEY s.401-402 'taştan barikatlar kurarak kapattılar ... ateşle karşıladılar'; 'Mehmet Kara ve çete arkadaşları tarafından 19 Aralık 1918'; CEL 'Mehmet Çavuş (Mehmet Kara) ve müfrezesi' |
-| Ve o birlik geri çekilmek zorunda kaldı. | CEL, CAN | 'geri çekilmek zorunda kalmışlardır' |
+| Ve o birlik geri çekildi. | CEL, CAN | 'geri çekilmek zorunda kalmışlardır' |
 | Beş ay sonra bu kez Yunan askerleri İzmire çıktı. Konakta silah sesleri duyuldu. | FRU, VTA | FRU md.5 ve 11 |
 | Hasan Tahsin de o gün şehit oldu. | VBE, KOC | Ahenk 18, İkdam 24, Tasvir-i Efkâr 26 Mayıs 1919 |
 | Ancak o yıl yapılan resmî soruşturma, ilk kurşunu kimin attığını kesin olarak bulamadı. | FRU, VBE | 'It is impossible to establish with certainty by whom these first shots were fired' |
 | 1942de Rahmi Apak, ilk kurşunu Hasan Tahsinin attığını herkesin söylediğini yazdı. Ama kendisi, adı bilinmeyen bir delikanlının heykelini istedi. | VLI, VTA | Apak s.11 'herkes söylüyor'; s.12 'bu meçhul kahramanın ... taştan bir heykel halinde' (aktarım; heykel sözü VLI s.286) |
 | 1974te ise anıt, Hasan Tahsin için açıldı. | VBE, VTA | 15 Mayıs 1974 |
-| Oysa eski belediye başkanı Behçet Uz buna itiraz etmiş, Albay Süleyman Fethi Beyi hatırlatmıştı. | VLI, VTA | VLI s.297-298 (1973); VTA yalnız 'birkaç itiraz' (TEK KAYNAK sayılır) |
+| Oysa eski belediye başkanı Behçet Uz buna itiraz etmiş, Albay Süleyman Fethi Beyin neyi eksik diye sormuştu. | VLI, VTA | VLI s.297-298 (1973); VTA yalnız 'birkaç itiraz' (TEK KAYNAK sayılır) |
 | Fethi Bey, yaşasın Venizelos diye bağırmayı reddettiği için süngülenmiş ve hayatını kaybetmişti. | KOC, VBE | KOC 'Bu cümleyi söylemeyen ... tekrar süngülendi'; VBE, Bayar 15 Mayıs 1920 TBMM |
-| Behçet Uz, onun neyi eksik diye sordu. | VLI, VTA | Yeni Asır 8 Şubat 1973 'Albay Süleyman Fethi Bey'in neyi eksik' (yalnız VLI, TEK KAYNAK sayılır) |
 | Sizce ilk kurşun İzmirde Hasan Tahsinle mi anılmalı, yoksa Dörtyolda Karakese köylüleriyle mi? | anlatım | anlatım (kapanış sorusu) |
