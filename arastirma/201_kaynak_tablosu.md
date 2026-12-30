@@ -11,7 +11,7 @@ okunmadı: Kıcıman ve Kandemir hatıratları (yalnız aktarım), TDV maddesi (
 
 | cümle | kaynak | kaynaktaki ifade |
 |---|---|---|
-| Medineyi savunan Fahreddin Paşayı sonunda düşman yakalamadı, kendi subayları teslim etti. | BEY, BAR | 'üzerine atılarak ona kıskıvrak yakalayıp tutukladılar ... 10 Ocak sabahı ... Araplara teslim edildi'; 'komutanlarla askerlerden bir grup onu Harem-i Şerif'ten alıp götürmekten başka bir çare bulamadılar' |
+| Medineyi savunan Fahreddin Paşayı düşman değil, kendi subayları teslim etti. | BEY, BAR | 'üzerine atılarak ona kıskıvrak yakalayıp tutukladılar ... 10 Ocak sabahı ... Araplara teslim edildi'; 'komutanlarla askerlerden bir grup onu Harem-i Şerif'ten alıp götürmekten başka bir çare bulamadılar' |
 | Osmanlı Devleti ateşkesi imzalayalı tam yetmiş iki gün olmuştu. Ama Fahreddin Paşa, Medineyi hâlâ teslim etmiyordu. | BEY, TRK | 30 Ekim 1918 - 10 Ocak 1919; '72 gün Medine'yi savunmuştur' |
 | İki yıldan uzun süredir İngilizlerin desteklediği Şerif Hüseyin kuvvetlerine karşı şehri savunuyordu. | BEY, TRK | Mayıs 1916 sonunda gönderildi, Haziran 1916'da isyan; 'ayaklanmak için gerekli güvence ve maddi desteği aldı' |
 | 30 Ekim 1918de Osmanlı Devleti Mondros Mütarekesini, yani ateşkesi imzaladı. Anlaşmaya göre Medinedeki askerler de teslim olacaktı. | BEY, KOS | 16. madde: Hicaz'daki muhafız kıtalar en yakın İtilaf kumandanına teslim olunacaktır |
