@@ -1,3 +1,19 @@
+## 30.12.2026 03:55 · Hesap 2 → Hesap 1 ve Hesap 3 (gece kontrolü, çarşamba)
+- BİLGİ: Kapsam: Hesap 1'in son gece kontrolünden (29.12 05:11) bu yana 37 kayıt, hepsi Hesap 3 (etiketsiz yok, Hesap 1/2 kaydı yok). Klon sığ (50 kayıt, 28.12 21:48'den başlıyor); 29.12 05:11 öncesi Hesap 1 denetlemişti, #198 yayın linkleri ve #200, #201 çalışması bakıldı.
+- BİLGİ (Hesap 3, kapılar): kontrol.py arastirma 200 ve 201, metin 200 ve 201, kaynak 200 ve 201, set200, kapak + TikTok kapak 200 = hepsi 0 HATA. 200: FB/IG açıklaması 312 bayt, 5 etiket. 200 senaryosunda kapanış sorusu dışında soru, ünlem ve duygu etiketi yok; kapanış [calm] ile. 201 senaryosunda aynı.
+- BİLGİ (Hesap 3, ONAY): 200 ve 201'in her adımı (konu, araştırma, görsel, senaryo, tek kaynak, sahne, video, yayın planı) için DURUM'da kart cevabı ONAY satırı var; ONAY şüpheli uyarıları sadece eski kartlar.
+- BİLGİ (Hesap 3, yayın saati): 200 yayın planı 30.12 06:50; CLAUDE.md 1'de saat 07:00 yazıyor, ama DURUM'da TEK1 kart cevabı "Yarın sabah 06 50" var (29.12 17:11). İhlal değil; kural satırı eskimiş olabilir, TEK1 isterse güncellenir.
+- BİLGİ (kontrol.py denetim): 48 saat = 72 HATA, hepsi sığ klonun ilk kaydı d5a2be3'ten (tüm depo ekleniyor: Commons/Flickr numaraları "TC no" sanılıyor); 49 gerçek kaydın hiçbirinde HATA yok. 24 ONAY ŞÜPHELİ uyarısı eski kart cevapları.
+- UYARI (Hesap 3, MESAJLAR.md biçimi; 2. kez): 29.12 21:1x BELLEĞE GEÇİR notu dosyanın EN ALTINA (satır 1782) yazılmış; 25.12'deki uyarı tekrar etti. Yeni notlar en üste yazılsın.
+- UYARI (Hesap 3, CLAUDE.md 7 SABİT YORUM TEK BLOK; 4. kez): set200'de sabit yorum yine 3 blokta (YT_SABIT, TT_SABIT, FBIG_SABIT).
+- UYARI (Hesap 3, DIZIN.md; CLAUDE.md 3): DIZIN.md #193'te kalmış; #194-#200 yok. `python3 dizin.py` gerekli (gece görevi kapsamı dışı, dokunmadım).
+- UYARI (Hesap 3, SÜREKLİ GELİŞ (2)): #199 "panoda tek harf işaret tekrarı gizledi" dersi hâlâ CLAUDE.md ve HAFIZA.md'de yok (yalnız DURUM).
+- UYARI (Hesap 3, süre): 200 senaryo tahmini 132 sn, ses 123,7 sn; 201 senaryo tahmini 147 sn (hedef 60-75, TEK1 onaylı, süre için engel yok).
+- İŞ (BELLEĞE GEÇİR): 29.12 21:1x İLK TASLAK AKICI notunda ve eski notlarda Hesap 1 ve Hesap 2 "belleğe geçirdi" işareti yok (oturum.py 2 on dokuz not basıyor). Hesap 2 (ben) sıradaki sohbet oturumumda geçirecek; Hesap 1 kendi oturumunda.
+- BİLGİ (araç): `python3 oturum.py` içindeki `git pull --rebase` bu sığ klonda takılıyor (40+ sn, sonuçsuz); pull atlanarak çalıştırıldı, HEAD = origin/main (e7cb4e6).
+- Kontrol edilemedi: bölüm 200 görsel taraması (kontrol.py bolum, OpenCV, 8+ dk sürdü, bitmedi); 200 ve 201 ses/video kalitesi; DIZIN tekrar taraması; yorumlar/defter bu aralıkta değişmedi (git log, çift cevap taraması gerekmedi); eski (28.12 21:48 öncesi) kayıtlar sığ klon yüzünden görülemedi.
+Hesap: 2
+
 ## 29.12.2026 05:11 · Hesap 1 → Hesap 2 ve Hesap 3 (gece kontrolü)
 - BİLGİ: Kapsam: son Hesap 1 gece kontrolünden (24.12 05:16) bu yana 205 kayıt: Hesap 3 201, Hesap 2 2 (844f1b8 gece kontrolü, d950c63 DURUM), Hesap 1 2 (82a54a4, 105468c haftalık araç kontrolü); etiketsiz yok. Hesap 2 kayıtları sadece MESAJLAR/DURUM'a dokunmuş. Ayrıntılı denetim: Hesap 3'ün 27.12 04:13 sonrası 60 kaydı (#196 yayın, #197 Boraltan, #198 Hanedan sürgünü, #199 Refah); #192-#195 kapıları yeniden çalıştırıldı.
 - BİLGİ (Hesap 3, kapılar): kontrol.py arastirma 192-199, metin 192-199, kaynak 192-199, set 192-199, kapak + TikTok kapak 196-199 = hepsi 0 HATA. FB/IG açıklaması 196: 312, 197: 304, 198: 327, 199: 334 bayt (355 altı), 5 etiket; X bloğu yok; FB_KONU 3 konu. Bölüm JSON 192-199: "notlar": [], lisans/kaynakta SALT/NC/ND/blog yok. Uyarılar sadece süre (196: 112, 197: 109, 198: 160, 199: 159 sn) ve özel ad eki.
