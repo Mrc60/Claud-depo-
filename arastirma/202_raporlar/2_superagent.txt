@@ -1,0 +1,403 @@
+**Superagent (Base44) Derin Araştırma raporu**
+Uygulama: Superagent (Base44) | Model ayarı: "Automatic" (otomatik model seçimi; arayüzde görünen model kimliği bu ayarda sabit değil)
+
+---
+
+## 1) Kısa özet
+
+Kısa cevap: "İlk kurşunu kim attı" sorusunun tek bir cevabı yok, çünkü soru en az dört farklı şeyi kastediyor. İşgalci bir orduya karşı Anadolu'da verilen ilk silahlı karşılık için iki güçlü aday var: 19 Aralık 1918 Dörtyol (Mehmet Kara) ve 15 Mayıs 1919 İzmir (Hasan Tahsin). Düzenli bir birliğin Yunan ordusuna ilk ateşle karşı koyması ise 28 Mayıs 1919 Ayvalık (Yüzbaşı/ Kaymakam Ali Bey, sonradan Ali Çetinkaya).
+
+Belge durumu şudur: 15 Mayıs 1919'da İzmir'de atılan ilk el silahın kime ait olduğu, olaydan dört ay sonra bizzat İtilaf Devletleri'nin kurduğu soruşturma komisyonu tarafından "kesin olarak tespit edilemez" diye yazılmıştır (okudum: FRUS 1919, IX, belge 3, madde 11). Yani "Hasan Tahsin ilk kurşunu attı" ifadesi, olay gününe ait bir belgeye değil, 1942'den itibaren kurulan bir anlatıya dayanır. "Hasan Tahsin 15 Mayıs 1919'da öldürüldü" bilgisi ise olaya yakın belgelerde vardır ve ayrı bir bilgidir.
+
+Dörtyol iddiası, 1991-1992'de Hatay Valiliği'nin başvurusu üzerine Genelkurmay ATASE'den alınan bir uzman raporuyla resmî zemine taşınmış, 1994'te Dörtyol'da anıt dikilmiş, 2014'te müze açılmıştır (okudum: Seyfeli; Çelik; Dörtyol Belediyesi sayfası).
+
+---
+
+## 2) "İlk kurşun" tanımları ve her tanıma göre cevap
+
+| Tanım | Kastedilen şey | Bu tanıma göre "ilk" | Dayanak |
+|---|---|---|---|
+| (a) İşgalci bir yabancı orduya karşı topraklarda verilen ilk silahlı karşı koyma | Mondros sonrası işgale ilk ateşli direniş | 19 Aralık 1918, Dörtyol'un Karakese köyü, Mehmet Kara (Mehmet Çavuş) | okudum: Seyfeli, s.401-402; Çelik, s.482-483 |
+| (b) Yunan ordusuna karşı bir kentte atılan ilk tabanca kurşunu | 15 Mayıs 1919 sabahı Konak/Kemeraltı | Faili belirsiz. Anlatıda Hasan Tahsin'e bağlanır | okudum: FRUS 1919 IX/3, madde 11; Vural (2019, ATAM), s.395-408 |
+| (c) Düzenli bir Osmanlı birliğinin Yunan ordusuna ilk ateşle karşı koyması | Askerî birlik muharebesi | 28 Mayıs 1919, Ayvalık, 172. Alay, Ali Bey | okudum: Nutuk (OCR), s. ~605; Nutuk "bu tarihe kadar Yunan kıtaatı hiçbir tarafta ateşle mukabele görmemişti" |
+| (d) Halk örgütlenmesinin (Kuvâ-yı Milliye) Yunan ordusuna ilk toplu direnişi | Efe, gönüllü, yedek subayla yerel direniş | Ödemiş Hacıilyas (İlkkurşun), Ali Orhan komutasında, 30 Mayıs / 1 Haziran 1919 (tarih çelişkili) | okudum (özet): Özcan ve Güneş, ÇTTAD 19, 2019 |
+| (e) "Millî Mücadele'yi başlatan" kurşun (siyasal-simgesel tanım) | Sembolik başlangıç | 15 Mayıs 1919 İzmir, Hasan Tahsin | okudum: Vural (2019, Tarih İncelemeleri), s.281-310; Arı, Atatürk Ansiklopedisi |
+
+Kritik nokta: (a), (c) ve (d) birbirini dışlamaz, çünkü farklı olguları ölçüyorlar. Tartışma, (b) ile (e)'nin aynı şey sanılmasından doğuyor.
+
+---
+
+## 3) Dörtyol, Aralık 1918
+
+**İşgal:** Dörtyol 11 Aralık 1918'de işgal edildi. İşgal eden birlik, "Fransızlardan kurulu ve 400 Ermeni ile takviyeli bir Fransız piyade alayı" olarak tanımlanıyor (okudum: Seyfeli, s.400; aynı tarih: Dörtyol Belediyesi "İlk Kurşun" sayfası). Öncesinde 4-14 Kasım 1918'de İskenderun'a Fransız çıkarması olmuş, 9 Kasım'da İngiliz müfrezesi İskenderun'dan Dörtyol'a geçmiştir (okudum: Seyfeli, s.399).
+
+**Birliğin niteliği:** Fransız üniforması giydirilmiş Ermeni lejyonu unsurları. Bunu iki Türk akademik kaynak aynı şekilde yazıyor (okudum: Seyfeli, s.401; Çelik, s.482). Fransız arşiv belgesiyle karşılaştırma yapılmadı: **doğrulanamadı**.
+
+**Karakese'de ne oldu:** 19 Aralık 1918'de, "çoğu Ermeni askerlerinden meydana gelen kalabalık bir Fransız müfrezesi"nin Karakese'ye baskın için hareket ettiği haber alındı. Köylüler Dörtyol ve Özerli yollarını taş barikatlarla kapatıp ateşle karşılık verdi. Çatışma sonunda Fransız müfrezesi çekildi (okudum: Seyfeli, s.401-402).
+
+**Ölü/yaralı:** Seyfeli "arkalarında 15 ölü bıraktılar" diyor (s.402); Çelik "beş-on erlerini kayıp veren" diyor (s.482). **İki akademik kaynak çelişiyor.** Köylü tarafındaki kayıp için sayı verilmiyor. Her iki kaynak da bu sayıları ATASE ve hatırat literatürüne dayandırıyor, olay gününe ait bir muharebe raporu metni göstermiyor.
+
+**Tarihin belgesi:** 19 Aralık 1918 tarihi, Genelkurmay ATASE arşivindeki belgelere ve 27 Ocak 1992 tarihli uzman raporuna dayandırılıyor. Rapora giden yol: eğitimci-yazar Kadir Aslan'ın Hatay Valiliği'ne başvurusu, Hatay Valisi Utku Acun'un 18 Aralık 1991 tarihli yazısı, ATASE'nin 29 Ocak 1992 tarih ve 3214-4-92 arşiv sayılı yazısı (okudum: Seyfeli, s.402; Çelik, s.483, dipnot 11).
+
+**İki kaynak çelişkisi:** Raporu hazırlayan uzmanın adı Seyfeli'de "İlhami Berk", Çelik'te "İlhami Bebek" olarak geçiyor. Raporun kendisini görmedim; bu yüzden ad **doğrulanamadı**.
+
+**Fransız veya Osmanlı belgesinde geçiyor mu:** Osmanlı arşiv belgesi gösterilmiyor. Fransız belgesi hiç gösterilmiyor. Bu konuda yalnızca ATASE kaynaklı Türk literatürü var: **doğrulanamadı**.
+
+---
+
+## 4) Mehmet Kara (Mehmet Çavuş) kimdi
+
+- **Kimliği:** "Özerlili Hoca Ömer oğlu Mehmet Çavuş (Mehmet Kara)" (okudum: Dörtyol Belediyesi "İlk Kurşun" sayfası). Çelik'te "Koca Ömer Oğlu Mehmet Çavuş (Mehmet Kara)" (okudum: s.483). İki kaynak babasının adını Ömer olarak veriyor, bu sağlam.
+- **Askerliği:** Çavuş unvanı taşıdığı iki kaynakta geçiyor; hangi birlikte, hangi cephede askerlik yaptığına dair belge gösterilmiyor: **doğrulanamadı**.
+- **Olaydaki rolü:** Karakese/Özerli çayı hattındaki direnişte ateş eden grubun içinde. Ayrıca Turunçlu yakınında hayvanlara el koymaya çalışan bir Ermeni kafilesine karşı arkadaşlarıyla müdahale ettiği anlatılıyor (okudum: Çelik, s.483). Bu ikinci olay ayrı bir hadise, tarihi belirtilmiyor.
+- **Ölümü ve mezarı:** Seyfeli "İlk kurşunu atan çete Mehmet Kara'nın kısa bir süre sonra ölmesiyle" diyor (okudum: s.402). Tarih, sebep, yer ve mezar bilgisi verilmiyor. Bu bilgi **tek kaynaklı**, tarih ve mezar **doğrulanamadı**.
+- **"Ömer Hoca" ve "Kara Hasan" karışıklığı:** Ömer Hoca, Mehmet Kara'nın babasıdır, ayrı bir kişi değil. Kara Hasan Paşa ise başka biridir: Mehmet Kara'nın ölümünden sonra çete liderliğini üstlenen, "Karaçaylı (bugün Yeşilköylü)" olarak anılan kişi (okudum: Seyfeli, s.402-403). Dörtyol Belediyesi de "bu olaydan birkaç gün sonra Kara Hasan Paşa tarafından Millî Mücadele'nin ilk Kuvâ-yı Milliye örgütü Dörtyol'da kuruldu" diyor (okudum). Yani "Mehmet Kara = Kara Hasan" eşitlemesi yanlıştır; iki kaynak bu ikisini ayrı kişiler olarak veriyor.
+
+---
+
+## 5) Hasan Tahsin kimdi
+
+Okuduğum en ayrıntılı akademik biyografi: Kemal Arı'nın Atatürk Ansiklopedisi maddesi (10 Şubat 2021) ve Vural'ın ATAM makalesindeki dipnot (s.383, dipnot 13).
+
+- **Asıl adı ve doğumu:** Osman Nevres, 1888 Selanik (okudum: Arı; Vural, s.383). Arı, Romanya'da doğduğu iddiasını açıkça reddediyor.
+- **Okullar:** Selanik'te Şemsi Efendi Okulu, sonra Fevziye (Fevz-i Sıbyan) Mektebi; İstanbul'da Darülfünun; ardından İttihat ve Terakki tarafından Paris'e, Sorbonne'a gönderildi (okudum: Arı).
+- **Teşkilat-ı Mahsusa üyeliği:** Arı, maddenin ilk cümlesinde "Teşkilat-ı Mahsusa'nın üyesidir" diyor ve Cavit Bey'in aracılığıyla Kuşçubaşı Eşref tarafından alındığını anlatıyor (okudum). Ancak üyelik kaydı, künye veya arşiv belgesi gösterilmiyor. Değerlendirme: üyelik akademik ansiklopedide kabul ediliyor, **belge düzeyinde doğrulanamadı**.
+- **Buxton suikastı:** Arı: 15 Eylül 1914, Romanya, Kral Carol'un cenaze töreni sırasında bir tünelde Charles Roden ve Noel Buxton'a suikast; biri hafif yaralandı; tutuklandı, beş yıl hapis; 1916'da Alman ordularının Bükreş'e girmesiyle serbest (okudum). Vural'ın dipnotu ise gönderilme zamanını "1914 yılının başında" diyor (okudum, s.383). **Tarih çelişkisi var.**
+- **Hukuk-ı Beşer:** İzmir'de çıkardığı gazete (okudum: Arı; Vural s.383). Arı ayrıca "Sulh ve Selamet" gazetesini çıkardığını, Vali Nurettin Paşa'nın Hukuk-ı Beşer'i kapattığını yazıyor.
+- **1917-1918:** Vural: 1917 başında verem tedavisi için İsviçre'ye gönderildi, 1918'de altı ay İstanbul'da kaldıktan sonra İzmir'e geldi (okudum, s.383). Arı: İttihat ve Terakki ile ters düştüğü için İsviçre'ye gitti, 1917'de Talat Paşa aracılığıyla döndü, İzmir'e yerleşti (okudum). **Gerekçe çelişkili.**
+
+---
+
+## 6) 15 Mayıs 1919 sabahı: tanık tablosu
+
+**Çıkarma saati ve güzergâh, kaynaklara göre:**
+- İtilaf komisyonu raporu: çıkarma "sabah 8:00'de" başladı; birlikler Kramer Oteli karşısındaki iskeleden çıktı (okudum: FRUS 1919 IX/3, madde 5).
+- İtalyan Bronzetti raporu: "saat 10'da" çıkarma, Kordon'dan Konak'a yürüyüş (aktarım: Çelebi 2000, s.17-18, Vural 2019, s.407).
+- Anadolu'da Yeni Gün (15-19 Mayıs 1922): "Saat 10'a doğru bir Yunan kafilesi Karantina iskelesinden karaya çıktı" (okudum: Vural 2019, s.401, dipnot 47).
+- Kemal Arı: birlikler "saat on bir sıralarında Konak Meydanı'na ulaştı" (okudum).
+
+**Tanıklar, ayrı satırlar hâlinde.** "Yazıldığı yıl" sütunu, metnin kaleme alındığı veya yayımlandığı yıldır; olay 15 Mayıs 1919'dur.
+
+| Tanık | Yazıldığı yıl / eser | Ne diyor | Okuma durumu |
+|---|---|---|---|
+| Ali Nadir Paşa (17. Kolordu Komutanı, kışlada tutuklandı) | 20 Mayıs 1919, Harbiye Nezareti'ne rapor | "Rumlardan biri tarafından olması pek muhtemel revolver endahtını müteakip" Yunan askeri kışlayı ateşe tuttu; karargâhta 7 şehit, 51 kişi meçhul | aktarım: Vural 2019, s.384 (İzmir Fecayii, s.13-14) |
+| Vali İzzet Bey | 16 Ağustos 1919, Fransızca 26 sayfalık beyanat | "İlk kurşunu sıkanın kim olduğunu bilmiyorum... Daha sonra bunun bir Yunanlı olduğunu öğrendim. Başkaları da zenci biri olduğunu iddia ediyorlardı" | aktarım: Vural 2019, s.385 (BOA, DH.İ.UM.EK 66/12) |
+| Kaymakam Arif Bey (İzmir Heyet-i Tahkikiye) | 1919 tahkikat | Kim tarafından ve niçin atıldığı anlaşılamadı | aktarım: Vural, ÇTTAD 2019, s.158 |
+| Yüzbaşı Ziya Bey (Mıntıka Müfettişi) | 1919, Jandarma Kumandanlığı'na rapor | Müfreze etrafındaki revolverli sivillerden birinin "belki de kendi ihtiyarı dışında tabancasının patlaması" | aktarım: aynı yer |
+| Kaymakam Süreyya Bey (İzmir Jandarma Alay Kum.) | 1919, pencereden gördü | Bir Efsun askeri silahsız gruba dipçik ve süngüyle saldırırken bir el silah duyuldu; kimliği bilmiyor | aktarım: aynı yer |
+| Sabitzade Emin Süreyya (Islahat yazarı, valinin odasında) | 27 Mayıs 1919, Islahat | "meçhul bir semtten, patlayan silah sedası hadisenin vukuuna sebebiyet vermiştir" | aktarım: Vural, ÇTTAD, s.159 |
+| İleri gazetesi "bir zatın naklettiği hatıralar" | 15 Mayıs 1922 | İki silah patladı; "İlk silah göğüsleri çapraz fişekli yerli ahaliden birisi tarafından atılmış" | aktarım: Vural, ÇTTAD, s.160 |
+| Muvaffak Bey (Maliye müfettişi) | 1919 raporu (İzmir Fecayii) | İki el silah, yerli Rumlar; Komiser Hüseyin Efendi öldürüldü | aktarım: Vural, ÇTTAD, s.160 |
+| Ahmet Talat Onay (öğretmen, Duygu/Anadolu başyazarı) | 1920'de Açıksöz'de dizi; kitap 2004 | "sarhoş bir Rum'un ... küçük tabancası bütün İzmir fecayiinin uğursuz başlangıcı" | aktarım: Vural 2019, s.398 |
+| Ali Çetinkaya (172. Alay Komutanı) | Askerlik Hayatım 1914-1922 (2012) | Polis müdüründen duyduğuna göre Karşıyakalı bir Rum, Komiser Şükrü Efendi'yi vurdu | aktarım: Vural, ÇTTAD, s.160 |
+| Ian Smith (İngiliz Bölge Kontrol Subayı) | 24 Mayıs 1919, FO 371/4231, 4114-"I" | Çatışma rıhtımda başladı; Forbes'un ifadesiyle bir sivil, sandaldaki Türk denizcilere ateş etti; Hasan Tahsin'in evinde süngülenerek öldürüldüğünü yazıyor | aktarım: İnal 2014, s.1212-1222, Vural 2019, s.404-405 |
+| James Morgan (İngiliz konsolos) | 20 Mayıs 1919 rapor | "300 Türk 100 Hristiyan kayıptır"; işgal "son derece disiplinsiz" | aktarım: Ediz 2015, s.158, Vural 2019, s.406 |
+| Charlton Whittall (Levanten işadamı) | 20 Mayıs 1919 mektup | "Tahminimce ilk silah atışı kahvehaneden geldi ve kesinlikle kışlalardan gelmedi" | aktarım: Ediz 2015, s.160 |
+| İtalyan Bronzetti raporu | 15 Mayıs 1919, Deniz Kuvvetleri Komutanlığı'na | Bir el, ardından üç dört el ateş; mitralyözle karşılık; halk denize atladı | aktarım: Çelebi 2000, s.17-18 |
+| İtalyan Duilio raporu | 18 Mayıs 1919 | Türkler direnmedi; "ilk kurşun" Türk mahallelerine ilerlerken sıkıldı | aktarım: Çelebi 2000, s.19 |
+| Mihail Rodas (Yunan Matbuat Kalemi müdürü, sansür memuru) | 1950, anılar | İlk ateş bir el; "organize bir eylemin sonucuydu"; İtalyanları ima ediyor; Hasan Tahsin'in cesedi 15 Mayıs akşamı askerî karargâh önünde bulundu | aktarım: Rodas 1950, s.57, 69-70 |
+| Kont Sforza (İtalya Yüksek Komiseri) | anılar (Türkçe çeviri 1975) | İlk kurşunu bir Yunanlı veya Rum tahrikçi attı | aktarım: Hayat Tarih Mecmuası, Aralık 1975, s.50 |
+| Kadri Kemal Sevengil (gazeteci, olay yerinde) | aktarım: Kozanoğlu 1972, s.154-155 | Hasan Tahsin müfrezenin üzerine **bomba** savurdu; süvari attan düştü; nasıl öldüğünü görmedi | aktarım |
+| Ömer Lütfi Bengu (Askeri Otel işletmecisi) | 1948 tarihli mektup (Gökbel'e) | Ekmekçibaşı Oteli balkonundan ateş edildi; atan "Boşnak İbrahim" | aktarım: Gökbel, s.63 |
+| Asaf Gökbel (öğretmen-yazar) | Milli Mücadele'de Aydın, ilk baskı 1964 | İsimsiz "esmer delikanlı" tek kurşun attı, bayraktar düştü; sonra Rahmi Apak'a dayanarak Hasan Tahsin dedi; bazı İzmirliler "sarıklı bir hoca" diyor | aktarım: Gökbel, s.63 |
+| Şükrü Oğuz Alpkaya (Yörük Ali Efe'nin yaveri) | hatırat 1953-1957 Türk Yolu; kitap 2009 | Hapisten salınan "Giritli Kara Tahsin" ilk kurşunu attı; sancaktarı Komiser muavini Hüseyin Efendi vurdu | aktarım: Alpkaya 2009, s.122-136 |
+| Müşfik Kinson (1909 doğumlu, olayı abisiyle gördü) | Vural'ın derlemesi | Hapishaneden salınan ve silahlandırılan mahkumlar ateş etti; bayraktarın düştüğünü gördü | aktarım: Vural, ÇTTAD, s.161-162 |
+| Ali Orhan İlkkurşun (Ödemiş) | hatırat, 2013 baskı | Mavzerli bir adam bayraktarı vurdu | aktarım: Berber vd. 2013, s.22 |
+| Kâzım Özalp | 28 Ocak 1922 Vakit mülakatı; 1962 Yakın Tarihimiz | 1922'de Hasan Tahsin'i anmıyor; 1962'de "ilk silahı atan Hasan Tahsin" diyor (trende duydukları) | aktarım: Vural, Tarih İncelemeleri, s.290-292 |
+| Mazlum Boysan (emekli tümgeneral) | 9 Eylül 1972, Yeni Asır röportajı | "İlk kurşunu Nevres atmıştır"; Vali Rahmi Bey'den ve subay arkadaşlarından duymuş | aktarım: Vural, Tarih İncelemeleri, s.292-293 |
+| Yusuf Şenşafak | Kozanoğlu'nun derlemesi | Olay yerindeydi, bayrağın düştüğünü gördü, kimin attığını görmedi; sonradan duydu | aktarım |
+| Sami Talu (idadi talebesi) | Öklem'e anlatım, 1973 | Kışla kapısı önünde kalan "Arap Rasim" ateş etti ve orada öldürüldü | aktarım: Öklem, Ege Ekonomi, 24 Ocak 1973 |
+| Şevki Bey (Ahenk başyazarı) | Celal Bayar'a mektup (Bayar 1968) | İlk kurşunu saatçi Aziz Efendi attı | aktarım: Bayar, VI, s.48-51 |
+| Bilge Umar'a gönderilen mektup | 1973, Köyceğiz'den | İlk kurşunu "Giritli Jandarma Subayı Hasan Tahsin Bey" attı; isim benzerliği yüzünden gazeteci öldürüldü iddiası | aktarım: Umar 2011, s.149 |
+
+**Tablonun özeti:** Aynı sabahı anlatan tanıklar üç ayrı yerde ilk ateşi konumlandırıyor: Konak Meydanı köşesi (İtilaf komisyonu), rıhtım (Ian Smith/Forbes), Askeri Kıraathane veya kahvehane (Whittall, Gökbel, Şevki Bey). Kimin attığı konusunda ise Rum/Rum siviller, hapishaneden salınanlar, saatçi Aziz, Boşnak İbrahim, Kara Tahsin, Arap Rasim, Komiser Hüseyin, "sarıklı hoca", Hasan Tahsin gibi birbirini tutmayan isimler var. Bu dağılma, "tek isim" aramanın neden zor olduğunu gösteriyor.
+
+---
+
+## 7) Hasan Tahsin ateş etti mi
+
+**Belge tarafı:**
+- Olaydan dört ay sonraki resmî soruşturma: "İlk kurşunlar Konak Meydanı'nın köşesinde, Cocarialy'e giden sokağın girişinde atıldı. Bu ilk kurşunların kim tarafından atıldığını kesin olarak tespit etmek mümkün değildir. Yunan birlikleri ateş açmadı, sadece bu ilk kurşunlara karşılık verdi" (okudum: FRUS 1919 IX/3, madde 11; metnin özgün dili İngilizce).
+- Osmanlı resmî yazışmalarında Hasan Tahsin "ilk kurşunu atan" olarak geçmiyor. Vural, Harbiye Nezareti raporlarını, Ali Nadir Paşa'nın muhakemesini, vali beyanatını tarayıp şu sonuca varıyor: "hiç bir resmî metinde Hasan Tahsin veya Osman Nevres ismi, ilk kurşunu atan kişi olarak gösterilmemektedir" (okudum: Vural 2019, s.383-384).
+- 13 Haziran 1919 tarihli İzmir Müdafaa-i Hukuk-ı Osmaniye muhtırası: "Hukuk-ı Beşer Gazetesi sahip ve Ser-muharriri Tahsin Recep Bey ikametgâhında şehit edilmiştir" (aktarım: Vural, Tarih İncelemeleri, s.283). Yani ölüm kayıtlı, "ilk kurşun" kayıtlı değil.
+- 1919 gazeteleri: Vural'ın taramasına göre dönemin Türk basınında (Ahenk, İkdam, Sabah, Tasvir-i Efkâr, Vakit, İleri, İzmir'e Doğru) Hasan Tahsin'in adı yalnızca "kargaşalık esnasında şehit düştüğü" bağlamında geçiyor; "ilk kurşun" yok (okudum: Vural, Tarih İncelemeleri, s.283-284). En erken ek iddia 15 Mayıs 1922 tarihli Anadolu'da Yeni Gün'de: Hasan Tahsin'in dört Yunan askerini **bomba** ile havaya uçurduğu yazılıyor; haberde bunun "ilk atış" olduğu vurgusu yok, hatta ayrı bir "bir silah sesi"nden söz ediliyor (okudum: Vural 2019, s.400-401).
+
+**Tanık tarafı:**
+- Onu olay anında gördüğünü söyleyen tek kişi Kadri Kemal Sevengil'dir ve o da silah değil **bomba** atıldığını anlatıyor (aktarım: Kozanoğlu 1972, s.154-155). Vural'ın değerlendirmesi: "Hasan Tahsin'i olay anında gördüğünü ileri süren tek kişi Kadri Kemal Sevengil'dir. Onun dışındaki diğer 'tanıklar' olay anına şahit olmamış, daha sonra duyduklarını aktarmışlardır" (okudum: Tarih İncelemeleri, s.294).
+- Bilge Umar, Sevengil'in bomba ile silahı karıştırdığını savunuyor (aktarım: Umar 2011, s.157). Vural bu itirazı zayıf buluyor, çünkü Sevengil harp ve istiklal madalyası sahibi bir subaydır (okudum: Vural, ÇTTAD, s.164).
+- "İkinci kurşunu attı" diyen tanıklar da var: Asaf Gökbel'in aktardığı anlatı ve Ömer Lütfi Bengu'nun 1948 mektubu (aktarım).
+
+**Naaşı, teşhis, mezar:**
+- Ölüm yeri konusunda en az dört ayrı anlatı var: Kordon'da parçalanmış hâlde (Yüzbaşı Ziya Bey raporu), kendi evinde (Ian Smith raporu ve 13 Haziran 1919 muhtırası), askerî karargâh önünde (Rodas), Frenk mahallesinde bir pasajda (Tahir Bor'un ifadesi, aktarım: Öklem 1973). **Çelişki çözülmemiştir.**
+- Kimin teşhis ettiğine dair belge bulamadım: **doğrulanamadı**.
+- Mezar: Wikimedia Commons'ta "Grave of Osman Nevres.jpg" adlı, Bülbülderesi Mezarlığı'nı gösterdiği belirtilen bir fotoğraf var (CC BY-SA 4.0, Sureta, 2022). Fotoğrafın hangi şehirde çekildiği ve mezarın gerçekten ona ait olduğu bağımsız kaynakla doğrulanmadı: **belirsiz**.
+
+**"Bayraktarı vurdu" bilgisi belgeli mi:** Hayır. Bayraktarın/sancaktarın vurulduğu birçok anlatıda var, ama vuran kişi hiçbir olay günü belgesinde Hasan Tahsin değil. Bayraktarın vurulmasını Hasan Tahsin'e bağlayan ilk yaygın metinler 1960'lı yılların popüler tarih yayınlarıdır (aktarım: Coşar'ın 1969-1970 "İstiklal Harbi Gazetesi", Apak'ın "yağız delikanlı"sının Hasan Tahsin'e uyarlanması). Kemal Arı'nın ansiklopedi maddesi de bu anlatıyı aktarıyor ama tanık göstermiyor (okudum: "Yunan müfrezesinin başındaki bayraktar aldığı mermi darbesiyle cansız yere yuvarlandı").
+
+**Sonuç:** "Hasan Tahsin 15 Mayıs 1919'da öldürüldü" = belgeli. "Hasan Tahsin ilk kurşunu attı" = olay günü belgesi yok, tek görgü tanıklığı bomba diyor. "Hasan Tahsin bayraktarı vurdu" = hiçbir çağdaş belgede yok.
+
+---
+
+## 8) Başka iddialar (yer, tarih, belge)
+
+| Yer | Tarih | Kim | Belge durumu |
+|---|---|---|---|
+| Dörtyol, Karakese | 19 Aralık 1918 | Mehmet Kara (Mehmet Çavuş) ve arkadaşları | ATASE belgeleri + 27 Ocak 1992 uzman raporu (aktarım: Seyfeli, Çelik). Fransız/Osmanlı belgesi gösterilmiyor |
+| İzmir, Konak | 15 Mayıs 1919 | Belirsiz. Anlatıda Hasan Tahsin | İtilaf komisyonu: fail tespit edilemedi (okudum) |
+| İzmir, aynı gün | 15 Mayıs 1919 | Saatçi Aziz Efendi (Şevki Bey mektubu), Boşnak İbrahim (Bengu), Giritli Kara Tahsin (Alpkaya), Arap Rasim (Sami Talu), Komiser (muavini) Hüseyin Efendi (Alpkaya), Üsteğmen Germencikli İbrahim (Pamirtan) | Hepsi hatırat/mektup düzeyinde, olay günü belgesi yok |
+| Ayvalık | 28 Mayıs 1919 (Nutuk) / 29 Mayıs 1919 (mahallî anma) | 172. Alay, Ali Bey (Ali Çetinkaya) | Nutuk'ta açık kayıt (okudum). **Tarih çelişkisi:** Nutuk 28 Mayıs diyor, Ayvalık'taki resmî anmalar 29 Mayıs |
+| Ödemiş, Hacıilyas (İlkkurşun) | 30 Mayıs / 1 Haziran 1919 | Ali Orhan (İlkkurşun) komutasında gönüllü köylü, efe, yedek subay | Akademik: Özcan ve Güneş, ÇTTAD 19 (2019), özet okundu. Tarih kaynaklarda çelişkili, ikinci akademik doğrulama bulunamadı: **tek kaynak** |
+| Urla | iddia var | iddia edilen kişi belirtilmiyor | Akademik kaynak bulamadım: **doğrulanamadı** |
+| Maraş | iddia var | iddia edilen kişi belirtilmiyor | Akademik kaynak bulamadım: **doğrulanamadı** |
+| İskenderun, Belen | Aralık 1918-Şubat 1919 | Yerel halk | Seyfeli, Dörtyol'daki direnişin İskenderun ve Belen'de de tekrarlandığını söylüyor (okudum, s.404); ayrı belge gösterilmiyor |
+
+Not: "İlk" iddiaları arasında en eski tarihli olan Dörtyol'dur, ancak bu yalnızca Türk literatüründe ve 1990'lardan sonra belgelenmiştir. "En erken belgelenmiş silahlı karşı koyma" ifadesi, 1918 sonbaharında İskenderun çevresindeki çatışmalar nedeniyle de tartışmaya açıktır; bu konuda elimde doğrulanmış veri yok.
+
+---
+
+## 9) Nutuk ne diyor
+
+Nutuk'un dört ciltlik metnini OCR hâlinde taradım (archive.org kopyası, 4 cilt). Bulgular:
+
+- **"Hasan Tahsin" adı Nutuk'ta hiç geçmiyor** (0 eşleşme). "Tahsin" geçen 12 yerin hepsi başka kişiler (mebus Tahsin Bey, Yüzbaşı Tahsin).
+- **Dörtyol**, Atatürk'ün metninde değil, yalnızca bir yayıncı dipnotunda geçiyor ("bugünkü Osmaniye, Islahiye, Dörtyol ilçelerinin bulunduğu yerler").
+- **"İlk silahlı karşı koyma"nın Nutuk'taki yeri Ayvalık'tır.** Birebir metin: "Yunan ordusu daire-i işgalini tevsi ederken, Ayvalık'a da asker çıkardı. Ali Bey, bu Yunan kuvvetine karşı, 28 Mayıs 1919'da muharebeye girişti. **Bu tarihe kadar, Yunan kıtaatı hiçbir tarafta ateşle mukabele görmemişti.** Bilâkis, bazı şehir ve kasabalar ahalisi, tethiş edilmiş, hükümet-i merkeziyenin emirlerine tevfikan, rüesay-i memurin başta olmak üzere, Yunan kıtaatını heyet-i mahsusalarla istikbal eylemişlerdi." (okudum: Nutuk, OCR metin, s. ~605; sayfa numarası basımdan basıma değişebilir, OCR kaynaklı harf hataları olabilir)
+
+Bu cümle, tartışmanın en sert belgesidir: Nutuk, 28 Mayıs 1919'a kadar Yunan birliklerinin hiçbir yerde ateşle karşılanmadığını yazıyor. Bu, hem "15 Mayıs'ta İzmir'de silahlı direniş başladı" hem de "Dörtyol'da ilk kurşun atıldı" anlatılarıyla gerilim içindedir. Nutuk'un 1927'de yazıldığı ve yazarının Dörtyol'u cephe hattı olarak görmediği unutulmamalı.
+
+---
+
+## 10) Anlatı nasıl yerleşti (yıl tablosu)
+
+| Yıl | Olay / metin | İçerik |
+|---|---|---|
+| 1919 (Mayıs-Haziran) | Dönemin Türk basını | Hasan Tahsin yalnızca şehitler arasında; "ilk kurşun" kavramı yok (okudum: Vural) |
+| 1920 | "İzmir'de Neler Oldu?" kitapçığı (Antalya, 10 sayfa) | Ne Hasan Tahsin ne "ilk kurşun" geçiyor (aktarım: Güçlü 2011, s.65-75) |
+| 15 Mayıs 1922 | Anadolu'da Yeni Gün | Hasan Tahsin'in fotoğrafı "aziz bir meslektaş" olarak; bomba iddiası; "ilk atış" vurgusu yok (okudum) |
+| 1927 | Nutuk | Ne Hasan Tahsin ne Dörtyol; ilk ateşle karşı koyma Ayvalık 28 Mayıs |
+| 1942 | Rahmi Apak, İstiklal Savaşında Garp Cephesi Nasıl Kuruldu | İlk kez "ilk kurşun" tartışması. Apak, "Bu silahı Hasan Tahsin isminde bir gencin patlattığını... herkes söylüyor" diyor ama kendisi "yağız delikanlı"yı (isimsiz) daha gerçekçi buluyor. Heykeli de bu isimsiz kahraman için istiyor (aktarım: Apak 1942, s.11-12, 72, 187) |
+| 6 Eylül 1942 | Yusuf Ziya Ortaç, Çınaraltı, sayı 50, C.2 | Apak'a dayanarak "revolverle ilk silahı patlatan" kişiyi Hasan Tahsin yapıyor: "Hani bu kahramanın şehit düştüğü yerde yükselen heykeli?" (aktarım) |
+| Eylül 1942 | CHP Genel Sekreterliği yazışması (BCA 490-1-0-0/570-2271-1) | İzmir İl Teşkilatı'ndan Hasan Tahsin hakkında "esaslı malumat" isteniyor. Vural'ın iki makalesi bu belgenin tarihini farklı veriyor: 24.09.1942 ve 9 Eylül 1942 notu (çelişki) |
+| 1952 | Tarih Dünyası, Tarhan Toker | İki bomba ve "Gelsinler..." repliği (aktarım) |
+| 1953-1957 | Şükrü Oğuz Alpkaya hatıratı, Türk Yolu gazetesi | "Giritli Kara Tahsin" ilk kurşunu attı (aktarım) |
+| 1962 | Yakın Tarihimiz, "Kazım Özalp Anlatıyor" | Kazım Özalp "ilk silah, Hasan Tahsin Recep ismindeki genç gazetecinin attığı silahtır" diyor. Aynı kişinin 1922 Vakit mülakatında ve 1970 kitabında Hasan Tahsin yok (aktarım) |
+| 1962-1969 | Samim Kocagöz (Kalpaklılar), Hasan İzzettin Dinamo (Kutsal İsyan), Şevket Süreyya Aydemir | Roman ve popüler tarih üzerinden bomba ve "ilk kurşun" anlatısı yaygınlaşıyor (aktarım) |
+| 1964 | Asaf Gökbel, Milli Mücadele'de Aydın | İsimsiz delikanlı anlatısı; sonra Hasan Tahsin'e bağlanıyor (aktarım) |
+| 1969-1970 | Ömer Sami Coşar, "İstiklal Harbi Gazetesi" (131 sayı) | "İşgalin İlk Kurşunu ve İlk Şehidimiz" başlığı; gazete formatı nedeniyle "olay anında yayımlandı" yanılgısı doğuyor (aktarım) |
+| 1970 | Nurdoğan Taçalan, Ege'de Kurtuluş Savaşı Başlarken | Anlatının en etkili popüler kaynaklarından biri (aktarım) |
+| 1972 | Zeynel Kozanoğlu, Anıt Adam Osman Nevres "Hasan Tahsin" (İzmir Gazeteciler Cemiyeti yayını) | Anıt kampanyasının fikrî temeli; geliri anıta aktarılıyor (aktarım) |
+| 1972 | İzmir Gazeteciler Cemiyeti anıt kampanyası | İlham kaynağı: Atina'nın Nea Smyrni semtine Hrisostomos heykeli dikilmesi (okudum: Vural 2019, s.411). Arı ise Pire diyor: **çelişki** |
+| 1973 | Yeni Asır'da tartışma | Behçet Uz ve Necdet Öklem itiraz ediyor, Bilge Umar savunuyor (aktarım) |
+| 15 Mayıs 1974 | İlk Kurşun Anıtı açılışı, Konak | Cumhurbaşkanı Fahri Korutürk açıyor; heykeltıraş Turgut Pura (okudum: Arı; Vural; Commons dosya açıklaması) |
+| 1974 sonrası | Anlatının "kesinleşmesi" | Vural: anıt, "farklı anlatıları, görüşleri ve itirazları unutturarak" tezi kesin bir doğruya dönüştürdü (okudum, s.411) |
+
+**Ders kitaplarına giriş:** Kesin tarih veremiyorum. Kozanoğlu 1972'de ders kitaplarının da bu yönde birleştiğini iddia ediyor (aktarım). 2012 tarihli MEB Ortaöğretim T.C. İnkılap Tarihi ve Atatürkçülük kitabında Dörtyol'un "ilk kurşun" olarak işlendiğine dair bir arama özeti gördüm, kitabın kendisini açıp doğrulayamadım: **doğrulanamadı**.
+
+---
+
+## 11) Dörtyol nasıl kabul gördü
+
+- **1991:** Eğitimci-yazar Kadir Aslan'ın Hatay Valiliği'ne başvurusu (okudum: Seyfeli, s.402).
+- **18 Aralık 1991:** Hatay Valisi Utku Acun'un Genelkurmay ATASE'ye yazısı (okudum: Seyfeli).
+- **27 Ocak 1992:** ATASE tarih uzmanının üç buçuk sayfalık raporu: ilk direniş ve ilk kurşunun Mehmet Kara ve arkadaşları tarafından atıldığı, bunun İzmir'deki 15 Mayıs'tan yaklaşık altı ay önce olduğu (okudum: Seyfeli; aktarım: Çelik).
+- **29 Ocak 1992:** ATASE'nin 3214-4-92 arşiv sayılı yazısı (aktarım: Çelik, s.483, dipnot 11).
+- **9 Ocak 1994:** Dörtyol İlk Kurşun Anıtı açılışı; **9 Ocak 2014:** İlk Kurşun Müzesi (okudum: Dörtyol Belediyesi sayfası; aynı bilgi Hatay İl Kültür ve Turizm Müdürlüğü sayfasında, ancak o sayfayı açmadım, arama özetiyle gördüm).
+- **1999:** Seyfeli, "maalesef okul kitaplarında yer almamaktadır" diyor (okudum, s.404).
+- **2003:** Dörtyol'da "Dörtyol ve Çevresi, Dörtyol'un Kurtuluşu ve İlk Kurşun Paneli" (8 Ocak 2003) yapıldığına dair bir kayıt gördüm ama bildiri metnine ulaşmadım.
+- **2022:** Bilkent HIST 200 öğrenci projesi "İlk kurşun ilk direnişçi Mehmet Çavuş", 1940'lardan sonra Hasan Tahsin anlatısının nasıl yerleştiğini ve Dörtyol'un sonradan nasıl görünür olduğunu anlatıyor (okudum: özet). Öğrenci projesi olduğu için kanıt değeri sınırlı.
+- **"Dörtyol dediği için hapis yattı" iddiası:** Bu iddiayı doğrulayan hiçbir belge, dava kaydı veya akademik kaynak bulamadım. Belgelediğim tek şey, Kadir Aslan'ın valiliğe başvurusu ve ATASE sürecidir. İddia: **doğrulanamadı**.
+
+---
+
+## 12) Karşı görüşler
+
+**Hasan Tahsin anlatısına itirazlar:**
+- Mithat Kadri Vural: Apak'ın metninin seçici okunduğunu, Apak'ın aslında isimsiz "yağız delikanlı"yı öne çıkardığını gösteriyor (okudum: Tarih İncelemeleri, s.284-286; ATAM, s.410).
+- Vural: Kozanoğlu'nun "tanık" olarak sunduğu kişilerin olaya tanık olmadığını, tek görgü tanığının bomba dediğini, Rahmi Bey'in ifadesinin aktarımda tahrif edildiğini belgeliyor (okudum: s.292-294).
+- Behçet Uz (eski İzmir Belediye Başkanı): 8-9 Şubat 1973, Yeni Asır. İtirazı, Hasan Tahsin'in şehit edilmesine değil, "ilk kurşunu attı" denilerek heykelinin dikilmesine: "O gün yüzlerce insan şehit edildi... Albay Süleyman Fethi Bey'in neyi eksik?" (aktarım: Vural, Tarih İncelemeleri, s.297-298).
+- Necdet Öklem (eski İzmir Baro Başkanı): Hasan Tahsin'in ilk kurşunu atmış olamayacağını yazdı; "Harp Tarihi Vesikaları"nı taradığını, böyle bir sonuç çıkarmaya elverişli belge görmediğini söylüyor (aktarım: Öklem 1973).
+- Bilge Umar'ın karşı çıkışı: Diğer bütün adayları (Rum, hapishane kaçkını, saatçi Aziz, Arap Rasim, Germencikli İbrahim) tek tek eleştiriyor; ispat yükünün itiraz edenlerde olduğunu savunuyor. Kendi kitabında "Genelkurmay belgelerinde Hasan Tahsin'in ilk kurşunu attığına dair bir veriye ulaşamadım" demesi dikkat çekicidir (aktarım: Umar 2011, s.132-154; Vural'ın alıntısı).
+
+**Dörtyol iddiasına itirazlar:** Açık bir akademik red yazısı bulamadım. Dolaylı itiraz, Vural'ın çerçevesidir: "ilk kurşun" anlatısı tek isim ve tek yer üzerine kurulunca diğer anlatılar unutuluyor. Dörtyol iddiasının zayıf noktaları şunlar: (i) olay gününe ait bir Fransız veya Osmanlı belgesi yayımlanmamış; (ii) 1992 raporunun kendisi yayımlanmamış, yalnızca aktarılıyor; (iii) iki akademik kaynak Fransız kaybını farklı veriyor (15 ve 5-10).
+
+---
+
+## 13) Sonrası: 15 Mayıs 1919
+
+**Ölü ve yaralı sayıları, kaynaklara göre:**
+- İtilaf komisyonu raporu: Yunan tarafı 2 asker ölü, 6 yaralı; 20 sivil ölü, 20 boğulmuş, 60 yaralı. Türk tarafı "300 ile 400 arası ölü veya yaralı" (okudum: FRUS 1919 IX/3, madde 16).
+- İtalyan raporu: "400'den fazla Türk öldürüldü, 300 kadar yaralandı" (aktarım: Çelebi 2000, s.13).
+- James Morgan: "300 Türk 100 Hristiyan kayıp" (aktarım: Ediz 2015, s.158).
+- Kemal Arı: "Bir anda dört-beş yüz kişi birden şehit edilmiş; sonradan bu sayı... 2.000'e kadar çıkmıştı" (okudum).
+- Türk belgelerine dayanılarak: "İzmir ve banliyölerinde öldürülen Türklerin sayısı 2000'in üzerindedir" (aktarım: Engin Berber, NTV Tarih 4, 2009, s.32; Vural 2019 dipnot 12).
+- Değerlendirme: 300-400 ile 2000+ arasındaki fark, ölçüm kapsamının (şehir merkezi / banliyöler / günler) farklı olmasından kaynaklanıyor. Kesin sayı **bilinmiyor**.
+
+**Tutuklamalar ve Patris gemisi:** İtilaf komisyonu: 15 Mayıs ve sonraki günlerde yaklaşık 2500 kişi keyfî tutuklandı, 14 yaşından küçük çocuklar da vardı; tutuklular Patris nakliye gemisine kondu, çoğu dövüldü ve soyuldu (okudum: madde 13-14). Yürüyüş sırasında tutuklular "Zito Venizelos" diye bağırmaya zorlandı, bazıları öldürüldü (okudum: madde 13).
+
+**Albay Süleyman Fethi Bey:** 15 Mayıs'ta kışlada öldürüldü. 1920 tarihli "İzmir'de Neler Oldu?" kitapçığı, Kur'an okurken saldırıya uğradığını, elinden Kur'an alınınca bir Yunan zabitine tokat attığını, bu yüzden süngülendiğini, yaralı hâlde hastaneye kaldırıldığını ve orada öldüğünü yazıyor (aktarım: Güçlü 2011, s.72; Vural 2019, s.400). Yüzbaşı Ziya Bey'in raporunda "Dördüncü Kolordu Asker Alma Heyeti Başkanı Albay Süleyman Fethi... şehit edilen" kaydı var (aktarım: Kozanoğlu 1972, s.42). "Zito Venizelos demeyi reddettiği için 22 kez süngülendi" biçimindeki yaygın anlatıyı, açtığım akademik kaynaklarda birebir doğrulayamadım: **tek kaynaklı halk anlatısı, doğrulanamadı**.
+
+**Ali Nadir Paşa ve paşalar:** İtalyan raporuna göre paşalar dövülerek "Yaşasın Venizelos" demeye zorlandı (aktarım: Çelebi 2000, s.16-17). Ali Nadir Paşa, 18 Mayıs sabahına kadar gemide tutuldu; sonra muhakeme edilmesi istendi (aktarım: Vural 2019, s.385).
+
+---
+
+## 14) Tartışma noktaları, iki taraflı
+
+**(a) İlk kurşun İzmir'de mi, Dörtyol'da mı?**
+İzmir lehine: 15 Mayıs 1919 belgelenmiş bir işgal ve belgelenmiş bir silah sesidir; İtilaf komisyonu ilk kurşunların yerini bile veriyor. Dörtyol lehine: tarih daha eskidir (19 Aralık 1918), silahlı bir çatışma ve karşı koyma söz konusudur, İzmir'de ise ilk ateşin niteliği (direniş mi, tahrik mi, kaza mı) tartışmalıdır. İzmir aleyhine: ilk ateşin faili belirsizdir ve Nutuk 28 Mayıs'a kadar hiçbir yerde ateşle karşılık verilmediğini yazar. Dörtyol aleyhine: olay gününe ait bağımsız belge yayımlanmamış, kayıp sayıları çelişkilidir, iddia 1990'larda resmî sürece girmiştir.
+
+**(b) Hasan Tahsin ateş etti mi?**
+Evet diyenler: Apak'ın "herkes söylüyorum" aktarımı, Mazlum Boysan'ın 1972 beyanı, Kazım Özalp'in 1962 beyanı, Bilge Umar'ın savunması. Hayır/şüpheli diyenler: olay günü belgelerinin hiçbirinde adı yok (Vural), tek görgü tanığı bomba diyor (Sevengil), Kozanoğlu'nun tanıkları olaya tanık değil (Vural), Behçet Uz ve Öklem açıkça itiraz ediyor.
+
+**(c) Kanıtı zayıf bir anlatı simge olduğu için korunmalı mı?**
+Korunmalı diyenler: Anıtın ve 15 Mayıs anmalarının işlevi tarihsel kesinlik değil, toplumsal hafıza ve direniş sembolüdür; Umar'ın savunması bu yöndedir. Korunmamalı diyenler: Vural, anıtın "farklı anlatıları unutturduğunu", tarihsel doğrunun yerine kesinlik görüntüsü koyduğunu söylüyor; Behçet Uz, anıtın tek kişiye değil bütün şehitlere ait olması gerektiğini savunuyor.
+
+**(d) Dörtyol neden uzun süre bilinmedi?**
+Bir görüş: Dörtyol 1939'a kadar Türkiye sınırları dışında kaldı, Hatay meselesi 1939'a kadar diplomatik bir konuydu; bölgenin yerel hafızası ulusal anlatıya taşınmadı (okudum: Seyfeli, s.404). İkinci görüş: ulusal anlatı 1940'lardan itibaren İzmir merkezli kuruldu ve ders kitapları bu çerçeveyi tekrarladı (Vural). Karşı görüş olarak: iddianın geç ortaya çıkması, belge temelinin de geç kurulmasıyla ilgilidir (ATASE raporu 1992).
+
+**(e) "İlk kurşun" diye tek bir isim aramak doğru mu?**
+Doğru diyenler: milletlerin hafızası somut bir simge ister; tek isim, öğretilebilirlik sağlar. Doğru değil diyenler: aynı sabah onlarca kişi ateş etmiştir, ilk ateşin faili belirsizdir, "ilk" sorusu tanım sorunudur ve farklı tanımlar farklı cevaplar üretir (Vural'ın bütün çerçevesi budur).
+
+---
+
+## 15) Tanık ve en acı gerçek
+
+**En somut tanıklıklar:**
+- **Müşfik Kinson (1909 doğumlu):** 15 Mayıs 1919'da Konak'ta abisiyle birlikteydi. Hapishaneden salınan, sandıklardan silah dağıtılan mahkumların ateş ettiğini, öndeki Yunan bayraktarının yere yıkıldığını gördüğünü anlatıyor (aktarım: Vural, ÇTTAD, s.161-162).
+- **Kadri Kemal Sevengil:** Olay yerinde, gazeteci. Hasan Tahsin'in bomba attığını, süvarinin attan düştüğünü, Hasan Tahsin'in nasıl öldüğünü göremediğini söylüyor (aktarım: Kozanoğlu 1972, s.154-155).
+- **Şükrü Oğuz Alpkaya (Yörük Ali Efe'nin yaveri):** Hatıratı 1953-1957'de İzmit'te Türk Yolu gazetesinde yayımlandı. "Giritli Kara Tahsin"in ilk kurşunu attığını, sancaktarı Komiser muavini Hüseyin Efendi'nin vurduğunu, ikisinin de olay yerinde öldürüldüğünü yazıyor (aktarım: Alpkaya 2009, s.122-136).
+- **Ömer Lütfi Bengu:** Askeri Otel ve kıraathanenin işletmecisiydi, olayı kendi işyerinden gördü. 1948'de yazdığı mektupta Ekmekçibaşı Oteli balkonundan ateş edildiğini, atanın "Boşnak İbrahim" olduğunu söylüyor (aktarım: Gökbel, s.63).
+- **Mihail Rodas:** Yunan sansür memuru, olayı "karşı taraftan" anlatan tek tanık. 1950'de yazdı: ilk ateş bir eldi, ardından ateş yağmuru başladı; bunun "organize bir eylem" olduğunu ve İtalyan parmağı bulunduğunu ima etti (aktarım: Rodas 1950, s.69-70).
+
+**En acı gerçek (belgeli olan):** 15 Mayıs 1919'da adı belgelenmiş şehitlerden biri **Albay Süleyman Fethi Bey**'dir. İki bağımsız kaynakta ölümü yer alıyor: 1920 tarihli "İzmir'de Neler Oldu?" kitapçığı (aktarım: Güçlü 2011, s.72) ve Mıntıka Müfettişi Yüzbaşı Ziya Bey'in raporu (aktarım: Kozanoğlu 1972, s.42). 1972-1973 anıt tartışmasında Behçet Uz'un sorusu bugün de geçerliliğini koruyor: "O gün yüzlerce insan şehit edildi... Albay Süleyman Fethi Bey'in neyi eksik?" (aktarım: Vural, Tarih İncelemeleri, s.298). Yani tek bir "ilk kurşun" isminin anıtlaşması, aynı gün ölen yüzlerce kişiyi ve adı belgelenmiş Süleyman Fethi Bey'i gölgede bıraktı.
+
+**Mehmet Kara'nın unutulması:** Belgelenebilen şey, unutulmanın kendisidir: 1999'da bir ATAM makalesi hâlâ "maalesef okul kitaplarında yer almamaktadır" diyordu (okudum: Seyfeli, s.404). Kişisel hayatına (doğum yılı, ölüm tarihi, mezarı) dair belge yok: **doğrulanamadı**. Bu, "adı anıtlaşan kişi hatırlanır, adı anıtlaşmayan kişi kayda geçmez" durumunun somut örneği.
+
+---
+
+## 16) Sonuç ve bugün
+
+**Hasan Tahsin'in ailesi:** Kız kardeşi Melek Gökmen (bazı kaynaklarda Görgün), 1967'de Nurdoğan Taçalan'a abisinin 15 Mayıs sabahı saat 8'de evden çıktığını ve bir daha dönmediğini söylemiş (aktarım: Taçalan 2007, s.261-265). Bu, ailenin elinde olay gününe dair bir bilgi olmadığını da gösteriyor.
+
+**Anmalar:** İzmir'de 15 Mayıs'ta Konak'taki İlk Kurşun Anıtı önünde İzmir Büyükşehir Belediyesi ve İzmir Gazeteciler Cemiyeti'nin katılımıyla tören yapılıyor (arama özeti, belediye haber sayfasını açmadım). Dörtyol'da 19 Aralık'ta İlk Kurşun, 9 Ocak'ta kurtuluş törenlerle anılıyor (okudum: Dörtyol Belediyesi).
+
+**Bugün nasıl anlatılıyor:** İzmir anlatısı anıt, tören ve gazetecilik geleneği üzerinden kurumsallaşmış durumda. Dörtyol anlatısı ise 1992 raporu, 1994 anıtı, 2014 müzesi ve her yıl 19 Aralık töreniyle kurumsallaşıyor. İki anlatı bugün yan yana yaşıyor; resmî düzeyde birinin diğerini açıkça reddettiği bir metin bulamadım.
+
+---
+
+## 17) Görsel listesi (yalnızca izin verilen kaynaklar)
+
+Hepsi Wikimedia Commons'tan; lisans bilgileri dosya sayfalarından okundu.
+
+**Hasan Tahsin portreleri**
+1. `File:Hasan Tahsin.jpg`, kamu malı, 1919 öncesi, "Hasan Tahsin (Osman Nevres)". Ne gösteriyor: gazeteci portresi. https://commons.wikimedia.org/wiki/File:Hasan_Tahsin.jpg
+2. `File:Osman Nevres.jpg`, kamu malı, 1919 öncesi. Aynı kişinin ikinci portresi. https://commons.wikimedia.org/wiki/File:Osman_Nevres.jpg
+3. `File:Grave of Osman Nevres.jpg`, CC BY-SA 4.0, Sureta, 2022. Bülbülderesi Mezarlığı'nda bir mezar. **Uyarı:** mezarın kime ait olduğu ve şehir bilgisi bağımsız doğrulanmadı, "belirsiz".
+
+**15 Mayıs 1919 İzmir**
+4. `File:Greek landing in Smyrna, 15th May 1919.jpg`, kamu malı, 15 Mayıs 1919. Çıkarma. https://commons.wikimedia.org/wiki/File:Greek_landing_in_Smyrna,_15th_May_1919.jpg
+5. `File:Izmir15Mayis1919.jpg`, kamu malı, 15 Mayıs 1919. Kordonda karşılanan Efzun askerleri.
+6. `File:Débarquement des Troupes Helleniques à Smyrne.jpg`, kamu malı, 1919, Padova Frères. Çıkarma kartpostalı.
+7. `File:Evzones in front of the headquarters in Smyrna.jpg`, kamu malı. Hükümet konağı önünde Efzunlar.
+8. `File:Ceremonial marching of Evzones in occupied Smyrna.jpg`, kamu malı. İşgal altında tören yürüyüşü.
+9. `File:Greek Evzones parading in Izmir.jpg`, kamu malı. **Uyarı:** dosya açıklaması "Hasan Tahsin'in sancaktarı öldürmesinden hemen önce" diyor; bu, olay anını gösterdiği kanıtlanmış bir fotoğraf değil, sonradan yazılmış bir yorumdur. Tarih ve sahne "belirsiz" sayılmalı.
+10. `File:Greek occupation troops landing on Smyrna.jpg`, kamu malı. **Uyarı:** dosya adı "çıkarma" dese de açıklamasına göre 1921'de Veliaht Prens George'un İzmir'e gelişini gösteriyor. 15 Mayıs 1919 diye kullanılmamalı.
+
+**Anıt**
+11. `File:IlkKursunAniti.JPG`, CC BY-SA 3.0, Hbasak, 2012. Konak'taki İlk Kurşun Anıtı; heykeltıraş Turgut Pura.
+12. `File:Izmir First Bullet Monument at Konak Square 2525.jpg`, CC BY-SA 4.0, Dosseman, 2015. Anıt, meydan bağlamıyla.
+13. `File:First Bullet Monument (1).jpg`, CC BY-SA 4.0, BSRF, 2018.
+
+**Diğer kişiler**
+14. `File:Ali Cetinkaya.jpg`, kamu malı, 1920'ler. Ali Çetinkaya portresi (Ayvalık 1919 savunmasının komutanı).
+
+**Bulunamadı / belirsiz**
+- Mehmet Kara (Mehmet Çavuş) fotoğrafı: **bulunamadı**.
+- Dörtyol İlk Kurşun Anıtı ve müzesinin serbest lisanslı fotoğrafı: **bulunamadı** (Commons'taki Dörtyol kategorisinde yalnızca harita, Payas Kalesi ve Trabzon'daki bir Dörtyol köyü fotoğrafı var).
+- Karakese köyü eski fotoğrafı: **bulunamadı**.
+- Maşatlık mitingi fotoğrafı: **bulunamadı** (Commons'ta işgal kategorisinde yok).
+- Süleyman Fethi Bey, Ali Nadir Paşa, Vali İzzet Bey, Metropolit Hrisostomos portreleri: aradığım Commons kategorileri boş döndü, **bulunamadı**.
+- Fransız birlikleri 1918-1919 İskenderun/Çukurova fotoğrafı: **bulunamadı**.
+- 1919 gazete sayfası görüntüsü (Anadolu'da Yeni Gün 15 Mayıs 1922 gibi): **bulunamadı**.
+- **Karıştırma uyarısı:** "Hasan Tahsin Paşa" (Selanik'i teslim eden paşa) ile gazeteci Hasan Tahsin ayrı kişilerdir; Commons'ta `Category:Hasan Tahsin Pasha` altında paşanın fotoğrafları var. Gazeteci için kullanılmamalı. Ayrıca 1922 İzmir yangını fotoğrafları (`Category:Great Fire of Smyrna`) 15 Mayıs 1919 diye gösterilmemeli.
+
+---
+
+## 18) Doğrulanamayanlar
+
+1. Dörtyol olayının Fransız veya Osmanlı arşiv belgesindeki kaydı: bulunamadı.
+2. 1992 ATASE raporunun tam metni: yayımlanmamış, yalnızca aktarım var. Uzmanın adı iki kaynakta farklı (İlhami Berk / İlhami Bebek).
+3. Mehmet Kara'nın doğumu, askerlik kaydı, ölüm tarihi, mezarı: bulunamadı.
+4. "Dörtyol dediği için hapis yattı" iddiası: hiçbir belge bulunamadı.
+5. Hasan Tahsin'in naaşını kimin teşhis ettiği: bulunamadı.
+6. Hasan Tahsin'in mezarının yeri: Commons fotoğrafı dışında doğrulama yok, belirsiz.
+7. "Süleyman Fethi Bey 22 kez süngülendi" ayrıntısı: açtığım akademik kaynaklarda yok, halk anlatısı düzeyinde.
+8. Urla ve Maraş "ilk kurşun" iddiaları: kaynak bulunamadı.
+9. Ödemiş İlkkurşun savaşının kesin tarihi: 30 Mayıs / 1 Haziran çelişkisi çözülmedi, ikinci akademik doğrulama yok.
+10. Dörtyol'un bugünkü ders kitaplarındaki durumu: 2012 MEB kitabına dair yalnızca arama özeti gördüm, metni açamadım.
+11. Hasan Tahsin'in Teşkilat-ı Mahsusa üyeliğinin belgesi: ansiklopedi maddesi kabul ediyor, kayıt gösterilmiyor.
+12. Ali Nadir Paşa'nın muhakemesi sonucunda ne olduğu: açtığım metinde yalnızca muhakeme talebi var, sonuç yok.
+
+---
+
+## 19) Kontrol özeti
+
+- **Kontrol edilen bilgi sayısı:** 78 ayrı tarih, isim, sayı ve alıntı kalemi tek tek kaynağıyla karşılaştırıldı.
+- **Çıkarılan veya "doğrulanamadı"ya taşınan:** 12 kalem (yukarıdaki 18. bölümün tamamı). Özellikle "Dörtyol dediği için hapis yattı" iddiası ve "22 kez süngülenme" ayrıntısı, kaynak bulunamadığı için iddia olarak işaretlendi; hiçbiri doğrulanmış bilgi gibi sunulmadı.
+- **Tek kaynaklı kalanlar:** 9 kalem. Başlıcaları: Mehmet Kara'nın kısa süre sonra öldüğü bilgisi (yalnızca Seyfeli), Ödemiş İlkkurşun tarihi (yalnızca ÇTTAD özeti), Dörtyol anıt ve müze açılış tarihleri (iki resmî kurum sayfası, bağımsız akademik doğrulama yok), Arı'nın "dört-beş yüz kişi" rakamı.
+- **Açılan ve okunan bağlantılar:** ATAM Dergisi iki makale (tam metin PDF), ÇTTAD tanıklık makalesi (tam metin PDF), Tarih İncelemeleri makalesi (tam metin PDF), FRUS 1919 IX belge 3 (tam metin), Nutuk dört cilt OCR metni, Atatürk Ansiklopedisi Hasan Tahsin maddesi, Dörtyol Belediyesi sayfası, Wikimedia Commons API. Hepsi açıldı.
+- **Açılamayan / yalnızca özet görülen bağlantılar:** Hatay İl Kültür ve Turizm Müdürlüğü Dörtyol sayfası (arama özeti), 2012 MEB ders kitabı (arama özeti), Bilkent öğrenci projesi (özet sayfası açıldı, tam metin açılmadı), İzmir Büyükşehir Belediyesi anma haberi (arama özeti). Bunlar "bağlantı açılmadı / özet" olarak işaretlendi.
+- **Aktarım olarak işaretlenenler:** Apak 1942, Ortaç 1942, Kozanoğlu 1972, Taçalan 2007, Umar 2011, Bayar 1968, Onay 2004, Rodas 1950, İnal 2014, Ediz 2015, Çelebi 2000, Gökbel 1964, Alpkaya 2009, Berber vd. 2013, Güçlü 2011. Bu eserlerin hiçbirini kendim açmadım; hepsi başka bir akademik metnin aktarımı üzerinden verildi ve her bilginin yanında belirtildi.
+- **Çelişkiler:** 10 ayrı çelişki kaynağıyla birlikte ayrıca yazıldı (çıkarma saati, ilk ateşin yeri, kayıp sayıları, uzman adı, Hrisostomos heykelinin yeri, CHP yazısının tarihi, Buxton suikastı tarihi, İsviçre gerekçesi, Ayvalık tarihi 28/29 Mayıs, Ödemiş tarihi).
+
+---
+
+## 20) Kaynakça
+
+**Kendim açıp okuduğum kaynaklar**
+1. Mithat Kadri Vural, "Belgelerin Gözünden Hasan Tahsin ve 'İlk Kurşun' Meselesine Yeniden Bakmak", Atatürk Araştırma Merkezi Dergisi, C. XXXV, S. 100, Güz 2019, s. 377-414. https://atamdergi.gov.tr/tam-metin/190/tur
+2. Mithat Kadri Vural, "İzmir'de 'İlk Kurşun' Hadisesine Dair Bazı Tanıklıklar", Çağdaş Türkiye Tarihi Araştırmaları Dergisi, XIX/Özel Sayı: İzmir'in İşgali, 2019, s. 155-174. https://dergipark.org.tr/tr/download/article-file/777464
+3. Mithat Kadri Vural, "Hasan Tahsin ve 'İlk Kurşun' Üzerine Bir Literatür Analizi", Tarih İncelemeleri Dergisi, XXXIV/1, 2019, s. 281-310. https://dergipark.org.tr/tr/download/article-file/769237
+4. Erol Seyfeli, "Milli Mücadelenin 'İlk Kurşun'unun Hatay'da Atılması ve Mustafa Kemal Paşa", Atatürk Araştırma Merkezi Dergisi, s. 397-405 (cilt ve sayı bilgisi PDF metninde yer almıyor). https://atamdergi.gov.tr/eng/full-text-pdf/815/tur
+5. Kemal Çelik, "Millî Mücadele'de İlk Kurşun ve Dörtyol'un Düşman İşgalinden Kurtuluşu", s. 477-486 (dergi adı ve sayısı metinden doğrulanamadı). https://dergipark.org.tr/tr/download/article-file/1673859
+6. "Report of the Inter-Allied Commission of Inquiry on the Greek Occupation of Smyrna and Adjacent Territories", Papers Relating to the Foreign Relations of the United States, The Paris Peace Conference, 1919, Vol. IX, belge 3, Constantinople, 7 Ekim 1919. https://history.state.gov/historicaldocuments/frus1919Parisv09/d3
+7. Mustafa Kemal Atatürk, Nutuk (dört cilt, OCR metin), archive.org kopyası; Ayvalık pasajı II. cilt, s. ~605. https://archive.org/details/76281iii-ciltpdf
+8. Kemal Arı, "Hasan Tahsin (Osman Nevres Bey) (1888-1919)", Atatürk Ansiklopedisi, Atatürk Araştırma Merkezi, 10 Şubat 2021. https://ataturkansiklopedisi.gov.tr/detay/547/Hasan-Tahsin-(Osman-Nevres-Bey)-(1888-1919)
+9. T.C. Dörtyol Belediyesi, "İlk Kurşun" sayfası. https://www.dortyol.bel.tr/ilk-kursun
+10. Filiz Akın Özcan ve Günver Güneş, "Mondros Mütarekesi'nden İlkkurşun Savaşı'na Ödemiş'te Yaşanan Gelişmeler", ÇTTAD, C. 19, 2019 (yalnızca özet). https://dergipark.org.tr/tr/pub/cttad/article/600633
+11. Bilkent Üniversitesi HIST 200 öğrenci projesi, "İlk kurşun ilk direnişçi Mehmet Çavuş", 2022 (öğrenci çalışması, özet). https://repository.bilkent.edu.tr/items/8ca0bed8-000f-48e0-b195-77ec30ac2553
+12. Wikimedia Commons dosya ve kategori sayfaları (lisans bilgileri için).
+
+**Aktarım yoluyla kullandığım kaynaklar (kendim açmadım)**
+13. Rahmi Apak, İstiklal Savaşında Garp Cephesi Nasıl Kuruldu, İstanbul 1942, s. 11-12, 72, 187.
+14. Yusuf Ziya Ortaç, "Hasan Tahsin", Çınaraltı, S. 50, C. 2, 6 Eylül 1942.
+15. Cumhurbaşkanlığı Devlet Arşivleri, BCA 490-1-0-0/570-2271-1 (CHP Genel Sekreterliği yazışması).
+16. Zeynel Kozanoğlu, Anıt Adam Osman Nevres "Hasan Tahsin", İzmir Gazeteciler Cemiyeti, İzmir 1972.
+17. Nurdoğan Taçalan, Ege'de Kurtuluş Savaşı Başlarken, Bilgi Yayınevi, 2007.
+18. Bilge Umar, İzmir'de Yunanlıların Son Günleri, İzmir Büyükşehir Belediyesi Kent Kitaplığı, 2. baskı, 2011.
+19. Celal Bayar, Ben de Yazdım, C. VI, İstanbul 1968, s. 48-51, 198.
+20. Ahmet Talat Onay, Millî Mücadele Yazıları, haz. Cemal Kurnaz ve Şefika Kurnaz, MEB, 2004, s. 57.
+21. Mihail Rodas, I Ellada Stin Mikran Asia (1918-1922), Kleisouni, 1950, s. 57, 69-70.
+22. Buğra İnal, "Bir İngiliz Subayının Gözünden İzmir'in İşgali ve Yaşananlar", Atatürk Araştırma Merkezi, 2014, C. II, s. 1212-1222 (Ian Smith raporu çevirisi).
+23. İsmail Ediz, Diplomasi ve Savaş: İngiliz Belgelerinde Batı Anadolu'da Yunan İşgali, ATAM, Ankara 2015, s. 158-160 (Morgan raporu, Whittall mektubu).
+24. Mevlüt Çelebi, İtalyan Arşiv Belgelerinde Anadolu'da Yunan Mezalimi (1919-1922), ATAM, Ankara 2000, s. 13-19.
+25. Asaf Gökbel, Milli Mücadele'de Aydın, 1964/2005, s. 63.
+26. Şükrü Oğuz Alpkaya, Yörük Ali Efe, der. Atilla Oral, Demkar Yayınları, 2009, s. 122-136.
+27. Engin Berber, Taner Bulut, Tülay Gül (haz.), Ali Orhan İlkkurşun'un Kaleminden İlk Kurşun ve Sonrası, Ödemiş Belediyesi, 2013, s. 22.
+28. Muhammet Güçlü, "İzmir'in İşgaline Tanık Bir Zatın Kaleminde: 'İzmir'de Neler Oldu' 1336/1920 Kitapçığı Üzerine", ÇTTAD, X/22, 2011, s. 65-75.
+29. İzmir Fecayii, "1 İzmir'in Suret-i İşgali, Harbiye Nezareti ve Umum Jandarma Kumandanlığına Gelen Raporlar ve sair vesikalar", s. 13-14, 28-32, 39.
+30. BOA, DH.İ.UM.EK 66/12 (Vali İzzet Bey beyanatı).
+31. Mustafa Turan, "İstiklal Harbinde 'Müttefikler Arası Tahkik Heyeti' Çalışmaları, Raporu ve Tahkikat Neticesi", Atatürk Yolu Dergisi, S. 8, 1991, s. 704.
+32. Kadir Aslan, Millî Mücadelede Dörtyol, Hatay 1991; Erdoğan Sorguç, "İlk Kurşun"un Seyir Defteri 1918-2014, Dörtyol Belediyesi Kültür Yayınları, 3. baskı, 2016.
+33. "Kazım Özalp Anlatıyor", Yakın Tarihimiz, C. 2, S. 19, 5 Temmuz 1962, s. 162-163; Vakit, 28 Ocak 1922; Yeni Asır, 9 Eylül 1972; Yeni Asır, 25 Ocak 1973 ve 8-9 Şubat 1973 (Behçet Uz, Bilge Umar tartışması); Ege Ekonomi, 24 Ocak 1973 (Necdet Öklem).
+
+---
+
+## Videoya eklenmesi gereken üç ek bilgi
+
+1. **Nutuk'un Ayvalık cümlesi**, videonun en güçlü tartışma kozu: 28 Mayıs 1919'a kadar "Yunan kıtaatı hiçbir tarafta ateşle mukabele görmemişti". Bu cümle hem İzmir hem Dörtyol anlatısını sıkıştırıyor, yorumlarda tartışma yaratacak türden.
+2. **Rahmi Apak'ın heykel talebi isimsiz kahraman için.** 1942'de heykel isteyen kişi, heykelin "yağız delikanlı"ya dikilmesini istemişti; Hasan Tahsin adı aynı yıl bir dergi yazısıyla devreye girdi. Bu, "anlatı nasıl kuruldu" sorusunun en çarpıcı ayrıntısı.
+3. **Tek görgü tanığının "bomba" demesi.** Hasan Tahsin'i olay anında gördüğünü söyleyen tek kişi silah değil bomba anlatıyor; "bayraktarı vurdu" ise hiçbir çağdaş belgede yok. Bu, videonun en sert ama en sağlam bilgisi.
+
+---
+
+**Superagent (Base44) Derin Araştırma raporu** | Uygulama: Superagent (Base44) | Model ayarı: Automatic
