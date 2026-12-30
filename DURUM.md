@@ -1,3 +1,4 @@
+- 202 kapak: TEK1 31.12 01:39 "Sen kapak setlerini ver", kart "İLK KURŞUNU / KİM ATTI? (Önerilen)"; kapak renk: körfez mavisi #5E9FC8 / fişek pirinci kahvesi #6B4A1E; ton soğuk deniz mavisi ve barut dumanı grisi. Görseller assets/kapak/202/ (3 numara tekrar: #136, #187). Hesap: 3
 - 202: ses geldi (TEK1 31.12 01:27, assets/ses/202_ilk_kursun.mp3, dokunulmadı); transkript çalışıyor. Hesap: 3
 - ONAY 202 senaryo v4 + tek kaynaklı Behçet Uz cümlesi + Dörtyol için Kilis/Antep Fransız birliği görselleri: TEK1 31.12 01:20 "Onaylıyorum (Önerilen)" (soru kartı: "#202 İlk kurşun: kısa metin (tahmini 107 saniye) tamam mı? ... Behçet Uz cümlesi tek kaynaklı; Dörtyol fotoğrafı çıkmazsa Kilis ve Antep'ten kullanılır"). Ses bekleniyor (TEK1 alır), arastirma/202_senaryo.txt. Hesap: 3
 - ONAY 202 görsel taraması + senaryo: TEK1 31.12 00:52 "İkisini de başlat (Önerilen)" (soru kartı: "#202 İlk kurşun: kaynaklar tamam. Görsel taramasını ve senaryoyu başlatayım mı?"). Hesap: 3
