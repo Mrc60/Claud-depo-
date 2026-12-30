@@ -1,0 +1,31 @@
+SON=141.95;PD='Kamu malı'
+L=' · LOC, kamu malı';I=' · IWM, Commons, kamu malı';K=' · Commons, kamu malı'
+# metin, bas, gorsel, x, gorunen, kunye, kod, zoom
+S=[
+("Medine'yi savunan|Fahreddin Paşa'yı|düşman değil,|kendi subayları|teslim etti.",0.0,'pasa_suud',.72,"Fahreddin Paşa ayakta, yanında Emir Suud","Fahreddin Paşa ve Emir Suud"+K,'',1),
+("Osmanlı Devleti|ateşkesi imzalayalı|tam 72 gün|olmuştu.",5.55,'medine_sur',.55,"Medine surları ve minareler","Medine, 20. yüzyıl başı"+I,'',1),
+("Ama Fahreddin Paşa,|Medine'yi hâlâ|teslim etmiyordu.|İki yıldan|uzun süredir",10.45,'pasa_bayram',.52,"Fahreddin Paşa askerleriyle, tren vagonu önünde","Fahreddin Paşa bayramlaşırken"+K,'',1),
+("İngilizlerin desteklediği|Şerif Hüseyin|kuvvetlerine karşı|şehri savunuyordu.",16.2,'serif',.5,"Şerif Hüseyin portresi","Şerif Hüseyin"+K,'',1),
+("30 Ekim 1918'de|Osmanlı Devleti|Mondros Mütarekesi'ni,|yani ateşkesi|imzaladı.",21.35,'agamemnon',.62,"Mütarekenin imzalandığı Agamemnon zırhlısı","HMS Agamemnon"+I,'',1),
+("Anlaşmaya göre|Medine'deki askerler|de teslim olacaktı.|Ancak",28.6,'mahmal',.6,"Medine'de mahmal alayı ve askerler","Medine'de mahmal alayı"+L,'',1),
+("teslim emri,|düşmanın telsizinden|gelmişti.|Paşa buna güvenmedi|ve emri uygulamadı.",33.2,'pasa_grup',.80,"Fahreddin Paşa, Emir Suud ve maiyeti","Fahreddin Paşa, Emir Suud ve maiyeti"+K,'',1),
+("Bunun üzerine|Yüzbaşı Ziya,|İstanbul'dan gelen emri|bizzat Medine'ye getirdi.",40.0,'medina1916',.5,"Medine'nin uzaktan görünüşü","Medine genel görünüm"+L,'',1),
+("Paşa'ya, bu emirden|sonra askerlerinizi|mezbahaya göndermeye|hakkınız yok dedi.",45.65,'asker',.42,"Osmanlı askerleri, temsilî","Osmanlı askerleri (temsilî)"+L,'TR',1),
+("Fahreddin Paşa'nın cevabı|ise kararlıydı.|Burası yalnızca|bir kale değil,|Medine'dir.",51.65,'kubbe',.45,"Mescid-i Nebevî'nin yeşil kubbesi ve minaresi","Mescid-i Nebevî"+L,'',1),
+("Şehri ancak padişahın|kendi emriyle|bırakacaktı.|Yüzbaşının",57.5,'vahdettin1',.45,"Sultan Vahdettin portresi","Sultan Vahdettin, Sébah & Joaillier"+K,'R',1),
+("raporuna göre Paşa,|Medine'yi teslim|etmektense,|Peygamber'in türbesini",62.4,'mescid1908',.25,"Yeşil kubbe ve çevresi","Mescid-i Nebevî, 1908 öncesi"+K,'',1),
+("cephaneyle birlikte|havaya uçurmayı bile|göze almıştı.|Fakat artık",67.4,'mescid_dis',.33,"Yeşil kubbe ve minare","Mescid-i Nebevî"+K,'',1),
+("askerlerin dayanacak|gücü kalmamıştı.|Günlük un miktarı|kişi başına 80 grama|düşmüştü.",72.1,'geri',.45,"Osmanlı askerleri mola verirken, temsilî","Osmanlı askerleri, 1917 (temsilî)"+K,'TR',1),
+("Hastaneler dolmuş,|İspanyol gribi|yayılmıştı.|Kurmay Başkan Vekili",78.75,'hilal',.45,"Hilal-i Ahmer sağlık ekibi, Kudüs, temsilî","Hilal-i Ahmer ekibi, Kudüs, 1917 (temsilî)"+L,'T',1),
+("Emin Bey, her gün|150 kişinin hayatını|kaybettiğini söyleyerek|teslim",83.5,'yarali',.5,"Çölde deve üstünde yaralı taşıma, temsilî","Çölde yaralı taşıma, 1917 (temsilî)"+L,'T',1),
+("olmayı önerdi.|Paşa ise onu|görevden aldı.|Ve sonunda,",88.4,'pasa_suud',.70,"Fahreddin Paşa yakından","Fahreddin Paşa"+K,'',.62),
+("kendi subayları|teslim anlaşmasını|imzaladı.|Fahreddin Paşa,",92.9,'subay_kudus',.33,"Osmanlı subayları, Kudüs, temsilî","Osmanlı subayları, Kudüs (temsilî)"+L,'T',1),
+("Peygamber'in mescidine|sığındı.|Oradan ayrılmayacağını|söyledi.|10 Ocak",97.7,'selam',.55,"Mescid-i Nebevî'nin Selam Kapısı","Selam Kapısı, Medine"+L,'',1),
+("1919'da kendi subayları|onu mescitten|alıp götürdü.",102.4,'mescid_ic',.45,"Mescid-i Nebevî'nin içi","Mescid-i Nebevî'nin içi"+K,'',1),
+("Yedi binden fazla|asker Mısır'a|esir gönderildi.|Paşa'nın beklediği",107.2,'esir_kudus',.35,"Esir Osmanlı askerleri, Kudüs, temsilî","Esir Osmanlı askerleri, Kudüs, 1917 (temsilî)"+L,'TR',1),
+("padişah emri ise|teslimden 3 gün sonra|eline ulaştı.|Paşa emri",112.0,'vahdettin2',.42,"Sultan Vahdettin faytonda","Sultan Vahdettin faytonda"+K,'R',1),
+("okudu ve tek kelime|etmeden geri verdi.|Aynı gün|bir İngiliz",117.0,'pasa_bayram',.55,"Fahreddin Paşa yakından","Fahreddin Paşa"+K,'',.86),
+("subaya şöyle dedi.|Zavallı askerler|çok güçsüz düştü.",121.8,'esir_cenin',.80,"Yorgun esir Osmanlı askerleri, temsilî","Esir Osmanlı askerleri, 1918 (temsilî)"+L,'TR',1),
+("Sizce Fahreddin Paşa|Medine'yi bırakmamakla|doğru mu yaptı,|yoksa",126.85,'pasa_suud',.74,"Fahreddin Paşa","Fahreddin Paşa"+K,'',.8),
+("emre uyup|askerlerini mi|kurtarmalıydı?|Düşüncelerinizi|yorumlarda paylaşın.",131.4,'hicaz_deve',.55,"Hicaz'da Osmanlı deve birliği konaklarken","Hicaz'da Osmanlı deve birliği, 1908"+I,'',1),
+("Kaynaklar video|açıklamasında.|Beğenmeyi ve takip etmeyi|lütfen unutmayalım.",136.6,'medine_genel',.5,"Medine, minareler ve hurmalıklar","Medine genel görünüm"+I,'',1)]

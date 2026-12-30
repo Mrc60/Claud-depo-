@@ -1,0 +1,1484 @@
+{
+ "series": "Sıradan Değil",
+ "voice": "ana",
+ "takip_cagrisi": false,
+ "surum": 1,
+ "acilis_y": 620,
+ "episode": 201,
+ "slug": "medine",
+ "title": "Medine'yi teslim etmeyen paşa",
+ "youtube_title": "Medine'yi teslim etmeyen paşa",
+ "youtube_description": "Medine'yi teslim etmeyen paşa",
+ "sources": [
+  "Beyoğlu, Medine'nin Tahliyesi, Atatürk Araştırma Merkezi Dergisi 78, 2010",
+  "Sonyel, İngiliz Belgelerine Göre Medine Müdafii Fahrettin Paşa, Belleten 143, 1972",
+  "Köse, İngiliz Belgelerinde Medine'nin Teslimi, TTK 2024",
+  "Türkmen, Korgeneral Ömer Fahreddin Türkkan, TTK 2024",
+  "Barlak, Hicaz Cephesinde Bayrak Mücadelesi, 2016"
+ ],
+ "acilis": "72 GÜN\nTESLİM ETMEDİ",
+ "dis_ses": {
+  "file": "assets/ses/201_medine.mp3",
+  "kesimler": [
+   [
+    [
+     0.0,
+     5.55
+    ]
+   ],
+   [
+    [
+     5.55,
+     10.45
+    ]
+   ],
+   [
+    [
+     10.45,
+     16.2
+    ]
+   ],
+   [
+    [
+     16.2,
+     21.35
+    ]
+   ],
+   [
+    [
+     21.35,
+     28.6
+    ]
+   ],
+   [
+    [
+     28.6,
+     33.2
+    ]
+   ],
+   [
+    [
+     33.2,
+     40.0
+    ]
+   ],
+   [
+    [
+     40.0,
+     45.65
+    ]
+   ],
+   [
+    [
+     45.65,
+     51.65
+    ]
+   ],
+   [
+    [
+     51.65,
+     57.5
+    ]
+   ],
+   [
+    [
+     57.5,
+     62.4
+    ]
+   ],
+   [
+    [
+     62.4,
+     67.4
+    ]
+   ],
+   [
+    [
+     67.4,
+     72.1
+    ]
+   ],
+   [
+    [
+     72.1,
+     78.75
+    ]
+   ],
+   [
+    [
+     78.75,
+     83.5
+    ]
+   ],
+   [
+    [
+     83.5,
+     88.4
+    ]
+   ],
+   [
+    [
+     88.4,
+     92.9
+    ]
+   ],
+   [
+    [
+     92.9,
+     97.7
+    ]
+   ],
+   [
+    [
+     97.7,
+     102.4
+    ]
+   ],
+   [
+    [
+     102.4,
+     107.2
+    ]
+   ],
+   [
+    [
+     107.2,
+     112.0
+    ]
+   ],
+   [
+    [
+     112.0,
+     117.0
+    ]
+   ],
+   [
+    [
+     117.0,
+     121.8
+    ]
+   ],
+   [
+    [
+     121.8,
+     126.85
+    ]
+   ],
+   [
+    [
+     126.85,
+     131.4
+    ]
+   ],
+   [
+    [
+     131.4,
+     136.6
+    ]
+   ],
+   [
+    [
+     136.6,
+     141.95
+    ]
+   ]
+  ]
+ },
+ "segments": [
+  {
+   "say": "Medineyi savunan Fahreddin Paşayı düşman değil, kendi subayları teslim etti.",
+   "caption": "Medine'yi savunan Fahreddin Paşa'yı düşman değil, kendi subayları teslim etti.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Fahreddin Paşa ayakta, yanında Emir Suud",
+   "bolumler": [
+    {
+     "start": 0.0,
+     "end": 1.18,
+     "n": 2
+    },
+    {
+     "start": 1.18,
+     "end": 2.28,
+     "n": 2
+    },
+    {
+     "start": 2.28,
+     "end": 3.48,
+     "n": 2
+    },
+    {
+     "start": 3.48,
+     "end": 4.16,
+     "n": 2
+    },
+    {
+     "start": 4.16,
+     "end": 4.94,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/201_pasa_suud.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.1811,
+     0.0,
+     1.0,
+     1.0
+    ],
+    "odak_y": 0.12,
+    "baslik": "Fahreddin Paşa ve Emir Suud · Commons, kamu malı",
+    "kaynak": "Fahreddin Paşa ve Emir Suud · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "benzer": "TEK1 29.12 21:3x \"Hepsi kalsın\" (sahne panosu, soru kartı), aynı fotoğrafın ayrı kadrajları panoda gösterildi"
+    }
+   }
+  },
+  {
+   "say": "Osmanlı Devleti ateşkesi imzalayalı tam yetmiş iki gün olmuştu.",
+   "caption": "Osmanlı Devleti ateşkesi imzalayalı tam 72 gün olmuştu.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Medine surları ve minareler",
+   "bolumler": [
+    {
+     "start": 5.64,
+     "end": 6.7,
+     "n": 2
+    },
+    {
+     "start": 6.7,
+     "end": 8.22,
+     "n": 2
+    },
+    {
+     "start": 8.22,
+     "end": 9.42,
+     "n": 3
+    },
+    {
+     "start": 9.42,
+     "end": 10.26,
+     "n": 1
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/201_medine_sur.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.3457,
+     0.0,
+     0.7543,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Medine, 20. yüzyıl başı · IWM, Commons, kamu malı",
+    "kaynak": "Medine, 20. yüzyıl başı · IWM, Commons, kamu malı",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Ama Fahreddin Paşa, Medineyi hâlâ teslim etmiyordu. İki yıldan uzun süredir",
+   "caption": "Ama Fahreddin Paşa, Medine'yi hâlâ teslim etmiyordu. İki yıldan uzun süredir",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Fahreddin Paşa askerleriyle, tren vagonu önünde",
+   "bolumler": [
+    {
+     "start": 10.46,
+     "end": 12.06,
+     "n": 3
+    },
+    {
+     "start": 12.06,
+     "end": 13.06,
+     "n": 2
+    },
+    {
+     "start": 13.06,
+     "end": 14.52,
+     "n": 2
+    },
+    {
+     "start": 14.58,
+     "end": 15.3,
+     "n": 2
+    },
+    {
+     "start": 15.3,
+     "end": 16.2,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/201_pasa_bayram.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.2043,
+     0.0,
+     0.8357,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Fahreddin Paşa bayramlaşırken · Commons, kamu malı",
+    "kaynak": "Fahreddin Paşa bayramlaşırken · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "benzer": "TEK1 29.12 21:3x \"Hepsi kalsın\" (sahne panosu, soru kartı), aynı fotoğrafın ayrı kadrajları panoda gösterildi"
+    }
+   }
+  },
+  {
+   "say": "İngilizlerin desteklediği Şerif Hüseyin kuvvetlerine karşı şehri savunuyordu.",
+   "caption": "İngilizlerin desteklediği Şerif Hüseyin kuvvetlerine karşı şehri savunuyordu.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Şerif Hüseyin portresi",
+   "bolumler": [
+    {
+     "start": 16.2,
+     "end": 17.78,
+     "n": 2
+    },
+    {
+     "start": 17.78,
+     "end": 18.6,
+     "n": 2
+    },
+    {
+     "start": 18.6,
+     "end": 19.74,
+     "n": 2
+    },
+    {
+     "start": 19.74,
+     "end": 20.92,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/201_serif.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.1034,
+     0.0,
+     0.8966,
+     1.0
+    ],
+    "odak_y": 0.12,
+    "baslik": "Şerif Hüseyin · Commons, kamu malı",
+    "kaynak": "Şerif Hüseyin · Commons, kamu malı",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "30 Ekim 1918de Osmanlı Devleti Mondros Mütarekesini, yani ateşkesi imzaladı.",
+   "caption": "30 Ekim 1918'de Osmanlı Devleti Mondros Mütarekesi'ni, yani ateşkesi imzaladı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Mütarekenin imzalandığı Agamemnon zırhlısı",
+   "bolumler": [
+    {
+     "start": 21.44,
+     "end": 23.64,
+     "n": 3
+    },
+    {
+     "start": 23.64,
+     "end": 24.92,
+     "n": 2
+    },
+    {
+     "start": 24.92,
+     "end": 26.64,
+     "n": 2
+    },
+    {
+     "start": 26.64,
+     "end": 27.82,
+     "n": 2
+    },
+    {
+     "start": 27.82,
+     "end": 28.6,
+     "n": 1
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/201_agamemnon.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.4801,
+     0.0,
+     0.7599,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "HMS Agamemnon · IWM, Commons, kamu malı",
+    "kaynak": "HMS Agamemnon · IWM, Commons, kamu malı",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Anlaşmaya göre Medinedeki askerler de teslim olacaktı. Ancak",
+   "caption": "Anlaşmaya göre Medine'deki askerler de teslim olacaktı. Ancak",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Medine'de mahmal alayı ve askerler",
+   "bolumler": [
+    {
+     "start": 28.64,
+     "end": 29.96,
+     "n": 2
+    },
+    {
+     "start": 29.96,
+     "end": 31.32,
+     "n": 2
+    },
+    {
+     "start": 31.32,
+     "end": 32.88,
+     "n": 3
+    },
+    {
+     "start": 32.88,
+     "end": 33.2,
+     "n": 1
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/201_mahmal.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.2985,
+     0.0,
+     0.9015,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Medine'de mahmal alayı · LOC, kamu malı",
+    "kaynak": "Medine'de mahmal alayı · LOC, kamu malı",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "teslim emri, düşmanın telsizinden gelmişti. Paşa buna güvenmedi ve emri uygulamadı.",
+   "caption": "teslim emri, düşmanın telsizinden gelmişti. Paşa buna güvenmedi ve emri uygulamadı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Fahreddin Paşa, Emir Suud ve maiyeti",
+   "bolumler": [
+    {
+     "start": 33.22,
+     "end": 34.22,
+     "n": 2
+    },
+    {
+     "start": 34.22,
+     "end": 35.6,
+     "n": 2
+    },
+    {
+     "start": 35.6,
+     "end": 36.68,
+     "n": 1
+    },
+    {
+     "start": 36.68,
+     "end": 38.04,
+     "n": 3
+    },
+    {
+     "start": 38.04,
+     "end": 39.76,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/201_pasa_grup.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.4383,
+     0.0,
+     1.0,
+     1.0
+    ],
+    "odak_y": 0.12,
+    "baslik": "Fahreddin Paşa, Emir Suud ve maiyeti · Commons, kamu malı",
+    "kaynak": "Fahreddin Paşa, Emir Suud ve maiyeti · Commons, kamu malı",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Bunun üzerine Yüzbaşı Ziya, İstanbuldan gelen emri bizzat Medineye getirdi.",
+   "caption": "Bunun üzerine Yüzbaşı Ziya, İstanbul'dan gelen emri bizzat Medine'ye getirdi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Medine'nin uzaktan görünüşü",
+   "bolumler": [
+    {
+     "start": 40.02,
+     "end": 40.72,
+     "n": 2
+    },
+    {
+     "start": 40.72,
+     "end": 42.22,
+     "n": 2
+    },
+    {
+     "start": 42.22,
+     "end": 43.66,
+     "n": 3
+    },
+    {
+     "start": 43.66,
+     "end": 45.3,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/201_medina1916.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.34,
+     0.0,
+     0.66,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Medine genel görünüm · LOC, kamu malı",
+    "kaynak": "Medine genel görünüm · LOC, kamu malı",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Paşaya, bu emirden sonra askerlerinizi mezbahaya göndermeye hakkınız yok dedi.",
+   "caption": "Paşa'ya, bu emirden sonra askerlerinizi mezbahaya göndermeye hakkınız yok dedi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Osmanlı askerleri, temsilî",
+   "bolumler": [
+    {
+     "start": 45.72,
+     "end": 47.2,
+     "n": 3
+    },
+    {
+     "start": 47.2,
+     "end": 48.5,
+     "n": 2
+    },
+    {
+     "start": 48.5,
+     "end": 49.78,
+     "n": 2
+    },
+    {
+     "start": 49.78,
+     "end": 51.16,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/201_asker.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.2382,
+     0.0,
+     0.6018,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Osmanlı askerleri (temsilî) · LOC, kamu malı",
+    "kaynak": "Osmanlı askerleri (temsilî) · LOC, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 29.12 21:3x \"Hepsi kalsın\" (sahne panosu, soru kartı)",
+     "temsili": "TEK1 29.12 21:3x \"Hepsi kalsın\" (sahne panosu, soru kartı)"
+    }
+   }
+  },
+  {
+   "say": "Fahreddin Paşanın cevabı ise kararlıydı. Burası yalnızca bir kale değil, Medinedir.",
+   "caption": "Fahreddin Paşa'nın cevabı ise kararlıydı. Burası yalnızca bir kale değil, Medine'dir.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Mescid-i Nebevî'nin yeşil kubbesi ve minaresi",
+   "bolumler": [
+    {
+     "start": 51.7,
+     "end": 53.18,
+     "n": 3
+    },
+    {
+     "start": 53.18,
+     "end": 54.56,
+     "n": 2
+    },
+    {
+     "start": 54.56,
+     "end": 55.62,
+     "n": 2
+    },
+    {
+     "start": 55.62,
+     "end": 56.8,
+     "n": 3
+    },
+    {
+     "start": 56.84,
+     "end": 57.5,
+     "n": 1
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/201_kubbe.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.0293,
+     0.0,
+     0.8707,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Mescid-i Nebevî · LOC, kamu malı",
+    "kaynak": "Mescid-i Nebevî · LOC, kamu malı",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Şehri ancak padişahın kendi emriyle bırakacaktı. Yüzbaşının",
+   "caption": "Şehri ancak padişahın kendi emriyle bırakacaktı. Yüzbaşının",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Sultan Vahdettin portresi",
+   "bolumler": [
+    {
+     "start": 57.5,
+     "end": 59.82,
+     "n": 3
+    },
+    {
+     "start": 59.82,
+     "end": 60.66,
+     "n": 2
+    },
+    {
+     "start": 60.66,
+     "end": 61.84,
+     "n": 1
+    },
+    {
+     "start": 61.84,
+     "end": 62.4,
+     "n": 1
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/201_vahdettin1.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.0532,
+     0.0,
+     0.8468,
+     1.0
+    ],
+    "odak_y": 0.12,
+    "baslik": "Sultan Vahdettin, Sébah & Joaillier · Commons, kamu malı",
+    "kaynak": "Sultan Vahdettin, Sébah & Joaillier · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 29.12 21:3x \"Hepsi kalsın\" (sahne panosu, soru kartı)"
+    }
+   }
+  },
+  {
+   "say": "raporuna göre Paşa, Medineyi teslim etmektense Peygamberin türbesini",
+   "caption": "raporuna göre Paşa, Medine'yi teslim etmektense, Peygamber'in türbesini",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Yeşil kubbe ve çevresi",
+   "bolumler": [
+    {
+     "start": 62.44,
+     "end": 64.3,
+     "n": 3
+    },
+    {
+     "start": 64.3,
+     "end": 65.1,
+     "n": 2
+    },
+    {
+     "start": 65.1,
+     "end": 66.3,
+     "n": 1
+    },
+    {
+     "start": 66.3,
+     "end": 67.4,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/201_mescid1908.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.0496,
+     0.0,
+     0.4504,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Mescid-i Nebevî, 1908 öncesi · Commons, kamu malı",
+    "kaynak": "Mescid-i Nebevî, 1908 öncesi · Commons, kamu malı",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "cephaneyle birlikte havaya uçurmayı bile göze almıştı. Fakat artık",
+   "caption": "cephaneyle birlikte havaya uçurmayı bile göze almıştı. Fakat artık",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Yeşil kubbe ve minare",
+   "bolumler": [
+    {
+     "start": 67.44,
+     "end": 68.7,
+     "n": 2
+    },
+    {
+     "start": 68.7,
+     "end": 69.86,
+     "n": 3
+    },
+    {
+     "start": 69.86,
+     "end": 71.2,
+     "n": 2
+    },
+    {
+     "start": 71.2,
+     "end": 72.06,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/201_mescid_dis.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.13,
+     0.0,
+     0.53,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Mescid-i Nebevî · Commons, kamu malı",
+    "kaynak": "Mescid-i Nebevî · Commons, kamu malı",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "askerlerin dayanacak gücü kalmamıştı. Günlük un miktarı kişi başına seksen grama düşmüştü.",
+   "caption": "askerlerin dayanacak gücü kalmamıştı. Günlük un miktarı kişi başına 80 grama düşmüştü.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Osmanlı askerleri mola verirken, temsilî",
+   "bolumler": [
+    {
+     "start": 72.1,
+     "end": 73.34,
+     "n": 2
+    },
+    {
+     "start": 73.34,
+     "end": 74.86,
+     "n": 2
+    },
+    {
+     "start": 74.86,
+     "end": 76.1,
+     "n": 3
+    },
+    {
+     "start": 76.1,
+     "end": 77.74,
+     "n": 4
+    },
+    {
+     "start": 77.74,
+     "end": 78.54,
+     "n": 1
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/201_geri.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.2531,
+     0.0,
+     0.6469,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Osmanlı askerleri, 1917 (temsilî) · Commons, kamu malı",
+    "kaynak": "Osmanlı askerleri, 1917 (temsilî) · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 29.12 21:3x \"Hepsi kalsın\" (sahne panosu, soru kartı)",
+     "temsili": "TEK1 29.12 21:3x \"Hepsi kalsın\" (sahne panosu, soru kartı)"
+    }
+   }
+  },
+  {
+   "say": "Hastaneler dolmuş, İspanyol gribi yayılmıştı. Kurmay Başkan Vekili",
+   "caption": "Hastaneler dolmuş, İspanyol gribi yayılmıştı. Kurmay Başkan Vekili",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Hilal-i Ahmer sağlık ekibi, Kudüs, temsilî",
+   "bolumler": [
+    {
+     "start": 78.8,
+     "end": 80.5,
+     "n": 2
+    },
+    {
+     "start": 80.5,
+     "end": 81.28,
+     "n": 2
+    },
+    {
+     "start": 81.28,
+     "end": 82.06,
+     "n": 1
+    },
+    {
+     "start": 82.06,
+     "end": 83.5,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/201_hilal.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.2357,
+     0.0,
+     0.6643,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Hilal-i Ahmer ekibi, Kudüs, 1917 (temsilî) · LOC, kamu malı",
+    "kaynak": "Hilal-i Ahmer ekibi, Kudüs, 1917 (temsilî) · LOC, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "temsili": "TEK1 29.12 21:3x \"Hepsi kalsın\" (sahne panosu, soru kartı)"
+    }
+   }
+  },
+  {
+   "say": "Emin Bey, her gün yüz elli kişinin hayatını kaybettiğini söyleyerek teslim",
+   "caption": "Emin Bey, her gün 150 kişinin hayatını kaybettiğini söyleyerek teslim",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Çölde deve üstünde yaralı taşıma, temsilî",
+   "bolumler": [
+    {
+     "start": 83.54,
+     "end": 84.94,
+     "n": 4
+    },
+    {
+     "start": 84.94,
+     "end": 86.42,
+     "n": 3
+    },
+    {
+     "start": 86.42,
+     "end": 87.86,
+     "n": 2
+    },
+    {
+     "start": 87.86,
+     "end": 88.38,
+     "n": 1
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/201_yarali.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.3467,
+     0.0,
+     0.6533,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Çölde yaralı taşıma, 1917 (temsilî) · LOC, kamu malı",
+    "kaynak": "Çölde yaralı taşıma, 1917 (temsilî) · LOC, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "temsili": "TEK1 29.12 21:3x \"Hepsi kalsın\" (sahne panosu, soru kartı)"
+    }
+   }
+  },
+  {
+   "say": "olmayı önerdi. Paşa ise onu görevden aldı. Ve sonunda,",
+   "caption": "olmayı önerdi. Paşa ise onu görevden aldı. Ve sonunda,",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Fahreddin Paşa yakından",
+   "bolumler": [
+    {
+     "start": 88.4,
+     "end": 89.66,
+     "n": 2
+    },
+    {
+     "start": 89.66,
+     "end": 90.68,
+     "n": 3
+    },
+    {
+     "start": 90.68,
+     "end": 91.84,
+     "n": 2
+    },
+    {
+     "start": 91.84,
+     "end": 92.9,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/201_pasa_suud.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.4461,
+     0.0,
+     0.9539,
+     0.62
+    ],
+    "odak_y": 0.12,
+    "baslik": "Fahreddin Paşa · Commons, kamu malı",
+    "kaynak": "Fahreddin Paşa · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 29.12 21:3x \"Hepsi kalsın\" (sahne panosu, soru kartı), bölüm içinde aynı fotoğrafın ayrı kadrajı (pano 1-21-30, 3-28)",
+     "benzer": "TEK1 29.12 21:3x \"Hepsi kalsın\" (sahne panosu, soru kartı), aynı fotoğrafın ayrı kadrajları panoda gösterildi"
+    }
+   }
+  },
+  {
+   "say": "kendi subayları teslim anlaşmasını imzaladı. Fahreddin Paşa,",
+   "caption": "kendi subayları teslim anlaşmasını imzaladı. Fahreddin Paşa,",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Osmanlı subayları, Kudüs, temsilî",
+   "bolumler": [
+    {
+     "start": 92.9,
+     "end": 94.04,
+     "n": 2
+    },
+    {
+     "start": 94.04,
+     "end": 95.2,
+     "n": 2
+    },
+    {
+     "start": 95.2,
+     "end": 96.42,
+     "n": 1
+    },
+    {
+     "start": 96.42,
+     "end": 97.38,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/201_subay_kudus.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.1373,
+     0.0,
+     0.5227,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Osmanlı subayları, Kudüs (temsilî) · LOC, kamu malı",
+    "kaynak": "Osmanlı subayları, Kudüs (temsilî) · LOC, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "temsili": "TEK1 29.12 21:3x \"Hepsi kalsın\" (sahne panosu, soru kartı)"
+    }
+   }
+  },
+  {
+   "say": "Peygamberin mescidine sığındı. Oradan ayrılmayacağını söyledi. 10 Ocak",
+   "caption": "Peygamber'in mescidine sığındı. Oradan ayrılmayacağını söyledi. 10 Ocak",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Mescid-i Nebevî'nin Selam Kapısı",
+   "bolumler": [
+    {
+     "start": 97.7,
+     "end": 98.76,
+     "n": 2
+    },
+    {
+     "start": 98.76,
+     "end": 99.74,
+     "n": 1
+    },
+    {
+     "start": 99.74,
+     "end": 101.06,
+     "n": 2
+    },
+    {
+     "start": 101.06,
+     "end": 101.92,
+     "n": 1
+    },
+    {
+     "start": 101.92,
+     "end": 102.4,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/201_selam.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.1307,
+     0.0,
+     0.9693,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Selam Kapısı, Medine · LOC, kamu malı",
+    "kaynak": "Selam Kapısı, Medine · LOC, kamu malı",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "1919da kendi subayları onu mescitten alıp götürdü.",
+   "caption": "1919'da kendi subayları onu mescitten alıp götürdü.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Mescid-i Nebevî'nin içi",
+   "bolumler": [
+    {
+     "start": 102.44,
+     "end": 105.14,
+     "n": 3
+    },
+    {
+     "start": 105.14,
+     "end": 106.04,
+     "n": 2
+    },
+    {
+     "start": 106.04,
+     "end": 107.1,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/201_mescid_ic.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.2449,
+     0.0,
+     0.6551,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Mescid-i Nebevî'nin içi · Commons, kamu malı",
+    "kaynak": "Mescid-i Nebevî'nin içi · Commons, kamu malı",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Yedi binden fazla asker Mısıra esir gönderildi. Paşanın beklediği",
+   "caption": "Yedi binden fazla asker Mısır'a esir gönderildi. Paşa'nın beklediği",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Esir Osmanlı askerleri, Kudüs, temsilî",
+   "bolumler": [
+    {
+     "start": 107.42,
+     "end": 108.4,
+     "n": 3
+    },
+    {
+     "start": 108.4,
+     "end": 109.52,
+     "n": 2
+    },
+    {
+     "start": 109.52,
+     "end": 110.8,
+     "n": 2
+    },
+    {
+     "start": 110.8,
+     "end": 111.96,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/201_esir_kudus.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.137,
+     0.0,
+     0.563,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Esir Osmanlı askerleri, Kudüs, 1917 (temsilî) · LOC, kamu malı",
+    "kaynak": "Esir Osmanlı askerleri, Kudüs, 1917 (temsilî) · LOC, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 29.12 21:3x \"Hepsi kalsın\" (sahne panosu, soru kartı)",
+     "temsili": "TEK1 29.12 21:3x \"Hepsi kalsın\" (sahne panosu, soru kartı)"
+    }
+   }
+  },
+  {
+   "say": "padişah emri ise teslimden üç gün sonra eline ulaştı. Paşa emri",
+   "caption": "padişah emri ise teslimden 3 gün sonra eline ulaştı. Paşa emri",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Sultan Vahdettin faytonda",
+   "bolumler": [
+    {
+     "start": 112.0,
+     "end": 113.36,
+     "n": 3
+    },
+    {
+     "start": 113.36,
+     "end": 114.96,
+     "n": 4
+    },
+    {
+     "start": 114.96,
+     "end": 116.3,
+     "n": 2
+    },
+    {
+     "start": 116.3,
+     "end": 117.0,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/201_vahdettin2.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.0832,
+     0.0,
+     0.7568,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Sultan Vahdettin faytonda · Commons, kamu malı",
+    "kaynak": "Sultan Vahdettin faytonda · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 29.12 21:3x \"Hepsi kalsın\" (sahne panosu, soru kartı)"
+    }
+   }
+  },
+  {
+   "say": "okudu ve tek kelime etmeden geri verdi. Aynı gün bir İngiliz",
+   "caption": "okudu ve tek kelime etmeden geri verdi. Aynı gün bir İngiliz",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Fahreddin Paşa yakından",
+   "bolumler": [
+    {
+     "start": 117.02,
+     "end": 118.6,
+     "n": 4
+    },
+    {
+     "start": 118.6,
+     "end": 120.26,
+     "n": 3
+    },
+    {
+     "start": 120.38,
+     "end": 120.98,
+     "n": 2
+    },
+    {
+     "start": 120.98,
+     "end": 121.8,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/201_pasa_bayram.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.2785,
+     0.0,
+     0.8215,
+     0.86
+    ],
+    "odak_y": 0.5,
+    "baslik": "Fahreddin Paşa · Commons, kamu malı",
+    "kaynak": "Fahreddin Paşa · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 29.12 21:3x \"Hepsi kalsın\" (sahne panosu, soru kartı), bölüm içinde aynı fotoğrafın ayrı kadrajı (pano 1-21-30, 3-28)",
+     "benzer": "TEK1 29.12 21:3x \"Hepsi kalsın\" (sahne panosu, soru kartı), aynı fotoğrafın ayrı kadrajları panoda gösterildi"
+    }
+   }
+  },
+  {
+   "say": "subaya şöyle dedi. Zavallı askerler çok güçsüz düştü.",
+   "caption": "subaya şöyle dedi. Zavallı askerler çok güçsüz düştü.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Yorgun esir Osmanlı askerleri, temsilî",
+   "bolumler": [
+    {
+     "start": 121.8,
+     "end": 123.3,
+     "n": 3
+    },
+    {
+     "start": 123.52,
+     "end": 124.86,
+     "n": 2
+    },
+    {
+     "start": 124.86,
+     "end": 126.6,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/201_esir_cenin.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.5653,
+     0.0,
+     1.0,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Esir Osmanlı askerleri, 1918 (temsilî) · LOC, kamu malı",
+    "kaynak": "Esir Osmanlı askerleri, 1918 (temsilî) · LOC, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 29.12 21:3x \"Hepsi kalsın\" (sahne panosu, soru kartı)",
+     "temsili": "TEK1 29.12 21:3x \"Hepsi kalsın\" (sahne panosu, soru kartı)"
+    }
+   }
+  },
+  {
+   "say": "Sizce Fahreddin Paşa Medineyi bırakmamakla doğru mu yaptı, yoksa",
+   "caption": "Sizce Fahreddin Paşa Medine'yi bırakmamakla doğru mu yaptı, yoksa",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Fahreddin Paşa",
+   "bolumler": [
+    {
+     "start": 126.96,
+     "end": 128.3,
+     "n": 3
+    },
+    {
+     "start": 128.3,
+     "end": 129.76,
+     "n": 2
+    },
+    {
+     "start": 129.76,
+     "end": 130.92,
+     "n": 3
+    },
+    {
+     "start": 130.92,
+     "end": 131.4,
+     "n": 1
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/201_pasa_suud.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.3449,
+     0.0,
+     1.0,
+     0.8
+    ],
+    "odak_y": 0.12,
+    "baslik": "Fahreddin Paşa · Commons, kamu malı",
+    "kaynak": "Fahreddin Paşa · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 29.12 21:3x \"Hepsi kalsın\" (sahne panosu, soru kartı), bölüm içinde aynı fotoğrafın ayrı kadrajı (pano 1-21-30, 3-28)",
+     "benzer": "TEK1 29.12 21:3x \"Hepsi kalsın\" (sahne panosu, soru kartı), aynı fotoğrafın ayrı kadrajları panoda gösterildi"
+    }
+   }
+  },
+  {
+   "say": "emre uyup askerlerini mi kurtarmalıydı? Düşüncelerinizi yorumlarda paylaşın.",
+   "caption": "emre uyup askerlerini mi kurtarmalıydı? Düşüncelerinizi yorumlarda paylaşın.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Hicaz'da Osmanlı deve birliği konaklarken",
+   "bolumler": [
+    {
+     "start": 131.4,
+     "end": 132.06,
+     "n": 2
+    },
+    {
+     "start": 132.06,
+     "end": 132.92,
+     "n": 2
+    },
+    {
+     "start": 132.92,
+     "end": 134.36,
+     "n": 1
+    },
+    {
+     "start": 134.36,
+     "end": 135.2,
+     "n": 1
+    },
+    {
+     "start": 135.2,
+     "end": 136.42,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/201_hicaz_deve.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.3419,
+     0.0,
+     0.7581,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Hicaz'da Osmanlı deve birliği, 1908 · IWM, Commons, kamu malı",
+    "kaynak": "Hicaz'da Osmanlı deve birliği, 1908 · IWM, Commons, kamu malı",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "caption": "Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Medine, minareler ve hurmalıklar",
+   "bolumler": [
+    {
+     "start": 136.84,
+     "end": 137.78,
+     "n": 2
+    },
+    {
+     "start": 137.78,
+     "end": 138.58,
+     "n": 1
+    },
+    {
+     "start": 138.58,
+     "end": 140.76,
+     "n": 4
+    },
+    {
+     "start": 140.76,
+     "end": 141.76,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/201_medine_genel.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.3038,
+     0.0,
+     0.6962,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Medine genel görünüm · IWM, Commons, kamu malı",
+    "kaynak": "Medine genel görünüm · IWM, Commons, kamu malı",
+    "lisans": "Kamu malı"
+   }
+  }
+ ],
+ "notlar": []
+}
