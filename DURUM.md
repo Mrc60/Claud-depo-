@@ -1,3 +1,4 @@
+- ONAY 202 yayın: TEK1 31.12 02:05 "Yayını sabah 07 05 e koy" → 31.12.2026 07:05, 5 platform, Zernio. Hesap: 3
 - ONAY 202 görsel planı + video üretimi: TEK1 31.12 01:4x "Hepsi kalsın (Önerilen)" (soru kartı: "19 sahne böyle kalsın mı? Onaylarsan videoyu üretirim"). kontrol.py bolum 0 hata. Hesap: 3
 - 202 kapaklar geldi (TEK1 31.12 01:47): assets/kapak/202/kapak_normal.jpg, kapak_tiktok.jpg, olduğu gibi. Yayın saati sorulacak. Hesap: 3
 - 202 kapak: TEK1 31.12 01:39 "Sen kapak setlerini ver", kart "İLK KURŞUNU / KİM ATTI? (Önerilen)"; kapak renk: körfez mavisi #5E9FC8 / fişek pirinci kahvesi #6B4A1E; ton soğuk deniz mavisi ve barut dumanı grisi. Görseller assets/kapak/202/ (3 numara tekrar: #136, #187). Hesap: 3
