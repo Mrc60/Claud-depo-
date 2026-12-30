@@ -1,3 +1,4 @@
+- 202: ses geldi (TEK1 31.12 01:27, assets/ses/202_ilk_kursun.mp3, dokunulmadı); transkript çalışıyor. Hesap: 3
 - ONAY 202 senaryo v4 + tek kaynaklı Behçet Uz cümlesi + Dörtyol için Kilis/Antep Fransız birliği görselleri: TEK1 31.12 01:20 "Onaylıyorum (Önerilen)" (soru kartı: "#202 İlk kurşun: kısa metin (tahmini 107 saniye) tamam mı? ... Behçet Uz cümlesi tek kaynaklı; Dörtyol fotoğrafı çıkmazsa Kilis ve Antep'ten kullanılır"). Ses bekleniyor (TEK1 alır), arastirma/202_senaryo.txt. Hesap: 3
 - ONAY 202 görsel taraması + senaryo: TEK1 31.12 00:52 "İkisini de başlat (Önerilen)" (soru kartı: "#202 İlk kurşun: kaynaklar tamam. Görsel taramasını ve senaryoyu başlatayım mı?"). Hesap: 3
 - 202: kaynak doğrulama bitti (31.12): 9 kaynak okundu, 16 iddia doğrulandı, 5 çıkarıldı; kontrol.py arastirma 202: 0 hata. Not arastirma/202_ilk_kursun.md. Görsel taranmadı. Görsel taraması + senaryo onayı kartla soruluyor. Hesap: 3
