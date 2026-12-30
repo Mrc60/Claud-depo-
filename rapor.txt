@@ -1,0 +1,4 @@
+can2023.pdf | 200 | application/pdf | 2060659 bayt
+gunay2023.pdf | 200 | application/pdf | 425810 bayt
+msb112.pdf | 302hata | cannot open `msb112.pdf' (No such file or directory) |  bayt
+nutuk8.html | 000hata | cannot open `nutuk8.html' (No such file or directory) |  bayt
