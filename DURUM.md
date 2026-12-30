@@ -1,3 +1,4 @@
+- ONAY 202 görsel taraması + senaryo: TEK1 31.12 00:52 "İkisini de başlat (Önerilen)" (soru kartı: "#202 İlk kurşun: kaynaklar tamam. Görsel taramasını ve senaryoyu başlatayım mı?"). Hesap: 3
 - 202: kaynak doğrulama bitti (31.12): 9 kaynak okundu, 16 iddia doğrulandı, 5 çıkarıldı; kontrol.py arastirma 202: 0 hata. Not arastirma/202_ilk_kursun.md. Görsel taranmadı. Görsel taraması + senaryo onayı kartla soruluyor. Hesap: 3
 - 202: TEK1 31.12 00:42 dört rapor gönderdi (arastirma/202_raporlar/ 1_perplexity, 2_superagent, 3_genspark, 4_chatgpt). Kaynak doğrulama: Vural x3, Seyfeli, Çelik, FRUS raporu tam okundu; TÜBA Hatay ve Osmaniye bölümleri, MSB belgesi, Nutuk belge-indir ile iniyor. Senaryo ve görsel taraması ayrı onay. Hesap: 3
 - ONAY 202 konu + araştırma promptu: TEK1 31.12 00:12 kart "İlk kurşunu kim attı" (soru: "#202 hangi konu olsun? Seçince araştırma promptunu yazarım"). Prompt arastirma/202_prompt.txt; raporlar bekleniyor, görsel taranmadı. Hesap: 3

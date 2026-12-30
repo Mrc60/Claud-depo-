@@ -1,1 +1,71 @@
-{"bolum": "201", "tur": 4, "min_w": 450, "sorgular": [], "incele": ["File:Emir Saud bin Abdulaziz of Jabal Shammar with Fakhri Pasha.jpg", "File:Saud bin Abdulaziz of the Emirate of Jabal Shammar.jpg"], "indir": [{"file": "File:Emir Saud bin Abdulaziz of Jabal Shammar with Fakhri Pasha.jpg", "ad": "p01_pasa_suud"}, {"file": "File:Saud bin Abdulaziz of the Emirate of Jabal Shammar.jpg", "ad": "p02_pasa_grup"}]}
+{
+ "bolum": 202,
+ "min_w": 500,
+ "sorgular": [
+  "Smyrna May 1919",
+  "Greek landing Smyrna 1919",
+  "Izmir 1919 occupation",
+  "Evzones Smyrna 1919",
+  "Hasan Tahsin Izmir",
+  "Izmir Sarikisla barracks",
+  "Izmir Konak Square clock tower old",
+  "Dörtyol",
+  "French troops Cilicia 1919",
+  "Alexandretta 1919 French"
+ ],
+ "incele": [],
+ "indir": [
+  {
+   "file": "File:Hasan Tahsin.jpg",
+   "ad": "202_ht1"
+  },
+  {
+   "file": "File:Osman Nevres.jpg",
+   "ad": "202_ht2"
+  },
+  {
+   "file": "File:Hasan tahsin2.jpg",
+   "ad": "202_ht3"
+  },
+  {
+   "file": "File:Izmir15Mayis1919.jpg",
+   "ad": "202_izmir15"
+  },
+  {
+   "file": "File:Greek Soldiers in Izmir.jpg",
+   "ad": "202_askerler"
+  },
+  {
+   "file": "File:Débarquement des Troupes Helleniques à Smyrne.jpg",
+   "ad": "202_debarq"
+  },
+  {
+   "file": "File:Evzones in front of the headquarters in Smyrna.jpg",
+   "ad": "202_evzon_karargah"
+  },
+  {
+   "file": "File:Ceremonial marching of Evzones in occupied Smyrna.jpg",
+   "ad": "202_evzon_yuruyus"
+  },
+  {
+   "file": "File:Greek Evzones parading in Izmir.jpg",
+   "ad": "202_evzon_gecit"
+  },
+  {
+   "file": "File:Chrysostomos of Smyrna.jpg",
+   "ad": "202_hrisostomos"
+  },
+  {
+   "file": "File:IlkKursunAniti.JPG",
+   "ad": "202_anit1"
+  },
+  {
+   "file": "File:Izmir First Bullet Monument at Konak Square 2525.jpg",
+   "ad": "202_anit2"
+  },
+  {
+   "file": "File:First Bullet Monument (1).jpg",
+   "ad": "202_anit3"
+  }
+ ]
+}
