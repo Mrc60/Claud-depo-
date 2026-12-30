@@ -1472,6 +1472,7 @@ ONAY 180 Fortepan tekrar denemesi 3: TEK1 01:39 "Tekrar bak". Hesap: 3
 - 29.12.2026 06:57 (Hesap 3) #198 yayında, 5 platform: YT https://www.youtube.com/watch?v=BOhmlSXTP-s · TT https://www.tiktok.com/@siradan.degil/video/7724568373375421703 · IG https://www.instagram.com/reel/DhhJvmMtVdH/ · FB https://www.facebook.com/reel/1182403120831858 · Pin https://www.pinterest.com/pin/278097345739101485/ · TikTok kapanış sorusu 06:57 görevinde. Hesap: 3
 - 29.12.2026 09:34 (Hesap 3) TEK1 09:32 "Sıradaki içerik": 4 konu kartla sunuluyor (nafaka, 147'ler, alaturka yasağı, hac 1947). kontrol.py fikir 0 hata. Araştırma başlamadı. Hesap: 3
 - ONAY 201 senaryo v2 (TEK1 metni, ses düzeltmeli): TEK1 29.12 21:01 "Onaylıyorum (Önerilen)" (soru kartı). Ses TEK1'de. Hesap: 3
+- ONAY 201 ses + video üretimi: TEK1 30.12 18:12 sesi gönderdi; 29.12 sahne kartında "Hepsi kalsın" (açıklaması: ses gelince videoyu bu görsellerle kurarım). Ses değiştirilmedi. Transkript çalışıyor. Hesap: 3
 - ONAY 201 giriş cümlesi: TEK1 30.12 18:00 "Bu şekilde giriş yazıyorum" (düşman değil, kendi subayları teslim etti). Hesap: 3
 - ONAY 201 sahne taslağı (7 temsilî, 6 tekrar dahil): TEK1 29.12 21:34 "Hepsi kalsın (Önerilen)" (soru kartı). Ses bekleniyor; ses gelince transkript + saniyeler + bölüm JSON. Hesap: 3
 - 201 görsel 4 tur bitti: 31 sahne, 28 görsel (22 yeni, 6 tekrar), 7 sahne temsilî, belge 0. Sahne taslağı arastirma/201_uretim/. TEK1 onayı soruldu. Hesap: 3
