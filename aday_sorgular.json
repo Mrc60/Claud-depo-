@@ -2,33 +2,17 @@
  "bolum": 203,
  "min_w": 450,
  "sorgular": [
-  "Batman refinery Turkey",
-  "petrol kuyusu Türkiye",
   "Raman Dağı",
   "pumpjack Turkey",
   "Adıyaman petrol",
   "Tüpraş İzmit Oil Refinery",
   "Batman Turkey 1950s",
   "Trakya 1950s village",
-  "TPAO"
+  "TPAO",
+  "abandoned oil well concrete",
+  "oil gusher 1950s",
+  "oil drilling rig 1950s"
  ],
  "incele": [],
- "indir": [
-  {
-   "file": "File:Raman Dağı 01.jpg",
-   "ad": "203_raman_dagi"
-  },
-  {
-   "file": "File:Türkiye Petrolleri Anonim Ortaklığı.JPG",
-   "ad": "203_tpao_bina"
-  },
-  {
-   "file": "File:Lausanne 2.jpg",
-   "ad": "203_lozan_heyet"
-  },
-  {
-   "file": "File:Oil Well Workers Monument, Batman City (Türkiye).jpg",
-   "ad": "203_isci_aniti"
-  }
- ]
+ "indir": []
 }

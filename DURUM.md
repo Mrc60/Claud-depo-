@@ -1,3 +1,4 @@
+- #203 görsel tur 2 bitti: 3 kullanılabilir (Raman Dağı, TPAO binası, işçi anıtı; hepsi günümüz renkli, 0 belge), dönem sondaj fotoğrafı yok; tur 3 (10 sorgu, 7si önceki cevapsızlar) başlatıldı. Hesap: 3
 - ONAY 203 senaryo metni (v1, 208 kelime): TEK1 31.12 kart "Onaylıyorum (Önerilen)"; sözü tek kaynaklı 3 bilgi (gazete haberi, 1965 yazısı, altı kuyu) kart sorusunda yazılıydı. TEK1 sesi bekleniyor; görsel tur 2 sürüyor. Hesap: 3
 - ONAY 203 senaryo: TEK1 31.12 13:0x kart "Senaryoyu yaz (Önerilen)" (soru: "#203 Petrol kuyuları: kaynaklar tamam. Senaryoyu yazayım mı?"). v1 arastirma/203_senaryo.txt. Hesap: 3
 - 203: 4 rapor geldi (TEK1 31.12 12:53), arastirma/203_raporlar/; not arastirma/203_petrol_kuyulari.md; görsel tur 2 başladı (9 sorgu + 4 indirme, onay 10:59). Senaryo onayı kartla sorulacak. Hesap: 3

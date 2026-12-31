@@ -1,6 +1,7 @@
 # #203 Petrol kuyuları betonla mı kapatıldı — araştırma notu (Claude raporu, Hesap 3, 31.12.2026)
 
 ## Görsel özeti
+- TUR 2 (31.12, 3ac61cc): 4 indirme (hepsi CC/kamu malı, benzerlik taraması 0 tekrar): Raman Dağı, TPAO binası, işçi anıtı (üçü günümüz, renkli; assets/belgeler/203_*), Lozan heyeti (metinde Lozan yok, kullanılmaz). 7/9 sorgu cevapsız (Commons yoğun), tur 3te tekrar. Kütüphane/film taraması: Kongre Kütüphanesi (5 sorgu) ve archive.org (3 sorgu), Türkiye petrol fotoğrafı ya da filmi çıkmadı. Dönem sondaj fotoğrafı hâlâ YOK.
 Tur 1: 22 sorgu geçersiz (Commons meşgul). Tur 1b: 10 aday, 2 kullanılabilir (aynı Batman petrol işçileri anıtı, günümüz renkli, 0 belge), 8 elendi (ilgisiz). Raporlardan 3 yeni dosya adı (Raman Dağı 01, TPAO Ankara binası, Lausanne 2) tur 2'de indirilecek. Depo: Menderes 096, NATO bakanlar 177, Bayar 096, Meclis 1940'lar 164/147, Ankara 1950 053/094, İstanbul 1950 116, ABD benzin kuyruğu 1979 077, Kerkük yanan kuyu 1932 062 (temsilî) = tekrar adayları. Belge adayı: 6326 sayılı kanun ilk sayfası (TBMM). Gereken yaklaşık 18-20 sahne. 1940-1960 dönemine ait sondaj/kuyu fotoğrafı henüz YOK. Doğrulanan iddia: 12, okunan kaynak: 17 (2'si kısmen).
 
 ## Kaynaklar (KIS = kaynak — ben okudum)
