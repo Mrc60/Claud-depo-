@@ -1,3 +1,4 @@
+- 203 kapak: TEK1 31.12 14:0x kart "PETROL KUYULARINA / BETON DÖKTÜLER (Önerilen)"; kapak renk: petrol yeşili #4FB0A0 / ham petrol siyahı #1E1B1F; ton çimento grisi ve koyu petrol yeşili. Hesap: 3
 - ONAY 203 sahne planı + video: TEK1 31.12 13:4x kart "Hepsi kalsın (Önerilen)" (21 sahne; 11 temsilî, 3 tekrar, 4 günümüz renkli, 2 belge). Video üretime gönderildi. Kapak görselleri sırada. Hesap: 3
 - ONAY 203 ses + transkript: TEK1 31.12 13:15 mp3 gönderdi (senaryo onaylı, "mp3'ü gönderince zamanlamaya geçerim" denmişti). Ses olduğu gibi, değişiklik yok: assets/ses/203_petrol_kuyulari.mp3. Hesap: 3
 - #203 görsel tur 2 bitti: 3 kullanılabilir (Raman Dağı, TPAO binası, işçi anıtı; hepsi günümüz renkli, 0 belge), dönem sondaj fotoğrafı yok; tur 3 (10 sorgu, 7si önceki cevapsızlar) başlatıldı. Hesap: 3
