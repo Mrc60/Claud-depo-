@@ -2,7 +2,7 @@ SON=118.0
 L=' · Library of Congress, bilinen yayın kısıtlaması yok';GZ=' · İstanbul Üniversitesi gazete arşivi, kamu malı';BY=' · Commons, CC BY-SA 4.0'
 # altyazi, bas, gorsel, x, y, gorunen, kunye, kod(T temsili,R tekrar,G gunumuz renkli), zoom
 S=[
-("Türkiye'de petrol var,|ama kuyuların|üstüne beton|döktüler.",0.0,'ipckule',.46,.58,"Sondaj kulesi, Irak 1932, temsilî","Sondaj kulesi, Kerkük, Irak, 1932, Matson (temsilî)"+L,'T',.85),
+("Türkiye'de petrol var,|ama kuyuların|üstüne beton|döktüler.",0.0,'ipckule',.42,.62,"Sondaj kulesi, Irak 1932, temsilî","Sondaj kulesi, Kerkük, Irak, 1932, Matson (temsilî)"+L,'T',.70),
 ("Bu sözü hepimiz duyduk,|çoğumuz şehir efsanesi|sandık. Ama beton|gerçekti.",4.55,'beton',.52,.5,"Beton döken işçiler, ABD 1940, temsilî","Beton döken işçiler, Shasta Barajı, ABD, 1940, Russell Lee (temsilî)"+L,'T',1),
 ("1954'te çıkan kanun,|yabancı şirketlere|petrol aramanın|yolunu açtı.",11.3,'kanun',.5,.0,"6326 sayılı Petrol Kanunu'nun ilk sayfası, 1954","6326 sayılı Petrol Kanunu, 1954 · TBMM Kanunlar Dergisi, resmî belge",'',1),
 ("Dört yıl sonra|Edirne'deki Vatandaş|gazetesi, Babaeski'de bir|kuyudan petrol|fışkırdığını,",16.7,'nehir',.74,.5,"Fışkıran petrolün akıttığı petrol deresi, Irak 1932, temsilî","Fışkıran kuyudan akan petrol, Kerkük, Irak, 1932, Matson (temsilî)"+L,'T',1),

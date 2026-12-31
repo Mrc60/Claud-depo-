@@ -2,7 +2,7 @@
  "series": "Sıradan Değil",
  "voice": "ana",
  "takip_cagrisi": false,
- "surum": 2,
+ "surum": 3,
  "acilis_y": 1230,
  "episode": 203,
  "slug": "petrol_kuyulari",
@@ -184,10 +184,10 @@
     "hiz": 1.0,
     "genis": true,
     "kirp": [
-     0.2676,
-     0.15,
-     0.6524,
-     1.0
+     0.2616,
+     0.27,
+     0.5784,
+     0.97
     ],
     "odak_y": 0.5,
     "baslik": "Sondaj kulesi, Kerkük, Irak, 1932, Matson (temsilî) · Library of Congress, bilinen yayın kısıtlaması yok",
