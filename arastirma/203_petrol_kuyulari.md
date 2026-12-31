@@ -1,7 +1,7 @@
 # #203 Petrol kuyuları betonla mı kapatıldı — araştırma notu (Claude raporu, Hesap 3, 31.12.2026)
 
 ## Görsel özeti
-Tur 1: 22 sorgu geçersiz (Commons meşgul). Tur 1b: 10 aday, 2 kullanılabilir (aynı Batman petrol işçileri anıtı, günümüz renkli, 0 belge), 8 elendi (ilgisiz). Raporlardan 3 yeni dosya adı (Raman Dağı 01, TPAO Ankara binası, Lausanne 2) tur 2'de indirilecek. Depo: Menderes 096, NATO bakanlar 177, Bayar 096, Meclis 1940'lar 164/147, Ankara 1950 053/094, İstanbul 1950 116, ABD benzin kuyruğu 1979 077, Kerkük yanan kuyu 1932 062 (temsilî) = tekrar adayları. Belge adayı: 6326 sayılı kanun ilk sayfası (TBMM). Gereken yaklaşık 18-20 sahne. 1940-1960 dönemine ait sondaj/kuyu fotoğrafı henüz YOK. Doğrulanan iddia: 12, okunan kaynak: 13.
+Tur 1: 22 sorgu geçersiz (Commons meşgul). Tur 1b: 10 aday, 2 kullanılabilir (aynı Batman petrol işçileri anıtı, günümüz renkli, 0 belge), 8 elendi (ilgisiz). Raporlardan 3 yeni dosya adı (Raman Dağı 01, TPAO Ankara binası, Lausanne 2) tur 2'de indirilecek. Depo: Menderes 096, NATO bakanlar 177, Bayar 096, Meclis 1940'lar 164/147, Ankara 1950 053/094, İstanbul 1950 116, ABD benzin kuyruğu 1979 077, Kerkük yanan kuyu 1932 062 (temsilî) = tekrar adayları. Belge adayı: 6326 sayılı kanun ilk sayfası (TBMM). Gereken yaklaşık 18-20 sahne. 1940-1960 dönemine ait sondaj/kuyu fotoğrafı henüz YOK. Doğrulanan iddia: 12, okunan kaynak: 15 (2'si kısmen).
 
 ## Kaynaklar (KIS = kaynak — ben okudum)
 - KAN = 6326 sayılı Petrol Kanunu, ilk metin, RG 16.3.1954/8659, TBMM Kanunlar Dergisi c.36 — ben okudum (md. 65, 77, 78, 89, 91), birincil
@@ -38,9 +38,9 @@ Tur 1: 22 sorgu geçersiz (Commons meşgul). Tur 1b: 10 aday, 2 kullanılabilir 
 | Raman-1'de verim düştü, kuyu su doldu, 1944'te terk edildi | HAY s.256 | ERK (ekonomik olmayan petrol, 1944 terk) | okundu |
 | Raman-8 1945-46'da delindi, 1948'de üretime geçti | HAY s.256 | DHA | okundu |
 | Kanunu hazırlayan komisyona Amerikalı Max Ball katıldı | HAY s.258 | DUM | okundu |
-| Max Ball daha önce Shell'in ABD'deki şirketinde baş jeologdu (1917-1921) | AAP | Superagent aktarımı: Oğuz 2019 | okundu; ikinci kaynak açılmadı, tek kaynak |
+| Max Ball daha önce Shell'in ABD'deki şirketinde baş jeologdu (1917-1921) | AAP | yok | çıkarıldı; tek kaynak, TEK1 isterse geri girer |
 | Kanun: işletme ruhsatı 40 yıl, devlete üretimin sekizde biri | KAN md.65, 78 | HAY | okundu |
-| Şirketler keşfi Petrol Dairesi'ne bildirmek zorundaydı | KAN md.77 | Genspark aktarımı | okundu; birincil metin |
+| Şirketler keşfi Petrol Dairesi'ne bildirmek zorundaydı | KAN md.77 | yok (birincil metnin kendisi) | okundu; birincil metin |
 | 1965'te gazetede: şirketler "petrol bulmamak için" Türkiye'de iddiası | DUM s.58 (Milliyet'ten) | DUM (öğrenci birlikleri, senato) | okundu; sahibi siyasetçi, ad verilmeden "bir köşe yazısı" denir |
 | Trakya'da 1958 Babaeski Terzili ve 1959 Keşan Maltepe için "petrol fışkırdı" haberi, sonra kapatma | TRO s.383-385 | MTA Bülteni 2025 (yalnız Karapürçek-1: petrolsüz) | okundu; manşetler tek kaynak |
 | Çimento tapa mevzuatın gereği, kuyu terk kriterleri yönetmelikte | YON md.49 | MED (3 petrol uzmanı) | okundu |
