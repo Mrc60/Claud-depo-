@@ -1,0 +1,880 @@
+{
+ "series": "Sıradan Değil",
+ "voice": "ana",
+ "takip_cagrisi": false,
+ "surum": 1,
+ "acilis_y": 1230,
+ "episode": 204,
+ "slug": "kendi_asimiz",
+ "title": "Kendi aşımıza ne oldu?",
+ "youtube_title": "Kendi aşımıza ne oldu?",
+ "youtube_description": "Kendi aşımıza ne oldu?",
+ "sources": [
+  "Yıldırım, Merkez Hıfzıssıhha Müessesesi Aşı ve Serum Üretimi, Yeni Tıp Tarihi Araştırmaları 29, 2024",
+  "Aydın, Hıfzıssıhha Merkezini Kim Kapattı?, SD Dergisi, 2023",
+  "İnce ve Evcil, Arşiv Belgeleri Işığında Kolera, SDÜ Tıp Fakültesi Dergisi 27/3, 2020",
+  "1267 sayılı Kanun, Resmî Gazete 27.5.1928/899",
+  "Dünya Sağlık Örgütü, MVA-BN aşısı duyurusu, 13.9.2024",
+  "Özcengiz vd., Adsorbe Tetanoz Aşısı, Türk Mikrobiyoloji Cemiyeti Dergisi 35, 2005"
+ ],
+ "acilis": "AŞININ ATASI\nANKARA'DAN ÇIKTI",
+ "dis_ses": {
+  "file": "assets/ses/204_kendi_asimiz.mp3",
+  "kesimler": [
+   [
+    [
+     0.0,
+     5.75
+    ]
+   ],
+   [
+    [
+     5.75,
+     10.28
+    ]
+   ],
+   [
+    [
+     10.28,
+     17.9
+    ]
+   ],
+   [
+    [
+     17.9,
+     23.5
+    ]
+   ],
+   [
+    [
+     23.5,
+     28.02
+    ]
+   ],
+   [
+    [
+     28.02,
+     34.7
+    ]
+   ],
+   [
+    [
+     34.7,
+     39.22
+    ]
+   ],
+   [
+    [
+     39.22,
+     44.36
+    ]
+   ],
+   [
+    [
+     44.36,
+     48.9
+    ]
+   ],
+   [
+    [
+     48.9,
+     53.9
+    ]
+   ],
+   [
+    [
+     53.9,
+     58.68
+    ]
+   ],
+   [
+    [
+     58.68,
+     64.2
+    ]
+   ],
+   [
+    [
+     64.2,
+     71.65
+    ]
+   ],
+   [
+    [
+     71.65,
+     77.3
+    ]
+   ],
+   [
+    [
+     77.3,
+     85.0
+    ]
+   ],
+   [
+    [
+     85.0,
+     92.45
+    ]
+   ]
+  ]
+ },
+ "segments": [
+  {
+   "say": "Bugün dünyada maymun çiçeğine karşı kullanılan bir aşının atası Ankaradan çıktı.",
+   "caption": "Bugün, dünyada maymun çiçeğine karşı kullanılan bir aşının atası Ankara'dan çıktı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Elde çiçek aşısı şişesi, ABD 2002, temsilî",
+   "bolumler": [
+    {
+     "start": 0.0,
+     "end": 1.2,
+     "n": 2
+    },
+    {
+     "start": 1.2,
+     "end": 2.38,
+     "n": 3
+    },
+    {
+     "start": 2.38,
+     "end": 3.62,
+     "n": 3
+    },
+    {
+     "start": 3.62,
+     "end": 5.22,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/204_sise.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.1162,
+     0.0,
+     0.6838,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Çiçek aşısı şişesi, ABD, Diane A. Reid (günümüz, temsilî) · Commons, kamu malı",
+    "kaynak": "Çiçek aşısı şişesi, ABD, Diane A. Reid (günümüz, temsilî) · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "temsili": "TEK1 31.12 22:13 \"Hepsi kalsın, üret\" (16 sahnelik pano, soru kartı)",
+     "renkli": "TEK1 31.12 22:13 \"Hepsi kalsın, üret\" (16 sahnelik pano, soru kartı)"
+    }
+   }
+  },
+  {
+   "say": "Ama o virüsün Türkiyede bir örneği bile kalmadı.",
+   "caption": "Ama o virüsün Türkiye'de bir örneği bile kalmadı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Boş cam şişeler ve kuduz aşısı hazırlayan eller, Hindistan, temsilî",
+   "bolumler": [
+    {
+     "start": 5.8,
+     "end": 6.94,
+     "n": 3
+    },
+    {
+     "start": 6.94,
+     "end": 8.28,
+     "n": 3
+    },
+    {
+     "start": 8.28,
+     "end": 9.04,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/204_havan.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.5183,
+     0.0,
+     0.9217,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Pasteur Enstitüsü, Kasauli, Hindistan (temsilî) · Wellcome Collection, CC BY 4.0",
+    "kaynak": "Pasteur Enstitüsü, Kasauli, Hindistan (temsilî) · Wellcome Collection, CC BY 4.0",
+    "lisans": "CC BY 4.0",
+    "onay": {
+     "temsili": "TEK1 31.12 22:13 \"Hepsi kalsın, üret\" (16 sahnelik pano, soru kartı)"
+    }
+   }
+  },
+  {
+   "say": "1928de Ankarada Hıfzıssıhha kuruldu. Görevlerinden biri, ülkenin aşısını ve serumunu hazırlamaktı.",
+   "caption": "1928'de Ankara'da Hıfzıssıhha kuruldu. Görevlerinden biri, ülkenin aşısını ve serumunu hazırlamaktı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Hıfzıssıhha binası, Ankara, 1930'lar",
+   "bolumler": [
+    {
+     "start": 10.34,
+     "end": 11.82,
+     "n": 2
+    },
+    {
+     "start": 11.82,
+     "end": 13.62,
+     "n": 2
+    },
+    {
+     "start": 13.62,
+     "end": 15.48,
+     "n": 3
+    },
+    {
+     "start": 15.48,
+     "end": 16.64,
+     "n": 3
+    },
+    {
+     "start": 16.64,
+     "end": 17.62,
+     "n": 1
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/204_bina.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.5116,
+     0.16,
+     0.8884,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Hıfzıssıhha binası, Ankara, 1930'lar, Matson · Library of Congress, kamu malı",
+    "kaynak": "Hıfzıssıhha binası, Ankara, 1930'lar, Matson · Library of Congress, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "benzer": "TEK1 31.12 22:13 \"Hepsi kalsın, üret\" (16 sahnelik pano, soru kartı), benzer kareler panoda gösterildi"
+    }
+   }
+  },
+  {
+   "say": "On yıl sonra Çinde kolera salgını çıktı ve Çin, dünyadan yardım istedi.",
+   "caption": "On yıl sonra Çin'de kolera salgını çıktı ve Çin, dünyadan yardım istedi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Sığınakta bekleyen Çinliler, Nankin, 1937-38, temsilî",
+   "bolumler": [
+    {
+     "start": 17.96,
+     "end": 18.8,
+     "n": 3
+    },
+    {
+     "start": 18.8,
+     "end": 20.2,
+     "n": 3
+    },
+    {
+     "start": 20.2,
+     "end": 22.2,
+     "n": 4
+    },
+    {
+     "start": 22.2,
+     "end": 22.92,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/204_cin.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.259,
+     0.0,
+     0.641,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Qixia Tapınağı sığınağı, Nankin, 1937-1938 (temsilî) · Commons, kamu malı",
+    "kaynak": "Qixia Tapınağı sığınağı, Nankin, 1937-1938 (temsilî) · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "temsili": "TEK1 31.12 22:13 \"Hepsi kalsın, üret\" (16 sahnelik pano, soru kartı)"
+    }
+   }
+  },
+  {
+   "say": "Türkiye tam bin litre kolera aşısı vermeyi kabul etti.",
+   "caption": "Türkiye tam bin litre kolera aşısı vermeyi kabul etti.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kolera aşısı ampulleri, Paris 1924, temsilî",
+   "bolumler": [
+    {
+     "start": 23.64,
+     "end": 25.26,
+     "n": 4
+    },
+    {
+     "start": 25.26,
+     "end": 26.56,
+     "n": 3
+    },
+    {
+     "start": 26.56,
+     "end": 27.1,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/204_ampul.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.0949,
+     0.0,
+     0.8451,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Kolera aşısı ampulleri, Paris, 1924 (temsilî) · Wellcome Collection, CC BY 4.0",
+    "kaynak": "Kolera aşısı ampulleri, Paris, 1924 (temsilî) · Wellcome Collection, CC BY 4.0",
+    "lisans": "CC BY 4.0",
+    "onay": {
+     "temsili": "TEK1 31.12 22:13 \"Hepsi kalsın, üret\" (16 sahnelik pano, soru kartı)",
+     "renkli": "TEK1 31.12 22:13 \"Hepsi kalsın, üret\" (16 sahnelik pano, soru kartı)"
+    }
+   }
+  },
+  {
+   "say": "1953te ise Hıfzıssıhhanın çiçek aşısında kullandığı virüs, Almanyaya, Münihe götürüldü.",
+   "caption": "1953'te ise Hıfzıssıhha'nın çiçek aşısında kullandığı virüs, Almanya'ya, Münih'e götürüldü.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Münih, Marienplatz",
+   "bolumler": [
+    {
+     "start": 28.08,
+     "end": 30.24,
+     "n": 3
+    },
+    {
+     "start": 30.24,
+     "end": 31.72,
+     "n": 3
+    },
+    {
+     "start": 31.72,
+     "end": 33.22,
+     "n": 2
+    },
+    {
+     "start": 33.22,
+     "end": 34.62,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/204_munih.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.0469,
+     0.0,
+     0.9532,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Münih, Marienplatz, Willy Pragher, Staatsarchiv Freiburg · CC BY 4.0",
+    "kaynak": "Münih, Marienplatz, Willy Pragher, Staatsarchiv Freiburg · CC BY 4.0",
+    "lisans": "CC BY 4.0"
+   }
+  },
+  {
+   "say": "Oradaki bilim insanları onu yıllarca zayıflatıp daha güvenli bir aşıya",
+   "caption": "Oradaki bilim insanları onu yıllarca zayıflatıp daha güvenli bir aşıya",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Çocuğa çiçek aşısı, Almanya 1950, temsilî",
+   "bolumler": [
+    {
+     "start": 34.76,
+     "end": 36.12,
+     "n": 3
+    },
+    {
+     "start": 36.12,
+     "end": 37.94,
+     "n": 3
+    },
+    {
+     "start": 37.94,
+     "end": 39.22,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/204_cocuk.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.0247,
+     0.0,
+     0.8753,
+     1.0
+    ],
+    "odak_y": 0.12,
+    "baslik": "Çiçek aşısı, Almanya, 1950, Rössing, Deutsche Fotothek (temsilî) · CC BY-SA 3.0 de",
+    "kaynak": "Çiçek aşısı, Almanya, 1950, Rössing, Deutsche Fotothek (temsilî) · CC BY-SA 3.0 de",
+    "lisans": "CC BY-SA 3.0",
+    "onay": {
+     "temsili": "TEK1 31.12 22:13 \"Hepsi kalsın, üret\" (16 sahnelik pano, soru kartı)"
+    }
+   }
+  },
+  {
+   "say": "dönüştürdü. O aşının adında bugün hâlâ Ankara yazıyor.",
+   "caption": "dönüştürdü. O aşının adında bugün hâlâ Ankara yazıyor.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Yenişehir, Ankara, 1930'lar",
+   "bolumler": [
+    {
+     "start": 39.26,
+     "end": 40.98,
+     "n": 3
+    },
+    {
+     "start": 40.98,
+     "end": 42.82,
+     "n": 3
+    },
+    {
+     "start": 42.82,
+     "end": 43.88,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/204_yenisehir.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.282,
+     0.2,
+     0.638,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Yenişehir, Ankara, 1930'lar, Matson · Library of Congress, kamu malı",
+    "kaynak": "Yenişehir, Ankara, 1930'lar, Matson · Library of Congress, kamu malı",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Türkiyede ise çiçek hastalığı dünyadan silinince üretim durdu.",
+   "caption": "Türkiye'de ise çiçek hastalığı dünyadan silinince üretim durdu.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Çiçek aşısı kampanyası, Nijer 1969, temsilî",
+   "bolumler": [
+    {
+     "start": 44.46,
+     "end": 45.66,
+     "n": 3
+    },
+    {
+     "start": 45.66,
+     "end": 46.76,
+     "n": 2
+    },
+    {
+     "start": 46.76,
+     "end": 48.76,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/204_nijer.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.1558,
+     0.0,
+     0.8842,
+     1.0
+    ],
+    "odak_y": 0.12,
+    "baslik": "Çiçek hastalığını yok etme kampanyası, Nijer, 1969, CDC, J. D. Millar (temsilî) · Commons, kamu malı",
+    "kaynak": "Çiçek hastalığını yok etme kampanyası, Nijer, 1969, CDC, J. D. Millar (temsilî) · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "temsili": "TEK1 31.12 22:13 \"Hepsi kalsın, üret\" (16 sahnelik pano, soru kartı)"
+    }
+   }
+  },
+  {
+   "say": "Profesör Nuran Yıldırıma göre, virüsün Ankaradaki aslı da imha edildi.",
+   "caption": "Profesör Nuran Yıldırım'a göre, virüsün Ankara'daki aslı da imha edildi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Eski bir aşı laboratuvarı, temsilî",
+   "bolumler": [
+    {
+     "start": 48.96,
+     "end": 50.38,
+     "n": 3
+    },
+    {
+     "start": 50.38,
+     "end": 51.5,
+     "n": 2
+    },
+    {
+     "start": 51.5,
+     "end": 52.86,
+     "n": 3
+    },
+    {
+     "start": 52.86,
+     "end": 53.9,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/204_laboda.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.2394,
+     0.0,
+     0.6606,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Eski laboratuvar, muhtemelen Sudbury, İngiltere (temsilî) · Wellcome Collection, CC BY 4.0",
+    "kaynak": "Eski laboratuvar, muhtemelen Sudbury, İngiltere (temsilî) · Wellcome Collection, CC BY 4.0",
+    "lisans": "CC BY 4.0",
+    "onay": {
+     "temsili": "TEK1 31.12 22:13 \"Hepsi kalsın, üret\" (16 sahnelik pano, soru kartı)"
+    }
+   }
+  },
+  {
+   "say": "Ardından 1990ların ikinci yarısında kuduz, karma",
+   "caption": "Ardından 1990'ların ikinci yarısında kuduz, karma",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kuduz aşısı hazırlanırken, Hindistan, temsilî",
+   "bolumler": [
+    {
+     "start": 53.96,
+     "end": 56.04,
+     "n": 2
+    },
+    {
+     "start": 56.04,
+     "end": 57.4,
+     "n": 2
+    },
+    {
+     "start": 57.4,
+     "end": 58.68,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/204_suzme.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.1643,
+     0.0,
+     0.8357,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Kuduz aşısı hazırlığı, Pasteur Enstitüsü, Kasauli, Hindistan (temsilî) · Wellcome Collection, CC BY 4.0",
+    "kaynak": "Kuduz aşısı hazırlığı, Pasteur Enstitüsü, Kasauli, Hindistan (temsilî) · Wellcome Collection, CC BY 4.0",
+    "lisans": "CC BY 4.0",
+    "onay": {
+     "temsili": "TEK1 31.12 22:13 \"Hepsi kalsın, üret\" (16 sahnelik pano, soru kartı)"
+    }
+   }
+  },
+  {
+   "say": "ve verem aşılarının üretimi de bitti. Çünkü teknoloji yenilenmemişti.",
+   "caption": "ve verem aşılarının üretimi de bitti. Çünkü teknoloji yenilenmemişti.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Verem tarama otobüsü, İspanya 1950'ler, temsilî",
+   "bolumler": [
+    {
+     "start": 58.7,
+     "end": 60.32,
+     "n": 3
+    },
+    {
+     "start": 60.32,
+     "end": 61.7,
+     "n": 3
+    },
+    {
+     "start": 61.7,
+     "end": 62.84,
+     "n": 2
+    },
+    {
+     "start": 62.84,
+     "end": 63.82,
+     "n": 1
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/204_otobus.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.2387,
+     0.0,
+     0.6013,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Verem savaşı otobüsü, İspanya, Marín, Kutxa Fototeka (temsilî) · CC BY-SA 3.0",
+    "kaynak": "Verem savaşı otobüsü, İspanya, Marín, Kutxa Fototeka (temsilî) · CC BY-SA 3.0",
+    "lisans": "CC BY-SA 3.0",
+    "onay": {
+     "temsili": "TEK1 31.12 22:13 \"Hepsi kalsın, üret\" (16 sahnelik pano, soru kartı)"
+    }
+   }
+  },
+  {
+   "say": "Oysa kurum, yeni bir yöntemle tetanos aşısı üretmeyi başarmıştı. Yeni fabrikanın planları bile çizilmişti.",
+   "caption": "Oysa kurum, yeni bir yöntemle tetanos aşısı üretmeyi başarmıştı. Yeni fabrikanın planları bile çizilmişti.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Laboratuvarda çalışan bilim insanı Alice Evans, ABD, temsilî",
+   "bolumler": [
+    {
+     "start": 64.26,
+     "end": 65.7,
+     "n": 4
+    },
+    {
+     "start": 65.7,
+     "end": 67.14,
+     "n": 3
+    },
+    {
+     "start": 67.14,
+     "end": 68.94,
+     "n": 2
+    },
+    {
+     "start": 68.94,
+     "end": 70.28,
+     "n": 3
+    },
+    {
+     "start": 70.28,
+     "end": 71.44,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/204_evans.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.1078,
+     0.0,
+     0.8922,
+     1.0
+    ],
+    "odak_y": 0.12,
+    "baslik": "Alice Evans laboratuvarda, ABD, NIH (temsilî) · Commons, kamu malı",
+    "kaynak": "Alice Evans laboratuvarda, ABD, NIH (temsilî) · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "temsili": "TEK1 31.12 22:13 \"Hepsi kalsın, üret\" (16 sahnelik pano, soru kartı)"
+    }
+   }
+  },
+  {
+   "say": "Ama bir zamanlar Çine aşı gönderen ülke, bu aşıları dışarıdan almaya başladı.",
+   "caption": "Ama bir zamanlar Çin'e aşı gönderen ülke, bu aşıları dışarıdan almaya başladı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Çin'de sığınakta aş ocağı, 1937, temsilî",
+   "bolumler": [
+    {
+     "start": 71.7,
+     "end": 72.94,
+     "n": 3
+    },
+    {
+     "start": 72.94,
+     "end": 74.02,
+     "n": 3
+    },
+    {
+     "start": 74.02,
+     "end": 75.4,
+     "n": 3
+    },
+    {
+     "start": 75.4,
+     "end": 76.78,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/204_cin2.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.2801,
+     0.0,
+     0.6199,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Sığınma yerinde aş ocağı, Çin, 1937 (temsilî) · Commons, kamu malı",
+    "kaynak": "Sığınma yerinde aş ocağı, Çin, 1937 (temsilî) · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "temsili": "TEK1 31.12 22:13 \"Hepsi kalsın, üret\" (16 sahnelik pano, soru kartı)"
+    }
+   }
+  },
+  {
+   "say": "Sizce Hıfzıssıhha teknolojisi eskidiği için mi aşı üretemez oldu, yoksa yenilenmesi mi ihmal edildi?",
+   "caption": "Sizce Hıfzıssıhha teknolojisi eskidiği için mi aşı üretemez oldu, yoksa yenilenmesi mi ihmal edildi?",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Hıfzıssıhha binası yakından, Ankara, 1930'lar",
+   "bolumler": [
+    {
+     "start": 77.48,
+     "end": 79.72,
+     "n": 3
+    },
+    {
+     "start": 79.72,
+     "end": 81.0,
+     "n": 4
+    },
+    {
+     "start": 81.0,
+     "end": 82.8,
+     "n": 3
+    },
+    {
+     "start": 82.8,
+     "end": 83.72,
+     "n": 2
+    },
+    {
+     "start": 83.72,
+     "end": 84.88,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/204_bina.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.541,
+     0.38,
+     0.819,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Hıfzıssıhha binası, Ankara, 1930'lar, Matson · Library of Congress, kamu malı",
+    "kaynak": "Hıfzıssıhha binası, Ankara, 1930'lar, Matson · Library of Congress, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 31.12 22:13 \"Hepsi kalsın, üret\" (16 sahnelik pano, soru kartı)",
+     "benzer": "TEK1 31.12 22:13 \"Hepsi kalsın, üret\" (16 sahnelik pano, soru kartı), benzer kareler panoda gösterildi"
+    }
+   }
+  },
+  {
+   "say": "Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "caption": "Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Çiçek aşısı sırası, Amsterdam 1949, temsilî",
+   "bolumler": [
+    {
+     "start": 85.08,
+     "end": 86.42,
+     "n": 2
+    },
+    {
+     "start": 86.42,
+     "end": 88.32,
+     "n": 3
+    },
+    {
+     "start": 88.32,
+     "end": 90.26,
+     "n": 2
+    },
+    {
+     "start": 90.26,
+     "end": 91.44,
+     "n": 3
+    },
+    {
+     "start": 91.44,
+     "end": 92.34,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/204_amsterdam.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.3044,
+     0.0,
+     0.7356,
+     1.0
+    ],
+    "odak_y": 0.12,
+    "baslik": "Çiçek aşısı, Amsterdam, 1949, Daan Noske, Anefo (temsilî) · CC0",
+    "kaynak": "Çiçek aşısı, Amsterdam, 1949, Daan Noske, Anefo (temsilî) · CC0",
+    "lisans": "CC0",
+    "onay": {
+     "temsili": "TEK1 31.12 22:13 \"Hepsi kalsın, üret\" (16 sahnelik pano, soru kartı)"
+    }
+   }
+  }
+ ],
+ "notlar": []
+}
