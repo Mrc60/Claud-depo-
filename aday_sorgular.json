@@ -1,14 +1,16 @@
 {
  "bolum": 204,
  "min_w": 450,
- "sorgular": [
-  "Marienplatz München 1950"
- ],
+ "sorgular": [],
  "incele": [],
  "indir": [
   {
-   "file": "File:Bundesarchiv B 145 Bild-F014942-0016, München, Staatsbesuch Vizepräsident von Zypern.jpg",
-   "ad": "204_munih"
+   "file": "File:München- Blick zum Marienplatz mit Rathausturm und Frauentürmen - LABW - Staatsarchiv Freiburg W 134 Nr. 018793.jpg",
+   "ad": "204_marien_a"
+  },
+  {
+   "file": "File:München- Blick zum Marienplatz mit Rathausturm (Altem Rathaus) und Frauentürmen - LABW - Staatsarchiv Freiburg W 134 Nr. 018793B.jpg",
+   "ad": "204_marien_b"
   }
  ]
 }
