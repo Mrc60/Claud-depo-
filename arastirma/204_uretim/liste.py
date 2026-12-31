@@ -2,7 +2,7 @@ SON=92.45
 WE=' · Wellcome Collection, CC BY 4.0';L=' · Library of Congress, kamu malı'
 # altyazi, bas, gorsel, x, y, gorunen, kunye, kod(T temsili,R tekrar,G gunumuz renkli,I ayni foto yakin), zoom
 S=[
-("Bugün, dünyada|maymun çiçeğine karşı|kullanılan bir aşının|atası Ankara'dan çıktı.",0.0,'sise',.40,.45,"Elde çiçek aşısı şişesi, ABD 2002, temsilî","Çiçek aşısı şişesi, ABD, Diane A. Reid (günümüz, temsilî) · Commons, kamu malı",'TG',1),
+("Bugün, dünyada|maymun çiçeğine karşı|kullanılan bir aşının|atası Ankara'dan çıktı.",0.0,'sise',.37,.28,"Elde çiçek aşısı şişesi, ABD 2002, temsilî","Çiçek aşısı şişesi, ABD, Diane A. Reid (günümüz, temsilî) · Commons, kamu malı",'TG',.68),
 ("Ama o virüsün|Türkiye'de bir örneği|bile kalmadı.",5.75,'havan',.72,.5,"Boş cam şişeler ve kuduz aşısı hazırlayan eller, Hindistan, temsilî","Pasteur Enstitüsü, Kasauli, Hindistan (temsilî)"+WE,'T',1),
 ("1928'de Ankara'da|Hıfzıssıhha kuruldu.|Görevlerinden biri, ülkenin|aşısını ve serumunu|hazırlamaktı.",10.28,'bina',.70,.85,"Hıfzıssıhha binası, Ankara, 1930'lar","Hıfzıssıhha binası, Ankara, 1930'lar, Matson"+L,'',.84),
 ("On yıl sonra|Çin'de kolera salgını|çıktı ve Çin, dünyadan|yardım istedi.",17.9,'cin',.45,.5,"Sığınakta bekleyen Çinliler, Nankin, 1937-38, temsilî","Qixia Tapınağı sığınağı, Nankin, 1937-1938 (temsilî) · Commons, kamu malı",'T',1),

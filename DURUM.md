@@ -1,3 +1,5 @@
+- 204 video r315 gönderilmedi: açılıştaki flu eldiven karesi kontrol.py video'da kenarlık HATASI verdi (üst 1,9, alt 2,8). SEBEP: flu arka planlı fotoğrafta sadece yan kenarları ölçtüm, üst ve altı ölçmedim. ÖNLEM: flu fotoğraflı açılışta 4 kenar da üretimden önce ölçülür. v2: aynı görsel yakından, yazı üstte. Hesap: 3
+- ONAY 204 yayın: TEK1 31.12 22:32 "Sabah 07 ye planla" → 01.01.2027 07:00, 5 platform (Zernio). Video kontrollerden geçince planlanır, mp4 TEK1'e gönderilir. Hesap: 3
 - 204 kapaklar geldi: TEK1 31.12 22:30 (assets/kapak/204/, olduğu gibi, sadece JPG). Yayın saati ve video onayı bekleniyor. Hesap: 3
 - 204 kapak: TEK1 31.12 22:2x kart "KENDİ AŞIMIZA / NE OLDU? (Önerilen)"; kapak renk: kiremit kırmızısı #C8503F / arduvaz grisi #3C4650; ton soluk laboratuvar beyazı ve soğuk gri. Video r315 üretiliyor. Hesap: 3
 - ONAY 204 video: TEK1 31.12 22:13 "Hepsi kalsın, üret (Önerilen)" + açılış "AŞININ ATASI / ANKARA'DAN ÇIKTI (Önerilen)" (soru kartı, 16 sahnelik pano; 12 temsilî, 2 renkli, 0 tekrar, 0 belge). Hesap: 3
