@@ -2,28 +2,52 @@
  "bolum": 204,
  "min_w": 450,
  "sorgular": [
-  "cholera vaccine",
-  "München 1953",
-  "vaccine laboratory 1940s",
   "smallpox vaccination 1950s",
-  "vaccine vials smallpox",
   "rabies vaccine Pasteur Institute",
-  "BCG vaccination",
-  "Jynneos"
+  "Ludwigstraße München 1950er",
+  "Robert Koch-Institut Labor 1950",
+  "bacteriological laboratory 1930s",
+  "serum institute laboratory",
+  "diphtheria vaccination children",
+  "tuberculosis vaccination 1950"
  ],
  "incele": [],
  "indir": [
   {
-   "file": "File:Refugees of Yellow River Flood.JPG",
-   "ad": "204_cin_sel"
+   "file": "File:Three glass ampoules of cholera vaccine, Paris, France, 1924 Wellcome L0058267.jpg",
+   "ad": "204_kolera_ampul1924"
   },
   {
-   "file": "File:Porridge factories in a refugee shelter in 1937.jpg",
-   "ad": "204_cin_siginma"
+   "file": "File:Cholera Impfung bei HIR.309 in Sokolow (BildID 15524558).jpg",
+   "ad": "204_kolera_asi_1wk"
   },
   {
-   "file": "File:Refugees in the Qixia Temple Refugee Shelter.jpg",
-   "ad": "204_cin_qixia"
+   "file": "File:Smallpox vaccine.jpg",
+   "ad": "204_cicek_sise"
+  },
+  {
+   "file": "File:Vial of smallpox vaccine.jpg",
+   "ad": "204_cicek_sise_el"
+  },
+  {
+   "file": "File:Fotothek df roe-neg 0002312 001 Kinder beim Gruppenimpfen (Pockenschutz).jpg",
+   "ad": "204_cocuk1950"
+  },
+  {
+   "file": "File:Inenting te Amsterdam tegen pokken, Bestanddeelnr 903-5386.jpg",
+   "ad": "204_amsterdam1949"
+  },
+  {
+   "file": "File:Belarus, First Smallpox Vaccination Detachment Organized by Belarusian Institute (1925, Goskatalog 26318633).jpg",
+   "ad": "204_belarus1925"
+  },
+  {
+   "file": "File:Fighting smallpox in Niger, 1969.jpg",
+   "ad": "204_nijer1969"
+  },
+  {
+   "file": "File:A medical technician prepares a needle for a small pox vaccination for personnel recently assigned to the 410 Air Expeditionary Wing attending a readiness training briefing in a forward deployed location 030228-F-VY627-003.jpg",
+   "ad": "204_teknisyen"
   }
  ]
 }
