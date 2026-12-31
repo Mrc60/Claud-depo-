@@ -237,3 +237,8 @@ Bilgiler henüz doğrulanmadı. Sıra TEK1'in kararı. Görsel: Commons taramas�
 | 200 | Amerikan süt tozu 1948-1957: okullarda çocuklara dağıtıldı, yardım mı alıştırma mı | ÖNERİLDİ 01.01.2027 00:05 (Hesap 3); Bilkent öğrenci çalışması 2012 arama özetinde görüldü, okunmadı; ikinci kaynak aranacak; görsel taranmadı |
 | 201 | Demiryolundan karayoluna: Marshall yardımı ve Hilts raporu 1948 (yakın: #195 ambargo, 109 Marshall traktörleri) | ÖNERİLDİ 01.01.2027 00:05 (Hesap 3); Boğaziçi tezi 2007 + Dik makalesi arama özetinde görüldü, okunmadı; görsel taranmadı; güncel siyasete çekilebilir |
 | 197b | Sultan Osman ve Reşadiye (197 ile aynı) | YENİDEN ÖNERİLDİ 01.01.2027 00:05 (Hesap 3) |
+| - | 01.01.2027 00:06: Margarin, Süt tozu, Karayolu, Sultan Osman listesi TEK1 "Değiştir" (konu kartı), seçilmedi | Hesap 3 |
+| 91b | Kara Fatma (91 ile aynı) | YENİDEN ÖNERİLDİ 01.01.2027 00:06 (Hesap 3); Aktaş 2020 (Tarih ve Günce) künyesi görüldü, okunmadı; görsel taranmadı |
+| 202 | Takiyüddin rasathanesi 1580: gözlemevi padişah emriyle yıkıldı; yıl dönümü 21-22 Ocak | ÖNERİLDİ 01.01.2027 00:06 (Hesap 3); Mordtmann çevirisi ve Belleten makaleleri arama özetinde görüldü, okunmadı; görsel taranmadı; minyatürler renkli |
+| 101b | Mimar Sinan'ın kafatası 1935 (101 ile aynı) | YENİDEN ÖNERİLDİ 01.01.2027 00:06 (Hesap 3); Belleten makalesi arama özetinde görüldü, okunmadı |
+| 125b | Fatih zehirlendi mi 1481 (125 ile aynı) | YENİDEN ÖNERİLDİ 01.01.2027 00:06 (Hesap 3); kaynak aranmadı |
