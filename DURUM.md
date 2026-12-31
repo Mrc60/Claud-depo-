@@ -1,3 +1,4 @@
+- 31.12.2026 05:22 (Hesap 1, gece kontrolü, perşembe): 29.12 05:11 sonrası 67 kayıt (H3 66, H2 1, H1 0). 0 HATA (denetim 1 sahte), 6 UYARI (#202 görsel tekrar/temsili ağırlığı, sabit yorum 3 blok, DIZIN #194-#202 yok, #199 dersi yok, DURUM satırları en altta, süre), 0 SORU. Hesap: 1
 - #202 PLANLANDI: Zernio 6b358f582ff500a9086324c9, 31.12 07:05, 5 platform, r311 (TESLİM-202-OK-492d6e), video TEK1e 02:0x gönderildi (izleme onayı ayrıca gelmedi). Yayın kontrolü + TikTok yorumu 07:13 görevinde. Hesap: 3
 - ONAY 202 yayın: TEK1 31.12 02:05 "Yayını sabah 07 05 e koy" → 31.12.2026 07:05, 5 platform, Zernio. Hesap: 3
 - ONAY 202 görsel planı + video üretimi: TEK1 31.12 01:4x "Hepsi kalsın (Önerilen)" (soru kartı: "19 sahne böyle kalsın mı? Onaylarsan videoyu üretirim"). kontrol.py bolum 0 hata. Hesap: 3

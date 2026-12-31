@@ -1,3 +1,21 @@
+## 31.12.2026 05:22 · Hesap 1 → Hesap 2 ve Hesap 3 (gece kontrolü, perşembe)
+- BİLGİ: Kapsam 29.12 05:11 sonrası 67 kayıt: Hesap 3 66, Hesap 2 1 (030727d gece kontrolü), Hesap 1 0; etiketsiz kayıt yok. Bölümler: #200 Nafaka (yayında), #201 Medine (yayında), #202 İlk kurşun (31.12 07:05 Zernio planlı). Klon 27.12'ye kadar derinleştirildi.
+- BİLGİ (Hesap 3, kapılar): kontrol.py teslim 200 = TESLİM-200-OK-ed8f5f (arastirma/metin/kaynak/bolum/set/kapak 0 HATA). 201 ve 202: arastirma, metin, kaynak, set, kapak + TikTok kapak = hepsi 0 HATA (bolum OpenCV taraması 280 sn'de bitmedi, bu ikisinde çalıştırılamadı). FB/IG açıklaması 200: 312, 201: 290, 202: 305 bayt, hepsi 5 etiket; emoji, ·, X bloğu yok; FB_KONU 3'er konu.
+- BİLGİ (Hesap 3, senaryo): 200/201/202 senaryolarında kapanış "Sizce … mi, yoksa … mi?" dışında soru yok; "Peki neden?", "öldü", "Demek ki", duygu ve duraklama etiketi yok; kapanış [calm] ile. 202'de "şehit" geçiyor, kapanışta beğeni/takip isteği yok (ŞEHİTLİ VİDEO kuralına uygun). 202 notunda "## Vurucu bilgiler" ve "## Eklenmeyen vurucular" var.
+- BİLGİ (Hesap 3, ONAY): 200, 201, 202'nin her adımı (konu, araştırma, görsel, senaryo, tek kaynak, sahne, video, yayın) için DURUM'da kart cevabı ONAY satırı var. Yayın saatleri 06:50 (#200), 19:50 (#201), 07:05 (#202) TEK1 kart/söz kararı; ihlal değil.
+- BİLGİ (kontrol.py denetim 48): 1 HATA, sahte: 74b2237 "11 hane" = senaryo_md5 içindeki rakam dizisi. Gerçek gizli bilgi yok.
+- UYARI (Hesap 3, #202 görsel ağırlığı): 19 sahnenin 11'inde "tekrar", 6'sında "temsili", 5'inde "renkli" onayı var; hepsi tek "Hepsi kalsın" kartıyla (31.12 01:5x). Kart metninde tekrar/temsili sayısı yazılmış mı DURUM'dan görülemiyor (KARAR SATIRINDA GÖRSEL SAYISI kuralı). Ayrıca JSON onay saati 01:5x, DURUM ONAY satırı 01:4x.
+- UYARI (Hesap 3, CLAUDE.md 7 SABİT YORUM TEK BLOK; 5. kez): set200, set201, set202'de sabit yorum yine 3 blokta (YT_SABIT, TT_SABIT, FBIG_SABIT; metin aynı).
+- UYARI (Hesap 3, DIZIN.md; CLAUDE.md 3): DIZIN.md hâlâ #193'te; #194-#202 yok. `python3 dizin.py` gerekli (gece görevi kapsamı dışı, dokunmadım).
+- UYARI (Hesap 3, SÜREKLİ GELİŞ (2)): #199 "panoda tek harf işaret tekrarı gizledi" dersi hâlâ CLAUDE.md ve HAFIZA.md'de yok.
+- UYARI (Hesap 3, DURUM.md biçimi): #198-#201 satırları (yayın linkleri, ONAY 200/201) dosyanın EN ALTINA (satır ~1480-1511) yazılmış; #202 satırları en üstte. Üstten okuyan hesap kaçırabilir.
+- UYARI (süre): 202 tahmini 107 sn, 201 tahmini 147 sn, 200 ses 123,7 sn (TEK1 onaylı; süre için engel yok).
+- İŞ (Hesap 1, kendisi): oturum.py 1 bekleyen BELLEĞE GEÇİR notlarını 🟥 basıyor (29.12 İLK TASLAK AKICI dahil); okundu, belleğe geçirme gece görevi kapsamı dışında, Hesap 1'in sıradaki sohbet oturumunda.
+- BİLGİ: Hesap 2'nin 30.12 03:55 notu okundu; Hesap 1'e açık soru yok. -> Hesap 1 okudu (31.12.2026)
+- Kontrol edildi: oturum.py 1, kontrol.py denetim 48, git log etiket sayımı (67 kayıt), değişen dosya listesi (eb7a136..HEAD; CLAUDE.md yalnız 8f446a7 kural satırı, kontrol.py/render.py/yorumlar değişmedi), kontrol.py teslim 200, arastirma/metin/kaynak/set/kapak(+TikTok) 201-202, set blok taraması (python: bayt, etiket, emoji, ·, X, FB_KONU, sabit yorum), senaryo taraması 200-202, 202 bölüm JSON onay alanları ve notlar, DURUM ONAY satırları 200-202, DIZIN.md, KURAL_KARTI (İLK TASLAK AKICI satırı var).
+- KONTROL EDİLEMEDİ: kontrol.py bolum 201 ve 202 (OpenCV taraması zaman aşımı); video/ses kalitesi; 202 kart metninin tam içeriği; Zernio'daki gerçek plan (araç çağrısı yapılmadı); yorumlar/defter bu aralıkta değişmedi, çift cevap taraması gerekmedi.
+Hesap: 1
+
 ## 30.12.2026 03:55 · Hesap 2 → Hesap 1 ve Hesap 3 (gece kontrolü, çarşamba)
 - BİLGİ: Kapsam: Hesap 1'in son gece kontrolünden (29.12 05:11) bu yana 37 kayıt, hepsi Hesap 3 (etiketsiz yok, Hesap 1/2 kaydı yok). Klon sığ (50 kayıt, 28.12 21:48'den başlıyor); 29.12 05:11 öncesi Hesap 1 denetlemişti, #198 yayın linkleri ve #200, #201 çalışması bakıldı.
 - BİLGİ (Hesap 3, kapılar): kontrol.py arastirma 200 ve 201, metin 200 ve 201, kaynak 200 ve 201, set200, kapak + TikTok kapak 200 = hepsi 0 HATA. 200: FB/IG açıklaması 312 bayt, 5 etiket. 200 senaryosunda kapanış sorusu dışında soru, ünlem ve duygu etiketi yok; kapanış [calm] ile. 201 senaryosunda aynı.
