@@ -1,3 +1,4 @@
+- #203 PLANLANDI: Zernio 6b3650e3a92863565e682c2b, 31.12 19:50, 5 platform, r314 (TESLİM-203-OK-2263f6). Yayın kontrolü + TikTok yorumu 19:58 görevinde. Hesap: 3
 - ONAY 203 yayın: TEK1 31.12 15:55 iki kapakla birlikte "Bugün 19 50" → 31.12.2026 19:50, 5 platform, Zernio. Kapaklar olduğu gibi: assets/kapak/203/kapak_normal.jpg, kapak_tiktok.jpg. Hesap: 3
 - ONAY 203 video: TEK1 31.12 ~15:1x kart "Onaylıyorum (Önerilen)" (r314, TESLİM-203-OK-2263f6). Set: arastirma/set203.txt. Beklenen: 2 kapak + yayın saati. Hesap: 3
 - 203 kapak: TEK1 31.12 14:0x kart "PETROL KUYULARINA / BETON DÖKTÜLER (Önerilen)"; kapak renk: petrol yeşili #4FB0A0 / ham petrol siyahı #1E1B1F; ton çimento grisi ve koyu petrol yeşili. Hesap: 3
