@@ -2,52 +2,48 @@
  "bolum": 204,
  "min_w": 450,
  "sorgular": [
-  "smallpox vaccination 1950s",
-  "rabies vaccine Pasteur Institute",
-  "Ludwigstraße München 1950er",
-  "Robert Koch-Institut Labor 1950",
-  "bacteriological laboratory 1930s",
-  "serum institute laboratory",
-  "diphtheria vaccination children",
-  "tuberculosis vaccination 1950"
+  "Marienplatz München 1950",
+  "Munich 1950s street",
+  "München 1946 Ludwigstraße",
+  "chicken embryo vaccine laboratory"
  ],
  "incele": [],
  "indir": [
   {
-   "file": "File:Three glass ampoules of cholera vaccine, Paris, France, 1924 Wellcome L0058267.jpg",
-   "ad": "204_kolera_ampul1924"
+   "file": "File:The Pasteur Institute, Kasauli, India. Wellcome V0030195.jpg",
+   "ad": "204_kuduz_havan"
   },
   {
-   "file": "File:Cholera Impfung bei HIR.309 in Sokolow (BildID 15524558).jpg",
-   "ad": "204_kolera_asi_1wk"
+   "file": "File:The Pasteur Institute, Kasauli, India; stages in the Wellcome V0030197.jpg",
+   "ad": "204_kuduz_suzme"
   },
   {
-   "file": "File:Smallpox vaccine.jpg",
-   "ad": "204_cicek_sise"
+   "file": "File:Laboratory of Comparative Pathology, Johnston Laboratories 1903.jpg",
+   "ad": "204_lab1903"
   },
   {
-   "file": "File:Vial of smallpox vaccine.jpg",
-   "ad": "204_cicek_sise_el"
+   "file": "File:Laboratory (at Sudbury?) Wellcome L0051724.jpg",
+   "ad": "204_lab_oda"
   },
   {
-   "file": "File:Fotothek df roe-neg 0002312 001 Kinder beim Gruppenimpfen (Pockenschutz).jpg",
-   "ad": "204_cocuk1950"
+   "file": "File:JimHorse.png",
+   "ad": "204_at_serum"
   },
   {
-   "file": "File:Inenting te Amsterdam tegen pokken, Bestanddeelnr 903-5386.jpg",
-   "ad": "204_amsterdam1949"
+   "file": "File:Alice Evans (1881-1975) (33967909352).jpg",
+   "ad": "204_evans"
   },
   {
-   "file": "File:Belarus, First Smallpox Vaccination Detachment Organized by Belarusian Institute (1925, Goskatalog 26318633).jpg",
-   "ad": "204_belarus1925"
+   "file": "File:Diphtheria Immunisation Scheme, London, England, 1941 D3189.jpg",
+   "ad": "204_difteri_a"
   },
   {
-   "file": "File:Fighting smallpox in Niger, 1969.jpg",
-   "ad": "204_nijer1969"
+   "file": "File:Diphtheria Immunisation Scheme, London, England, 1941 D3184.jpg",
+   "ad": "204_difteri_b"
   },
   {
-   "file": "File:A medical technician prepares a needle for a small pox vaccination for personnel recently assigned to the 410 Air Expeditionary Wing attending a readiness training briefing in a forward deployed location 030228-F-VY627-003.jpg",
-   "ad": "204_teknisyen"
+   "file": "File:Autoridades sanitarias junto a un autobús dispensario de la campaña contra la tuberculosis (1 de 2) - Fondo Marín-Kutxa Fototeka.jpg",
+   "ad": "204_verem_otobus"
   }
  ]
 }
