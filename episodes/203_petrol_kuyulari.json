@@ -2,7 +2,7 @@
  "series": "Sıradan Değil",
  "voice": "ana",
  "takip_cagrisi": false,
- "surum": 1,
+ "surum": 2,
  "acilis_y": 1230,
  "episode": 203,
  "slug": "petrol_kuyulari",
@@ -184,9 +184,9 @@
     "hiz": 1.0,
     "genis": true,
     "kirp": [
-     0.3345,
-     0.0,
-     0.7655,
+     0.2676,
+     0.15,
+     0.6524,
      1.0
     ],
     "odak_y": 0.5,
@@ -680,9 +680,9 @@
     "hiz": 0.5,
     "genis": true,
     "kirp": [
-     0.2267,
-     0.14,
-     0.7733,
+     0.2957,
+     0.2,
+     0.8043,
      1.0
     ],
     "odak_y": 0.12,

@@ -2,7 +2,7 @@ SON=118.0
 L=' · Library of Congress, bilinen yayın kısıtlaması yok';GZ=' · İstanbul Üniversitesi gazete arşivi, kamu malı';BY=' · Commons, CC BY-SA 4.0'
 # altyazi, bas, gorsel, x, y, gorunen, kunye, kod(T temsili,R tekrar,G gunumuz renkli), zoom
 S=[
-("Türkiye'de petrol var,|ama kuyuların|üstüne beton|döktüler.",0.0,'ipckule',.55,.5,"Sondaj kulesi, Irak 1932, temsilî","Sondaj kulesi, Kerkük, Irak, 1932, Matson (temsilî)"+L,'T',1),
+("Türkiye'de petrol var,|ama kuyuların|üstüne beton|döktüler.",0.0,'ipckule',.46,.58,"Sondaj kulesi, Irak 1932, temsilî","Sondaj kulesi, Kerkük, Irak, 1932, Matson (temsilî)"+L,'T',.85),
 ("Bu sözü hepimiz duyduk,|çoğumuz şehir efsanesi|sandık. Ama beton|gerçekti.",4.55,'beton',.52,.5,"Beton döken işçiler, ABD 1940, temsilî","Beton döken işçiler, Shasta Barajı, ABD, 1940, Russell Lee (temsilî)"+L,'T',1),
 ("1954'te çıkan kanun,|yabancı şirketlere|petrol aramanın|yolunu açtı.",11.3,'kanun',.5,.0,"6326 sayılı Petrol Kanunu'nun ilk sayfası, 1954","6326 sayılı Petrol Kanunu, 1954 · TBMM Kanunlar Dergisi, resmî belge",'',1),
 ("Dört yıl sonra|Edirne'deki Vatandaş|gazetesi, Babaeski'de bir|kuyudan petrol|fışkırdığını,",16.7,'nehir',.74,.5,"Fışkıran petrolün akıttığı petrol deresi, Irak 1932, temsilî","Fışkıran kuyudan akan petrol, Kerkük, Irak, 1932, Matson (temsilî)"+L,'T',1),
@@ -12,7 +12,7 @@ S=[
 ("1965'te bir|köşe yazısı bunu|açıkça söyledi:|Yabancı",38.3,'ist',.34,.5,"İstanbul, 1950'ler, temsilî","İstanbul, 1950'ler, Harry Pot, Anefo (temsilî) · CC0",'TR',1),
 ("şirketler petrol|bulmak için değil,|bulmamak için|Türkiye'dedir.",42.85,'ipc',.80,.5,"Yabancı petrol şirketinin sondaj ekibi, Irak 1932, temsilî","Irak Petrol Şirketi'nin sondajı, Kerkük, 1932, Matson (temsilî)"+L,'T',1),
 ("Ancak incelediğimiz|kaynaklarda bunu|kanıtlayan bir belge|yoktu. Üstelik",47.5,'hermis2',.83,.5,"Türkiye'de petrol arayan sondaj ekibi, Hermis 1939","Hermis petrol sondajı ekibi, 1939, Tan, 30 Nisan 1940"+GZ,'',1),
-("Batman'daki Raman 1|kuyusunu bırakan,|yabancılar değil|devletin kendisiydi.",52.45,'ekip',.50,.75,"Raman'da sondaj kulesindeki ekip, 1940","Raman'da sondaj ekibi, Cumhuriyet, 10 Mayıs 1940"+GZ,'',.86),
+("Batman'daki Raman 1|kuyusunu bırakan,|yabancılar değil|devletin kendisiydi.",52.45,'ekip',.55,1,"Raman'da sondaj kulesindeki ekip, 1940","Raman'da sondaj ekibi, Cumhuriyet, 10 Mayıs 1940"+GZ,'',.80),
 ("1940'ta petrol çıkan|kuyuya su doldu|ve dört yıl sonra|terk edildi.",57.65,'manset',.5,.0,"Raman'da petrol bulunduğunu duyuran manşet, 1940","Tan, 25 Nisan 1940, s. 1"+GZ,'',1),
 ("Aynı dağdaki Raman 8|ise yetmiş yıl|sonra bile petrol|veriyordu.",63.7,'anit',.54,.5,"Petrol işçileri anıtı, Batman, günümüz","Petrol işçileri anıtı, Batman (günümüz), Zalasem1 · Commons, CC BY 4.0",'G',1),
 ("Sonra 1980'ler geldi.|Petrolün varili|yirmi dolar|civarındaydı.",68.8,'81',.20,.5,"İstanbul Edirnekapı'da trafik, 1981","İstanbul, Edirnekapı, 1981, Daniel Villafruela · Commons, CC BY 3.0",'R',1),
