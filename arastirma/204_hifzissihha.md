@@ -40,7 +40,7 @@
 | 1996'da karma aşı ve kuduz aşısı üretimi durdu | YIL | BAK | okundu; kuduz için AYD 1995 der, "1990'ların ortasında" denir |
 | Verem aşısı üretimi 1997-1998'de bitti | YIL, BAK (1997) | AYD (karar 1997, bir yılda bitti) | okundu |
 | Gerekçe: teknoloji yenilenmedi, ekonomik bulunmadı | YIL | AYD | okundu |
-| 1990'larda yeni yöntemle tetanos aşısı üretildi ama insanlarda kullanılmadı | NBC, OZC | AYD (GMP dışı üretilen stok imha bekliyordu; türünü hatırlamıyor) | okundu |
+| 1990'larda yeni yöntemle tetanos aşısı üretildi ama insanlarda kullanılmadı | NBC, OZC | AYD (2002de imha için ayrılmış, kurala uygun üretilmemiş aşı stoku gördü; türünü hatırlamıyor) | okundu |
 | Yeni aşı tesisleri projesinin planları çizildi, viral aşı projesi başlatılamadı | NBC | Öcek 2012 (rapor aktarımı) | okundu; Bakanlığın kendi metni, tek belge |
 | 2011'de 663 sayılı KHK ile kurumun yapısı Türkiye Halk Sağlığı Kurumu'na geçti | KHK | YIL, AYD | okundu; AYD "kapatılmadı" der, YIL "kapatıldı" |
 | Çiçek suşu 1953'te Ankara'dan Münih'e gitti, MVA oldu | YIL | EMO, ORL | okundu; 1953 yılı YIL'de |
