@@ -2,17 +2,33 @@
  "bolum": 203,
  "min_w": 450,
  "sorgular": [
-  "Raman oil field Turkey",
   "Batman refinery Turkey",
-  "Turkey oil drilling",
   "petrol kuyusu Türkiye",
-  "Mersin refinery",
-  "Adnan Menderes 1954",
-  "gas station Turkey 1950s",
-  "oil derrick Turkey",
-  "Batman petrol",
-  "Max Ball geologist"
+  "Raman Dağı",
+  "pumpjack Turkey",
+  "Adıyaman petrol",
+  "Tüpraş İzmit Oil Refinery",
+  "Batman Turkey 1950s",
+  "Trakya 1950s village",
+  "TPAO"
  ],
  "incele": [],
- "indir": []
+ "indir": [
+  {
+   "file": "File:Raman Dağı 01.jpg",
+   "ad": "203_raman_dagi"
+  },
+  {
+   "file": "File:Türkiye Petrolleri Anonim Ortaklığı.JPG",
+   "ad": "203_tpao_bina"
+  },
+  {
+   "file": "File:Lausanne 2.jpg",
+   "ad": "203_lozan_heyet"
+  },
+  {
+   "file": "File:Oil Well Workers Monument, Batman City (Türkiye).jpg",
+   "ad": "203_isci_aniti"
+  }
+ ]
 }
