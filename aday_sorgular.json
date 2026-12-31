@@ -1,44 +1,30 @@
 {
- "bolum": 202,
+ "bolum": 203,
  "min_w": 450,
  "sorgular": [
-  "Légion d'Orient Cilicie",
-  "Légion arménienne 1919",
-  "Adana 1919 French occupation",
-  "Mersin 1918 French landing",
-  "Cilicie 1919 village",
-  "Amanus mountains 1900s",
-  "Alexandrette 1918"
+  "Raman oil field Turkey",
+  "Batman refinery Turkey",
+  "Batman petrol rafinerisi",
+  "Turkey oil well 1950s",
+  "petrol kuyusu Türkiye",
+  "Garzan petrol",
+  "TPAO sondaj",
+  "Turkey oil drilling 1940s",
+  "Mersin ATAŞ refinery",
+  "İzmit refinery 1960s",
+  "Adıyaman petrol",
+  "Mobil gas station Turkey 1950s",
+  "Shell station Istanbul 1950s",
+  "benzin istasyonu İstanbul 1960",
+  "Türkiye Büyük Millet Meclisi 1954",
+  "Adnan Menderes 1954",
+  "Max W. Ball geologist",
+  "oil derrick Turkey",
+  "Siirt 1950s",
+  "Thrace oil Mürefte",
+  "abandoned oil well cement plug",
+  "MTA Maden Tetkik Arama"
  ],
  "incele": [],
- "indir": [
-  {
-   "file": "File:Dr-behcet-uz.jpg",
-   "ad": "202_behcet_uz"
-  },
-  {
-   "file": "File:Albay Süleyman Fethi Bey kitabesi.jpg",
-   "ad": "202_fethi_kitabe"
-  },
-  {
-   "file": "File:Izmir First Bullet Monument at Konak Square 2527.jpg",
-   "ad": "202_anit_meydan"
-  },
-  {
-   "file": "File:Commemoration of Hasan Tahsin 02.jpg",
-   "ad": "202_anma2"
-  },
-  {
-   "file": "File:Commemoration of Hasan Tahsin 04.jpg",
-   "ad": "202_anma4"
-  },
-  {
-   "file": "File:Statue of Behçet Uz, 2023.jpg",
-   "ad": "202_uz_heykel"
-  },
-  {
-   "file": "File:PayasKale.jpg",
-   "ad": "202_payas"
-  }
- ]
+ "indir": []
 }
