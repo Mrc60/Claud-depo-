@@ -1,3 +1,4 @@
+- 204 kapaklar geldi: TEK1 31.12 22:30 (assets/kapak/204/, olduğu gibi, sadece JPG). Yayın saati ve video onayı bekleniyor. Hesap: 3
 - 204 kapak: TEK1 31.12 22:2x kart "KENDİ AŞIMIZA / NE OLDU? (Önerilen)"; kapak renk: kiremit kırmızısı #C8503F / arduvaz grisi #3C4650; ton soluk laboratuvar beyazı ve soğuk gri. Video r315 üretiliyor. Hesap: 3
 - ONAY 204 video: TEK1 31.12 22:13 "Hepsi kalsın, üret (Önerilen)" + açılış "AŞININ ATASI / ANKARA'DAN ÇIKTI (Önerilen)" (soru kartı, 16 sahnelik pano; 12 temsilî, 2 renkli, 0 tekrar, 0 belge). Hesap: 3
 - 204 sahne panosu 20:12: 16 sahne (12 temsilî, 4 gerçek yer: 3, 6, 8, 15; 15 = 3'ün yakını; 0 tekrar, 2 renkli, 0 belge), TEK1 kartında. Üretim dosyaları arastirma/204_uretim/. Hesap: 3
