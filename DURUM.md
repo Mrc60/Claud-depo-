@@ -1,3 +1,4 @@
+- 204 görsel tur 3: 22 aday, 3 uygun (Çin, temsilî); 8 sorgu cevapsız, aynı onayla tekrar çalışıyor (31.12 19:2x). Hesap: 3
 - ONAY 204 senaryo v2: TEK1 31.12 18:59 "Onaylıyorum (Önerilen)" (kart; planlar cümlesi tek kaynak onaylı, Tuna girmiyor). Ses bekleniyor. Hesap: 3
 - ONAY 204 görsel arama tur 3: TEK1 31.12 18:59 "Başlat (Önerilen)" (kart). Hesap: 3
 - 204 görsel tur 2 (31.12 17:3x): tekrar olmayan uygun 4 (0 belge), gereken ~19; 7 aday eski bölümlerle aynı çıktı. Tur 3 ve temsilî kullanım TEK1 kartında. Senaryo kartı 17:2x cevapsız kapandı, yeniden soruluyor. Hesap: 3

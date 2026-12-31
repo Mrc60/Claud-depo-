@@ -4,7 +4,8 @@
 - TUR 1: 23 aday, 5 konuya ait (0 belge; 2'si tekrar), 18 elendi. TUR 2 (17:19 bitti): 5 yeni aday, tek pano, hepsine bakıldı; 2'si uygun (Atatürk Bulvarı 1952 tiyatro 17051400276; 1950'ler Kızılay binası 16666318899, henüz indirilmedi), 3'ü alakasız. 9 sorgunun 5'i boş döndü. Raporların dördü de kurum içi serbest lisanslı fotoğraf bulamadı.
 - Kongre Kütüphanesi: matpc.16732 "Turkey. Ankara. Sanitary Institute" (kamu malı), kurumun kendi binası.
 - Tekrar taraması (4 indirme + 8 LOC karesi): 7'si eski bölümlerle aynı fotoğraf (bakanlık binaları = #090, Saydam portresi = #165, 16726 = #009, 16730 = #094, 16731 = #106, 16733 = #036). Yeni kalan: 16732 (kurumun binası), 16729 (Yenişehir), 16727 ve 16728 (Ankara, konuyla zayıf bağ), saydam1920 (209 px, küçük).
-- DURUM: tekrar olmayan uygun 4 (16732, 16729, iki 1950'ler Ankara), belge 0; gereken yaklaşık 19 sahne. EKSİK: Çin/kolera 1938, Münih, aşı laboratuvarı, tetanos aşısı, kuduz/verem aşısı.
+- TUR 3 (19:06 bitti): 22 aday, 2 panonun ikisine de bakıldı; Çin için 3 uygun (Sarı Nehir seli mültecileri, 1937 sığınma yeri, Qixia sığınağı; kolera değil, temsilî). Robert Capa kareleri telif belirsiz, alınmadı. 10 sorgunun 8'i CEVAPSIZ kaldı, 19:2x'te tekrar başlatıldı; 'yok' denemez.
+- DURUM (tur 2 sonu): tekrar olmayan uygun 4 (16732, 16729, iki 1950'ler Ankara), belge 0; gereken yaklaşık 19 sahne. EKSİK: Çin/kolera 1938, Münih, aşı laboratuvarı, tetanos aşısı, kuduz/verem aşısı.
 - Depo: #090 Sağlık Bakanlığı, #165 Saydam,  #100 çiçek aşısı görselleri, #190 Saydam 1939 (tekrar adayı).
 - KULLANILMAZ: Hıfzıssıhha Albümü (2005) fotoğrafları, telifli.
 

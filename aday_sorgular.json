@@ -2,26 +2,28 @@
  "bolum": 204,
  "min_w": 450,
  "sorgular": [
-  "Hankou 1938",
-  "Chinese refugees 1938",
   "cholera vaccine",
   "München 1953",
-  "Institut Pasteur laboratoire vaccin",
   "vaccine laboratory 1940s",
   "smallpox vaccination 1950s",
   "vaccine vials smallpox",
   "rabies vaccine Pasteur Institute",
-  "tuberculosis BCG vaccination"
+  "BCG vaccination",
+  "Jynneos"
  ],
  "incele": [],
  "indir": [
   {
-   "file": "File:Atatürk Boulevard, Great Theatre (Ankara Opera House), 1952 (17051400276).jpg",
-   "ad": "204_ankara1952"
+   "file": "File:Refugees of Yellow River Flood.JPG",
+   "ad": "204_cin_sel"
   },
   {
-   "file": "File:Atatürk Boulevard, General Directorate of Turkish Red Crescent (Kızılay Genel Müdürlüğü), Yenişehir Apartment Blocks, 1950s (16666318899).jpg",
-   "ad": "204_ankara1950"
+   "file": "File:Porridge factories in a refugee shelter in 1937.jpg",
+   "ad": "204_cin_siginma"
+  },
+  {
+   "file": "File:Refugees in the Qixia Temple Refugee Shelter.jpg",
+   "ad": "204_cin_qixia"
   }
  ]
 }
