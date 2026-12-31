@@ -1,3 +1,4 @@
+- ONAY 203 video: TEK1 31.12 ~15:1x kart "Onaylıyorum (Önerilen)" (r314, TESLİM-203-OK-2263f6). Set: arastirma/set203.txt. Beklenen: 2 kapak + yayın saati. Hesap: 3
 - 203 kapak: TEK1 31.12 14:0x kart "PETROL KUYULARINA / BETON DÖKTÜLER (Önerilen)"; kapak renk: petrol yeşili #4FB0A0 / ham petrol siyahı #1E1B1F; ton çimento grisi ve koyu petrol yeşili. Hesap: 3
 - ONAY 203 sahne planı + video: TEK1 31.12 13:4x kart "Hepsi kalsın (Önerilen)" (21 sahne; 11 temsilî, 3 tekrar, 4 günümüz renkli, 2 belge). Video üretime gönderildi. Kapak görselleri sırada. Hesap: 3
 - ONAY 203 ses + transkript: TEK1 31.12 13:15 mp3 gönderdi (senaryo onaylı, "mp3'ü gönderince zamanlamaya geçerim" denmişti). Ses olduğu gibi, değişiklik yok: assets/ses/203_petrol_kuyulari.mp3. Hesap: 3
