@@ -1,4 +1,4 @@
-- 204 görsel (31.12 19:4x): tekrar olmayan uygun 11 aday (0 belge; 3 Çin karesinin benzerlik taraması bitmedi), 9 indirme + 8 sorgu çalışıyor. Hesap: 3
+- 204 görsel (31.12 19:4x): tekrar olmayan uygun 9 aday (0 belge); DÜZELTME: ankara1950 = #094, ankara1952 = #200, ikisi tekrar (HATA: indirip taramadan 'tekrar olmayan' dedim); 3 Çin karesi temiz, 9 indirme + 8 sorgu çalışıyor. Hesap: 3
 - 204 görsel tur 3: 22 aday, 3 uygun (Çin, temsilî); 8 sorgu cevapsız, aynı onayla tekrar çalışıyor (31.12 19:2x). Hesap: 3
 - ONAY 204 senaryo v2: TEK1 31.12 18:59 "Onaylıyorum (Önerilen)" (kart; planlar cümlesi tek kaynak onaylı, Tuna girmiyor). Ses bekleniyor. Hesap: 3
 - ONAY 204 görsel arama tur 3: TEK1 31.12 18:59 "Başlat (Önerilen)" (kart). Hesap: 3

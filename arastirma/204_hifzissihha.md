@@ -6,7 +6,8 @@
 - Tekrar taraması (4 indirme + 8 LOC karesi): 7'si eski bölümlerle aynı fotoğraf (bakanlık binaları = #090, Saydam portresi = #165, 16726 = #009, 16730 = #094, 16731 = #106, 16733 = #036). Yeni kalan: 16732 (kurumun binası), 16729 (Yenişehir), 16727 ve 16728 (Ankara, konuyla zayıf bağ), saydam1920 (209 px, küçük).
 - TUR 3 (19:06 bitti): 22 aday, 2 panonun ikisine de bakıldı; Çin için 3 uygun (Sarı Nehir seli mültecileri, 1937 sığınma yeri, Qixia sığınağı; kolera değil, temsilî). Robert Capa kareleri telif belirsiz, alınmadı. 10 sorgunun 8'i CEVAPSIZ kaldı, 19:2x'te tekrar başlatıldı; 'yok' denemez.
 - TUR 3 devamı (19:28 bitti): 39 aday, 4 panonun hepsine bakıldı; 4 uygun (1924 kolera aşısı ampulleri Wellcome CC BY, 1. Dünya Savaşı'nda kolera aşısı, iki çiçek aşısı şişesi renkli). 2 sorgu cevapsız. 'Smallpox vaccination' kategorisinden 5 dosya daha indiriliyor, henüz görülmedi. Münih 1953 adayları günümüz binası, uygun değil.
-- DURUM (tur 2 sonu): tekrar olmayan uygun 4 (16732, 16729, iki 1950'ler Ankara), belge 0; gereken yaklaşık 19 sahne. EKSİK: Çin/kolera 1938, Münih, aşı laboratuvarı, tetanos aşısı, kuduz/verem aşısı.
+- GÜNCEL: tekrar olmayan uygun 9 (16732, 16729, 3 Çin, 4 aşı). İki 1950'ler Ankara karesi TEKRAR çıktı (#094, #200).
+- DURUM (tur 2 sonu, eskidi): tekrar olmayan uygun 4 (16732, 16729, iki 1950'ler Ankara), belge 0; gereken yaklaşık 19 sahne. EKSİK: Çin/kolera 1938, Münih, aşı laboratuvarı, tetanos aşısı, kuduz/verem aşısı.
 - Depo: #090 Sağlık Bakanlığı, #165 Saydam,  #100 çiçek aşısı görselleri, #190 Saydam 1939 (tekrar adayı).
 - KULLANILMAZ: Hıfzıssıhha Albümü (2005) fotoğrafları, telifli.
 
