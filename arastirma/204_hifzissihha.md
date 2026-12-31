@@ -21,6 +21,8 @@
 - ERA = Haluk Eraksoy, "Riketsiyozlar", Klimik Dergisi 2014 — ben okudum
 - AKT = Firdevs Aktaş, "Cumhuriyet ve Aşılama Çalışmaları", Klimik 2019 — ben okudum (arama metni)
 - OZC = Erkan Özcengiz haberi, memurlar.net 2020 — ben okudum
+- TMC = Özcengiz vd., "Adsorbe Tetanoz Aşısı Proses Geliştirme ve Üretim Çalışmaları", Türk Mikrobiyol Cem Derg 2005;35:268-274, https://tmc.dergisi.org/pdf.php3?id=76 — ben okudum (yalnız özet, arama metni)
+- SOZ = Sözcü, "11 yıl sonra yanlıştan dönüldü", https://www.sozcu.com.tr/11-yil-sonra-yanlistan-donuldu-hifzissihha-aciliyor-wp7498186 — ben okudum (arama metni; popüler basın)
 - Açılamadı (ağ izni yok): istabip.org.tr (Bulut 2021), belgelik.dr.tr (Öcek 2012), mikrobiyolbul.org (Karatepe 2008), evrensel.net. İÜ gazete arşivinde 1938 sayıları bu yolla açılmadı (404).
 
 ## Vurucu bilgiler
@@ -45,13 +47,16 @@
 | 2011'de 663 sayılı KHK ile kurumun yapısı Türkiye Halk Sağlığı Kurumu'na geçti | KHK | YIL, AYD | okundu; AYD "kapatılmadı" der, YIL "kapatıldı" |
 | Çiçek suşu 1953'te Ankara'dan Münih'e gitti, MVA oldu | YIL | EMO, ORL | okundu; 1953 yılı YIL'de |
 | Bu aşı bugün maymun çiçeğine karşı kullanılıyor, DSÖ onayladı | WHO | YIL, ORL | okundu |
-| Orijinal suş imha edildi, ülkede örneği kalmadı | YIL | yok | okundu; tek kaynak, TEK1 onayı gerekir |
+| Orijinal suş imha edildi, ülkede örneği kalmadı | YIL | yok | okundu; tek kaynak, TEK1 kartla onayladı (31.12, 17:12-17:17 arası) |
 | Mehmet Tuna 3 Ağustos 1943'te aşı hazırlarken hastalanıp hayatını kaybetti | ERA | AKT | okundu; yer Gülhane laboratuvarı, Ankara |
 | 1936'da 17 tip aşı üretiliyordu | Perplexity | Genspark karşı çıkıyor (listedeki bazı aşılar 1948-50'de başladı) | çıkarıldı |
 | DSÖ kapattırdı | belge yok | - | çıkarıldı |
 | Rockefeller 280 bin dolar verdi | Perplexity | Superagent: vakıf raporunda 200 bin | çıkarıldı |
 
 ## Eklenmeyen vurucular
+- Mehmet Tuna (1943): laboratuvar Gülhane'nin; izleyici Hıfzıssıhha sanır. TEK1'in kararı senaryo kartında bekleniyor.
+- Hong Kong gazetesi, tetanos aşısının insanda kullanılmaması (yalnız OZC; AYD aşının türünü bilmiyor) ve 2011 devri: TEK1 17:17 "fazlalık uzatma varsa kaldır" üzerine çıktı.
+- "İsim tarihe karıştı" ve "aşı üretimi bir daha başlamadı" YANLIŞ olurdu: 2020'de yerli tetanos aşısı üretimi başladı (YIL s.83) ve Hıfzıssıhha adıyla yeni aşı merkezi yapılıyor.
 - 1947: Mısır, Suriye ve Ürdün'e aşı (YIL s.74-75); süre için dışarıda, istenirse tek cümle girer.
 - Reşat Rıza tifüs aşısını önce kendinde denedi (1914-15); kurumdan önceki dönem.
 
