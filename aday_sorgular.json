@@ -2,48 +2,13 @@
  "bolum": 204,
  "min_w": 450,
  "sorgular": [
-  "Marienplatz München 1950",
-  "Munich 1950s street",
-  "München 1946 Ludwigstraße",
-  "chicken embryo vaccine laboratory"
+  "Marienplatz München 1950"
  ],
  "incele": [],
  "indir": [
   {
-   "file": "File:The Pasteur Institute, Kasauli, India. Wellcome V0030195.jpg",
-   "ad": "204_kuduz_havan"
-  },
-  {
-   "file": "File:The Pasteur Institute, Kasauli, India; stages in the Wellcome V0030197.jpg",
-   "ad": "204_kuduz_suzme"
-  },
-  {
-   "file": "File:Laboratory of Comparative Pathology, Johnston Laboratories 1903.jpg",
-   "ad": "204_lab1903"
-  },
-  {
-   "file": "File:Laboratory (at Sudbury?) Wellcome L0051724.jpg",
-   "ad": "204_lab_oda"
-  },
-  {
-   "file": "File:JimHorse.png",
-   "ad": "204_at_serum"
-  },
-  {
-   "file": "File:Alice Evans (1881-1975) (33967909352).jpg",
-   "ad": "204_evans"
-  },
-  {
-   "file": "File:Diphtheria Immunisation Scheme, London, England, 1941 D3189.jpg",
-   "ad": "204_difteri_a"
-  },
-  {
-   "file": "File:Diphtheria Immunisation Scheme, London, England, 1941 D3184.jpg",
-   "ad": "204_difteri_b"
-  },
-  {
-   "file": "File:Autoridades sanitarias junto a un autobús dispensario de la campaña contra la tuberculosis (1 de 2) - Fondo Marín-Kutxa Fototeka.jpg",
-   "ad": "204_verem_otobus"
+   "file": "File:Bundesarchiv B 145 Bild-F014942-0016, München, Staatsbesuch Vizepräsident von Zypern.jpg",
+   "ad": "204_munih"
   }
  ]
 }
