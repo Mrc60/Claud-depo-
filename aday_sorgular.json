@@ -2,17 +2,33 @@
  "bolum": 204,
  "min_w": 450,
  "sorgular": [
-  "Hıfzıssıhha",
-  "Refik Saydam",
-  "Ankara Institute of Hygiene",
-  "vaccination Turkey",
-  "vaccine production horses serum",
-  "cholera vaccination China 1938",
-  "League of Nations epidemic China",
-  "vaccine laboratory 1930s",
-  "Sıhhiye Ankara 1930s",
-  "tuberculosis vaccination BCG 1950s"
+  "horse serum antitoxin production",
+  "cholera vaccination China",
+  "smallpox vaccine calf lymph production",
+  "typhus vaccine laboratory",
+  "vaccine ampoules filling",
+  "Jynneos vaccine",
+  "mpox vaccination",
+  "tetanus vaccine factory",
+  "Ankara 1950s Yenişehir"
  ],
  "incele": [],
- "indir": []
+ "indir": [
+  {
+   "file": "File:Refik Saydam.jpg",
+   "ad": "204_saydam"
+  },
+  {
+   "file": "File:Refik Saydam 1939.jpg",
+   "ad": "204_saydam1939"
+  },
+  {
+   "file": "File:Refik Saydam 1920s.jpg",
+   "ad": "204_saydam1920"
+  },
+  {
+   "file": "File:Atatürk Boulevard, Ministry of Health, Ankara Boys’ High School (Stone Maktab - Taş Mektep), Numune Hospital, 1930s (16645155127).jpg",
+   "ad": "204_bulvar"
+  }
+ ]
 }

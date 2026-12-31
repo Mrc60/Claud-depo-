@@ -1,0 +1,257 @@
+Genspark Derin Araştırma Raporu — Model: Bu oturumda model adı belirtilmemiştir.
+
+Ankara’dan Çin’e kolera aşısı: Hıfzıssıhha’nın üretimi neden durdu?
+
+1) Kısa özet
+
+Ankara’da hazırlanan kolera aşısının 1938’de Çin’e gönderildiği, dönem basınıyla destekleniyor. Ancak arşivdeki en açık belge bir gönderim taahhüdü; gazete kupürü ise toplam 1 milyon santimetreküpün sevk edildiğini bildiriyor. Bunlar aynı şey değil. Sevkiyatın tamamının Çin’de teslim alındığını gösteren bir makbuz veya depo kaydı bulunamadı. Bir milyon santimetreküp 1.000 litre eder; orijinal yazıdaki hacimden tek başına kesin doz ya da aşılanan kişi sayısı çıkarılamaz. Bakanlık yazısının taraması, 1938 — okudum · Cumhuriyet kupürü, 1938 — okudum · The New York Times, 1938 — okudum
+
+Üretim neden durdu? Kaynakların kesiştiği nokta, tesisin ve üretim hatlarının gerektiği ölçüde yenilenememesi. Bu, iki görüşü birbirini dışlayan açıklamalar olmaktan çıkarıyor: Üretimin durmasında teknik uyumsuzluk rol oynamış olabilir; teknik uyumsuzluğun neden giderilemediği ise ayrı bir yatırım ve yönetim sorusudur. Modernizasyon girişimi bulunduğundan “hiç yatırım girişimi olmadı” denemez. Öte yandan, üretimin sona ermesini amaçlayan kasıtlı bir ihmal kararını gösteren belge de bulunamadı. Düzenli üretimin sonu için 1997 ve 1998, Başkanlığın hukuken kaldırılması için 2 Kasım 2011 esas alınmalı. Yıldırım, 2024, s. 73, 83 — okudum · Bulut, 2021 — okudum · Aydın, sayı 64, s. 82–84 — okudum · 663 sayılı KHK — okudum
+
+Açılış için üç şaşırtıcı, doğrulanmış bilgi
+
+1. Çin’e yardımın Türk belgesindeki birimi “doz” değil, santimetreküp. Aynı yardım, 23 Temmuz 1938’de New York’ta çıkan bir haberde “doz” diye yazıldı. Birim farkı bugünkü paylaşımlardan önce, daha 1938’de başlamıştı. Bakanlık yazısı — okudum · The New York Times, 23 Temmuz 1938, s. 3 — okudum
+2. Çin’e yardım tek ülkeden gelmedi. Milletler Cemiyeti’nin Cenevre’deki açıklamasını aktaran haberde Türkiye ile Bükreş Enstitüsü aynı miktarda, Amerikan Kızılhaçı ise bunun üç katı katkıyla anılıyor. Bu, Türkiye’nin katkısını küçültmez; “Çin’e yalnız Türkiye yetişti” anlatısını düzeltir. Uluslararası rakamlar tek doğrudan kaynak. The New York Times, 1938 — okudum
+3. Üretimin durması ile Başkanlığın kaldırılması arasında yaklaşık 13–14 yıl var. Üretim sonu için hangi kronoloji alınırsa alınsın, 2011 kararnamesi çalışan rutin aşı hatlarını kapatan belge olarak gösterilemez. Yıldırım, 2024 — okudum · Bulut, 2021 — okudum · 663 sayılı KHK, m. 58 ve geçici maddeler — okudum
+
+60–90 saniyelik Shorts metni
+
+1938’de Ankara’dan Çin’e kolera aşısı gönderildi. Ama arşivde “bir milyon doz” yazmıyor. “Bir milyon santimetreküp” yazıyor: bin litre.
+Çin’in yardım çağrısını Türkiye’ye Milletler Cemiyeti iletti. Ankara’daki Hıfzıssıhha aşıyı hazırladı. Aralıkta bir Türk gazetesi, gönderilen miktarın bin litreye ulaştığını yazdı. Ama o miktarın tamamının Çin’de teslim alındığını gösteren bir kayıt bulamadım.
+Peki bu kurum neden üretimi bıraktı? Doksanlarda kuduz ve karma aşı hatları durdu. Son düzenli ürün olan verem aşısı için kaynaklar 1997 ve 1998’i veriyor. Kurumun başkanlığı ise ancak 2011’de kaldırıldı.
+Bir açıklama şu: Eski tesis, yeni üretim standartlarını karşılayamadı. Diğeri şu: Tesis zamanında ve yeterince yenilenseydi üretim sürebilirdi. Nitekim bir modernizasyon girişimi vardı; ama 1999’da hazırlanan tetanoz aşısı kullanıma giremedi.
+Yorumlara: O gün karar sizde olsaydı, daha pahalı olsa bile yerli üretim kapasitesini korur muydunuz, yoksa standartları karşılayan aşıyı dışarıdan mı alırdınız?
+
+Ekran yazısı: 1938: 1.000.000 cm³ = 1.000 L → 1997/98: düzenli üretimin sonu → 2011: Başkanlığın kaldırılması. Başlık önerisi: Çin’e aşı gönderen Hıfzıssıhha neden üretimi bıraktı? Metindeki ayrıntıların kanıt durumu aşağıda.
+
+2) Öncesi
+
+| Kurum veya dönem | Doğrulanabilen bilgi |
+|---|---|
+| Aşı İdaresi ve Telkihhane-i Şahane / Osmanî, İstanbul | Mekteb-i Tıbbiye-i Şahane’de çiçek aşısı çalışmaları için 1840, resmî Telkihhane’de üretim için 1892 veriliyor. Bulut’un verdiği 1889 kuruluş tarihiyle, belgelenmiş üretim başlangıcı olan 1892’yi eşitlememek gerekir. 1934’te İstanbul’daki çiçek aşısı birimi Ankara’ya geçti. Yıldırım, 2023 — özetini okudum · Kantar, 2026, s. 104–114 — okudum · Bulut, 2021 — okudum |
+| Dâülkelb Ameliyathanesi, İstanbul | 1887’de kuduz tedavisi ve aşısı için faaliyetteydi. 3 Haziran 1887 için Yıldırım ilk uygulama, Töre ilk üretim ifadesini kullanıyor; Bulut ilk üretimi 1888 diye veriyor. Videoda güvenli ifade: “İstanbul’da kuduz aşısı çalışmaları 1887’de başlamıştı.” Yıldırım’ın 2024 metninin başka bir yerindeki 1881, kendi 1887 anlatısıyla çelişiyor; kullanılmadı. Yıldırım, 2024, s. 67, 77 — okudum · Töre, 2021 — okudum · Bulut, 2021 — okudum |
+| Bakteriyolojihane-i Şahane / Osmanî, İstanbul | 1890’ların kolera salgını sırasında kurulan kurum, kuduz ameliyathanesiyle aynı kuruluş değildi. Yıldırım, Maurice Nicolle’ün 4 Aralık 1894’te difteri serumu hazırlamaya başladığını; 1915–16’da kolera ve veba dâhil çeşitli aşıların üretildiğini kaydediyor. Bulut’un yeniden yayımlanan yazısı kuruluş için 1893, Demirkapı, taşınma için 1895, Nişantaşı veriyor. 1894 gün/ay bilgisi tek kaynak; serum, aşı değildir. Yıldırım, 2024, s. 67 — okudum · Töre, 2021 — okudum · Bulut, 2021 — yeniden yayımı okudum |
+| Sivas ve Millî Mücadele | Sivas’taki kuduz tedavihanesi ve çiçek aşısı laboratuvarı, savaş yılları arasında sürekliliği belgelenebilen örnekler. Server Kâmil Tokgöz’ün rolü Kızılay arşivine dayanan bir araştırmada yer alıyor. Kantar ayrıca Hilâl-i Ahmer’in Anadolu’ya 1920’de 566 bin, 1921’de 1 milyon 770 bin, 1922’de 1 milyon 283 bin doz çiçek aşısı gönderdiğini aktarıyor. Bunlar sevkiyat sayıları; Sivas üretim toplamı değil. Sayılar tek aktarım zinciri: Eroğlu-Dinç ve diğerleri, 2014, s. 207 → Kantar, 2026. Sarı, 2024 — özetini okudum · Kantar, 2026 — okudum |
+| Kastamonu, Eskişehir, Kırşehir, Afyon ve Ankara | Bakanlık tarihçesinin kamuya açık bir kopyası ve Bulut’un yazısı Kastamonu’da üretim, Afyon’da çiçek aşısı ve işgal sonrasında Eskişehir–Kırşehir naklini anlatıyor; ifadeler çok benzer, iki bağımsız kanıt saymadım. Kastamonu için eski bir şube planı bulunması fiilî üretimi kanıtlamaz. Ankara’da Etlik’te veteriner üretimi ile İstanbul ve Sivas birimlerinin 1929’da Ankara Bakteriyolojihanesi’nde birleşmesi ayrıca kayda geçiyor. Bunlar, “işgal altındaki İstanbul’dan aşı teçhizatı gizlice kaçırıldı” iddiasını kanıtlamıyor. MEB’deki tarihçe kopyası — okudum · Bulut, 2021 — okudum · Kantar, 2026 — okudum · Yıldırım, 2024, s. 67–69 — okudum; Etlik kurum tarihçesi onun üzerinden aktarım |
+
+3) Kuruluş
+
+1267 sayılı kanunun kabul tarihi 17 Mayıs 1928; yayımlanma ve yürürlük tarihi 27 Mayıs 1928. Resmî Gazete sayı 899. TBMM’de açıp karşılaştırdığım kanun derlemesinin sayfaları 210–211. 1940 tarihli 3959 sayılı kanunun 13. maddesi de önceki kanunu 17.5.1928 tarihli olarak anıyor. TBMM, 1267 sayılı Kanun — taramayı okudum · Sağlık Bakanlığı, 3959 sayılı Kanun, m. 13 — okudum
+
+İlgili hükümlerden, taramadan karşılaştırılmış alıntılar — satır sonları birleştirildi:
+
+Madde 1: “Sıhhiye ve muaveneti içtimaiye vekâletine merbut olmak üzere Ankarada (Türkiye Cumhuriyeti merkez hıfzıssıhha müessesesi) teşkil olunmuştur.”
+Madde 2, bent 3–4: “Vekâletçe lüzum görülen aşı ve serum ve saireyi ihzar,”; “Hariçten gelen mümasili müstahzarat ve sair hayatî terkibatın kontrollarını ifa,”
+Madde 4, son fıkra: “Müessese için lüzum görülecek ecnebi mütehassısların celp ve istihdamına Sıhhiye ve muaveneti içtimaiye vekili salâhiyettardır.”
+Madde 5, ilk cümle: “Türkiye Cumhuriyeti merkez hıfzıssıhha müessesesinin muhassasat ve masarifi hudut ve savahili sıhhiye müdüriyeti umumiyesi bütçesinden verilir.”
+Madde 6: “Bu kanun neşri tarihinden muteberdir.”
+
+Madde 2 ayrıca araştırma, tahlil, danışmanlık ve eğitimi; madde 3 ücret ve satış tarifesini; madde 7 yürütme yetkisini düzenliyor. İthal ürünleri kontrol etmek de kuruluş görevi arasındaydı. Yerli üretim ile dışarıdan temin, kanunun öngördüğü sistemde birbirini dışlamıyordu. TBMM, 1267, s. 210–211 — okudum · 3959, m. 2 ve 5 — okudum
+
+Refik Saydam ve kadro. Saydam, sağlık vekili olarak kuruluş hazırlığını yürüttü. Nuran Yıldırım, 1927’deki tasarıyı ve Saydam’ın Meclis’te yaptığı konuşmayı aktarıyor; konuşmanın asıl tutanağından birebir alıntı yapmıyorum. İlk müdür Mustafa Hilmi Sağun (1932–1935), ardından Emil Gotschlich; müdür yardımcısı Server Kâmil Tokgöz. Yıldırım’ın 1938 için verdiği şube sorumluları arasında Stefan Baecher (aşı ve serum), Paul Pulewka (farmakoloji), Eduard Scheller (kimya), Vefik Vassaf Akan (bakteriyoloji vekâleti) ve Niyazi Erzin (çiçek aşısı) var. Ayrıntılı şube listesi tek aktarım zinciri: Tokgöz’ün dönem yazısı → Yıldırım. Yıldırım, 2024, s. 68–71 — okudum · Nazlıer ve diğerleri, 2023, İngilizce sürüm — okudum
+
+Parayı kim verdi? Kanun, kurumun ödenek ve giderleri için kamu bütçesini gösteriyor. Rockefeller Vakfı’nın 1931 yıllık raporunda, Ankara’daki Hıfzıssıhha hizmet okulunun inşaatı, kurulumu ve donatımı için 100.000 ABD doları ödenek görünüyor: RF 29010, s. 328. Kıvanç Kılınç’ın arşiv çalışması ilk binanın donatımı ve sonraki yapılar için de vakıf desteği anlatıyor. 100.000 dolar, tüm kampüsün maliyeti veya o yıl fiilen ödenen tutar değildir. Kampüsün toplam maliyetini ve nihai kamu/vakıf paylarını doğrulayamadım. Rockefeller Foundation, 1931, s. 113 ve 328 — okudum · Kılınç, 2010, s. 1–5 — okudum · Goethe-Institut, kampüsün mimari kaydı — okudum
+
+4) Üretim tablosu
+
+Aşağıdakiler tüm yılların dökümü değil, kaynakta satırı ve birimi kontrol edilebilen örneklerdir. Miktarların ana kaynağı Yıldırım’ın 2024 derlemesidir. Derlemenin dayandığı Erzin–Balkan 1949 kurum yayını ve Sağlık Hizmetlerinde 50 Yıl, 1973 bu rakamlar için aktarım niteliğinde. Aynı cetvelin yeniden yayımlanması ikinci bağımsız ölçüm sayılmadı. Bir satırın 1972’ye kadar izlenebilmesi, üretimin o yıl bittiğini göstermez. Yıldırım, 2024, s. 73–83, tablolar 1–2 — metni ve cetveli okudum
+
+| Ürün | Ankara’daki başlangıç veya ilk doğrulanabilen dönem | Kontrol edilen miktar — tek veri zinciri | Bitiş veya son doğrulanabilen durum |
+|---|---|---:|---|
+| Çiçek | 1934, İstanbul biriminin nakli | 1934–37: 29 kg | 1980 |
+| Kuduz aşısı | 1933’ten itibaren diyen Yıldırım ve Öztek; Bulut’ta 1937 | 1933–37: 130 L; 1948: 815 L | Semple tipi için 1995 / 1996 |
+| BCG (verem) | Ankara’da 1931; kuru BCG’nin düzenli üretimi 1983 olarak aktarılıyor | 1948: 11.800 doz; 1951–55: 2.023 L deri içi ürün | 1997 / 1998 |
+| Kolera | En geç 1933–37 cetvelinde | 1933–37: 199 L; 1966–70: 48.093 L; 1971: 10.316 L | 1972: 8.000 L; nihai bitiş bulunamadı |
+| Tifo | En geç 1933–37 cetvelinde | 1933–37: 1.621 L; 1971: 3.430 L | 1972: 3.041 L; nihai bitiş bulunamadı |
+| Tetanos aşısı / anatoksini | Bulut’a göre 1931 | 1951–55: 3.169 L anatoksin | DBT 1996; tekli ürün için ayrı bitiş belgesi yok. 1999 çalışmasının ürünü kullanıma girmedi |
+| Difteri aşısı / anatoksini | Bulut’a göre 1931 | 1951–55: 6.503 L anatoksin | DBT 1996; tekli ürün için ayrı bitiş belgesi yok |
+| Boğmaca | 1948 | 1948: 18 L tekli ürün | Tekli ürünün bitiş kararı bulunamadı; boğmacayı içeren DBT 1996 |
+| Tifüs | 1942 | 1942: 71 L; 1944: 10.597 L | Kronolojilerde 1971; 1951–72 cetvelinin 1971 sütununda tekli ürün miktarı yok |
+| Grip | 1950–51 salgını sırasında | 1951–55: 146 L; 1972: 7,6 L | Nihai bitiş bulunamadı |
+| Akrep serumu | Bulut ve Öztek’e göre 1942; 1948 miktarı kayıtlı | 1948: 55 L; 1968–70: 46.680 şişe | Eski Başkanlık için ayrı kesinti tarihi bulunamadı; kurumun kaldırılması serum üretiminin bütünüyle bittiği anlamına gelmez |
+
+Başlangıç/bitiş karşılaştırması: Yıldırım, 2024 — okudum · Bulut, 2021 — okudum · Öztek, 2024 güncellemesi — okudum · Çakmak, 2023 — okudum. Önemli tablo kontrolü: 1971’in 3.430 litresi tifoya, 10.316 litresi koleraya ait. Yıldırım’ın kuduz bölümünde 1943–46 miktarı metin içinde iki farklı biçimde verildiğinden o değer tabloya alınmadı.
+
+Ülke ihtiyacının ne kadarı? Bazı dönemlerde yerli üretimin çiçek aşısı ve serum ihtiyacını karşılayacak düzeye geldiğini söyleyen kaynaklar var. Ancak ürün ve yıl bazında ülke ihtiyacı, yerli teslimat ve ithalatı aynı kapsamda gösteren bir seri bulunamadı. Dahası, İnce ve Evcil 4 Şubat 1971 tarihli 7/1953 sayılı aşı ithali kararını belgeliyor; yani yerli kolera aşısı üretiminin varlığı, dış alımın hiç olmadığı anlamına gelmiyor. Yüzde vermiyorum. Yıldırım, 2024, s. 81–83 — okudum · İnce ve Evcil, 2020, kaynak no. 41 — okudum; kararname makale üzerinden aktarım
+
+5) Çin’e aşı
+
+Taahhütten sevke: Belgelerin söylediği
+
+| Belge | Ne kanıtlıyor? |
+|---|---|
+| 23 Temmuz 1938, The New York Times, s. 3 | Cenevre’den verilen 22 Temmuz tarihli habere göre Milletler Cemiyeti, Çin Sağlık İdaresinin 6 milyon dozluk çağrısına ilk on bağışın 7,5 milyon dozla karşılık verdiğini açıkladı. Türkiye Sağlık Bakanlığı ve Bükreş Enstitüsü için ayrı ayrı 1 milyon, Amerikan Kızılhaçı için 3 milyon doz yazıyor. Haber bağış duyurusunu kanıtlar; teslim makbuzu değildir. Dönem haberini okudum |
+| 27 Temmuz 1938, Hulusi Alataş’ın Başvekâlete yazısı | Genel no. 191, özel no. 14715; BCA 30-10-0-0 / 257-728-14, dosya eki 434 A. Çin Sıhhat Dairesinin Milletler Cemiyeti Hıfzıssıhha Şubesinden aracılık istediğini ve Türkiye’nin Hıfzıssıhha’dan “Bir Milyon santimetre mik’abı” gönderebileceğini taahhüt ettiğini bildiriyor. Altında 3.8.938 tarihli el yazısı not var; bu sayfa Bakanlar Kurulu kararı veya sevk irsaliyesi değil. Belge taramasını okudum · İnce ve Evcil, 2020, kaynak no. 18 — okudum; aynı arşiv belgesi |
+| 30 Temmuz, Son Posta, s. 3; 3 Ağustos, Türk Sözü, s. 1 | Son Posta arşiv özetinde yardımın Milletler Cemiyeti talebiyle yapıldığı yazıyor. Türk Sözü bir milyon cm³ için hazırlık yapıldığını, 100 bin cm³’ün o hafta gönderileceğini bildiriyor. İlk partinin planı var; bu metin ilk partinin teslim belgesi değil. Son Posta — yalnız arşiv özetini okudum · Türk Sözü — dönem nüshasının ilgili haberini okudum |
+| 6 Ağustos, The North-China Herald | “Cholera Vaccine for China Arriving” başlıklı haberin künyesi Nuran Yıldırım’da var. Çin’de yayımlanan İngilizce dönem basınına işaret ediyor, fakat asıl haberi açıp okuyamadım. Başlıktan teslim tarihi veya kesin rota çıkarmıyorum. Aktarım: Yıldırım, 2024, s. 74, dipnot 43 |
+| Aralık 1938, Cumhuriyet ve Tan | Cumhuriyet kupüründeki Anadolu Ajansı haberi, Ankara’da hazırlanan ve o güne dek Çin’e gönderilmiş miktarın 1 milyon cm³’e ulaştığını söylüyor. Kupürde yalnız “Ankara 15 (a.a.)” görünüyor; 15 Aralık 1938, s. 9 künyesi kupürü yayımlayan yazıdan. Yıldırım, Tan, 16 Aralık 1938, s. 3 için aynı toplamı veren haber künyesini kaydediyor. Haberler aynı ajans bilgisinden gelmiş olabilir; iki bağımsız sevk kaydı saymadım. Cumhuriyet kupürü — okudum · Kupürün tam tarih ve sayfası: aktarım, Meydan, 2021 · Tan: aktarım, Yıldırım, 2024, dipnot 43 |
+
+Rota, teslim, ödeme: Gemi/uçak adı, çıkış ve varış limanı, Filipinler güzergâhı, tüm partilerin teslimi ve varsa bedel/fatura kaydı doğrulanamadı. Cenevre haberi katkıları bağış olarak adlandırıyor; Türk yazısı yardım talebine verilen cevabı gösteriyor. Dolayısıyla “yardım olarak duyuruldu” denebilir; “hiçbir taşıma veya başka bedel ödenmedi” denemez. Bu araştırmada ayrı bir Bakanlar Kurulu kararı saptanmadı. Bakanlık yazısı — okudum · The New York Times — okudum
+
+Çin ve Milletler Cemiyeti arşivleri: Çin’de yayımlanan North-China Herald haberi bir iz, teslim kanıtı değil. Shen Bao’nun ilgili nüshasını doğrulayamadım. BM Cenevre arşivinde Milletler Cemiyeti’nin Çin’le salgın işbirliğine ait malzeme listesi ve Hankou hesap/fişleri için katalog sonuçları bulundu, ancak belge içeriğine erişim sağlanamadı. Ulus ve Akşam’ın 1938’deki ilgili haberleri de doğrudan okunamadı. BM Cenevre, 1937–38 malzeme listesi — katalog izi, belge açılmadı · Hankou dosyası — yalnız katalog izi
+
+1947 Mısır ve diğer ülkeler
+
+Mısır’a yardım için iki ayrı kanıt zinciri var, fakat miktarları toplanamaz. İnce ve Evcil’in okuduğu 3 Aralık 1947 tarihli BCA 30-10-0-0 / 267-800-17 belgesi, Mısır basınında 500 bin aşılık Türk yardımının anıldığını gösteriyor. Yıldırım’ın aktardığı 16 Ekim 1947 tarihli Akşam, s. 1 ise “1 ton” başlığını taşıyor; Yıldırım, Kızılay ekibinin İskenderiye Sağlık Dairesine teslimini de aktarıyor. Yıldırım’ın gövde metnindeki “bin ton (=bin litre…)” ifadesi hem kendi dipnotuyla hem verdiği birimle çelişiyor; kullanılmadı. 500 binlik bildirim ile 1 tonluk haber aynı parti mi, ayrı partiler mi, doğrulanamadı. Mısır gazetelerinin asılları ve teslim tutanağı okunmadı. 17 Ekim 1947 tarihli 3/6516 sayılı kararname ise ek üretim mesaisini düzenliyor; sevk kararı değil. İnce ve Evcil, 2020 — okudum; BCA ve Mısır basını aktarım · Yıldırım, 2024, s. 74–75 — okudum; Akşam ve kurum yayını aktarım
+
+Diğer ülkeler: Yıldırım’ın aktardığı kurum kayıtlarında Suriye’ye 600.000 cm³, Ürdün’e 100.000 cm³ kolera aşısı; ayrıca başka bir dönemde Yunanistan, Irak ve Suriye’ye tetanos/difteri serumları geçiyor. Bunlar tek aktarım zinciri; taşıma, teslim, bedel ve serumların kesin sevk tarihleri doğrulanmadı. Yıldırım, 2024, s. 75 ve 82 — okudum; Erzin–Balkan ve dönem yayını aktarım
+
+6) İnsan hikâyesi
+
+Reşat Rıza Kor ve Tevfik Sağlam. Reşat Rıza’nın tifüs çalışmaları Ankara Müessesesinden önce, Birinci Dünya Savaşı bağlamında. Nazlıer ve çalışma arkadaşlarına göre Reşat Rıza hazırladığı aşıyı önce kendisinde denedi; aynı çalışma Hamdi Suat Aknar’ın da kendi farklı çalışmasında kendisine uygulama yaptığını bildiriyor. Tevfik Sağlam, cephede tifüsle mücadele ve aşı uygulamasının hekimlerinden. Bu olayları “Hıfzıssıhha laboratuvarında kendine aşı yaptı” diye anlatmak yanlış olur. Özdeneme için özgün tutanak okunmadı; “dünyada ilk” sıralaması kullanılmadı. Nazlıer ve diğerleri, 2023 — okudum · Karatepe, 2008, s. 301–313 — okudum
+
+Server Kâmil Tokgöz. Erzurum Hilâl-i Ahmer Hastanesi başhekimi olarak tifüsle uğraştı; Sivas’ta çiçek aşısı laboratuvarı ve kuduz merkezinin kuruluşunda öncü rol oynadı. Ankara’da müdür yardımcılığı yaptı, sonra müdür oldu. Müdürlük başlangıcı Yıldırım’da 1941, Nazlıer ve diğerlerinde 1942. 1943’te öldü; ölümünün tifüsten veya Ankara laboratuvarındaki bir kazadan kaynaklandığı doğrulanamadı. Sarı, 2024 — özetini okudum · Yıldırım, 2024, s. 70–72 — okudum · Nazlıer ve diğerleri, 2023 — okudum
+
+Kadın bilim insanları. Kılınç’ın arşiv araştırması kampüsteki eğitimin karma olduğunu belgeliyor. Ancak incelenen kaynaklarda, erken dönemde Ankara’daki belirli bir aşı üretim hattını bir kadın bilim insanının adı, görevi ve çalışmasıyla güvenle eşleştiremedim. Cephedeki kadın sağlık çalışanlarını ya da vakıf görevlilerini üretim personeli diye göstermiyorum. Kılınç, 2010, s. 1–5 — okudum
+
+7) Savaş yılları
+
+1942’de tifüs laboratuvarı üretime başladı. Kurumun aktarılan miktarı 1942’de 71 litre, 1944’te 10.597 litre. Sevilay Özer’in dönem gazetelerine dayanan araştırması, 1944’te Hıfzıssıhha aşısının eczanelere 75 kuruşluk fiyatla verildiğini, ayrıca risk altındaki gruplara ücretsiz uygulama yapıldığını anlatıyor. Bu fiyat tek aktarım zinciri: Cumhuriyet, 5 Mart 1944 → Özer. Yerli üretim salgın sırasında dağıtım kapasitesi sağladı; vakaların düşüşünü tek başına aşıya bağlamak mümkün değil. “Savaşta hiç dış aşı gelmedi” de yanlış bir genelleme: Özer, ABD’den tifüs aşısı desteğini de kaydediyor. Yıldırım, 2024, s. 80 — okudum; miktarlar kurum yayınından aktarım · Özer, 2015, s. 171–201 — okudum · Çakmak, 2023 — okudum
+
+8) Üretim neden durdu?
+
+| Ürün | Kaynakların verdiği tarih ve gerekçe | Resmî kararın kanıt durumu |
+|---|---|---|
+| Çiçek | 1980. Kurum tarihçelerinde son, çiçek hastalığının dünyadan silinmesiyle ilişkilendiriliyor. DSÖ’nün ilanı bağımsız olarak doğrulanıyor. | DSÖ’nün eradikasyon ilanı açık; Ankara üretim hattının ayrıca hangi imzalı işlemle durdurulduğu bulunamadı. DSÖ — okudum · Yıldırım, 2024 — okudum |
+| Semple tipi kuduz | Bulut ve Aydın: 1995. Yıldırım ve Bakanlık tarihçesinin erişilebilen kopyası: 1996. | Ürün bazında imzalı durdurma kararı ve kararın kesin gerekçesi bulunamadı. Bulut · Aydın · Yıldırım — okudum. |
+| DBT | 1996 konusunda kaynaklar örtüşüyor. Teknolojik yenilenememe, sonradan yazılan açıklamalarda öne çıkıyor. | 1996 güçlü tarih; emri kimin imzaladığı ve ürün bazlı resmî gerekçe doğrulanamadı. Yıldırım · Bulut — okudum. |
+| BCG | 1997: Yıldırım’ın ürün bölümü ve Bakanlık tarihçesinin kopyası. 1998: Bulut. Aydın: 1997’de karar, bir yıl içinde fiilî bitiş. Eski teknoloji ve ekonomik olmama, geriye dönük kaynaklarda verilen gerekçeler. | Aydın’ın ayrımı çelişkiyi açıklayabilir; son üretim partisi veya imzalı karar olmadan kesinleştirilemez. Yıldırım’ın aynı makalesinde de genel anlatıda 1998, ürün bölümünde 1997 geçiyor. Aydın · Yıldırım, s. 73 ve 83 · Bakanlık dizisinin MEB’deki kopyası — okudum. |
+
+9) İki görüş
+
+A — “Tesis ve üretim hatları yeni kalite standartlarına yetişemedi.” GMP, İyi İmalat Uygulamaları demek. Bulut ve Sağlık Düşüncesi ve Tıp Kültürü dergisindeki 2022 tarihçesi, 1999’da yeni yöntemle hazırlanan tetanos aşısının tesis GMP koşullarını karşılamadığı için kullanıma giremediğini yazıyor. 2022 tarihçesine göre modernizasyon 1995’te başlamıştı. Aydın, 2002 ziyaretinde güncellenmemiş laboratuvarları gördüğünü, kullanıma çıkmamış stok hakkında da benzer bir açıklama duyduğunu anlatıyor; stokun hangi aşı olduğunu hatırlamadığını açıkça söylüyor. Bu ayrı bir gözlem, aynı partinin doğrulanması değil. Dönemin GMP denetim tutanağı ve parti serbest bırakma kararı bulunamadı. Bulut, 2021 — okudum · SD, 2022, sayı 61, s. 10–11 — okudum · Aydın, s. 82–84 — kişisel gözlemi okudum
+
+B — “Teknoloji kendi kendine eskimedi; yeterli yenileme yapılmadı.” Bulut, merkezin zamanında çağdaş teknolojiyle yenilenmemesini vurguluyor. Türk Tabipleri Birliği Merkez Konseyi de kurumsal açıklamasında, yapının ortadan kaldırılması yerine modernize edilip işlevsel tutulabileceğini savunuyor. Alacadağlı’nın kurum belgelerine dayanan çalışması ise 1995’lerden itibaren yeniden yapılanma girişimleri olduğunu, buna rağmen kurumun aşı üretimi gibi önceki görevlerinden bazılarını yerine getiremez duruma geldiğini yazıyor. Bu kaynaklar yetersiz veya sonuçsuz modernizasyon yorumunu destekler; “üretimi durdurmak baştan amaçlandı” iddiasını kanıtlamaz. TTB’nin 2011’e ilişkin değerlendirmesi, 1990’lardaki hat duruşunun tarihsel kanıtı olarak kullanılmadı. Bulut, 2021 — okudum · TTB Merkez Konseyi, 2022 bağlamlı açıklama — okudum · Alacadağlı, 2016 — okudum
+
+DPT, Sayıştay ve yatırım tutarı: 1995 tetanos modernizasyonu ile ayrı, bütçelendirilmiş bir yeni aşı fabrikası projesi aynı iddia değil. DPT’nin 1997 Yılı Programı’nın erişilen kısmı kapak, içindekiler ve uygulama kararını gösterdi; proje satırı doğrulanamadı. Daha sonraki İlaç Özel İhtisas Komisyonu Raporu*ndaki sektör yatırımları, bu tesise ayrılmış ödenek değil. *Proje numarası, tahsis edilen ve harcanan para, iptal veya tamamlanmama kararı ve bunları doğrulayan Türkiye Sayıştay raporu bulunamadı.** Dolayısıyla ne “para hiç ayrılmadı” ne de “şu kadar para ayrıldı” denebilir. Sağlık Bakanlığı tarihçesinin kopyası duruş yıllarını veriyor, ancak imzalı kararların yerine geçmiyor. DPT, 1997 Yılı Programı — yalnız erişilebilen kısımları okudum · DPT, Dokuzuncu Kalkınma Planı İlaç ÖİK Raporu — ilgili bölümleri okudum · Bakanlık kronolojisinin kamuya açık kopyası — okudum
+
+10) Kapanış
+
+663 sayılı KHK, 11 Ekim 2011’de kararlaştırıldı; 2 Kasım 2011’de 28103 sayılı mükerrer Resmî Gazete’de yayımlandı. Metinde belirtilen amaç, Bakanlık ve bağlı kuruluşlarının teşkilat, görev, yetki ve sorumluluklarının yeniden düzenlenmesi. Kararnamede, eski aşı hatlarının teknik gerekçeyle kapatılmasına ilişkin ürün bazlı bir karar yazmıyor. Resmî Gazete, 663 sayılı KHK, giriş ve m. 1 — okudum
+
+- M. 26: Türkiye Halk Sağlığı Kurumu kuruldu. Laboratuvar ve referans hizmetleri, sürveyans ve biyolojik ürünlerle ilgili araştırma, temin ve gerektiğinde üretim görevleri tanımlandı.
+- M. 58/3, 14 ve 15: Eski Başkanlığın kadroları cetvelden çıkarıldı; 3959 sayılı kuruluş kanunu kaldırıldı; eski Başkanlığa yapılan mevzuat atıfları görev alanına göre Bakanlığa veya ilgili bağlı kuruluşa yönlendirildi.
+- Geçici m. 3, 4 ve 8: Sözleşmeler, haklar ve borçlar için devir; personel için atama/devir; taşınırlar ve tahsisli taşınmazlar için Türkiye Halk Sağlığı Kurumuna devir/tahsis düzenlendi. Başkanlık hukuken kaldırıldı; görevlerin tamamı yok olmadı.
+
+Zaman farkı: 1997 esas alınırsa 14, 1998 esas alınırsa 13 takvim yılı. Bu hesap rutin üretim içindir; 1999’da kullanıma giremeyen çalışma bununla karıştırılmamalı. 663 sayılı KHK — okudum · Alacadağlı, 2016 — okudum; yeniden yapılanmayı ayrıca inceliyor · Bulut, 2021 — okudum
+
+11) Dünyada ne oldu?
+
+| Örnek | Sonuç ve Türkiye’den farkı |
+|---|---|
+| Hindistan, 2008–2010 | Kasauli, Coonoor ve Chennai’deki üç kamu üretim biriminin ruhsatı GMP uyumsuzluğu gerekçesiyle askıya alındı. 26 Şubat 2010’da askı kaldırıldı, hatların uyumlu hâle getirilmesi istendi. Türkiye’ye en yakın karşılaştırma: GMP gerekçesi vardı, ama kamu kapasitesinden vazgeçmek tek seçenek olmadı. Hindistan Parlamentosu, 43. Rapor, 2010 — okudum · Hindistan Hükümeti, yazılı yanıt — okudum |
+| Hollanda, 2012 | Kamuya ait NVI’nin üretim kolu Hindistan merkezli bir gruba satıldı; üretim Bilthoven’de devam etti. Mülkiyet değişimi, ülkedeki üretimin ortadan kalkması değildir. Invest in Holland — okudum · Alıcı grubun kurumsal kaydı — okudum |
+| Danimarka, 2017 | Statens Serum Institut’un üretimi AJ Vaccines’a devredildi; aynı yerleşkede üretim sürdü. Kamu enstitüsü tedarik ve salgına hazırlık görevlerini korudu. Danimarka Sayıştayı, satış ile kamu üretiminin sürdürülmesi seçeneklerinin dengeli karşılaştırılmadığını yazdı; hangi seçeneğin daha iyi olduğuna hükmetmedi. SSI, 2017 — okudum · Rigsrevisionen, 8/2017, Ocak 2018, s. 1–3 — okudum |
+| Küba, 1980’lerin sonu–1990’lar | Havana’daki Finlay Enstitüsü, meningokok aşısı örneğinde araştırma ve üretimi sürdürdü. Türkiye’deki duruşa karşı örnek; tek başına Türkiye’de aynı maliyetle aynı sonucun alınacağını göstermez. Sierra ve diğerleri, 1991 — özetini okudum · Drain ve Barry, 2015 — ilgili bölümü okudum |
+| İran ve Bulgaristan | İstenen dönem için kurum mülkiyeti, ruhsat ve üretim sürekliliğini birlikte doğrulayan iki bağımsız kaynak dizisi kurulamadı; kesin sınıflandırma yapılmadı. |
+
+12) Yanlış bilinenler
+
+| Söz | Karar |
+|---|---|
+| “Dünyaya aşı ihraç ediyorduk.” | Dışarıya aşı ve serum gönderildiği doğru. 1938 Çin örneği dönemin haberlerinde yardım/bağış. Bu belgeler, düzenli ticari ihracatı, gelirini veya dünya pazar payını kanıtlamıyor. Bu araştırmada açılan en erken dış haber 23 Temmuz 1938; “dünyaya ihraç ediyorduk” sloganının ilk kullanımı bulunamadı. NYT, 1938 — okudum · Türk Sözü, 1938 — okudum |
+| “1936’da 17 çeşit aşı üretiyorduk.” | Bu tarih ve bu liste birlikte doğru değil. Listede geçen boğmaca, stafilokok ve brusella üretime 1948’de, grip ise 1950–51 civarında giriyor. “1990’ların başında 18 farklı tip” ayrı bir iddia ve sayım kapsamı farklı; 1936 iddiasını doğrulamaz. Tarihlenebilen bir dolaşım örneği 27 Kasım 2020 paylaşımı; ilk kullanım olduğu gösterilemedi. Yıldırım, 2024, s. 77, 80–83 — okudum · Doğruluk Payı, 8 Aralık 2020 — okudum; 27 Kasım paylaşımı aktarım |
+| “DSÖ kapattırdı.” | Belge yok. DSÖ’nün çiçek hastalığının eradikasyonunu ilan etmesi, üretim standartlarına dair kılavuzlarla ve Başkanlığın kaldırılmasıyla aynı şey değil. Başkanlığın kaldırılması Türkiye’nin 663 sayılı KHK’sında yazıyor. İddianın en eski örneği bulunamadı. DSÖ — okudum · 663 sayılı KHK — okudum |
+
+13) Tartışma noktaları (iki taraflı)
+
+| Tartışma | Bir tarafın en güçlü noktası | Karşı tarafın en güçlü noktası |
+|---|---|---|
+| Teknoloji mi, ihmal mi? | Standardı karşılamayan bir hattın ürününü kullanıma vermemek, yatırım tartışmasından ayrı bir kalite kararıdır. Aydın ve Bulut — okudum | Standarda uymak için neden zamanında kapsamlı yenileme yapılmadığı meşru bir sorudur. Girişim yapılmış olması, yeterli olduğu anlamına gelmez. TTB — okudum · 1995 modernizasyon anlatısı — okudum |
+| Yerli üretim pahalı da olsa sürmeli miydi? | Yerli kapasitenin değeri sadece doz maliyeti değildir; yetişmiş ekip ve acil tedarik seçeneği de vardır. Hindistan parlamentosunun raporu arz güvenliğini ve alım fiyatlarını birlikte tartıştı. Hindistan Parlamentosu, 2010 — okudum | Her ürün için ayrı hat tutmak yerine sınırlı bütçeyi seçili ürünlere ve referans hizmetlerine ayırmak savunulabilir. Danimarka’da kamu üretimi zarar ediyordu; fakat denetim raporu seçenekler arasında kesin hüküm vermedi. Danimarka denetim raporu — okudum |
+| Satın almak daha mı akıllıcaydı? | Uygun ürünün hızla temini, modernizasyon bitene kadar programın kesilmesini önleyebilir. Danimarka devirde geçici tedarik anlaşması yaptı. SSI — okudum | Az sayıda tedarikçiye bağımlılık fiyat ve arz riski yaratır. Türkiye için dönemin karşılaştırmalı maliyet ve arz dosyası bulunmadığından “satın almak kesin daha ucuzdu” denemez. Rigsrevisionen — okudum |
+| Çin yardımı büyük bir olay mıydı? | Bin litrelik taahhüt, Türk ve yabancı dönem basınına geçmiş somut bir uluslararası katkıydı. Bakanlık yazısı ve Cumhuriyet kupürü — okudum | Çok ülkeli bir yardımın bir parçasıydı. Tam teslim, uygulanan doz ve salgına etkisi ölçülmeden “Çin’i Türkiye kurtardı” denemez. The New York Times — okudum |
+
+14) Tanık ve en acı gerçek
+
+Tanık — Server Kâmil Tokgöz, sonradan Hıfzıssıhha müdürü. Kafkas Cebhe-i Harbinde Lekeli Humma, Sivas, 1333/1917; baskı yılı Şeref Etker’in künye kontrolüne göre. Tokgöz, Erzincan’daki ağır kayıpların heyetin moralini kırdığını ve kendisinin de ekiple birlikte aşılandığını anlatıyor. Özgün sayfayı açıp doğrulayamadım; tanıklığı Mustafa Karatepe’nin 2008 makalesindeki aktarımından okudum. Karatepe baskı yılını farklı veriyor ve aktardığı paragrafın özgün sayfasını belirtmiyor. Bu nedenle Tokgöz’den birebir alıntı ve sayfa numarası vermiyorum. Bu bir cephe tanıklığıdır, 1928 sonrası Ankara üretim anısı değil. Karatepe, 2008, s. 301–313 — okudum; Tokgöz aktarım · Etker, 2017, s. 134–137 — okudum
+
+En acı gerçek — salgına karşı yola çıkan hekimlerin kendilerinin hastalığa yenilmesi. Karatepe’nin çalışmasına göre 1915’te Erzincan’a ulaşan Hilâl-i Ahmer heyetinde, röntgen uzmanı Dr. Süfyan ve Dr. Recai’nin de aralarında olduğu sekiz kişi tifüsten öldü. Adlar ve toplam için tek doğrudan okunan çalışma var; bunu kişilerin aşı yokluğundan öldüğü veya Ankara’da aşı üretirken hastalandığı biçiminde anlatmıyorum. İkinci Dünya Savaşı için Özer, Yeni Asır’ın 8 Haziran 1943 haberinden İstanbul’da tifüsle mücadeleye katılan dört memurun öldüğünü aktarıyor; isimleri ve Ankara Hıfzıssıhha personeli olup olmadıkları doğrulanamadı. Karatepe, 2008 — okudum · Özer, 2015 — okudum; Yeni Asır, 1943 aktarım
+
+15) Sonuç ve bugün
+
+Aletler: 663 sayılı KHK, Başkanlığa ait taşınırların Türkiye Halk Sağlığı Kurumuna devrini öngörüyor. Bu, tek tek üretim makinelerinin çalışır durumda kaldığını, söküldüğünü veya hurdaya ayrıldığını göstermez; envanter ve tasfiye tutanağı bulunamadı. Aydın’ın imha bekleyen stok gözlemi de fiilî imhanın belgesi değil. Çalışanlar: Kararname kadro iptali, atama ve devir usulünü veriyor; “herkes işten çıkarıldı” denemez. Atlar: Esenboğa/Çubuk’taki serum çiftliğinde at yetiştirildiği belgeli; son sürünün nereye gittiği belgelenemedi. 663 sayılı KHK, geçici m. 4 ve 8 — okudum · Aydın — okudum · Yıldırım, 2024, s. 82 — okudum
+
+Bina bugün ne için kullanılıyor? Doğrulanabilen en dar ifade şu: Sıhhiye’deki eski kampüste halk sağlığı ve referans laboratuvarı işlevi sürüyor. Aydın, kampüs ve laboratuvarların devrini anlatıyor. HSGM’nin indekslenen iletişim ve 2026 analiz rehberi kayıtları referans laboratuvarı için Adnan Saygun Caddesi No. 55, Sıhhiye adresini gösteriyor. Bakanlığın bu sayfalarının tam içeriği açılamadığından, 1930’ların özgün aşı binasının tek tek odalarının bugünkü işlevi doğrulanmış sayılamaz. Videoda “tarihî kampüs bugün de halk sağlığı hizmetlerine ev sahipliği yapıyor” deyin; “eski aşı fabrikası bugün şu birimdir” demeyin. Aydın — okudum · Goethe-Institut, tarihî yapıların tanımı — okudum · HSGM 2026 Rehberi — indeks kaydı; tam bağlantı açılmadı
+
+16) Görsel listesi
+
+Yalnız izin durumu doğrulanabilen dosyaları öneriyorum. Araştırma için bir kupürü okuyabilmek, o kupürün YouTube videosunda yeniden kullanım iznine sahip olmak değildir.
+
+| Aranan görüntü | Sonuç, tarih ve lisans |
+|---|---|
+| Refik Saydam | Wikimedia Commons: Refik Saydam 1939.jpg. 1939, portre, fotoğrafçı bilinmiyor. Dosya PD-Turkey / Türkiye’de kamu malı etiketi taşıyor. Dosya sayfasını okudum. |
+| Ankara / kampüs çevresi | Wikimedia Commons: Ankara Kalesi'nden şehir panoraması.JPG. 26 Temmuz 2009, kaleden şehir panoraması; CC BY-SA, dosya sayfasını okudum. Bağlam görüntüsü olarak kullanılabilir; ne bugünkü bina çekimi ne de üretim tesisinin yakın planı. |
+| Sıhhiye’deki binalar, 1930–1960’lar | İstenen lisansla bulunamadı. |
+| Ankara laboratuvarı, üretim hattı, ampul dolumu | İstenen lisansla bulunamadı. Genel laboratuvar görüntüsünü Ankara diye etiketlemeyin. |
+| Serum atları / Esenboğa çiftliği | İstenen lisansla bulunamadı. |
+| Bakteriyolojihane ve Telkihhane | Yer, tarih ve istenen lisans birlikte doğrulanmış görsel bulunamadı. |
+| Köyde veya okulda Türkiye aşı kampanyası | Yer, tarih ve istenen lisans birlikte doğrulanmış görsel bulunamadı. |
+| 1938 Çin’de kolera aşılaması ve Milletler Cemiyeti sağlık ekipleri | İstenen lisansla bulunamadı. Türkiye’den giden partiyi gösterdiği doğrulanmış görüntü yok. |
+| Ulus, Cumhuriyet, Akşam – 1938 sayfa görüntüleri | Cumhuriyet kupürü araştırma kaynağı olarak okundu; üçü için de yeniden kullanım lisansı doğrulanmış görsel bulunamadı. |
+| Tarihî aşı binasının güncel yakın planı | İstenen lisansla bulunamadı. |
+
+Kurgu önerisi: Kupürü kullanmak yerine kendi hazırladığınız bir tipografi kartına “27 Temmuz 1938 · BCA 30-10-0-0 / 257-728-14” ve “1.000.000 cm³ = 1.000 litre” yazın. İkinci kartta “1997–98: üretim” / “2011: Başkanlık” ayrımını gösterin. Böylece videonun en önemli iki belgesel ayrımı, lisansı belirsiz görüntülere ihtiyaç duymadan anlaşılır.
+
+17) Doğrulanamayanlar
+
+1. İşgal altındaki İstanbul’dan aşı teçhizatının gizlice kaçırılması: kişi, tarih, rota ve belge. Kastamonu’daki üretimin ayrıntıları için de bağımsız dönem kaydı eksik.
+2. Çin için ayrı Bakanlar Kurulu kararı, kesin rota, parti listesi, bütün sevkiyatın teslimi, bedel koşulları ve kişi sayısı.
+3. Shen Bao, North-China Herald, Ulus ve Akşam 1938 nüshalarının ilgili asıl metinleri; Milletler Cemiyeti malzeme dosyası içinde Türkiye’ye ait teslim satırı.
+4. Mısır’daki 500 bin ile 1 ton kayıtlarının birbiriyle ilişkisi; Mısır gazetelerinin asılları ve alıcı makbuzları.
+5. Ürün/yıl bazında ulusal ihtiyacın karşılanma yüzdesi, bütün ürünlerin son parti tarihi ve “18 tip” sayımının tam dökümü.
+6. Ankara’da aşı hazırlarken hastalanıp ölen adı doğrulanmış çalışan; Tokgöz’ün ölüm nedeni; erken dönem kadın üretim personelinin adı ve hat sorumluluğu.
+7. Kuduz, DBT ve BCG için imzalı durdurma belgeleri; BCG’nin kesin son parti tarihi; ilgili GMP denetim tutanağı.
+8. 1990’larda ayrı yeni tesisin proje numarası, bütçesi, harcaması ve bitmeme kararı; ilgili Türkiye Sayıştay bulgusu.
+9. Tek tek makinelerin ve serum atlarının akıbeti; tarihî üretim binasının bugünkü oda/blok düzeyinde kullanımı.
+10. İran ve Bulgaristan için eşdeğer dönem karşılaştırması; üç yaygın sloganın ilk kullanımı; tabloda “bulunamadı” işaretli görseller.
+
+Bağlantı durumu: Çalışan kopyası kullanılan Sağlık Bakanlığının orijinal tarihçe sayfası hizmet uyarısı verdi. TTB bağışıklama raporu, HSGM 2023 faaliyet raporu, DPT 1998 Yılı Programı ve BM Cenevre malzeme dosyası açılmadı veya okunabilir tam metin vermedi. Bunlara dayanarak kesin iddia kurulmadı.
+
+18) Kontrol özeti
+
+Videoya girebilecek 24 ana iddiayı, aşağıdaki sayım birimleriyle son kez karşılaştırdım. Bu sayı, rapordaki her yan cümlenin veya tablodaki her hücrenin sayısı değil.
+
+| Son denetim sonucu | Sayı | Kontrol edilen iddialar |
+|---|---:|---|
+| En az iki ayrı kanıtla desteklenen | 9 | 1267’nin kabul/yayım ayrımı; Rockefeller katkısının varlığı; Sağun’un ilk müdürlüğü; Çin yardımında Milletler Cemiyeti’nin aracılığı; Türk kaydında hacim birimi; 1942 tifüs üretimi; 1996 DBT duruşu; 1997/98 ayrımı; 2011’de Başkanlığın hukuken kaldırılması. |
+| Tek doğrudan kaynak veya tek veri zinciriyle kalan | 7 | Rockefeller ödeneğinin tam tutarı; ilk haftanın 100.000 cm³ planı; ilk on bağışın 7,5 milyon doz toplamı; Aralık kupüründeki birikimli sevk toplamı; 1944’ün 10.597 litre tifüs üretimi; Erzincan heyetindeki sekiz ölüm; tetanos modernizasyonunun kesin başlangıç yılı. |
+| Kesin ifadeden çıkarılan veya doğrulanamadı olarak bırakılan | 8 | Bir milyon kesin doz/kişi; Çin’de tam teslim; Filipinler rotası; ayrı Bakanlar Kurulu kararı; tek bir kesin BCG bitiş yılı; “hiç yatırım yapılmadı”; “DSÖ kapattırdı”; 1990’lar fabrika bütçesi. |
+
+Son editoryal karar: Videonun en güçlü cümlesi “Ankara Çin’e aşı gönderdi”; en sağlam tartışma sorusu ise “Standartları karşılamayan hattı durdurmak ayrı, onu yıllar içinde yenileyememek ayrı. Hangisi asıl sorundu?” İlki dönem basınına, ikincisi belgelerin gerçekten izin verdiği ayrım üzerine kurulu.
+
+19) Kaynakça
+
+Sayfa numarası olmayan web yayınlarında cilt/sayı/sayfa yazılmadı. “Okudum”, belirtilen sayfanın, taramanın veya ilgili bölümün erişilip incelendiğini; “aktarım”, asıl belgenin ayrıca okunmadığını gösterir.
+
+Dönem belgeleri ve mevzuat
+
+- TBMM. 1928. Türkiye Cumhuriyeti Merkez Hıfzıssıhha Müessesesi Hakkında Kanun, no. 1267, kabul 17 Mayıs, Resmî Gazete 27 Mayıs, sayı 899; TBMM Kanunlar derlemesi, s. 210–211. Tarama — okudum
+- T.C. 1940. Türkiye Cumhuriyeti Merkez Hıfzıssıhha Müessesesinin Teşkiline Dair Kanun, no. 3959, kabul 30 Aralık 1940; Resmî Gazete 4 Ocak 1941, sayı 4703, s. 266–267. Bakanlık metni — okudum; yayım künyesi Yıldırım’dan
+- T.C. 2011. Sağlık Bakanlığı ve Bağlı Kuruluşlarının Teşkilat ve Görevleri Hakkında Kanun Hükmünde Kararname, 663, Resmî Gazete, 2 Kasım, sayı 28103 mükerrer, m. 1, 26, 58; geçici m. 3, 4, 8. Özgün yayım — okudum
+- Sıhhat ve İçtimaî Muavenet Vekâleti; Hulusi Alataş imzalı. 27 Temmuz 1938. Çin Sıhhat Dairesince istenilen kolera aşısı hakkında. Genel no. 191, özel no. 14715, BCA 30-10-0-0 / 257-728-14, dosya eki 434 A. Bir sayfalık belge taraması — okudum
+- The Rockefeller Foundation. Annual Report 1931, s. 113, 156–157, 328; proje RF 29010. Vakıf yıllık raporu — ilgili kayıtları okudum
+- The New York Times. 23 Temmuz 1938. “China Gets Her Vaccine; Plea for 6,000,000 Doses to Fight Cholera Brings 7,500,000”, s. 3. Dönem metni — okudum
+- Türk Sözü. 3 Ağustos 1938. Çin’e kolera aşısı gönderilmesi haberi, s. 1. İstanbul Üniversitesi nüshası — okudum
+- Son Posta. 30 Temmuz 1938, s. 3. Yalnız sayfa özetini okudum
+- Cumhuriyet / Anadolu Ajansı. “Çine kolera aşısı gönderiyoruz”, 15 Aralık 1938, s. 9 olarak künyeleniyor. Kupür — okudum · Tarih ve sayfa: Sinan Meydan, 17 Ocak 2021, aktarım
+- Erzin, Niyazi; Balkan, Orhan Hulusi. 1948. “1947 Mısır kolera epidemisi ve yurdumuzda buna karşı alınan tedbirler”, Türk İjiyen ve Tecrübi Biyoloji Dergisi, 8(1), s. 37–51. Aynı yazarlar, 1949. “Refik Saydam Merkez Hıfzıssıhha Müessesesi Faaliyeti Hakkında (1933–1948)”, aynı dergi, 9(1), s. 8–38. İkisi de aktarım: Yıldırım, 2024
+
+Akademik araştırmalar, kurum yayınları ve karşılaştırmalar
+
+- Yıldırım, Nuran. 2024. “Merkez Hıfzıssıhha Müessesesi/Refik Saydam Hıfzıssıhha Merkezi Başkanlığı, Aşı ve Serum Üretimi”, Yeni Tıp Tarihi Araştırmaları, 29, s. 64–87. Tam metin — okudum · Künye. Aynı yazar, 2023. “Türkiye’de çiçek aşısı üretimi, 1840–1980”, Türk Hijyen ve Deneysel Biyoloji Dergisi, 80(3), s. 387–406. Özet — okudum
+- İnce, Fatma; Evcil, Fatma Yüce. 2020. “Arşiv Belgeleri Işığında Türkiye’nin Salgın Tedbirleri: Kolera Örneği (1924–1973)”, Süleyman Demirel Üniversitesi Tıp Fakültesi Dergisi, 27(3), s. 393–401, DOI 10.17343/sdutfd.711317. Okudum
+- Kantar, Seda. 2026. “Çiçek Aşısı ve Osmanlı Devleti’nden Türkiye Cumhuriyeti’ne Uygulanma Yöntemleri”, Van Yüzüncü Yıl Üniversitesi Sosyal Bilimler Enstitüsü Dergisi, 71, s. 104–114, DOI 10.53568/yyusbed.1752251. Okudum
+- Töre, Orhan. 2021. “Osmanlı’dan Cumhuriyet’e Bulaşıcı Hastalıklarla Savaşım”, Klimik Dergisi, çevrimiçi metin, 27 Nisan. Okudum
+- Kılınç, Kıvanç. 2010. The Central Institute of Hygiene: Modernism and Gender in Early Republican Turkey, Rockefeller Archive Center araştırma raporu, s. 1–5. Okudum · Goethe-Institut. Refik Saydam Hıfzıssıhha Enstitüsü, mimarlık dosyası, tarihsiz. Okudum
+- Nazlıer, Yağız Fatih; Özelçi, Pervin; Kılıç, Rüya; Kara, Ateş. 2023. “Tıp Tarihimizden Portreler: Dr. Reşat Rıza (Kor) (1877–1941)”, Çocuk Enfeksiyon Dergisi, 17(3), s. 209–215; İngilizce sürüm s. e215–e221, DOI 10.5578/ced.20239713. İngilizce sürümü okudum
+- Karatepe, Mustafa. 2008. “I. Dünya Savaşı Yıllarında Tifüs Aşısının Uygulanmasında Türk Hekimlerinin Rolü”, Mikrobiyoloji Bülteni, 42(2), s. 301–313. Okudum
+- Sarı, Mustafa. 2024. “Epidemic Diseases During the World War I and Dr Server Kamil Tokgöz”, Journal of Medical Biography, 32(3), s. 318–328, DOI 10.1177/09677720231196571. Özeti okudum · Etker, Şeref. 2017. Kafkas Cephe-i Harbinde Lekeli Humma yayın değerlendirmesi, Osmanlı Bilimi Araştırmaları, 18(2), s. 134–137. Okudum
+- Özer, Sevilay. 2015. “II. Dünya Savaşı Yıllarında İstanbul’da Tifüs”, Çağdaş Türkiye Tarihi Araştırmaları Dergisi, 15(30), s. 171–201. Okudum · Çakmak, Fevzi. 2023. “Cumhuriyet Türkiyesi’nin Sağlık Politikası ve Uygulamaları (1923–1973)”, Avrasya Uluslararası Araştırmalar Dergisi, Cumhuriyetin 100. Yılı özel sayısı, s. 324–353, DOI 10.33692/avrasyad.1332688. Okudum
+- Bulut, Vedat. 2021. “Tarihsel Süreçte Türkiye’de Aşı Üretimi”, Hekim Sözü, İstanbul Tabip Odası, çevrimiçi sürüm. Okudum · Aydın, Sabahattin. “Bir Yanılsamanın Hikâyesi: Hıfzıssıhha Merkezini Kim Kapattı?”, Sağlık Düşüncesi ve Tıp Kültürü, 64, s. 82–84; erişilen PDF kesitinde yayım yılı doğrulanmadı. Okudum
+- Sağlık Düşüncesi ve Tıp Kültürü. Kış 2022. “‘Cumhuriyetin Sağlık Mimarı’ Refik Saydam ve Merkez Hıfzıssıhha Enstitüsü”, 61, s. 10–11; erişilen metinde yazar adı doğrulanmadı. Okudum · Türk Tabipleri Birliği Merkez Konseyi. Yeni Hıfzıssıhha Projesi üzerine açıklama, 2022 bağlamlı. Okudum
+- Alacadağlı, Esmeray. 2016. “Sağlık Hizmetlerinde Yeniden Yapılanma ve Sağlık Hizmetlerinde Etkinlik”, Journal of Emerging Economies and Policy, c. 1, Aralık. Okudum · Öztek, Zafer, katkı. Hıfzıssıhha Müessesesi Kuruldu, son güncelleme 6 Nisan 2024. Okudum
+- Hindistan Parlamentosu, Sağlık ve Aile Refahı Daimî Komitesi. 2010. Forty-Third Report, 4 Ağustos, özellikle s. 7–16, 28–31. Okudum · Rigsrevisionen. Ocak 2018. Report on the Sale of the Vaccine Production of the State-owned Statens Serum Institut, 8/2017, s. 1–3. Okudum · Statens Serum Institut. Ocak 2017. “The Danish State’s Vaccine Production Business Has Now Been Divested”, EPI-NEWS, 3/2017. Okudum
+- Sierra, G. V. ve diğerleri. 1991. “Vaccine Against Group B Neisseria meningitidis: Protection Trial and Mass Vaccination Results in Cuba”, NIPH Annals, 14(2), s. 195–207, tartışma 208–210. Özeti okudum · Drain, Paul K.; Barry, Michele. 2015. “Implications of Repealing the Cuban Embargo for US Medicine and Public Health”, Annals of Internal Medicine, 163(8), s. 637–638. İlgili bölümü okudum
+
+Genspark Derin Araştırma Raporu — Model: Bu oturumda model adı belirtilmemiştir.

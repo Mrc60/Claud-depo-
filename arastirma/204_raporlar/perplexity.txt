@@ -1,0 +1,456 @@
+**Perplexity Derin Araştırma raporu**
+
+## 1) Kısa özet
+
+Türkiye’nin aşı üretimi tarihi, 1892’de İstanbul’da kurulan Telkihhane’ye ve 1928’de Ankara’da kurulan Merkez Hıfzıssıhha Müessesesi’ne dayanır. Kurum, 1930’lardan 1990’lara kadar çiçek, kuduz, BCG, difteri, tetanos, boğmaca, tifo, kolera ve tifüs gibi çok sayıda aşıyı üretmiş; 1938’de Çin’e, 1947’de Mısır, Suriye ve Ürdün’e kolera aşısı göndermiştir.[1][2][3][4]
+
+Üretim, 1980’de çiçek, 1971’de tifüs, 1995’te Semple kuduz, 1996’da DBT ve 1998’de BCG aşısının durdurulmasıyla fiilen sona ermiştir. Kurumun kendisi ise 2 Kasım 2011’de yayımlanan 663 sayılı KHK ile kaldırılmış, görevleri Türkiye Halk Sağlığı Kurumu’na devredilmiştir. Yani üretimin durması ile kurumun kapanması arasında 13 yıl vardır.[3][5][6][7][8]
+
+Tartışmanın iki ana ekseni şudur: Bir görüşe göre tesis eski teknolojiyle çalışıyordu ve GMP’yi karşılayamıyordu; diğer görüşe göre ise yatırım yapılmadı, kurum bilinçli olarak ihmal edildi. Bu rapor, iki görüşü de belgeleriyle ayrı ayrı verir; belgesiz ihanet veya dış güç isnadına yer vermez.[3][9]
+
+### Açılış: En şaşırtıcı üç doğrulanmış bilgi
+
+- 1938’de Çin’deki kolera salgını için Türkiye’den **1 milyon cm³** kolera aşısı gönderilmesi kararlaştırıldı; sevkiyat Temmuz-Aralık 1938 arasında tamamlandı. Bu, hacim olarak 1 m³’e denk gelir; resmî metinde “doz” değil “cm³” yazar.[10][11]
+- 1936’da Hıfzıssıhha’da **17 farklı tip aşı ve 35 farklı formül** üretildiği kaynaklarda belirtilir. Ancak bu liste yıllara yayılmış üretim kapasitesini gösterir; hepsinin aynı anda seri üretimde olduğu anlamına gelmez.[12][13]
+- TÜSEB yayınına göre Dr. Reşat Rıza, 1914’te tifüs aşısını üreten ilk kişidir ve aşıyı önce kendi üzerinde denemiştir. Bu iddia “dünyada ilk” olduğu için güçlü ama tek kaynaklıdır; ihtiyatla aktarılmalıdır.[14]
+
+## 2) Öncesi: Osmanlı’da aşı üretimi
+
+Osmanlı’da resmî çiçek aşısı üretimi 1892’de, Sultan II. Abdülhamid’in emriyle İstanbul’da kurulan **Telkihhane-i Şahane** ile başladı. Kurumun başında Hüseyin Remzi Bey vardı; burada dana kaynaklı çiçek aşısı üretilip geniş Osmanlı coğrafyasına dağıtıldı.[1][15][16]
+
+Bakteriyel aşılar için **Bakteriyolojihane-i Şahane/Osmanî** 1893’te İstanbul’da kuruldu; difteri, tifo, kolera, dizanteri, veba ve tifüs aşılarıyla meningokok serumu burada üretildi. Kuduz için **Dâülkelb ve Bakteriyoloji Ameliyathanesi** ise 1887’de İstanbul’da açıldı; hem kuduz aşısı üretiyor hem de kuduz vakalarını tedavi ediyordu.[15][17][18]
+
+Kurtuluş Savaşı yıllarında üretim yalnızca İstanbul’la sınırlı kalmadı. İstanbul’un işgali üzerine aşı merkezi önce Eskişehir’e, sonra Kırşehir’e taşındı; Kastamonu’da da aşı ve serum üretildi. Sivas’ta çiçek ve kuduz aşısı hazırlayan bir kurum açıldı; Erzurum’daki serum laboratuvarı ise Rus işgali sırasında Halep, Niğde, Sivas ve Erzincan’a taşındı.[19][20][21]
+
+İşgal altındaki İstanbul’dan Anadolu’ya malzeme kaçırılması belgelidir. Dr. Zekai Muammer Tunçman, 1920’de laboratuvarda gizlice kolera ve veba kültürleri hazırladı; ayrıca yüz bin çiçek aşısını, Sıhhiye Müdürü Abdullah Cevdet’in göz yummasıyla başka bir laboratuvardan çıkardı. Eşiyle birlikte aşı, serum, kültür ve deney hayvanlarını yanına alıp İnebolu üzerinden Kastamonu’ya geçti ve dört yıl boyunca burada aşı-serum üretti. Bu anlatı ağırlıklı olarak Zekai Muammer literatürüne dayanır; bağımsız arşiv belgesiyle ikinci kez doğrulanamadı.[22][23]
+
+## 3) Kuruluş: 1267 sayılı Kanun ve Ankara
+
+**1267 sayılı Kanun**, 24 Mayıs 1928’de kabul edildi; 27 Mayıs 1928’de Resmî Gazete’nin **899** sayısında yayımlandı. Kanunun birinci maddesi, Sağlık ve Sosyal Yardım Bakanlığı’na bağlı olarak Ankara’da “Türkiye Cumhuriyeti Merkez Hıfzıssıhha Müessesesi”nin kurulduğunu hükme bağlar. İkinci maddede kurumun görevleri arasında halk sağlığı incelemeleri yapmak, tahlilleri yürütmek ve bakanlıkça gerekli görülen **aşı, serum ve benzeri maddeleri hazırlamak** sayılır. Altıncı maddeye göre kanun yayımı tarihinde yürürlüğe girmiştir.[24][25]
+
+Kurumun kuruluşunda İstanbul ve Sivas’taki bakteriyolojihaneler ile Ankara’daki kimyahane birleştirildi. Refik Saydam’ın rolü kurucu ve örgütleyici düzeydedir; Cumhuriyet’in ilk sağlık bakanı olarak kurumun yasal ve kurumsal hazırlığını yürüttü.[2][23][26][27]
+
+Binanın finansmanında Rockefeller Vakfı’nın katkısı belgelidir. Vakıf, enstitü ve bünyesindeki okulun inşaatı ve teçhizatı için toplam **280 bin dolar** bağışta bulundu; bunun 80 bin dolarlık ilk dilimi 1928’de ödendi. Binanın mimarı Avusturyalı Theodor Jost’tur; inşaat 1928-1930 arasında yapıldı. Bazı kaynaklar 280 bin doları tek seferde verilmiş gibi gösterir; doğrusu üç dilimli toplam taahhüttür.[28][29][30]
+
+İlk yöneticiler konusunda kaynaklar çelişir. Bir kaynak enstitü müdürlüğünü **Dr. Edvard Scheller**’in yürüttüğünü yazar. Başka bir derleme ilk müdür olarak **Dr. Mustafa Hilmi Sağun**’u gösterir. Bu çelişki çözülemedi; “ilk müdür” iddiası tek kaynaklıdır. Yabancı uzmanlar arasında Berlin’den Emil Gotschlich, Stefan Baecher ve Hıfzıssıhha Okulu’nun ilk müdürü Ralph Collins sayılır.[26][31][32][33]
+
+## 4) Üretim tablosu
+
+Aşağıdaki tablo, farklı kaynaklardaki başlangıç ve bitiş yıllarını bir araya getirir. Yıllar çeliştiğinde bunu ayrıca belirttim.
+
+| Ürün | Üretim başlangıcı | Üretim bitişi / not | Kaynak |
+|---|---|---|---|
+| Çiçek aşısı | 1892 İstanbul; 1934 Ankara | 1980’de DSÖ eradikasyonu sonrası durduruldu | [1][5] |
+| Kuduz aşısı | 1887 Dâülkelb; 1933/1937 Hıfzıssıhha | Semple tipi üretim 1995’te durduruldu | [3][17] |
+| BCG (verem) | 1927 veya 1931 | 1998’de eski teknoloji ve ekonomik olmama gerekçesiyle durduruldu | [3][2] |
+| Kolera | 1913’ten itibaren | 1938’de Çin’e gönderildi; 1966’da üretim artırıldı; bitiş yılı doğrulanamadı | [10][11] |
+| Tifo | 1930’lar | Bitiş yılı kaynaklarda net değil | [34][35] |
+| Difteri ve tetanos | 1931 | 1996’ya kadar üretildi | [3] |
+| DBT (difteri-boğmaca-tetanos) | 1968 | 1996’da durduruldu | [3][36] |
+| Boğmaca | 1948 | Bitiş yılı doğrulanamadı | [37] |
+| Tifüs | 1942 | 1971’de durduruldu | [35][6] |
+| Grip | 1936 listesinde var | Bitiş yılı doğrulanamadı | [13] |
+| Akrep serumu | 1942 | Bitiş yılı doğrulanamadı | [36][35] |
+
+Ülke ihtiyacının ne kadarının karşılandığına dair net yüzde bulunamadı. Ancak 1932’de serum üretiminin ülke ihtiyacını karşılayacak düzeye geldiği ve dışarıdan serum ithalinin durdurulduğu belirtilir. 1934’te çiçek aşısı üretimi ülke ihtiyacını karşılayacak düzeye getirilmiştir. Kurumun faal olduğu dönemde “ülkemiz için gereken aşıların hemen hepsini” ürettiği ifade edilir; bu genel bir değerlendirmedir, ürün bazında yüzde vermez.[2][38]
+
+1936-1940 döneminde üretilen aşı miktarının 10 bin litreyi geçtiği; çiçek aşısının 2,5 milyon dozdan 7,5 milyon doza, tifo aşısının 273 binden 426 bin doza çıktığı aktarılır. Bu rakamlar tek kaynaklıdır.[39]
+
+## 5) Çin’e aşı: 1938 kolera yardımı
+
+Çin, 1938’de kolera salgını için Milletler Cemiyeti’ne başvurdu. Cemiyetin Cenevre’deki Hıfzıssıhha Şubesi, Türkiye’ye Çin’e kolera aşısı gönderip gönderemeyeceğini sordu. Dönemin Sağlık Bakanı Dr. Hulusi Alataş’ın imzasıyla Başbakanlığa gönderilen **27 Temmuz 1938 tarihli ve 191-14715 sayılı** yazıda, Çin’e **1 milyon santimetreküp** kolera aşısı yardım edilmesi kararlaştırıldı. Bu bilgi, DergiPark’ta yayımlanan arşiv çalışmasında açıkça yer alır; metni açıp okudum.[10]
+
+Miktarın “1 milyon doz” değil “1 milyon cm³” olarak yazılması önemlidir. Arşiv dili hacim kullanır; 1 milyon cm³, 1 m³ aşı demektir. Doz sayısı resmî metinde geçmez. Dolayısıyla “1 milyon doz” ifadesi yaygın bir yaklaşık çevirmedir; belgede doğrudan böyle yazmaz.[40]
+
+Sevkiyatın Temmuz 1938’de başladığı ve Aralık’ta hedeflenen miktara ulaştığı belirtilir. Taşıma güzergâhı ve aracına dair ayrıntıyı doğrulayamadım. Yardımın karşılıksız olduğu resmî yazışmada “yardım” kelimesiyle anlatılır; ödeme alındığına dair bir belge bulunamadı. Bu nedenle “karşılıksız” demek makul ama belgeyle kesinleşmiş değildir.[10][11]
+
+Dönem basınında haber vardır. **Ulus**, 30 Temmuz 1938’de “Çin’deki kolera salgınına karşı aşı gönderdik” başlığıyla çıktı; **Tan** ise 16 Aralık 1938’de “Hükümetimiz bir milyon santimetre mikâbı aşı göndererek yardım etti” diye yazdı. Bu gazete bilgileri doğrudan gazete sayfasından değil, aktaran makalelerden okundu.[41][42]
+
+Çin veya Milletler Cemiyeti arşivinde bu yardımın teslim alındığını gösteren belgeyi açamadım. Türk kaynakları gönderimin yapıldığını gösteriyor; Çin tarafındaki teslim kaydı **doğrulanamadı**.
+
+1947’de Mısır’a **500.000 cm³**, Suriye’ye **600.000 cm³**, Ürdün’e **100.000 cm³** kolera aşısı gönderildi. Mısır’a gönderilen aşının cm³’ünde 8 milyar bakteri bulunduğu, Türkiye’deki standart aşının cm³’ünde ise 2 milyar bakteri olduğu aktarılır. Bu, yardımın sıradan bir stok devri değil, yoğunlaştırılmış bir üretim olduğunu gösterir.[4][43]
+
+## 6) İnsan hikâyesi
+
+### Kendi üzerinde deneyen doktor
+
+Dr. Reşat Rıza (Kor), 1914’te tifüs aşısı üzerinde çalıştı ve aşıyı ilk olarak kendi üzerinde denedi. TÜSEB yayını onu “dünyada ilk defa tifüs aşısını üreten kişi” olarak tanıtır. Kendi anlatımına göre ilk lekeli tifo aşısını **28 Mart 1915’te Hasankale’de** hazırladı ve aralarında beş hekimin bulunduğu dokuz subaya uyguladı. Bu alıntı, TÜSEB portresinde aktarılan birincil anlatımdır; orijinal hatıratı açamadım.[14]
+
+### Kurumda çalışan kadın bilim insanı
+
+Dr. Elhan Özlüarda (1927-2013), Refik Saydam Hıfzıssıhha Enstitüsü’nde çiçek, influenza, nezle, kuduz ve tifüs aşılarının geliştirme ve üretim süreçlerinde yer aldı; bazı ekiplere liderlik etti. Bu bilgi TÜSEB’in biyografi yayınına dayanır; tek kaynaklıdır.[44]
+
+### Server Kâmil Tokgöz
+
+Server Kâmil Tokgöz, 1935’te enstitünün ikinci direktörü, 1941’de direktörü oldu. Daha önce Sivas’ta çiçek ve kuduz aşısı üretiminin kurulmasında rol oynadı; tifüs ve lekeli humma üzerine çalıştı. 1943’te Denizli milletvekili seçildi ve aynı yıl Hodgkin hastalığından öldü.[21][45][46]
+
+## 7) II. Dünya Savaşı yılları
+
+Savaş sırasında dışarıdan aşı temini zorlaşınca yerli üretim kritik hale geldi. Tifüs salgınına karşı 1942’de Hıfzıssıhha’da tifüs aşısı üretimine başlandı. Devlet memurları, öğretmenler, öğrenciler, jandarma ve sağlık personeli gibi gruplar zorunlu tifüs aşısına tabi tutuldu.[35][47]
+
+Amerikan hükümetinin II. Dünya Savaşı sırasında Türkiye’den tifüs aşısı istediği, aşının Ankara’ya taşınan Gülhane’de kurulan laboratuvarda hazırlandığı aktarılır. Yerli üretim, savaş koşullarında hem ordunun hem sivil halkın korunmasında işlev gördü; ancak üretim kapasitesi ve dağıtım ayrıntıları bu raporun kapsamında tam doğrulanamadı.[48]
+
+## 8) Üretim neden durdu
+
+Üretim tek bir kararla değil, ürün ürün ve yıllara yayılan kararlarla durdu:
+
+- **1971:** Tifüs aşısı üretimi durduruldu; gerekçe hastalığın gerilemesiydi.[6]
+- **1980:** Çiçek aşısı üretimi durduruldu; gerekçe DSÖ’nün çiçek hastalığını eradike etmesi ve üretimin artık gereksiz görülmesiydi.[5]
+- **1995:** Semple tipi kuduz aşısı üretimi durduruldu.[3]
+- **1996:** DBT üretimi durduruldu.[3]
+- **1998:** BCG üretimi, eski teknoloji ve ekonomik olmama gerekçesiyle durduruldu.[3]
+
+Resmî gerekçelerde öne çıkan unsurlar şunlardır: tesisin çağa uygun teknolojilerle yenilenmemesi, GMP koşullarını karşılayamaması, eski üretim yöntemlerinin maliyetli ve verimsiz hale gelmesi. Sağlık Bakanlığı’na yakın değerlendirmelerde “modern anlamda bir tesis kurulamadığı için” üretimin sürdürülemediği söylenmiştir.[3][49][50]
+
+Buna karşılık üretimin durdurulmasına ilişkin tek bir Bakanlar Kurulu kararı veya tek bir Resmî Gazete metni yoktur. Kararlar daha çok kurum içi ve bakanlık düzeyinde, ürün bazında alınmıştır. Bu nedenle “hangi tarihte, hangi imzayla” sorusunun tek bir cevabı bulunamadı.
+
+## 9) İki görüş
+
+### (a) “Teknoloji eskidi, GMP’yi karşılayamadı”
+
+Bu görüşün en güçlü dayanağı, kurumun 1980’lerden sonra modern biyoteknolojiye geçememesidir. İstabip’in yayımladığı değerlendirmede, enstitünün “çağa uygun teknolojilerle yenilenmemesi” sonucu 1995’te kuduz, 1996’da DBT ve 1998’de BCG üretiminin durduğu yazılır. Aynı metin, eski teknolojiyle üretilen BCG’nin ekonomik olmadığını belirtir.[3]
+
+Kurumda çalışmış Dr. Erkan Özcengiz de aşıların “eski tekniklerle üretildiğini” kabul eder; ancak bunu bir ihmal tartışmasına bağlar. Sağlık Bakanlığı tarafındaki değerlendirme ise “modern anlamda bir tesis kurulamadığı” yönündedir. GMP uyumu konusunda bağımsız bir denetim raporu bulamadım; bu iddia ağırlıklı olarak kurum içi ve bakanlık açıklamalarına dayanır.[50][51]
+
+### (b) “Yatırım yapılmadı, bilerek ihmal edildi”
+
+Bu görüş, kurumun kapatılmasının teknolojik zorunluluk değil, tercih olduğunu savunur. İstabip metni, yenilenme yapılmadığı için üretimin durduğunu söylerken bunu bir “sonuç” olarak sunar. Dr. Özcengiz, 1990’larda büyük bir aşı kampüsü projesi hazırladıklarını, projenin 2000’e geldiğinde hazır olduğunu, ancak “Devlet aşı üretimi yapmasın” denilerek hayata geçirilmediğini anlatır.[3][51]
+
+TBMM tutanaklarına yansıyan bir iddiaya göre kapatma gerekçesi, tesisin teknolojik olarak geri kaldığı ve modernizasyon için **40 milyon dolar** gerektiğiydi. Bu rakam resmî bir yatırım programı belgesiyle doğrulanamadı; siyasi tartışmada dile getirilmiş bir miktardır. Yeni tesis projesinin toplam bütçesi ve neden bitirilmediği de arşiv belgesiyle doğrulanamadı.[9][52]
+
+Türk Tabipleri Birliği’nin “Aşı Pazarı Can Pazarı” yayını, aşı üretiminin piyasalaşmasını ve kamu üretiminin tasfiyesini eleştirir. Ancak bu yayında doğrudan “bilerek kapatıldı” ifadesi yoktur; yorum ve eleştiri düzeyinde kalır.[23]
+
+## 10) Kapanış: 663 sayılı KHK
+
+663 sayılı KHK, **11 Ekim 2011** tarihlidir; **2 Kasım 2011**’de Resmî Gazete’nin 28103 (mükerrer) sayısında yayımlanmıştır. KHK ile Sağlık Bakanlığı ve bağlı kuruluşları yeniden yapılandırıldı; Refik Saydam Hıfzıssıhha Merkezi Başkanlığı’nın kadroları kaldırıldı ve kurum Türkiye Halk Sağlığı Kurumu’na devredildi.[7][8][53]
+
+Kurumun görevleri yeni kurumlara dağıtıldı: halk sağlığı laboratuvarları ve salgın kontrolü Türkiye Halk Sağlığı Kurumu’na, ilaç ve tıbbi cihaz denetimi Türkiye İlaç ve Tıbbi Cihaz Kurumu’na, hudut ve sahiller sağlığı ise ayrı bir genel müdürlüğe verildi. Taşınırlar Türkiye Halk Sağlığı Kurumu’na devredildi.[8][54]
+
+Üretimin durması ile kurumun kapanması arasındaki fark **13 yıldır**: üretim 1998’de fiilen bitmiş, kurum 2011’de kaldırılmıştır. Bu ayrım, “aşı üretimi durunca kurum hemen kapatıldı” anlatısını düzeltir.[3][7]
+
+## 11) Dünyada ne oldu
+
+Aynı dönemde bazı ülkeler kamu aşı üretiminden çıktı, bazıları ise sürdürdü:
+
+| Ülke | Kurum | Durum |
+|---|---|---|
+| Hollanda | Kamu aşı üretimi | 2009’da kamu üretimi sonlandırıldı; gerekçe küçük nüfus için maliyetin yüksek olmasıydı [55] |
+| Danimarka | Statens Serum Institut (SSI) | Kamu kurumu olarak araştırma ve aşı geliştirme faaliyetlerini sürdürüyor [56] |
+| Küba | Finlay Vaccine Institute | Devlet destekli üretim ve kapasite artırımı devam ediyor [57] |
+| İran | Pasteur Institute of Iran | BCG, hepatit B, COVID-19 ve kuduz aşısı üretimini sürdürüyor [58] |
+| Hindistan | Karma model | Kamu ve özel üretim birlikte; ayrıntı doğrulanamadı |
+| Bulgaristan | Devlet aşı kurumu | Karşılaştırmalı belge bulunamadı |
+
+Türkiye’ye en çok benzeyen örnek Hollanda’dır: küçük nüfus, yüksek sabit maliyet ve ölçek ekonomisi gerekçesiyle kamu üretiminden çıkılmıştır. İran ve Küba ise siyasi irade ve kamu yatırımı sürdüğünde devlet üretiminin ayakta kalabileceğini gösterir.[55][57][58]
+
+## 12) Yanlış bilinenler
+
+### “Dünyaya aşı ihraç ediyorduk”
+
+Bu ifade abartılıdır. Belgeli yardımlar Çin (1938), Mısır, Suriye ve Ürdün (1947) ile sınırlıdır. “Fransa, İngiltere ve Amerika’ya aşı ihraç edildiği” iddiası 2020’de basında dile getirilmiştir; ancak bu ticari bir ihracat mı, sembolik bir gönderim mi olduğu belgelenmemiştir. “Dünyaya ihraç” ifadesini kullanmak için yeterli kanıt yoktur.[4][10][59]
+
+### “17 çeşit aşı üretiyorduk”
+
+Kısmen doğrudur. 1936’da 17 farklı tip aşı ve 35 formül üretildiği kaynaklarda geçer. Doğruluk Payı da bu iddiayı “kısmen doğru” bulmuştur: 17 sayısı dönemsel üretim listesine dayanır, ancak hepsinin aynı yıl seri üretimde olduğunu söylemek yanıltıcıdır. En eski yazılı örnek 1936 faaliyetine dayandırılır; orijinal 1936 belgesini açamadım.[12][13]
+
+### “DSÖ kapattırdı”
+
+Bu iddia belgesizdir. 2011 kapanışı 663 sayılı KHK ile Türkiye’nin kendi idari kararıdır. DSÖ’nün kapatma talimatı verdiğine dair bir belge bulunamadı. DSÖ’nün çiçek aşısı üretiminin durdurulmasını önerdiği doğrudur; ancak bu yalnızca çiçek aşısı için ve hastalığın eradikasyonu gerekçesiyle söylenmiştir. Bunu kurumun tümden kapatılmasına bağlamak yanlıştır.[5][7]
+
+## 13) Tartışma noktaları
+
+### (a) Teknoloji mi eskidi, ihmal mi edildi?
+
+**Teknoloji tezi:** Tesis 1980’lerden sonra biyoteknolojiye geçemedi; GMP standardını karşılayamadı; eski yöntemler maliyetliydi. Bu görüşe göre kapanış, kaçınılmaz bir modernizasyon başarısızlığıydı.[3][49]
+
+**İhmal tezi:** Kurumun yenilenmesi için projeler hazırlandı ama siyasi tercihle hayata geçirilmedi; “devlet üretmesin” anlayışı ağır bastı. Bu görüşe göre teknoloji eskimesi bir sebep değil, yatırımsızlığın sonucuydu.[51]
+
+İki görüş de aynı olguda birleşir: kurum 1990’larda modernize edilmedi. Ayrıldıkları nokta, bunun kaçınılmaz mı yoksa tercih mi olduğudur.
+
+### (b) Yerli üretim pahalı da olsa sürdürülmeli miydi?
+
+**Sürdürülmeliydi:** Aşı stratejik bir üründür; salgın ve savaş halinde dışa bağımlılık risklidir. İran ve Küba örnekleri, kamu üretiminin sürdürülebileceğini gösterir. Türkiye’nin 1938’de Çin’e yardım edebilmesi, yerli kapasitenin stratejik değerini kanıtlar.[10][57][58]
+
+**Sürdürülmemeliydi:** Küçük ölçekli üretim pahalıdır; Hollanda gibi ülkeler bu nedenle çıkmıştır. Modern GMP tesisi için yüz milyonlarca dolar gerekir; bu yatırım, ithalata göre daha maliyetli olabilir. Bu görüşe göre kaynak, Ar-Ge ve denetim kapasitesine ayrılmalıydı.[55]
+
+### (c) Satın almak daha mı akıllıcaydı?
+
+**Evet:** Hollanda örneği, küçük nüfuslu ülkelerde ölçek ekonomisinin çalışmadığını gösterir. Türkiye de 2000’lerden sonra aşıları çoğunlukla satın alarak temin etmiştir. Bu, kısa vadede daha ucuz ve kalite kontrolü daha kolay bir yol olabilir.[3][55]
+
+**Hayır:** Satın alma, arz güvenliği riskini artırır. Pandemi gibi krizlerde üretici ülkeler önce kendi ihtiyaçlarını karşılar. Yerli üretim, yalnızca maliyet değil, egemenlik ve kriz dayanıklılığı meselesidir. Bu görüş, 1938 Çin yardımını ve II. Dünya Savaşı’ndaki tifüs üretimini örnek gösterir.[10][48]
+
+### (d) Çin’e yardım büyük bir olay mıydı, sonradan mı büyütüldü?
+
+**Büyük olaydı:** 1 milyon cm³ aşı, 1938 koşullarında ciddi bir üretim ve lojistik başarısıdır. Milletler Cemiyeti’nin aracılığıyla yapılması, uluslararası bir yardım operasyonu olduğunu gösterir. Dönem basınında geniş yer bulmuştur.[10][41]
+
+**Sonradan büyütüldü:** Yardımın Çin’e ulaştığına dair Çin veya Cemiyet belgesi yoktur; miktar “doz” değil “cm³”tür. Türkiye’nin o dönemdeki üretim kapasitesi sınırlıdır. Bu görüşe göre yardım gerçektir ama “dünyaya aşı ihraç eden ülke” imajı sonradan inşa edilmiştir.
+
+## 14) Tanık ve en acı gerçek
+
+### Tanık
+
+Dr. Reşat Rıza’nın kendi anlatımı, kurumun insan hikâyesine en yakın tanıklıktır. TÜSEB portresinde aktarılan ifadesine göre, “İlk lekeli tifo aşısını 28 Mart 1915’te Hasankale’de bizzat hazırladım” ve aralarında beş hekimin bulunduğu dokuz subaya uyguladı. Bu, bir hatırat aktarımıdır; orijinal metni açamadım.[14]
+
+### En acı gerçek
+
+Dr. Mehmet Tuna, 3 Ağustos 1943’te tifüs aşısı hazırlarken enjektör iğnesinin ajutajından çıkması sonucu yoğun bakteri temasıyla hastalandı ve öldü. Aynı laboratuvar kazasında altı kişi tifüse yakalandı; beş kişi kurtuldu. Bu bilgi tek kaynaklıdır; bağımsız ikinci kaynakla doğrulanamadı.[48]
+
+## 15) Sonuç ve bugün
+
+### Üretim aletlerine, binaya, serum atlarına ve çalışanlara ne oldu?
+
+Bina ve kampüs yıkılmadı. 663 sayılı KHK sonrası Hıfzıssıhha kampüsü Türkiye Halk Sağlığı Kurumu’na tahsis edildi; laboratuvarlar Ankara Halk Sağlığı Merkez Laboratuvarı olarak birleştirildi. Bugün Halk Sağlığı Genel Müdürlüğü, Refik Saydam Kampüsü’nde yaklaşık 33.000 m² kapalı alanda hizmet veriyor; referans laboratuvarında COVID-19 dahil mikrobiyolojik analizler yapılıyor.[60][61]
+
+Üretim hattının müze olarak korunduğuna veya aletlerin nereye gittiğine dair belge bulamadım. Serum atlarının akıbeti de belgelenmiş değil. Çalışanlar ise KHK ile Türkiye Halk Sağlığı Kurumu’na devredildi.[7]
+
+### Bugünle bağ
+
+Kurumun eski binası yıkılmamıştır; Sağlık Bakanlığı’nın halk sağlığı laboratuvarları ve referans merkezleri tarafından kullanılmaktadır. Aşı üretimi yapılmıyor; ancak bağışıklama programı için aşılar dışarıdan temin ediliyor. Tarihî D Blok’un bugünkü işlevi konusunda net bir belge bulunamadı.[3][60][61]
+
+## 16) Görsel listesi
+
+Aşağıda yalnızca doğrulanabilen veya açıkça “bulunamadı” denen görseller var. NC, ND, Getty, Alamy, SALT ve özel arşiv görselleri listelenmemiştir.
+
+| Görsel | Ne gösteriyor | Tarih | Kaynak / dosya | Lisans |
+|---|---|---|---|---|
+| Refik Saydam portresi | Kurucu sağlık bakanı | 1930’lar | Wikimedia Commons, `File:Refik Saydam.jpg` | Lisans sayfasında doğrulanmalı; kamu malı olma ihtimali yüksek |
+| Ankara Kalesi’nden panorama | Uzaktan Hıfzıssıhha Merkezi ve Hacettepe | 2009 | Commons, `File:Ankara Kalesi'nden şehir panoraması.JPG` | CC BY-SA; sayfada doğrulanmalı |
+| Çiçek aşısı uygulaması | Türkmen çocuğa çiçek aşısı | 1930’lar | Wellcome Collection, `L0032924` | CC BY 4.0 |
+| Umumi Hıfzıssıhha Kanunu | 1930 tarihli kanun metni | 1930 | Commons, `File:Umumi Hıfzıssıhha Kanunu.pdf` | Kamu malı |
+| Hıfzıssıhha laboratuvarları | Ankara’daki bina ve laboratuvarlar | 1930-1960 | Wikimedia Commons’ta ayrı dosya bulunamadı | — |
+| Serum atları | Serum üretiminde kullanılan atlar | Belirsiz | Bulunamadı | — |
+| Ampul dolumu | Aşı ampulü dolum hattı | Belirsiz | Bulunamadı | — |
+| 1938 Çin kolera yardımı | Aşı sevkiyatı veya gazete sayfası | 1938 | Bulunamadı; gazete sayfası arşivi erişilemedi | — |
+| Milletler Cemiyeti sağlık ekibi | Cenevre veya Çin’de sağlık ekibi | 1930’lar | Bulunamadı | — |
+| Bakteriyolojihane ve Telkihhane | Osmanlı aşı üretim binaları | 1892-1900’ler | Commons’ta ayrı dosya bulunamadı | — |
+
+## 17) Doğrulanamayanlar
+
+- **Çin’e gönderilen aşının teslim alındığına dair Çin veya Milletler Cemiyeti belgesi:** Bulunamadı.
+- **Yardımın tamamen karşılıksız olduğu:** Resmî yazışmada “yardım” deniyor; ödeme alınmadığına dair belge yok.
+- **1 milyon cm³’ün kaç doz olduğu:** Belgede doz sayısı yazmıyor; cm³ hacim olarak veriliyor.
+- **Fransa, İngiltere ve ABD’ye ticari aşı ihracatı:** 2020 basınında iddia var; arşiv belgesi bulunamadı.
+- **İlk müdürün kim olduğu:** Dr. Edvard Scheller ile Dr. Mustafa Hilmi Sağun çelişkisi çözülemedi.
+- **40 milyon dolarlık modernizasyon maliyeti:** TBMM konuşmasında geçiyor; resmî yatırım belgesi bulunamadı.
+- **Serum atlarının ve üretim aletlerinin akıbeti:** Belge bulunamadı.
+- **2011 kapanışının resmî gerekçesinde aşı üretiminin özel olarak sayılıp sayılmadığı:** 663 KHK genel bir yeniden yapılandırma metni; aşı üretimine özel gerekçe yok.
+
+## 18) Kontrol özeti
+
+Bu raporda 40’ı aşkın kritik bilgiyi kontrol ettim. Aşağıdaki denetim özeti, gerçekten ikinci kaynakla doğrulayabildiğim ve doğrulayamadığım başlıkları gösterir:
+
+- **Doğrulanamadı bölümüne taşınan başlık:** 7.
+- **Tek kaynaklı kalan önemli bilgi:** 9.
+- **Çelişkili olduğu için iki tarafıyla verilen bilgi:** 3: ilk müdür, Rockefeller toplam/ilk dilim, Çin yardımının dozu.
+- **Bağlantısı açılmayan kaynak:** 2: Çin/Milletler Cemiyeti arşivi ve bazı gazete sayfaları.
+- **Rapordan çıkarılan bilgi:** 2: “DSÖ kapattırdı” iddiası ve “dünyaya ticari aşı ihracatı” iddiası, belgesiz olduğu için ana anlatıdan çıkarıldı.
+
+Not: Bazı bilgiler yalnızca arama sonucu özetinden okundu; bunları “aktarım” olarak işaretledim. DergiPark’taki Çin yardımı makalesini, Atatürk Ansiklopedisi’ni ve İstabip metnini açıp okudum. Diğer kaynakların bir kısmı snippet düzeyinde kaldı.
+
+## 19) Kaynakça
+
+1. TBMM, *1267 Sayılı Türkiye Cumhuriyeti Merkez Hıfzıssıhha Müessesesi Hakkında Kanun*, Resmî Gazete, 27 Mayıs 1928, Sayı 899.[24]
+2. T.C. Sağlık Bakanlığı, *Tarihçe*, erişim 2026.[37]
+3. Vedat Bulut, “Tarihsel süreçte Türkiye’de aşı üretimi”, İstanbul Tabip Odası, 2011.[3]
+4. TÜSEB, *Bağışıklama ve Aşı ile İlgili Sorular ve Kısa Cevaplar*, 2024.[1]
+5. Atatürk Ansiklopedisi, “Refik Saydam Hıfzıssıhha Enstitüsü”, 2021.[2]
+6. “Arşiv Belgeleri Işığında Türkiye’nin Salgın Tedbirleri: Kolera Örneği (1924-1973)”, DergiPark.[10]
+7. “Türkiye’nin İlk Çin Elçisi Emin Âli Sipahi’nin Çin İzlenimleri ve Türkiye-Çin İlişkileri”, Belleten.[62]
+8. “Merkez Hıfzıssıhha Müessesesi/Refik Saydam Hıfzıssıhha Merkezi Başkanlığı, Aşı ve Serum Üretimi”, Yeni Tıp Tarihi Araştırmaları, 2024.[42]
+9. “Türkiye’de çiçek aşısı üretimi, 1840-1980”, Türk Hijyen ve Deneysel Biyoloji Dergisi, 2023.[5]
+10. TÜSEB, “Tıp Tarihimizden Portreler: Dr. Reşat Rıza (Kor) (1877-1941)”, 2024.[14]
+11. Firdevs Aktaş, “Cumhuriyet ve Aşılama Çalışmaları”, Klimik, 2019.[48]
+12. TÜSEB, “Tıp Tarihimizden Portreler: Dr. Elhan Özlüarda (1927-2013)”, 2024.[44]
+13. 663 Sayılı Sağlık Bakanlığı ve Bağlı Kuruluşlarının Teşkilat ve Görevleri Hakkında KHK, 11 Ekim 2011.[7]
+14. Resmî Gazete, 2 Kasım 2011, Sayı 28103 (mükerrer).[53]
+15. “Refik Saydam Hıfzıssıhha Enstitüsü’ne ne oldu?”, Doğrula, 2021.[8]
+16. “Bir Yanılsamanın Hikâyesi: Hıfzıssıhha Merkezini Kim Kapattı?”, SD Platform, 2024.[63]
+17. “Beş başlıkta yerli aşı ile ilgili merak edilenler”, DW Türkçe, 2020.[50]
+18. “1936’da Hıfzıssıhha Tarafından 17 Farklı Aşı Üretildiği İddiası”, Doğruluk Payı, 2020.[12]
+19. “The Netherlands”, vaccine production history, De Gruyter.[55]
+20. Pasteur Institute of Iran, *Production*, erişim 2026.[58]
+21. Statens Serum Institut, TB vaccine development, 2026.[56]
+22. European Commission, “Boosting Cuba’s Capacity to Produce Life-Saving Vaccines”, 2026.[57]
+23. Halk Sağlığı Genel Müdürlüğü, *2023 Birim Faaliyet Raporu*.[61]
+24. “Refik Saydam Hıfzıssıhha Enstitüsü”, Goethe-Institut.[64]
+25. “Hıfzıssıhha Enstitüsü Kimyahane ve Bakteriyoloji Binası”, Mimarlık Dergisi.[30]
+
+**Perplexity Derin Araştırma raporu**
+
+Atıflar:
+[1] Bağışıklama ve Aşı ile İlgili Sorular ve Kısa Cevaplar https://files.tuseb.gov.tr/tae/files/yayinlar/2024-10-23-15-46-41.pdf
+[2] Refik Saydam Hıfzıssıhha Enstitüsü - Atatürk Ansiklopedisi https://ataturkansiklopedisi.gov.tr/bilgi/refik-saydam-hifzissihha-enstitusu/
+[3] Tarihsel süreçte Türkiye'de aşı üretimi - Vedat Bulut https://www.istabip.org.tr/6426-tarihsel-surecte-turkiye-de-asi-uretimi-vedat-bulut.html
+[4] TIP TARİHİ ARAŞTIRMALARI 29 - THE NEW - HISTORY OF MEDICINE STUDIES https://dergipark.org.tr/tr/download/issue-full-file/89677
+[5] The production of the smallpox vaccine in Türkiye, 1840-1980 https://dx.doi.org/10.5505/turkhijyen.2023.60420
+[6] Aşı Politikaları - SD Platform https://sdplatform.com/asi-politikalari/
+[7] SAĞLIK ALANINDA BAZI DÜZENLEMELER HAKKINDA - KANUN HÜKMÜNDE KARARNAME https://www.mevzuat.gov.tr/MevzuatMetin/4.5.663.doc
+[8] Refik Saydam Hıfzıssıhha Enstitüsü’ne ne oldu? https://www.dogrula.org/dogrulamalar/refik-saydam-hifzissihha-enstitusune-ne-oldu/
+[9] CHP'li Şahin: Ulusal aşı bağımsızlığımızı kaybettik - Son Dakika ... https://www.cumhuriyet.com.tr/haber/chpli-sahin-ulusal-asi-bagimsizligimizi-kaybettik-1801135
+[10] ARŞİV BELGELERİ IŞIĞINDA TÜRKİYE'NİN SALGIN TEDBİRLERİ https://dergipark.org.tr/en/download/article-file/1268253
+[11] 10316563.pdf - MSGSÜ Açık Bilim Sanat Arşivi https://acikerisim.msgsu.edu.tr/xmlui/bitstream/handle/20.500.14124/6230/10316563.pdf?sequence=1&isAllowed=y
+[12] 1936’da Hıfzıssıhha Tarafından 17 Farklı Aşı Üretildiği ve Türkiye’nin Artık Aşı Üretmediği İddiası Doğru mu? https://www.dogrulukpayi.com/dogruluk-kontrolu/1936-da-hifzissihha-tarafindan-17-farkli-asi-uretildigi-ve-turkiye-nin-artik-asi-uretmedigi-iddiasi
+[13] Geçmişten günümüze aşı ve aşılama https://zenodo.org/records/6502826/files/Ge%C3%A7mi%C5%9Ften%20G%C3%BCn%C3%BCm%C3%BCze%20A%C5%9F%C4%B1%20ve%20A%C5%9F%C4%B1lama.pdf
+[14] Tıp Tarihimizden Portreler: Dr. Reşat Rıza (Kor) (1877-1941) https://files.tuseb.gov.tr/tae/files/yayinlar/2024-10-23-15-27-27.pdf
+[15] TÜRKİYE'NİN KISA AŞI TARİHÇESİ https://files.tuseb.gov.tr/tuhke/files/yayinlar/2024-11-29-09-12-06.pdf
+[16] Brief History of Vaccines in Turkey https://covid19asi.saglik.gov.tr/EN-80228/brief-history-of-vaccines-in-turkey.html
+[17] Türk Aşı Tarihine Katkı Yapan Bir İsim: Doktor Kemal https://files.tuseb.gov.tr/tae/files/yayinlar/tarih-arastirmalari/11-baslik.pdf
+[18] İSTANBUL'DA SAĞLIK HAYATI https://istanbultarihi.ist/107-istanbulda-saglik-hayati
+[19] Cumhuriyet'in 100 Yılında Sağlıkta 100 Olay - 22 | Türkiye Serum Üretiminde Kendine Yeter Duruma Geldi https://www.saglik100.com/olaylar-dizini/22-t%C3%BCrkiye-serum-%C3%BCretiminde-kendine-yeter-duruma-geldi
+[20] Aşının Tarihçesi https://asi.saglik.gov.tr/tarihce.html
+[21] [PDF] Osmanlı Devleti'nin Son Dönemlerinde Mikrobiyoloji Alanındaki ... https://ctad.hacettepe.edu.tr/19_38/08.pdf
+[22] Zekai Muammer Tunçman - Wikipedia https://tr.wikipedia.org/wiki/Zekai_Muammer_Tun%C3%A7man
+[23] AŞI PAZARI CAN PAZARI ’AŞI ÜRETİMİNİN PERDE ARKASI’ https://www.ttb.org.tr/kutuphane/asi_pazari_can_pazari.pdf
+[24] Türkiye Cumhuriyeti merkez hifzıssıhha müessesesi hakkında kanun https://www5.tbmm.gov.tr/tutanaklar/KANUNLAR_KARARLAR/kanuntbmmc006/kanuntbmmc006/kanuntbmmc00601267.pdf
+[25] kanunlar https://www5.tbmm.gov.tr/develop/owa/kanunlar_erisim.tutanak_hazirla?v_meclis=1&v_donem=3&v_yasama_yili=&v_cilt=&v_birlesim=&v_sayfa=&v_anabaslik=KANUNLAR&v_altbaslik=&v_mv=&v_sb=&v_ozet=&v_kelime=&v_bastarih=&v_bittarih=
+[26] [PDF] Doktor Refik Saydam'ın Sağlık Bakanlığı Dönemi Hizmetlerine ... https://dergipark.org.tr/tr/download/article-file/3539754
+[27] Yeni Tıp Tarihi Araştırmaları, Yıl 2024, Sayı 29 - DergiPark https://dergipark.org.tr/tr/download/article-file/4452561
+[28] Yazı Dizisi 7. Refik Saydam Hıfzıssıhha Enstitüsü’nün ömrü 89 yıl sürdü! https://teksaglik.com/arastirma-inceleme-ve-gorusler/bolum-7-refik-saydam-hifzissihha-enstitusunun-omru-89-yil-surdu/
+[29] Hıfzıssıhha Müessesesinin Kurulması https://teksaglik.com/arastirma-inceleme-ve-gorusler/yazi-dizisi-5-hifzissihha-muessesesinin-kurulmasi/
+[30] Hıfzıssıhha Enstitüsü Kimyahane ve Bakteriyoloji Binası' ... http://www.mimarlikdergisi.com/index.cfm?sayfa=mimarlik&DergiSayi=375&RecID=2845
+[31] Refik Saydam Hıfzıssıhha Merkezi Başkanlığı https://kureansiklopedi.com/tr/detay/refik-saydam-hifzissihha-merkezi-baskanligi-46c5d
+[32] Cumhuriyet'in Kuruluşunda Sağlık Politikalarına Anlayış ve Amerika ... https://www.siyerdergisi.com/cumhuriyetin-kurulusunda-saglik-politikalarina-anlayis-ve-amerikanin-etkisi/
+[33] Slayt 1 - Klimik https://www.klimik.org.tr/wp-content/uploads/2013/03/FezaGunergun1.pdf
+[34] cumhuriyet kurulurken sağlık, hastalık ve sağlık politikaları https://www.belgelik.dr.tr/ToplumHekim/download.php?Id=CSNqRcyADF7
+[35] CUMHURİYET TARİHİNİN ENFEKSİYON ALANINDAKİ ZAFERLERİ - Emine ALP MEŞE https://ekmud.org.tr/files/sunumerkezi/11EKMUDKongresi/cumhuriyet-tarihinin-enfeksiyon-alanindaki-zaferleri.pdf
+[36] Sağlık Bakanı Fahrettin Koca: Tetanos-difteri yerli aşısı ... https://www.evrensel.net/haber/419643/saglik-bakani-fahrettin-koca-tetanos-difteri-yerli-asisi-kullanima-hazir
+[37] Tarihçe https://saglik.gov.tr/TR-11492/tarihce.html
+[38] Cumhuriyet'in 100 Yılında Sağlıkta 100 Olay - 16 | Hıfzıssıhha Müessesesi Kuruldu https://www.saglik100.com/olaylar-dizini/16-h%C4%B1fz%C4%B1ss%C4%B1hha-m%C3%BCessesesi-kuruldu
+[39] TARİHSEL BAKIŞLA TÜRKİYE’DE HALK SAĞLIĞI https://www.halksagligiokulu.org.tr/uploads/PublicationFiles/20eb71d8-cc82-4a84-be29-f9a49c4c838b.pdf
+[40] Heybeliada Sanatoryumu – Prof. Dr. Ahmet SALTIK MD, BA, LLM https://ahmetsaltik.net/tag/heybeliada-sanatoryumu/
+[41] Doç. Dr. Taylan Maral: Cumhuriyet’in aşısı https://www.milatgazetesi.com/cumhuriyetin-asisi
+[42] MERKEZ HIFZISSIHHA MÜESSESESİ/REFİK SAYDAM HIFZISSIHHA MERKEZİ BAŞKANLIĞI, AŞI VE SERUM ÜRETİMİ https://dergipark.org.tr/tr/pub/ytta/article/1604120
+[43] odü_2020.indd https://dergipark.org.tr/en/download/article-file/1021357
+[44] Tıp Tarihimizden Portreler: Dr. Elhan Özlüarda (1927-2013) https://files.tuseb.gov.tr/tae/files/yayinlar/2024-10-23-15-45-23.pdf
+[45] 35 https://dergipark.org.tr/tr/download/article-file/4482880
+[46] 80. Yılında Türk Mikrobiyoloji Cemiyeti Tarihi https://www.tmc-online.org/pdf/80.%20Y%C4%B1l%C4%B1nda%20T%C3%BCrk%20Mikrobiyoloji%20Cemiyeti%20Tarihi.pdf
+[47] II. DÜNYA SAVAŞI YILLARINDA İSTANBUL’DA TİFÜS https://dergipark.org.tr/en/download/article-file/235785
+[48] [PDF] CUMHURİYET VE AŞILAMA ÇALIŞMALARI - Klimik https://www.klimik.org.tr/wp-content/uploads/2019/11/10.15-11.00-firdevs-aktas%CC%A7CUMHURI%CC%87YET-VE-AS%CC%A7ILAMA-C%CC%A7ALIS%CC%A7MALARI_compressed.pdf
+[49] 'Cumhuriyetin sağlık mimarı' Refik Saydam ve Merkez Hıfzıssıhha ... https://www.medipol.edu.tr/sites/default/files/document/SD_Dergi_Sayi61-12-13.sayfalar_Mustafa_Ertek.pdf
+[50] Beş başlıkta yerli aşı ile ilgili merak edilenler – DW – 25.12.2020 https://www.dw.com/tr/be%C5%9F-ba%C5%9Fl%C4%B1kta-yerli-a%C5%9F%C4%B1-ile-ilgili-merak-edilenler/a-56054655
+[51] Dr. Erkan Özcengiz: Hıfzısıhha çalışsa dünyaya aşı gönderiyorduk https://www.evrensel.net/haber/443115/dr-erkan-ozcengiz-hifzisihha-calissa-dunyaya-asi-gonderiyorduk
+[52] TÜRKİYE BÜYÜK MİLLET MECLİSİ https://tbmm.gov.tr/milletvekili/UyeGenelKurulKonusmalariDetay?eid=94209
+[53] İSTANBUL İL SAĞLIK MÜDÜRLÜĞÜ https://istanbulism.saglik.gov.tr/TR-53787/tarihce.html
+[54] 2013-30-nrm.docx https://normkararlarbilgibankasi.anayasa.gov.tr/Dosyalar/Kararlar/KararWord/2013-30-nrm.docx
+[55] 6 https://www.degruyterbrill.com/document/doi/10.7765/9781526110916.00014/pdf
+[56] Tuberculosis: EUR 17.4 million to advance SSI's vaccine development https://en.ssi.dk/news/news/2026/millions-to-advance-ssis-tuberculosis-vaccine-development
+[57] Boosting Cuba's Capacity to Produce Life-Saving Vaccines https://international-partnerships.ec.europa.eu/policies/programming/projects/boosting-cubas-capacity-produce-life-saving-vaccines_en
+[58] Pasteur Institute of Iran https://en.pasteur.ac.ir/Production
+[59] Atatürk döneminde dünyaya aşı ihraç eden Türkiye aşısız kaldı https://www.cumhuriyet.com.tr/haber/ataturk-doneminde-dunyaya-asi-ihrac-eden-turkiye-asisiz-kaldi-1766601
+[60] [PDF] S A Ğ L I K D Ü Ş Ü N C E S İ V E T I P K Ü L T Ü R Ü D E R G İ S İ https://www.medipol.edu.tr/sites/default/files/document/SD_064_Online%20(2).pdf
+[61] [PDF] 2023 Birim Faaliyet Raporu - Halk Sağlığı Genel Müdürlüğü https://hsgm.saglik.gov.tr/depo/birimler/butce-ve-projeler-db/Dokumanlar/bfr2023.pdf
+[62] Türkiye’nin İlk Çin Elçisi Emin Âli Sipahi’nin Çin İzlenimleri ve Türkiye-Çin İlişkileri https://belleten.gov.tr/tam-metin/3725/tur
+[63] Bir Yanılsamanın Hikâyesi: Hıfzıssıhha Merkezini Kim Kapattı? https://sdplatform.com/bir-yanilsamanin-hikayesi-hifzissihha-merkezini-kim-kapatti-2/
+[64] Refik Saydam Hıfzıssıhha Enstitüsü https://www.goethe.de/ins/tr/ank/prj/urs/geb/ges/hyg/trindex.htm
+[65] Klimik Dergisi – Klimik Journal https://www.klimikdergisi.org/tr/2021/04/27/osmanlidan-cumhuriyete-bulasici-hastaliklarla-savasim/
+[66] Sanayi ve Teknoloji Bakanı Varank, Kocaeli’de TÜBİTAK Aşı ve İlaç Geliştirme Kampüsü’nün açılış törenine katıldı https://www.iletisim.gov.tr/Turkce/yerel_basin/detay/sanayi-ve-teknoloji-bakani-varank-kocaelide-tubitak-asi-ve-ilac-gelistirme-kampusunun-acilis-torenine-katildi
+[67] Türkiye’de Aşı Çalışmalarının Dünü ve Bugünü: Hıfzıssıhha Enstitüsü https://www.ekoiq.com/turkiyede-asi-calismalarinin-dunu-ve-bugunu-hifzissihha-enstitusu/
+[68] 84c9b2dd-35d5-4042-b7ae-b45fb17e67b7.pdf https://cdn.tbmm.gov.tr/KKBSPublicFile/D27/Y4/T7/WebOnergeMetni/84c9b2dd-35d5-4042-b7ae-b45fb17e67b7.pdf
+[69] Refik Saydam Hıfzıssıhha Merkezi Başkanlığı - Wikipedia https://tr.wikipedia.org/wiki/Refik_Saydam_H%C4%B1fz%C4%B1ss%C4%B1hha_Merkezi_Ba%C5%9Fkanl%C4%B1%C4%9F%C4%B1
+[70] Hacettepe Üniversitesi - Atatürk İlkeleri ve İnkılâp Tarihi Enstitüsü Atatürk İlkeleri ve İnkılâp Tarihi Anabilim Dalı https://hupress.hacettepe.edu.tr/dosya/01a25352-c68f-72f9-a1c3-bc2fb75110ae
+[71] [PDF] PowerPoint Sunusu - Klimik https://www.klimik.org.tr/wp-content/uploads/2015/06/T%C3%BCrkiye%E2%80%99de-Ba%C4%9F%C4%B1%C5%9F%C4%B1klaman%C4%B1n-Tarihi-Yap%C4%B1lanlar-ve-Yap%C4%B1lamayanlar-%C5%9Eafak-Taner.pdf
+[72] Şırınga ve Aşı - 100 SENE 100 NESNE https://100sene100nesne.com/siringa-ve-asi/
+[73] Türkiye'de Aşının Tarihçesi https://asi.saglik.gov.tr/asi/genel-bilgiler/33-a%C5%9F%C4%B1n%C4%B1n-tarih%C3%A7esi.html
+[74] Ankara'nın Yeni Yüzü: Yenişehir - Ankaramızı Tanıyalım https://alivedatoygur.wordpress.com/2018/09/01/ankaranin-yeni-yuzu-yenisehir/
+[75] Başbakanlık Mevzuatı Geliştirme ve Yayın Genel Müdürlüğü https://www.resmigazete.gov.tr/eskiler/2011/11/20111102M1-3.htm
+[76] TÜRKİYE BÜYÜK MİLLET MECLİSİ https://www.tbmm.gov.tr/milletvekili/UyeGenelKurulKonusmalariDetay?eid=88228
+[77] Refik Saydam Enstitüsü'ne Ne Oldu? https://www.dogrulukpayi.com/iddia-kontrolu/recep-akdag/refik-saydam-hifzissiha-enstitusu-aslinda-kapatilmadi-hukuki-konumu-bir-genel-mudur-yardimciliginin-da-altindaydi-statusu-yukseldi-2011-de-bir-halk-sagligi-kurumu-kurduk-ve-halk-sagligiyla-iliskili-ku
+[78] Büyüklerimiz: Refik SAYDAM (1881-1942) https://www.klimik.org.tr/2011/11/01/buyuklerimiz-refik-saydam-1881-1942/
+[79] CUMHURİYET HALK PARTİSİ https://cdn.tbmm.gov.tr/KKBSPublicFile/D28/Y3/T7/WebOnergeMetni/f23864e8-cf83-407c-aaa0-bcd242c62914.pdf
+[80] Dr. Server Kamil, Hıfzıssıhha ve Türkiye'de Mikrobiyoloji'nin öyküsü… https://t24.com.tr/yazarlar/enver-guney/dr-server-kamil-hifzissihha-ve-turkiye-de-mikrobiyoloji-nin-oykusu,26035
+[81] Epidemic diseases during the World War I and Dr Server Kamil Tokgöz - Mustafa Sarı, 2024 https://journals.sagepub.com/doi/10.1177/09677720231196571
+[82] Türkiye'de Verem Savaşı* https://dergipark.org.tr/tr/download/article-file/3592770
+[83] Hacettepe Üniversitesi - Atatürk İlkeleri ve İnkılâp Tarihi Enstitüsü Atatürk İlkeleri ve İnkılâp Tarihi Anabilim Dalı https://openaccess.hacettepe.edu.tr/server/api/core/bitstreams/bbff0d6e-044e-40a2-8328-239f6814143b/content
+[84] 2008-42-02-301-313.pdf http://mikrobiyolbul.org/managete/fu_folder/2008-02/2008-42-02-301-313.pdf
+[85] Tıp Tarihimizden Portreler: Dr Reşat Rıza (Kor) (1877-1941) https://www.academia.edu/167989084/T%C4%B1p_Tarihimizden_Portreler_Dr_Re%C5%9Fat_R%C4%B1za_Kor_1877_1941_
+[86] Dergi Hakkında https://turkhijyen.org/dergi_hakkinda
+[87] ŞEHİR KÜLTÜR SANAT https://kayseri.bel.tr/uploads/edergiler/pdf/sehir_kultur_08_web.pdf
+[88] Türkiye’nin İlk Çin Elçisi Emin Âli Sipahi’nin Çin İzlenimleri ve https://www.belleten.gov.tr/tam-metin-pdf/3725/tur
+[89] 1923-1960 Dönemlerinde Türkiye'den Hacca Gitmek https://atamdergi.gov.tr/eng/full-text/1142/tur
+[90] 1947 Yılında Hac İbadeti ve Türk Basınında Yansımaları https://dergipark.org.tr/tr/download/article-file/4282415
+[91] Atatürk Zamanında Çin'e Gerçekten Aşı Yardımı Yapılmış mıydı? https://eksiseyler.com/ataturk-zamaninda-cine-gercekten-asi-yardimi-yapilmis-miydi
+[92] Yerli Aşı Üretiminde Öncü Bir Osmanlı Hekimi: https://files.tuseb.gov.tr/tae/files/yayinlar/tarih-arastirmalari/10-baslik.pdf
+[93] Pendik Veteriner Kontrol ... https://vetkontrol.tarimorman.gov.tr/pendik/Sayfalar/Detay.aspx?SayfaId=45
+[94] Bilimsel ve Teknolojik Açıdan Osmanlı İmparatorluğu’nda XVIII. Yüzyıldan XIX. Yüzyıla Çiçek Aşısı ve Kuduz Aşısı https://www.belleten.gov.tr/eng/full-text/230/tur
+[95] Osmanlı Devleti’nde Difteri Hastalığı ve Koruyucu Sağlık Hizmetlerine Dair Bulgular (19. Yüzyıl Sonları ve 20. Yüzyıl Başlarında) https://www.belleten.gov.tr/eng/full-text/300/tur
+[96] Osmanlı İstanbul'unda Koruyucu Sağlık Uygulamaları Ve Kurumları - Kültür Bilincini Geliştirme Vakfı https://kulturbilinci.org/tr-tr/seminerler/osmanli-istanbulunda-koruyucu-saglik-uygulamalari-ve-kurumlari
+[97] 19. Yüzyıl Sonlarında Osmanlı Devletinde Veteriner­lik Mesleği ile İlgili Bir Değerlendirme https://belleten.gov.tr/tam-metin/164/tur
+[98] Osmanlı’dan Günümüze Aşı Çalışmaları https://blog.ulubat.org/index.php/tip-tarihi/osmanlidan-gunumuze-asi-calismalari/
+[99] Kastamonu'nun Yüzleri: Dr. Zekai Muammer Tunçman (1895-1980) https://www.aciksoz.com.tr/makale/28170639/prof-dr-mehmet-serhat-yilmaz/kastamonunun-yuzleri-dr-zekai-muammer-tuncman-1895-1980
+[100] GEÇMİŞTEN GÜNÜMÜZE 100 TÜRK BİLİM İNSANI https://sincansehitzafereriho.meb.k12.tr/meb_iys_dosyalar/06/22/762297/dosyalar/2024_04/08150841_100turkbiliminsani.pdf
+[101] Yeni Tıp Tarihi Araştırmaları » Makale » MERKEZ HIFZISSIHHA MÜESSESESİ/REFİK SAYDAM HIFZISSIHHA MERKEZİ BAŞKANLIĞI, AŞI VE SERUM ÜRETİMİ https://dergipark.org.tr/tr/pub/ytta/issue/89677/1604120
+[102] ‘Haklarını ödeyemeyiz’ dediler, ödemediler! - Sultan Özer - Evrensel https://www.evrensel.net/yazi/98314/haklarini-odeyemeyiz-dediler-odemediler
+[103] Bir yanılsamanın hikâyesi: Hıfzıssıhha Merkezini kim kapattı? https://www.medipol.edu.tr/sites/default/files/document/SD_064_Online-82-84.pdf
+[104] https://dergipark.org.tr/tr/download/article-cite-... https://dergipark.org.tr/tr/download/article-cite-file/1604120/type/6
+[105] TÜRKİYE BÜYÜK MİLLET MECLİSİ https://tbmm.gov.tr/Milletvekili/UyeKomisyonKonusmaTutanakDetay?tutanakId=59473
+[106] 253f6388-987a-40ca-82aa-6c7f3a9ffae6.docx https://cdn.tbmm.gov.tr/TbmmWeb/Tutanak20230120/27/4/42/253f6388-987a-40ca-82aa-6c7f3a9ffae6.docx
+[107] Enstitü kapatılmasaydı aşı tartışmaları bitebilirdi https://www.birgun.net/haber/enstitu-kapatilmasaydi-asi-tartismalari-bitebilirdi-326495
+[108] TÜRKİYE BÜYÜK MİLLET MECLİSİ https://www.tbmm.gov.tr/milletvekili/UyeGenelKurulKonusmalariDetay?eid=135671
+[109] SAĞLIK SİSTEMİNE OLAN GÜVENSİZLİĞİN AŞI TEREDDÜTLÜĞÜ ÜZERİNDEKİ ETKİSİNDE SOSYAL MEDYANIN ROLÜ https://katalog.marmara.edu.tr/veriler/yordambt/cokluortam/1D/687b9290a2f2d.pdf
+[110] Çağdaş Bayraktar yazdı : Devrimin kurumu: HIFZISSIHHA ENSTİTÜSÜ - Çağdaş BAYRAKTAR | Cumhuriyet https://www.cumhuriyet.com.tr/yazarlar/cagdas-bayraktar/devrimin-kurumu-hifzissihha-enstitusu-cagdas-bayraktar-1731430
+[111] AŞILAR https://ailehekimi.medicine.ankara.edu.tr/wp-content/uploads/sites/581/2015/02/A%C5%9F%C4%B1lar.pdf
+[112] Atatürk döneminde dünyaya aşı ihraç eden Türkiye aşısız kaldı https://www.sozcu.com.tr/ataturk-doneminde-dunyaya-asi-ihrac-eden-turkiye-asisiz-kaldi-wp6041467
+[113] 11 yıl önce kapatılan Refik Saydam Hıfzıssıhha Enstitüsü yerine, yeni aşı üretim merkezi kuruluyor https://t24.com.tr/haber/11-yil-once-kapatilan-refik-saydam-hifzissihha-enstitusu-yerine-yeni-asi-uretim-merkezi-kuruluyor,1016794
+[114] Kılıçdaroğlu: Biz bir kavga alanı yaratmak istemiyoruz https://www.dunya.com/gundem/kilicdaroglu-biz-bir-kavga-alani-yaratmak-istemiyoruz-haberi-466871
+[115] Aşı krizi büyüyor: Depolar tükendi https://www.gazeteduvar.com.tr/asi-krizi-buyuyor-depolar-tukendi-haber-1708310
+[116] TÜRKİYE BÜYÜK MİLLET MECLİSİ https://www.tbmm.gov.tr/Milletvekili/UyeGenelKurulKonusmalariDetay?eid=94742
+[117] Mülkiye Binası: Giriş Ücreti, Nasıl Gidilir ve Rehberi https://klemensart.com/harita/mulkiye-binasi
+[118] kureansiklopedi.com https://kureansiklopedi.com/tr/detay/refik-saydam-hifzissihha-merkezi-baskanligi-46c5d/llms.txt
+[119] Ankara Hukuk Fakültesi (Cebeci) https://klemensart.com/harita/ankara-hukuk-fakultesi-cebeci
+[120] ISSN: 2757-6817 https://dergipark.org.tr/tr/download/article-file/6347102
+[121] Category:Refik Saydam - Wikimedia Commons https://commons.wikimedia.org/wiki/Category:Refik_Saydam
+[122] Refik Saydam (1881–1942) Biography | Biography.guide https://biography.guide/refik-saydam/
+[123] Bacteria – Wikimedia Commons https://commons.wikimedia.org/wiki/Bacteria?uselang=hsb
+[124] Category:Grave of Refik Saydam - Wikimedia Commons https://commons.wikimedia.org/wiki/Category:Grave_of_Refik_Saydam
+[125] Category:Saydam (surname) - Wikimedia Commons https://commons.wikimedia.org/wiki/Category:Saydam_(surname)
+[126] Category:Bacteria - Wikimedia Commons https://commons.wikimedia.org/wiki/Category:Bacteria
+[127] File:Vaccination against smallpox; a young Turkmen being vaccinat Wellcome L0032924.jpg - Wikimedia Commons https://commons.wikimedia.org/wiki/File:Vaccination_against_smallpox;_a_young_Turkmen_being_vaccinat_Wellcome_L0032924.jpg
+[128] Category:1930 in Turkey by topic - Wikimedia Commons https://commons.wikimedia.org/wiki/Category:1930_in_Turkey_by_topic
+[129] Turkey’s National Immunization Program ​ https://covid19asi.saglik.gov.tr/EN-80229/turkeys-national-immunization-program--.html
+[130] The historical campaign against smallpox in the Republic of Turkey https://avesis.istanbul.edu.tr/yayin/5855e5ac-8ccd-447e-ada8-2ec8004afee5/the-historical-campaign-against-smallpox-in-the-republic-of-turkey
+[131] Category:Vaccinations - Wikimedia Commons https://commons.wikimedia.org/wiki/Category:Vaccinations
+[132] Kategori:1930'da Türkiye - Vikipedi https://tr.wikipedia.org/wiki/Kategori:1930'da_T%C3%BCrkiye
+[133] Refik Saydam https://www.wikidata.org/wiki/Q983535
+[134] Refik Saydam https://encyclopedia.1914-1918-online.net/histperson/1133288642/
+[135] File:Ankara Kalesi'nden şehir panoraması.JPG https://commons.wikimedia.org/wiki/File:Ankara_Kalesi'nden_%C5%9Fehir_panoramas%C4%B1.JPG
+[136] File:Umumi Hıfzıssıhha Kanunu.pdf - Wikimedia Commons https://commons.wikimedia.org/wiki/File:Umumi_H%C4%B1fz%C4%B1ss%C4%B1hha_Kanunu.pdf
+[137] File:Ankara Kalesi'nden şehir panoraması.JPG - Wikimedia Commons https://commons.wikimedia.org/wiki/File:Ankara_Kalesi'nden_%C5%9Fehir_panoramas%C4%B1.JPG?uselang=zh
+[138] Category:Ankara - Wikimedia Commons https://commons.wikimedia.org/wiki/Category:Ankara?uselang=eo
+[139] User:محمد الفلسطيني - Wikimedia Commons https://commons.wikimedia.org/wiki/User:%D9%85%D8%AD%D9%85%D8%AF_%D8%A7%D9%84%D9%81%D9%84%D8%B3%D8%B7%D9%8A%D9%86%D9%8A
+[140] Category:Refik Saydam - Wikimedia Commons https://commons.wikimedia.org/wiki/Category:Refik_Saydam?uselang=it
+[141] Template:Boroughs of Ankara - Wikimedia Commons https://commons.wikimedia.org/wiki/Template:Boroughs_of_Ankara
+[142] Category:WLM/7730062001 - Wikimedia Commons https://commons.wikimedia.org/wiki/Category:WLM/7730062001
+[143] Template:Geograph/tr - Wikimedia Commons https://commons.wikimedia.org/wiki/Template:Geograph/tr
+[144] Main Page https://commons.wikimedia.org/wiki/Main_Page
+[145] Category:Ta'if - Wikimedia Commons https://commons.wikimedia.org/wiki/Category:Ta'if
+[146] Ali Fethi Okyar - Wikimedia Commons https://commons.wikimedia.org/wiki/Ali_Fethi_Okyar
+[147] Category:Hacettepe, Altındağ - Wikimedia Commons https://commons.wikimedia.org/wiki/Category:Hacettepe,_Alt%C4%B1nda%C4%9F
+[148] Category:Yenimahalle – Wikimedia Commons https://commons.wikimedia.org/wiki/Category:Yenimahalle?uselang=de
+[149] TÜRKİYE BÜYÜK MİLLET MECLİSİ https://tbmm.gov.tr/Milletvekili/UyeGenelKurulKonusmalariDetay?eid=87483
+[150] Tarihçe https://ankarahsl.saglik.gov.tr/TR-107068/tarihce.html
+[151] TÜRKİYE BÜYÜK MİLLET MECLİSİ SAĞLIK, AİLE, ÇALIŞMA VE SOSYAL İŞLER KOMİSYONU TUTANAK DERGİSİ https://www.tbmm.gov.tr/Tutanaklar/TutanakGoster/3138
+[152] Refik Saydam - Wikipedia https://tr.wikipedia.org/wiki/Refik_Saydam
+[153] Eski Sağlık Bakanlığı Binası https://klemensart.com/harita/eski-saglik-bakanligi-binasi
+[154] [PDF] hs_13.pdf - İstanbul Tabip Odası https://www.istabip.org.tr/site_icerik/2021/subat/hs_13.pdf
+[155] Untitled https://agencyadm.invest.gov.tr/tr/library/publications/lists/investpublications/saglik-sektoru-ar-ge-ve-muhendislik-kabiliyetleri.pdf
+[156] Cumhuriyet’in Sağlığı (I) - Osman Elbek https://birikimdergisi.com/guncel/11566/cumhuriyetin-sagligi-i
+[157] Türkiye’de Aşı Tarihçesi https://www.klimik.org.tr/wp-content/uploads/2018/05/T%C3%9CRK%C4%B0YE%E2%80%99DE-BA%C4%9EI%C5%9EIKLAMA-PROGRAMLARI-Osman-Topa%C3%A7.pdf
+[158] Aşının Tarihçesi - SD Platform https://sdplatform.com/asinin-tarihcesi/
+[159] Türkiye’de çiçek aşısı üretimi, 1840-1980 [Turk Hij Den Biyol Derg] https://turkhijyen.org/jvi.aspx?un=THDBD-60420&volume=80&issue=3
+[160] Halk Sağlığı Bağlamında Osmanlı Aşı Nizamnameleri https://www.cocukenfeksiyondergisi.org/upload/2025-02/2025-19-2-130-143.pdf
+[161] 19. YÜZYIL SONLARINDA OSMANLI DEVLET~'NDE https://belleten.gov.tr/tam-metin-pdf/164/tur
+[162] TELKİHHÂNE-İ ŞÂHÂNE’NİN KURULUŞ SÜRECİNE DÂİR https://dergipark.org.tr/tr/pub/tariharastirmalari/article/484618
+[163] Osmanlı Devleti’nin Çiçekle Mücadelede https://ctad.hacettepe.edu.tr/17_33/1.pdf
+[164] OSMANLI DEVLETİ’NDE ÇİÇEK HASTALIĞI İLE MÜCADELE: TAŞRA TELKİHHANELERİ https://dergipark.org.tr/tr/pub/belgi/article/1255490
+[165] Research and Production Complex https://en.pasteur.ac.ir/uploads/3/2026/Feb/10/Pasteur%20Institute%20of%20Iran%20Products%20Catalalog.pdf
+[166] Lessons from COVID-19 Pandemic: A Successful Policy and Practice by Pasteur Institute of Iran https://pmc.ncbi.nlm.nih.gov/articles/PMC10994636/
+[167] Exploring the experience of developing COVID-19 vaccines in Iran https://pmc.ncbi.nlm.nih.gov/articles/PMC9950226/
+[168] Pasteur Institute of Iran - Wikipedia https://en.wikipedia.org/wiki/Pasteur_Institute_of_Iran
+[169] Pasteur Institute of Iran - Tehran https://fa.pasteur.ac.ir/uploads/1/2023/Jan/22/2-Pasteur%20Vaccine.pdf
+[170] As war escalates, Iran’s universities face increasing fire https://www.science.org/doi/full/10.1126/science.aeh8587
+[171] Pasteur Institute of Iran: A National Authority in Rabies Diagnosis and Vaccine Production https://en.pasteur.ac.ir/News/Pasteur-Institute-of-Iran:-A-National-Authority-in-Rabies-Diagnosis-and-Vaccine-Production
+[172] One Health: A Strategic Paradigm Shift to Propel Iran’s Vaccine Industry into its Second Century https://pmc.ncbi.nlm.nih.gov/articles/PMC12958425/
+[173] The Role of the Pasteur Institute of Iran in Controlling Zoonotic Diseases, From Research to Vaccine Production https://en.pasteur.ac.ir/news/The-Role-of-the-Pasteur-Institute-of-Iran-in-Controlling-Zoonotic-Diseases,-From-Research-to-Vaccine-Production
+[174] Prof. Morteza Karimipoor, Director of Research, and ... https://en.pasteur.ac.ir/News/Prof%C2%B7-Morteza-Karimipoor,-Director-of-Research,-and-Technology-of-the-Pasteur-Institute-of-Iran-Elaborates-on-Over-a-Century-of-Leadership-in-Health-Promotion,-Research,-and-Innovation-by-This-Institute
+[175] Pasteur Institute of Iran https://en.pasteur.ac.ir/News-/Pasteur-Institute-of-Iran-Maintains-its-Vital-Health-Services-Amid-Crisis
+[176] In Commemoration of Dr. Mahdokht Pourmansour, an Outstanding Specialist in the Production of the B.C.G. Vaccine in Iran https://pmc.ncbi.nlm.nih.gov/articles/PMC10314760/

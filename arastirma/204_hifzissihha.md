@@ -1,0 +1,59 @@
+# #204 Türkiye kendi aşısını üretiyordu (Hıfzıssıhha) — araştırma notu (Claude raporu, Hesap 3, 31.12.2026)
+
+## Görsel özeti
+- TUR 1: 23 aday, 5 konuya ait (0 belge; 2'si tekrar), 18 elendi. TUR 2 çalışıyor (9 sorgu + 4 indirme). Raporların dördü de kurum içi serbest lisanslı fotoğraf bulamadı.
+- Kongre Kütüphanesi: matpc.16732 "Turkey. Ankara. Sanitary Institute" (kamu malı), kurumun kendi binası.
+- Depo: #100 çiçek aşısı görselleri, #190 Saydam 1939 (tekrar adayı).
+- KULLANILMAZ: Hıfzıssıhha Albümü (2005) fotoğrafları, telifli.
+
+## Kaynaklar (KIS = kaynak — ben okudum)
+- YIL = Nuran Yıldırım, "Merkez Hıfzıssıhha Müessesesi ... Aşı ve Serum Üretimi", Yeni Tıp Tarihi Araştırmaları 29, 2024, s.64-87, https://dergipark.org.tr/tr/download/article-file/4452561 — ben okudum
+- INC = İnce-Evcil, "Arşiv Belgeleri Işığında Türkiye'nin Salgın Tedbirleri: Kolera Örneği", SDÜ Tıp Fak. Dergisi 27/3, 2020, https://dergipark.org.tr/en/download/article-file/1268253 — ben okudum (Çin bölümü)
+- HKD = Hong Kong Daily Press, 4 Ağustos 1938, s.9, "Vaccine Donations from All Parts of World for China" (Central News, Hankow), https://hkintexts.histsyn.com/page/2368039 — ben okudum. Çin tarafından dönem kaynağı; DÖRT RAPORUN HİÇBİRİNDE YOK
+- AYD = Sabahattin Aydın, "Bir yanılsamanın hikâyesi: Hıfzıssıhha Merkezini kim kapattı?", SD 2023/2, s.80-82, https://www.medipol.edu.tr/sites/default/files/document/SD_064_Online-82-84.pdf — ben okudum
+- NBC = Sağlık Bakanlığı bildirisi, NBC sempozyum kitabı (2002 civarı), s.172-173, https://kbrnsem.sbu.edu.tr/uploads/6d2d4e17-4a15-00fe-17f4-3a1ab2f31bce/nbc_sempozyum_kitab.pdf — ben okudum
+- KAN = 1267 sayılı Kanun, RG 27.5.1928/899, TBMM metni — ben okudum
+- KHK = 663 sayılı KHK, RG 2.11.2011/28103 mük. — ben okudum (Refik Saydam geçen hükümler)
+- ORL = Orlova vd., "Development of Modified Vaccinia Virus Ankara-Based Vaccines", 2022, https://pmc.ncbi.nlm.nih.gov/articles/PMC9503770 — ben okudum (köken bölümü, araç özeti)
+- EMO = Emory Üniversitesi biyogüvenlik kartı MVA, 2024 — ben okudum (arama metni: ata suş "Turkish vaccine institute in Ankara")
+- WHO = DSÖ, "WHO prequalifies the first vaccine against mpox", 13.9.2024 — ben okudum (arama metni)
+- BAK = Sağlık Bakanlığı, "Brief history of vaccines in Turkey", https://covid19asi.saglik.gov.tr/EN-80228/ — ben okudum (arama metni)
+- ERA = Haluk Eraksoy, "Riketsiyozlar", Klimik Dergisi 2014 — ben okudum
+- AKT = Firdevs Aktaş, "Cumhuriyet ve Aşılama Çalışmaları", Klimik 2019 — ben okudum (arama metni)
+- OZC = Erkan Özcengiz haberi, memurlar.net 2020 — ben okudum
+- Açılamadı (ağ izni yok): istabip.org.tr (Bulut 2021), belgelik.dr.tr (Öcek 2012), mikrobiyolbul.org (Karatepe 2008), evrensel.net. İÜ gazete arşivinde 1938 sayıları bu yolla açılmadı (404).
+
+## Vurucu bilgiler
+- Bugün dünyada kullanılan maymun çiçeği aşısının atası Ankaradaki bu kurumun çiçek suşu; 1953'te Münihe götürüldü (YIL, EMO, ORL) | anahtar: Münih
+- O suşun kendi ülkesinde bir örneği kalmadı, imha edildi (YIL) | anahtar: imha | TEK KAYNAK
+- 1938'de Çin yardım isteyince Türkiye bir milyon santimetreküp kolera aşısı taahhüt etti; Hong Kong gazetesi Türkiyeyi bağışçılar arasında yazdı (YIL, INC, HKD) | anahtar: Çin
+- Üretim 1996-1998 arasında durdu, kurum 2011de kapandı; yeni fabrikanın planları çizilmişti ama kurulmadı (YIL, AYD, NBC) | anahtar: plan
+- en acı gerçek: 1943'te Ankarada tifüs aşısı hazırlarken Tabip Yüzbaşı Mehmet Tuna hastalanıp hayatını kaybetti; altı kişi hastalanmıştı (ERA, AKT) | anahtar: Tuna. DİKKAT: laboratuvar GÜLHANE'nin, Hıfzıssıhha'nın değil (ERA, AKT); Superagent Hıfzıssıhha yazdı
+
+## Doğrulama
+| iddia | kaynak 1 | kaynak 2 | durum |
+|---|---|---|---|
+| Kurum 1267 sayılı kanunla 1928'de Ankara'da kuruldu, aşı ve serum hazırlamak görevlerindendi | KAN | YIL | okundu |
+| 27 Temmuz 1938 yazısıyla Çin'e 1 milyon santimetreküp kolera aşısı taahhüt edildi | YIL (belge fotoğrafı, BCA 257-728-14) | INC | okundu |
+| Türkiye'nin bağışı Çin tarafında dönem basınında yer aldı (1 milyon doz diye) | HKD | YIL dn.43 (North-China Herald künyesi) | okundu; teslim makbuzu yok, "gönderildi" YIL'e dayanır |
+| 1990'ların başında 18 tip aşı üretiliyordu | YIL | Bulut 2021 (YIL'in kaynağı) | çıkarıldı; tek zincir, TEK1 isterse girer |
+| 1996'da karma aşı ve kuduz aşısı üretimi durdu | YIL | BAK | okundu; kuduz için AYD 1995 der, "1990'ların ortasında" denir |
+| Verem aşısı üretimi 1997-1998'de bitti | YIL, BAK (1997) | AYD (karar 1997, bir yılda bitti) | okundu |
+| Gerekçe: teknoloji yenilenmedi, ekonomik bulunmadı | YIL | AYD | okundu |
+| 1990'larda yeni yöntemle tetanos aşısı üretildi ama insanlarda kullanılmadı | NBC, OZC | AYD (GMP dışı üretilen stok imha bekliyordu; türünü hatırlamıyor) | okundu |
+| Yeni aşı tesisleri projesinin planları çizildi, viral aşı projesi başlatılamadı | NBC | Öcek 2012 (rapor aktarımı) | okundu; Bakanlığın kendi metni, tek belge |
+| 2011'de 663 sayılı KHK ile kurumun yapısı Türkiye Halk Sağlığı Kurumu'na geçti | KHK | YIL, AYD | okundu; AYD "kapatılmadı" der, YIL "kapatıldı" |
+| Çiçek suşu 1953'te Ankara'dan Münih'e gitti, MVA oldu | YIL | EMO, ORL | okundu; 1953 yılı YIL'de |
+| Bu aşı bugün maymun çiçeğine karşı kullanılıyor, DSÖ onayladı | WHO | YIL, ORL | okundu |
+| Orijinal suş imha edildi, ülkede örneği kalmadı | YIL | yok | okundu; tek kaynak, TEK1 onayı gerekir |
+| Mehmet Tuna 3 Ağustos 1943'te aşı hazırlarken hastalanıp hayatını kaybetti | ERA | AKT | okundu; yer Gülhane laboratuvarı, Ankara |
+| 1936'da 17 tip aşı üretiliyordu | Perplexity | Genspark karşı çıkıyor (listedeki bazı aşılar 1948-50'de başladı) | çıkarıldı |
+| DSÖ kapattırdı | belge yok | - | çıkarıldı |
+| Rockefeller 280 bin dolar verdi | Perplexity | Superagent: vakıf raporunda 200 bin | çıkarıldı |
+
+## Eklenmeyen vurucular
+- 1947: Mısır, Suriye ve Ürdün'e aşı (YIL s.74-75); süre için dışarıda, istenirse tek cümle girer.
+- Reşat Rıza tifüs aşısını önce kendinde denedi (1914-15); kurumdan önceki dönem.
+
+## Riskler
+- Aşı güncel tartışma konusu ve 2011 kararı bugünkü siyasete çekilir: parti/siyasetçi adı yok, tıbbi tavsiye yok.

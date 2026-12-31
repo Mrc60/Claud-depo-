@@ -462,3 +462,10 @@ Not: Paşa'nın teslimden sonra "zavallı askerler çok güçsüz düştü" söz
 2. Superagent (Base44) 8,5 — Shell bağlantısı, 1957 değişikliği, Lozan kelime taraması; 6 kuyuyu atladı
 3. Perplexity 7,5 — en önemli bilgiyi (2013'te açılan 6 kuyu) tek veren; hatalar: 6326 hâlâ yürürlükte dedi (2013'te kalktı), Celalli kuyusunu Alatarla ile karıştırdı, "binin üzerinde kuyu"yu sorgulamadı
 4. ChatGPT 6 — yüzeysel; tanık ve kuyu örneği veremedi, 1702'nin kabul tarihini yanlış yazdı
+
+## Tur: #204 Hıfzıssıhha, kendi aşımız (31.12.2026, 4 rapor; açılabilen kaynaklarla karşılaştırıldı)
+1. Superagent (Base44) 8,5 — çiçek suşunun imhasını ve tifüs kurbanı Mehmet Tuna'yı buldu; Tuna'yı Gülhane yerine Hıfzıssıhha'da gösterdi
+2. Genspark 8,5 — en temkinli; 1938 New York Times haberi, doz / santimetreküp ayrımı; Ankara suşunu atladı
+3. ChatGPT 7 — 1990'ların yeni tesis projesini (Bakanlık metni) tek bulan; ilk müdürü yanlış yazdı
+4. Perplexity 6,5 — "17 aşı" ve 280 bin doları sorgulamadı, kanunun tarihini karıştırdı; Tuna kazasını doğru yerde verdi
+Not: Hong Kong gazetesi (4.8.1938) ve Ankara suşunun bugünkü aşının atası olduğu hiçbir raporda öne çıkmadı; Claude buldu.
