@@ -1,3 +1,5 @@
+- ONAY 204 senaryo v2: TEK1 31.12 18:59 "Onaylıyorum (Önerilen)" (kart; planlar cümlesi tek kaynak onaylı, Tuna girmiyor). Ses bekleniyor. Hesap: 3
+- ONAY 204 görsel arama tur 3: TEK1 31.12 18:59 "Başlat (Önerilen)" (kart). Hesap: 3
 - 204 görsel tur 2 (31.12 17:3x): tekrar olmayan uygun 4 (0 belge), gereken ~19; 7 aday eski bölümlerle aynı çıktı. Tur 3 ve temsilî kullanım TEK1 kartında. Senaryo kartı 17:2x cevapsız kapandı, yeniden soruluyor. Hesap: 3
 - ONAY 204 senaryo: TEK1 31.12 17:12 (kart, 17:12-17:17 arası) "Senaryoyu yaz (Önerilen)"; suşun imhası/örneği kalmadı bilgisi tek kaynak olarak onaylı. 17:17 "sen olması gerektiği gibi ayarla ... fazlalık uzatma varsa kaldır". v2 yazıldı. BEKLEYEN: planlar cümlesi (yalnız Bakanlık metni) ve Tuna'nın çıkması, senaryo kartında. Hesap: 3
 - 204: 4 rapor geldi (TEK1 31.12 17:08), arastirma/204_raporlar/; not arastirma/204_hifzissihha.md; görsel tur 2 başladı (9 sorgu + 4 indirme, konu kartı onayı 16:1x). Senaryo onayı kartla sorulacak. Hesap: 3

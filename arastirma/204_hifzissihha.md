@@ -32,7 +32,7 @@
 - O suşun kendi ülkesinde bir örneği kalmadı, imha edildi (YIL) | anahtar: imha | TEK KAYNAK
 - 1938'de Çin yardım isteyince Türkiye bir milyon santimetreküp kolera aşısı taahhüt etti; Hong Kong gazetesi Türkiyeyi bağışçılar arasında yazdı (YIL, INC, HKD) | anahtar: Çin
 - Üretim 1996-1998 arasında durdu, kurum 2011de kapandı; yeni fabrikanın planları çizilmişti ama kurulmadı (YIL, AYD, NBC) | anahtar: plan
-- en acı gerçek: 1943'te Ankarada tifüs aşısı hazırlarken Tabip Yüzbaşı Mehmet Tuna hastalanıp hayatını kaybetti; altı kişi hastalanmıştı (ERA, AKT) | anahtar: Tuna. DİKKAT: laboratuvar GÜLHANE'nin, Hıfzıssıhha'nın değil (ERA, AKT); Superagent Hıfzıssıhha yazdı
+- en acı gerçek: 1943'te Ankarada tifüs aşısı hazırlarken Tabip Yüzbaşı Mehmet Tuna hastalanıp hayatını kaybetti; altı kişi hastalanmıştı (ERA, AKT) | anahtar: Tuna | çıkarıldı: TEK1 onayı 18:59 (kart). DİKKAT: laboratuvar GÜLHANE'nin, Hıfzıssıhha'nın değil (ERA, AKT); Superagent Hıfzıssıhha yazdı
 
 ## Doğrulama
 | iddia | kaynak 1 | kaynak 2 | durum |
@@ -56,7 +56,7 @@
 | Rockefeller 280 bin dolar verdi | Perplexity | Superagent: vakıf raporunda 200 bin | çıkarıldı |
 
 ## Eklenmeyen vurucular
-- Mehmet Tuna (1943): laboratuvar Gülhane'nin; izleyici Hıfzıssıhha sanır. TEK1'in kararı senaryo kartında bekleniyor.
+- Mehmet Tuna (1943): laboratuvar Gülhane'nin; izleyici Hıfzıssıhha sanır. TEK1 18:59 kartla onayladı.
 - Hong Kong gazetesi, tetanos aşısının insanda kullanılmaması (yalnız OZC; AYD aşının türünü bilmiyor) ve 2011 devri: TEK1 17:17 "fazlalık uzatma varsa kaldır" üzerine çıktı.
 - "İsim tarihe karıştı" ve "aşı üretimi bir daha başlamadı" YANLIŞ olurdu: 2020'de yerli tetanos aşısı üretimi başladı (YIL s.83) ve Hıfzıssıhha adıyla yeni aşı merkezi yapılıyor.
 - 1947: Mısır, Suriye ve Ürdün'e aşı (YIL s.74-75); süre için dışarıda, istenirse tek cümle girer.

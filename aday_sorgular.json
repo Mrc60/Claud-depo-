@@ -2,33 +2,26 @@
  "bolum": 204,
  "min_w": 450,
  "sorgular": [
-  "horse serum antitoxin production",
-  "cholera vaccination China",
-  "smallpox vaccine calf lymph production",
-  "typhus vaccine laboratory",
-  "vaccine ampoules filling",
-  "Jynneos vaccine",
-  "mpox vaccination",
-  "tetanus vaccine factory",
-  "Ankara 1950s Yenişehir"
+  "Hankou 1938",
+  "Chinese refugees 1938",
+  "cholera vaccine",
+  "München 1953",
+  "Institut Pasteur laboratoire vaccin",
+  "vaccine laboratory 1940s",
+  "smallpox vaccination 1950s",
+  "vaccine vials smallpox",
+  "rabies vaccine Pasteur Institute",
+  "tuberculosis BCG vaccination"
  ],
  "incele": [],
  "indir": [
   {
-   "file": "File:Refik Saydam.jpg",
-   "ad": "204_saydam"
+   "file": "File:Atatürk Boulevard, Great Theatre (Ankara Opera House), 1952 (17051400276).jpg",
+   "ad": "204_ankara1952"
   },
   {
-   "file": "File:Refik Saydam 1939.jpg",
-   "ad": "204_saydam1939"
-  },
-  {
-   "file": "File:Refik Saydam 1920s.jpg",
-   "ad": "204_saydam1920"
-  },
-  {
-   "file": "File:Atatürk Boulevard, Ministry of Health, Ankara Boys’ High School (Stone Maktab - Taş Mektep), Numune Hospital, 1930s (16645155127).jpg",
-   "ad": "204_bulvar"
+   "file": "File:Atatürk Boulevard, General Directorate of Turkish Red Crescent (Kızılay Genel Müdürlüğü), Yenişehir Apartment Blocks, 1950s (16666318899).jpg",
+   "ad": "204_ankara1950"
   }
  ]
 }

@@ -32,6 +32,6 @@ SOZ = Sözcü, "11 yıl sonra yanlıştan dönüldü", https://www.sozcu.com.tr/
 | Ardından 1990ların ikinci yarısında kuduz, karma ve verem aşılarının üretimi de bitti. | YIL, AYD | YIL 1996, 1996, 1997; AYD 1995, 1996, 1997-98 |
 | Çünkü teknoloji yenilenmemişti. | YIL, AYD | YIL s.83 'çağa uygun teknolojilerle yenilenmediği için'; AYD 'teknolojilerle yenilenememişti' |
 | Oysa kurum, yeni bir yöntemle tetanos aşısı üretmeyi başarmıştı. | NBC, TMC | NBC s.173 'kendi geliştirdiğimiz proses ile ilk adsorbe aşı üretimi'; TMC özet, aynı kurum |
-| Yeni fabrikanın planları bile çizilmişti. | NBC, tek kaynak, onay BEKLİYOR | s.173 'planları çizilmiş, 1/50 çizimi ve keşif çalışmaları bitirilmek üzeredir' (Bakanlığın kendi metni) |
+| Yeni fabrikanın planları bile çizilmişti. | NBC, tek kaynak (TEK1 onayı 18:59) | s.173 'planları çizilmiş, 1/50 çizimi ve keşif çalışmaları bitirilmek üzeredir' (Bakanlığın kendi metni) |
 | Ama bir zamanlar Çine aşı gönderen ülke, bu aşıları dışarıdan almaya başladı. | YIL, SOZ | YIL s.73 'Çin'e yollanmıştır', s.83 'ithal yoluyla temini yoluna gidilmiştir'; SOZ '1998 yılında durduruldu ve aşı ithal edilmeye başlandı'. Teslim makbuzu görülmedi |
 | Sizce Hıfzıssıhha teknolojisi eskidiği için mi aşı üretemez oldu, yoksa yenilenmesi mi ihmal edildi? | anlatım | kapanış sorusu |

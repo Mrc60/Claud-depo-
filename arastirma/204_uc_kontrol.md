@@ -5,8 +5,8 @@ senaryo_md5: 32b22a2ef94f0848331023353aba0970
 - Bu turda YENİDEN AÇILAN: YIL, AYD, INC, KAN, NBC (indirilen metinler), HKD, OZC (sayfa özeti aracıyla), WHO, ORL, TMC, SOZ (arama metni).
 - Bu turda yeniden AÇILMAYAN: EMO (ilk okumadaki nota dayanıyor; köken bilgisi arama sonuçlarında da aynı).
 - Düzeltilen: "bir daha aşı üretilmedi", "isim tarihe karıştı", "tetanos aşısı hiç kullanılmadı" çıkarıldı (ilk ikisi yanlış, üçüncüsü tek kaynak). "Ekonomik olmadığı" yalnız verem aşısı için yazılmış, çıkarıldı.
-- TEK KAYNAK: suşun imhası (TEK1 onayladı), fabrika planları (TEK1 onayı BEKLİYOR).
-SONUÇ: kaynak tamam; planlar cümlesi TEK1 onayına bağlı
+- TEK KAYNAK: suşun imhası (TEK1 onayladı), fabrika planları (TEK1 18:59 kartla onayladı).
+SONUÇ: TEMİZ (iki tek kaynaklı bilgi TEK1 onaylı)
 
 ## 2. HUKUK
 - Parti, hükümet, siyasetçi adı ve 2011 kararı yok. Suç isnadı yok; "ihmal" yalnız iki yönlü soruda.
