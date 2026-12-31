@@ -1,7 +1,7 @@
 # #203 Petrol kuyuları betonla mı kapatıldı — araştırma notu (Claude raporu, Hesap 3, 31.12.2026)
 
 ## Görsel özeti
-Tur 1: 22 sorgu geçersiz (Commons meşgul). Tur 1b: 10 aday, 2 kullanılabilir (aynı Batman petrol işçileri anıtı, günümüz renkli, 0 belge), 8 elendi (ilgisiz). Raporlardan 3 yeni dosya adı (Raman Dağı 01, TPAO Ankara binası, Lausanne 2) tur 2'de indirilecek. Depo: Menderes 096, NATO bakanlar 177, Bayar 096, Meclis 1940'lar 164/147, Ankara 1950 053/094, İstanbul 1950 116, ABD benzin kuyruğu 1979 077, Kerkük yanan kuyu 1932 062 (temsilî) = tekrar adayları. Belge adayı: 6326 sayılı kanun ilk sayfası (TBMM). Gereken yaklaşık 18-20 sahne. 1940-1960 dönemine ait sondaj/kuyu fotoğrafı henüz YOK. Doğrulanan iddia: 12, okunan kaynak: 15 (2'si kısmen).
+Tur 1: 22 sorgu geçersiz (Commons meşgul). Tur 1b: 10 aday, 2 kullanılabilir (aynı Batman petrol işçileri anıtı, günümüz renkli, 0 belge), 8 elendi (ilgisiz). Raporlardan 3 yeni dosya adı (Raman Dağı 01, TPAO Ankara binası, Lausanne 2) tur 2'de indirilecek. Depo: Menderes 096, NATO bakanlar 177, Bayar 096, Meclis 1940'lar 164/147, Ankara 1950 053/094, İstanbul 1950 116, ABD benzin kuyruğu 1979 077, Kerkük yanan kuyu 1932 062 (temsilî) = tekrar adayları. Belge adayı: 6326 sayılı kanun ilk sayfası (TBMM). Gereken yaklaşık 18-20 sahne. 1940-1960 dönemine ait sondaj/kuyu fotoğrafı henüz YOK. Doğrulanan iddia: 12, okunan kaynak: 17 (2'si kısmen).
 
 ## Kaynaklar (KIS = kaynak — ben okudum)
 - KAN = 6326 sayılı Petrol Kanunu, ilk metin, RG 16.3.1954/8659, TBMM Kanunlar Dergisi c.36 — ben okudum (md. 65, 77, 78, 89, 91), birincil
@@ -19,6 +19,8 @@ Tur 1: 22 sorgu geçersiz (Commons meşgul). Tur 1b: 10 aday, 2 kullanılabilir 
 - LOZ = Lozan Barış Antlaşması Türkçe tam metni, TTK — ben okudum (kelime taraması: "petrol" yok)
 - KAV = Prof. Kaan Şevki Kavak açıklaması, Türkiye Gazetesi (Celalli kuyusu) — ben okudum
 - AAP = AAPG Explorer, Max Ball biyografisi — ben okudum
+- UZK = İsmet Uzkut, "Türkiye Trakyası Petrol Jeolojik Niteliğinin Özeti", MTA Dergisi (DergiPark 599035), s.39-43 — ben okudum
+- MPD = Onat Güneş, "Erken Bir Savunuculuk Koalisyonu Örneği Olarak Milli Petrol Davası" (DergiPark 2754268) — ben okudum (ilgili bölüm)
 - BAĞIMSIZLIK: TRE, TGZ, VAT aynı bakanın sözü, tek kaynak sayılır; BHT ayrı kişi (Batman valisi ve TPAO mühendisi) aynı uygulamayı doğruluyor ama 6 sayısını vermiyor.
 - Açılamadı (ağ izni ya da otomatik okuma izni yok), metinde kullanılmaz: Taşman 1949 (MTA), DPT 1977 raporu, Batman İl Kültür sayfası, Posta (Celalli tanığı), Independent Türkçe, Enerji Günlüğü.
 
@@ -42,7 +44,7 @@ Tur 1: 22 sorgu geçersiz (Commons meşgul). Tur 1b: 10 aday, 2 kullanılabilir 
 | Kanun: işletme ruhsatı 40 yıl, devlete üretimin sekizde biri | KAN md.65, 78 | HAY | okundu |
 | Şirketler keşfi Petrol Dairesi'ne bildirmek zorundaydı | KAN md.77 | yok (birincil metnin kendisi) | okundu; birincil metin |
 | 1965'te gazetede: şirketler "petrol bulmamak için" Türkiye'de iddiası | DUM s.58 (Milliyet'ten) | DUM (öğrenci birlikleri, senato) | okundu; sahibi siyasetçi, ad verilmeden "bir köşe yazısı" denir |
-| Trakya'da 1958 Babaeski Terzili ve 1959 Keşan Maltepe için "petrol fışkırdı" haberi, sonra kapatma | TRO s.383-385 | MTA Bülteni 2025 (yalnız Karapürçek-1: petrolsüz) | okundu; manşetler tek kaynak |
+| Trakya'da 1958 Babaeski Terzili ve 1959 Keşan Maltepe için "petrol fışkırdı" haberi, sonra kapatma | TRO s.383-385 | UZK s.39-43 (Terzili 1'de Shell petrol izi buldu, Trakya'da ekonomik miktar çıkmadı) | okundu; gazete sözü tek kaynak |
 | Çimento tapa mevzuatın gereği, kuyu terk kriterleri yönetmelikte | YON md.49 | MED (3 petrol uzmanı) | okundu |
 | Lozan metninde petrol yasağı yok | LOZ | raporlardaki iki ayrı tarama | okundu |
 | Trakya'da binin üzerinde kuyu açılıp betonlandı | TRO | MAPEG ulusal toplamıyla (1934-1955: 95 kuyu) uyuşmuyor | çıkarıldı |
