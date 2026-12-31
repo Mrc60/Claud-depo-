@@ -7,7 +7,7 @@ S=[
 ("1928'de Ankara'da|Hıfzıssıhha kuruldu.|Görevlerinden biri, ülkenin|aşısını ve serumunu|hazırlamaktı.",10.28,'bina',.72,.5,"Hıfzıssıhha binası, Ankara, 1930'lar","Hıfzıssıhha binası, Ankara, 1930'lar, Matson"+L,'',1),
 ("On yıl sonra|Çin'de kolera salgını|çıktı ve Çin, dünyadan|yardım istedi.",17.9,'cin',.45,.5,"Sığınakta bekleyen Çinliler, Nankin, 1937-38, temsilî","Qixia Tapınağı sığınağı, Nankin, 1937-1938 (temsilî) · Commons, kamu malı",'T',1),
 ("Türkiye tam bin litre|kolera aşısı vermeyi|kabul etti.",23.5,'ampul',.47,.5,"Kolera aşısı ampulleri, Paris 1924, temsilî","Kolera aşısı ampulleri, Paris, 1924 (temsilî)"+WE,'TG',1),
-("1953'te ise Hıfzıssıhha'nın|çiçek aşısında kullandığı|virüs, Almanya'ya,|Münih'e götürüldü.",28.02,'munih',.5,.5,"MUNIH","MUNIH",'',1),
+("1953'te ise Hıfzıssıhha'nın|çiçek aşısında kullandığı|virüs, Almanya'ya,|Münih'e götürüldü.",28.02,'munih',.5,.5,"Münih, Marienplatz","Münih, Marienplatz, Willy Pragher, Staatsarchiv Freiburg · CC BY 4.0",'',1),
 ("Oradaki bilim insanları|onu yıllarca zayıflatıp|daha güvenli bir aşıya",34.7,'cocuk',.45,.5,"Çocuğa çiçek aşısı, Almanya 1950, temsilî","Çiçek aşısı, Almanya, 1950, Rössing, Deutsche Fotothek (temsilî) · CC BY-SA 3.0 de",'T',1),
 ("dönüştürdü. O aşının|adında bugün hâlâ|Ankara yazıyor.",39.22,'yenisehir',.45,.5,"Yenişehir, Ankara, 1930'lar","Yenişehir, Ankara, 1930'lar, Matson"+L,'',1),
 ("Türkiye'de ise çiçek|hastalığı dünyadan|silinince üretim durdu.",44.36,'nijer',.52,.45,"Çiçek aşısı kampanyası, Nijer 1969, temsilî","Çiçek hastalığını yok etme kampanyası, Nijer, 1969, CDC, J. D. Millar (temsilî) · Commons, kamu malı",'T',1),

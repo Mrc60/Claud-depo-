@@ -5,7 +5,7 @@ K='/tmp/204t%d/paket/204_%s.jpg'
 # ad: (dosya, kesim, renkli)
 M={'bina':('/tmp/204p/x_16732',(.09,.06,.92,.95),0),'yenisehir':('/tmp/204p/x_16729',(.09,.07,.92,.95),0),
 'sise':(K%(6,'cicek_sise_el'),(0,0,1,1),1),'havan':(K%(8,'kuduz_havan'),(.01,.01,.99,.99),0),'cin':(K%(5,'cin_qixia'),(0,0,1,1),0),
-'cin2':(K%(5,'cin_siginma'),(.01,.01,.99,.99),0),'ampul':(K%(6,'kolera_ampul1924'),(0,0,1,1),1),'munih':('/tmp/204t9/paket/204_munih.jpg',(0,0,1,1),0),
+'cin2':(K%(5,'cin_siginma'),(.01,.01,.99,.99),0),'ampul':(K%(6,'kolera_ampul1924'),(0,0,1,1),1),'munih':('/tmp/204t10/paket/204_marien_a.jpg',(.015,.01,.985,.99),0),
 'cocuk':(K%(6,'cocuk1950'),(0,0,1,1),0),'nijer':(K%(6,'nijer1969'),(0,0,1,1),0),'laboda':(K%(8,'lab_oda'),(.05,.05,.95,.92),0),
 'suzme':(K%(8,'kuduz_suzme'),(0,.0,1,1),0),'otobus':(K%(8,'verem_otobus'),(0,0,1,1),0),'evans':(K%(8,'evans'),(.01,.01,.99,.985),0),
 'difteri':(K%(8,'difteri_a'),(0,.03,1,1),0),'amsterdam':(K%(6,'amsterdam1949'),(0,0,1,.98),0)}
