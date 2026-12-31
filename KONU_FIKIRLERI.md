@@ -241,4 +241,4 @@ Bilgiler henüz doğrulanmadı. Sıra TEK1'in kararı. Görsel: Commons taramas�
 | 91b | Kara Fatma (91 ile aynı) | YENİDEN ÖNERİLDİ 01.01.2027 00:06 (Hesap 3); Aktaş 2020 (Tarih ve Günce) künyesi görüldü, okunmadı; görsel taranmadı |
 | 202 | Takiyüddin rasathanesi 1580: gözlemevi padişah emriyle yıkıldı; yıl dönümü 21-22 Ocak | ÖNERİLDİ 01.01.2027 00:06 (Hesap 3); Mordtmann çevirisi ve Belleten makaleleri arama özetinde görüldü, okunmadı; görsel taranmadı; minyatürler renkli |
 | 101b | Mimar Sinan'ın kafatası 1935 (101 ile aynı) | YENİDEN ÖNERİLDİ 01.01.2027 00:06 (Hesap 3); Belleten makalesi arama özetinde görüldü, okunmadı |
-| 125b | Fatih zehirlendi mi 1481 (125 ile aynı) | YENİDEN ÖNERİLDİ 01.01.2027 00:06 (Hesap 3); kaynak aranmadı |
+| 125b | Fatih zehirlendi mi 1481 (125 ile aynı) | SEÇİLDİ #205 (TEK1 01.01.2027, konu kartı); YENİDEN ÖNERİLDİ 01.01.2027 00:06 (Hesap 3); kaynak aranmadı |

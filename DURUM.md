@@ -1,3 +1,4 @@
+- ONAY 205 konu + araştırma promptu + görsel yoklaması (Fatih zehirlendi mi): TEK1 01.01.2027 00:13 "Fatih zehirlendi mi?" (konu kartı). Prompt arastirma/205_prompt.txt; görsel tur 1 (10 sorgu) başladı. Depo: Bellini portresi #089da kullanıldı. Hesap: 3
 - 204 PLANLANDI: 01.01.2027 07:00, 5 platform, Zernio 6b36b57ae73c9a5e0f9c5c72, video r316 (TESLİM-204-OK-f7a4b1), mp4 TEK1'e gönderildi 31.12 23:05. TikTok kapanış yorumu 07:08 görevinde. Hesap: 3
 - 204 video r315 gönderilmedi: açılıştaki flu eldiven karesi kontrol.py video'da kenarlık HATASI verdi (üst 1,9, alt 2,8). SEBEP: flu arka planlı fotoğrafta sadece yan kenarları ölçtüm, üst ve altı ölçmedim. ÖNLEM: flu fotoğraflı açılışta 4 kenar da üretimden önce ölçülür. v2: aynı görsel yakından, yazı üstte. Hesap: 3
 - ONAY 204 yayın: TEK1 31.12 22:32 "Sabah 07 ye planla" → 01.01.2027 07:00, 5 platform (Zernio). Video kontrollerden geçince planlanır, mp4 TEK1'e gönderilir. Hesap: 3

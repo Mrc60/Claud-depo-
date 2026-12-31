@@ -1,16 +1,18 @@
 {
- "bolum": 204,
+ "bolum": 205,
  "min_w": 450,
- "sorgular": [],
+ "sorgular": [
+  "Mehmed II portrait",
+  "Mehmed the Conqueror miniature",
+  "Sultan Mehmed II medal",
+  "Cem Sultan",
+  "Constantinople 15th century map",
+  "Fatih türbesi",
+  "Ottoman physician miniature",
+  "Venice Council of Ten",
+  "apothecary jar 15th century",
+  "Otranto 1480"
+ ],
  "incele": [],
- "indir": [
-  {
-   "file": "File:München- Blick zum Marienplatz mit Rathausturm und Frauentürmen - LABW - Staatsarchiv Freiburg W 134 Nr. 018793.jpg",
-   "ad": "204_marien_a"
-  },
-  {
-   "file": "File:München- Blick zum Marienplatz mit Rathausturm (Altem Rathaus) und Frauentürmen - LABW - Staatsarchiv Freiburg W 134 Nr. 018793B.jpg",
-   "ad": "204_marien_b"
-  }
- ]
+ "indir": []
 }
