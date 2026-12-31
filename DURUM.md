@@ -1,3 +1,4 @@
+- ONAY 203 yayın: TEK1 31.12 15:55 iki kapakla birlikte "Bugün 19 50" → 31.12.2026 19:50, 5 platform, Zernio. Kapaklar olduğu gibi: assets/kapak/203/kapak_normal.jpg, kapak_tiktok.jpg. Hesap: 3
 - ONAY 203 video: TEK1 31.12 ~15:1x kart "Onaylıyorum (Önerilen)" (r314, TESLİM-203-OK-2263f6). Set: arastirma/set203.txt. Beklenen: 2 kapak + yayın saati. Hesap: 3
 - 203 kapak: TEK1 31.12 14:0x kart "PETROL KUYULARINA / BETON DÖKTÜLER (Önerilen)"; kapak renk: petrol yeşili #4FB0A0 / ham petrol siyahı #1E1B1F; ton çimento grisi ve koyu petrol yeşili. Hesap: 3
 - ONAY 203 sahne planı + video: TEK1 31.12 13:4x kart "Hepsi kalsın (Önerilen)" (21 sahne; 11 temsilî, 3 tekrar, 4 günümüz renkli, 2 belge). Video üretime gönderildi. Kapak görselleri sırada. Hesap: 3
