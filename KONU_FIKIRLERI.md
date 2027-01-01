@@ -249,3 +249,7 @@ Bilgiler henüz doğrulanmadı. Sıra TEK1'in kararı. Görsel: Commons taramas�
 | 206 | Bandırma vapuru: Mustafa Kemal'i Samsun'a götüren gemi 1925'te hurdacıya satıldı, Haliç'te parçalandı (yakın: #130, #141, #196 "elimizden gitti") | ÖNERİLDİ 01.01.2027 23:3x (Hesap 3); Atatürk Ansiklopedisi (Seyrisefain kararı 5 Kasım 1925, sayı 355) arama özetinde görüldü, okunmadı; görsel taranmadı |
 | 207 | Latife Hanım'ın mühürlü mektupları: 25 yıl yasak 2005'te doldu, ailenin yazısıyla açıklanmadı | ÖNERİLDİ 01.01.2027 23:3x (Hesap 3); Bianet/Hürriyet/UPI ve DergiPark arama özetinde görüldü, okunmadı; 5816 ve kişisel hayat hassasiyeti |
 | 176b | Son padişahın tabutuna borç yüzünden haciz (176 ile aynı) | YENİDEN ÖNERİLDİ 01.01.2027 23:3x (Hesap 3); mezarı Aralık 2026'da güncel siyasette haber oldu, FB riski |
+| - | 01.01.2027 gece: Bandırma vapuru, padişah tabutu, Latife Hanım listesi seçilmedi; TEK1: "Tartışma hareket getirecek içerik lazım kanalı güçlendirmeliyiz" | Hesap 3 |
+| 167b | Mehmet Akif'in Mısır yılları, polis takibi, cenazesi (167 ile aynı) | YENİDEN ÖNERİLDİ 01.01.2027 gece (Hesap 3); DergiPark Teke 2025 (Emniyet belgeleri) ve İSAM bildirisi arama özetinde görüldü, okunmadı |
+| 192b | Enver Paşa: kahraman mı felaket mi, naaşı 1996 (192 ile aynı) | YENİDEN ÖNERİLDİ 01.01.2027 gece (Hesap 3); bu turda kaynak aranmadı |
+| 190b | Mithat Paşa: vatansever mi, darbeci mi (190 ile aynı) | YENİDEN ÖNERİLDİ 01.01.2027 gece (Hesap 3); bu turda kaynak aranmadı |
