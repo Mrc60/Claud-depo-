@@ -29,7 +29,7 @@
 - Döneme yakın tarihçi hekimleri suçluyor: ayağından kan aldılar, ağrı arttı, şerbet verdiler; "niçin bana kıydı tabibler" (ASP, KAC) | anahtar: şerbet
 - Aynı metin zehir demiyor, kusur diyor; şiir sonradan eklendiği düşünülen bölümde (ASP, ERD) | anahtar: zehir
 - Sadrazamın kesik başı mızrak ucunda sokaklarda gezdirildi (KUC, TEK) | anahtar: mızrak
-- en acı gerçek: İstanbulu fetheden padişahın naaşı başında üç gün üç gece mum yanmadı, kokudan yanına kimse varmadı (UZY, UZB; ikisi de Kasım'ın dilekçesine dayanır) | anahtar: mum
+- en acı gerçek: İstanbulu fetheden padişahın naaşı başında üç gün üç gece mum yanmadı, kokudan yanına kimse varmadı (UZY, UZB; ikisi de Kasım'ın dilekçesine dayanır) | anahtar: ışık
 
 ## Eklenmeyen vurucular
 - Kasım ve ustası naaşın iç organlarını çıkarıp temizledi (UZY): çok ağır ayrıntı.

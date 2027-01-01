@@ -1,5 +1,5 @@
-# #205 Fatih zehirlendi mi — 3 KONTROL (senaryo v1) — Hesap 3, 01.01.2027
-senaryo_md5: 9af70af8a73ad768155804e11e614674
+# #205 Fatih zehirlendi mi — 3 KONTROL (senaryo v2) — Hesap 3, 01.01.2027
+senaryo_md5: bfdc6b952bf9c6782cb3f9e13c23d830
 
 ## 1. KAYNAK
 - Bu turda YENİDEN AÇILAN: UZY (tamamı), UZB (ilk yarısı), ASP (s.584-585 ve günümüz Türkçesi), DEM (karar bölümü), TEK (bozuk taramada ilgili satırlar), KAC (ilgili bölümler), KUC ve INA (sayfa özeti aracıyla).
@@ -18,4 +18,9 @@ SONUÇ: TEMİZ
 - "Yeni padişah" = II. Bayezid; adı verilmedi, hikâye onsuz anlaşılıyor.
 - Şiir, Fatih'in gerçek sözü gibi sunulmadı ("bir şiirinde ... anlattı").
 - Kapanış sorusu iki görüşe açık; video hangisinin doğru olduğunu söylemiyor.
+SONUÇ: TEMİZ
+
+## v2 değişikliği (16:40, TEK1: "ne arabası ozamanlar", "mum ne alaka")
+- Dört cümle değişti; kaynak ifadeleri (UZY, UZB, TEK) bu oturumda okunan metinle yeniden karşılaştırıldı. Diğer cümleler aynı.
+- HUKUK: yeni isnat yok. ANLAM: "araba" ve açıklamasız "mum" çıktı; metin baştan sona yeniden okundu.
 SONUÇ: TEMİZ

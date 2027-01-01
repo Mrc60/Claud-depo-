@@ -14,11 +14,12 @@ LOM = S. Lombardo, "Una bona et salubre novella ad tutta la christianità", RiMe
 
 | cümle | kaynak | kaynaktaki ifade |
 |---|---|---|
-| İstanbulu fetheden Fatih Sultan Mehmedin naaşı başında, üç gün üç gece mum yanmadı. | UZY, tek kaynak (TEK1 onayı 15:52) | Kasım'ın dilekçesi, TSMA E.735/21: 'üç gün ve üç gece mum yanmadı'; UZB aynı belgeyi yineler |
+| İstanbulu fetheden Fatih Sultan Mehmedin naaşı, sarayda günlerce sahipsiz kaldı. | UZB, UZY | UZB 'ölüyü yüz üstü bırakarak', 'on günden ziyade elbisesi ile kapalı kalan'; UZY 'cesedi ihmal edilerek' (aynı yazar) |
+| Kokudan kimse yanına yaklaşamadı. | UZY, tek kaynak (TEK1 onayı 15:52) | Kasım'ın dilekçesi, TSMA E.735/21: 'rayihasından kimse yanına varmadı' |
 | Zehirlendi mi diye bugün hâlâ tartışılıyor. | KAC, ERD | KAC s.160-168 iki görüşü de sıralar, konuyu açık bırakır; ERD zorlama bulur |
 | Fatih, 1481 baharında yeni bir sefere çıkmıştı. | UZB, INA | 27 Nisan 1481'de hareket; INA Üsküdar'a sefer için geçti |
 | Ama hastaydı, ayağında şiddetli bir ağrı vardı. | UZY, ASP | UZY 'nikris olup ıstırabı fevkalâde'; ASP 'ayağında zahmet var-ıdı' |
-| Yola arabayla devam etti. | UZB, TEK | UZB 'sonra araba ile hareket etti'; TEK araba ile gidebilen Fatih |
+| Ata bile binemiyordu. | UZY, TEK | UZY 'Atla gidemiyecek derecede dermansız olduğundan araba ile yola çıktı'; TEK çayıra kadar araba ile gidebildi |
 | Dönemin tarihçisi Âşıkpaşazadeye göre hekimler toplandı ve ayağından kan aldı. Ağrısı daha da arttı. | ASP, KAC | ASP s.584 'cem' oldılar... ayağından kan aldılar; zahmet ziyâde oldı' |
 | Bunun üzerine ona bir şerbet içirdiler. | ASP, KAC | ASP 'Şerâb-ı fârig virdiler', 'Tabîbler şerbeti virdi hana' |
 | Ve Fatih, Gebze yakınlarındaki ordugâhta hayatını kaybetti. | UZB, KUC | UZB 'Gebze'ye yakın Tekfur çayırı ordugâhında'; KUC Gebze yakınında |
@@ -31,6 +32,6 @@ LOM = S. Lombardo, "Una bona et salubre novella ad tutta la christianità", RiMe
 | Sadrazam, ölümü askerden sakladı. | KUC, UZY | KUC saraya dinlenmeye götürüldü dedi; UZY 'ölüm askerden gizlenerek' |
 | Haber duyulunca yeniçeriler onu öldürdü, başını mızrak ucunda gezdirdi. | KUC, TEK | TEK 'bir mızrağın ucuna takılı başını da İstanbul sokaklarında gezdirmişlerdir' |
 | İki şehzadenin adamları taht için yarışırken, Fatihin naaşı sarayda ihmal edildi. | UZB, UZY | UZB 'ölüyü yüz üstü bırakarak'; UZY 'cesedi ihmal edilerek' (aynı yazar, iki makale) |
-| Mumu yakan, sarayın görevlilerinden Kasımdı. | UZY, tek kaynak (TEK1 onayı 15:52) | 'Emir eylediler mum yaktım' (Baltacılar Kethüdası Kasım) |
-| Yeni padişaha şöyle yazdı: Kokudan kimse yanına varmadı. | UZY, tek kaynak (TEK1 onayı 15:52) | 'rayihasından kimse yanına varmadı' |
+| Bunu yeni padişaha, saray görevlisi Kasım yazdı. | UZY, tek kaynak (TEK1 onayı 15:52) | Baltacılar Kethüdası Kasım'ın II. Bayezid'e dilekçesi |
+| Üç gün üç gece, başında bir ışık bile yakılmamıştı. | UZY, tek kaynak (TEK1 onayı 15:52) | 'üç gün ve üç gece mum yanmadı' |
 | Sizce Fatih yanlış bir tedavinin mi kurbanı oldu, yoksa planlı bir suikastın mı? | anlatım | kapanış sorusu |
