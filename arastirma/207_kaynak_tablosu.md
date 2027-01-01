@@ -28,7 +28,7 @@ VAT = Vatan, 2020, Halaçoğlu: "Bir el bunu müze haline getirmiş ve Atatürk'
 | Çünkü bu soyadını veren kanun, Mecliste kararnameyle aynı gün kabul edildi. | RG, AKAN | RG 2587 sayılı kanun, kabul 24/11/1934; AKAN s.325 24 Kasım'dan geçerli |
 | Üstelik imza, bilinen Atatürk imzalarından farklı görünüyor. | KAN, SOZ | KAN s.72 Emniyet yazısı 'biçimsel açıdan fark'; SOZ Meydan da 'doğru, benzemiyor' der |
 | Bir vatandaş bunu Emniyete sordu. Uzmanlar, fotokopide farkı hemen gördü. | KAN, AKAN | KAN s.72 'fark gösterdiği ilk bakışta belirlenebilmektedir'; AKAN s.325-326 |
-| Ama bu fark, imzaya sahte demeye yetmez diye yazdılar. | KAN, tek kaynak (TEK1 onayı bekliyor) | KAN s.72 ve belge eki: 'sahte olduğu yolunda bir sonuca ulaşılabilmesi açısından yeterli sayılmayacağı görüşündeyiz' |
+| Ama bu fark, imzaya sahte demeye yetmez diye yazdılar. | KAN, tek kaynak (TEK1 onayı 02.01 02:09) | KAN s.72 ve belge eki: 'sahte olduğu yolunda bir sonuca ulaşılabilmesi açısından yeterli sayılmayacağı görüşündeyiz' |
 | Sahte diyenler, kararın Atatürkten habersiz alındığını savunuyor. | ULU, VAT | ULU 'Atatürk'ün bilgisi ve onayı dışında alındığını ileri sürüyorlar'; VAT 'Atatürk'e mal etmişler' |
 | Ancak Milli Eğitim Bakanı, kararnameden üç ay önce bu iş için sözlü emir aldığını yazmıştı. | AKAN, ORUN | AKAN s.320 25 Ağustos 1934, Başbakanlığa yazı; ORUN s.1074-1075 aynı yazı, sayısıyla |
 | Müze açıldıktan beş gün sonra da Atatürk gelip Ayasofyayı gezdi. | YAS, AKAN | YAS 'İstanbul, 6 ... Ayasofya Müzesini Ziyaret Etti'; AKAN s.323 6 Şubat; açılış 1 Şubat CUM, AKS |

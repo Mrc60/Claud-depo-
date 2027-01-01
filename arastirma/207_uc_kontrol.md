@@ -4,11 +4,11 @@ senaryo_md5: 68a62363bff39e1f3c6539192b75f964
 ## 1. KAYNAK
 - Kararname fotokopisi, dönem gazeteleri, AKAN, KAN, GOK, CEL, ORUN bu oturumda açılıp karşılaştırıldı.
 - DAN, ULU, DIK web aracının özetiyle; CNN, SOZ, VAT, ILK arama sonucundaki metinle okundu. Danıştay'ın resmî PDF'i açılamadı.
-- TEK KAYNAK: Emniyet yazısının "yetmez" kısmı sadece Kandemir'de. TEK1'e kartta sorulacak.
+- TEK KAYNAK: Emniyet yazısının "yetmez" kısmı sadece Kandemir'de. TEK1 kartla onayladı (02:09).
 - "Sözlü emir"in Atatürk'ten geldiği AKAN'da açık yazmıyor; metinde de "Atatürkten" denmiyor.
 - "İki gün sonra" haberin Ankara çıkış tarihine (26) dayanıyor; mektubun kendi tarihi görülmedi.
 - Levhaların indirilme günü gazetelerde çelişkili; metne gün girmedi.
-SONUÇ: TEMİZ (tek kaynak onayı bekliyor)
+SONUÇ: TEMİZ (tek kaynak: TEK1 kartla onayladı, 02:09)
 
 ## 2. HUKUK
 - Kimseye sahtecilik isnat edilmiyor; iddia "sahte diyenler" diye sahiplerine bırakılıyor, yaşayan kişi adı yok.

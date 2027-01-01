@@ -1,3 +1,4 @@
+- ONAY 207 senaryo v1 + Emniyet yazısı tek kaynak: TEK1 02.01.2027 02:09 kart "Onaylıyorum (Önerilen)". SES bekleniyor (TEK1 mp3 gönderecek). Hesap: 3
 - 02.01.2027 02:3x #207: senaryo v1 yazıldı (arastirma/207_senaryo.txt), TEK1'e gönderildi; metin ve Emniyet yazısı tek kaynak onayı kartta. Hesap: 3
 - ONAY 207 senaryo: TEK1 02.01.2027 02:05 kart "Senaryoyu yaz (Önerilen)". Hesap: 3
 - 02.01.2027 02:0x #207: araştırma kapısı 0 hata, görsel 33 aday / 19 kullanılabilir. Senaryo onayı kartla soruldu, cevap bekleniyor; senaryo BAŞLAMADI. Hesap: 3
