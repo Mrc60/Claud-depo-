@@ -1,11 +1,13 @@
 # #206 Ali Şükrü Bey cinayeti (1923) — araştırma notu (Claude raporu, Hesap 3, 01.01.2027)
 
 ## Görsel özeti
-- Yeni tarama yapılamadı: Commons arama servisi 01.01.2027 akşamı cevap vermedi (10 sorgunun 10'u cevapsız). Bakılan pano 0. 20:10'da tekrar denenecek.
-- Raporlarda adı geçen Commons adayları (açılmadı, lisans ve tekrar bakılmadı): Ali Şükrü Bey portreleri 4, kabri 1 (2008), Topal Osman 2, Giresun Gönüllü Çepni Müfrezesi 1, Hüseyin Avni 1, Rauf Orbay 1922, Meclis salonu A37024S, Meclis girişi A36958, Topal Osman anıtı ve anıt mezarı 2.
-- Depo (tekrar olur): Ali Şükrü Bey portresi #132; Meclis ve Ankara 1920-1923 #053 #063 #075 #102 #123 #132 #133 #144 (Rauf Bey 1922) #158 #198.
-- Belge olarak: 29 Mart ve 2 Nisan 1923 tutanak sayfaları (en fazla 2 sahne).
-- Kullanılmayacak: ceset ve asılma fotoğrafı, TDV'deki Osman Kaya arşivi (serbest lisans yok).
+- Aday 216: 34 fotoğraf + Albert-Kahn filminden (AI90572, Ankara, Aralık 1922, CC BY-SA 4.0) 182 kare. Hepsine panoda bakıldı, bakılmamış 0.
+- Ayrılan 52; tekrar taraması (kontrol.py gorsel, 01.01.2027 20:30): eski bölümle aynı 12, kendi içinde aynı 3. YENİ KULLANILABİLİR 37 (belge 0). film_106, #102'deki Ankara postanesine benziyor (skor 58), kullanılırsa gözle bakılacak.
+- Yeni ve konuya doğrudan: Ali Şükrü Bey 3 portre + kabri (2008, renkli), Topal Osman 3 (biri milisleriyle), Giresun gönüllüleri 3, Hüseyin Avni Bey 1, Meclis kapısı 1 (Aralık 1922), Meclis önü ve vekiller masası (film), çarşı ve sokak (film).
+- Tekrar olarak elde: #132 Ali Şükrü Bey, Meclis salonu #075, teras #133, 1921 oturumu #123, giriş #132, Rauf Bey #148.
+- Küçük: avni 180x238, p_alisukru_kucuk 180x237, to_yarbay 225x384 (ekranı tek başına dolduramaz).
+- EKSİK: Mustafa Kaptan, kahve, Papazınbağı, ailesi. film_139 Çankaya köşkü olabilir, doğrulanmadı.
+- Kullanılmayacak: ceset ve asılma fotoğrafı, TDV'deki Osman Kaya arşivi.
 
 ## Kaynaklar (KIS = kaynak — ben okudum)
 - Z29 = TBMM Zabıt Ceridesi, D.I, c.28, 13. birleşim, 29.03.1923, s.226-232, https://www5.tbmm.gov.tr/tutanaklar/TUTANAK/TBMM/d01/c028/tbmm01028013.pdf — ben okudum
