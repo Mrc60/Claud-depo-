@@ -1,0 +1,1154 @@
+{
+ "series": "Sıradan Değil",
+ "voice": "ana",
+ "takip_cagrisi": false,
+ "surum": 1,
+ "acilis_y": 1180,
+ "episode": 206,
+ "slug": "ali_sukru",
+ "title": "Ali Şükrü Bey neden öldürüldü?",
+ "youtube_title": "Ali Şükrü Bey neden öldürüldü?",
+ "youtube_description": "Ali Şükrü Bey neden öldürüldü?",
+ "sources": [
+  "TBMM Zabıt Ceridesi, Devre I, cilt 1, 7. birleşim, 29 Nisan 1920",
+  "TBMM Gizli Celse Zabıtları, cilt 4, 6 Mart 1923",
+  "TBMM Zabıt Ceridesi, Devre I, cilt 28, 29 Mart ve 2 Nisan 1923; cilt 29, 16 Nisan 1923",
+  "Akbal ve Aslan, TBMM'de Trabzon Mebusu Ali Şükrü Bey Muhalefeti, Erdem 58, 2010",
+  "Akbal, İsmail Hakkı Tekçe, CTAD 13, 2011",
+  "Usta, Ali Şükrü Bey; Beyoğlu, Topal Osman, TDV İslâm Ansiklopedisi"
+ ],
+ "acilis": "ALİ ŞÜKRÜ BEY\nNEDEN ÖLDÜRÜLDÜ?",
+ "dis_ses": {
+  "file": "assets/ses/206_ali_sukru.mp3",
+  "kesimler": [
+   [
+    [
+     0.0,
+     6.75
+    ]
+   ],
+   [
+    [
+     6.75,
+     13.3
+    ]
+   ],
+   [
+    [
+     13.3,
+     16.68
+    ]
+   ],
+   [
+    [
+     16.68,
+     22.06
+    ]
+   ],
+   [
+    [
+     22.06,
+     25.04
+    ]
+   ],
+   [
+    [
+     25.04,
+     30.14
+    ]
+   ],
+   [
+    [
+     30.14,
+     32.92
+    ]
+   ],
+   [
+    [
+     32.92,
+     37.32
+    ]
+   ],
+   [
+    [
+     37.32,
+     41.3
+    ]
+   ],
+   [
+    [
+     41.3,
+     46.32
+    ]
+   ],
+   [
+    [
+     46.32,
+     48.8
+    ]
+   ],
+   [
+    [
+     48.8,
+     52.28
+    ]
+   ],
+   [
+    [
+     52.28,
+     55.5
+    ]
+   ],
+   [
+    [
+     55.5,
+     58.34
+    ]
+   ],
+   [
+    [
+     58.34,
+     63.58
+    ]
+   ],
+   [
+    [
+     63.58,
+     68.06
+    ]
+   ],
+   [
+    [
+     68.06,
+     72.7
+    ]
+   ],
+   [
+    [
+     72.7,
+     78.28
+    ]
+   ],
+   [
+    [
+     78.28,
+     84.56
+    ]
+   ],
+   [
+    [
+     84.56,
+     87.52
+    ]
+   ],
+   [
+    [
+     87.52,
+     94.26
+    ]
+   ],
+   [
+    [
+     94.26,
+     101.72
+    ]
+   ]
+  ]
+ },
+ "segments": [
+  {
+   "say": "Trabzon milletvekili Ali Şükrü Bey, Meclisi koruyacak özel bir muhafız birliği kurulmasını istemişti.",
+   "caption": "Trabzon milletvekili Ali Şükrü Bey, Meclisi koruyacak özel bir muhafız birliği kurulmasını istemişti.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Ali Şükrü Bey, portre",
+   "bolumler": [
+    {
+     "start": 0.0,
+     "end": 1.38,
+     "n": 2
+    },
+    {
+     "start": 1.38,
+     "end": 2.96,
+     "n": 4
+    },
+    {
+     "start": 2.96,
+     "end": 4.32,
+     "n": 3
+    },
+    {
+     "start": 4.32,
+     "end": 5.78,
+     "n": 3
+    },
+    {
+     "start": 5.78,
+     "end": 6.64,
+     "n": 1
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/206_portre.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.1253,
+     0.0,
+     0.9147,
+     1.0
+    ],
+    "odak_y": 0.12,
+    "baslik": "Ali Şükrü Bey · Commons, kamu malı",
+    "kaynak": "Ali Şükrü Bey · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "benzer": "TEK1 01.01.2027 \"Hepsi kalsın, üret (Önerilen)\" (22 sahne, soru kartı), benzer kareler panoda gösterildi"
+    }
+   }
+  },
+  {
+   "say": "Üç yıl sonra kaybolduğunda, yanında son görülen kişi Meclisin muhafız bölüğünün komutanıydı.",
+   "caption": "Üç yıl sonra kaybolduğunda, yanında son görülen kişi Meclisin muhafız bölüğünün komutanıydı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Meclis girişi ve kulübeler, 1922",
+   "bolumler": [
+    {
+     "start": 6.82,
+     "end": 7.6,
+     "n": 3
+    },
+    {
+     "start": 7.6,
+     "end": 9.28,
+     "n": 2
+    },
+    {
+     "start": 9.28,
+     "end": 10.46,
+     "n": 3
+    },
+    {
+     "start": 10.46,
+     "end": 11.74,
+     "n": 2
+    },
+    {
+     "start": 11.74,
+     "end": 13.24,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/206_giris.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.2114,
+     0.0,
+     0.6286,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Meclis girişi, 1922, Frédéric Gadmer, Albert-Kahn, CC BY-SA 4.0 · Commons",
+    "kaynak": "Meclis girişi, 1922, Frédéric Gadmer, Albert-Kahn, CC BY-SA 4.0 · Commons",
+    "lisans": "CC BY-SA 4.0",
+    "onay": {
+     "tekrar": "TEK1 01.01.2027 \"Hepsi kalsın, üret (Önerilen)\" (22 sahne, soru kartı)",
+     "renkli": "TEK1 01.01.2027 \"Hepsi kalsın, üret (Önerilen)\" (22 sahne, soru kartı)",
+     "benzer": "TEK1 01.01.2027 \"Hepsi kalsın, üret (Önerilen)\" (22 sahne, soru kartı), benzer kareler panoda gösterildi"
+    }
+   }
+  },
+  {
+   "say": "Hükümeti en sert eleştiren isimlerdendi.",
+   "caption": "Hükümeti en sert eleştiren isimlerdendi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Ali Şükrü Bey, denizci üniformasıyla",
+   "bolumler": [
+    {
+     "start": 13.36,
+     "end": 14.66,
+     "n": 3
+    },
+    {
+     "start": 14.66,
+     "end": 16.08,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/206_bahriye.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.099,
+     0.0,
+     0.901,
+     0.95
+    ],
+    "odak_y": 0.12,
+    "baslik": "Ali Şükrü Bey, denizci üniformasıyla · Commons, kamu malı",
+    "kaynak": "Ali Şükrü Bey, denizci üniformasıyla · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "renkli": "TEK1 01.01.2027 \"Hepsi kalsın, üret (Önerilen)\" (22 sahne, soru kartı)",
+     "sure": "TEK1 01.01.2027 \"Hepsi kalsın, üret (Önerilen)\" (22 sahne, soru kartı), kısa sahneler kartta yazıyordu"
+    }
+   }
+  },
+  {
+   "say": "1923 Martında, gizli bir oturumda Mustafa Kemal Paşayla da tartıştı.",
+   "caption": "1923 Mart'ında, gizli bir oturumda Mustafa Kemal Paşa'yla da tartıştı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Birinci Mecliste oturum, 1921, Mustafa Kemal Paşa kürsüde",
+   "bolumler": [
+    {
+     "start": 16.74,
+     "end": 18.3,
+     "n": 2
+    },
+    {
+     "start": 18.3,
+     "end": 19.64,
+     "n": 3
+    },
+    {
+     "start": 19.64,
+     "end": 21.16,
+     "n": 4
+    },
+    {
+     "start": 21.16,
+     "end": 21.7,
+     "n": 1
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/206_oturum.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.2379,
+     0.0,
+     0.6621,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Birinci Meclis, 1 Mart 1921, Esad Nedim · Commons, kamu malı",
+    "kaynak": "Birinci Meclis, 1 Mart 1921, Esad Nedim · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 01.01.2027 \"Hepsi kalsın, üret (Önerilen)\" (22 sahne, soru kartı)",
+     "benzer": "TEK1 01.01.2027 \"Hepsi kalsın, üret (Önerilen)\" (22 sahne, soru kartı), benzer kareler panoda gösterildi"
+    }
+   }
+  },
+  {
+   "say": "Paşa ona, memlekete zarar veriyorsunuz dedi.",
+   "caption": "Paşa ona, memlekete zarar veriyorsunuz dedi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Mustafa Kemal Paşa kürsüde, 1921, yakından",
+   "bolumler": [
+    {
+     "start": 22.12,
+     "end": 23.5,
+     "n": 3
+    },
+    {
+     "start": 23.5,
+     "end": 25.04,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/206_oturum.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.5927,
+     0.03,
+     0.8473,
+     0.63
+    ],
+    "odak_y": 0.5,
+    "baslik": "Birinci Meclis, 1 Mart 1921, Esad Nedim · Commons, kamu malı",
+    "kaynak": "Birinci Meclis, 1 Mart 1921, Esad Nedim · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 01.01.2027 \"Hepsi kalsın, üret (Önerilen)\" (22 sahne, soru kartı)",
+     "sure": "TEK1 01.01.2027 \"Hepsi kalsın, üret (Önerilen)\" (22 sahne, soru kartı), kısa sahneler kartta yazıyordu",
+     "benzer": "TEK1 01.01.2027 \"Hepsi kalsın, üret (Önerilen)\" (22 sahne, soru kartı), benzer kareler panoda gösterildi"
+    }
+   }
+  },
+  {
+   "say": "O ise, kimseyi suçlamaya hakkınız yok diye karşılık verdi.",
+   "caption": "O ise, kimseyi suçlamaya hakkınız yok diye karşılık verdi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Ali Şükrü Bey, kalpaklı",
+   "bolumler": [
+    {
+     "start": 25.1,
+     "end": 27.56,
+     "n": 4
+    },
+    {
+     "start": 27.56,
+     "end": 28.88,
+     "n": 3
+    },
+    {
+     "start": 28.88,
+     "end": 29.72,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/206_kalpak.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.1534,
+     0.0,
+     0.8466,
+     1.0
+    ],
+    "odak_y": 0.12,
+    "baslik": "Ali Şükrü Bey · Commons, kamu malı",
+    "kaynak": "Ali Şükrü Bey · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 01.01.2027 \"Hepsi kalsın, üret (Önerilen)\" (22 sahne, soru kartı)",
+     "renkli": "TEK1 01.01.2027 \"Hepsi kalsın, üret (Önerilen)\" (22 sahne, soru kartı)"
+    }
+   }
+  },
+  {
+   "say": "Üç hafta sonra ortadan kayboldu.",
+   "caption": "Üç hafta sonra ortadan kayboldu.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Ankara'da bir cadde, Aralık 1922",
+   "bolumler": [
+    {
+     "start": 30.2,
+     "end": 31.18,
+     "n": 3
+    },
+    {
+     "start": 31.18,
+     "end": 32.74,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/206_carsi.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.225,
+     0.0,
+     0.675,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Ankara, Aralık 1922, film karesi, Camille Sauvageot, Albert-Kahn (AI90572), CC BY-SA 4.0 · Commons",
+    "kaynak": "Ankara, Aralık 1922, film karesi, Camille Sauvageot, Albert-Kahn (AI90572), CC BY-SA 4.0 · Commons",
+    "lisans": "CC BY-SA 4.0",
+    "onay": {
+     "temsili": "TEK1 01.01.2027 \"Hepsi kalsın, üret (Önerilen)\" (22 sahne, soru kartı)",
+     "sure": "TEK1 01.01.2027 \"Hepsi kalsın, üret (Önerilen)\" (22 sahne, soru kartı), kısa sahneler kartta yazıyordu"
+    }
+   }
+  },
+  {
+   "say": "Onu bir kahveden çağıran Mustafa Kaptan, Topal Osmanın adamıydı.",
+   "caption": "Onu bir kahveden çağıran Mustafa Kaptan, Topal Osman'ın adamıydı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Giresun gönüllüleri",
+   "bolumler": [
+    {
+     "start": 32.98,
+     "end": 34.3,
+     "n": 4
+    },
+    {
+     "start": 34.3,
+     "end": 35.64,
+     "n": 2
+    },
+    {
+     "start": 35.64,
+     "end": 37.14,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/206_cepni.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.363,
+     0.0,
+     0.737,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Giresun gönüllü müfrezesi · Commons, kamu malı",
+    "kaynak": "Giresun gönüllü müfrezesi · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "sure": "TEK1 01.01.2027 \"Hepsi kalsın, üret (Önerilen)\" (22 sahne, soru kartı), kısa sahneler kartta yazıyordu"
+    }
+   }
+  },
+  {
+   "say": "Hüseyin Avni Bey, daha cesedi bulunmadan Mecliste uyardı.",
+   "caption": "Hüseyin Avni Bey, daha cesedi bulunmadan Mecliste uyardı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Meclis önünde toplananlar, Aralık 1922",
+   "bolumler": [
+    {
+     "start": 37.38,
+     "end": 38.7,
+     "n": 4
+    },
+    {
+     "start": 38.7,
+     "end": 39.78,
+     "n": 2
+    },
+    {
+     "start": 39.78,
+     "end": 41.14,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/206_mebuslar.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.395,
+     0.0,
+     0.845,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Meclis önü, Ankara, Aralık 1922, film karesi, Camille Sauvageot, Albert-Kahn (AI90572), CC BY-SA 4.0 · Commons",
+    "kaynak": "Meclis önü, Ankara, Aralık 1922, film karesi, Camille Sauvageot, Albert-Kahn (AI90572), CC BY-SA 4.0 · Commons",
+    "lisans": "CC BY-SA 4.0",
+    "onay": {
+     "sure": "TEK1 01.01.2027 \"Hepsi kalsın, üret (Önerilen)\" (22 sahne, soru kartı), kısa sahneler kartta yazıyordu",
+     "benzer": "TEK1 01.01.2027 \"Hepsi kalsın, üret (Önerilen)\" (22 sahne, soru kartı), benzer kareler panoda gösterildi"
+    }
+   }
+  },
+  {
+   "say": "Bu siyasi ise, demek ki bu memlekette bir fikrin öncüsü ölecek.",
+   "caption": "Bu siyasi ise, demek ki bu memlekette bir fikrin öncüsü ölecek.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Ankara'da pazar kalabalığı, Aralık 1922",
+   "bolumler": [
+    {
+     "start": 41.36,
+     "end": 43.22,
+     "n": 5
+    },
+    {
+     "start": 43.22,
+     "end": 44.8,
+     "n": 4
+    },
+    {
+     "start": 44.8,
+     "end": 45.86,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/206_pazar.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.1888,
+     0.075,
+     0.5713,
+     0.925
+    ],
+    "odak_y": 0.5,
+    "baslik": "Ankara, Aralık 1922, film karesi, Camille Sauvageot, Albert-Kahn (AI90572), CC BY-SA 4.0 · Commons",
+    "kaynak": "Ankara, Aralık 1922, film karesi, Camille Sauvageot, Albert-Kahn (AI90572), CC BY-SA 4.0 · Commons",
+    "lisans": "CC BY-SA 4.0",
+    "onay": {
+     "temsili": "TEK1 01.01.2027 \"Hepsi kalsın, üret (Önerilen)\" (22 sahne, soru kartı)"
+    }
+   }
+  },
+  {
+   "say": "1 Nisanda cesedi bulundu.",
+   "caption": "1 Nisan'da cesedi bulundu.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Ankara dışında bir vadi, Aralık 1922",
+   "bolumler": [
+    {
+     "start": 46.38,
+     "end": 47.84,
+     "n": 3
+    },
+    {
+     "start": 47.84,
+     "end": 48.62,
+     "n": 1
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/206_vadi.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.175,
+     0.0,
+     0.625,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Ankara, Aralık 1922, film karesi, Camille Sauvageot, Albert-Kahn (AI90572), CC BY-SA 4.0 · Commons",
+    "kaynak": "Ankara, Aralık 1922, film karesi, Camille Sauvageot, Albert-Kahn (AI90572), CC BY-SA 4.0 · Commons",
+    "lisans": "CC BY-SA 4.0",
+    "onay": {
+     "temsili": "TEK1 01.01.2027 \"Hepsi kalsın, üret (Önerilen)\" (22 sahne, soru kartı)",
+     "sure": "TEK1 01.01.2027 \"Hepsi kalsın, üret (Önerilen)\" (22 sahne, soru kartı), kısa sahneler kartta yazıyordu"
+    }
+   }
+  },
+  {
+   "say": "Soruşturmaya göre, Topal Osmanın evinde boğulmuştu.",
+   "caption": "Soruşturmaya göre, Topal Osman'ın evinde boğulmuştu.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Ankara'da evler, Aralık 1922",
+   "bolumler": [
+    {
+     "start": 48.86,
+     "end": 50.24,
+     "n": 2
+    },
+    {
+     "start": 50.24,
+     "end": 51.34,
+     "n": 3
+    },
+    {
+     "start": 51.34,
+     "end": 52.28,
+     "n": 1
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/206_mahalle.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.525,
+     0.0,
+     0.975,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Ankara, Aralık 1922, film karesi, Camille Sauvageot, Albert-Kahn (AI90572), CC BY-SA 4.0 · Commons",
+    "kaynak": "Ankara, Aralık 1922, film karesi, Camille Sauvageot, Albert-Kahn (AI90572), CC BY-SA 4.0 · Commons",
+    "lisans": "CC BY-SA 4.0",
+    "onay": {
+     "temsili": "TEK1 01.01.2027 \"Hepsi kalsın, üret (Önerilen)\" (22 sahne, soru kartı)",
+     "sure": "TEK1 01.01.2027 \"Hepsi kalsın, üret (Önerilen)\" (22 sahne, soru kartı), kısa sahneler kartta yazıyordu"
+    }
+   }
+  },
+  {
+   "say": "Kurtuluş Savaşında Giresunlu gönüllülere komuta eden",
+   "caption": "Kurtuluş Savaşı'nda Giresunlu gönüllülere komuta eden",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Topal Osman ve gönüllüleri, albüm",
+   "bolumler": [
+    {
+     "start": 52.34,
+     "end": 53.64,
+     "n": 2
+    },
+    {
+     "start": 53.64,
+     "end": 54.88,
+     "n": 2
+    },
+    {
+     "start": 54.88,
+     "end": 55.5,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/206_osman_album.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.1863,
+     0.31,
+     0.4137,
+     0.93
+    ],
+    "odak_y": 0.5,
+    "baslik": "Anadolu Hediyesi albümü, s.121 · Commons, kamu malı",
+    "kaynak": "Anadolu Hediyesi albümü, s.121 · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "renkli": "TEK1 01.01.2027 \"Hepsi kalsın, üret (Önerilen)\" (22 sahne, soru kartı)",
+     "sure": "TEK1 01.01.2027 \"Hepsi kalsın, üret (Önerilen)\" (22 sahne, soru kartı), kısa sahneler kartta yazıyordu"
+    }
+   }
+  },
+  {
+   "say": "Topal Osman, artık baş şüpheliydi.",
+   "caption": "Topal Osman, artık baş şüpheliydi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Topal Osman",
+   "bolumler": [
+    {
+     "start": 55.56,
+     "end": 57.04,
+     "n": 3
+    },
+    {
+     "start": 57.04,
+     "end": 58.22,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/206_osman.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.1102,
+     0.0,
+     0.8898,
+     1.0
+    ],
+    "odak_y": 0.12,
+    "baslik": "Topal Osman · Commons, kamu malı",
+    "kaynak": "Topal Osman · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "sure": "TEK1 01.01.2027 \"Hepsi kalsın, üret (Önerilen)\" (22 sahne, soru kartı), kısa sahneler kartta yazıyordu"
+    }
+   }
+  },
+  {
+   "say": "Yakalanmak istenince çatışma çıktı ve yargılanamadan hayatını kaybetti.",
+   "caption": "Yakalanmak istenince çatışma çıktı ve yargılanamadan hayatını kaybetti.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Ankara'da eski mezarlık, Aralık 1922",
+   "bolumler": [
+    {
+     "start": 58.4,
+     "end": 59.56,
+     "n": 2
+    },
+    {
+     "start": 59.56,
+     "end": 60.96,
+     "n": 3
+    },
+    {
+     "start": 60.96,
+     "end": 61.9,
+     "n": 1
+    },
+    {
+     "start": 61.9,
+     "end": 63.12,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/206_mezarlik.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.175,
+     0.0,
+     0.625,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Ankara, Aralık 1922, film karesi, Camille Sauvageot, Albert-Kahn (AI90572), CC BY-SA 4.0 · Commons",
+    "kaynak": "Ankara, Aralık 1922, film karesi, Camille Sauvageot, Albert-Kahn (AI90572), CC BY-SA 4.0 · Commons",
+    "lisans": "CC BY-SA 4.0",
+    "onay": {
+     "temsili": "TEK1 01.01.2027 \"Hepsi kalsın, üret (Önerilen)\" (22 sahne, soru kartı)"
+    }
+   }
+  },
+  {
+   "say": "Ama Meclis, ölüsünün Meclis kapısında asılmasına karar verdi.",
+   "caption": "Ama Meclis, ölüsünün Meclis kapısında asılmasına karar verdi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Meclis kapısı, Aralık 1922",
+   "bolumler": [
+    {
+     "start": 63.64,
+     "end": 65.26,
+     "n": 3
+    },
+    {
+     "start": 65.26,
+     "end": 66.16,
+     "n": 2
+    },
+    {
+     "start": 66.16,
+     "end": 67.52,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/206_kapi.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.1087,
+     0.05,
+     0.7913,
+     0.95
+    ],
+    "odak_y": 0.5,
+    "baslik": "Meclis kapısı, 1922, Frédéric Gadmer, Albert-Kahn, CC BY-SA 4.0 · Commons",
+    "kaynak": "Meclis kapısı, 1922, Frédéric Gadmer, Albert-Kahn, CC BY-SA 4.0 · Commons",
+    "lisans": "CC BY-SA 4.0",
+    "onay": {
+     "renkli": "TEK1 01.01.2027 \"Hepsi kalsın, üret (Önerilen)\" (22 sahne, soru kartı)",
+     "sure": "TEK1 01.01.2027 \"Hepsi kalsın, üret (Önerilen)\" (22 sahne, soru kartı), kısa sahneler kartta yazıyordu",
+     "benzer": "TEK1 01.01.2027 \"Hepsi kalsın, üret (Önerilen)\" (22 sahne, soru kartı), benzer kareler panoda gösterildi"
+    }
+   }
+  },
+  {
+   "say": "Emri başkasının verdiği öne sürüldü, ama buna dair bir belge yok.",
+   "caption": "Emri başkasının verdiği öne sürüldü, ama buna dair bir belge yok.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Ankara, Aralık 1922",
+   "bolumler": [
+    {
+     "start": 68.12,
+     "end": 69.48,
+     "n": 3
+    },
+    {
+     "start": 69.48,
+     "end": 71.36,
+     "n": 5
+    },
+    {
+     "start": 71.36,
+     "end": 72.26,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/206_ankara.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.275,
+     0.0,
+     0.725,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Ankara, Aralık 1922, film karesi, Camille Sauvageot, Albert-Kahn (AI90572), CC BY-SA 4.0 · Commons",
+    "kaynak": "Ankara, Aralık 1922, film karesi, Camille Sauvageot, Albert-Kahn (AI90572), CC BY-SA 4.0 · Commons",
+    "lisans": "CC BY-SA 4.0",
+    "onay": {
+     "temsili": "TEK1 01.01.2027 \"Hepsi kalsın, üret (Önerilen)\" (22 sahne, soru kartı)"
+    }
+   }
+  },
+  {
+   "say": "Ali Şükrü Bey geride eşini, üç çocuğunu ve söylenene göre borç bıraktı.",
+   "caption": "Ali Şükrü Bey geride eşini, üç çocuğunu ve söylenene göre borç bıraktı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Ali Şükrü Bey'in kabri, Trabzon (günümüz)",
+   "bolumler": [
+    {
+     "start": 72.76,
+     "end": 74.06,
+     "n": 4
+    },
+    {
+     "start": 74.06,
+     "end": 76.12,
+     "n": 4
+    },
+    {
+     "start": 76.12,
+     "end": 76.98,
+     "n": 2
+    },
+    {
+     "start": 76.98,
+     "end": 78.06,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/206_kabir.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.2891,
+     0.0,
+     0.7109,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Ali Şükrü Bey'in kabri, Turan Hacıfettahoğlu (günümüz) · Commons, kamu malı",
+    "kaynak": "Ali Şükrü Bey'in kabri, Turan Hacıfettahoğlu (günümüz) · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "renkli": "TEK1 01.01.2027 \"Hepsi kalsın, üret (Önerilen)\" (22 sahne, soru kartı)"
+    }
+   }
+  },
+  {
+   "say": "Meclis, aileye yardımı oyladı. Fakat yeterli milletvekili yoktu, kanun çıkmadı.",
+   "caption": "Meclis, aileye yardımı oyladı. Fakat yeterli milletvekili yoktu, kanun çıkmadı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Meclis salonu, boş sıralar, 1922",
+   "bolumler": [
+    {
+     "start": 78.34,
+     "end": 80.0,
+     "n": 3
+    },
+    {
+     "start": 80.0,
+     "end": 81.72,
+     "n": 3
+    },
+    {
+     "start": 81.72,
+     "end": 83.18,
+     "n": 2
+    },
+    {
+     "start": 83.18,
+     "end": 84.06,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/206_salon.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.3019,
+     0.025,
+     0.6981,
+     0.975
+    ],
+    "odak_y": 0.5,
+    "baslik": "Meclis salonu, 1922, Frédéric Gadmer, Albert-Kahn, CC BY-SA 4.0 · Commons",
+    "kaynak": "Meclis salonu, 1922, Frédéric Gadmer, Albert-Kahn, CC BY-SA 4.0 · Commons",
+    "lisans": "CC BY-SA 4.0",
+    "onay": {
+     "tekrar": "TEK1 01.01.2027 \"Hepsi kalsın, üret (Önerilen)\" (22 sahne, soru kartı)",
+     "renkli": "TEK1 01.01.2027 \"Hepsi kalsın, üret (Önerilen)\" (22 sahne, soru kartı)"
+    }
+   }
+  },
+  {
+   "say": "Bu, o Meclisin son oturumu oldu.",
+   "caption": "Bu, o Meclisin son oturumu oldu.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Birinci Meclis binası, Aralık 1922",
+   "bolumler": [
+    {
+     "start": 84.62,
+     "end": 85.82,
+     "n": 3
+    },
+    {
+     "start": 85.82,
+     "end": 86.96,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/206_meclis.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.525,
+     0.0,
+     0.975,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Meclis, Ankara, Aralık 1922, film karesi, Camille Sauvageot, Albert-Kahn (AI90572), CC BY-SA 4.0 · Commons",
+    "kaynak": "Meclis, Ankara, Aralık 1922, film karesi, Camille Sauvageot, Albert-Kahn (AI90572), CC BY-SA 4.0 · Commons",
+    "lisans": "CC BY-SA 4.0",
+    "onay": {
+     "sure": "TEK1 01.01.2027 \"Hepsi kalsın, üret (Önerilen)\" (22 sahne, soru kartı), kısa sahneler kartta yazıyordu",
+     "benzer": "TEK1 01.01.2027 \"Hepsi kalsın, üret (Önerilen)\" (22 sahne, soru kartı), benzer kareler panoda gösterildi"
+    }
+   }
+  },
+  {
+   "say": "Sizce Ali Şükrü Bey kişisel bir öfkenin mi kurbanı oldu, yoksa fikirleri yüzünden mi susturuldu?",
+   "caption": "Sizce Ali Şükrü Bey kişisel bir öfkenin mi kurbanı oldu, yoksa fikirleri yüzünden mi susturuldu?",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Ali Şükrü Bey, portre, yakından",
+   "bolumler": [
+    {
+     "start": 87.58,
+     "end": 88.94,
+     "n": 4
+    },
+    {
+     "start": 88.94,
+     "end": 90.36,
+     "n": 4
+    },
+    {
+     "start": 90.36,
+     "end": 92.02,
+     "n": 3
+    },
+    {
+     "start": 92.02,
+     "end": 93.2,
+     "n": 3
+    },
+    {
+     "start": 93.2,
+     "end": 93.92,
+     "n": 1
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/206_portre.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.1726,
+     0.01,
+     0.8674,
+     0.89
+    ],
+    "odak_y": 0.12,
+    "baslik": "Ali Şükrü Bey · Commons, kamu malı",
+    "kaynak": "Ali Şükrü Bey · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 01.01.2027 \"Hepsi kalsın, üret (Önerilen)\" (22 sahne, soru kartı)",
+     "benzer": "TEK1 01.01.2027 \"Hepsi kalsın, üret (Önerilen)\" (22 sahne, soru kartı), benzer kareler panoda gösterildi"
+    }
+   }
+  },
+  {
+   "say": "Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "caption": "Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Ankara'da köprü ve kale, Aralık 1922",
+   "bolumler": [
+    {
+     "start": 94.32,
+     "end": 95.72,
+     "n": 2
+    },
+    {
+     "start": 95.72,
+     "end": 97.64,
+     "n": 3
+    },
+    {
+     "start": 97.64,
+     "end": 99.48,
+     "n": 2
+    },
+    {
+     "start": 99.48,
+     "end": 100.54,
+     "n": 3
+    },
+    {
+     "start": 100.54,
+     "end": 101.52,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/206_kopru.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.075,
+     0.0,
+     0.525,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Ankara, Aralık 1922, film karesi, Camille Sauvageot, Albert-Kahn (AI90572), CC BY-SA 4.0 · Commons",
+    "kaynak": "Ankara, Aralık 1922, film karesi, Camille Sauvageot, Albert-Kahn (AI90572), CC BY-SA 4.0 · Commons",
+    "lisans": "CC BY-SA 4.0",
+    "onay": {
+     "temsili": "TEK1 01.01.2027 \"Hepsi kalsın, üret (Önerilen)\" (22 sahne, soru kartı)"
+    }
+   }
+  }
+ ],
+ "notlar": []
+}
