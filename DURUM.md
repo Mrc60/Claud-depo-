@@ -1,3 +1,4 @@
+- 01.01.2027 gece: 2. liste "Değiştir"; 3. liste: Batum 1921 (önerilen), Lozan gizli madde efsanesi; kart açık. Hesap: 3
 - 01.01.2027 gece: ilk 3 aday seçilmedi (TEK1 "Tartışma hareket getirecek içerik lazım"); 2. liste: Mehmet Akif Mısır yılları (önerilen), Enver Paşa, Mithat Paşa; kart açık. Hesap: 3
 - 01.01.2027 23:3x "Sıradaki içerik": 3 aday sunuldu (Bandırma vapuru, Vahdettin tabutu, Latife Hanım mektupları); seçim kartı açık. İzmir suikastı 14 Ocak sonrası. Hesap: 3
 - 206 PLANLANDI: 02.01.2027 06:55, 5 platform, Zernio v2 kaydı 6b38010bbab869ba0e00b14c, video r320 (ilk v2 planı; ayarlar v1 okumasıyla doğrulandı). TikTok sorusu + yayın kontrolü 07:03 görevinde (trig_01AuNhM2AzmA3ZSC2KM2rzsq). TikTok/FB 205te takılmıştı, sabah özellikle bakılacak. Hesap: 3
