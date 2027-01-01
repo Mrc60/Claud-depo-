@@ -256,3 +256,6 @@ Bilgiler henüz doğrulanmadı. Sıra TEK1'in kararı. Görsel: Commons taramas�
 | - | 01.01.2027 gece: Mehmet Akif, Enver Paşa, Mithat Paşa listesi TEK1 "Değiştir" (konu kartı), seçilmedi | Hesap 3 |
 | 87b | Batum: 1921 Moskova Antlaşması'yla Misak-ı Milli'den bırakılan şehir (87 ile aynı; #047'de tek cümle) | YENİDEN ÖNERİLDİ 01.01.2027 gece (Hesap 3); TÜBA, TD, Vakanüvis makaleleri arama özetinde görüldü, okunmadı |
 | 97b | Lozan'ın "gizli maddeleri" efsanesini kim çıkardı (97 ile aynı; yakın: #046) | YENİDEN ÖNERİLDİ 01.01.2027 gece (Hesap 3); gazete/tarihçi yazıları arama özetinde, akademik kaynak henüz görülmedi; güncel siyaset riski |
+| - | 01.01.2027 gece: Batum ve Lozan gizli madde listesi seçilmedi; TEK1 "Cumhuriyet konusu getir" (konu kartı) | Hesap 3 |
+| 108c | Radyoda Türk müziği yasağı 1934-1936 (108 ile aynı; yakın: #153 arabesk beklemede) | YENİDEN ÖNERİLDİ 01.01.2027 gece (Hesap 3); 4+ akademik makale arama özetinde görüldü, okunmadı; başlangıç ve bitiş tarihinde kaynaklar çelişiyor |
+| 208 | Toprak Mahsulleri Vergisi 1943-1946: köylünün ürününden yüzde 10, "ikinci aşar" (yakın: #076 Varlık, #177) | ÖNERİLDİ 01.01.2027 gece (Hesap 3); 5 DergiPark makalesi arama özetinde görüldü, okunmadı; görsel taranmadı |

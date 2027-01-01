@@ -1,3 +1,4 @@
+- 01.01.2027 gece: TEK1 "Cumhuriyet konusu getir"; 4. liste: radyoda Türk müziği yasağı (önerilen), Toprak Mahsulleri Vergisi, bekleyen #153 arabesk; kart açık. Hesap: 3
 - 01.01.2027 gece: 2. liste "Değiştir"; 3. liste: Batum 1921 (önerilen), Lozan gizli madde efsanesi; kart açık. Hesap: 3
 - 01.01.2027 gece: ilk 3 aday seçilmedi (TEK1 "Tartışma hareket getirecek içerik lazım"); 2. liste: Mehmet Akif Mısır yılları (önerilen), Enver Paşa, Mithat Paşa; kart açık. Hesap: 3
 - 01.01.2027 23:3x "Sıradaki içerik": 3 aday sunuldu (Bandırma vapuru, Vahdettin tabutu, Latife Hanım mektupları); seçim kartı açık. İzmir suikastı 14 Ocak sonrası. Hesap: 3
