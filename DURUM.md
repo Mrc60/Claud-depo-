@@ -1,3 +1,4 @@
+- 02.01.2027 01:4x #207: doğrulama 3. tur bitti (asıl kararname fotokopisi, dönem gazeteleri, savcının sözü). Görsel: 1. taramada 7 sorgu cevapsız kaldı (Commons meşgul), tekrar gönderildi. Gazete kesitleri assets/yedek/207_aday. Hesap: 3
 - ONAY 207 kalan doğrulama + görsel taraması: TEK1 02.01.2027 00:2x kart "Başka rapor gelecek" (kartta: raporlar gelince doğrulama ve tarama başlar); 01:05 Genspark ve Superagent raporları geldi. 2. tur: Emniyet yazısı ve İnönü soyadı haberi asıl kaynaktan okundu. Hesap: 3
 - 02.01.2027 00:2x #207: TEK1 kart "Başka rapor gelecek" → doğrulama ve görsel taraması BAŞLATILMADI, diğer raporlar bekleniyor. Hesap: 3
 - 02.01.2027 00:1x #207: ChatGPT ve Perplexity raporları geldi (arastirma/207_raporlar/), 1. tur doğrulama arastirma/207_ayasofya_imza.md. Açılamayan: danistay.gov.tr PDF, Diyanet Din ve Hayat, tesud, TDV (403). Görsel taranmadı; tarama onayı kartta. Hesap: 3

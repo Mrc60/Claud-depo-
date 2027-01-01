@@ -2,40 +2,33 @@
  "bolum": 207,
  "min_w": 300,
  "kare_aralik": 4,
- "surum": 1,
+ "surum": 2,
  "sorgular": [
-  "Hagia Sophia 1930s",
-  "Hagia Sophia 1935 museum",
-  "Hagia Sophia interior 1930s",
   "Hagia Sophia mosque prayer",
   "Ayasofya 1934",
   "Thomas Whittemore",
-  "Hagia Sophia mosaics restoration Byzantine Institute",
+  "Byzantine Institute Hagia Sophia",
   "Ismet Inonu 1934",
-  "Turkish cabinet 1934 Ataturk Inonu",
+  "Ismet Inonu 1935",
   "Danıştay Ankara"
  ],
  "incele": [],
  "indir": [
   {
-   "file": "File:The decree of Turkish goverment about the museum Hagia Sophia.jpg",
-   "ad": "kararname"
+   "file": "File:Interior St. Sophia, Constantinople. (30132063210).jpg",
+   "ad": "ic_stereo"
   },
   {
-   "file": "File:Abidin Bey Özmen.jpg",
-   "ad": "abidin_ozmen"
+   "file": "File:Central nave - Hagia Sophia (8291196158).jpg",
+   "ad": "ic_2013"
   },
   {
-   "file": "File:Hagia Sophia. Fortepan 76187.jpg",
-   "ad": "fortepan_76187"
+   "file": "File:Hagia Sophia (Aya Sofya), Istanbul, Turkey (9606814712).jpg",
+   "ad": "ic_kalabalik"
   },
   {
-   "file": "File:Hagia Sophia 1937.jpg",
-   "ad": "ayasofya_1937"
-  },
-  {
-   "file": "File:Council of State (Turkey).jpg",
-   "ad": "danistay"
+   "file": "File:Turkey-03208 - Hagia Sophia (11312500293).jpg",
+   "ad": "dis_2013"
   }
  ]
 }

@@ -32,13 +32,13 @@
 | Maarif Vekili 25.08.1934'te sözlü emir aldığını Başbakanlığa yazdı | AKAN s. 320 | ORUN s. 1074-1075 | okundu (ikisi de Yücel 1992'ye dayanıyor olabilir, bakılacak) |
 | Müze 1 Şubat 1935'te açıldı | AKAN s. 323 | GÖK s. 167 | okundu |
 | Halılar başka camilere gönderildi | AKAN s. 323 | GÖK s. 167 | okundu |
-| Aynı imza 26 Kasım belgelerinde var | AKAN s. 326 | MEY | bekliyor (belge görüntüsü görülmeli) |
+| Duruşma savcısı 2020: aynı imza o dönemin 5 ayrı kararında da var | CNN TÜRK (2.7.2020) | Milliyet, Haber7 (bu üçü arama sonucundaki metinden) + Diken (sayfa web aracı özetiyle açıldı); AKAN s. 326 iki arşiv belgesi adı veriyor (belgeleri ben görmedim) | okundu (savcının sözü olarak kullanılır) |
 | İnönü soyadını Atatürk verdi; haber Ankara 26 (A.A.) | CUM 27.11.1934 s. 1 (sayfa görüntüsü okundu) | AKAN s. 326 | okundu |
-| 24 Kasım tarihli kararnamede "İ. İnönü" imzası var | AKAN s. 326 | kararname taraması (Commons) | bekliyor (tarama indiriliyor) |
+| 24 Kasım tarihli kararnamede Başvekil yerinde "İnönü" imzası var | kararname fotokopisi, KAN s. 73-74 (görüntüyü ben büyütüp okudum) | AKAN s. 326 | okundu |
 | Emniyet yazısı: imza örneklerden biçimce farklı, ama bu fark sahte demeye yetmez; asıl belge olmadan sağlıklı inceleme yapılamadı | KAN s. 72 | KAN belge eki (yazının kendi görüntüsünün metni, aynı kitap) + AKAN s. 325-326 (kısmi aktarım) | okundu (tek kök kaynak: Kandemir) |
 | Danıştay 2020: imzaların gerçekliği için incelemeye gerek görülmedi | DAN (bianet tam metin, web aracıyla) | danistay.gov.tr kararının arama sonucundaki metni (PDF kendim açılamadı) + İlkiz/bianet | okundu (web aracı özetiyle) |
-| Önceki kurul kararında imza araştırılsın diyen karşı oy | ULU (karşı oy veren üyenin kendi yazısı) | kurul kararı E. 2008/1775 K. 2012/2639 metni bulunamadı | bekliyor (tek kaynak, "kendi anlatımına göre" denmeden kullanılmaz) |
-| Hat levhaları 1949'da asıldı | GÖK s. 171 | Çelebi 2021 | bekliyor |
+| Önceki kurul kararında imza araştırılsın diyen karşı oy | ULU | - | çıkarıldı (tek kaynak, kurul kararının metni bulunamadı) |
+| Hat levhaları 28 Ocak 1949'da yeniden asıldı | ÇEL s. metni (levha.pdf) | GÖK s. 171 | okundu |
 
 ## Raporlarda bulunan hatalar ve çelişkiler
 - İki rapor da Danıştay kurul kararındaki imza karşı oyunu atladı. ChatGPT "karşı oy yok" derken sadece 2020 kararını anlatıyor.
@@ -60,3 +60,12 @@ KAN = Kandemir, Ulu Mâbed Ayasofya (archive.org PDF), s. 63-64, 72 ve belge eki
 - KAN'ın "ilk K. Atatürk imzası 1594 sayılı kararnamede" iddiası doğrulanmadı, kullanılmaz.
 - KAN s. 64: kararname Resmî Gazete'de yayımlanmadı, Düstur'da yok (Kandemir'in taraması; davacı da ileri sürdü).
 - SUPERAGENT hataları: "cami hemen kapatılmadı" ve Lozan kısmı karışık; kullanılmaz.
+
+## 3. tur (02.01.2027 01:2x-01:4x)
+ÇEL = Çelebi 2021, Ayasofya levhaları üzerine makale — ben okudum (ilgili bölüm)
+AKŞ = Akşam, 2 Şubat 1935 s. 1 ve 7 Şubat 1935 s. 1 (İÜ gazete arşivi, sayfa görüntüsü) — ben okudum
+CUM2 = Cumhuriyet, 1 Şubat 1935 s. 4 başlık, 2 Şubat 1935 s. 3 (sayfa görüntüsü) — ben okudum
+- Müze 1 Şubat 1935'te halka açıldı: CUM2 + AKŞ (dönem gazetesi). AKŞ: halılar ve levhalar kaldırıldı, giriş 11 buçuk kuruş. 7 Şubat: ilk gün 760 kişi (480 yerli; "28" rakamı baskıda eksik/hatalı görünüyor, yabancı sayısı verilmez).
+- COMMONS "The decree of Turkish goverment..." GÖRSELİ ASIL BELGE DEĞİL: modern yazı tipiyle yeniden dizilmiş kopya, videoda kullanılmaz. Asıl daktilo belgenin arşiv mühürlü fotokopisi KAN s. 73-74.
+- ÇİFT İMZA SORUSU: AKAN'a göre İnönü soyadını 26 Kasım'da aldı, öncesinde "İsmet" diye imzalıyordu. Kararname 24 Kasım tarihli ama altında "İnönü" yazıyor. Yani tarih sorunu sadece Atatürk'ün imzasında değil. Sebep kanıtlı değil (sonradan imzalanma ihtimali yorumdur, söylenirse "olabilir" değil "iki taraf farklı açıklıyor" diye).
+- GAZETE ARŞİVİ 1935 adresi: gün tek haneli ve başında sıfır yok (..._1935_subat_2_.pdf); 1934 tesrinisani iki haneli.
