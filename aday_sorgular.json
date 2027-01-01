@@ -1,18 +1,150 @@
 {
  "bolum": 206,
- "min_w": 450,
- "sorgular": [
-  "Ali Şükrü Bey",
-  "Topal Osman",
-  "Giresun militia Mustafa Kemal guards",
-  "Mustafa Kemal Çankaya 1923",
-  "Grand National Assembly Ankara 1923",
-  "Hüseyin Avni Ulaş",
-  "Rauf Orbay 1923",
-  "Ankara railway station 1923",
-  "Trabzon 1923",
-  "Giresun 1920s"
- ],
+ "min_w": 170,
+ "kare_aralik": 4,
+ "surum": 2,
+ "sorgular": [],
  "incele": [],
- "indir": []
+ "indir": [
+  {
+   "file": "File:Ali Shukri Bey.jpg",
+   "ad": "p_alisukru_kucuk"
+  },
+  {
+   "file": "File:Ali Şükrü Bey-1.jpg",
+   "ad": "p_alisukru1"
+  },
+  {
+   "file": "File:Ali Şükrü Bey.jpg",
+   "ad": "p_alisukru2"
+  },
+  {
+   "file": "File:Şehid-i Muazzez Ali Şükrü Bey.jpg",
+   "ad": "p_alisukru3"
+  },
+  {
+   "file": "File:Ali Şükrü Bey Kâbri.JPG",
+   "ad": "kabir"
+  },
+  {
+   "file": "File:Anadolu hediyesi - Mücahede-i Milliye zamanına ait albüm (page 121 crop).jpg",
+   "ad": "to_121"
+  },
+  {
+   "file": "File:Giresun Gönüllü Çepni Müfrezesi.webp",
+   "ad": "to_cepni"
+  },
+  {
+   "file": "File:Lieutenant Colonel of Militia Topal Osman.jpg",
+   "ad": "to_yarbay"
+  },
+  {
+   "file": "File:Topal Osman Agha.jpg",
+   "ad": "to_1912"
+  },
+  {
+   "file": "File:Topal Osman Anıtı.jpg",
+   "ad": "to_anit"
+  },
+  {
+   "file": "File:Yarbay Osman Ağa Anıt mezarı (mausoleum) - panoramio.jpg",
+   "ad": "to_mezar"
+  },
+  {
+   "file": "File:Giresun Volunteer Regiment.jpg",
+   "ad": "gir_alay"
+  },
+  {
+   "file": "File:Soldier of Giresun Volunteer Regiment.jpg",
+   "ad": "gir_asker"
+  },
+  {
+   "file": "File:Hussein Avni.jpg",
+   "ad": "avni"
+  },
+  {
+   "file": "File:Rauf Orbay 1922.jpg",
+   "ad": "rauf1922"
+  },
+  {
+   "file": "File:Salle de séances de la Grande Assemblée Nationale - A37024S.jpg",
+   "ad": "m_salon"
+  },
+  {
+   "file": "File:Entrée de la Grande Assemblée Nationale - A37124.jpg",
+   "ad": "m_kapi1"
+  },
+  {
+   "file": "File:Entrée de la Grande Assemblée Nationale - A37125.jpg",
+   "ad": "m_kapi2"
+  },
+  {
+   "file": "File:Turquie, Angora, Entrée de la Grande Assemblée - A36959.jpg",
+   "ad": "m_kapi3"
+  },
+  {
+   "file": "File:Députés sur la terrase de la Grande Assemblée Nationale - A37126.jpg",
+   "ad": "m_teras1"
+  },
+  {
+   "file": "File:Turquie, Angora, Députés sur la terrasse du Palais de la Grande Assemblée - A37127.jpg",
+   "ad": "m_teras2"
+  },
+  {
+   "file": "File:La Grande Assemblée Nationale - A37122.jpg",
+   "ad": "m_bina1"
+  },
+  {
+   "file": "File:Turquie, Angora, Palais de la Grande Assemblée - A37123.jpg",
+   "ad": "m_bina2"
+  },
+  {
+   "file": "File:Turquie, Angora, Palais de la Gde Assemblée - A37028.jpg",
+   "ad": "m_bina3"
+  },
+  {
+   "file": "File:Turquie, Angora, Salle du Restaurant des Ministres et des Députés - A37022.jpg",
+   "ad": "m_lokanta"
+  },
+  {
+   "file": "File:Les Ministres du Conseil (bâtiment de la Grande Assemblée Nationale) - A37015S.jpg",
+   "ad": "m_vekiller"
+  },
+  {
+   "file": "File:Mustafa Kemal Pasha in the Turkish Grand National Assembly, 1 March 1921.jpg",
+   "ad": "mk_meclis"
+  },
+  {
+   "file": "File:1 May 1922 in Ankara.jpg",
+   "ad": "ank_1mayis"
+  },
+  {
+   "file": "File:Ankara Ulus Id al-Adha 4 August 1922.jpg",
+   "ad": "ank_bayram"
+  },
+  {
+   "file": "File:Luchtvaart Nederland, luchtlijnen, luchtvaartmaatschappijen, SFA022010205.jpg",
+   "ad": "ank_sfa1"
+  },
+  {
+   "file": "File:Turkije, Ankara, SFA022829636.jpg",
+   "ad": "ank_sfa2"
+  },
+  {
+   "file": "File:Prayers in the front of BMM large.jpg",
+   "ad": "m_dua"
+  },
+  {
+   "file": "File:Graduation Ceremony at the Turkish Military Academy (November 1, 1920).jpg",
+   "ad": "ank_toren1920"
+  },
+  {
+   "file": "File:Anadolu hediyesi - Mücahede-i Milliye zamanına ait albüm (page 36 crop).jpg",
+   "ad": "tekce_36"
+  },
+  {
+   "file": "File:Aspects de la nouvelle capitale, le gouvernement de Mustafa Kemal - AI90572.webm",
+   "ad": "kahnfilm"
+  }
+ ]
 }
