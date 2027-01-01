@@ -259,3 +259,7 @@ Bilgiler henüz doğrulanmadı. Sıra TEK1'in kararı. Görsel: Commons taramas�
 | - | 01.01.2027 gece: Batum ve Lozan gizli madde listesi seçilmedi; TEK1 "Cumhuriyet konusu getir" (konu kartı) | Hesap 3 |
 | 108c | Radyoda Türk müziği yasağı 1934-1936 (108 ile aynı; yakın: #153 arabesk beklemede) | YENİDEN ÖNERİLDİ 01.01.2027 gece (Hesap 3); 4+ akademik makale arama özetinde görüldü, okunmadı; başlangıç ve bitiş tarihinde kaynaklar çelişiyor |
 | 208 | Toprak Mahsulleri Vergisi 1943-1946: köylünün ürününden yüzde 10, "ikinci aşar" (yakın: #076 Varlık, #177) | ÖNERİLDİ 01.01.2027 gece (Hesap 3); 5 DergiPark makalesi arama özetinde görüldü, okunmadı; görsel taranmadı |
+| - | 01.01.2027 gece: radyo Türk müziği yasağı, Toprak Mahsulleri Vergisi, #153 arabesk listesi için TEK1: "Ya bana güçlü lazım bu önerilerin kötü zayıf" | Hesap 3 |
+| 209 | Ayasofya'yı müze yapan 1934 kararnamesindeki imza sahte mi | ÖNERİLDİ 01.01.2027 gece (Hesap 3); Türk Dünyası Araştırmaları 2020 makalesi (imza gerçek) ve Bardakçı/Halaçoğlu karşı görüşü arama özetinde görüldü, okunmadı; FB din-devlet riski, FB'de 14 Ocak sonrası |
+| 210 | İskilipli Atıf Hoca: kitabını kanundan önce yazdı, neden idam edildi (4 Şubat yıl dönümü; yakın: 64 Şapka Kanunu, TEK1 riskli bulmuştu) | ÖNERİLDİ 01.01.2027 gece (Hesap 3); TDV ve basın arama özetinde görüldü, okunmadı; idam + din, FB'de 14 Ocak sonrası |
+| 133b | İzmir suikastı 1926 (133 ile aynı; #144'te iki cümle) | YENİDEN ÖNERİLDİ 01.01.2027 gece (Hesap 3); 3 DergiPark makalesi arama özetinde görüldü, okunmadı; idam, FB'de 14 Ocak sonrası |

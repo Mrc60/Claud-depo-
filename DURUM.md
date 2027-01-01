@@ -1,3 +1,4 @@
+- 01.01.2027 gece: TEK1 "bana güçlü lazım"; 5. liste: Ayasofya imza (önerilen), İskilipli Atıf Hoca, İzmir suikastı; hepsi FB incelemesi (14 Ocak) riskinde, kartta soruluyor. Hesap: 3
 - 01.01.2027 gece: TEK1 "Cumhuriyet konusu getir"; 4. liste: radyoda Türk müziği yasağı (önerilen), Toprak Mahsulleri Vergisi, bekleyen #153 arabesk; kart açık. Hesap: 3
 - 01.01.2027 gece: 2. liste "Değiştir"; 3. liste: Batum 1921 (önerilen), Lozan gizli madde efsanesi; kart açık. Hesap: 3
 - 01.01.2027 gece: ilk 3 aday seçilmedi (TEK1 "Tartışma hareket getirecek içerik lazım"); 2. liste: Mehmet Akif Mısır yılları (önerilen), Enver Paşa, Mithat Paşa; kart açık. Hesap: 3
