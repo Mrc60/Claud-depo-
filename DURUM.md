@@ -1,3 +1,4 @@
+- 205 PLANLANDI: 01.01.2027 19:50, 5 platform, Zernio 6b37c3ad0ce5b2d265f24b77, video r318, mp4 TEK1'e gönderildi. TikTok kapanış yorumu 19:58 görevinde. Hesap: 3
 - ONAY 205 video v2 + yayın: TEK1 01.01.2027 17:41 "Hepsi kalsın, üret (Önerilen)" + "Bugün 19 50" (kart; 22 sahne: 11 sahne 3,1-4,4 sn, 10 temsilî, 4 tekrar, 2 günümüz). Önceki r317 kullanılmaz. Kapaklar geldi (17:41). Yayın bugün 19:50, 5 platform Zernio. Hesap: 3
 - #205 kapak görselleri v2 (TEK1 17:27 "verdiğin kapak görseli nasılsın git bak"): hekim çizimi çıktı, 3 siyah-beyaz görsel assets/kapak/205/v2/. HATA (Hesap 3): kapak görsellerini tek tek büyük açmadan gönderdim; ÖNLEM: kapak görselleri gönderilmeden tam boy açılır, beyaz zeminli çizim ve komik duran sahne verilmez. Sahne 13 için TEK1'e soruldu. Hesap: 3
 - ONAY 205 video: TEK1 01.01.2027 17:06 "Hepsi kalsın, üret (Önerilen)" (kart; 20 sahne: 9 temsilî, 1 tekrar, 2 günümüz, çoğu renkli minyatür). Hesap: 3
