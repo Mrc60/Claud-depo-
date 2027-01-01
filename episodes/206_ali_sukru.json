@@ -2,7 +2,7 @@
  "series": "Sıradan Değil",
  "voice": "ana",
  "takip_cagrisi": false,
- "surum": 1,
+ "surum": 2,
  "acilis_y": 1180,
  "episode": 206,
  "slug": "ali_sukru",
@@ -288,10 +288,10 @@
     "hiz": 1.0,
     "genis": true,
     "kirp": [
-     0.099,
-     0.0,
-     0.901,
-     0.95
+     0.1201,
+     0.03,
+     0.8799,
+     0.93
     ],
     "odak_y": 0.12,
     "baslik": "Ali Şükrü Bey, denizci üniformasıyla · Commons, kamu malı",
@@ -629,10 +629,10 @@
     "hiz": 1.0,
     "genis": true,
     "kirp": [
-     0.175,
-     0.0,
-     0.625,
-     1.0
+     0.3088,
+     0.125,
+     0.6913,
+     0.975
     ],
     "odak_y": 0.5,
     "baslik": "Ankara, Aralık 1922, film karesi, Camille Sauvageot, Albert-Kahn (AI90572), CC BY-SA 4.0 · Commons",
@@ -717,10 +717,10 @@
     "hiz": 1.0,
     "genis": true,
     "kirp": [
-     0.1863,
-     0.31,
-     0.4137,
-     0.93
+     0.1945,
+     0.3245,
+     0.4055,
+     0.8995
     ],
     "odak_y": 0.5,
     "baslik": "Anadolu Hediyesi albümü, s.121 · Commons, kamu malı",

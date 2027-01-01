@@ -44,7 +44,7 @@ i=0
 for g in segs:
     m=len(g['caption'].split());g['say']=' '.join(sen[i:i+m]);i+=m
 d=json.load(open('episodes/205_fatih.json'));eski=set(d)
-d.update(surum=1,acilis_y=int(os.environ.get('AY','1180')),episode=206,slug='ali_sukru',title="Ali Şükrü Bey neden öldürüldü?",acilis="ALİ ŞÜKRÜ BEY\nNEDEN ÖLDÜRÜLDÜ?",notlar=[],sources=KAY,dis_ses={'file':'assets/ses/206_ali_sukru.mp3','kesimler':kes},segments=segs)
+d.update(surum=2,acilis_y=int(os.environ.get('AY','1180')),episode=206,slug='ali_sukru',title="Ali Şükrü Bey neden öldürüldü?",acilis="ALİ ŞÜKRÜ BEY\nNEDEN ÖLDÜRÜLDÜ?",notlar=[],sources=KAY,dis_ses={'file':'assets/ses/206_ali_sukru.mp3','kesimler':kes},segments=segs)
 for q in('youtube_title','youtube_description'):d[q]=d['title']
 print('anahtar farkı',eski^set(d))
 json.dump(d,open('/tmp/206p/206_ali_sukru.json','w'),ensure_ascii=False,indent=1)
