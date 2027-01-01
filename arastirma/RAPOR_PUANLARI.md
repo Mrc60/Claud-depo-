@@ -483,3 +483,7 @@ Not: Sakız'dan 1481 tarihli mektup ("eski hastalık") ve Milano elçilerinin "i
 2. Base44 8,5 — birincil alıntılar doğru, yardım kanununun çıkmadığını buldu; hata: içki yasağı teklifini ve Ziya Hurşid'in Trabzon suikastı sözünü "bulamadım" dedi (ikisi de var)
 3. ChatGPT 6,5 — ihtiyatlı, tezi okumuş; tutanakları açamadı, aile yardımının sonucunu bilemedi; rapora ilgisiz site görselleri gömdü
 4. Perplexity 4,5 — yardım "kanunlaştı, ödendi" dedi (tutanak tersini gösteriyor), ceset "ertesi gün bulundu" dedi (1 Nisan), "eli silahında" cümlesini sorgulamadı
+
+## #207 Ayasofya imzası (02.01.2027, Hesap 3)
+1. ChatGPT GPT-6: 7,5/10. Kaynak durumunu dürüst ayırdı, 26 Kasım belgelerini ve 6 Aralık yazısını buldu. Eksik: Akan makalesini açamadı, İnönü imzası ve Danıştay karşı oyu yok, kontrol tablosu boş.
+2. Perplexity: 7/10. Akan makalesini ve İnönü imzasını yakaladı, arşiv numarası çelişkisini yazdı. Eksik: çoğu kaynak arama özetinden, 1930-35 kapalıydı ve şamdan eritildi bilgileri hatalı/zayıf, görsel listesi boş.
