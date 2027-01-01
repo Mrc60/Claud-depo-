@@ -1,5 +1,5 @@
-# #206 Ali Şükrü Bey — 3 KONTROL (senaryo v1) — Hesap 3, 01.01.2027
-senaryo_md5: b85c33a7d153561f5029ab2bb5f28c7c
+# #206 Ali Şükrü Bey — 3 KONTROL (senaryo v2) — Hesap 3, 01.01.2027
+senaryo_md5: 65510300b25646087c9e023e50718906
 
 ## 1. KAYNAK
 - Cümleler bu oturumda açılan metinlerle karşılaştırıldı: Z20, Z29, Z2N, Z16, G6M (tutanak), ERD ve CTA (makale metni). TAS ve TTO sayfa özeti aracıyla okundu.
@@ -21,4 +21,10 @@ SONUÇ: TEMİZ (risk TEK1'e bildirildi)
 - "Üç hafta sonra" bağlantısı zaman bildirir; neden-sonuç kurulmuyor, denge cümlesi ayrıca var.
 - "Meclis kapısında asılma" kararı mahkeme hükmü gibi sunulmadı.
 - Kapanış sorusu iki görüşe açık; video cevabını vermiyor.
+SONUÇ: TEMİZ
+
+## v2 değişikliği (20:1x, TEK1: fazlalık, uzatma, önemsiz varsa kaldır)
+- KAYNAK: yeni bilgi yok, cümleler kısaldı. "Çağıran" TTO ve ERD s.70'te var. "Söylenene göre borç" tutanaktaki "rivayete göre"nin karşılığı (Z16). Eş ve çocuklar Z16 + ERD.
+- HUKUK: denge cümlesi (emir belgesi yok) ve "soruşturmaya göre" duruyor.
+- ANLAM: çıkanlar yalnız tekrar ve geçiş; metin baştan sona yeniden okundu.
 SONUÇ: TEMİZ

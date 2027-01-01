@@ -19,19 +19,17 @@ TTO = S. Beyoğlu, "Topal Osman", TDV İA, 2012, https://islamansiklopedisi.org.
 | 1923 Martında, gizli bir oturumda Mustafa Kemal Paşayla da tartıştı. | G6M, ERD | G6M 6.3.1339, s.175-176; ERD s.66 |
 | Paşa ona, memlekete zarar veriyorsunuz dedi. | G6M, ERD | G6M s.176: 'Bir haftadır söylüyorsunuz, memleketi zarardide ediyorsunuz' |
 | O ise, kimseyi suçlamaya hakkınız yok diye karşılık verdi. | G6M, ERD | G6M s.176: 'Kimseyi ithama hakkınız yoktur' |
-| Üç hafta sonra, bir salı akşamı ortadan kayboldu. | Z29, TAS | Z29 s.229 'Salı günü akşamından beri ikamet ettiği mahalle avdet etmediği'; TAS 27 Mart Salı akşamı (6 Mart + 21 gün) |
-| En son bir kahveden, Topal Osmanın adamı Mustafa Kaptanla çıkmıştı. | ERD, TTO | ERD s.67 ve 69 (Rauf Bey ve Şapolyo aktarımı); TTO kıraathaneden Mustafa Kaptan çağırdı |
-| Daha bulunmadan, Hüseyin Avni Bey Meclis kürsüsünden korktuğu şeyi söyledi. | Z29, ERD | Z29 s.227-229, 29 Mart 1923 |
-| Ya siyasi ise, demek ki bu memlekette bir fikrin öncüsü ölecek. | Z29, ERD | Z29 s.227: 'Ya siyasi ise? Demek ki bu memlekette her hangi bir fikrin serdarı ölecektir' (sadeleştirildi) |
-| 1 Nisanda Ali Şükrü Beyin cesedi bulundu. | Z2N, ERD | Z2N s.305 (2 Nisan): 'dün öğleden sonra geç vakit Hükümetinizce taayyün etti' |
+| Üç hafta sonra ortadan kayboldu. | Z29, TAS | Z29 s.229 'Salı günü akşamından beri ikamet ettiği mahalle avdet etmediği'; TAS 27 Mart Salı akşamı (6 Mart + 21 gün) |
+| Onu bir kahveden çağıran Mustafa Kaptan, Topal Osmanın adamıydı. | ERD, TTO | ERD s.67 ve 69 (Rauf Bey ve Şapolyo aktarımı); TTO kıraathaneden Mustafa Kaptan çağırdı |
+| Hüseyin Avni Bey, daha cesedi bulunmadan Mecliste uyardı. | Z29, ERD | Z29 s.227-229, 29 Mart 1923 |
+| Bu siyasi ise, demek ki bu memlekette bir fikrin öncüsü ölecek. | Z29, ERD | Z29 s.227: 'Ya siyasi ise? Demek ki bu memlekette her hangi bir fikrin serdarı ölecektir' (sadeleştirildi) |
+| 1 Nisanda cesedi bulundu. | Z2N, ERD | Z2N s.305 (2 Nisan): 'dün öğleden sonra geç vakit Hükümetinizce taayyün etti' |
 | Soruşturmaya göre, Topal Osmanın evinde boğulmuştu. | TTO, ERD | TTO evinde boğulduğu anlaşıldı; ERD s.70 tutukluların ifadeleri (İstikbal aktarımı) |
 | Kurtuluş Savaşında Giresunlu gönüllülere komuta eden Topal Osman, artık baş şüpheliydi. | TTO, Z2N | TTO 47. Alay komutanı; Z2N s.305 'Giresun Alayı Kumandanı', 'eldeki edilleye istinaden maznun bulunan' |
-| Yakalanmak istenince çatışma çıktı. Ağır yaralandı ve yargılanamadan hayatını kaybetti. | Z2N, TAS | Z2N s.305 'kendisi ağır yaralı ... pek az zaman sonra'; TAS hastane yolunda öldü |
+| Yakalanmak istenince çatışma çıktı ve yargılanamadan hayatını kaybetti. | Z2N, TAS | Z2N s.305 'kendisi ağır yaralı ... pek az zaman sonra'; TAS hastane yolunda öldü |
 | Ama Meclis, ölüsünün Meclis kapısında asılmasına karar verdi. | Z2N, TTO | Z2N s.308 'Meclis kapısı önünde şaiben teşhir edilmesini ... müttefikan kabul edilmiştir' |
-| Cinayetin sebebi ise bugün hâlâ tartışılıyor. | TAS, CTA | TAS karanlıkta kalmış mesele, hâlâ tartışılıyor; CTA s.95-96 farklı iddialar |
 | Emri başkasının verdiği öne sürüldü, ama buna dair bir belge yok. | CTA, ERD | CTA s.95 'elinde hiçbir somut belge olmadan'; ERD s.72 İstikbal yazılarındaki ima, belge yok |
-| Ali Şükrü Bey, geride eşini ve üç çocuğunu bıraktı. | Z16, ERD | Z16 s.227 zevcesi Emine Hanım; Baha Bey, Süha ve Sena hanımlar |
-| Bir milletvekiline göre onlara bir şey kalmamıştı, borcu olduğu bile söyleniyordu. | Z16, tek kaynak (TEK1 onayı 19:34) | Z16 s.228, Nafiz Bey (Canik): 'bunlara bir şey bırakmamıştır. Hattâ rivayete göre borç da bırakmıştır' |
+| Ali Şükrü Bey geride eşini, üç çocuğunu ve söylenene göre borç bıraktı. | Z16, tek kaynak (TEK1 onayı 19:34) | Z16 s.228, Nafiz Bey (Canik): 'bunlara bir şey bırakmamıştır. Hattâ rivayete göre borç da bırakmıştır' |
 | Meclis, aileye yardımı oyladı. Fakat yeterli milletvekili yoktu, kanun çıkmadı. | Z16, ERD | Z16: 128 oy, 'Mecliste nisap mevcut olmadığından'; ERD s.71 kanun çıkmadı |
 | Bu, o Meclisin son oturumu oldu. | Z16, ERD | Z16 son zabıt: 21 Mayıs'ta da nisap yok, 11 Ağustos'ta Birinci Devre kapandı; ERD son toplantı |
 | Sizce Ali Şükrü Bey kişisel bir öfkenin mi kurbanı oldu, yoksa fikirleri yüzünden mi susturuldu? | anlatım | kapanış sorusu |

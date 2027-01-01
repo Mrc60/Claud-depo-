@@ -1,3 +1,4 @@
+- ONAY 206 senaryo kısaltma: TEK1 01.01.2027 20:09 "Senaryoda fazlalık uzatma önemsiz bir şeyler varsa kaldır". v2 yazıldı, onay bekliyor; v1 arastirma/206_senaryo_v1.txt. Hesap: 3
 - #206 görsel tur 1b: Commons araması yoğun, kategoriler üzerinden 32 dosya seçildi, indirme başladı (19:5x). Hesap: 3
 - ONAY 206 senaryo v1 KESİN: TEK1 01.01.2027 19:39 "Onaylıyorum" (senaryo kartı). Sıradaki: TEK1 sesi alıp mp3 gönderir; görsel tur 1 tekrarı (20:10). Hesap: 3
 - ONAY 206 senaryo: TEK1 01.01.2027 19:34 "Yaz, tartışma da girsin" ve tek kaynak borç sözü (Z16) için "Girsin" (kart). Senaryo v1 arastirma/206_senaryo.txt, onay bekliyor. Hesap: 3
