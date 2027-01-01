@@ -1,0 +1,1056 @@
+{
+ "series": "Sıradan Değil",
+ "voice": "ana",
+ "takip_cagrisi": false,
+ "surum": 1,
+ "acilis_y": 1180,
+ "episode": 205,
+ "slug": "fatih",
+ "title": "Fatih zehirlendi mi?",
+ "youtube_title": "Fatih zehirlendi mi?",
+ "youtube_description": "Fatih zehirlendi mi?",
+ "sources": [
+  "Âşık Paşazade, Osmanoğulları'nın Tarihi, haz. Yavuz ve Saraç",
+  "Tekindağ, Fatih'in Ölümü Meselesi, Tarih Dergisi 16/21, 1966",
+  "Uzunçarşılı, Fatih Sultan Mehmed'in Ölümü, Belleten 34/134, 1970 ve 39/155, 1975",
+  "Demir, Venedik'in Zehirleme Projesi, MKÜ SBE Dergisi 6/11, 2009",
+  "Kaçar, Joos van Ghistele Seyahatnamesi, Cihannüma 8/2, 2022",
+  "İnalcık, Mehmed II; Küçükdağ, Karamânî Mehmed Paşa, TDV İslâm Ansiklopedisi"
+ ],
+ "acilis": "FATİH SULTAN MEHMED\nZEHİRLENDİ Mİ?",
+ "dis_ses": {
+  "file": "assets/ses/205_fatih.mp3",
+  "kesimler": [
+   [
+    [
+     0.0,
+     6.15
+    ]
+   ],
+   [
+    [
+     6.15,
+     12.3
+    ]
+   ],
+   [
+    [
+     12.3,
+     17.95
+    ]
+   ],
+   [
+    [
+     17.95,
+     23.3
+    ]
+   ],
+   [
+    [
+     23.3,
+     28.42
+    ]
+   ],
+   [
+    [
+     28.42,
+     33.15
+    ]
+   ],
+   [
+    [
+     33.15,
+     38.0
+    ]
+   ],
+   [
+    [
+     38.0,
+     44.35
+    ]
+   ],
+   [
+    [
+     44.35,
+     48.88
+    ]
+   ],
+   [
+    [
+     48.88,
+     53.62
+    ]
+   ],
+   [
+    [
+     53.62,
+     58.33
+    ]
+   ],
+   [
+    [
+     58.33,
+     63.48
+    ]
+   ],
+   [
+    [
+     63.48,
+     68.38
+    ]
+   ],
+   [
+    [
+     68.38,
+     73.73
+    ]
+   ],
+   [
+    [
+     73.73,
+     78.25
+    ]
+   ],
+   [
+    [
+     78.25,
+     83.06
+    ]
+   ],
+   [
+    [
+     83.06,
+     87.94
+    ]
+   ],
+   [
+    [
+     87.94,
+     92.6
+    ]
+   ],
+   [
+    [
+     92.6,
+     97.65
+    ]
+   ],
+   [
+    [
+     97.65,
+     105.4
+    ]
+   ]
+  ]
+ },
+ "segments": [
+  {
+   "say": "İstanbulu fetheden Fatih Sultan Mehmedin naaşı, sarayda günlerce sahipsiz kaldı.",
+   "caption": "İstanbul'u fetheden Fatih Sultan Mehmed'in naaşı, sarayda günlerce sahipsiz kaldı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Sarayda naaş başında bekleyenler, temsilî",
+   "bolumler": [
+    {
+     "start": 0.0,
+     "end": 1.24,
+     "n": 2
+    },
+    {
+     "start": 1.24,
+     "end": 2.66,
+     "n": 3
+    },
+    {
+     "start": 2.66,
+     "end": 4.72,
+     "n": 3
+    },
+    {
+     "start": 4.72,
+     "end": 6.04,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/205_naas.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.1692,
+     0.05,
+     0.7708,
+     0.67
+    ],
+    "odak_y": 0.5,
+    "baslik": "Şehzade Mustafa'nın naaşı, Hünername, 16. yüzyıl (temsilî) · Commons, kamu malı",
+    "kaynak": "Şehzade Mustafa'nın naaşı, Hünername, 16. yüzyıl (temsilî) · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "temsili": "TEK1 01.01 17:06 \"Hepsi kalsın, üret\" (20 sahnelik pano, soru kartı)",
+     "renkli": "TEK1 01.01 17:06 \"Hepsi kalsın, üret\" (20 sahnelik pano, soru kartı)",
+     "benzer": "TEK1 01.01 17:06 \"Hepsi kalsın, üret\" (20 sahnelik pano, soru kartı), benzer kareler panoda gösterildi"
+    }
+   }
+  },
+  {
+   "say": "Kokudan kimse yanına yaklaşamadı. Zehirlendi mi diye bugün hâlâ tartışılıyor.",
+   "caption": "Kokudan kimse yanına yaklaşamadı. Zehirlendi mi diye bugün hâlâ tartışılıyor.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Fatih Sultan Mehmed, dönem portresi, 1478-81",
+   "bolumler": [
+    {
+     "start": 6.24,
+     "end": 7.6,
+     "n": 3
+    },
+    {
+     "start": 7.6,
+     "end": 9.62,
+     "n": 3
+    },
+    {
+     "start": 9.62,
+     "end": 10.98,
+     "n": 3
+    },
+    {
+     "start": 10.98,
+     "end": 11.76,
+     "n": 1
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/205_portre78.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.1029,
+     0.0,
+     0.7971,
+     1.0
+    ],
+    "odak_y": 0.12,
+    "baslik": "Fatih Sultan Mehmed, 1478-81 dolayları, Topkapı Sarayı H.2153 · Commons, kamu malı",
+    "kaynak": "Fatih Sultan Mehmed, 1478-81 dolayları, Topkapı Sarayı H.2153 · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "renkli": "TEK1 01.01 17:06 \"Hepsi kalsın, üret\" (20 sahnelik pano, soru kartı)"
+    }
+   }
+  },
+  {
+   "say": "Fatih, 1481 baharında yeni bir sefere çıkmıştı. Ama hastaydı,",
+   "caption": "Fatih, 1481 baharında yeni bir sefere çıkmıştı. Ama hastaydı,",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Fatih'in ordusu Otlukbeli'nde, minyatür",
+   "bolumler": [
+    {
+     "start": 12.38,
+     "end": 14.9,
+     "n": 3
+    },
+    {
+     "start": 14.9,
+     "end": 15.76,
+     "n": 3
+    },
+    {
+     "start": 15.76,
+     "end": 17.68,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/205_otlukbeli.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.1767,
+     0.04,
+     0.8233,
+     0.96
+    ],
+    "odak_y": 0.5,
+    "baslik": "Otlukbeli Savaşı, 1473, Tâcü't-tevârîh, 1616 · Commons, kamu malı",
+    "kaynak": "Otlukbeli Savaşı, 1473, Tâcü't-tevârîh, 1616 · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "renkli": "TEK1 01.01 17:06 \"Hepsi kalsın, üret\" (20 sahnelik pano, soru kartı)"
+    }
+   }
+  },
+  {
+   "say": "ayağında şiddetli bir ağrı vardı. Ata bile binemiyordu. Dönemin tarihçisi",
+   "caption": "ayağında şiddetli bir ağrı vardı. Ata bile binemiyordu. Dönemin tarihçisi",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Fatih'in madalyası, Bellini, yaklaşık 1480",
+   "bolumler": [
+    {
+     "start": 18.04,
+     "end": 19.06,
+     "n": 2
+    },
+    {
+     "start": 19.06,
+     "end": 20.86,
+     "n": 5
+    },
+    {
+     "start": 20.86,
+     "end": 22.56,
+     "n": 2
+    },
+    {
+     "start": 22.56,
+     "end": 23.3,
+     "n": 1
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/205_madalya.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.2619,
+     0.13,
+     0.6781,
+     0.87
+    ],
+    "odak_y": 0.5,
+    "baslik": "Fatih madalyası, Gentile Bellini, y. 1480, National Gallery of Art · Commons, CC0",
+    "kaynak": "Fatih madalyası, Gentile Bellini, y. 1480, National Gallery of Art · Commons, CC0",
+    "lisans": "CC0",
+    "onay": {
+     "renkli": "TEK1 01.01 17:06 \"Hepsi kalsın, üret\" (20 sahnelik pano, soru kartı)"
+    }
+   }
+  },
+  {
+   "say": "Âşıkpaşazadeye göre hekimler toplandı ve ayağından kan aldı.",
+   "caption": "Âşıkpaşazade'ye göre hekimler toplandı ve ayağından kan aldı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kan alma, Avrupa el yazması, 1471, temsilî",
+   "bolumler": [
+    {
+     "start": 23.34,
+     "end": 25.06,
+     "n": 2
+    },
+    {
+     "start": 25.06,
+     "end": 26.78,
+     "n": 3
+    },
+    {
+     "start": 26.78,
+     "end": 28.28,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/205_kan.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.2499,
+     0.0,
+     0.8501,
+     0.86
+    ],
+    "odak_y": 0.5,
+    "baslik": "Kan alma sahnesi, Hans Dirmstein, 1471 (temsilî) · Commons, kamu malı",
+    "kaynak": "Kan alma sahnesi, Hans Dirmstein, 1471 (temsilî) · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "temsili": "TEK1 01.01 17:06 \"Hepsi kalsın, üret\" (20 sahnelik pano, soru kartı)",
+     "renkli": "TEK1 01.01 17:06 \"Hepsi kalsın, üret\" (20 sahnelik pano, soru kartı)"
+    }
+   }
+  },
+  {
+   "say": "Ağrısı daha da arttı. Bunun üzerine ona bir şerbet içirdiler. Ve",
+   "caption": "Ağrısı daha da arttı. Bunun üzerine ona bir şerbet içirdiler. Ve",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "15. yüzyıl ilaç kabı, temsilî",
+   "bolumler": [
+    {
+     "start": 28.48,
+     "end": 30.0,
+     "n": 4
+    },
+    {
+     "start": 30.0,
+     "end": 31.7,
+     "n": 4
+    },
+    {
+     "start": 31.7,
+     "end": 33.15,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/205_ilackabi.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.1598,
+     0.045,
+     0.8402,
+     0.995
+    ],
+    "odak_y": 0.5,
+    "baslik": "İlaç kabı (albarello), Metropolitan Museum (temsilî) · Commons, CC0",
+    "kaynak": "İlaç kabı (albarello), Metropolitan Museum (temsilî) · Commons, CC0",
+    "lisans": "CC0",
+    "onay": {
+     "temsili": "TEK1 01.01 17:06 \"Hepsi kalsın, üret\" (20 sahnelik pano, soru kartı)"
+    }
+   }
+  },
+  {
+   "say": "Fatih, Gebze yakınlarındaki ordugâhta hayatını kaybetti.",
+   "caption": "Fatih, Gebze yakınlarındaki ordugâhta hayatını kaybetti.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Padişah çadırı, Kanuni dönemi minyatürü, temsilî",
+   "bolumler": [
+    {
+     "start": 33.2,
+     "end": 34.48,
+     "n": 2
+    },
+    {
+     "start": 34.48,
+     "end": 36.1,
+     "n": 2
+    },
+    {
+     "start": 36.1,
+     "end": 37.32,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/205_cadir.jpg",
+    "fit": "doldur",
+    "hiz": 0.6,
+    "genis": true,
+    "kirp": [
+     0.1493,
+     0.03,
+     0.7907,
+     0.87
+    ],
+    "odak_y": 0.5,
+    "baslik": "Kanuni çadırında, Budin önü, 1529, minyatür (temsilî) · Commons, kamu malı",
+    "kaynak": "Kanuni çadırında, Budin önü, 1529, minyatür (temsilî) · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "temsili": "TEK1 01.01 17:06 \"Hepsi kalsın, üret\" (20 sahnelik pano, soru kartı)",
+     "renkli": "TEK1 01.01 17:06 \"Hepsi kalsın, üret\" (20 sahnelik pano, soru kartı)"
+    }
+   }
+  },
+  {
+   "say": "Âşıkpaşazade bir şiirinde Fatihi, hekimlerin ona neden kıydığını sorarken anlattı.",
+   "caption": "Âşıkpaşazade bir şiirinde Fatih'i, hekimlerin ona neden kıydığını sorarken anlattı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Gül koklayan Fatih, Sinan Bey, 15. yüzyıl",
+   "bolumler": [
+    {
+     "start": 38.08,
+     "end": 40.18,
+     "n": 3
+    },
+    {
+     "start": 40.18,
+     "end": 41.92,
+     "n": 3
+    },
+    {
+     "start": 41.92,
+     "end": 43.32,
+     "n": 3
+    },
+    {
+     "start": 43.32,
+     "end": 44.24,
+     "n": 1
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/205_gul.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.0662,
+     0.015,
+     0.8738,
+     0.985
+    ],
+    "odak_y": 0.12,
+    "baslik": "Fatih Sultan Mehmed, Nakkaş Sinan Bey, Topkapı Sarayı · Commons, kamu malı",
+    "kaynak": "Fatih Sultan Mehmed, Nakkaş Sinan Bey, Topkapı Sarayı · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "renkli": "TEK1 01.01 17:06 \"Hepsi kalsın, üret\" (20 sahnelik pano, soru kartı)"
+    }
+   }
+  },
+  {
+   "say": "Zehirlenme iddiası da bu satırlara dayandırıldı. Üstelik Venedik,",
+   "caption": "Zehirlenme iddiası da bu satırlara dayandırıldı. Üstelik Venedik,",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Fatih'in madalyası, Costanzo da Ferrara",
+   "bolumler": [
+    {
+     "start": 44.44,
+     "end": 45.94,
+     "n": 3
+    },
+    {
+     "start": 45.94,
+     "end": 47.72,
+     "n": 3
+    },
+    {
+     "start": 47.86,
+     "end": 48.88,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/205_costanzo.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.3127,
+     0.18,
+     0.5973,
+     0.8
+    ],
+    "odak_y": 0.5,
+    "baslik": "Fatih madalyası, Costanzo da Ferrara, Metropolitan Museum · Commons, CC0",
+    "kaynak": "Fatih madalyası, Costanzo da Ferrara, Metropolitan Museum · Commons, CC0",
+    "lisans": "CC0"
+   }
+  },
+  {
+   "say": "onu öldürtmek için gerçekten plan yapmıştı. 1477de",
+   "caption": "onu öldürtmek için gerçekten plan yapmıştı. 1477'de",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Venedik, Dükler Sarayı, 1486 gravürü",
+   "bolumler": [
+    {
+     "start": 48.92,
+     "end": 50.12,
+     "n": 3
+    },
+    {
+     "start": 50.12,
+     "end": 52.22,
+     "n": 3
+    },
+    {
+     "start": 52.7,
+     "end": 53.62,
+     "n": 1
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/205_venedik.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.4569,
+     0.015,
+     0.7431,
+     0.985
+    ],
+    "odak_y": 0.5,
+    "baslik": "Venedik, Erhard Reuwich, 1486 · Commons, kamu malı",
+    "kaynak": "Venedik, Erhard Reuwich, 1486 · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "renkli": "TEK1 01.01 17:06 \"Hepsi kalsın, üret\" (20 sahnelik pano, soru kartı)"
+    }
+   }
+  },
+  {
+   "say": "gizli bir kurul, bunu Valko adlı bir hekime yaptırma teklifini kabul etti.",
+   "caption": "gizli bir kurul, bunu Valko adlı bir hekime yaptırma teklifini kabul etti.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Venedik'in gizli kurulu Onlar Meclisi, tablo",
+   "bolumler": [
+    {
+     "start": 53.66,
+     "end": 55.34,
+     "n": 4
+    },
+    {
+     "start": 55.34,
+     "end": 56.78,
+     "n": 4
+    },
+    {
+     "start": 56.78,
+     "end": 57.78,
+     "n": 2
+    },
+    {
+     "start": 57.78,
+     "end": 58.33,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/205_onlar.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.3204,
+     0.05,
+     0.6796,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Onlar Meclisi, tablo, foto Ven421 · Commons, CC BY-SA 4.0",
+    "kaynak": "Onlar Meclisi, tablo, foto Ven421 · Commons, CC BY-SA 4.0",
+    "lisans": "CC BY-SA 4.0",
+    "onay": {
+     "renkli": "TEK1 01.01 17:06 \"Hepsi kalsın, üret\" (20 sahnelik pano, soru kartı)"
+    }
+   }
+  },
+  {
+   "say": "Ama bu planın uygulandığını gösteren bir kanıt yok. Âşıkpaşazade",
+   "caption": "Ama bu planın uygulandığını gösteren bir kanıt yok. Âşıkpaşazade",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Venedik'te gizli ihbar kutusu, Dükler Sarayı (günümüz)",
+   "bolumler": [
+    {
+     "start": 58.38,
+     "end": 60.56,
+     "n": 4
+    },
+    {
+     "start": 60.56,
+     "end": 62.4,
+     "n": 4
+    },
+    {
+     "start": 62.54,
+     "end": 63.48,
+     "n": 1
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/205_ihbar.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.2057,
+     0.0,
+     0.7943,
+     0.95
+    ],
+    "odak_y": 0.5,
+    "baslik": "Gizli ihbar kutusu, Dükler Sarayı, Venedik, Didier Descouens (günümüz) · Commons, CC BY-SA 4.0",
+    "kaynak": "Gizli ihbar kutusu, Dükler Sarayı, Venedik, Didier Descouens (günümüz) · Commons, CC BY-SA 4.0",
+    "lisans": "CC BY-SA 4.0",
+    "onay": {
+     "renkli": "TEK1 01.01 17:06 \"Hepsi kalsın, üret\" (20 sahnelik pano, soru kartı)"
+    }
+   }
+  },
+  {
+   "say": "de zehirden değil, hekimlerin kusurundan söz ediyor. Sadrazam,",
+   "caption": "de zehirden değil, hekimlerin kusurundan söz ediyor. Sadrazam,",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Hekim ve hasta, Sabuncuoğlu, 15. yüzyıl, temsilî",
+   "bolumler": [
+    {
+     "start": 63.5,
+     "end": 65.0,
+     "n": 3
+    },
+    {
+     "start": 65.0,
+     "end": 66.44,
+     "n": 2
+    },
+    {
+     "start": 66.44,
+     "end": 68.38,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/205_burun.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.3061,
+     0.0,
+     0.6739,
+     0.85
+    ],
+    "odak_y": 0.12,
+    "baslik": "Hekim ve hasta, Sabuncuoğlu Şerefeddin'in cerrahi kitabı (temsilî) · Commons, kamu malı",
+    "kaynak": "Hekim ve hasta, Sabuncuoğlu Şerefeddin'in cerrahi kitabı (temsilî) · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "temsili": "TEK1 01.01 17:06 \"Hepsi kalsın, üret\" (20 sahnelik pano, soru kartı)",
+     "renkli": "TEK1 01.01 17:06 \"Hepsi kalsın, üret\" (20 sahnelik pano, soru kartı)"
+    }
+   }
+  },
+  {
+   "say": "ölümü askerden sakladı. Haber duyulunca yeniçeriler onu öldürdü,",
+   "caption": "ölümü askerden sakladı. Haber duyulunca yeniçeriler onu öldürdü,",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "II. Bayezid'in sadrazamı Koca Mustafa Paşa, temsilî",
+   "bolumler": [
+    {
+     "start": 68.42,
+     "end": 70.58,
+     "n": 3
+    },
+    {
+     "start": 70.68,
+     "end": 71.78,
+     "n": 2
+    },
+    {
+     "start": 71.78,
+     "end": 73.62,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/205_bayezid.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.6257,
+     0.2,
+     1.0,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Sadrazam Koca Mustafa Paşa, Zübdetü't-tevârîh, 1583 (temsilî) · Commons, kamu malı",
+    "kaynak": "Sadrazam Koca Mustafa Paşa, Zübdetü't-tevârîh, 1583 (temsilî) · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "temsili": "TEK1 01.01 17:06 \"Hepsi kalsın, üret\" (20 sahnelik pano, soru kartı)",
+     "renkli": "TEK1 01.01 17:06 \"Hepsi kalsın, üret\" (20 sahnelik pano, soru kartı)",
+     "benzer": "TEK1 01.01 17:06 \"Hepsi kalsın, üret\" (20 sahnelik pano, soru kartı), benzer kareler panoda gösterildi"
+    }
+   }
+  },
+  {
+   "say": "başını mızrak ucunda gezdirdi. İki şehzadenin adamları taht için",
+   "caption": "başını mızrak ucunda gezdirdi. İki şehzadenin adamları taht için",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Mızraklı yeniçeri, Melchior Lorck, 16. yüzyıl, temsilî",
+   "bolumler": [
+    {
+     "start": 73.76,
+     "end": 74.98,
+     "n": 3
+    },
+    {
+     "start": 74.98,
+     "end": 77.16,
+     "n": 3
+    },
+    {
+     "start": 77.16,
+     "end": 78.25,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/205_yeniceri.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.0,
+     0.0238,
+     1.0,
+     0.9762
+    ],
+    "odak_y": 0.5,
+    "baslik": "Yeniçeri, Melchior Lorck, 16. yüzyıl (temsilî) · Commons, kamu malı",
+    "kaynak": "Yeniçeri, Melchior Lorck, 16. yüzyıl (temsilî) · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 01.01 17:06 \"Hepsi kalsın, üret\" (20 sahnelik pano, soru kartı)",
+     "temsili": "TEK1 01.01 17:06 \"Hepsi kalsın, üret\" (20 sahnelik pano, soru kartı)",
+     "renkli": "TEK1 01.01 17:06 \"Hepsi kalsın, üret\" (20 sahnelik pano, soru kartı)"
+    }
+   }
+  },
+  {
+   "say": "yarışırken, Fatihin naaşı sarayda ihmal edildi. Bunu yeni",
+   "caption": "yarışırken, Fatih'in naaşı sarayda ihmal edildi. Bunu yeni",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "II. Murad'ın cenazesi, minyatür, temsilî",
+   "bolumler": [
+    {
+     "start": 78.28,
+     "end": 79.96,
+     "n": 2
+    },
+    {
+     "start": 79.96,
+     "end": 81.48,
+     "n": 3
+    },
+    {
+     "start": 81.48,
+     "end": 83.06,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/205_murad.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.2848,
+     0.26,
+     0.9152,
+     0.98
+    ],
+    "odak_y": 0.5,
+    "baslik": "II. Murad'ın cenazesi, minyatür (temsilî) · Commons, kamu malı",
+    "kaynak": "II. Murad'ın cenazesi, minyatür (temsilî) · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "temsili": "TEK1 01.01 17:06 \"Hepsi kalsın, üret\" (20 sahnelik pano, soru kartı)",
+     "renkli": "TEK1 01.01 17:06 \"Hepsi kalsın, üret\" (20 sahnelik pano, soru kartı)"
+    }
+   }
+  },
+  {
+   "say": "padişaha, saray görevlisi Kasım yazdı. Üç gün üç gece,",
+   "caption": "padişaha, saray görevlisi Kasım yazdı. Üç gün üç gece,",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Yeni padişah II. Bayezid, minyatür",
+   "bolumler": [
+    {
+     "start": 83.1,
+     "end": 85.06,
+     "n": 3
+    },
+    {
+     "start": 85.06,
+     "end": 86.02,
+     "n": 2
+    },
+    {
+     "start": 86.02,
+     "end": 87.94,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/205_bayezid.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.0712,
+     0.15,
+     0.4688,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "II. Bayezid, Zübdetü't-tevârîh, 1583 · Commons, kamu malı",
+    "kaynak": "II. Bayezid, Zübdetü't-tevârîh, 1583 · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 01.01 17:06 \"Hepsi kalsın, üret\" (20 sahnelik pano, soru kartı)",
+     "renkli": "TEK1 01.01 17:06 \"Hepsi kalsın, üret\" (20 sahnelik pano, soru kartı)",
+     "benzer": "TEK1 01.01 17:06 \"Hepsi kalsın, üret\" (20 sahnelik pano, soru kartı), benzer kareler panoda gösterildi"
+    }
+   }
+  },
+  {
+   "say": "başında bir ışık bile yakılmamıştı. Sizce Fatih yanlış",
+   "caption": "başında bir ışık bile yakılmamıştı. Sizce Fatih yanlış",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Örtülü naaş, yakından, temsilî",
+   "bolumler": [
+    {
+     "start": 87.98,
+     "end": 89.54,
+     "n": 4
+    },
+    {
+     "start": 89.54,
+     "end": 91.72,
+     "n": 2
+    },
+    {
+     "start": 91.72,
+     "end": 92.6,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/205_naas.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.3962,
+     0.09,
+     0.8038,
+     0.51
+    ],
+    "odak_y": 0.5,
+    "baslik": "Şehzade Mustafa'nın naaşı, Hünername, 16. yüzyıl (temsilî) · Commons, kamu malı",
+    "kaynak": "Şehzade Mustafa'nın naaşı, Hünername, 16. yüzyıl (temsilî) · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 01.01 17:06 \"Hepsi kalsın, üret\" (20 sahnelik pano, soru kartı)",
+     "temsili": "TEK1 01.01 17:06 \"Hepsi kalsın, üret\" (20 sahnelik pano, soru kartı)",
+     "renkli": "TEK1 01.01 17:06 \"Hepsi kalsın, üret\" (20 sahnelik pano, soru kartı)",
+     "benzer": "TEK1 01.01 17:06 \"Hepsi kalsın, üret\" (20 sahnelik pano, soru kartı), benzer kareler panoda gösterildi"
+    }
+   }
+  },
+  {
+   "say": "bir tedavinin mi kurbanı oldu, yoksa planlı bir suikastın mı?",
+   "caption": "bir tedavinin mi kurbanı oldu, yoksa planlı bir suikastın mı?",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Fatih Sultan Mehmed tahtta, Hünername",
+   "bolumler": [
+    {
+     "start": 92.64,
+     "end": 93.64,
+     "n": 3
+    },
+    {
+     "start": 93.64,
+     "end": 95.62,
+     "n": 3
+    },
+    {
+     "start": 95.62,
+     "end": 97.18,
+     "n": 4
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/205_culus.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.1055,
+     0.0,
+     0.8945,
+     0.85
+    ],
+    "odak_y": 0.5,
+    "baslik": "Fatih'in tahta çıkışı, Hünername, 16. yüzyıl · Commons, kamu malı",
+    "kaynak": "Fatih'in tahta çıkışı, Hünername, 16. yüzyıl · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "renkli": "TEK1 01.01 17:06 \"Hepsi kalsın, üret\" (20 sahnelik pano, soru kartı)"
+    }
+   }
+  },
+  {
+   "say": "Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "caption": "Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Fatih'in türbesi, İstanbul (günümüz)",
+   "bolumler": [
+    {
+     "start": 97.7,
+     "end": 99.08,
+     "n": 2
+    },
+    {
+     "start": 99.08,
+     "end": 101.06,
+     "n": 3
+    },
+    {
+     "start": 101.06,
+     "end": 103.02,
+     "n": 2
+    },
+    {
+     "start": 103.02,
+     "end": 104.22,
+     "n": 3
+    },
+    {
+     "start": 104.22,
+     "end": 105.2,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/205_turbe.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.328,
+     0.0,
+     0.712,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Fatih Sultan Mehmed Türbesi, Martin Furtschegger (günümüz) · Commons, CC BY 3.0",
+    "kaynak": "Fatih Sultan Mehmed Türbesi, Martin Furtschegger (günümüz) · Commons, CC BY 3.0",
+    "lisans": "CC BY 3.0",
+    "onay": {
+     "renkli": "TEK1 01.01 17:06 \"Hepsi kalsın, üret\" (20 sahnelik pano, soru kartı)"
+    }
+   }
+  }
+ ],
+ "notlar": []
+}
