@@ -1,3 +1,4 @@
+- ONAY 206 senaryo v1 KESİN: TEK1 01.01.2027 19:39 "Onaylıyorum" (senaryo kartı). Sıradaki: TEK1 sesi alıp mp3 gönderir; görsel tur 1 tekrarı (20:10). Hesap: 3
 - ONAY 206 senaryo: TEK1 01.01.2027 19:34 "Yaz, tartışma da girsin" ve tek kaynak borç sözü (Z16) için "Girsin" (kart). Senaryo v1 arastirma/206_senaryo.txt, onay bekliyor. Hesap: 3
 - #206 Ali Şükrü Bey: 4 rapor geldi (TEK1 01.01.2027 19:28), arastirma/206_raporlar. Tutanaklar ve 2 makale okundu, not arastirma/206_ali_sukru.md, kontrol.py arastirma 206: 0 hata. Senaryo onayı TEK1e soruldu; görsel tur 1 tekrarı 20:10. Hesap: 3
 - #206 görsel tur 1 GEÇERSİZ (01.01.2027 19:0x): Commons arama servisi "too busy" verdi, 10 sorgunun 10'u cevapsız; "görsel yok" anlamına gelmez. Aynı arama ~20:10'da tekrar başlatılacak. Bakılan pano 0. Hesap: 3
