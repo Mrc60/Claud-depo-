@@ -1,3 +1,4 @@
+- ONAY 207 konu + araştırma promptu (Ayasofya 1934 kararnamesindeki imza sahte mi): TEK1 01.01.2027 23:3x kart "Ayasofya imzası (Önerilen)" (kartta: FB'de 14 Ocak'tan sonra yayın). Prompt arastirma/207_prompt.txt verildi, raporlar bekleniyor. Görsel taranmadı; eski bölümlerde Ayasofya görselleri var (#044, #105, #121, #127). Hesap: 3
 - 01.01.2027 gece: TEK1 "bana güçlü lazım"; 5. liste: Ayasofya imza (önerilen), İskilipli Atıf Hoca, İzmir suikastı; hepsi FB incelemesi (14 Ocak) riskinde, kartta soruluyor. Hesap: 3
 - 01.01.2027 gece: TEK1 "Cumhuriyet konusu getir"; 4. liste: radyoda Türk müziği yasağı (önerilen), Toprak Mahsulleri Vergisi, bekleyen #153 arabesk; kart açık. Hesap: 3
 - 01.01.2027 gece: 2. liste "Değiştir"; 3. liste: Batum 1921 (önerilen), Lozan gizli madde efsanesi; kart açık. Hesap: 3
