@@ -2,122 +2,46 @@
  "bolum": 205,
  "min_w": 450,
  "sorgular": [
-  "Mehmed II portrait",
   "Bayezid II miniature",
-  "Sabuncuoglu surgery",
-  "Ottoman bloodletting",
+  "Ottoman army camp miniature",
+  "Hunername janissaries",
+  "Ottoman tents miniature 16th century",
   "physician urine flask manuscript",
-  "Janissaries 15th century",
-  "Ottoman army camp tents miniature",
-  "Scutari Constantinople engraving",
-  "Ottoman funeral miniature",
-  "Doge Council Venice painting 15th century"
+  "bloodletting medieval manuscript",
+  "Doge Palace Venice woodcut 15th century",
+  "Topkapi Palace Hunername miniature",
+  "candlestick Ottoman 15th century",
+  "Venice Breydenbach 1486"
  ],
  "incele": [],
  "indir": [
   {
-   "file": "File:Bayezid II Hunting Dream.jpg",
-   "ad": "205_t1_10"
+   "file": "File:Bust Portrait of Sultan Mehmed II, polychrome painting, ca. 1478–81. Bifolio fols. 144r–145v (TSMK, H. 2153).jpg",
+   "ad": "205_t2_09"
   },
   {
-   "file": "File:Battle of Otlukbeli (Erzincan) on August 11, 1473 (victory of the Ottomans under Sultan Mehmed II, the Conqueror, over the Turkmen tribal federation Aq Qonyulu). Miniature, Turkish, 1616. Tadj al-Tawarikh (The Crown of Chronicles).jpg",
-   "ad": "205_t1_11"
+   "file": "File:جراحی سر.jpg",
+   "ad": "205_t2_11"
   },
   {
-   "file": "File:Enthronement of Mehmed II Fatih in 1444. Miniature, 1616, Ottoman (Musée Jacquemart-André, Ms 13141).jpg",
-   "ad": "205_t1_12"
+   "file": "File:جراحی بینی.jpg",
+   "ad": "205_t2_12"
   },
   {
-   "file": "File:Portrait medal of Sultan Mehmed II (obverse); a Triumphal Chariot (reverse) MET SF-1975-1-1264obv.jpg",
-   "ad": "205_t1_15"
+   "file": "File:Return of the Turkish army from Szigetvár, feigning that Suleiman I is still alive A.jpg",
+   "ad": "205_t2_24"
   },
   {
-   "file": "File:Portrait medal of Sultan Mehmed II (obverse); a Triumphal Chariot (reverse) MET SF-1975-1-1264rev.jpg",
-   "ad": "205_t1_16"
+   "file": "File:The body of Suleiman I arrives to Belgrade, Selim II is waiting for it A.jpg",
+   "ad": "205_t2_25"
   },
   {
-   "file": "File:Medal- Sultan Mehmed II MET SF-1975-1-1269obv.jpg",
-   "ad": "205_t1_17"
+   "file": "File:Hunername 171a Mehmed.jpg",
+   "ad": "205_t2_28"
   },
   {
-   "file": "File:Medal- Sultan Mehmed II MET SF-1975-1-1269rev.jpg",
-   "ad": "205_t1_19"
-  },
-  {
-   "file": "File:Gentile Bellini, Mehmed II, 1430-1481, Sultan of the Turks 1451 (obverse), c. 1480, NGA 44574.jpg",
-   "ad": "205_t1_22"
-  },
-  {
-   "file": "File:Cem Sultan Tughra.jpg",
-   "ad": "205_t1_25"
-  },
-  {
-   "file": "File:Cem Sultan Türbesi 5991.jpg",
-   "ad": "205_t1_27"
-  },
-  {
-   "file": "File:Cem Sultan, Pinturicchio, liberia piccolomini, 1502-07 circa, Pio II giunge ad Ancona per dare inizio alla crociata 07.jpg",
-   "ad": "205_t1_36"
-  },
-  {
-   "file": "File:Map of Constantinople, Buondelmonti.jpg",
-   "ad": "205_t1_40"
-  },
-  {
-   "file": "File:Map of Constantinople in Liber insularum Archipelagi (Walters Art Museum).jpg",
-   "ad": "205_t1_47"
-  },
-  {
-   "file": "File:Fatih Sultan Mehmet Türbesi, Istanbul - panoramio (1).jpg",
-   "ad": "205_t1_51"
-  },
-  {
-   "file": "File:Interieur van de kamer van de Raad van Tien in het Dogepaleis te Venetië, RP-F-2001-7-557-4.jpg",
-   "ad": "205_t1_78"
-  },
-  {
-   "file": "File:(Venice) Bocca di Leone in the Doge's Palace.jpg",
-   "ad": "205_t1_80"
-  },
-  {
-   "file": "File:Council of Ten (Republic of Venice).jpg",
-   "ad": "205_t1_82"
-  },
-  {
-   "file": "File:Maiolica- Apothecary jar (albarello) MET SF-1975-1-1138.jpg",
-   "ad": "205_t1_86"
-  },
-  {
-   "file": "File:Sixtus IV, ter ere van de overwinning op de Turken in de slag bij Otranto, NG-VG-1-21.jpg",
-   "ad": "205_t1_96"
-  },
-  {
-   "file": "File:Sarayi Album 10a.jpg",
-   "ad": "205_r_sinanbey"
-  },
-  {
-   "file": "File:Hunername accession Mehmed II.jpg",
-   "ad": "205_r_culus"
-  },
-  {
-   "file": "File:Mehmed II and Serpent Column.jpg",
-   "ad": "205_r_yilanli"
-  },
-  {
-   "file": "File:Giovanni Andreas Vavassore, Byzantivm sive Costantineopolis.jpg",
-   "ad": "205_r_vavassore"
-  },
-  {
-   "file": "File:Hünkar Çayırı.jpg",
-   "ad": "205_r_hunkar_cayiri"
-  },
-  {
-   "file": "File:Map of Istanbul, Hunername-I.png",
-   "ad": "205_r_hunername_istanbul"
-  },
-  {
-   "file": "File:Fatih Camii 1880-1893 yılları r1.jpg",
-   "ad": "205_r_fatihcami"
+   "file": "File:Funeral of Murat II.png",
+   "ad": "205_t2_30"
   }
  ]
 }

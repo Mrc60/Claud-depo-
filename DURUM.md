@@ -1,3 +1,4 @@
+- ONAY 205 senaryo v1 + görsel tur 3: TEK1 01.01.2027 15:56 "Onaylıyorum (Önerilen)" (senaryo kartı; kartta "7 resmi indirip eksik sahneleri de ararım" yazıyordu). Ses TEK1'den bekleniyor. Görsel tur 3 başladı. Hesap: 3
 - ONAY 205 senaryo: TEK1 01.01.2027 15:52 "Yaz, ikisi de girsin (Önerilen)" (senaryo kartı; 1477/Valcho ile üç gün mum yanmaması ve Kasım'ın dilekçesi tek kaynak onaylı). v1 yazıldı, onay kartı gönderildi. Hesap: 3
 - #205 görsel tur 2 bitti (01.01.2027 15:45): 136 aday, 20 kullanılabilir (tarandı), 7 ek aday indirilmedi. Senaryo onayı soru kartıyla soruldu (1477/Valcho ve mum ayrıntısı tek kaynak). Hesap: 3
 - #205 raporlar geldi (TEK1 01.01.2027 15:01 ve 15:03, 5 rapor, arastirma/205_raporlar/). Claude ana kaynakları açtı, not arastirma/205_fatih.md. Görsel tur 2 başladı (15:05; ilk yoklama onayının devamı, tur 1'de cevapsız kalan arama + raporlardaki dosyalar). Senaryo sorusu tur 2 bitince. Hesap: 3
