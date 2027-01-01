@@ -1,3 +1,4 @@
+- ONAY 205 ses + video: TEK1 01.01.2027 16:46 "Sesi yüzde 2 hız verirsin videoya başla" → yalnız %2 hız (atempo 1.02), transkript, sonra sahne panosu (temsilî/tekrar/renkli onayı) ve üretim. Görsel tur 4 bitti: 183 aday, 28 kullanılabilir; 3 dosya daha indiriliyor. Hesap: 3
 - ONAY 205 senaryo v2: TEK1 01.01.2027 16:43 "Onaylıyorum (Önerilen)" (kart). Ses TEK1'den bekleniyor (v2 metniyle). Hesap: 3
 - #205 senaryo v2 (16:40; TEK1 16:39 "ne arabası ozamanlar / mum ne alaka"): araba ve açıklamasız mum çıktı. Onay kartı gönderildi. Ders: kaynaktaki eski ayrıntı izleyiciye anlamsızsa bugünün diliyle anlatılır. Hesap: 3
 - #205 görsel tur 3 bitti (16:18): 152 aday, 25 kullanılabilir, 124 elendi (5 tekrar). Aynı onayla tur 4 başladı (cevapsız 7 arama + 3 indirme). Taslak plan arastirma/205_gorsel_plani.md. Ses bekleniyor. Hesap: 3

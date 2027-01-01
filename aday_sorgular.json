@@ -1,28 +1,20 @@
 {
  "bolum": 205,
  "min_w": 450,
- "sorgular": [
-  "Hunername janissaries",
-  "physician urine flask manuscript",
-  "bloodletting medieval manuscript",
-  "Doge Palace Venice woodcut 15th century",
-  "Topkapi Palace Hunername miniature",
-  "candlestick Ottoman 15th century",
-  "Venice Breydenbach 1486"
- ],
+ "sorgular": [],
  "incele": [],
  "indir": [
   {
-   "file": "File:Bayezid II consulting with his viziers regarding the disorders in Anatolia (miniature). Selīm-nāma, by Şūkrī-i Bitlisī, 1524 (National Library of Israel, Ms. Yah. Ar. 1116).jpg",
-   "ad": "205_t3_09"
+   "file": "File:Sieben weise Meister, Dirmstein 1471 Seite 55r.jpg",
+   "ad": "205_t4_13"
   },
   {
-   "file": "File:Ottoman Sultan Bayezid II with his grand vizier Koca Mustafa Pasha (miniature), from The Cream of Histories (Zubdat al-tawarikh) by Sayyid Luqman-i 'Ashuri.jpg",
-   "ad": "205_t3_12"
+   "file": "File:Vue de Venise (détail), par Erhard Reuwich, 1486.jpg",
+   "ad": "205_t4_31"
   },
   {
-   "file": "File:Szulejmán a sátrában Buda alatt (1529).JPG",
-   "ad": "205_t3_15"
+   "file": "File:Venedig, Vedute Erhard Reuwichs in Peregrinationes in terram sanctam, Mainz 1486.jpg",
+   "ad": "205_t4_30"
   }
  ]
 }
