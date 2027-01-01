@@ -25,11 +25,11 @@
 - Meclisi koruyacak özel muhafız birliğini 29 Nisan 1920'de kendisi önermişti; üç yıl sonra onu götürdüğü söylenen Mustafa Kaptan, Meclis muhafız bölüğünün komutanıydı (Z20, TAS, Z2N) | anahtar: muhafız
 - Kaybolduktan iki gün sonra Hüseyin Avni Bey Mecliste sordu: "Ya siyasi ise efendiler? Demek ki bu memlekette herhangi bir fikrin serdarı ölecektir" (Z29, ERD) | anahtar: siyasi
 - Baş zanlı Topal Osman yargılanamadan, çatışmada yaralanıp hayatını kaybetti (Z2N, TAS) | anahtar: yargılan
-- Meclis, Topal Osman'ın ölüsünün Meclis kapısında asılarak gösterilmesine karar verdi (Z2N, TTO) | anahtar: kapı
-- en acı gerçek: geride bir şey bırakmadığı, hatta borçlu olduğu söylenen Ali Şükrü Bey'in eşi ve üç çocuğuna yardım kanunu 16 Nisan 1923'te oylandı, yeterli milletvekili olmadığı için çıkmadı; bu, Birinci Meclis'in son oturumu oldu (Z16, ERD) | anahtar: çocuk
+- Meclis, Topal Osman'ın ölüsünün Meclis kapısında asılarak gösterilmesine karar verdi (Z2N, TTO) | anahtar: kapısında
+- en acı gerçek: geride bir şey bırakmadığı, hatta borçlu olduğu söylenen Ali Şükrü Bey'in eşi ve üç çocuğuna yardım kanunu 16 Nisan 1923'te oylandı, yeterli milletvekili olmadığı için çıkmadı; bu, Birinci Meclis'in son oturumu oldu (Z16, ERD) | anahtar: çocuğunu
 
 ## Eklenmeyen vurucular (senaryoda karar verilecek)
-- 6 Mart 1923 gizli oturumunda Mustafa Kemal Paşa ile sert tartışma (G6M, ERD): belgeli; tek başına verilirse izleyiciye "emri o verdi" ima eder, denge cümlesi ister.
+- (SENARYOYA GİRDİ, TEK1 01.01.2027 kartı "Yaz, tartışma da girsin") 6 Mart tartışması; denge cümlesi "bunu gösteren bir belge yok" aynı metinde.
 - Seçim kararı cesedin bulunduğu gün, 1 Nisan'da alındı (Z1N, Z2N): bağ kuran belge yok, ima riski.
 - Rıza Nur ve İstikbal'in suçlamaları, Alpaslan'ın Tekçe iddiası (CTA, ERD): belgesiz.
 - Mustafa Kemal Paşa'nın telgrafındaki "öldürdüğü zannedilen" sözü (CTA, Beyoğlu aktarımı): tek kaynak, aktarım.
