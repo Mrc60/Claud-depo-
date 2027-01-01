@@ -1,10 +1,13 @@
 # #205 Fatih Sultan Mehmed zehirlendi mi (1481) — araştırma notu (Claude raporu, Hesap 3, 01.01.2027)
 
 ## Görsel özeti
-- TUR 1: 99 aday, 9 panonun hepsine bakıldı; 19'u uygun görünüyor (3'ü günümüz fotoğrafı), 80 elendi (Topkapı Haremi, kuş minyatürleri, Otranto anıtları, benzer madalyalar). Commons adı grep: 0 tekrar; benzerlik taraması henüz yapılmadı.
-- TUR 2 (15:05 başladı): 19 aday + raporların verdiği dosyalar indiriliyor, cevapsız "Mehmed II portrait" yeniden aranıyor.
+- Toplam aday 136 (tur 1: 99, tur 2: 31, raporlardan 6 ek dosya); bütün panolara bakıldı, bakılmamış 0.
+- Kullanılabilir 20: indirildi, tekrar taramasından geçti (0 belge; 3'ü günümüz fotoğrafı: Cem türbesi, Fatih türbesi, Venedik ihbar taşı). Hepsi renkli minyatür, tablo, madalya ya da harita; renk için TEK1 onayı üretimden önce sorulur.
+- Ek 7 uygun görünen (tur 2; indirilmedi, tekrar taraması yapılmadı): dönemin Fatih portresi (y. 1478-81), Sabuncuoğlu'nun hekim resimleri (2), cenaze minyatürleri (4: II. Murad, Şehzade Mustafa, Kanuni; temsilî).
+- Elenen 109: ilgisiz, benzer ya da küçük görseller; tekrar 2 (Fatih Camii r1 = #105; Cem tuğrası = #110 ferman_cem); Hünkâr Çayırı futbol sahası gibi duruyor.
+- Cevapsız kalan 3 arama: "Bayezid II miniature", "physician urine flask manuscript", "Ottoman army camp tents miniature".
 - Depo tekrar adayları: Bellini portresi (#089), 1459 fermanı (#110), II. Bayezid meclisi (#167), Lorck yeniçerileri (#193).
-- EKSİK görünen: hekim/tedavi sahnesi, Karamanî Mehmed Paşa, Gebze. Dönem fotoğrafı yok; minyatür, madalya, tablo, harita.
+- EKSİK görünen: Karamanî Mehmed Paşa, ordugâh çadırı, Fatih'in kendi cenazesi.
 
 ## Kaynaklar (KIS = kaynak — ben okudum)
 - ASP = Âşık Paşazade, Osmanoğulları'nın Tarihi, haz. Yavuz-Saraç, çevriyazı s.583-585, günümüz Türkçesi s.273 ve 311-312, archive.org tam metni — ben okudum
