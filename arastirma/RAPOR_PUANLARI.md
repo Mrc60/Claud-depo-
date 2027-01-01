@@ -469,3 +469,11 @@ Not: Paşa'nın teslimden sonra "zavallı askerler çok güçsüz düştü" söz
 3. ChatGPT 7 — 1990'ların yeni tesis projesini (Bakanlık metni) tek bulan; ilk müdürü yanlış yazdı
 4. Perplexity 6,5 — "17 aşı" ve 280 bin doları sorgulamadı, kanunun tarihini karıştırdı; Tuna kazasını doğru yerde verdi
 Not: Hong Kong gazetesi (4.8.1938) ve Ankara suşunun bugünkü aşının atası olduğu hiçbir raporda öne çıkmadı; Claude buldu.
+
+## Tur: #205 Fatih zehirlendi mi (01.01.2027, 5 rapor; açılabilen kaynaklarla karşılaştırıldı)
+1. Genspark 9,5 — en temkinli ve en doğru; Valcho ile Yakub ayrımı, 20.000/25.000 uyuşmazlığı, şiirin "Ek" bölümde oluşu, Kasım'ın dilekçesi; hepsi kaynakta tuttu
+2. Superagent (Base44) 9 — Latince kararları ve Kasım'ı okudu, çelişkileri açık yazdı; şiirin Ek'te olduğunu kaçırdı
+3. Manus 7,5 — nüsha farkını ve Babinger'in iki çelişen eserini iyi verdi; Venedik karar metnini ve naaş kaydını bulamadı
+4. ChatGPT 7 — nüsha farkını öne çıkardı; Venedik belgesini 1471 sandı, Kasım'ı geçiştirdi
+5. Perplexity 5,5 — "Yakub Paşa öldürüldü"yü doğrulanmış bilgi saydı (kaynaklar çelişiyor), blog ve Wikipedia kullandı, Floransa vaadini Mas Latrie belgesi sandı (Babinger'in sözü)
+Not: Sakız'dan 1481 tarihli mektup ("eski hastalık") ve Milano elçilerinin "iyi haber" mektubu hiçbir raporda yok; Claude buldu.

@@ -1,0 +1,1386 @@
+1m 49s düşündü
+
+### ChatGPT Derin Araştırma Raporu
+
+Model: GPT-6
+
+1 Ocak 2027 · 00.32 · Araştırma konusu: Fatih Sultan Mehmed'in 1481'de şüpheli ölümü
+
+Araştırmanın temel ilkesi: Fatih Sultan Mehmed'in zehirlendiği kanıtlanmış bir tarihî gerçek değildir. Ancak ölümünün hastalık, yanlış tedavi veya kasıtlı zehirleme ihtimalleri üzerinden incelenmesini gerektiren tarihî kayıtlar vardır. Bu ihtimalleri birbirine karıştırmayacağım.
+
+Sıradan Değil projesinin kaynaklandırma kurallarını da esas alıyorum: Birincil kaynak, akademik araştırma ve sonraki yorumlar birbirinden ayrılacak; doğrulanmamış suçlamalar kesin hüküm olarak sunulmayacak.
+
+### 1) Kısa özet
+
+Fatih Sultan Mehmed, 1481 baharında Anadolu'ya doğru sefere çıktı. Seferin hedefinin Memlük Sultanlığı olduğu, özellikle Dulkadir Beyliği üzerindeki anlaşmazlık ve Osmanlı-Memlük gerilimiyle bağlantılı olduğu tarih araştırmalarında belirtiliyor.
+
+Üsküdar'a geçtiğinde zaten rahatsız olduğu, yürüyemeyecek kadar güçsüzleştiği ve yolculuğun bir bölümünü arabayla yaptığı aktarılıyor.
+
+Ölüm tarihi konusunda önemli bir kaynak farklılığı var:
+
+* 3 Mayıs 1481: Bazı kronoloji ve biyografi kayıtlarında yer alıyor.
+
+* 4 Mayıs 1481: İsmail Hakkı Uzunçarşılı'nın 1970 tarihli Belleten araştırmasında, hicrî takvim hesabıyla verilen tarih.
+
+Bu nedenle videoda gün ve saat konusunda kesinlik iddiasında bulunmadan önce hicrî takvim ve kroniklerin karşılaştırılması gerekiyor. belleten.gov.tr +2
+
+Önemli ayrım: 3 Mayıs ile 4 Mayıs arasındaki fark, yalnızca yazım hatası olarak değerlendirilemez. Hicrî tarihin miladî takvime çevrilmesi, günün başlangıcı ve kaynakların kullandığı tarih sistemleri ayrıca incelenmelidir.
+
+Bu araştırmanın en güçlü çıkış sorusu şudur:
+
+Fatih, zaten ağır hasta olduğu için mi öldü; yoksa tedavi sırasında verilen ilaç ölümüne neden mi oldu?
+
+### 2) Son günler (gün gün)
+
+### Seferin hedefi
+
+Burada önemli bir tarihî ayrıntı var: Fatih'in son seferinin hedefi kesin olarak ilan edilmiş değildir.
+
+Kaynaklar üç ihtimali gündeme getiriyor:
+
+* Memlükler ve Mısır: Tursun Bey'in anlatımı, Memlüklerle yaşanan siyasi gerilim ve Dulkadir Beyliği meselesi bu ihtimali destekliyor.
+
+* İran ve doğu ülkeleri: İdrîs-i Bitlisî'nin anlatımında bu yönde ifadeler bulunuyor.
+
+* İtalya ve Roma: Fatih'in İtalya'daki askerî faaliyetleri nedeniyle ortaya atılan bir iddia. Ancak son seferin Roma'ya yönelik olduğunu kanıtlayan kesin bir emir veya sefer belgesi henüz ortaya konmuş değil.
+
+Hilmi Kaçar'ın 2022 tarihli akademik araştırması, Tursun Bey'in kendi anlatımında bile hedef konusunda farklı ifadeler bulunduğunu gösteriyor. dergipark.org.tr +1
+
+### Tarih çizelgesi
+
+| Tarih          | Olay                                       | Kanıt durumu                     |
+| -------------- | ------------------------------------------ | -------------------------------- |
+| 27 Nisan 1481  | İstanbul'dan sefere çıkış                  | Uzunçarşılı'nın araştırmasında   |
+| 27–29 Nisan    | Üsküdar'a geçiş ve karargâh                | Kaynaklarda tarih farklılığı var |
+| Sonraki günler | Hastalığın ağırlaşması, araba ile yolculuk | Birden fazla tarihî anlatımda    |
+| 2–3 Mayıs      | Gebze çevresindeki ordugâh                 | Tarih hesapları farklı           |
+| 3 veya 4 Mayıs | Fatih'in ölümü                             | Kronolojik ihtilaf var           |
+
+Saat: Uzunçarşılı'nın 1970 araştırması ölümü ikindi ile akşam arasına yerleştiriyor. Tekindağ'ın 1953 tarihli çalışması ise 3 Mayıs Perşembe, ikindi vakti bilgisini kullanıyor. dergipark.org.tr +1
+
+### Yer isimleri neden karışıyor?
+
+* Hünkâr Çayırı
+
+* Tekfur Çayırı
+
+* Tekir Çayırı
+
+* Sultançayırı
+
+Bunlar tarihî anlatımlarda aynı Gebze çevresindeki ordugâh bölgesi için kullanılan veya birbiriyle ilişkilendirilen adlardır. Maltepe ise daha geniş coğrafi tariflerde karşımıza çıkmaktadır; Fatih'in kesin ölüm yeri olarak Maltepe'yi göstermek doğru değildir.
+
+Bugünkü yerel idare kayıtları, Hünkâr Çayırı'nı Gebze'de gösteriyor. Burada 1659 tarihli Hünkâr Çeşmesi ve Fatih anıtı bulunuyor. gebze.gov.tr +2
+
+Önemli kaynak notu: Uzunçarşılı'nın 1970 makalesini ve Tekindağ'ın makalesini açıp metinlerini inceledim. Bununla birlikte her iki çalışmanın dayandığı bütün Osmanlı yazmalarını ve arşiv belgelerini bu araştırmada ayrı ayrı incelemiş değilim.
+
+### 3) Hastalığı
+
+### Nikris (gut) ve diğer rahatsızlıklar
+
+Fatih'in son döneminde yaşadığı sağlık sorunlarıyla ilgili tarihî anlatımlarda şu bilgiler öne çıkıyor:
+
+* Nikris (gut): Özellikle ayak ve eklemlerde şiddetli ağrıya neden olan hastalık.
+
+* Bacak ve ayak rahatsızlıkları.
+
+* Şiddetli ağrılar ve hareket güçlüğü.
+
+* Uzun süreli romatizmal rahatsızlıklar.
+
+Tekindağ, Fatih'in kronik rahatsızlıklarının bulunduğunu ve yolculuk sırasında durumunun ağırlaştığını savunuyor. Uzunçarşılı da hastalığın nikris olduğunu belirtiyor. dergipark.org.tr +2
+
+Ancak burada bir ayrım yapılmalı: Gut hastalığının bulunması, ölümün kesinlikle gut nedeniyle gerçekleştiğini kanıtlamaz.
+
+### Hastalığına dair kaynakların değeri
+
+| Kaynak                   | Verdiği bilgi                                                 | İnceleme durumu                                                                          |
+| ------------------------ | ------------------------------------------------------------- | ---------------------------------------------------------------------------------------- |
+| Tursun Bey               | Üsküdar'da gut ağrısı ve Mısır seferi konuşması               | Kaçar'ın makalesinden aktarım                                                            |
+| Âşıkpaşazâde             | Ayak rahatsızlığı, kan alma ve şerbet                         | TBMM'deki tarihî eser kaydı bulundu; ilgili sayfanın tam yazma karşılaştırması yapılmadı |
+| Şehabeddin Tekindağ      | Nikris ve kronik rahatsızlıklar                               | Makalenin metni açıldı                                                                   |
+| İsmail Hakkı Uzunçarşılı | Nikris ve ağır hastalık                                       | Makalenin metni açıldı                                                                   |
+| Halil İnalcık            | Zehirlenme iddiasının başka kaynaklarla doğrulanmadığı görüşü | TEİS üzerinden aktarım                                                                   |
+
+dergipark.org.tr +3
+
+### Seferden önce görev yapamaz durumda mıydı?
+
+Fatih'in önceki yıllarda bazı askerî faaliyetlerinde sağlık sorunları yaşadığına ilişkin anlatımlar mevcut. Ancak belirli bir seferi sırf gut yüzünden yapamadığını söylemek için ayrıca kronolojik kanıt gerekiyor.
+
+Bu nedenle şu cümleyi şimdilik kesin bilgi olarak kullanmıyorum:
+
+"Fatih yıllardır gut yüzünden sefere çıkamıyordu."
+
+Bu iddia mevcut incelemede yeterince doğrulanmadı.
+
+### 4) Hekimler
+
+Fatih'in tedavisinde adı geçen iki hekim:
+
+Acem Lârî (Lârî) ve Yakub Paşa (Maestro Iacopo da Gaeta).
+
+### Acem Lârî
+
+Tekindağ'ın anlattığı tedavi sıralamasında ilk müdahaleyi Lârî yapıyor.
+
+* Fatih'in özel hekimi olarak görev yaptığı belirtiliyor.
+
+* Padişahın ağırlaşan hastalığını tedavi etmeye çalışıyor.
+
+* Verdiği ilacın etkili olmadığı veya uygun olmadığı iddia ediliyor.
+
+* Ardından Yakub Paşa yeniden tedaviye çağrılıyor.
+
+### Yakub Paşa
+
+Yakub Paşa, İtalyan kökenli Maestro Iacopo da Gaeta ile ilişkilendirilen tarihî şahsiyettir.
+
+Babinger'in 1951 tarihli makalesinin konusu da Yakub Paşa'nın hayatı ve Fatih'in hekimi olarak görev yapmasıdır.
+
+Tekindağ'ın aktarımına göre Yakub Paşa, Lârî'nin tedavisine karşı çıkıyor ve başlangıçta müdahale etmek istemiyor. Sonrasında Fatih'e kendi tedavisinde kullandığı şurubu veriyor.
+
+### Verilen ilaç neydi?
+
+Kaynaklarda geçen terim:
+
+Şarâb-ı fâriğ (şerbet).
+
+Bu ilacın hangi maddelerden oluştuğunu, hangi dozda verildiğini ve zehir içerip içermediğini gösteren doğrulanmış bir reçete bu incelemede bulunamadı.
+
+Tekindağ'ın açıklamasında şerbetin etkisiz kaldığı, Fatih'in kısa bir koma sonrasında öldüğü belirtiliyor. dergipark.org.tr +2
+
+### Hekimler birbirini suçladı mı?
+
+Eldeki anlatımda tedavi konusunda anlaşmazlık bulunduğu görülüyor. Fakat bunu iki hekimin birbirini resmen zehirleme veya cinayetle suçlaması şeklinde sunmak doğru değil.
+
+### Yakub Paşa öldürüldü mü?
+
+Fatih'in ölümünün ardından İstanbul'da yaşanan askerî ve siyasi kargaşada Yakub Paşa'nın da öldürüldüğü iddiası kaynaklarda geçiyor.
+
+Ancak bu olayın bütün ayrıntılarını, Yakub Paşa'nın ölümüne ilişkin bağımsız bir birincil kayıtla henüz doğrulayamadım. Bu nedenle ölümünün kesin tarihini ve doğrudan öldürülme biçimini doğrulanmış kabul etmiyorum.
+
+### 5) Âşıkpaşazâde metni
+
+Bu araştırmanın en önemli metin meselesi budur.
+
+Âşıkpaşazâde'nin Tevârîh-i Âl-i Osmân eserinde Fatih'in ölümünden önceki tedavisi anlatılır. Önce mensur bölümde ayak rahatsızlığı, hekimlerin çaresiz kalması, kan alma ve şerbet verilmesi aktarılır.
+
+Ardından manzum bir bölüm gelir.
+
+### Şiirin metni
+
+Aşağıdaki metin, modern yayınlarda aktarılan nüsha biçimidir. Osmanlıca yazmanın doğrudan paleografik transkripsiyonu olarak sunmuyorum.
+
+> Tabibler şerbeti kim verdi hana O han içti şarabı kana kana Ciğerin doğradı şerbet o hanın Hemin dem zari etti yana yana Dedi niçin bana kıydı tabibler Boyadılar ciğeri canı kana İsabet etmedi tabib şarabı Tımarları kamu vardı ziyana Tabibler hana çok taksirlik etti Budur doğru kavl düşme gümana Dua et Âşıkî bu han hakkında Ki nur-ı rahmete canı boyana
+
+Kaynak durumu:
+
+* Âşıkpaşazâde, Tevârîh-i Âl-i Osmân, Âlî Bey neşri, İstanbul, 1332 (1914); ilgili manzum parçanın modern çalışmalarda gösterilen sayfa numarası 497.
+
+* Hilmi Kaçar, 2022, s. 161-162; metni ve anlamını tartışıyor.
+
+* Tekindağ, 1966, s. 100-103; şiiri ve farklı yorumları inceliyor.
+
+acikerisim.tbmm.gov.tr +3
+
+Önemli sınırlama: TBMM kataloğunda Âlî Bey neşrinin dijital nüshasını tespit ettim; ancak bu araştırmada şiirin bulunduğu özgün sayfanın görüntüsünü bağımsız olarak okuyup yukarıdaki transkripsiyonla karşılaştırmış değilim. Dolayısıyla birebir metin kontrolü tamamlanmış sayılmamalıdır.
+
+### Bugünkü Türkçesi
+
+Hekimler padişaha bir şerbet verdiler. Fatih bunu içti. Şerbetin ardından büyük acı çekti. Hekimlerin kendisine neden böyle davrandığını sorguladı. Verilen tedavi işe yaramadı ve hekimler görevlerini gerektiği gibi yerine getiremedi.
+
+### Şiir zehirlenmeyi mi anlatıyor?
+
+İki ayrı yorum mümkün:
+
+Birinci yorum: Şüpheli ilaç veya zehirlenme
+
+* Şiirde Fatih'in ağzından hekimlere yönelik bir suçlama dile getiriliyor.
+
+* Şerbetin ciğerini doğradığı ve kendisini kana buladığı anlatılıyor.
+
+* İlaçtan sonra ölüm gerçekleştiği aktarılıyor.
+
+* Bu ifadeler kasıtlı bir zehirleme ihtimalini düşündürebilir.
+
+İkinci yorum: Yanlış tedavi
+
+* Şiirin sonunda hekimlerin başarısızlığı açıkça vurgulanıyor.
+
+* Mensur anlatımda da hekimlerin çaresiz kaldığı belirtiliyor.
+
+* Dönemin tıbbında uygulanan tedaviler günümüzdeki güvenlik standartlarına sahip değildi.
+
+* Yanlış ilaç, uygunsuz doz veya başarısız müdahale ölümle sonuçlanmış olabilir.
+
+Hilmi Kaçar'ın 2022 tarihli çalışması, şiirin mutlaka suikast olarak okunması gerekmediğini, yanlış tedavi ihtimalinin de güçlü bir yorum olduğunu belirtiyor. dergipark.org.tr +1
+
+### En önemli keşif: Şiir bütün nüshalarda bulunmuyor
+
+Bu ayrıntı videonun en dikkat çekici bilgilerinden biri olabilir.
+
+Hakan Erdem'in incelemesinde şiirin Âşıkpaşazâde tarihinin bütün nüshalarında bulunmadığı belirtiliyor.
+
+Özellikle:
+
+* Friedrich Giese'nin 1929 neşrinde yok.
+
+* Kemal Yavuz ve Yekta Saraç'ın 2007 neşrinde yok.
+
+* Berlin nüshasına dayanan Necdet Öztürk neşrinde yok.
+
+* Atsız'ın neşrinde şiirin daha geniş bir biçimi bulunuyor.
+
+* Âlî Bey neşrinde de şiirin bir biçimi yer alıyor.
+
+Bu durum metnin sonradan eklenmiş olabileceği ihtimalini gündeme getiriyor.
+
+Ancak şiirin sonradan eklendiği kesin olarak kanıtlanmış değildir. Bir nüshada bulunmaması, tek başına diğer nüshalardaki metnin sahte olduğunu göstermez.
+
+Âşıkpaşazâde'nin eserinin 166. babından sonraki kısımlarında başka ellerin katkısı bulunabileceği de TDV maddesinde belirtiliyor. karar.com +1
+
+Sonuç: Şiir önemli bir tarihî tanıklıktır; fakat metin aktarımı ve nüsha farklılıkları çözülmeden zehirlenmenin kesin kanıtı olarak kullanılamaz.
+
+### 6) Diğer dönem kaynakları
+
+Burada iki farklı soruyu birbirinden ayırmak gerekiyor:
+
+* Fatih'in nasıl öldüğünü anlatan kaynaklar.
+
+* Fatih'in ölümünden sonra yaşananları anlatan kaynaklar.
+
+### Kaynakların karşılaştırması
+
+| Kaynak                    | Yazım tarihi / dönem                                                     | Ölüm hakkındaki yaklaşım                      |
+| ------------------------- | ------------------------------------------------------------------------ | --------------------------------------------- |
+| Âşıkpaşazâde              | 15. yüzyıl son çeyreği; eser 1484-85 sonrasında tamamlanmış kabul edilir | Ayak rahatsızlığı, kan alma, şerbet           |
+| Tursun Bey                | 1496'dan önce                                                            | Gut ağrısı ve son sefer                       |
+| Neşrî                     | 15. yüzyıl sonu                                                          | Gut, hekimler, ölüm                           |
+| Oruç Bey                  | 15. yüzyıl sonu–16. yüzyıl başı                                          | Hastalık ve ölüm sonrası olaylar              |
+| Bihiştî                   | II. Bayezid dönemi                                                       | Ölüm sonrası saray ve siyaset                 |
+| Kemalpaşazâde             | 16. yüzyılın ilk yarısı                                                  | Son sefer ve ölüm                             |
+| İdrîs-i Bitlisî           | 16. yüzyıl başı                                                          | Son sefer ve saltanat değişimi                |
+| Giovanni Maria Angiolello | 15. yüzyıl sonu                                                          | Fatih'in hayatı ve ölümü                      |
+| Philippe de Commynes      | 15. yüzyıl sonu                                                          | Bacak şişmesi ve sağlık sorunları             |
+| Ambrosius Zeebout         | 1491                                                                     | Ani fenalaşma ve ölüm, cenaze ve taht kavgası |
+
+Kaynakların yazım tarihleri için Tursun Bey'in TDV maddesi ve Hilmi Kaçar'ın 2022 araştırması kullanılmıştır. TDV İslâm Ansiklopedisi +2
+
+### Tursun Bey
+
+Tursun Bey, Fatih'in yakın çevresinde bulunmuş bir devlet görevlisiydi.
+
+Eseri Târîh-i Ebü'l-Feth, 1496'dan önce yazılmıştır.
+
+Fatih'in son seferi için Mısır ve Şam ihtimalini anlatır. Ancak seferin hedefinin gizli tutulduğunu gösteren başka ifadeler de aktarır.
+
+Hilmi Kaçar'ın makalesinde Tursun Bey'in 1977 Mertol Tulum neşri, 180-182. sayfalar üzerinden incelenmiştir.
+
+Okuma durumu: Tursun Bey'in özgün kitabının ilgili sayfalarını bu araştırmada doğrudan açmadım. Kaçar'ın çalışmasından aktarım.
+
+### Neşrî
+
+Neşrî'nin Cihannümâ adlı eserinde Fatih'in sefere çıktığında hedefini açıklamama alışkanlığına değinilir.
+
+Fatih'in hekimlere önem verdiği ve Yakub Paşa'yı bu nedenle vezir yaptığı da aktarılır.
+
+Kaçar'ın kullandığı 2013 Necdet Öztürk neşrinde ilgili yerler:
+
+* s. 335: Hekim Yakub ve gut hastalığı.
+
+* s. 336: Sefer hedefinin gizli tutulması.
+
+* s. 352: Yakub Paşa'nın etkisi.
+
+Okuma durumu: Bu sayfalar Neşrî'nin kitabından değil, Kaçar'ın dipnotları ve değerlendirmesinden kontrol edildi. dergipark.org.tr +2
+
+### Philippe de Commynes
+
+Bu kaynak özellikle önemli.
+
+Commynes, Fatih'in ayağında her yıl şişlik oluştuğunu ve bacağının olağanüstü büyüdüğünü anlatıyor.
+
+Bu rahatsızlığın kendiliğinden geçtiğini, dönemin hekimlerinin nedenini anlayamadığını belirtiyor.
+
+Eserinin 1843 Paris baskısında:
+
+* Cilt II, s. 282: Fatih hakkındaki değerlendirme.
+
+* Cilt II, s. 288: Bacak şişmesi ve ölümü.
+
+Hilmi Kaçar bu metni Fransızca aslından alıntılayarak Türkçeye aktarıyor.
+
+Okuma durumu: Commynes'in 1843 baskısını doğrudan açmadım. Fransızca metin ve sayfa bilgisi Kaçar'ın makalesinden aktarım. dergipark.org.tr +1
+
+### Giovanni Maria Angiolello
+
+Angiolello, 1470 Eğriboz kuşatması sırasında Osmanlıların eline geçmiş, uzun süre Osmanlı saray çevresinde bulunmuş İtalyan yazardır.
+
+Fatih dönemine ilişkin önemli Batılı kaynaklardan biridir.
+
+Tekindağ, Angiolello'nun Fatih'in iç hayatına ilişkin anlatımlarını değerlendiriyor.
+
+Ancak ölüm sebebinin zehir olduğunu gösteren açık bir anlatımını bu araştırmada birincil metinden doğrulayamadım.
+
+Okuma durumu: Tekindağ üzerinden aktarım. dergipark.org.tr +1
+
+### Venedik ve Ceneviz kayıtları
+
+Venedik'in İstanbul'daki diplomatik temsilcileri ve senato yazışmaları dönemin önemli kaynaklarıdır.
+
+Ancak bir diplomatın Fatih'in ölüm haberini bildirmesi, ölümün nedenini bildiği anlamına gelmez.
+
+Tekindağ, çağdaş İtalyan kaynaklarında zehirlenmeye ilişkin açık bir kayıt bulamadığını savunuyor. dergipark.org.tr +1
+
+Önemli: Venedik'in suikast girişimleri hakkındaki belgeler ile 1481'deki ölümün sebebini gösteren belgeler aynı şey değildir.
+
+### Memlük kaynakları
+
+Tekindağ, Memlük tarihçileri Sehâvî, İbn Tolun ve İbn İyâs'ın eserlerini tartışmasına dahil ediyor.
+
+Bunların Fatih'in zehirlenmesini doğrulayan bir kayıt vermediğini belirtiyor.
+
+Fakat bu üç tarihçinin ilgili özgün sayfalarını bu araştırmada ayrı ayrı açıp okuyamadım.
+
+Okuma durumu: Tekindağ üzerinden aktarım; doğrudan kaynak incelemesi tamamlanmadı. dergipark.org.tr
+
+### Tanık meselesi: Joos van Ghistele
+
+1491 tarihli seyahatname geleneği içinde Ambrosius Zeebout'un derlediği Joos van Ghistele anlatısı özellikle değerli.
+
+Fatih'in ölümü, cenazesi ve Cem-Bayezid mücadelesi hakkında Osmanlı kroniklerinde bulunmayan ayrıntılar veriyor.
+
+Ancak önemli ayrım şu:
+
+Joos van Ghistele'nin 1481'deki ölüm anında Gebze'de bulunduğu kanıtlanmış değil. Bu nedenle onu ölümün doğrudan görgü tanığı olarak tanıtamayız.
+
+Hilmi Kaçar'ın makalesi bu seyahatnameyi Osmanlı kronikleriyle karşılaştırıyor. dergipark.org.tr +1
+
+### 7) Venedik'in suikast girişimleri
+
+Fatih'in Venedik tarafından ortadan kaldırılmak istendiği iddiası tamamen temelsiz değildir. Venedik'in Osmanlı hükümdarına karşı suikast tasarıları hakkında tarihî belge ve araştırmalar bulunmaktadır.
+
+Ancak bu belgeler Fatih'in 1481'de öldürüldüğünü kanıtlamaz.
+
+### 1471 tarihli suikast planı
+
+Hilmi Kaçar'ın 2022 makalesinde, 1471 yılında Venedik Senatosunda Fatih ve Bosna sancak beyi Ömer Bey'i zehirletmeye yönelik plan ve görüşmeleri içeren bir belge yayımlandığı belirtiliyor.
+
+Belgenin transkripsiyonu için gösterdiği çalışma:
+
+Yaşar Demir, "Venedik Krallığının Fatih Sultan Mehmed ve Bosna Sancakbeyi Ömer Bey'i Zehirletme Projesi", Mustafa Kemal Üniversitesi Sosyal Bilimler Enstitüsü Dergisi, 6/11 (2009), s. 316-327.
+
+Okuma durumu: Yaşar Demir'in makalesini bu araştırmada tam metin olarak açıp okuyamadım. Belgenin varlığı ve yayın künyesi Kaçar'ın çalışmasından doğrulandı. dergipark.org.tr +1
+
+### Yakub Paşa'ya verilen teklif
+
+Babinger'in anlattığı iddiaya göre:
+
+* Venedik, Yakub Paşa'yla bağlantı kurdu.
+
+* Fatih'i öldürmesi karşılığında para ve bazı ayrıcalıklar teklif edildi.
+
+* Babinger'in aktardığı toplam miktar 35.000 duka altınıydı.
+
+* Teklifin kabul edildiği, ancak planın uygulanmadığı anlatılıyor.
+
+Bu rakamın ayrıntılı ödeme ve taahhüt koşulları Babinger'in 1951 makalesi ve sonraki aktarımlarda tartışılıyor.
+
+Kaçar, Babinger'in arşiv belgesine atıfta bulunduğunu fakat ilgili belge künyesini yeterince açık vermediğini özellikle belirtiyor. dergipark.org.tr +1
+
+### On dört suikast girişimi iddiası
+
+Babinger, Venedik'in Fatih'e karşı başarısız olmuş on dört suikast girişiminden söz ediyor.
+
+Ancak Kaçar'ın dikkat çektiği sorun şu: Babinger bu sayı için kullandığı senato belgelerinin tam arşiv künyelerini vermiyor.
+
+Bu nedenle on dört sayısını bağımsız olarak doğrulanmış kesin sayı kabul etmiyorum.
+
+### Yakub Paşa'nın adı belgelerde geçiyor mu?
+
+Babinger'in Yakub Paşa hakkındaki 1951 çalışması, Venedik bağlantısı iddiasını onun adı üzerinden kuruyor.
+
+Ancak 1471 tarihli zehirleme belgesinin tam metnini bu araştırmada açamadığım için Yakub Paşa'nın o belgedeki adını doğrudan doğrulayamadım.
+
+Sonuç: Venedik'in Fatih'e yönelik suikast planları bulunduğuna dair ciddi tarihî araştırmalar var. Fakat bu, 1481'deki ölümle bağlantıyı ispatlamıyor.
+
+### 8) Zehirlenme tezi: Franz Babinger
+
+Franz Babinger (1891-1967), Fatih Sultan Mehmed hakkında önemli bir biyografi yazmış Alman tarihçidir.
+
+İki çalışma özellikle önemli:
+
+* "Yaqub Pasha, Ein Leibarzt Mehmed's II. Leben und Schicksale des Maestro Jacobo aus Gaeta", Rivista degli Studi Orientali, 26 (1951), s. 87-113.
+
+* Mehmed the Conqueror and His Time, Princeton University Press, 1978 İngilizce baskısı, s. 404-405.
+
+### Babinger'in iddiaları
+
+Babinger'in yaklaşımında iki farklı suçlama hattı bulunuyor.
+
+Birinci hat: Venedik ve Yakub Paşa
+
+Venedik'in Yakub Paşa'yı kullanarak Fatih'i zehirletmeye çalıştığını ileri sürüyor.
+
+İkinci hat: Şehzade Bayezid ve Lârî
+
+Daha sonraki anlatımında Fatih'in ölümünü Şehzade Bayezid'in çıkarıyla ilişkilendiriyor ve hekim Lârî'nin kullanıldığı bir komplo ihtimalini gündeme getiriyor.
+
+Bu iki açıklama aynı fail ve aynı senaryo değildir.
+
+Tekindağ, Babinger'in birbiriyle çelişen açıklamalar yaptığını özellikle eleştiriyor. dergipark.org.tr +2
+
+### Babinger'in kanıtı neydi?
+
+* Âşıkpaşazâde'nin manzum bölümü.
+
+* Venedik Senatosu belgelerine dayandırdığı suikast anlatısı.
+
+* Yakub Paşa'nın İtalyan geçmişi ve Venedik bağlantıları.
+
+* Fatih'in ölümünün ardından yaşanan taht mücadelesi.
+
+* Bayezid'in tahta geçmesinden doğan siyasi sonuçlar.
+
+Burada kanıtların niteliği birbirinden farklıdır.
+
+Örneğin Venedik'in suikast tasarısı, Fatih'in gerçekten zehirlendiğinin doğrudan kanıtı değildir.
+
+Aynı şekilde Bayezid'in tahta geçmesi de babasını öldürttüğünü göstermez.
+
+Önemli sonuç: Babinger'in çalışması şüpheyi tarih yazımına taşımıştır; fakat cinayeti ispatlayan kesin bir ölüm raporu veya zehir analizine dayanmamaktadır.
+
+### 9) Karşı görüş: Tekindağ, İnalcık, Emecen ve diğerleri
+
+### M. C. Şehabeddin Tekindağ
+
+1966 tarihli "Fatih'in Ölümü Meselesi" makalesinde Babinger'i ciddi biçimde eleştiriyor.
+
+Başlıca gerekçeleri:
+
+* Babinger'in kaynaklarını yeterince açık göstermemesi.
+
+* Venedik bağlantısı hakkındaki açıklamaların kendi içinde çelişmesi.
+
+* Osmanlı ve İtalyan çağdaş kaynaklarının zehirlenmeden bahsetmemesi.
+
+* Fatih'in zaten kronik rahatsızlıklarının bulunması.
+
+* Âşıkpaşazâde şiirinin yanlış yorumlanması ihtimali.
+
+Künye: M. C. Şehabeddin Tekindağ, "Fatih'in Ölümü Meselesi", Tarih Dergisi, 16/21, 1966, s. 95-108.
+
+Makalenin PDF metnini açıp inceledim. dergipark.org.tr +2
+
+### Halil İnalcık
+
+İnalcık'ın değerlendirmesinde zehirlenme iddiası başka tarihî kaynaklarla doğrulanmış değildir.
+
+Hilmi Kaçar'ın kaynak gösterdiği yer:
+
+Halil İnalcık, "II. Mehmed", Türkiye Diyanet Vakfı İslâm Ansiklopedisi, cilt 28, 2003, s. 395-407.
+
+Ayrıca Kuruluş Dönemi Osmanlı Sultanları, İSAM Yayınları, 2010, s. 190.
+
+Okuma durumu: Bu çalışmada ilgili İnalcık metinlerini doğrudan açmadım. Kaçar'ın bibliyografik ve açıklayıcı aktarımından yararlandım. dergipark.org.tr +1
+
+### Feridun Emecen
+
+Emecen'in değerlendirmesi özellikle önemli bir ara ihtimal sunuyor:
+
+Fatih yanlış ilaç kurbanı olmuş olabilir.
+
+Bu yaklaşım, iki uç açıklama arasında ayrım yapıyor:
+
+* Kasıtlı zehirleme kanıtlanmış değil.
+
+* Ancak tedavi sırasında tehlikeli veya uygunsuz bir ilaç verilmiş olması mümkün.
+
+Hilmi Kaçar, Emecen'in bu görüşünü kendi makalesinin 162. sayfasındaki dipnotta aktarıyor.
+
+Okuma durumu: Emecen'in görüşü Kaçar üzerinden aktarım. dergipark.org.tr +1
+
+### Selahattin Tansel
+
+Selahattin Tansel'in Fatih'in ölümüne ilişkin doğrudan, açık ve sayfa numarasıyla doğrulanmış bir görüşünü bu araştırmada bulamadım.
+
+Bu nedenle ona kesin bir görüş atfetmiyorum.
+
+### Bugünkü tarihçilikte çoğunluk hangi görüşte?
+
+Eldeki kaynakların genel ağırlığı, Fatih'in uzun süredir devam eden hastalığı nedeniyle öldüğü yönündedir.
+
+Bununla birlikte:
+
+* Zehirlenme ihtimali tamamen dışlanamıyor.
+
+* Yanlış tedavi ihtimali ciddi bir alternatif.
+
+* Kasıtlı suikastı ispatlayan bağımsız ve kesin belge yok.
+
+Hilmi Kaçar'ın 2022 araştırması da ölüm nedeninin kesin olarak tespit edilemediğini vurguluyor. dergipark.org.tr +1
+
+### 10) Ölümden sonra
+
+Fatih'in ölümünden sonra yaşananlar, en az ölüm nedeni kadar önemli.
+
+### Ölümün gizlenmesi
+
+Fatih'in ölüm haberi askerlerden saklandı.
+
+İstanbul'a götürülmesi için hamam yaptırılacağı veya sağlık nedeniyle İstanbul'a döneceği yönünde haber yayıldı.
+
+Uzunçarşılı'nın 1970 araştırmasında ölümün on bir gün gizlendiği aktarılıyor.
+
+Ancak TTK'da yayımlanan 1961 tarihli İshak Paşa arızası incelemesinde ölümün kısa süre sonra duyulduğu, askerlerin İstanbul'a geçtiği belirtiliyor.
+
+Dolayısıyla on bir gün ifadesi, ölüm haberinin hiçbir şekilde duyulmadığı anlamında kullanılmamalıdır. belleten.gov.tr +1
+
+### Karamanî Mehmed Paşa neden öldürüldü?
+
+Karamanî Mehmed Paşa, Cem Sultan'ın tahta geçmesini destekleyen siyasi çevreyle bağlantılıydı.
+
+Fatih'in ölümünden sonra:
+
+* Bayezid'e haber gönderdi.
+
+* Cem Sultan'a da gizlice haberci yolladı.
+
+* Yeniçerilerin İstanbul'a geçmesini önlemeye çalıştı.
+
+* Üsküdar'a gemi ve kayık yanaştırılmaması emrini verdi.
+
+Cem'e gönderilen haberci, Bayezid'in damadı Anadolu Beylerbeyi Sinan Paşa tarafından yakalandı.
+
+Paşa'nın Cem yanlısı olduğu anlaşılınca yeniçeriler divanhânesini bastı ve onu öldürdü.
+
+Kesilen başının mızrağa takılarak İstanbul sokaklarında dolaştırıldığı da kaynaklarda aktarılıyor. islamansiklopedisi.org.tr +1
+
+### Yeniçeriler ne yaptı?
+
+Yeniçerilerin bir kısmı İstanbul'a geçerek yağma ve kargaşaya neden oldu.
+
+Neşrî ve Oruç Bey'in anlatımları bu olayların şiddetini gösteriyor.
+
+Ancak bu kaynakların özgün sayfalarını bu araştırmada doğrudan açmadım; Hilmi Kaçar'ın karşılaştırmalı çalışmasından yararlandım. researchgate.net +1
+
+### Naaş kaç gün bekletildi?
+
+Ölümün gizlenmesi sırasında cenazenin uygun şekilde korunması konusunda sorun yaşandığına dair kayıtlar bulunuyor.
+
+Uzunçarşılı'nın 1970 çalışmasında cesedin kokması, mum yakılması ve tahnit edilmesi meseleleri ele alınıyor.
+
+Ancak cenazenin kaç gün boyunca tam olarak hangi şartlarda bekletildiği konusunda bütün kroniklerin aynı bilgiyi verdiğini söyleyemeyiz.
+
+### Kokuyla ilgili kayıt kime ait?
+
+Uzunçarşılı, baltacılar kethüdasının yazısına dayanarak cesedin korunmasıyla ilgili bilgileri tartışıyor.
+
+Özellikle gece gündüz cesedin üzerine mum yakılmaması ve İshak Paşa'nın emriyle mum yakılması anlatılıyor.
+
+Bu, birincil belge üzerinden incelenmesi gereken önemli bir konudur. belleten.gov.tr +1
+
+### Cem Sultan'a giden haberci
+
+Karamanî Mehmed Paşa'nın gizli haberci gönderdiği bilgisi TDV'nin biyografik maddesinde açıkça yer alıyor.
+
+Habercinin yakalanması, Cem'in taht mücadelesindeki haberleşme girişiminin başarısız olduğunu gösteriyor.
+
+Bu olayın doğrudan birincil belgesi olarak haberciye ait bir ifade veya tutanak bulamadım. islamansiklopedisi.org.tr +1
+
+### Tahta kim geçti?
+
+II. Bayezid, Amasya'dan İstanbul'a çağrıldı.
+
+Bu sırada sarayda bulunan Şehzade Korkud kısa süreliğine hükümdar vekili olarak ilan edildi.
+
+Bayezid İstanbul'a gelerek tahta çıktı.
+
+Cem Sultan ise kendi hakkı olduğunu düşündüğü taht için mücadeleye girişti. belleten.gov.tr +1
+
+### 11) Kimin işine yaradı?
+
+Bu bölümde siyasi sonuç ile cinayet faili arasında ayrım yapmak gerekiyor.
+
+| Taraf                   | Ölümden doğan sonuç                                 | Suçlama kanıtı                                 |
+| ----------------------- | --------------------------------------------------- | ---------------------------------------------- |
+| II. Bayezid             | Tahta geçti                                         | Babasını öldürttüğünü gösteren kesin belge yok |
+| Cem Sultan              | Taht mücadelesine girişti                           | Ölümü organize ettiğini gösteren belge yok     |
+| Karamanî Mehmed Paşa    | Cem lehine siyaset izledi, öldürüldü                | Fatih'i öldürttüğünü gösteren kesin belge yok  |
+| Venedik                 | Fatih'in İtalya politikasının devamı sekteye uğradı | 1481 ölümünde rolü kanıtlanmış değil           |
+| Papalık                 | Otranto ve İtalya üzerindeki Osmanlı baskısı azaldı | Suikast bağlantısı kanıtlanmış değil           |
+| Memlükler               | Fatih'in planlanan seferi gerçekleşmedi             | Ölümde rol aldıklarına ilişkin kanıt yok       |
+| Vakıf ve mülk sahipleri | Bayezid döneminde bazı düzenlemeler değişti         | Ölümü planladıklarını gösteren belge yok       |
+
+### II. Bayezid
+
+Fatih'in ölümünden sonra tahta geçti.
+
+Ayrıca babasının mali politikalarından rahatsız olan kesimlerin desteğini kazandı.
+
+### Cem Sultan
+
+Fatih'in ölümünden sonra taht iddiasıyla mücadele etti.
+
+Karamanî Mehmed Paşa'nın kendisini desteklediği anlaşılıyor.
+
+### Vakıf ve mülk sahipleri
+
+Fatih döneminde bazı vakıf ve mülk arazileri devletin mali ve askerî düzenlemeleri kapsamında tımara çevrilmişti.
+
+Bu uygulama mağduriyet yaratmıştı.
+
+Kaçar'ın araştırmasında Bayezid'in bu kesimlerin desteğini kazandığı belirtiliyor. dergipark.org.tr +1
+
+### Venedik ve Papalık
+
+Fatih'in İtalya siyasetinin devam etmemesi bu güçlerin çıkarlarına uygundu.
+
+Ancak bir olayın bir tarafa yarar sağlaması, o tarafın cinayeti işlediğini göstermez.
+
+### Memlükler
+
+Osmanlı-Memlük gerilimi sürüyordu. Fatih'in ölümü planlanan askerî harekâtın gerçekleşmesini engelledi.
+
+Ancak Memlüklerin suikastla bağlantısı doğrulanmadı.
+
+### 12) Avrupa'nın tepkisi
+
+### "Büyük Kartal öldü" sözü
+
+İtalyanca biçimi:
+
+La grande aquila è morta.
+
+Bu sözün Venedik'te Fatih'in ölüm haberi üzerine söylendiği aktarılıyor.
+
+Ancak burada önemli bir kaynak sorunu var.
+
+Treccani'nin Venedik tarihi maddesi, Nicolò Cocco'nun 3 Mayıs 1481'de Fatih'in ölümünü senatoya bildirdiğini ve "Büyük Kartal öldü" ifadesini kullandığını aktarıyor.
+
+Bununla birlikte 19 Mayıs'ta habercinin senato salonuna girip bağırdığı anlatısını ve tam konuşmayı doğrulayacak özgün mektubu bu araştırmada açamadım.
+
+Dolayısıyla şu ayrımı yapıyorum:
+
+* İfadenin tarih yazımında yer alması: doğrulanabilir.
+
+* Sözün tam olarak kimin ağzından çıktığı ve 19 Mayıs sahnesi: birincil belgeyle henüz doğrulanmadı. Treccani +1
+
+### Roma'da ne zaman duyuldu?
+
+Roma'ya haberin ulaştığı kesin günü gösterecek doğrudan diplomatik yazışmayı bulamadım.
+
+Bu nedenle Venedik ve Roma için kesin varış tarihleri vermiyorum.
+
+### Otranto'daki Osmanlı askerlerine ne oldu?
+
+Bu konu belgeli ve önemli.
+
+Fatih'in ölümünden sonra İtalya'daki Osmanlı kuvvetleri destek sorunu yaşadı.
+
+Otranto kuşatıldı. Yaklaşık altı ay süren direnişten sonra Osmanlı birlikleri şehri boşalttı.
+
+10 Eylül 1481'de Otranto Osmanlı hâkimiyetinden çıktı.
+
+TDV İslâm Ansiklopedisi, İbn Kemal ve Angiolello'ya dayanarak esir alınan Osmanlı askerlerinin daha sonra Napoli kralının ordusuna katıldığını bildiriyor.
+
+Bu ayrıntı, Fatih'in ölümünün Avrupa'daki askerî sonuçlarını göstermek için çok güçlü. TDV İslâm Ansiklopedisi +1
+
+### 13) Mezar ve mezarın açılması iddiası
+
+Bu konuda üç ayrı tarihî olay birbirine karıştırılıyor.
+
+### 1766 depremi
+
+Fatih Türbesi, 1766 İstanbul depreminde ağır hasar gördü.
+
+III. Mustafa döneminde camiyle birlikte yeniden inşa edildi.
+
+TDV maddesinde, türbenin ilk konumuna göre daha ileriye taşındığı iddiasının bulunduğu, ancak bunun tartışmalı olduğu belirtiliyor. TDV İslâm Ansiklopedisi +1
+
+### 1782 yangını
+
+Cibali yangınında türbe de yandı.
+
+İçindeki eşyalar ve sanduka zarar gördü. I. Abdülhamid döneminde türbe onarıldı ve yeni sanduka yaptırıldı.
+
+Bu olay, Fatih'in naaşının da yandığını kanıtlamaz. Sandukanın yanması ile naaşın yanması farklı şeylerdir. kvmgm.ktb.gov.tr +1
+
+### II. Abdülhamid döneminde mezar açıldı mı?
+
+TDV'nin Semavi Eyice tarafından hazırlanan maddesinde önemli bir kayıt bulunuyor:
+
+II. Abdülhamid'in bir heyete kabrin içine inme emri verdiği ve Fatih'in cesedinin altındaki tabutluk tabanının değiştirildiği aktarılıyor.
+
+Fakat bu bilgi, mezarın bilimsel amaçla açıldığı, naaşın çıkarıldığı veya zehir incelemesi yapıldığı anlamına gelmez.
+
+Ayrıca naaşın türbenin altındaki gizli bir mezar odasında bulunduğu yönündeki anlatım bir söylenti olarak aktarılıyor. TDV İslâm Ansiklopedisi +1
+
+### Bugün zehir incelemesi yapıldı mı?
+
+Bu araştırmada Fatih'in naaşından alınmış bir örnek üzerinde adli toksikolojik inceleme yapıldığını gösteren bilimsel yayın veya resmî rapor bulamadım.
+
+Adli Tıp Bülteni'nde yayımlanan 2020 tarihli makalede de bugüne kadar zehirlenme kanıtı bulunmadığı ve analiz yapılmadığı belirtiliyor.
+
+Kaynak: Zeynep Tırmıkçıoğlu, Adli Tıp Bülteni, 25/2 (2020), s. 90-98. 95
+
+Mezar açılmalı mı?
+
+Bu bilimsel ve etik açıdan ayrı bir tartışma. Öncelikle mezarın mimari yapısı, naaşın konumu, muhafaza durumu ve incelemenin hukuki izinleri değerlendirilmelidir.
+
+Ayrıca beş buçuk asır sonra yapılacak bir analiz, her zehir türünü tespit edebilecek durumda olmayabilir.
+
+### 14) Yanlış bilinenler
+
+| Yaygın iddia                                         | Araştırma sonucu                                                              |
+| ---------------------------------------------------- | ----------------------------------------------------------------------------- |
+| Yahudi doktor Fatih'i zehirledi                      | Kanıtlanmış değil. Yakub Paşa'ya ilişkin suçlama Babinger'in tezidir.         |
+| II. Bayezid babasını zehirletti                      | Babinger'in ileri sürdüğü iddia; kesin kanıt yok.                             |
+| Venedik Fatih'i öldürttü                             | Suikast planlarına ilişkin belgeler var; 1481 ölümüyle bağlantı kanıtlanmadı. |
+| Fatih Roma'ya gidiyordu                              | Kesin değil. Son seferin hedefi kaynaklarda farklı anlatılıyor.               |
+| Fatih kesinlikle gut hastalığından öldü              | Genel kabul bu yönde, fakat ölüm nedeni tıbben kanıtlanmış değil.             |
+| Yakub Paşa kesinlikle katildi                        | Kanıtlanmış değil.                                                            |
+| Şarâb-ı fâriğ kesinlikle zehirdi                     | Kanıtlanmış değil.                                                            |
+| Fatih'in mezarı kesinlikle açıldı ve naaşı incelendi | Bilimsel incelemeyi gösteren kanıt yok.                                       |
+
+dergipark.org.tr +3
+
+### En eski yazılı zehirlenme iddiası
+
+Burada iki farklı şeyi ayırmalıyız:
+
+* Şüpheli tedavi ve hekimlerin başarısızlığını anlatan Âşıkpaşazâde kaydı.
+
+* Kasıtlı suikastı açıkça savunan sonraki tarihçilik.
+
+Âşıkpaşazâde'nin 15. yüzyıl sonundaki kaydı, şüpheye yol açan en eski önemli metindir. Ancak şiirde açıkça "Venedik zehirletti" veya "Bayezid zehirletti" denmiyor.
+
+Kasıtlı zehirlenme tezinin modern tarih yazımındaki etkili savunucusu Babinger'dir.
+
+Bununla birlikte, daha eski Avrupa metinlerinde ölümün zehirlenme ihtimalinden söz edilip edilmediğini tüm yazmalar üzerinde taramadan, Babinger'den önce hiç kimsenin bu ihtimali ileri sürmediğini kesin olarak söylemek doğru olmaz.
+
+### 15) Tartışma noktaları (iki taraflı)
+
+Bu dört soru videonun yorum bölümünü oluşturabilir.
+
+### A) Hastalık mı, zehir mi, yanlış tedavi mi?
+
+Hastalık görüşü:
+
+* Fatih'in uzun süredir gut rahatsızlığı bulunuyordu.
+
+* Commynes bacak şişmelerini anlatıyor.
+
+* Osmanlı kronikleri hastalığı vurguluyor.
+
+* Çağdaş kaynaklarda açık bir zehirlenme kaydı yok.
+
+Zehirlenme veya yanlış tedavi görüşü:
+
+* Âşıkpaşazâde'nin şiiri şüpheli bir ilaçtan söz ediyor.
+
+* Hekimler arasında tedavi konusunda anlaşmazlık bulunuyor.
+
+* Fatih'in şerbet içtikten sonra öldüğü aktarılıyor.
+
+* Dönemin tıbbi uygulamaları tehlikeli olabiliyordu.
+
+Kaynaklar: Tekindağ, Kaçar, Commynes ve Uzunçarşılı. dergipark.org.tr +3
+
+### B) Âşıkpaşazâde'nin şiiri kanıt mı?
+
+Kanıt sayılabilir diyenler:
+
+* Döneme yakın bir tarihçinin kaydı.
+
+* Fatih'in ağzından hekimlere suçlama yöneltiliyor.
+
+* Şüpheli ilaçtan sonra ölüm anlatılıyor.
+
+Yetersiz bulanlar:
+
+* Şiir bütün nüshalarda yok.
+
+* Sonradan eklenmiş olma ihtimali var.
+
+* Hekim ihmali ve yanlış tedavi de aynı ifadeleri açıklayabilir.
+
+Kaynaklar: Hakan Erdem'in metin incelemesi ve TDV Âşıkpaşazâde maddesi. karar.com +1
+
+### C) Venedik'in eski suikast girişimleri 1481 ölümünü açıklar mı?
+
+Evet ihtimalini savunanlar:
+
+* Venedik'in Fatih'e karşı suikast planları bulunduğu aktarılıyor.
+
+* İtalya'daki Osmanlı ilerleyişi Venedik ve Papalık için ciddi tehdit oluşturuyordu.
+
+* Yakub Paşa'nın adı Babinger'in anlatısında geçiyor.
+
+Hayır, yeterli değil diyenler:
+
+* 1471'deki plan, 1481'deki ölümü kanıtlamaz.
+
+* Suikastın uygulandığını gösteren bağımsız belge yok.
+
+* Osmanlı'nın Venedik'e karşı doğrudan bir intikam harekâtı başlattığını gösteren kanıt bulunmuyor.
+
+Kaynak: Hilmi Kaçar, 2022, s. 163-165. dergipark.org.tr +1
+
+### D) Mezar açılıp incelenmeli mi?
+
+İncelenmeli diyenler:
+
+* Ölümün nedeni hakkındaki belirsizlik giderilebilir.
+
+* Mümkünse adli toksikoloji ve antropoloji çalışmaları yapılabilir.
+
+* Tarihî tartışmaya bilimsel katkı sağlanabilir.
+
+İncelenmemeli diyenler:
+
+* Naaşın korunma durumu bilinmiyor.
+
+* Beş yüz yılı aşkın sürede birçok madde bozunmuş olabilir.
+
+* Her zehir türünün tespiti mümkün olmayabilir.
+
+* Kültürel ve etik açıdan ciddi sorunlar doğabilir.
+
+Burada önemli olan, mezarın açılmasının mutlaka gerçeği ortaya çıkaracağı varsayımına kapılmamaktır.
+
+### 16) Tanık ve en acı gerçek
+
+### Tanık: Dönemin anlatımları
+
+İki önemli isim öne çıkıyor:
+
+1\. Philippe de Commynes
+
+Fatih'in sağlık sorunlarını anlatıyor. Ancak ölüm anını Gebze'de gördüğüne ilişkin kanıt yok.
+
+2\. Ambrosius Zeebout
+
+1491'de derlediği seyahatnameye Fatih'in ölümü, cenazesi ve şehzadelerin mücadelesi hakkında bilgiler eklemiş.
+
+Bu eser ölümden yaklaşık on yıl sonra hazırlanmıştır. Dolayısıyla doğrudan ölüm anı tanıklığı olarak kullanılamaz. dergipark.org.tr +1
+
+### En acı gerçek
+
+Fatih'in ölümünden sonra oğulları arasındaki taht mücadelesi, cenaze ve devlet işlerinin düzenini bozdu.
+
+Karamanî Mehmed Paşa öldürüldü. Yeniçeriler İstanbul'da yağma yaptı. Cenazenin korunmasıyla ilgili sorunlar yaşandı.
+
+Bu olayların en çarpıcı tarafı, bir imparatorluğun hükümdarının ölümünden hemen sonra devletin yönetiminde yaşanan kırılmadır.
+
+### Son sözleri biliniyor mu?
+
+Fatih'in kesin son sözlerini gösteren, bağımsız ve güvenilir bir birincil kayıt bulamadım.
+
+Şiirdeki "Dedi niçin bana kıydı tabibler" ifadesi, tarihçinin şiirsel anlatımıdır. Kelimesi kelimesine Fatih'in son sözü olarak sunulmamalıdır.
+
+### 17) Sonuç ve bugün
+
+### Sonunda kimlere ne oldu?
+
+| Kişi / taraf         | Sonuç                                                                                           |
+| -------------------- | ----------------------------------------------------------------------------------------------- |
+| Acem Lârî            | Fatih'in ölümündeki rolü kesinleştirilemedi; sonraki siyasi tasfiyelerle ilgili anlatımlar var. |
+| Yakub Paşa           | Fatih'in ölümünden sonraki kargaşada öldürüldüğü aktarılıyor; ayrıntılar ayrıca doğrulanmalı.   |
+| Karamanî Mehmed Paşa | Yeniçeriler tarafından öldürüldü.                                                               |
+| II. Bayezid          | İstanbul'a gelerek tahta çıktı.                                                                 |
+| Cem Sultan           | Taht mücadelesine girişti; daha sonra Avrupa'da uzun süre esaret ve gözetim altında yaşadı.     |
+| Otranto ordusu       | Şehir 10 Eylül 1481'de boşaltıldı; bazı askerler esir alındı.                                   |
+
+islamansiklopedisi.org.tr +3
+
+### Fatih'in öldüğü yer bugün nasıl?
+
+![Hünkâr Çayır Kompleksi](https://images.openai.com/static-rsc-4/c2Ign2kr05XQ9BPCHunU-o6vj8SRvTz-_8n7n1BybbJvX3mOliIIXu-327gFLA5jmmpJfylhtskzUBKSH0S2-pipODeuFw4JYLRRfd6ASlXN02tEucu3DbRJIzCT5amGBiTUYji-K5bcDq2bgBE9b2l8rjDB2EjnbjPdO2NQXZnZtoF_Q17wiFdeRqkP3QTc?purpose=fullsize)
+
+![Hünkar Çayırı, 1481 Sultan Mehmed the Conqueror's Tent and Prayer Area - Gebze](https://images.openai.com/static-rsc-4/E3pICbAlNhBp_KDg6Eq9D4h1owXnnTFAuKJnqmCTNfWDbzX5AqDME90wnKMOVO116afOAFL67kD2J50jTURoiV3MrzweY8xlBBhyv39lNjuyNZIeHO96g6tWA8vYkX1pJw04RMUZSOt6BKkIBbSC9rrSibPJJZ0PfCktXnZVqKJT-pzgbfbRnz9he7QdPho3?purpose=fullsize)
+
+![Tarihi Hünkar Çayırı Gebze’ye devredildi - Darıca Gazetesi](https://images.openai.com/static-rsc-4/KHKtCyFYC5Jdyb4f8spCRqGGv1ktVc6NwpMWmp8PyCfnrLWyMQo6PVrZc__D1KgxT4KNNiqIX-GpW1FYmETcUC_7AqO3-JFn78gAM_cfQ2B9JNu0UWZiEEPjWLs47pNrisLv-VjL6Pms6k8GuvkQ8kZUWmNu2Tg8BZylZcMJ5abU5wRqtTxyxyz0AgA0T1Cx?purpose=fullsize)
+
+Bugün Gebze'de Hünkâr Çayırı olarak bilinen alanda Hünkâr Çeşmesi ve Fatih anıtı bulunuyor.
+
+Gebze Belediyesi'nin tanıtımında alanın 1995 yılında park ve etkinlik alanı olarak düzenlendiği belirtiliyor. Çeşmenin 1659'da IV. Mehmed döneminde yaptırıldığı bilgisi de yerel kaynaklarda aktarılıyor; yapım tarihine ilişkin farklı değerlendirmeler bulunduğundan bu tarihi ihtiyatla kullanmak gerekir. gebze.bel.tr +2
+
+### Üç doğrulanmış açılış bilgisi
+
+* Fatih'in son seferinin hedefini dönemin Osmanlı tarihçisi Neşrî'nin bile kesin biçimde açıklamadığı bir anlatım bulunuyor. dergipark.org.tr
+
+* Âşıkpaşazâde'nin Fatih'in ölümünü anlatan meşhur şiiri, bilinen bütün nüshalarda bulunmuyor. karar.com +1
+
+* Fatih'in ölümünden sonra Cem'e haber gönderen Karamanî Mehmed Paşa'nın habercisi yakalandı; Paşa da yeniçeriler tarafından öldürüldü. islamansiklopedisi.org.tr +1
+
+Bence açılış için en güçlü bilgi ikinci maddedir. Çünkü izleyicinin zihninde şu soruyu doğuruyor:
+
+Fatih'in zehirlendiği iddiasının en önemli tarihî dayanaklarından biri, acaba sonradan metne eklenmiş bir şiir mi?
+
+### 18) Görsel listesi ve kullanım hakları
+
+Bu bölümde yalnızca kaynağı veya dosya kaydı tespit edilebilen görselleri listeliyorum. Bir dosyanın Wikimedia'da bulunması, her kullanım biçiminin otomatik olarak serbest olduğu anlamına gelmez. İndirmeden önce dosyanın lisans sayfasını kontrol etmek gerekir.
+
+### A. Fatih'in gerçek portreleri ve madalyaları
+
+![File:Bellini, Gentile - Portrait of Mehmed II - National Gallery, London.jpg - Wikimedia Commons](https://images.openai.com/static-rsc-4/3MHFPcw-P7RUV-4f2G-gD2jzIldJA3PahlzYz0Gsy2ZInkoZ-1XmnHqDNgZYviHzyR635PpHLx6pVrk47oOO0SwdyLv5qJl8tb2pUk1X1u5mBC5g4DSUp34f88apqQJO2nqkd3EYRuAA_APV_9hthCQhxEjJFsyixNCRx-2SFCIPA6BBK4eFE_txLO7DXumx?purpose=fullsize)
+
+1\. Gentile Bellini – Fatih portresi
+
+Tarih: 1480.
+
+Gösterdiği: Fatih'in döneminde yapılmış en önemli portrelerden biri.
+
+Lisans: Kamu malı.
+
+[Wikimedia Commons – Bellini portresi](https://commons.wikimedia.org/wiki/File%3ABellini%2C_Gentile_-_Sultan_Mehmet_II.jpg?utm_source=chatgpt.com)
+
+![File:Gentile Bellini, Mehmed II, 1430-1481, Sultan of the Turks 1451 (obverse), c. 1480, NGA 44574.jpg - Wikimedia Commons](https://images.openai.com/static-rsc-1/j6H22y4ZYTymquQIgpxervq4vpLIthnYLYdjLgSqz2xYMLcHPwKrz_5Q8jh5t5D0oJTTzyKTxU0ZMiFtk-Z5sRZnvq6fz7pADybiqgWBOKtvs4LeDZeADKIh6BL7zrb5rdEamj0Q7D9mL5iNA6XjVLmO1ToT_5crdMBA9oOnZQAWBX9NWMvWuf4Gi7DHJlWKwmqhCrLBwKKnBoaEBfqM24Wj03o9IqtFKKQrAqzQQV_cqkGZqQIBFcnA6Ek3zArNfB30kXtlvwnX8Sc4Sknsm2I7DNSpdAGDSGCBHsCY4A_164NENwNnXrXnRB8pbmXIOEz-8xeEyqOCW-IfVwZtDm9xxk6KixvWtduOI6LikPxDZl-_YkikNLiyQ-bTzfb1dtFNJdOBaGNtGz_KatypB6ZvlP0dJ21dMorq9zICvO1yuGTBd_-4sEO0rBSXH4taubQCa1z323qGrMrKX1RleE35eVYZgN26fPac_hzZZhw8EetxroD8PHIkqfwC3bU3)
+
+2\. Gentile Bellini – Fatih madalyası
+
+Tarih: Yaklaşık 1480.
+
+Gösterdiği: Fatih'in madalyon üzerindeki portresi.
+
+Lisans: Eser kamu malı; dijital dosyanın kullanım koşullarını ayrıca kontrol et.
+
+[National Gallery of Art madalya görseli](https://commons.wikimedia.org/wiki/File%3AGentile_Bellini%2C_Mehmed_II%2C_1430-1481%2C_Sultan_of_the_Turks_1451_%28obverse%29%2C_c._1480%2C_NGA_44574.jpg?utm_source=chatgpt.com)
+
+![File:Costanzo da ferrara, medaglia con mehmed II, sultano ottomano, conquistatore di costantinopoli, 1478.jpg - Wikimedia Commons](https://images.openai.com/static-rsc-1/NjJ3sSI9_mgokAlQuOGK4Y3zBxmbdbfKx6uUqHCVeuH8dw-VkD1kSNs5B8ro1lqfjrc4bQy0rCgdLYr2yJqNuSsehOGyfXCTYYtkDkUOYotKA8Ei6ad3uSx76azio95rq2d8p-988YuZSnolKP911hsMRLwB9HtVmgxwuFIWtJaxzFvf2FQQTL3lrnkd8it7dPaEAw3iTPgCbBRTm5ofXsPihfdt0GAQ9Uzm5VTEj0D4MAVTEoE2ALoEvTOBiZ6CAvawNSJaVIg2fZBAa-fpM0ua1QVbWa4S3x_lwkeEAsHniTztlmE1xVwZEh077kngFbKP7rO-iiP8G0zP57n8PwXskan_CdP-cVUipc3J47cRTewxQh5LlcTiwJU9omvyJSkQxQZSTUsVcOUCwTwGlk4Ml-3sG0FuIELFqilqI0H6h6SyrUTC7Wm6Jp1sPLKr4SOaLF_GAL0oJLM-i_Z_Jc8OZtlPOkRs4b99F7ApgKtu1GkFkmtwbmtnHnID9Fpv)
+
+3\. Costanzo da Ferrara – 1478 madalyası
+
+Tarih: 1478.
+
+Gösterdiği: Fatih'in portre madalyası.
+
+Lisans: CC BY 3.0.
+
+[Wikimedia Commons – Costanzo madalyası](https://commons.wikimedia.org/wiki/File%3ACostanzo_da_ferrara%2C_medaglia_con_mehmed_II%2C_sultano_ottomano%2C_conquistatore_di_costantinopoli%2C_1478.jpg?utm_source=chatgpt.com)
+
+![File:Medal- Sultan Mehmed II MET SF-1975-1-1269rev.jpg - Wikimedia Commons](https://images.openai.com/static-rsc-1/hD3ff5Oa9Mqk5tCkbpztKpFWOf9BvOmPB8Vur9fQD--8Q5l34Sse5SWwdM87ShRSeEc83naAA9tmdAq5VT9NKFII6Id1uwEbo9-zxDCYRN3g4HZAneajV9FkqQGQNVi30IYo9BZtd1JImWm5C9wl4VWNI3hMuJi1cuCOmNfM_iYOkmPZMXdd9FylZW_Clp46xI5yX29AqWmukf1Nuv-YPg4yGIStWdIkHm-EePxOqxV9HgSaJ-3Ev9fkPxx9h6TGiVkZqEIPU-Qqzd7u1w-4qoVdLrLobLVEl-82QKhzd8PNc7e0W44YmidygeIjlBvqk4UxWi7Y-7AYYGt6qu0vGA)
+
+4\. Costanzo da Ferrara – Metropolitan Museum madalyası
+
+Koleksiyon numarası: 1975.1.1269.
+
+Gösterdiği: Madalyanın arka yüzü.
+
+Lisans: Dosyanın yeniden kullanım koşulları ayrıca kontrol edilmeli.
+
+[Metropolitan Museum madalyası](https://commons.wikimedia.org/wiki/File%3AMedal-_Sultan_Mehmed_II_MET_SF-1975-1-1269rev.jpg?utm_source=chatgpt.com)
+
+### B. Osmanlı minyatürleri
+
+![File:Sultan of the Ottoman Empire Mehet II (Mehmet II the Conquerant or Mehmed II Fatih) (1430-1481) Miniature from the manuscript “” Human physiognomy by Seyyid Lokman Hussein. (Ms. ty6087).jpg - Wikimedia Commons](https://images.openai.com/static-rsc-1/myHbKCDw_0dXzw_3N5ZUXSksGRHRVLb2cBK72y7Tqzl3gDW1e1-uPat0pBaSsnB7e_QkEhgBK-WbNg7M5sRVWmJZXNFXUBXxXoQi6bKC5d4VpwoJ0m_TT_wGjcwkv3Gkzs9SKY70g0RQ5aOF-VUANBzMYYtmZ9ZdDSmQJxUu7Ak9vIBPDuLA5HR_IWJ0UhETOTdZ4E9ZinRrgm4rpXgiHph9gkrFTdwL-PNfrWpZ-NaF-Q2fbR9sY6PVoqOAjm5lxrxus2pEXxCXdLiud4YEFX0OnIB4h7ECW_-rHcGeCM1iTPxPgRASjmPY3FYZAKoZyI6dJGQvUBeKv1_e5LaGE38a_5ClGpC_ByYH3a2h_n1sH07JWpfC8LyX7cccW65GDmYKrQ4LnG22SUjK-DUkl3rZ_hoiDOhHTjw-Lna7jNxnc0UkyiPDWc6050xrcowcBPbltTWCmzPJw3cP_-J5_PDJqc32rilUUThJktIf4XTvOFGQOWbarGQ8NpET73L3)
+
+5\. Şemailnâme – Fatih portresi
+
+Tarih: 16. yüzyıl.
+
+Sanatçı: Seyyid Lokman geleneği.
+
+Gösterdiği: Fatih'in sonradan hazırlanmış minyatür portresi.
+
+Lisans: Kamu malı.
+
+[Wikimedia Commons – Fatih minyatürü](https://commons.wikimedia.org/wiki/File%3ASultan_of_the_Ottoman_Empire_Mehet_II_%28Mehmet_II_the_Conquerant_or_Mehmed_II_Fatih%29_%281430-1481%29_Miniature_from_the_manuscript_%E2%80%9C%E2%80%9D_Human_physiognomy_by_Seyyid_Lokman_Hussein._%28Ms._ty6087%29.jpg?utm_source=chatgpt.com)
+
+![File:Mehmed II. Semailname (Millet Library, Ali Emîrî Collection, History, MS no. 1216).jpg - Wikimedia Commons](https://images.openai.com/static-rsc-1/ekMrPFucQj1-v4xjaskK86seztqdd7Xenz1ykU6I1570dqGtKSf6bi-tBcgYozu_0e0Y2ixhZ0hBSdkyll5DHiZnByyBAEzdpuwm0-xYEHpXO-CfSv5-Vyvuu1YW-SGZU3SIwVsi1xsAn9p8kPOV6LkNFS7z6NfiRIzceJBWl2TLgj4bIYcVmRDEM83K-OdDvyEc8qkz_y2v5D5sf1pyrfmX4RY82c8OYHSuTfvguyrOxC4RPDu5wyPq_-ACm6Vyeamg4j0B_hOG1PFRRfZJWTKnK-pnbedm-HpLW24wTKTD6IQCKob2Tdtu2Df9fHpfaSBY-IvpjyGA3STVvRDCMLZIdizxuwPHpe-BrGK2vF4)
+
+6\. Şemailnâme – Fatih Sultan Mehmed
+
+Tarih: 1579.
+
+Koleksiyon: Millet Kütüphanesi, Ali Emîrî, Tarih 1216.
+
+Lisans: Kamu malı.
+
+[Fatih minyatürü](https://commons.wikimedia.org/wiki/File%3AMehmed_II._Semailname_%28Millet_Library%2C_Ali_Em%C3%AEr%C3%AE_Collection%2C_History%2C_MS_no._1216%29.jpg?utm_source=chatgpt.com)
+
+![File:Semailname (H. 1563) Miniatures.jpg - Wikimedia Commons](https://images.openai.com/static-rsc-1/N61i-htvOipv-x4jGBZB6nIf-57uUf3drxTuFTPSrKuyYOFKZ4tFqhKCNDOJPEhwJwUh5y-dgzsfr3zQdIlMcjoHYoEXl_57PNj_q9SBiHCHoopT0J-msvGbPTfsjMM6ij7oFyYgAm5D9GHNNcHUvQAeB7UHrtwlh6VZpcpx_Qc7VMztUKxTjZxf18UzsJfBqpw7atFtrpUto4F_Vc2JHFmUGhGC-jxNKpvGaC3Rf2o-nt2LWIFmWqgpbZywWdUqLMGcO6aM8DxURTF4Ng5WcKy6TOCMB3i3OyCSE3q6wwQsfAKGe4AwMiOlMa2gprvM)
+
+7\. Şemailnâme minyatürleri
+
+Tarih: 1579.
+
+Gösterdiği: Osmanlı hanedanını anlatan dönem minyatürleri.
+
+Lisans: Kamu malı.
+
+[Şemailnâme görselleri](https://commons.wikimedia.org/wiki/File%3ASemailname_%28H._1563%29_Miniatures.jpg?utm_source=chatgpt.com)
+
+![File:Map of Istanbul, Hunername-I.png - Wikimedia Commons](https://images.openai.com/static-rsc-1/iBM9zZUHJmXeFV6sxR3FnSskt3FUe8lEaLl0VaFNUJ1pP6nwURCuscL8LsSxdmLXpeViRfwyra8UMny0zSXztr0qxB39K9zG56OdFnCSzGQWJP3xj-BDnvhOoVH5f7_Si1ySTNEWErz8MncYwHAH8m0DNMqVhttccIp8jWonSy8FwTptYWr_Pddc-Sh7bypjGW5HP3YdmqI0PJ5oUUoNuLJjt-gORI-VH5p6DqZPnvZ5aQn1AUxwQBjhtWYnRNJ940bEriA0s3bo0vV2L646GHtuVFAv1bfZroPap3aG2Yg)
+
+8\. Hünernâme – İstanbul tasviri
+
+Tarih: 1584.
+
+Gösterdiği: İstanbul'un 16. yüzyıldaki görünümü.
+
+Lisans: Kamu malı.
+
+[Hünernâme İstanbul haritası](https://commons.wikimedia.org/wiki/File%3AMap_of_Istanbul%2C_Hunername-I.png?utm_source=chatgpt.com)
+
+![File:Hunername accession Mehmed II.jpg - Wikimedia Commons](https://images.openai.com/static-rsc-1/iA4Jk6wWPovSrqj9ygGGNbTALK9fUtxu9FnN_HvCFi5wND6IRipbjGv62kXRuhT7BhGetusQi3Hie3GNDAu5wu3WwLvQN9TH-uIFWZdpKggVzNe9czrIehVHtop9S4hMhHS9oMNrS37_zivHglQ48RpgULsPo1rxH2QIkXwP8A29mLqnQcdzNZrPRljm17RfDe_LQ5h38FQqL6Sb-8ogaIcLxPErmleQgjzHDyWUPXKtK06WvV_WkZsCFa1FLP3lmO2w2p5DvAlwJUQgJATYE2dHbCSNKp-jjq92KKFRjbc)
+
+9\. Hünernâme – Fatih'in tahta çıkışı
+
+Tarih: 1584.
+
+Gösterdiği: 1451'de Edirne'de tahta çıkışın sonradan yapılmış minyatürü.
+
+Lisans: Kamu malı.
+
+[Hünernâme – tahta çıkış](https://commons.wikimedia.org/wiki/File%3AHunername_accession_Mehmed_II.jpg?utm_source=chatgpt.com)
+
+10\. Hünernâme – Divan sahnesi
+
+Tarih: 1584.
+
+Gösterdiği: Osmanlı divan toplantısı.
+
+Fatih'in ölüm dönemini doğrudan göstermez; devlet yapısını anlatmak için kullanılabilir.
+
+Lisans: Kamu malı.
+
+[Hünernâme minyatürü](https://commons.wikimedia.org/wiki/File%3AHunername_24.jpg?utm_source=chatgpt.com)
+
+### C. İstanbul haritaları ve eski fotoğraflar
+
+11\. Cristoforo Buondelmonti haritası
+
+Tarih: 1422.
+
+Gösterdiği: İstanbul'un fetihten önceki tarihî görünümü.
+
+Kaynak: Bibliothèque nationale de France üzerinden yayımlanan kopya.
+
+Lisans: Tarihî eser kamu malı; dijital kopyanın koşullarını kontrol et.
+
+[Buondelmonti haritası](https://commons.wikimedia.org/wiki/File%3AMap_of_Constantinople_%281422%29_by_Florentine_cartographer_Cristoforo_Buondelmonte.jpg?utm_source=chatgpt.com)
+
+12\. Giovanni Andrea Vavassore – İstanbul
+
+Tarih: Yaklaşık 1535.
+
+Gösterdiği: Erken Osmanlı İstanbul'unun gravür görünümü.
+
+Lisans: Dosya sayfasındaki hak bilgisi ayrıca kontrol edilmeli.
+
+[Vavassore İstanbul gravürü](https://commons.wikimedia.org/wiki/File%3AGiovanni_Andreas_Vavassore%2C_Byzantivm_sive_Costantineopolis.jpg?utm_source=chatgpt.com)
+
+13\. Fatih Camii eski fotoğrafı
+
+Tarih: 1880-1893 arası.
+
+Gösterdiği: Fatih Camii'nin 19. yüzyıldaki görünümü.
+
+Lisans: Dosya sayfasındaki kullanım hakkını kontrol et.
+
+[Eski Fatih Camii fotoğrafı](https://commons.wikimedia.org/wiki/File%3AFatih_Camii_1880-1893_y%C4%B1llar%C4%B1_r1.jpg?utm_source=chatgpt.com)
+
+### D. Diğer istenen görsellerin durumu
+
+| Görsel                           | Durum                                                                                                    |
+| -------------------------------- | -------------------------------------------------------------------------------------------------------- |
+| Nakkaş Sinan Bey, Topkapı H.2153 | İstenen eser ve katalog bilgisi ayrıca doğrulanamadı.                                                    |
+| Fatih'in ordusu, 15. yüzyıl      | Uygun lisanslı, doğrudan bu olayı gösteren görsel bulunamadı.                                            |
+| Osmanlı hekimi çizimi            | Wellcome'da 1728 tarihli tıp yazması bulundu; hekim figürü içeren uygun görsel doğrulanamadı.            |
+| Eski eczane ve ilaç kapları      | Bu araştırmada uygun dosya bulunamadı.                                                                   |
+| Venedik Dükalık Sarayı           | Uygun lisanslı belirli dosya seçilmedi.                                                                  |
+| Onlar Meclisi                    | Dönem toplantısını gösteren uygun lisanslı görsel bulunamadı.                                            |
+| II. Bayezid portresi             | Şemailnâme'de kamu malı minyatür kaydı mevcut. Bayezid minyatürü                                         |
+| Cem Sultan – Pinturicchio        | İlgili fresk sahnesi bulundu; Cem'in portre olarak teşhisi ayrıca kontrol edilmeli. Pinturicchio freski  |
+| Karamanî Mehmed Paşa türbesi     | Uygun lisanslı görsel bulunamadı.                                                                        |
+| Fatih Türbesi eski fotoğrafları  | 19. yüzyıl Fatih Camii fotoğrafları bulundu; türbenin kendisini kesin gösteren eski fotoğraf seçilemedi. |
+| Âşıkpaşazâde yazması             | TBMM dijital katalog kaydı bulundu. TBMM – Âşıkpaşazâde tarihi                                           |
+| Hünkâr Çayırı bugünkü görüntü    | Belediye ve kaymakamlık kayıtları mevcut; tarihî alanın fotoğrafları için Gebze Kaymakamlığı.            |
+| Gebze ve Maltepe gravürleri      | İstenen yerleri kesin gösteren, lisansı uygun bir dosya bulunamadı.                                      |
+
+Görsel üretim açısından önemli uyarı: 16. yüzyılda yapılmış bir minyatür, 1481'de yaşanan olayın fotoğrafı değildir. Videoda mutlaka "16. yüzyıl minyatürü" şeklinde etiketlenmeli.
+
+### 19) Doğrulanamayanlar
+
+Aşağıdaki iddiaları kesin bilgi olarak kullanmamak gerekiyor.
+
+* Fatih'in kesin olarak hangi maddeyle zehirlendiği.
+
+* Yakub Paşa'nın 1481'de Venedik adına cinayet işlediği.
+
+* Lârî'nin Bayezid'in emriyle Fatih'i öldürdüğü.
+
+* Venedik'in 1481'de suikastı başarıyla gerçekleştirdiği.
+
+* Bayezid'in babasının ölümünü organize ettiği.
+
+* Şarâb-ı fâriğin kesin kimyasal içeriği.
+
+* Âşıkpaşazâde şiirinin hangi nüshada ilk kez ortaya çıktığı.
+
+* Şiirin kesin olarak sonradan eklendiği.
+
+* Fatih'in son sözlerinin birebir kaydı.
+
+* Cenazenin tam olarak kaç gün ve hangi koşullarda bekletildiği.
+
+* Venedik'te "Büyük Kartal öldü" sözünü ilk söyleyen kişinin kimliği.
+
+* Haberin Roma'ya ulaştığı kesin gün.
+
+* Yakub Paşa'nın öldürülmesinin kesin biçimi.
+
+* Selahattin Tansel'in bu konudaki kesin görüşü.
+
+* Fatih'in son seferinin Roma'ya yönelik olduğu.
+
+* II. Abdülhamid dönemindeki müdahalenin modern anlamda mezar açma ve adli inceleme olduğu.
+
+* Fatih'in naaşından günümüzde bilimsel inceleme için örnek alındığı.
+
+* Fatih'in naaşının türbenin altındaki gizli odada bulunduğu.
+
+* 1471 tarihli Venedik belgesinde Yakub Paşa'nın adının doğrudan geçtiği.
+
+* Babinger'in sözünü ettiği on dört girişimin tamamının ayrı ayrı belgelerle doğrulandığı.
+
+Bu iddiaların bir kısmı tarih araştırmalarında tartışılıyor; ancak birincil belgeye erişim ve bağımsız doğrulama eksikliği nedeniyle kesin bilgi olarak sunulmamalı.
+
+### 20) Kontrol özeti
+
+Kaynak kontrolü yapıldı
+
+| Kontrol başlığı         | Sonuç                                                                                            |
+| ----------------------- | ------------------------------------------------------------------------------------------------ |
+| Araştırma bölümleri     | 21 başlık                                                                                        |
+| Akademik çalışmalar     | Açılan ve okunan metinler kullanıldı                                                             |
+| TDV maddeleri           | İlgili maddeler açıldı                                                                           |
+| TTK / Belleten          | İlgili çalışmalar incelendi                                                                      |
+| Dönem kronikleri        | Bazı özgün metinler doğrudan okunmadı; aktarımlar işaretlendi                                    |
+| Venedik arşiv belgeleri | Özgün belge ve arşiv numarası tam doğrulanamadı                                                  |
+| Âşıkpaşazâde şiiri      | Nüsha farklılığı tespit edildi; özgün sayfa kontrolü tamamlanmadı                                |
+| Görseller               | Lisans ve dosya kayıtları kısmen doğrulandı                                                      |
+| Açılmayan kaynak        | Belleten'in iki eski tam metin sayfası web aracıyla doğrudan açılmadı; arama metinleri incelendi |
+
+Sayısal kontrol konusunda: Her bir iddia için bağımsız bir kontrol sayacı tutmadığım için doğrulanan, çıkarılan ve tek kaynaklı kalan iddiaların kesin toplamını vermiyorum. Böyle bir sayı uydurmak doğru olmaz.
+
+### Kontrol sırasında yapılan önemli düzeltmeler
+
+* 3 ve 4 Mayıs tarihleri tek bir tarih gibi sunulmadı.
+
+* Roma seferi kesinleştirilmedi.
+
+* "Yahudi doktor zehirledi" ifadesi kesin hükümden çıkarıldı.
+
+* Şiirin bütün yazmalarda bulunduğu varsayımı reddedildi.
+
+* Venedik'in eski suikast planları ile 1481 ölümü birbirinden ayrıldı.
+
+* 1782 yangınında sandukanın yanması, naaşın yanması olarak anlatılmadı.
+
+* Mezarın bilimsel amaçla açıldığı iddiası doğrulanmış kabul edilmedi.
+
+* Otranto'nun kaybedilmesi, Fatih'in ölümünden sonra yaşanan askerî sonuç olarak ele alındı.
+
+### 21) Kaynakça
+
+Aşağıda araştırmada kullanılan kaynakları, doğrudan okunanlarla aktarım yoluyla kullanılanları ayırıyorum.
+
+### A. Açılan ve metni incelenen akademik çalışmalar
+
+1\. M. C. Şehabeddin Tekindağ
+
+"Fatih'in Ölümü Meselesi", Tarih Dergisi, 16/21, 1966, s. 95-108.
+
+Okuma: PDF metni açıldı ve incelendi.
+
+[Makalenin tam metni](https://dergipark.org.tr/en/download/article-file/101662?utm_source=chatgpt.com#page=5)
+
+2\. İsmail Hakkı Uzunçarşılı
+
+"Fatih Sultan Mehmed'in Ölümü", Belleten, cilt 34, sayı 134, 1970, s. 231-234.
+
+Okuma: Arama sonucundaki makale metni incelendi; tam sayfa açma denemesi başarısız oldu.
+
+[Belleten makalesi](https://dergipark.org.tr/tr/pub/ttkbelleten/article/1191132?utm_source=chatgpt.com)
+
+3\. İsmail Hakkı Uzunçarşılı
+
+"Fatih Sultan Mehmed'in Vefatı Üzerine Vezir İshak Paşa'nın II. Bayezid'i Saltanata Dâveti Arizası", Belleten, cilt 25, sayı 97, 1961.
+
+Okuma: TTK'daki yayımlanmış metin açıldı.
+
+[Türk Tarih Kurumu – Ariza](https://ttk.gov.tr/fatih-sultan-mehmetin-vefati-uzerine-vezir-ishak-pasanin-ii-bayezidi-saltanata-daveti-arizasi/?utm_source=chatgpt.com)
+
+4\. Hilmi Kaçar
+
+"Joos van Ghistele Seyahatnamesinde (1491) Sultan II. Mehmed'in Ölümü ve Şehzadelerin Taht Kavgası", Cihannüma: Tarih ve Coğrafya Araştırmaları Dergisi, VIII/2, Aralık 2022, s. 151-192.
+
+DOI: 10.30517/cihannuma.1215715
+
+Okuma: PDF metni açıldı ve incelendi.
+
+[Makalenin tam metni](https://dergipark.org.tr/tr/download/article-file/2817545?utm_source=chatgpt.com#page=12)
+
+5\. Zeynep Tırmıkçıoğlu
+
+"Poison and High Dose Drug as The Cause of Death in Detective Novels: A Comparison of Agatha Christie's and Ahmet Ümit's Works", The Bulletin of Legal Medicine, 25/2, 2020, s. 90-98.
+
+Okuma: PDF metni açıldı. Fatih'in zehirlenmesi hakkındaki bölüm, makalenin tarihî tartışma değerlendirmesi olarak kullanıldı.
+
+[Adli Tıp Bülteni](https://www.adlitipbulteni.com/index.php/atb/tr/article/download/1390/1917/8960?utm_source=chatgpt.com#page=6)
+
+### B. Açılan ansiklopedi ve resmî kaynaklar
+
+6\. Semavi Eyice
+
+"Fâtih Camii ve Külliyesi", Türkiye Diyanet Vakfı İslâm Ansiklopedisi, 1995.
+
+Okuma: Tam madde açıldı.
+
+[TDV İslâm Ansiklopedisi](https://islamansiklopedisi.org.tr/fatih-camii-ve-kulliyesi?utm_source=chatgpt.com)
+
+7\. Yusuf Küçükdağ
+
+"Karamânî Mehmed Paşa", Türkiye Diyanet Vakfı İslâm Ansiklopedisi, 2001.
+
+Okuma: Tam madde açıldı.
+
+[TDV – Karamanî Mehmed Paşa](https://islamansiklopedisi.org.tr/karamani-mehmed-pasa?utm_source=chatgpt.com)
+
+8\. "Âşıkpaşazâde"
+
+Türkiye Diyanet Vakfı İslâm Ansiklopedisi.
+
+Okuma: Madde metni incelendi.
+
+[TDV – Âşıkpaşazâde](https://islamansiklopedisi.org.tr/asikpasazade?utm_source=chatgpt.com)
+
+9\. "Tursun Bey"
+
+Türkiye Diyanet Vakfı İslâm Ansiklopedisi.
+
+Okuma: Madde metni incelendi.
+
+[TDV – Tursun Bey](https://islamansiklopedisi.org.tr/tursun-bey?utm_source=chatgpt.com)
+
+10\. "Otranto Seferi"
+
+Türkiye Diyanet Vakfı İslâm Ansiklopedisi.
+
+Okuma: Madde metni incelendi.
+
+[TDV – Otranto Seferi](https://islamansiklopedisi.org.tr/otranto-seferi?utm_source=chatgpt.com)
+
+11\. İstanbul Türbeler Müze Müdürlüğü
+
+Fatih Sultan Mehmed Türbesi tanıtım kaydı.
+
+Okuma: Resmî tanıtım metni incelendi.
+
+[Kültür ve Turizm Bakanlığı](https://kvmgm.ktb.gov.tr/TR-44099/istanbul-turbeler-muze-mudurlugu.html?utm_source=chatgpt.com)
+
+12\. Gebze Belediyesi
+
+"Hünkâr Çayırı".
+
+Okuma: Belediye tanıtım metni incelendi.
+
+[Gebze Belediyesi](https://www.gebze.bel.tr/gebze-tarihi-yerler_hunkar-cayiri_5.html?utm_source=chatgpt.com)
+
+### C. Aktarım yoluyla kullanılan eserler
+
+Bu eserlerin ilgili özgün sayfalarını bu araştırmada doğrudan okuyamadım.
+
+13\. Franz Babinger
+
+Mehmed the Conqueror and His Time, Princeton University Press, 1978, özellikle s. 404-405.
+
+Ayrıca:
+
+"Yaqub Pasha, Ein Leibarzt Mehmed's II. Leben und Schicksale des Maestro Jacobo aus Gaeta", Rivista degli Studi Orientali, 26 (1951), s. 87-113.
+
+Aktarım: Kaçar ve Tekindağ'ın değerlendirmeleri üzerinden.
+
+[Princeton University Press – Babinger](https://press.princeton.edu/books/paperback/9780691010786/mehmed-the-conqueror-and-his-time?utm_source=chatgpt.com)
+
+14\. Halil İnalcık
+
+"II. Mehmed", Türkiye Diyanet Vakfı İslâm Ansiklopedisi, cilt 28, 2003, s. 395-407.
+
+Aktarım: Kaçar'ın çalışmasından.
+
+15\. Halil İnalcık
+
+Kuruluş Dönemi Osmanlı Sultanları, İSAM Yayınları, 2010, s. 190.
+
+Aktarım: Kaçar'ın çalışmasından.
+
+16\. Philippe de Commynes
+
+Mémoires, cilt II, M. Dupont neşri, Société de l'Histoire de France, Paris, 1843, s. 282 ve 288.
+
+Aktarım: Kaçar'ın Fransızca metin ve dipnotlarından.
+
+17\. Giovanni Maria Angiolello
+
+Fatih dönemi hakkındaki tarihî anlatımları.
+
+Aktarım: Tekindağ'ın değerlendirmesinden.
+
+18\. Tursun Bey
+
+Târîh-i Ebü'l-Feth, yay. haz. Mertol Tulum, İstanbul Fetih Cemiyeti, 1977, s. 180-182.
+
+Aktarım: Kaçar'ın makalesinden.
+
+19\. Neşrî
+
+Cihannümâ, yay. haz. Necdet Öztürk, Bilge Kültür Sanat, 2013, s. 335-336 ve 352.
+
+Aktarım: Kaçar'ın makalesinden.
+
+20\. İbn Kemal
+
+Tevârîh-i Âl-i Osman, VII. Defter, yay. haz. Şerafettin Turan, TTK, Ankara, 1991, s. 527.
+
+Aktarım: Kaçar'ın makalesinden.
+
+21\. İdrîs-i Bitlisî
+
+Heşt Behişt, VII. Ketibe, çev. ve yay. haz. Muhammed İ. Yıldırım, TTK, Ankara, 2019, s. 264.
+
+Aktarım: Kaçar'ın makalesinden.
+
+22\. Yaşar Demir
+
+"Venedik Krallığının Fatih Sultan Mehmed ve Bosna Sancakbeyi Ömer Bey'i Zehirletme Projesi", Mustafa Kemal Üniversitesi Sosyal Bilimler Enstitüsü Dergisi, 6/11, 2009, s. 316-327.
+
+Aktarım: Kaçar'ın makalesinden; özgün Latince belgenin transkripsiyonu ayrıca incelenmedi.
+
+### D. Birincil eserlerin dijital kayıtları
+
+* [TBMM – Âşıkpaşazâde Tarihi, 1332 neşri](https://acikerisim.tbmm.gov.tr/items/0c3c8e44-a93b-4b6b-85b8-c74c6447b467?utm_source=chatgpt.com)
+
+* [TBMM açık erişim katalog kaydı](https://acikerisim.tbmm.gov.tr/items/0c3c8e44-a93b-4b6b-85b8-c74c6447b467?utm_source=chatgpt.com)
+
+* [Wellcome Collection – 1728 tarihli Osmanlı tıp yazması](https://wellcomecollection.org/works/n4dtbbkx?utm_source=chatgpt.com)
+
+### Nihai değerlendirme
+
+Bu araştırmadan çıkan en önemli sonuç şu:
+
+Fatih Sultan Mehmed'in zehirlenerek öldürüldüğü kanıtlanmış değildir. Ancak ölümünden önceki tedavi süreci, Âşıkpaşazâde'nin şüphe uyandıran anlatımı ve Venedik'in daha önceki suikast planları tarihî tartışmayı haklı kılan unsurlardır.
+
+Benim içerik açısından önerdiğim ana eksen, doğrudan "Fatih'i kim öldürdü?" sorusundan ziyade şu olmalı:
+
+"Fatih'in ölümüne ilişkin en önemli kanıtlardan biri sayılan şiir, gerçekten Âşıkpaşazâde'nin kendi eserinde var mıydı?"
+
+Bu soru hem tarihî belgeye dayanıyor hem de yorumlarda iki farklı görüşün ortaya çıkmasına elverişli.
+
+Bu raporda henüz tamamlanmayan birincil belge incelemeleri ve görsel doğrulamaları, tamamlanmış gibi sunulmamıştır.
+
+ChatGPT Derin Araştırma Raporu — GPT-6

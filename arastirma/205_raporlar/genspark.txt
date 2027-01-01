@@ -1,0 +1,271 @@
+Genspark Derin Araştırma raporu | Model: OpenAI
+
+Fatih Sultan Mehmed 1481’de zehirlendi mi?
+
+1) Kısa özet
+
+Fatih Sultan Mehmed, 3 Mayıs 1481 Perşembe günü, Anadolu yönünde sefere çıktıktan sonra Gebze tarafındaki ordugâhta öldü. Sefer sırasında ağır hasta olduğu, zehirlendiği iddiasından çok daha iyi belgeleniyor. Ama bu, ölümün kesin tıbbi nedenini bildiğimiz anlamına gelmez. Âşıkpaşazâde’ye nispet edilen bir metin, hekimlerin müdahalesinden sonra durumun kötüleştiğini anlatıyor. Venedik belgeleri ise Fatih’i öldürme tekliflerinin görüşüldüğünü gösteriyor. Bu iki kayıt arasında, 1481’deki ölümü bir suikasta bağlayan doğrulanmış bir belge yok. Âşıkpaşazâde, okudum · Tekindağ, okudum · Kaçar, okudum · Venedik belgeleri, aktarım: Demir üzerinden
+
+Açılış için üç şaşırtıcı, doğrulanabilir ayrıntı:
+
+1. Venedik kaydında Fatih’i öldürme teklifi var; ama yayımlanan o kayıtta doktorun adı Yakub değil, Valcho. Üstelik vaat, ölümün onun eliyle gerçekleştiğinin gösterilmesi şartına bağlı. Bu, teklifin belgesi; cinayetin değil. Tek belge; Demir ve Mas Latrie iki bağımsız tanık sayılmaz. Demir, okudum; karar metni, aktarım: Demir üzerinden
+2. Meşhur şerbet şiiri, aynı baskıda Fatih’in ölüm gününü anlatan ana bölümde değil, editörlerin sonradan eklenmiş olabileceğini düşündüğü “Ek”te. Ana bölüm ölüm gününü, yerini ve ikindi vaktini verir; hekimleri suçlayan nazım başka bir babdadır. Âşıkpaşazâde, 2003, s. 27–28, 273, 583–585, okudum · Özcan, okudum
+3. Cenazeyle bizzat ilgilenen Baltacılar Kethüdası Kasım, üç gün üç gece naaşın üzerinde mum yanmadığını ve daha sonra kokudan kimsenin yanına varmadığını yazdı. Bu ayrıntı tek bir çağdaş tanığa dayanıyor; aynı mektubu yayımlayan veya aktaran çalışmalar ikinci tanık değildir. Kasım’ın arîzası, yayımlanmış çevriyazıyı okudum: Uzunçarşılı, 1970, s. 233–234
+
+60–90 saniyelik Shorts metni — yaklaşık 75 saniye
+
+0–12 sn: Venedik arşivinde Fatih’i öldürme teklifi var. Peki bu, onun zehirlendiğini gösterir mi? 3 Mayıs 1481’de Fatih, sefere giderken Gebze tarafındaki ordugâhta öldü. Seferin nihai hedefi bile kesin değil.  
+12–32 sn: Osmanlı kaynakları ayağındaki ağır rahatsızlıktan söz ediyor. Âşıkpaşazâde’ye nispet edilen bir bölüm daha çarpıcı: Hekimler ayağından kan alıyor, ağrı artıyor, ardından bir şerbet veriliyor. Şiirde hekimler suçlanıyor. Ama ne bir zehrin adı var ne de adı verilen bir fail.  
+32–52 sn: Tarihçi Franz Babinger, bir çalışmasında hekim Yakub Paşa ile Venedik bağlantısını öne çıkardı; kitabında ise Bayezid’i olası fail olarak tartıştı. Oysa yayımlanan Venedik kararlarından birinde başka bir hekim adı geçiyor. Ve karar, teklifin başarıya ulaştığını söylemiyor.  
+52–75 sn: Kesin bildiğimiz daha sarsıcı: Cenazeyle ilgilenen Kasım, naaşın kokusundan kimsenin yanına yaklaşmadığını yazdı. O sırada taht için mücadele başlamıştı. Ağır hastalık belgeli; yanlış tedavi mümkün; kasıtlı zehirleme kanıtlanmış değil. Sizce bir suikast planını, işlenmiş bir cinayete bağlamak için hangi belge eksik?
+
+Kaynak etiketi: Aşağıda “okudum”, ilgili metni, sayfayı veya yayımlanmış çevriyazıyı doğrudan incelediğim anlamına gelir; yazmanın aslını veya arşivdeki özgün belgeyi gördüğüm anlamına gelmez. “Aktarım” olarak işaretlenen metinleri, adı verilen çalışma üzerinden değerlendirdim.
+
+2) Son günler (gün gün)
+
+| Tarih | Ne biliyoruz? | Kaynak ve sınır |
+|---|---|---|
+| 25 Nisan Çarşamba | Babinger, Fatih’in Üsküdar’a bu gün geçtiğini yazar. | Tek kaynaklı tarih. Babinger, s. 347, okudum |
+| 26 Nisan Perşembe | Doğrulanmış günlük kayıt bulunamadı. | 25 ve 27 Nisan anlatıları arasını tahminle doldurmadım. |
+| 27 Nisan Cuma / 27 Safer 886 | Âşıkpaşazâde’nin ana bölümünde İstanbul’dan hareket ve Anadolu yakasına geçiş; Uzunçarşılı’da İstanbul’dan çıkış. Üsküdar’dan yeniden ayrılış günü olarak kesinleştirilemez. | Âşıkpaşazâde, s. 273, okudum · Uzunçarşılı, 1975, okudum |
+| 28 Nisan Cumartesi | Günlük durak doğrulanamadı. | Uzunçarşılı Üsküdar’da birkaç gün kalındığını aktarır; gün vermez. |
+| 29 Nisan Pazar | Günlük durak doğrulanamadı. | Aynı kayıt. |
+| 30 Nisan Pazartesi | Günlük durak doğrulanamadı. | Aynı kayıt. |
+| 1 Mayıs Salı | Babinger’e göre ordugâhta şiddetli karın sancısı başladı. | Tek kaynaklı kesin gün. Tekindağ, Babinger’in bu gün için kaynak göstermediğini belirtir. Babinger, s. 347, okudum · Tekindağ, s. 96–97, okudum |
+| 2 Mayıs Çarşamba | Hekimlerin müdahalelerini bu güne kesin olarak yerleştiren kayıt bulunamadı. | Müdahale sırası ile takvim günü aynı şey değil. |
+| 3 Mayıs Perşembe / 4 Rebîülevvel 886 | Ordugâhta ölüm. Âşıkpaşazâde ikindi, Uzunçarşılı’nın 1975 metni ikindi ile akşam arası der. | Âşıkpaşazâde, s. 273, okudum · Uzunçarşılı, 1975, okudum · TDV, okudum |
+
+Yer neden karışıyor? Âşıkpaşazâde ana bölümde Maltepe Çayırı der. TDV, Üsküdar ile Gebze arasında Hünkârçayırı (Maltepe civarı) yazar. Uzunçarşılı’nın 1975 makalesinde Gebze’ye yakın Tekfur Çayırı, 1970 makalesinde Tekir Çayırı veya Hünkâr Çayırı vardır. Bunları üç farklı ölüm yeri gibi sunmak da, tarihî “Maltepe”yi açıklamasız biçimde bugünkü İstanbul ilçesiyle eşitlemek de yanıltıcı olur. Videoda “Gebze tarafındaki ordugâh” yeterli; bugünkü anma alanının otağın kesin koordinatı olduğu doğrulanamadı. Âşıkpaşazâde, s. 273, okudum · Uzunçarşılı, 1970, okudum · TDV, okudum
+
+Takvim ve saat: Uzunçarşılı 1970’te aynı hicrî günü ve “Perşembe”yi 4 Mayıs, 1975’te 3 Mayıs diye basar. Bu, iki ayrı ölüm günü için kanıt değildir. Tarih yazımında kullanılan 3 Mayıs Jülyen, geriye yürütülen Gregoryen takvimde 12 Mayıs eder; bu da 3–4 Mayıs farkından ayrı bir meseledir. Babinger’in “dört civarı” ifadesini bağımsız bir saat kaydı olarak doğrulayamadım; “ikindi vakti” daha güvenlidir. Uzunçarşılı, 1970 ve 1975, okudum · Babinger, s. 347, okudum
+
+Hedef açıklandı mı? Fatih’in kamuya açıkladığı doğrulanmış bir hedef yok. Neşrî, padişahın hedefini söylemediğini aktarır. Tursun Bey’in bölüm başlığı Mısır ve Şam’ı işaret eder; aynı anlatıda ordunun Arap diyarına mı, Acem’e mi gideceğinin bilinmediği de yazılıdır. İbn Kemal’in Şam/Halep anlatısı ve Dulkadır üzerindeki Osmanlı–Memlük çekişmesi, güney hedefini destekler. İtalya ve Rodos bağlamı gerçektir; “bu ordunun hedefi Roma’ydı” sonucunu vermez. Kaçar, s. 155–160, okudum; Neşrî, Tursun Bey ve İbn Kemal, aktarım: Kaçar üzerinden · Uzunçarşılı, 1975, okudum · Köse, okudum
+
+3) Hastalığı
+
+Nikris ve ayak ağrısı: Âşıkpaşazâde’ye nispet edilen nesir “ayağında zahmet” der. Neşrî, rahatsızlığı nikris diye adlandırır; Tursun Bey’in anlatısı da sefer başındaki ağır ağrıyı destekler. Uzunçarşılı, rahatsızlığın Üsküdar’da arttığını ve Fatih’in arabayla devam ettiğini yazar. Bunlar önceden var olan hastalık için kuvvetli kanıttır; son saatlerdeki ölüm mekanizmasını belirleyen bir hekim raporu değildir. Âşıkpaşazâde, s. 584, okudum · Neşrî, s. 335 ve Tursun Bey, s. 181–182, aktarım: Kaçar üzerinden · Uzunçarşılı, okudum
+
+Philippe de Commynes, görmüş kişilerden duyduğu tekrarlayan bacak şişmesini ve cerrahların bunun ne olduğunu anlayamadığını anlatır. Bu, seferde alınmış bir ölçüm veya bizzat yaptığı bir gözlem değildir. Giovanni Maria Angiolello konusunda ise bir atıf sorunu var: Osmanlı sarayını tanımış olması, Historia Turchesca’daki her pasajı onun yazdığını veya ölüm anını gördüğünü göstermez. Tekindağ’ın bu eser üzerinden aktardığı ağır hastalık anlatısı, MacKay’in gösterdiği yazarlık tartışması nedeniyle “Angiolello’nun kesin görgü tanıklığı” diye kullanılamaz. Commynes, Mémoires, II, s. 288, aktarım: Kaçar ve Babinger üzerinden · Tekindağ, s. 98–99, okudum · MacKay, okudum
+
+Bellini’nin resmi teşhis koydurmaz. Portre 1480 tarihlidir; National Gallery, tablonun hasar gördüğünü ve bazı bölgelerinin XIX. yüzyılda yeniden boyandığını belirtir. Ayrıca portre bacakları göstermez. Fatih’in 1480’deki Rodos ve Otranto harekâtını bizzat yönetmediği bilinir; her iki görevlendirmenin de sırf hastalıktan kaynaklandığı, Babinger’in yorumudur. National Gallery, okudum · Babinger, s. 347, 362–363, okudum · Köse, okudum
+
+4) Hekimler
+
+| Kişi veya müdahale | Kaynaklar ne diyor? |
+|---|---|
+| Acem Lârî | Babinger’in Hamîdeddin el-Lârî diye tanıttığı saray hekimi. Tekindağ ve Babinger’in kurduğu sırada önce Lârî müdahale eder; başarılı olmayınca Yakub çağrılır. Bu örtüşme iki bağımsız yatak başı tanığı değildir. Tekindağ, s. 101–104, okudum · Babinger, s. 347, okudum |
+| Yakub Paşa / Maestro Iacopo da Gaeta | Gaeta kökenli, Yahudi bir aileden gelen ve sonradan Müslüman olan saray hekimi; vezirliğe yükseldiği de aktarılır. Babinger’e göre Yakub önceki ilacı yanlış buldu ve müdahalenin artık sonuç vermeyeceğini söyledi. Yakub’un bu sözlerini bizzat kayda geçirdiği bir ifade değil, tarihçilerin aktardığı anlatıdır. Babinger, s. 347, okudum · Kaçar, s. 162–166, okudum; Neşrî, Lewis ve Faroqhi, aktarım: Kaçar üzerinden |
+| Son şerbeti kim verdi? | Ekteki metin çoğul konuşur: hekimler. Tekindağ, önceki biyografik kayıtlardan hareketle bunu Yakub’un başka hastalarda kullandığı türden bir kusturucu şurup olarak yorumlar. Bu, şerbetin terkibini ya da Fatih’e bizzat kimin verdiğini doğrulamaz. Âşıkpaşazâde, s. 584–585, okudum · Tekindağ, s. 102–103, okudum; Şekāik, aktarım: Tekindağ üzerinden |
+| Hekimlerin akıbeti | Tekindağ ve Kaçar, Yakub’un kargaşada öldürüldüğünü yazar; Babinger’in kitabındaki ifade “muhtemelen”dir. Kesin ölüm tutanağı veya öldürülme gerekçesini gösteren çağdaş kayıt doğrulanamadı. Tekindağ’a göre Lârî, II. Bayezid döneminde de görev yaptı. Babinger onun 1485’te Edirne’de öldüğünü ve Bayezid’in öldürttüğüne dair bir söylenti dolaştığını yazar. Söylenti, infaz belgesi değildir. Tekindağ, s. 102–105, okudum · Babinger, s. 347–348, okudum · Kaçar, s. 164–165, okudum |
+
+Metindeki suçlama hekimlerin tedavisine yöneliktir; Yakub’a yöneltilen kasıtlı suikast suçlaması ise ayrı bir tarih yazımı iddiasıdır. Hekimin kökeni veya dini, iddianın lehinde kanıt değildir.
+
+5) Âşıkpaşazâde metni
+
+Birebir çevriyazı: Âşık Paşazade, Osmanoğulları’nın Tarihi, Kemal Yavuz ve M. A. Yekta Saraç, Koç Kültür Sanat, 2003, Ek, Bâb 181, basılı s. 584–585. Dizeleri OCR çıktısından değil, iki basılı sayfanın taramasından karşılaştırdım. [388] baskıdaki yazma sayfası işaretidir. Baskı taraması, okudum
+
+Tabîbler şerbeti virdi hana  
+O han içdi şerâbı kana kana  
+Cigerin togradı şerbet o hanuñ  
+Hemîn-dem zâr itdi yana yana [388]  
+Didi niçün baña kıydı tabîbler  
+Boyadılar cigerüm cânı kana  
+İcâbet itmedi tabîb şerâbı  
+Tîmârları kamu vardı ziyâna  
+Tabîbler hana çok taksîrlık itdi  
+Budur togrı kavil düşme gümâna  
+Du’â it ‘Âşıkî bu han hakkında  
+Ki nûr-ı rahmete cânı boyana  
+İlâhî cümle oglıñ pîr görsün  
+Ogul oglanları gelsün dîvâna  
+Diyenler bu du’â hakkında âmîn  
+Cihan âfetlerinden olsun emîn
+
+Bugünkü Türkçesi — yukarıdaki çevriyazıdan kendi aktarımım:
+
+Hekimler hana şerbeti verdi; han da onu kana kana içti. Şerbet hanın ciğerini parçaladı; o anda yana yana inledi. “Hekimler bana neden kıydı? Ciğerimi, canımı kana boyadılar,” dedi. Hekimin şerbeti fayda vermedi, bütün tedavileri boşa gitti. Hekimler hana karşı çok kusur işledi; doğru söz budur, şüpheye düşme. Ey Âşıkî, bu han için dua et ki canı rahmet nuruna boyansın. Allah’ım, bütün oğulları yaşlılığa ersin; torunları divana gelsin. Bu duaya âmin diyenler dünyanın afetlerinden korunsun.
+
+Kanıt değeri: Hemen önceki nesir, ayak rahatsızlığından, hekimlerin çaresizliğinden, kan almadan sonra ağrının artmasından ve “Şerâb-ı fârig” verilmesinden söz eder. Nazım tedaviyi sert biçimde suçlar; zehrin adını, bir faili veya öldürme emrini vermez. “Ciğerini doğradı” şiirsel bir ifadedir; klinik iç kanama kaydı olarak sunulamaz. Şiirde Fatih’e söyletilen söz de doğrulanmış son söz değildir. Âşıkpaşazâde, s. 584–585, okudum · Tekindağ, s. 100–103, okudum · Kaçar, s. 160–163, okudum
+
+Nüsha ve ek meselesi: 2003 neşri ana metinde İstanbul Arkeoloji Müzesi 1504 ile Süleymaniye Yazma Bağışlar 4954’ü kullanır; sonraki bölümlerde Âlî Bey neşrinin dayandığı Arkeoloji Müzesi 478’e geçer. Editörler şiirin de bulunduğu kronoloji dışı bölümleri “Ek” başlığı altında verir. Bu baskıda nazmın 478’e dayanan ek metinde bulunduğu gösterilebilir. 1504’ün fiziksel eksikleri var; dolayısıyla bir pasajın eldeki yapraklarda bulunmaması, hiçbir zaman o nüsha kolunda bulunmadığını kanıtlamaz. Diğer nüshalar için var/yok listesi ve şiirin kesin yazım tarihi doğrulanamadı. TDV de eserin çekirdeğini 1484’e tarihlerken 166. babdan sonraki parçaların başkalarınca eklenmiş olabileceğini belirtir. Neşir önsözü, s. 26–28 ve Ek, okudum · Özcan, okudum
+
+6) Diğer dönem kaynakları
+
+Aşağıdaki yıl farkları olayın kaydedildiği kesin günleri değil, eser veya redaksiyon için belirlenebilen tarihleri gösterir. Bir eserin son olayının tarihi, ilgili pasajın yazıldığı yıl değildir.
+
+| Kaynak | 1481’e uzaklık | Ne anlatıyor ve nasıl kontrol edildi? |
+|---|---:|---|
+| Tursun Bey, *Târîh-i Ebü’l-Feth* | 1496’dan önce yazılmış olabilir; kesin yıl yok | Üsküdar’daki ağrı; Mısır–Şam başlığına rağmen hedef hakkında tereddüt. Aktarım: Kaçar, s. 155–157; Tulum neşri, 1977, s. 180–182. Kaçar, okudum · Tulum’un telif tarihlemesi, okudum |
+| Mehmed Neşrî, *Cihannümâ* | Yaklaşık 1485–1493; 4–12 yıl | Nikris, gizli sefer hedefi, çadırların gece boşaldığını bizzat görmesi ve yeniçeri hareketi. Ölüm anını gördüğünü söylemez. Aktarım: Öztürk neşri, 2013, s. 335–338, Kaçar üzerinden. Kaçar, okudum · TDV Neşrî, okudum |
+| Kemalpaşazâde / İbn Kemal, *Tevârîh-i Âl-i Osmân*, VII. Defter | II. Bayezid devrinde; ilk sekiz defter 1510 olaylarına kadar gelir. VII. Defter’in kesin telif yılı doğrulanamadı. | Şam/Halep yönü. Tekindağ, ilaç ve hastalık anlatısının kasıtlı zehirleme kaydı olmadığını belirtir. Aktarım: Turan neşri, 1991, s. 527 vd., Kaçar ve Tekindağ üzerinden. Kaçar · Tekindağ · TDV Kemalpaşazâde, okudum |
+| Oruç b. Âdil, *Tevârîh-i Âl-i Osmân* | İlk telif yaklaşık 1495, 14 yıl; geniş redaksiyon 1502–1503’e kadar, 21–22 yıl | Doğrulayabildiğim somut pasaj, ölümden sonraki ev ve dükkân yağması. Ölüm cümlesi için doğrudan alıntı vermiyorum. Aktarım: Öztürk neşri, 2014, s. 117, Kaçar üzerinden. Kaçar, okudum · Özcan, okudum |
+| Bihiştî Ahmed Sinan Çelebi, *Târîh-i Bihiştî* | II. Bayezid devrinin sonları; yaklaşık 30 yıl | Tekindağ bedensel rahatsızlık ve kötüleşme tasvirini aktarır. Karamânî maddesi divanhânenin basılması için Bihiştî, vr. 211b’yi gösterir. Aktarım: Tekindağ ve TDV üzerinden. Tekindağ, s. 100–101, okudum · TDV Bihiştî ve telif tarihi, okudum · TDV Karamânî, okudum |
+| İdrîs-i Bitlisî, *Heşt Bihişt* | 1506’da sunuldu; 25 yıl | Arap ve Acem ülkelerine yürüyüş ifadesi; ölüm sonrası Karamânî’nin öldürülmesi için de kullanılır. Aktarım: VII. Ketîbe, Yıldırım neşri 2019, s. 264, Kaçar üzerinden; divanhâne için TDV üzerinden. Kaçar, okudum · TDV İdrîs-i Bitlisî, okudum · TDV Karamânî, okudum |
+| *Historia Turchesca* / Angiolello atfı | Eser 1513/1514’e kadar gelir; 1481 pasajının kesin telif yılı yok | Ağır hastalık ve kargaşa için kullanılmıştır; Angiolello atfı tartışmalıdır. Aktarım: I. Ursu neşri, Bükreş, 1909, ilgili anlatı s. 165–168, Tekindağ üzerinden. Tekindağ, okudum · MacKay, okudum |
+| Venedik raporları ve anonim İtalyanca mektup | Raporlar 1481; anonim mektup 12 Eylül 1481, aynı yıl | Babinger, Niccolò Cocco ve Battista Gritti’den bilgi geldiğini aktarır. Testament adıyla bilinen mektup Fransızca tercümesiyle ulaşmıştır; anonim mektubu Ceneviz devlet raporu diye tanımlamak için kanıt yok. Aktarım: Babinger, s. 349–350 ve Kaçar, s. 153–155 üzerinden. Babinger, okudum · Kaçar, okudum |
+| Ambrosius Zeebout, *Tvoyage* | 1491 derlemesi; 10 yıl | Halep hedefi, ani rahatsızlık ve ölüm. Gezgin Joos van Ghistele İstanbul’a gitmedi; bu bölüm görgü tanıklığı değil. Derleyicinin kullandığı İtalyanca kaynağın kökeni kesin değil. Aktarım: Gaspar neşri, 1998, s. 371–373, Kaçar üzerinden. Kaçar, okudum · DBNL, neşir içindekileri, okudum |
+| Memlük dönemi Arapça kaynakları | Müellife ve esere göre değişir; ilgili satırların kesin telif yılları doğrulanamadı | Tekindağ, Sehâvî, İbn İyâs ve Şamlı İbn Tolun’u taramasında anar; Fatih’in zehirlendiğini doğrulamadıklarını belirtir. Eserlerin ilgili özgün sayfalarını açıp karşılaştırmadan her birine ayrı ölüm teşhisi atfetmiyorum. Aktarım: Tekindağ, s. 98–99 üzerinden. Tekindağ, okudum |
+
+7) Venedik girişimleri
+
+| Kayıt | Ne istenmiş veya vaat edilmiş? | Ne kanıtlıyor? |
+|---|---|---|
+| 9 Temmuz 1477 — Salamonicini / Valcho | Demir’in yayımladığı metinde Salamonicini ve kardeşlerinin, Magister Valchus aracılığıyla Fatih’i öldürme teklifi var. İstenenler arasında beş dükkân, vergi muafiyeti, mülk edinme ve 25.000 dukaya kadar ticaret yapma hakkı sayılır. Bu son rakam, “25.000 duka nakit ödeme” demek değildir. | Şartlı kabul ve vaat; icra ya da ödeme kaydı değil. Bu metinde Yakub/Iacopo adı geçmez. |
+| 5 Kasım 1477 — Kruya | Sancak beyi ile İsmail’i hedefleyen ayrı teklif. Demir’in yayımladığı kararda işi üstlenen iki kişiye kişi başı 100 duka ve giysi, aracılara ise ayrı ödemeler öngörülür. | Fatih’e yönelik bir girişim diye sayılmamalı. |
+| 1478 başı — Amico | Bir yıl içinde Fatih’in öldürülmesi karşılığı Pinguente’nin verilmesi teklif edilir. Demir’in Türkçe anlatısı 25.000 derken, aynı yerde basılan Latince transkripsiyonda “XXm auri” var; 20.000 okumasını destekler. | Özgün belgeyle uyuşmazlık çözülmeden Shorts’ta rakam kullanmamak daha doğru. |
+
+Arşiv ve neşir: Demir’in verdiği ortak kayıt Venedik Onlar Meclisi, *Parti miste*, filza 1; Temmuz metni neşirde “Capta 4” ile başlıyor. Bu ifade ayrı bir modern belge numarası olarak doğrulanamadı. Kaynak Louis de Mas Latrie’nin 1881’de Archives de l’Orient latin, c. I’de yayımladığı neşir. Arşiv aslını veya Mas Latrie’nin ilgili sayfalarını doğrudan doğrulayamadım; yukarıdaki kararlar Demir’in yayımladığı transkripsiyondan. Demir’in Babinger’e dayanarak verdiği 14 sayısı, 14 ayrı uygulama kaydının sayımı değildir. Kaçar bir yerde 1471 derken atıf yaptığı Demir’de yukarıdaki ilk karar 1477 tarihlidir; iki tarihi aynı belgeye eşitlemedim. Demir, s. 316–327, okudum · Mas Latrie’nin yayımlandığı cildin kataloğu, okudum · Kaçar, s. 163–166, okudum
+
+Yakub Paşa belgelerde geçiyor mu? Burada okunan Latince karar alıntılarında adı yok. Babinger, başka Venedik malzemesine dayanarak Iacopo’nun diplomatik temaslarını ve ona yapılan teklifleri anlatır; Demir de 25.000’den 200.000 dukaya uzanan vaatler aktarır. Bu rakamları ve Yakub’a bağlanan özgün kararın arşiv numarasını teyit edemedim. Bir hekimle temas kurulmuş olması da 1481’de verilen ilacın içeriğini veya hekimi bir suikasta bağlamaz. Babinger, s. 226–227, 347, okudum · Demir, okudum
+
+8) Zehirlenme tezi
+
+Babinger’in makalesi ve kitabı aynı iddiayı ileri sürmez. 1951 tarihli Yakub Paşa makalesinde, Tekindağ ve Kaçar’ın aktarımına göre, Venedik ile Yakub arasındaki anlaşmalar ve vaatlerden hareketle 1481’deki ölümü bu bağlantıyla açıkladı. Makaleyi doğrudan okuyamadım; bu yüzden ona ait bir cümleyi birebir alıntılamıyorum. 1953 Almanca kitabının 2003 Türkçe baskısında ise Babinger, önceki Venedik girişimlerinin başarısızlığından hareketle Venedik’in bu ölümdeki rolünü pek muhtemel bulmaz, failin bilinmediğini söyler ve Bayezid’i olası fail olarak tartışır. Lârî’nin rolü ve daha sonra ölümü üzerinden de kuşku üretir; kitap bunları kanıtlanmış bir emir zinciri olarak göstermez. 1951 makalesi, aktarım: Tekindağ, s. 95–98 ve Kaçar, s. 161–163 üzerinden · Babinger, Fatih Sultan Mehmed ve Zamanı, s. 346–348, okudum · Kaçar, okudum
+
+Tezin güçlü ve zayıf yanları: Sultanın kısa sürede fenalaşması, tedavi sonrası kötüleşme anlatısı, siyasi rekabet ve Venedik’in gerçek teklifleri bu sorunun neden sorulduğunu açıklar. Ama tedavi sonrası ölüm, tedavi yüzünden ölüm demek değildir; tedavinin zararlı olması bile öldürme kastını göstermez. İlaç terkibini olaya bağlayan kayıt, emir, itiraf, ödeme teyidi veya adli bulgu doğrulanamadı. Tekindağ, s. 98–104, okudum · Kaçar, s. 160–166, okudum
+
+9) Karşı görüş
+
+| Tarihçi | Görüşü ve dayanağı |
+|---|---|
+| Şehabeddin Tekindağ | Kasıtlı zehirlenme tezine karşı çıkar. Hastalığın seferden önce de bulunması, birden çok kroniğin ağır hastalık anlatması, şiirin hekim kusuru bağlamı ve Venedik vaatlerinin uygulanmış olduğunun gösterilememesi başlıca dayanaklarıdır. Tekindağ, s. 98–104, okudum |
+| Halil İnalcık | Tek cümlelik bir “kesinlikle zehirlenmedi” görüşü atfetmek doğru olmaz. TDV’nin biyografi kısmı ölümün nikrise bağlandığını ve Âşıkpaşazâde yorumunun başka kaynaklarla doğrulanmadığını söyler. Britannica’daki biyografi ise gutla birlikte zehirlenmeye işaret eden emarelerden söz eder. Kaçar, İnalcık’ın 2010 kitabını hastalık görüşü altında listeler; o kitaptaki s. 190’ı doğrudan doğrulayamadım. TDV, okudum · Britannica, okudum · İnalcık 2010, aktarım: Kaçar üzerinden |
+| Feridun M. Emecen | Kaçar’ın açıkça kaydettiği görüşe göre, dönemin ilaçlarının zararlı olabilmesi, kasıtlı zehirlemeyi ispatlamaz; yanlış ilaç daha temkinli bir ihtimaldir. Bu, Emecen’in yayımdan önce Kaçar’a ilettiği yorumdur; bağımsız bir Emecen makalesi gibi kullanılmamalı. Kaçar, s. 162–163, dn. 44, okudum; Emecen, aktarım: Kaçar üzerinden |
+| İsmail Hakkı Uzunçarşılı | 1970’te kroniklerin nikris anlatısını verir; zehirlenme ihtimalinin ayrıntılı incelemesini makalesinin dışında bırakır. 1975’te sefer başında hastalığı vurgular. Kasım’ın arîzası, ölüm nedenini değil cenazenin durumunu aydınlatır. Uzunçarşılı, 1970, okudum · Uzunçarşılı, 1975, okudum |
+| Selâhattin Tansel | Kitabın künyesi doğrulandı; erişilen önizleme ilgili sayfaları göstermedi. Bu nedenle Tansel’e ne kesin bir ölüm nedeni ne de birebir bir ifade atfediyorum. 1985, 2. baskı katalog kaydı |
+
+Bugün çoğunluk ne diyor? Tarihçilerin görüşlerini sayan güvenilir bir tarama bulamadım. İncelenen akademik literatürden çıkarılabilecek daha dar sonuç şu: Hastalık, kaynaklarda en iyi desteklenen başlangıç noktası; yanlış tedavi makul fakat kanıtlanmamış; kasıtlı zehirleme doğrulanmamış bir hipotez. Bu üç önerme birbirini dışlamaz.
+
+10) Ölümden sonra
+
+- Gizleme: Naaş İstanbul’a nakledilirken askere Fatih’in dinlenmek veya hamama girmek için saraya geçtiği söylendi. “Ölüm tam 11 gün herkesten gizlendi” denmemeli. Uzunçarşılı 11 günü aktarır; Neşrî’nin anlatısında bazı yeniçeriler naklin hemen ardından durumu anlar. TDV’nin Karamânî maddesi, bazı askerlerin ölümden bir gün sonra karşıya geçtiğini bildirir. Haberin ilk öğrenilmesiyle resmen yayılması ayrı olabilir, fakat bu ayrım 11 günü kesinleştirmez. Uzunçarşılı, 1970 ve 1975, okudum · Neşrî, aktarım: Kaçar, s. 173–174 üzerinden · TDV Karamânî, okudum
+- Karamânî Mehmed Paşa: Cem’e haber yollayan ve askerlerin geçişini engellemeye çalışan veziriazamın divanhânesi basıldı; yeniçeriler tarafından öldürüldü. Neşrî üzerinden gelen anlatıda başı kesildi. İstanbul’da ev ve dükkânlar yağmalandı. Oruç, Yahudilere ait evlerin yanı sıra Müslümanların ev ve dükkânlarının da yağmaya uğradığını kaydeder. Bu şiddet, bir suçlamanın doğru olduğuna kanıt değildir. TDV Karamânî, okudum · Neşrî ve Oruç, aktarım: Kaçar, s. 173–174 üzerinden
+- Ulak ve tahta çıkış: Cem’e giden habercinin yolu kesildi. TDV’nin Karamânî maddesi, yakalayanın Bayezid’in damadı Anadolu Beylerbeyi Sinan Paşa olduğunu bildirir; Babinger üç ulak anlatır. İshak Paşa’nın yayımlanan yazışmaları, Bayezid gelene kadar Anadolu’dan geçişleri denetleme ve Cem’i geciktirme siyasetine işaret eder; ulakların kesin sayısını vermez. İshak Paşa, Bayezid’in oğlu Korkut’u vekâleten öne çıkardı. TDV’ye göre Bayezid 21 Mayıs’ta Üsküdar’a ulaştı ve 22 Mayıs’ta saltanatın kendisine geçtiği ilan edildi; Babinger varış için 20 Mayıs verir. TDV Bayezid, okudum · Uzunçarşılı, 1975, yazışmaların neşri, okudum · Babinger, s. 348–349, okudum
+- Naaş kaç gün bekledi? Kasım’ın mektubu üç gün üç gece mum yanmadığını söyler; “üç gün defnedilmedi” demez. Uzunçarşılı 1975’te naaşın on günden fazla elbisesiyle kaldığını yazar; bu süreyi Kasım’ın mektubunda birebir doğrulamadım. Mumsuz kalma, ölüm haberinin gizlenmesi ve defin gecikmesi üç ayrı süre. Kasım’ın arîzası, neşri okudum · Uzunçarşılı, 1975, okudum
+
+11) Kimin işine yaradı?
+
+| Taraf | Belgelenebilen sonuç — fail isnadı değil |
+|---|---|
+| II. Bayezid | İstanbul’daki desteği kullanarak tahta geçti. Fatih’in ölümü ona saltanat yolunu açtı; bu sonuç bir suikast emri verdiğini göstermez. TDV Bayezid · Uzunçarşılı, 1975, okudum. |
+| Cem Sultan | Taht üzerinde hak iddia etme fırsatı buldu. Bursa’da adına hutbe okuttu ve para bastırdı; Yenişehir’de yenildi. Ölümden net kazanç sağlayan taraf olarak gösterilemez. TDV Cem · TDV Bayezid, okudum. |
+| Mülk ve vakıf sahipleri | Fatih döneminde timara çevrilen mülk ve vakıfların iadesi Bayezid devrinin belgelenebilir siyaset değişikliğidir. Bir grubun bundan yararlanması, o grubu ölüme bağlamaz. TDV Mehmed · TDV Bayezid, okudum. |
+| Venedik | TDV’ye göre 6 Ocak 1482’de 1479 barışının bazı hükümleri Venedik lehine değişti. Bu kesin gün ve taviz özeti burada tek kaynaktan; suikast bedeli olduğuna ilişkin belge yok. TDV Bayezid, okudum |
+| Papalık ve Napoli | İtalya’daki Osmanlı harekâtının devamı aksadı; Otranto’yu geri alan taraf Napoli kuvvetleri oldu. Papalık ile Napoli’yi aynı aktör gibi anlatmamak gerekir. Köse · Babinger, s. 345–350, okudum. |
+| Memlük Sultanlığı | Fatih’in Anadolu yönündeki seferi onun ölümüyle devam etmedi. Kayıtbay daha sonra Cem’i Kahire’de kabul etti. Seferin kesin hedefi bilinmediğinden, “Memlükler kesin bir işgalden kurtuldu” denemez; Memlüklerin ölüme karıştığına dair de doğrulanmış belge yok. Uzunçarşılı, 1975 · TDV Cem, okudum. |
+
+12) Avrupa’nın tepkisi
+
+Venedik ve Roma: Babinger, 19 Mayıs 1481’de bir elçinin Venedik Signoria’sına “Büyük Kartal öldü” dediğini yazar. Aynı sayfada Roma’da haberin mayıs sonunda yayıldığını, IV. Sixtus’un teşekkür ayini düzenlediğini, çanlar ve toplarla duyuru yapıldığını ve 3 Haziran’da şükran ayinleri olduğunu anlatır. Bu tarih ve tören ayrıntılarını Babinger’in kitabında okudum; dayandıkları çağdaş raporları doğrudan doğrulayamadım. Özellikle “Büyük Kartal”ın belirli bir elçiye veya Papa’ya ait kesin bir söz olduğu ve Roma’ya ilk haberin hangi gün ulaştığı doğrulanamadı. Babinger, s. 349–350, okudum; Batı haberleri, aktarım: Babinger üzerinden
+
+Otranto: Gedik Ahmed Paşa ölüm haberini Avlonya’da aldı ve İtalya’ya dönmedi. Kuşatma altındaki garnizon erzak ve su sıkıntısı sonunda teslim oldu; TDV 10 Eylül 1481’i verir. Köse, esir alınan askerlerin bir bölümünün Napoli kralının ordusuna katıldığı anlatısı için İbn Kemal ve Historia Turchesca geleneğine atıf yapar. Bütün garnizonun öldürüldüğü veya tamamının aynı akıbete uğradığı doğrulanmadı. Köse, okudum; askerlerin sonraki akıbeti, aktarım: Köse üzerinden · TDV Bayezid, okudum
+
+13) Mezar
+
+1766 depremi: Türbe ağır hasar gördü ve III. Mustafa döneminde onarıldı veya yeniden yapıldı. Caminin yeni planla yeniden inşa edilmesi ile türbenin yer değiştirdiği iddiası farklı şeyler. Semavi Eyice, türbenin ileri alındığı görüşünü ve eski temellerinde kaldığı görüşünü ayrı ayrı aktarır. “Naaş kesinlikle mihrabın altında” sonucu çıkmaz. Eyice, TDV, s. 244–249, okudum; yer değişikliği tartışması için tek mimarlık kaynağı
+
+II. Abdülhamid ve toksikoloji: Eyice’nin maddesinde II. Abdülhamid döneminde bir heyetin kabre indiği ve tabutluğun tabanının değiştirildiği anlatılır. Bu olayın özgün emrini veya heyet tutanağını doğrulayamadım; anlatı tek kaynaklıdır ve modern adli inceleme değildir. Mezarın açılması çağrısı için Kaçar, Elif Naci’nin 1965 tarihli yazısına atıf verir. Ahmet Almaz’ın çağrısı da yayımlanmış bir röportajda var; aynı röportajın farklı sitelerde yer alması ikinci kaynak sayılmaz. Yetkili bir kurumun mezarı toksikoloji amacıyla açtığını veya analiz sonucu yayımladığını gösteren kayıt bulunamadı. Eyice, okudum · Naci, aktarım: Kaçar, s. 159, dn. 31 üzerinden · Almaz’ın çağrısı, yayımlanmış röportajı okudum
+
+14) Yanlış bilinenler
+
+| Yaygın söz | Kaynaklardan çıkarılabilen sonuç | Tespit edilebilen eski örnek |
+|---|---|---|
+| “Yahudi doktor zehirledi.” | Âşıkpaşazâde’ye nispet edilen şiir Yakub’u adlandırmaz. Yakub’u fail yapan yorum kanıtlanmış değildir. | Bu araştırmada tespit edilen açık modern atıf Babinger, 1951; makale dolaylı okundu. Bunun tarihteki ilk örnek olduğu doğrulanamadı. |
+| “Oğlu Bayezid zehirletti.” | Tahtı kazanması, siyasi gerilim ve Cem’in geciktirilmesi belgelenebilir; öldürme emri doğrulanamadı. | Doğrudan kontrol edilen örnek Babinger’in 1953 kitabının Türkçe baskısı, s. 347–348; ihtimal olarak. |
+| “Venedik zehirletti.” | Venedik’te teklif ve karar belgeli; 1481’de uygulanması belgeli değil. | 1477 tarihli karar metni, 1881’de Mas Latrie tarafından yayımlanan malzeme içinde. Bu planın erken kaydı, ölümün Venedik işi olduğunun kaydı değil. |
+| “Roma’ya gidiyordu.” | Otranto harekâtı ve Roma’ya ilişkin korkular, 1481 kara ordusunun açıklanmış hedefi değildir. | 1491 Zeebout derlemesi tersine Halep anlatır. Aynı son seferi açıkça Roma’ya bağlayan en eski metin doğrulanamadı. |
+
+Âşıkpaşazâde, okudum · Babinger, kitap, okudum · 1951 makalesi, aktarım: Tekindağ üzerinden · Venedik kararı, aktarım: Demir üzerinden · Zeebout, aktarım: Kaçar üzerinden
+
+15) Tartışma noktaları (iki taraflı)
+
+| Tartışma | Bir yorumun dayanağı | Karşı okuma |
+|---|---|---|
+| a. Hastalık, yanlış tedavi, zehir | Önceden var olan ayak hastalığı ve seferde ağırlaşma, doğal seyir ihtimalini destekler. | Müdahaleden sonra artan ağrı, yanlış veya zararlı tedavi ihtimalini açık tutar. Bu sıralama, tek başına kastı veya klinik nedeni göstermez. Âşıkpaşazâde · Tekindağ, okudum. |
+| b. Şiir kanıt mı? | Hekimlerin tedavisinin eleştirildiğini gösteren tarihî bir metindir. | Edebî dili, fail adı vermemesi ve nüsha konumu, onu otopsi ya da görgü tutanağı yerine koymayı engeller. 2003 neşri · Özcan, okudum. |
+| c. Venedik girişimleri ölümü açıklar mı? | Kararlar, Fatih’i öldürme niyetinin yalnızca sonradan uydurulmuş bir hikâye olmadığını gösterir. | Şartlı kabul belgesi, uygulama belgesi değildir; 1477’deki teklif ile 1481’deki ölüm arasındaki bağlantı kurulamadı. Demir, okudum; karar, aktarım · Babinger, s. 347, okudum |
+| d. Mezar incelenmeli mi? | Önce yapıya zarar vermeyen bir mimari araştırma, türbenin ilk konumuna ilişkin tartışmayı aydınlatabilir. | Kalıntının kimliği, tahnit, çevresel bulaşma, mezarın korunması ve etik izin çözülmeden toksikoloji kesin sonuç vaat etmez. Bir bulgu çıksa bile kimin ne yaptığını tek başına göstermez. Eyice, okudum · Kamuya açık görüşler, röportajı okudum |
+
+16) Tanık ve en acı gerçek
+
+Tanık — Baltacılar Kethüdası Kasım. II. Bayezid’e yazdığı arîza, yeni padişah tahta çıktıktan sonra kaleme alınmıştır; kesin yazım günü yoktur, Uzunçarşılı metni 1481’deki cülus bağlamında yayımlar. Kasım sefere katıldığını, durumdan Kapucular Kethüdası’nı haberdar ettiğini, İshak Paşa’nın emriyle mum yakıldığını ve “usta” dediği kişiyle naaşın içini temizlediğini anlatır. Topkapı Sarayı Arşivi, E. 735/21, Uzunçarşılı’nın yayımladığı numara; metin s. 233–234, belge fotoğrafı makalenin ekinde. Arîzanın yayımlanmış çevriyazısını okudum
+
+En acı gerçek: Kasım’a göre naaşın üzerinde üç gün üç gece mum yanmadı; sonra kokusundan kimse yanına varmadı. Bu ayrıntının gücü, anlatanın cenazeye bizzat müdahale etmiş olmasıdır. Tek çağdaş tanık olarak kullanılmalı; Kasım’ın ölüm anındaki teşhise veya zehir iddiasına tanıklık ettiği söylenmemeli. Neşrî’nin boş çadırları ve gece hareketliliğini görmesi, kargaşayı bağımsız olarak aydınlatır; kokuyu doğrulayan ikinci tanık değildir. Kasım, doğrudan neşir · Neşrî, Cihannümâ, s. 337, yaklaşık 1485–1493, aktarım: Kaçar, s. 173 üzerinden
+
+17) Sonuç ve bugün
+
+Hekimler: Yakub’un ayaklanmada öldürüldüğü aktarılır, ama Babinger de bunu ihtiyatla yazar; öldürülmesinin kesin nedeni bilinmez. Lârî için II. Bayezid döneminde görevini sürdürdüğü kaydı, 1481’de öldürüldüğü iddiasıyla bağdaşmaz. Veziriazam: Karamânî Mehmed Paşa öldürüldü; TDV kabrini İstanbul’da, kendisiyle anılan Nişancı mahallesindeki caminin kıble tarafında gösterir. Cem: Yenişehir yenilgisinden sonra Mısır’a gitti; 1482’de Rodos’a sığındı ve 25 Şubat 1495’te Napoli’de öldü. Ordu: Fatih’in başlattığı kara seferi sürmedi; kapıkulu unsurlarının bir bölümü İstanbul’a geçti ve taht krizinde rol oynadı. Bu ordu, teslim olan Otranto garnizonuyla aynı kuvvet değildir. Tekindağ, okudum · TDV Karamânî, okudum · TDV Cem, okudum · Kaçar, okudum
+
+Bugün: Gebze’deki Hünkâr Çayırı’nda kitabeli Hünkâr Çeşmesi ve önünde Fatih anıtı kayıtlıdır. Kültür Portalı ile belediye çeşmeyi 1659, IV. Mehmed dönemi, Sadrazam İbrahim Paşa olarak tanıtır. Bu iki kurumun metinleri birbirine çok yakın; iki bağımsız kitabe okuması saymadım. Kurum sayfalarının İtalya hedefi veya kesin zehirlenme iddiası, aynı sayfalardaki yer ve anıt bilgisinden ayrı değerlendirilmelidir. Güncel saha erişimi veya restorasyon durumu doğrulanmadı. Kültür Portalı, okudum · Gebze Belediyesi, okudum
+
+18) Görsel listesi
+
+Gentile Bellini’nin 1480 tarihli Fatih Sultan Mehmed portresi
+
+| Görsel | Ne gösteriyor / tarih | Dosya ve lisans |
+|---|---|---|
+| Bellini portresi | Fatih’in yarım boy portresi, 1480. | Commons: Sultan Mehmet II.jpg — kamu malı, PD-Art. National Gallery eser kaydı |
+| Bellini madalyası | Profilden Fatih; NGA örneği katalogda yaklaşık 1480, daha sonraki döküm. | National Gallery of Art, 1957.14.737.a — kamu malı/açık erişim. |
+| Costanzo da Ferrara madalyası | Fatih madalyasının fotoğrafı; 1481 modeli, fotoğraf 2011. | Commons: Costanzo da ferrara, medaglia di mehmed II, 1481.JPG — Sailko, CC BY-SA 3.0. Met, 1481 modeli için katalog karşılaştırması |
+| Nakkaş Sinan Bey’e atfedilen Fatih | Gül koklayan Fatih, XV. yüzyıl sonu, Topkapı H.2153, 10a. | Commons: Sarayi Album 10a.jpg — kamu malı, PD-Art. |
+| Hünernâme | 1585 minyatürü; Bursa’da Şehzade Mustafa’nın cenazesi, Fatih’in cenazesi değil. Ancak açık “temsili” etiketiyle kullanılabilir. | Commons: Hunername 171a Mehmed.jpg — kamu malı, PD-Art. |
+| Şemâilnâme | Nakkaş Osman’ın Fatih portresi, 1579, Topkapı H.1563. | Commons: Portrait of Mehmet II … 1579 — kamu malı, PD-Art. |
+| Fatih’in son sefer ordusu | Olayı doğrudan gösteren, yeri ve lisansı doğrulanmış görsel bulunamadı. | Başka bir Osmanlı seferinin minyatürünü “1481 ordusu” diye etiketlemeyin. |
+| Buondelmonti | Konstantinopolis planı; Düsseldorf nüshası 1485–1490. | Commons: Düsseldorf copy — kamu malı, PD-Art. |
+| Vavassore | Erken Osmanlı İstanbul’u; eldeki ağaç baskı yaklaşık 1535, XV. yüzyıl baskısı değil. | Commons: Byzantivm sive Costantineopolis — kamu malı, PD-Art. |
+| Üsküdar gravürü | Üsküdar vapur/geçiş noktasından görünüm, 1838; 1481 görüntüsü değil. | Commons: View from the ferry at Scutari — kamu malı, PD-Art. |
+| Gebze gravürü | Yeri kesin ve uygun lisanslı örnek bulunamadı. | — |
+| Bugünkü Hünkâr Çayırı | Alan ve anıtın kurum fotoğrafları var, ancak istenen açık kullanım lisansıyla doğrulanmış fotoğraf bulunamadı. | — |
+| Eczane ve ilaç kabı | Floransa hastane eczanesine ait olması muhtemel kap, yaklaşık 1431. Osmanlı sarayına veya son şerbete ait değil. | Met: Apothecary jar, 1975.1.1061 — nesne katalogda doğrulandı; bu dijital görselin dosya düzeyindeki hak etiketi doğrulanamadığı için kullanım listesine alınmadı. Uygun lisanslı eczane iç mekânı bulunamadı. |
+| Osmanlı hekimi çizimi | Sabuncuoğlu’nun cerrahi yazmasında hekim–hasta sahnesi, BnF Supplément turc 693, vr. 86v. Olayın temsili değil. | Arşiv kaydı bulundu; dosya lisansı doğrulanamadı, kullanım için uygun örnek bulunamadı. |
+| Venedik Dükalık Sarayı / Onlar Meclisi | Saraydaki Onlar Meclisi salonunun modern fotoğrafı, 28 Eylül 2017; 1477 toplantısının görüntüsü değil. | Commons: Sala del Consiglio dei Dieci 5.jpg — Zairon, CC BY-SA; kullanılacak sürümün numarasını dosya sayfasındaki lisans bağlantısından alın. Uygun lisanslı dış cephe fotoğrafı bu liste için ayrıca doğrulanmadı. |
+| II. Bayezid | Paolo Giovio’nun eserindeki portre, 1575 baskısı; 1481’den sonra. | Commons: Bayezid II portrait … published 1575.jpg — kamu malı, PD-Art. |
+| Cem Sultan / Pinturicchio | Azize Katerina’nın Tartışması freskinden ayrıntı, XV. yüzyıl sonu. Altyazı: “Cem Sultan olarak yorumlanan figür.” | Commons: St Catherine Disputation – Andreas and Cem.png — kamu malı, PD-Art. |
+| Karamânî’nin türbesi / Fatih Türbesi’nin eski fotoğrafları / Âşıkpaşazâde yazması | Karamânî’nin doğru kabrine ait fotoğraf, Fatih Türbesi’nin eski siyah-beyaz karesi ve şiirin yer aldığı 478 numaralı yazmanın ilgili yaprağı için kimlik ve istenen lisans birlikte doğrulanamadı. | Üçü için de uygun görsel bulunamadı. 2003 çevriyazısı yazmanın fotoğrafı değildir. |
+
+Kurgu önerisi: Bellini portresi → Buondelmonti planı, üst yazı “1485–1490 nüshası” → düz tipografiyle “Hekimler şerbeti verdi” → Onlar Meclisi salonu, üst yazı “Günümüz fotoğrafı” → Bayezid ve Cem. Şerbet görüntüsünün üstüne “zehir” yazmayın: bu, seslendirmenin koruduğu belirsizliği görselde ortadan kaldırır.
+
+19) Doğrulanamayanlar
+
+1. Takvim ve güzergâh: Üsküdar’dan ayrılışın kesin günü; 28–30 Nisan ve 2 Mayıs günlük menzilleri; ilk hastalık belirtisinin günü ve yeri; dakika veya saat cinsinden ölüm zamanı; otağın bugünkü tam noktası; nihai hedefi açıklayan Fatih’e ait emir.
+2. Tıp ve fail: Şerbetin terkibi; son içeceği bizzat kimin verdiği; klinik ölüm mekanizması; hekimlerin doğrulanmış son sözleri veya Fatih’in son sözleri; Yakub’un kesin ölüm tutanağı; Lârî’nin öldürülmesine dair emir.
+3. Yazmalar ve birincil kayıtlar: 478 dışındaki bütün nüshalarda nazmın varlığı/yokluğu; nazmın kesin telif yılı; bağımsız 1481 Ceneviz devlet raporu; Memlük dönemi metinlerinin her birinin ilgili özgün sayfası; 1951 Babinger makalesinin tam metni; Tansel’in ilgili sayfaları.
+4. Venedik ve Roma: 14 teşebbüsün belge belge listesi; Yakub’a atfedilen tekliflerin özgün arşiv numaraları; Mas Latrie taramasındaki sayfa ve rakamların Demir’le satır satır karşılaştırılması; “Büyük Kartal” sözü için çağdaş metin ve konuşan kişinin kimliği; Roma’ya ilk haberin kesin günü.
+5. Cenaze ve mezar: Ölümün tam 11 gün boyunca herkesten gizlenmesi; ulakların kesin sayısı; naaşın kesin bekleme süresi; II. Abdülhamid emrinin birincil belgesi; kamuya açık toksikoloji sonucu.  
+6. Erişim sorunları: Tekindağ’ın ilk PDF adresi belgeyi göstermedi, Türkçe PDF kopyası açıldı. Mas Latrie için Münih dijital tarayıcısında ilgili sayfalar açılamadı; Zenodo cilt kaydı açıldı. Biblissima’nın tek minyatür kaydı bu incelemede açılmadı. Tansel önizlemesi açıldı, istenen sayfalar görüntülenmedi.
+
+20) Kontrol özeti
+
+Aşağıdaki sayım bütün rapordaki her cümleyi değil, video için ikinci kez karşılaştırdığım 18 çekirdek doğrulama kalemini kapsar:
+
+| Sonuç | Sayı | Kalemler |
+|---|---:|---|
+| Birden fazla kaynakla desteklenen | 7 | 3 Mayıs; ikindi civarı; ölümün Anadolu yakasındaki sefer ordugâhında olması; önceden var olan ayak rahatsızlığı; ölüm haberini gizleme girişimi; Karamânî’nin yeniçerilerce öldürülmesi; Otranto’nun teslimi. |
+| Tek kaynaklı veya aynı belgeye dayanan; etiketiyle bırakılan | 5 | 1 Mayıs sancı günü; 1477 Valcho kararı; üç gün üç gece mum yakılmaması ve koku anlatısı; 19 Mayıs “Büyük Kartal” aktarımı; II. Abdülhamid devrinde kabre inilmesi anlatısı. |
+| Kesin bilgi olarak çıkarılan / doğrulanamayanlara taşınan | 6 | Üsküdar’dan ayrılışın kesin günü; Roma’nın kesin hedef olması; şerbetin terkibi; Yakub’un şerbeti bizzat vermesi; Bayezid’in öldürme emri; yapılmış modern zehir analizi. |
+
+Alıntı ve tarih kontrolü: Şiir, doğrudan iki basılı sayfa görüntüsüyle; Kasım’ın mektup numarası, yayımlanmış çevriyazı ve belge altyazısıyla; 3/4 Mayıs farkı, Uzunçarşılı’nın iki yayınıyla; Amico’nun ödülü, aynı makaledeki Türkçe anlatı ve Latince satırla karşılaştırıldı. Bir metnin farklı sitelerdeki kopyalarını veya aynı arîzanın iki neşrini bağımsız kanıt olarak saymadım.
+
+21) Kaynakça
+
+Doğrudan incelenen başlıca metinler
+
+- Âşık Paşazade, Osmanoğulları’nın Tarihi, çev. ve günümüz diline aktaran Kemal Yavuz – M. A. Yekta Saraç, İstanbul: Koç Kültür Sanat, 2003, s. 26–28, 273, 311–312, 583–585. Baskı taraması
+- Babinger, Franz, Fatih Sultan Mehmed ve Zamanı, İngilizce baskıdan çev. Dost Körpe, 5. bs., İstanbul: Oğlak, 2003, s. 226–227, 345–350, 362–363. Almanca ilk baskı: Mehmed der Eroberer und seine Zeit, Münih: F. Bruckmann, 1953. İncelenen Türkçe baskı
+- Demir, Yaşar, “Venedik Krallığının Fatih Sultan Mehmet ve Bosna Sancakbeyi Ömer Bey’i Zehirleme Projesi”, Mustafa Kemal Üniversitesi Sosyal Bilimler Enstitüsü Dergisi, 6/11 (2009), s. 316–327. Makale
+- Kaçar, Hilmi, “Joos van Ghistele Seyahatnamesinde (1491) Sultan II. Mehmed’in Ölümü ve Şehzadelerin Taht Kavgası”, Cihannüma, 8/2 (2022), s. 151–192. Makale ve DOI · Tam metin
+- MacKay, Pierre A., “The Content and Authorship of the Historia Turchesca”, Sümer Atasoy (ed.), İstanbul Üniversitesi 550. Yıl, Uluslararası Bizans ve Osmanlı Sempozyumu, İstanbul, 2004, s. 213–223. Tam metin
+- Tekindağ, M. C. Şehabeddin, “Fatih’in Ölümü Meselesi”, Tarih Dergisi, 16/21 (1966), s. 95–108. DergiPark’taki 2011 tarihi özgün sayı tarihi değildir. Makale künyesi · Basılı makale
+- Uzunçarşılı, İsmail Hakkı, “Fatih Sultan Mehmed’in Ölümü”, Belleten, 34/134 (1970), s. 231–234. Kasım arîzası: E. 735/21. Tam metin ve belge
+- Uzunçarşılı, İsmail Hakkı, “Fatih Sultan Mehmed’in Ölümü”, Belleten, 39/155 (1975), s. 473–482. Bu, aynı başlıklı 1970 makalesinden ayrı bir yayındır. Tam metin · DOI
+- TDV İslâm Ansiklopedisi: Halil İnalcık, “Mehmed II”, biyografi bölümü, 28 (2003), s. 395–407; Şerafettin Turan, “Bayezid II”, 5 (1992), s. 234–238; “Cem Sultan”, 7 (1993), s. 283–284; Yusuf Küçükdağ, “Karamânî Mehmed Paşa”, 24 (2001), s. 449–451; Semavi Eyice, “Fâtih Camii ve Külliyesi”, 12 (1995), s. 244–249; Metin Ziya Köse, “Otranto Seferi”, Ek-2, s. 382–384.
+- Telif ve nüsha tarihleri için TDV: Abdülkadir Özcan, “Âşıkpaşazâde”, 4 (1991), s. 6–7 ve “Oruç b. Âdil”, 33 (2007), s. 425–426; Mertol Tulum, “Tursun Bey”; “Neşrî”; Hasan Aksoy, “Bihiştî Ahmed Sinan Çelebi”; “Kemalpaşazâde”; “İdrîs-i Bitlisî”. Son beş bağlantıda madde içeriği okundu; tüm basılı sayfa künyeleri ayrıca doğrulanmadı.
+
+Yalnızca aktarımından veya kataloğundan kullanılan başlıca eserler
+
+- Babinger, Franz, “Ja‘qub-Pascha, ein Leibarzt Mehmed’s II. Leben und Schicksale des Maestro Iacopo aus Gaeta”, Rivista degli Studi Orientali, 26 (1951), s. 87–113. Aktarım: Tekindağ ve Kaçar üzerinden.
+- Mas Latrie, Louis de, Fatih ve Bosna yöneticisine yönelik zehirleme teklifleri üzerine belge neşri, Archives de l’Orient latin, I (1881), Paris: E. Leroux. Aktarım: Demir üzerinden; makalenin tamamının kesin sayfa aralığı doğrulanmadı. Cilt kaydı
+- Commynes, Philippe de, Mémoires, haz. M. Dupont, II, Paris: Société de l’Histoire de France, 1843, s. 282, 288; Tursun Bey, Târîh-i Ebü’l-Feth, haz. Mertol Tulum, İstanbul, 1977, s. 180–182; Neşrî, Cihânnümâ, haz. Necdet Öztürk, İstanbul, 2013, s. 335–338; Oruç Beğ, Oruç Beğ Tarihi, haz. Necdet Öztürk, İstanbul, 2014, s. 117; İbn Kemal, Tevârih-i Âl-i Osmân, VII. Defter, haz. Şerafettin Turan, Ankara: TTK, 1991, s. 527 vd.; İdrîs-i Bitlisî, Heşt Behişt, VII. Ketîbe, haz. Muhammed İ. Yıldırım, Ankara: TTK, 2019, s. 264; Zeebout, Ambrosius, Tvoyage van Mher Joos van Ghistele, haz. R. J. G. A. A. Gaspar, Hilversum: Verloren, 1998, s. 371–373. Aktarım: Kaçar’ın metni ve dipnotları.
+- Tansel, Selâhattin, Osmanlı Kaynaklarına Göre Fatih Sultan Mehmed’in Siyasî ve Askerî Faaliyeti, 2. bs., Ankara: TTK, 1985. Yalnız katalog doğrulandı; ilgili sayfalar okunmadı. HathiTrust
+
+Genspark Derin Araştırma raporu | Model: OpenAI

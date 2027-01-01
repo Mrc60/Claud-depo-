@@ -1,0 +1,356 @@
+**KRİPTO BİLGİ (Base44 Superagent) derin araştırma raporu** · model: Automatic (Base44 otomatik model seçimi) · 1 Ocak 2027
+
+---
+
+## 1) Kısa özet
+
+Fâtih Sultan Mehmed 1481 baharında, Memlük topraklarına (Suriye/Mısır) yönelik bir sefer için Üsküdar'a geçti; yolda, Gebze yakınındaki Hünkâr Çayırı (Tekfur/Tekir Çayırı) ordugâhında 3 Mayıs 1481'de (Jülyen takvim, Perşembe) öldü. Çağdaş Osmanlı kroniklerinin ortak çerçevesi "nikris (gut) ve tedavi süreci"dir. Zehirlenme iddiası, 16. yüzyıl başındaki Âşıkpaşazâde metninin mecazlı bir yorumuna ve 1951-1953'te Franz Babinger'in Venedik arşiv belgelerine dayandırdığı tezine dayanır. Bugünkü hâkim görüş: **zehirlenme kanıtlanmamıştır**; belgeli olan, ağır hasta bir adam üzerinde uygulanan sert bir tedavidir (kan alma + müshil/şurup), yani "yanlış tedavi" ihtimali "suikast" iddiasından daha güçlüdür. İki tarafın kanıtı aşağıda ayrı ayrı verilmiştir; hiçbir dini veya etnik gruba toplu suçlama yüklenmemiştir.
+
+### Açılış için: en şaşırtıcı 3 doğrulanmış bilgi
+
+1. **Venedik belgelerinde "Yakub Paşa" adı geçmiyor.** Onlar Meclisi'nin (Consiglio dei Dieci) kararında suikast için irtibata geçilecek kişi "magister Valchus hebreus" (Yahudi üstat Valcho) olarak yazılı. "Valcho = Hekim Yakub Paşa" eşitlemesi Babinger'in yorumudur, belgede böyle bir isim yok. (okudum: Yaşar Demir, MKÜ SBE Dergisi 6/11, 2009, s. 320-321'deki Latince transkripsiyon)
+2. **Naaşın ihmal edildiği bir görgü tanığının dilekçesiyle belgeli.** Baltacılar Kethüdası Kasım'ın II. Bayezid'e verdiği arîzada "üzerinde üç gün üç gece mum yanmadı... rayihasından kimse yanına varmadı... usta ile bilece içini ayırtladım" yazıyor. (okudum: İ. H. Uzunçarşılı, Belleten 34/134, 1970, s. 231-234; belge: Topkapı Sarayı Arşivi E. 735/21)
+3. **Âşıkpaşazâde "zehir" demiyor, "kusur" diyor.** Şiirin sonunda "Tabîbler hana çok taksîrlık itdi" (hekimler padişaha çok kusur etti) dizesi var; verilen şey de "şerâb-ı fârig", yani boşaltan/müshil bir şurup. (okudum: Âşıkpaşazâde, Osmanoğulları'nın Tarihi, çev. K. Yavuz – M.A.Y. Saraç, Kitap Yayınevi, çevriyazı s. 583-584)
+
+---
+
+## 2) Son günler (gün gün)
+
+**Hedef neydi, açıklandı mı?** Tursun Bey, eserinde başlık olarak "İslâm Pâdişâhı'nın Mısır ve Şam'ı Almaya Niyet Etmesi" ifadesini kullanır; İdrîs-i Bitlisî ve Kemalpaşazâde de seferin Memlük ülkesine (Halep/Şam) olduğunu yazar. (aktarım: Hilmi Kaçar, Cihannüma VIII/2, 2022, s. 156-157, ilgili kaynaklar) Buna karşılık Neşrî, "Sultan Mehmed'in âdetiydi; sefer ettiği vakit nereye gittiğini kimseye demezdi" diyerek hedefin gizli tutulduğunu belirtir. (aktarım: Kaçar 2022, s. 160, Neşrî, Cihânnümâ, haz. N. Öztürk, 2013, s. 336) Yani **sarıldığı hedef belgeli, halka/askere açıklanmış bir hedef yok.**
+
+| Tarih | Olay | Kaynak durumu |
+|---|---|---|
+| 25-27 Nisan 1481 | İstanbul'dan çıkış / Üsküdar'a geçiş. Uzunçarşılı: 27 Safer 886 = 27 Nisan, Kapıkulu ile çıkış. Bazı yayınlarda 25 Nisan. | okudum: Uzunçarşılı, Belleten 39/155 (1975); tarih farkı kaynaklar arasında sürüyor |
+| Üsküdar'da birkaç gün | Rahatsızlık artar; ata binemez, araba ile yola çıkar | okudum: Uzunçarşılı 1975 |
+| Üsküdar ordugâhı | Tursun Bey: uzun süredir belirtisi olan gut atağı; Karamanî Mehmed Paşa'nın teselli sözü: "İnşallah Mısır'a sultan olursunuz..." | aktarım: Kaçar 2022, s. 156; Tursun Bey, Târîh-i Ebü'l-Feth, haz. M. Tulum, 1977, s. 181-182 |
+| 2-3 Mayıs | Gebze yakınında Hünkâr/Tekfur Çayırı ordugâhı | okudum: Uzunçarşılı 1975; Âşıkpaşazâde |
+| 3 Mayıs 1481, ikindi ile akşam arası | Ölüm. Yaş 49 (30 Mart 1432 doğumuyla hesap) | okudum: Uzunçarşılı 1975; İnalcık, TDV İA "MEHMED II" |
+| 3-4 Mayıs ve sonrası | Ölüm gizlenir; "hamam yapmak üzere İstanbul'a gitti" yalanı yayılır; naaş Saray-ı Cedid'e taşınır | okudum: Uzunçarşılı 1961 (Belleten 25/97), 1975; TDV İA "KARAMÂNÎ MEHMED PAŞA" |
+| 4-5 Mayıs (tartışmalı) | Yeniçeriler İstanbul'a geçer, Karamanî Mehmed Paşa öldürülür | okudum: TDV İA "KARAMÂNÎ MEHMED PAŞA" ("ölümünden bir gün sonra"); Uzunçarşılı ise 11 gün sonra diyor |
+| 7 Mayıs | Bayezid ölüm haberini alır, 4000 atlıyla yola çıkar | okudum: Ş. Turan, TDV İA "BAYEZİD II" |
+| 21 Mayıs | Bayezid Üsküdar'a ulaşır, cenaze merasimine katılır | okudum: aynı yer |
+| 22 Mayıs | Dîvân, Korkut'un saltanatı babasına bıraktığını ilan eder | okudum: aynı yer |
+
+**Yer adları neden karışıyor?** Hünkâr Çayırı ile Tekfur (Tekir) Çayırı aynı yerin iki adıdır; Gebze yakınındadır. "Maltepe" ise Üsküdar-Gebze hattında ayrı bir yerleşimdir; buna rağmen İnalcık gibi çok saygın bir tarihçi bile TDV maddesinde "Hünkârçayırı (Maltepe civarında)" yazar. (okudum: İnalcık, TDV İA) Uzunçarşılı 1961 metninde "Pendik ile Gebze arasında Tekirçayırı" der. (okudum) Bu üçlü kullanım, popüler yayınlarda "Maltepe'de öldü" cümlesine dönüşmüştür; belgeli çekirdek yer adı **Hünkâr/Tekfur Çayırı, Gebze**'dir.
+
+**Takvim notu:** 3 Mayıs 1481 (Jülyen/eski takvim) bir Perşembe'dir; bugünkü Gregoryen karşılığı 12 Mayıs 1481'dir. (hesaplama: Jülyen-Gregoryen farkı 1481'de 9 gün) Uzunçarşılı'nın 1961 ve 1970 metinlerinde "4 Mayıs" yazması, bu çevirme işleminden kaynaklanan bir tutarsızlık olarak görünüyor; 1975 metninde 3 Mayıs'a döner. (okudum: üç ayrı Belleten metni)
+
+---
+
+## 3) Hastalığı
+
+- **Nikris (gut):** Âşıkpaşazâde: "Vefâtına sebep ayağında zahmet var-ıdı. Tabîbler 'ilâcında 'âciz oldılar." (okudum) Neşrî: "Ayağında nikris zahmet olmağın etıbbaya gayet itibar ederidi. Hatta Hekim Yakub'u ol cihetden vezir edinmişti." (aktarım: Kaçar 2022, s. 161)
+- **Bacak şişmesi / ödem:** Philippe de Commynes, Mémoires'te her yaz başında bacakta şişlik oluştuğunu, hiçbir cerrahın anlamadığını, aşırı yemeye bağlandığını ve 52 yaşında "oldukça ansızın" öldüğünü yazar. (aktarım: Kaçar 2022, s. 161, Commynes, Mémoires, c. II, ed. Dupont, 1843, s. 282, 288; Fransızca metin dipnotta verilmiş)
+- **Angiolello:** Sarayda bulunmuş, Fâtih'in hasta olarak araba ile Hünkâr Çayırı'na kadar götürüldüğünü aktarır; zehirlenmeden söz etmez. (aktarım: Tekindağ 1966, s. 99-100)
+- **Bellini'nin portresi:** 1480 tarihli profil portre (National Gallery, Londra) bir temsil sorunudur, tıbbi belge değildir. Portrede "şiş boyun" görüldüğü iddiası, açtığım hiçbir akademik kaynakta doğrulanmadı; **doğrulanamadı**.
+- **Son yıllarda sefere çıkmadığı oldu mu?** 1479-1480 seferlerinin (özellikle Otranto) Gedik Ahmed Paşa tarafından yürütüldüğü belgeli. (okudum: TDV İA "OTRANTO SEFERİ") Bunun "hastalık yüzünden" olduğu ise yorumdur; belgeye dayandırmadım.
+- **Yaş ve ölüm nedeni çelişkisi:** Âşıkpaşazâde "ömri elli bir yıl" der (okudum); 30 Mart 1432 doğumu esas alınınca 49 çıkar. (okudum: İnalcık, TDV İA) Britannica da gutu ve Hünkârçayırı'nı verir. (okudum: Britannica "Mehmed II" maddesi)
+
+---
+
+## 4) Hekimler
+
+**Acem Lârî.** Fâtih'in saray hekimlerinden, İran kökenli. İlk müdahaleyi o yapar, başarısız olur. (okudum: Tekindağ 1966, s. 101-102) Önemli düzeltme: TDV İA "HEKİMBAŞI" maddesine göre Fâtih devrinde "hekimbaşı" diye teşkilatlı bir makam yok; Kutbüddin Ahmed Efendi, Ahî Çelebi ve Yâkub Paşa gibi isimler "saray hekimi"dir; ilk gerçek hekimbaşı II. Bayezid devrinde Mehmed Muhyiddin İzmitî'dir. (okudum) Yani "hekimbaşı Lârî" ifadesi anakroniktir. Babinger'in "Lârî'yi Bayezid 1485'te afyon içirterek öldürttü" iddiası ise Şakayık ile çelişir; Tekindağ, Lârî'nin II. Bayezid devrinde de görevde kaldığını belirtir. (okudum: Tekindağ 1966, s. 103-104)
+
+**Yakub Paşa (Maestro Iacopo da Gaeta).** Gaeta doğumlu (yaklaşık 1425-1430), Yahudi asıllı, papalığın Yahudi hekimlere getirdiği kısıtlar ortamında Osmanlı ülkesine gelmiş; II. Murad'ın ve Fâtih'in hekimi olmuş, yaklaşık otuz yıl hizmet etmiş, sonradan oğullarıyla Müslüman olmuş, mabeyincilik ve vezirlik elde etmiştir. (aktarım: Kaçar 2022, s. 165-166; Bernard Lewis, BSOAS 14/3, 1952; Faroqhi, EI² c. 11) Neşrî onu "bidatler ihdas etmek" ve Yahudileri devlet işine sokmakla eleştirir, zehir iddiasında bulunmaz. (aktarım: Kaçar 2022, s. 165, Neşrî s. 352)
+
+**Sıra ve ilaç.** Tekindağ'ın kurgusu: Lârî müdahale eder, başarısız olur; Yakub Paşa geri çağrılır; Lârî'nin ilacını onaylamaz, müdahaleden çekinir; konsültasyon ayağından kan almayı kararlaştırır; çaresiz kalınınca Yakub Paşa'nın kullandığı "şarab-ı fariğ" (boşaltan şurup) verilir; hastalık ilerlemiş olduğu için etki etmez, kısa bir koma ve ölüm. (okudum: Tekindağ 1966, s. 101-102) Bir başka anlatıda Yakub Paşa muayeneden sonra "iş işten geçmiş" diyerek çekilir. (aktarım: Kaçar 2022, s. 163, İ. Ertaylan, Cem Sultan, 1951, s. 73)
+
+**Yakub Paşa'nın sonu: kaynaklar çelişiyor.** Tekindağ, Hilmi Kaçar ve TDV dışı yaygın anlatı, onun 1481 kargaşasında Karamanî ile birlikte öldürüldüğünü yazar. (okudum: Tekindağ 1966, s. 103-104; aktarım: Kaçar 2022, s. 165) Buna karşılık Yaşar Demir, ölümünden sonra devlet görevine devam ettiğini ve İtalya'ya dönmediğini, bunun da Babinger'in şüphesini zayıflattığını savunur. (okudum: Demir 2009, s. 323-324) Bu, **çözülmemiş bir çelişki** olarak duruyor; tek kaynaklı iki anlatıdan birini kesin saymıyorum.
+
+---
+
+## 5) Âşıkpaşazâde metni (en önemli kaynak)
+
+**Baskı:** Âşık Paşazade, *Osmanoğulları'nın Tarihi*, çeviri ve günümüz diline aktarım Kemal Yavuz – M. A. Yekta Saraç, Kitap Yayınevi (K Kitaplığı 28), İstanbul, ISBN 975-296-043-X. Çevriyazı bölümü s. 583-584, günümüz Türkçesi s. 311-312. (okudum: archive.org tam metni, "asik-pasazade-osmanogullari-tarihi")
+Not: Aynı pasaj, Kemal Yavuz – Yekta Saraç neşrinin 2007 Gökkubbe baskısında s. 497 olarak verilir. (aktarım: Kaçar 2022, s. 161, dipnot 33) Tekindağ ise kendi kullandığı neşirde s. 219'u gösterir. (aktarım: Tekindağ 1966, s. 100)
+
+**Çevriyazı metni (birebir):**
+
+> "Ve bunun oglı Sultân Muhammed Han-ı Gâzi'nün 'ömri elli bir yıl oldı. Ata vefâtmda on yidi yaşmda-y-ıdı. Bunun dahi otuz yıl hutbesi okundı. Vefâtına sebeb ayağında zahmet var-ıdı. Tabîbler 'ilâcında 'âciz oldılar. Ahir tabîbler cem' oldılar, ittifâk itdiler, ayağından kan aldılar; zahmet ziyâde oldı. Şerâb-ı fârig virdiler. Allah'un rahmetine vardı."
+>
+> *Nazm*
+> "Tabîbler şerbeti virdi hana / O han içdi şerâbı kana kana
+> Ciğerin togradı şerbet o hanun / Hemîn-dem zâr itdi yana yana
+> Didi niçün bana kıydı tabîbler / Boyadılar cigerüm kanı kana
+> İcâbet itmedi tabîb şerâbı / Tîmârları kamu vardı ziyâna
+> Tabîbler hana çok taksîrlık itdi / Budur togrı kavil düşme gümâna
+> Du'â it 'Aşıkî bu han hakkında / Ki nûr-ı rahmete canı boyana
+> İlâhî cümle oglın pîr görsün / Oğul oğlanları gelsün dîvâna
+> Diyenler bu du'â hakkında âmîn / Cihan âfetlerinden olsun emîn"
+
+**Bugünkü Türkçesi (aynı baskı, s. 311-312):** "Bunun oğlu Sultan Mehmed Han Gazi'nin ömrü 51 yıldır... Vefatına sebep ayağındaki zahmetti. Doktorlar tedavisinde aciz kaldılar. Sonunda doktorlar toplandılar, görüş birliğiyle ayağından kan aldılar. Zahmet daha da arttı. Acısını hafifletmek için şerbet verdiler. Allah'ın rahmetine vardı." Şiir: "Tabipler şerbeti verdi han'a / O han içti şerbeti kana kana // Ciğerini doğradı şerbet o hanim / İçince inletti yana yana // Dedi niçin kıydı bana hekimler / Boyadılar ciğerimi kana // Fayda vermedi tabibin şerbeti / Tedavileri bütünüyle uğradı ziyana // Doktorlar han'a çok kusurlar etti / Budur doğru söz düşme şüpheye..."
+
+**Bu dizeler zehirlenmeyi mi, yanlış tedaviyi mi anlatıyor?**
+- Dizelerde "zehir" kelimesi yok. Suçlama "taksîrlık" (kusur/ihmal) üzerine kurulu. Yani metin, kasıtlı suikast değil **tedavi hatası** anlatır.
+- "Şerâb-ı fârig" ifadesi, Arapça *farağa* (boşalmak, boşaltmak) kökünden "boşaltan, kayettiren şurup" demektir; Tekindağ bunu müshil olarak açıklar ve Şakayık'taki "Yakub Paşa'nın hastaları kayettirip iyileştirmek için kullandığı şurup" kaydıyla eşleştirir. (okudum: Tekindağ 1966, s. 102)
+- "Ciğerini doğradı... boyadılar ciğerimi kana" imgeleri, iç kanama/şiddetli karın tablosuna işaret eden edebî bir anlatımdır; tıbbi tanı olarak okunamaz. (yorum)
+- Şiirin sonunda Bayezid için dua edilmesi, metnin siyasi olarak Bayezid dönemine eklemlendiğini gösterir. (yorum; metnin kendisinden)
+
+**Metin sonradan eklenmiş olabilir mi, hangi nüshalarda var?** Bu baskı, bilinen 12 nüshadan İstanbul Arkeoloji Müzesi Ktp. 478 ve 1504 ile Süleymaniye Yazma Bağışlar 4954'ü kullanır. (okudum: aynı baskının önsözü) Ancak pasajın nüsha nüsha karşılaştırmasını yapan bir çalışmayı açamadım; bu yüzden "sonradan eklendi/eklenmedi" sorusu **doğrulanamadı**. Babinger'i eleştiren Tekindağ bile metni Âşıkpaşazâde'nin öz metni sayar. (okudum: Tekindağ 1966)
+
+---
+
+## 6) Diğer dönem kaynakları
+
+| Kaynak | Yazılış zamanı | Ölümü nasıl anlatıyor |
+|---|---|---|
+| Tursun Bey, Târîh-i Ebü'l-Feth | 15. yy sonu (Bayezid'e sunulmuş), dönemi gören bir bürokrat | Gut atağı, Üsküdar ordugâhı, Karamanî'nin teselli sözü; zehir yok (aktarım: Kaçar 2022) |
+| Âşıkpaşazâde, Tevârîh-i Âl-i Osmân | 15. yy sonu, 16. yy başına kadar güncellenmiş; 1481'de 81 yaşında | Nikris + kan alma + şarab-ı fariğ + kusur suçlaması (okudum) |
+| Neşrî, Cihânnümâ | 15. yy sonu (Bayezid devri) | Nikris; hedef gizli; zehir yok (aktarım: Kaçar 2022) |
+| Bihiştî, Kemalpaşazâde (İbn Kemal), İdrîs-i Bitlisî, Oruç b. Âdil, Rûhî, Sarıca Kemal, Kıvâmî, Tac-zâde Cafer Çelebi, Ali, Lütfî Paşa, Hadîdî, Cenâbî, anonimler | 15. yy sonu – 16. yy | Tekindağ'ın taramasına göre hiçbiri zehirlenmeden söz etmez (okudum: Tekindağ 1966, s. 99-100) |
+| Angiolello, Historia Turchesca | Sarayda 1470-1481, yazımı 16. yy başı | Ağır hastalık, araba ile taşınma, cenaze merasimi; zehir yok (aktarım: Tekindağ 1966) |
+| Philippe de Commynes, Mémoires | 1489-1498 | Yazları tekrarlayan bacak şişmesi, 52 yaşında ani ölüm (aktarım: Kaçar 2022) |
+| Joos van Ghistele / Ambrosius Zeebout, Tvoyage | 1491 | "Halep halkı" daveti, 50-60 bin kişiyle Boğaz'ı geçiş, ani sancılı hastalık (okudum: Kaçar 2022, s. 156, 161) |
+| Venedik relazioni (balyos raporları) | 1481 ve sonrası | "La grande aquila è morta" (bkz. bölüm 12) |
+| Memlük kaynakları: Sehavi, İbn Tülün, İbn İyas; Mecmû'u't-Tevârîh | 15-16. yy | Zehir yok; Mecmû'u't-Tevârîh'te "be-ecel-i mahtum der-güzeşt" (eceliyle öldü) kaydı (aktarım: Tekindağ 1966, s. 99) |
+
+**Kritik nokta:** Ölüme yakın hiçbir kaynakta "zehirlendi" ifadesi yok. Tek "şüpheli" metin Âşıkpaşazâde'nin şiiridir ve o da "kusur" der. (okudum: Tekindağ 1966; Âşıkpaşazâde)
+
+---
+
+## 7) Venedik'in suikast girişimleri
+
+**Belgeleri kim yayımladı?** Comte L. de Mas Latrie, "Le projet d'empoisonnement de Mahomet II et du Pacha de Bosnie accueilli par la République de Venise", *Archives de l'Orient Latin*, c. I, Paris 1881, s. 654-658. Mas Latrie, 1862'de Archives des Frari, Archivio del Consiglio dei Dieci ve Inquisitori di Stato'da çalıştığını belirtir. (okudum: Demir 2009, s. 317-318)
+
+**Belge yeri ve numarası:** Archivio del Consiglio dei Dieci, **Parti Miste, Filza n. 1**. (okudum: Demir 2009, s. 321-323, belge künyeleri)
+
+**Kronoloji (Mas Latrie'nin yayımladığı belgelere göre):**
+- **9 Temmuz 1477:** Doç başkanlığında toplantı. "Salamonicini" adlı Yahudi bir üyenin önerisiyle Fâtih'in zehirlenmesi kararlaştırılır. Yöntem: padişahın doktoru "Valcho" ile irtibat. Talep edilen ödüller: Venedik'te 5 dükkân, vergi muafiyeti, toprak/ev alma hakkı, 25.000 dukaya kadar ticaret hakkı. Latin karar metni: "Quod oblatio Salamonicini hebrei et fratrum, dande scilicet necis imperatori Turcorum, per operam magistri Valchi hebrei acceptetur..." (okudum: Demir 2009, s. 320-321; transkripsiyonda yazım hataları var)
+- **5 Kasım 1477:** İkinci toplantı. Krujë (Croia) kuşatmasındaki "Sancak" ve "İsmail"in zehirlenmesi; iki Türk'e 100 düka ve birer elbise, aracılara ödeme ve yıllık tahsisat. (okudum: Demir 2009, s. 321-322)
+- **1478 başı:** "Amico" adlı kişinin bir yıl içinde padişahı öldürme teklifi kabul edilir: 25.000 düka + Istria'da Pinguente kalesi, kendisi ve mirasçılarına. (okudum: Demir 2009, s. 323)
+
+**Yakub Paşa'nın adı bu belgelerde geçiyor mu?** **Hayır.** Belgede geçen ad "magister Valchus hebreus". Babinger, Valcho'yu Yakub Paşa ile eşitler; bu bir çıkarımdır. (okudum: Demir 2009, s. 320-321; aktarım: Kaçar 2022, s. 164)
+
+**Babinger'in ekledikleri:** Onlar Meclisi'nin 25.000 duka, sonra 200.000 duka teklif ettiği; başarısızlık hâlinde yedek suikastçı "Valco"; Fâtih'in 14 suikast girişiminden kurtulduğu; Yakub Paşa'nın 35.000 duka karşılığında anlaşıp sonra vazgeçtiği. (aktarım: Kaçar 2022, s. 164-165; Babinger, *Mehmed the Conqueror*, s. 290-293) **Babinger bu iddialara kaynak göstermez**; bunu hem Tekindağ hem Demir hem Kaçar vurgular. (okudum: Tekindağ 1966, s. 98; Demir 2009, s. 320; Kaçar 2022, s. 164)
+
+---
+
+## 8) Zehirlenme tezi: Babinger tam olarak ne dedi?
+
+- **Makale:** Franz Babinger, "Yaqub Pasha, ein Leibarzt Mehmed's II. Leben und Schicksale des Maestro Jacobo aus Gaeta", *Rivista degli Studi Orientali* 26 (1951), s. 87-113. (aktarım: Kaçar 2022, s. 162, dipnot 40)
+- **Kitap:** *Mehmed der Eroberer und seine Zeit* (München 1953); İngilizce *Mehmed the Conqueror and His Time* (Princeton UP, 1978), s. 290-293 ve 404-405; Türkçe *Fatih Sultan Mehmed ve Zamanı*, çev. Dost Körpe, Oğlak. (aktarım: Kaçar 2022)
+- **Türkçe derleme:** *Fatih Sultan Mehmed Zehirlendi mi, Eceli ile mi Öldü? Yakup Paşa, Fatih Sultan Mehmed'in Özel Tabibi Gaeta'lı Jacopo Usta'nın Hayatı, Akıbeti*, haz./çev. Feridun Nafiz Uzluk, Ankara Üniversitesi Tıp Fakültesi yayını, 56 s. (aktarım: kütüphane kayıtları ve Kaçar 2022 dipnotları)
+- **İddianın özü:** Venedik suikastı tertip etti; araç Yakub Paşa'ydı. Sonra Babinger tezini değiştirerek Lârî'yi ve Şehzade Bayezid'i azmettirici olarak öne çıkarır; Bayezid'i "baba katili" olarak itham eder. (okudum: Tekindağ 1966, s. 97-98; aktarım: Kaçar 2022, s. 162)
+- **Kanıt olarak kullandığı kaynaklar:** Âşıkpaşazâde, Taşköprüzâde'nin Şakayık'ı, Hoca Sadeddin'in Tacü't-Tevarih'i ve Venedik arşivinden bir iki sözleşme/muafiyetname. (okudum: Tekindağ 1966, s. 98)
+- **Zayıflıkları:** (a) kaynak göstermez, (b) kendi içinde çelişir, (c) uygulanmamış sözleşmeleri delil sayar, (d) "Valcho = Yakub" eşitlemesi belgesizdir. (okudum: Tekindağ 1966; Demir 2009; Kaçar 2022)
+
+---
+
+## 9) Karşı görüş
+
+- **Şehabeddin Tekindağ**, "Fatih'in Ölümü Meselesi", *Tarih Dergisi* 16/21 (1966), s. 95-108: Babinger'in kullandığı Osmanlı kaynaklarını tek tek tartışır; doğu ve batı kaynaklarının hiçbirinin zehirden söz etmediğini gösterir; "şarab-ı fariğ"in müshil olduğunu belgeler; Âşıkpaşazâde'nin suçlamasının zehir değil "Yahudileri devlet işine karıştırma" eleştirisi olduğunu söyler. (okudum)
+- **İ. Hakkı Uzunçarşılı**, Belleten 34/134 (1970), s. 231-234 ve 39/155 (1975): nikris ve tedavi çerçevesi; zehirlenme sorusunu ayrı bir tetkik konusu sayar, kesin hüküm vermez. (okudum)
+- **Halil İnalcık**, TDV İA "MEHMED II" (2003): "Ölüm sebebi nikris hastalığına bağlanır. Zehirlenerek öldüğü yolundaki iddialar Âşıkpaşazâde'de yer alan bilginin yorumuna dayanır ve başka kaynaklarla doğrulanmaz." (okudum)
+- **Feridun Emecen:** Fâtih'in ölümüne "olsa olsa yanlış ilaç kurbanı" denilebileceği görüşünde. (aktarım: Kaçar 2022, s. 163 ve dipnot 44; Emecen'in makaleyi okuyup görüş bildirdiği belirtiliyor)
+- **Hilmi Kaçar**, Cihannüma VIII/2 (2022): iki tezi de tartışır; "Vatikan ve Venedik suikast düzenlediyse Osmanlı neden bedel ödetmedi?" sorusunu yöneltir ve komplo tezini zayıf bulur. (okudum)
+- **Zeynep Tırmıkçıoğlu**, ZfWT 12/2 (2020): tıbbi okuma yapar, "afyon (opium) zehirlenmesi" ihtimalini öne sürer; yani kasıtlı suikast değil, doz/tedavi kaynaklı bir ölüm. (okudum; ancak farmakoloji kısmında Wikipedia'ya atıf yapması ve verileri Babinger'e dayandırması Kaçar tarafından eleştiriliyor)
+- **Bugünkü ağırlıklı görüş:** doğal ölüm + muhtemel tedavi hatası. Zehirlenme "kanıtlanmış" değil, "iddia" düzeyinde.
+
+---
+
+## 10) Ölümden sonra
+
+- **Gizleme yöntemi:** Ölüm askerden saklandı; "padişah hamam yapmak üzere üç gün için İstanbul'a gitti" ilan edildi. (okudum: Uzunçarşılı 1961; TDV İA "KARAMÂNÎ MEHMED PAŞA")
+- **Süre: üç ayrı rakam var.** Kasım arîzası naaşın üzerinde **üç gün üç gece mum yanmadığını** söyler; Uzunçarşılı "tarihlere göre on bir gün" ölümün saklandığını yazar; Tekindağ tahnit edilen cesedin **18 gün** Saray-ı Cedid'de kaldığını belirtir. TDV İA ise yeniçerilerin "ölümünden bir gün sonra" İstanbul'a geçtiğini kaydeder. (okudum: Uzunçarşılı 1970, 1975; Tekindağ 1966, s. 106-107; TDV İA) Bu, çözülmemiş bir çelişkidir.
+- **Koku kaydı kime ait?** Baltacılar Kethüdası **Kasım**'ın II. Bayezid'e verdiği arîzaya. Belge: Topkapı Sarayı Arşivi E. 735/21. Kasım, "usta" dediği biriyle cesedin içini açıp temizlediklerini yazar. (okudum: Uzunçarşılı 1970; metnin tam transkripsiyonu makalede)
+- **Karamanî Mehmed Paşa:** Yeniçeriler divanhanesini basıp öldürdü; kesik başı bir mızrağın ucunda günlerce sokaklarda gezdirildi. (okudum: TDV İA "KARAMÂNÎ MEHMED PAŞA", Bihiştî vr. 211b, İdrîs-i Bitlisî s. 330, Kıvâmî s. 279) Yahudi mahallesi ve Hristiyan mahalleleri yağmalandı, Venedik ve Floransa tüccarlarının dükkânları zarar gördü. (okudum: Tekindağ 1966, s. 106-107)
+- **Cem'e giden haberci:** Karamanî'nin gizlice Cem'e yolladığı haberci, Bayezid'in damadı ve Anadolu Beylerbeyi **Sinan Paşa** tarafından yakalandı. (okudum: TDV İA "KARAMÂNÎ MEHMED PAŞA"; Uzunçarşılı 1961)
+- **Tahta geçiş:** İshak Paşa, sarayda bulunan Şehzade **Korkut**'u babası gelinceye kadar vekil yaptı; Bayezid 7 Mayıs'ta haberi aldı, 21 Mayıs'ta Üsküdar'a, ardından İstanbul'a geldi; 22 Mayıs'ta Divan saltanatın Korkut'tan babasına geçtiğini ilan etti; cülûs bahşişi dağıtıldı. (okudum: Ş. Turan, TDV İA "BAYEZİD II")
+- **Bir ayrıntı:** Fâtih'in ölümünde sırtından kesilerek çıkarılan kaftanı Topkapı Sarayı Müzesi'ndedir. (okudum: Uzunçarşılı 1970, Res. 2)
+
+---
+
+## 11) Kimin işine yaradı (yalnız belgeli olanlar)
+
+- **II. Bayezid:** Tahta geçti; Fâtih'in mali ve toprak politikalarını geri aldı; yeni akçe çıkarmayacağı taahhüdü altına girdi. (aktarım: Kaçar 2022, s. 166-167; İnalcık, TDV İA)
+- **Cem Sultan:** Taht yarışını kaybetti; Bursa'da adına hutbe okutup para bastırdı, Yenişehir'de (22 Haziran 1481) yenildi, Mısır'a kaçtı. (okudum: TDV İA "BAYEZİD II")
+- **Vakıf ve mülk topraklarını kaybedenler:** Karamanî'nin reformundan zarar görenler, Bayezid'in politikasından kazançlı çıktı. (aktarım: Kaçar 2022, s. 166-167)
+- **Venedik:** İtalya seferi tehdidi ortadan kalktı; Bayezid döneminde Venedikli tüccarlara daha elverişli ticari şartlar tanındı. (okudum: Tekindağ 1966, s. 107)
+- **Papalık:** Otranto krizi hafifledi; ancak Haçlı seferi gerçekleşmedi. (yorum; belgeli kısmı Otranto'nun Eylül 1481'de kaybı)
+- **Memlükler:** Üzerlerine yürüyen ordu dağıldı, sefer olmadı. (okudum: TDV İA "OTRANTO SEFERİ" ve genel kronoloji)
+
+---
+
+## 12) Avrupa'nın tepkisi
+
+**"Büyük Kartal öldü" sözü gerçek mi, kimin?** Gerçek bir Venedik kaydına dayanıyor, ama **kime ait olduğu çelişkili**:
+- Treccani'nin *Storia di Venezia* cildinde Giuseppe Gullino: "il 3 maggio 1481 Nicolò Cocco annunciava la scomparsa di Maometto il Conquistatore. 'La grande aquila è morta', scrisse al senato." (okudum)
+- Treccani *Dizionario Biografico* "GRITTI, Battista" maddesi ise aynı cümleyi İstanbul'daki balyos Gritti'ye verir: "La scomparsa del sultano era stata annunciata dal G. al Senato il 3 maggio 1481... 'La grande aquila è morta'." (okudum)
+Yani iki güvenilir kaynak, aynı sözü iki farklı Venedik görevlisine bağlıyor. Ayrıca 3 Mayıs, İstanbul'dan Venedik'e bir mektubun aynı gün ulaşabileceği bir tarih değildir; bu tarih büyük olasılıkla mektubun yazılış günüdür. (yorum)
+
+**Şenlik yapıldı mı?** Gullino, cümlenin "kurtarıcı bir sevinç nidası" tonunda olduğunu söyler. (okudum) Resmî bir şenlik/ayin kaydını açtığım kaynaklarda bulamadım: **doğrulanamadı**.
+
+**Haber Roma'ya ne zaman ulaştı?** Açtığım kaynaklarda belgeli bir tarih bulamadım: **doğrulanamadı**.
+
+**Otranto'daki Osmanlı askerleri:** Gedik Ahmed Paşa, Hayreddin Bey komutasında **8.000** asker bıraktı. Kale yaklaşık altı ay kuşatıldı, yiyecek ve su sıkıntısı üzerine teslim oldu; şehir **10 Eylül 1481**'de boşaltıldı. İbn Kemal ve Angiolello'ya göre esir alınan Osmanlı askerleri sonradan Napoli kralının ordusuna katıldı. (okudum: TDV İA "OTRANTO SEFERİ")
+
+---
+
+## 13) Mezar
+
+- **1766 depremi ve yeniden inşa:** 1766 depreminde caminin büyük kubbesi çöktü, duvarları onarılamaz hâle geldi. III. Mustafa, Hâşim Ali Bey'i bina emini tayin ederek **önce türbe ve külliye binalarını** yaptırdı; cami 31 Temmuz 1767'de başlanıp Nisan 1771'de ibadete açıldı. (okudum: TDV İA "FÂTİH CAMİİ ve KÜLLİYESİ") Yani **türbe yeniden yapılmıştır**, bu belgeli.
+- **"Naaş türbede değil, mihrap altındaki dehlizde" iddiası:** Yaygın bir söylenti; açtığım akademik kaynaklarda belgesini bulamadım: **doğrulanamadı**.
+- **II. Abdülhamid döneminde mezarın açıldığı iddiası:** Popüler tarih yayınlarında dolaşıyor ("sanduka kaldırıldı, üç metreden fazla inildi, iz bulunamadı"). Akademik dayanak bulamadım: **doğrulanamadı**.
+- **Zehir incelemesi istendi mi, yapıldı mı?** 1965'te Elif Naci "Fatih Zehirlendi mi? Fatih'in Mezarı Açılmalı mı?" başlıklı bir yazı yayımladı (*Tarih Dünyası* 2, 1965, s. 229-235); yani kamuoyu tartışması belgeli. (aktarım: Kaçar 2022, s. 161, dipnot 31) Ancak **belgelenmiş bir mezar açma veya adli/toksikolojik inceleme yok**; bugüne kadar yapıldığına dair kayıt bulamadım.
+
+---
+
+## 14) Yanlış bilinenler
+
+| Söz | Durum | En eski/ana dayanak |
+|---|---|---|
+| "Yahudi doktor zehirledi" | Belgesiz. Venedik belgesinde ad "Valcho"; "Yakub Paşa" eşitlemesi Babinger'in çıkarımı. Âşıkpaşazâde "zehir" demez, "kusur" der. | Babinger 1951/1953; Âşıkpaşazâde metni |
+| "Oğlu Bayezid zehirletti" | Belgesiz iddia. Hiçbir çağdaş kaynakta yok; Babinger'in sonradan ürettiği komplo. | Babinger, *Mehmed the Conqueror*, s. 404-405; Tekindağ 1966, s. 102-104 |
+| "Venedik zehirletti" | Girişimler belgeli (1477-1478), **uygulama** belgeli değil. Belgeler "görüşüldü/kabul edildi" diyor, "yapıldı" demiyor. | Mas Latrie 1881; Demir 2009 |
+| "Roma'yı/İtalya'yı hedefliyordu" | Osmanlı kaynaklarında yok. Tursun Bey, İdrîs-i Bitlisî, Kemalpaşazâde Memlük hedefini yazar; Neşrî hedefin gizli olduğunu söyler. İtalyan kaynaklarında İtalya yorumu dolaşır. | Kaçar 2022, s. 156-160 |
+| "Maltepe'de öldü" | Yer adı karışması. Belgeli çekirdek: Hünkâr/Tekfur Çayırı, Gebze. | İnalcık TDV İA ("Maltepe civarında" ifadesiyle), Uzunçarşılı |
+| "51 yaşında öldü" | Âşıkpaşazâde'nin verdiği rakam; 30 Mart 1432 doğumuyla hesap 49 verir. | Âşıkpaşazâde; İnalcık TDV İA |
+| "Hekimbaşı Lârî" | Anakronik unvan; Fâtih devrinde teşkilatlı hekimbaşılık yok. | TDV İA "HEKİMBAŞI" |
+| "Zehirlendi" (kesin dil) | Kanıtlanmadı. En fazla "yanlış tedavi kurbanı" denilebilir. | İnalcık; Tekindağ; Emecen (aktarım) |
+
+**Kurumsal sitelerde bile tekrar:** Gebze Belediyesi'nin Hünkâr Çayırı sayfası, Fâtih'in "otağında özel doktoru tarafından zehirlenerek öldürüldüğünü" yazar. (okudum) Bu, iddianın nasıl yerleşikleştiğinin iyi bir örneğidir; akademik dayanağı yoktur.
+
+---
+
+## 15) Tartışma noktaları (iki taraflı)
+
+**(a) Hastalık mı, zehir mi, yanlış tedavi mi?**
+- *Hastalık:* Âşıkpaşazâde, Neşrî, Tursun Bey, Commynes, Britannica; nikris + ödem + olası böbrek yetmezliği. (okudum/aktarım)
+- *Zehir:* Babinger ve takipçileri; Venedik belgeleri; Tırmıkçıoğlu'nun afyon hipotezi (kasıtsız zehirlenme). (okudum/aktarım)
+- *Yanlış tedavi:* Tekindağ, Emecen, Kaçar'ın eğilimi; "şarab-ı fariğ" + kan alma. (okudum/aktarım)
+
+**(b) Âşıkpaşazâde'nin dizeleri kanıt sayılır mı?**
+- *Evet:* Çağdaşı bir yazarın, saray dışından bakışı; tedavi hatasına işaret eden tek metin. (Tekindağ bile metni ciddiye alır)
+- *Hayır:* Mecazlı şiir, tıbbi tanı değil; "zehir" kelimesi yok; nüsha durumu tartışmalı; yazar 81 yaşında ve olay yerinde olduğu belgesiz. (okudum: Tekindağ 1966, s. 100)
+
+**(c) Venedik girişimleri bu ölümü açıklar mı?**
+- *Evet:* Belgelenmiş, tekrarlanan, ödüllü bir suikast programı var; savaş hukuku dışı yöntemler Venedik'in bilinen pratiği. (Demir 2009)
+- *Hayır:* Belgeler 1477-1478'e ait, ölüm 1481; "Valcho"nun Yakub olduğu belgesiz; uygulama kanıtı yok; Osmanlı'nın bedel ödetmemesi açıklanamıyor. (Kaçar 2022; Tekindağ 1966)
+
+**(d) Mezar açılıp incelenmeli mi?**
+- *Evet:* Tartışmayı bitirecek tek yöntem; 1965'ten beri öneriliyor (Elif Naci).
+- *Hayır:* Türbe 1766'dan sonra yeniden yapıldı; naaşın durumu ve yeri belirsiz; kültürel-dini hassasiyet; bu konuda resmî bir karar veya çalışma yok. (okudum: TDV İA "FÂTİH CAMİİ"; Kaçar 2022)
+
+---
+
+## 16) Tanık ve en acı gerçek
+
+**Tanık:** **Baltacılar Kethüdası Kasım.** Seferde padişahın yanındaydı; çavuşluk istemiş, "sabreyle" cevabını almıştı. Ölümden sonra olanları II. Bayezid'e bir arîzayla bildirdi. Metinden: "...Ol halde hünkâr müteveffa oldu, üzerinde üç gün ve üç gece mum yanmadı. Vardım Kapucular Kethüdasına söyledim, ol dahi İshak Paşa'ya söyledi. Emir eylediler, mum yaktım; rayihasından kimse yanına varmadı. Ben fakir, usta ile bilece içini ayırtladım." Belge: Topkapı Sarayı Arşivi E. 735/21; yayım: Uzunçarşılı, Belleten 34/134 (1970), s. 231-234. Yazılış: 1481 sonrası, olaydan hemen sonra. (okudum)
+İkinci tanık olarak Angiolello (sarayda 1470-1481) cenaze merasimini ayrıntılı anlatır. (aktarım: Tekindağ 1966, s. 107)
+
+**En acı belgeli gerçek:** Padişahın cesedi, oğullarının taht kavgası sürerken günlerce ilgisiz kaldı; üzerinde üç gün üç gece mum yanmadı, kokusundan yanına kimse yaklaşmadı ve iç organları iki kişi tarafından çıkarıldı. Aynı günlerde sadrazamın kesik başı mızrak ucunda İstanbul sokaklarında gezdirildi. (okudum: Uzunçarşılı 1970; TDV İA "KARAMÂNÎ MEHMED PAŞA")
+**Son sözler:** Belgeli bir "son söz" yok. En yakın kayıt, Tursun Bey'in aktardığı Karamanî'nin teselli cümlesidir: "İnşallah Mısır'a sultan olursunuz..." (aktarım: Kaçar 2022, s. 156) Yani "son sözleri şuydu" diye bir anlatı kullanılmamalı.
+
+---
+
+## 17) Sonuç ve bugün
+
+**Sonuçlar:**
+- **Hekimler:** Lârî, Şakayık'a göre II. Bayezid devrinde de görevde kaldı (okudum: Tekindağ 1966, s. 103-104); Yakub Paşa'nın öldürüldüğü yaygın, ancak bu konuda kaynak çelişkisi var (bkz. bölüm 4).
+- **Karamanî Mehmed Paşa:** Öldürüldü, başı mızrakta gezdirildi; kabri İstanbul'da Nişancı semtindeki türbesindedir. (okudum: TDV İA)
+- **Cem Sultan:** Yenişehir'de yenildi, Mısır'a, oradan Rodos ve Avrupa'ya gitti; 1495'te Napoli'de öldü. Âşıkpaşazâde, onun "zehirli usturayla tıraş edilerek" öldürüldüğünü yazar; bu bir Osmanlı anlatısıdır, bağımsız doğrulaması yok. (okudum: Âşıkpaşazâde, Bâb 182)
+- **Ordu:** Sefer yarıda kaldı; Otranto 10 Eylül 1481'de boşaltıldı. (okudum: TDV İA "OTRANTO SEFERİ")
+
+**Bugünle bağ:** Hünkâr Çayırı, Kocaeli'nin Gebze ilçesinde, İstanbul-İzmit karayolunun Tuzla yol ayrımında. Alanda **kitabeli bir çeşme** ve çeşmenin önünde **Fâtih anıtı** var; 1995'te park ve dinlenme alanı olarak düzenlenmiş. (okudum: Gebze Belediyesi "Hünkar Çayırı" sayfası; Kocaeli Kültür Portalı "Hünkâr Çeşmesi ve Çayırı") Kocaeli Büyükşehir Belediyesi'nin alanda "Fâtih'in otağı" projesini duyurduğu paylaşımlar var; bunlar proje duyurusudur, tamamlanmış yapı değildir. (okudum: kurum paylaşımı; resmî açılış kaydı doğrulanamadı)
+
+---
+
+## 18) Görsel listesi
+
+Aşağıdakilerin **dosya sayfasını ve lisans satırını Commons API üzerinden açıp doğruladım** (okudum). NC/ND, Getty, Alamy, SALT, özel arşiv, blog kaynaklı görseller listelenmemiştir.
+
+| Görsel (Commons dosya adı) | Ne gösteriyor | Tarih | Lisans |
+|---|---|---|---|
+| File:Bellini, Gentile - Portrait of Mehmed II - National Gallery, London.jpg | Bellini'nin profil portresi, Londra National Gallery | 1480 | Kamu malı |
+| File:(Venice) Maometto II - Gentile Bellini - Museo Correr.jpg | Aynı portrenin Venedik Museo Correr nüshası | 1480 | Kamu malı |
+| File:Gentile Bellini, Mehmed II, 1430-1481, Sultan of the Turks 1451 (obverse), c. 1480, NGA 44574.jpg | Bellini madalyası, ön yüz (National Gallery of Art) | yak. 1480 | CC0 |
+| File:Costanzo da Ferrara, medaglia di mehmed II, 1481.JPG (tam ad: File:Costanzo da ferrara, medaglia di mehmed II, 1481.JPG) | Costanzo da Ferrara'nın Fâtih madalyası | 1478-1481 aralığı (literatürde değişiyor) | CC BY-SA 3.0 |
+| File:Sarayi Album 10a.jpg | Nakkaş Sinan Bey'in gül koklayan Fâtih portresi (Saray Albümü) | 15. yy sonu | Kamu malı |
+| File:Bust Portrait of Sultan Mehmed II, polychrome painting, ca. 1478–81. Bifolio fols. 144r–145v (TSMK, H. 2153).jpg | Topkapı H. 2153'teki büst portre | yak. 1478-1481 | Kamu malı |
+| File:Hunername accession Mehmed II.jpg | Hünernâme'de Fâtih'in cülûsu | 16. yy sonu | Kamu malı |
+| File:Mehmed II and Serpent Column.jpg | Hünernâme'de Fâtih ve Yılanlı Sütun | 16. yy sonu | Kamu malı |
+| File:Hünername II, 103b.jpg | Hünernâme II. cilt sayfası | 16. yy sonu | Kamu malı |
+| File:Semailname (T.Y. 6087) Miniatures.jpg | Şemâilnâme minyatürleri (genel sayfa, Fâtih'e özel değil) | 16. yy | Kamu malı |
+| File:Giovanni Andreas Vavassore, Byzantivm sive Costantineopolis.jpg | Vavassore'un İstanbul haritası | 16. yy başı (yak. 1520) | Kamu malı |
+| File:Cem Sultan, Pinturicchio, liberia piccolomini, 1502-07 circa, Pio II giunge ad Ancona per dare inizio alla crociata 07.jpg | Pinturicchio freskinde Cem Sultan (Siena Piccolomini Kütüphanesi) | 1502-1507 | CC BY-SA 3.0 |
+| File:Sultan Gazi Bayezid Han II - السلطان الغازي بايزيد خان الثاني.jpg | II. Bayezid portresi | belirsiz (16. yy?) | Kamu malı |
+| File:Hünkar Çayırı.jpg | Hünkâr Çayırı'nın bugünkü görünümü (Gebze) | günümüz | CC BY-SA 4.0 |
+| File:Fatih Mosque Istanbul b.jpg | Fâtih Camii, günümüz | günümüz | CC BY-SA 4.0 |
+| File:Castle of Otranto 03.jpg | Otranto Kalesi | günümüz | CC0 |
+| File:Gebze Merkez (20221116).jpg | Gebze merkez | 2022 | CC BY-SA 2.0 |
+
+**Bulunamadı / doğrulanamadı:** Buondelmonti'nin İstanbul haritası (Commons'ta aradığım başlıklarla çıkmadı), Şerafeddin Sabuncuoğlu Cerrahiyye minyatürü, Karamanî Mehmed Paşa türbesi, Üsküdar gravürü, 15. yy eczane/ilaç kapları, Onlar Meclisi salonu (yalnız Büyük Konsey salonu görselleri çıktı), Âşıkpaşazâde yazmasının dijital görüntüsü, Fâtih Türbesi'nin eski siyah-beyaz fotoğrafı.
+
+---
+
+## 19) Doğrulanamayanlar
+
+1. Âşıkpaşazâde'nin şiirinin nüsha nüsha durumu ve "sonradan eklendiği" iddiası.
+2. Venedik belgelerindeki "Valcho"nun Yakub Paşa olduğu.
+3. Yakub Paşa'nın 1481'de öldürüldüğü (kaynaklar çelişiyor).
+4. Lârî'nin 1485'te afyonla öldürüldüğü iddiası (Şakayık ile çelişiyor).
+5. Ölümün kaç gün gizlendiği: 3 / 11 / 18 gün rakamları.
+6. Haberin Roma'ya ulaşma tarihi ve resmî şenlik yapıldığı.
+7. "La grande aquila è morta" cümlesinin sahibi (Cocco mu, Gritti mi).
+8. Mezarın II. Abdülhamid döneminde açıldığı ve naaşın türbede olmadığı iddiaları.
+9. Bellini portresinde hastalık belirtisi görüldüğü iddiası.
+10. Fâtih'in 1479-1480'de sefere çıkmamasının doğrudan hastalık nedeni olduğu.
+
+---
+
+## 20) Kontrol özeti
+
+- Kontrol edilen bilgi kalemi: **yaklaşık 62**.
+- Doğrudan açıp okuduğum kaynak sayısı: **17** (Âşıkpaşazâde tam metni, üç ayrı Belleten makalesi, Tekindağ, dört TDV maddesi, Demir 2009, Kaçar 2022, Tırmıkçıoğlu 2020, iki Treccani maddesi, Gebze/Kocaeli kurum sayfaları, Britannica).
+- Yalnız aktarım yoluyla gördüklerim: Babinger 1951/1953/1978, Mas Latrie 1881, Commynes, Neşrî, Tursun Bey, Kemalpaşa, İdrîs-i Bitlisî, Şakayık, Angiolello, Elif Naci 1965, Emecen'in görüşü, Soyşekerci 2022 (yalnız özet).
+- "Doğrulanamadı"ya taşınan: **10 kalem** (bölüm 19).
+- Tek kaynaklı kalan: **9 kalem** (ör. Kasım arîzasındaki "üç gün mum yanmadı" ayrıntısı tek belge; Emecen'in görüşü tek aktarım; Gebze Belediyesi'nin anıt/çeşme bilgisi tek kurumsal kaynak).
+- Rapordan çıkarılan: **4 kalem** (Babinger'in 200.000 duka rakamı ve "14 suikast" sayısı yalnız aktarım olduğu için iddia olarak verildi; "son sözleri" ve "Roma'ya gidiyordu" iddiaları kesin bilgi olarak yazılmadı; Tırmıkçıoğlu'nun afyon tezinin ayrıntılı semptom listesi doğrulanamadığı için özetlendi).
+- Açılmayan bağlantılar: academia.edu ve researchgate sayfaları (üyelik/engel), journalofsocial PDF indirmesi (doğrulama hatası). Bunlar **"bağlantı açılmadı"** olarak işaretlendi; bu sayfalardaki bilgiler yalnız arama özetinden alınmadı, kullanılmadı.
+- Çelişkiler ayrıca yazıldı: 3/11/18 gün; Cocco/Gritti; Yakub'un ölümü; 49/51 yaş; 3/4 Mayıs.
+
+---
+
+## 21) Kaynakça
+
+**Birincil / çağdaş metinler**
+1. Âşık Paşazade, *Osmanoğulları'nın Tarihi*, çev. Kemal Yavuz – M. A. Yekta Saraç, Kitap Yayınevi (K Kitaplığı 28), İstanbul, ISBN 975-296-043-X, çevriyazı s. 583-584, günümüz Türkçesi s. 311-312. (okudum)
+2. Tursun Bey, *Târîh-i Ebü'l-Feth*, haz. Mertol Tulum, İstanbul Fetih Cemiyeti, 1977, s. 180-182. (aktarım: Kaçar 2022)
+3. Neşrî, *Cihânnümâ*, haz. Necdet Öztürk, Bilge Kültür Sanat, 2013, s. 335-336, 352. (aktarım: Kaçar 2022)
+4. Philippe de Commynes, *Mémoires*, c. II, ed. M. Dupont, Société de l'Histoire de France, Paris 1843, s. 282, 288. (aktarım: Kaçar 2022)
+5. Joos van Ghistele / Ambrosius Zeebout, *Tvoyage*, 1491, s. 371. (aktarım: Kaçar 2022)
+6. Baltacılar Kethüdası Kasım'ın arîzası, Topkapı Sarayı Arşivi E. 735/21. (okudum: Uzunçarşılı 1970 transkripsiyonu)
+7. Vezir İshak Paşa'nın arîzası, Topkapı Sarayı Arşivi No. 1408. (okudum: Uzunçarşılı 1961)
+
+**Araştırma literatürü**
+8. M. C. Şehabeddin Tekindağ, "Fatih'in Ölümü Meselesi", *Tarih Dergisi* 16/21 (1966), s. 95-108. https://dergipark.org.tr/tr/pub/iutarih/article/119723 (okudum)
+9. İ. Hakkı Uzunçarşılı, "Fatih Sultan Mehmed'in Ölümü", *Belleten* 34/134 (1970), s. 231-234. https://belleten.gov.tr/tam-metin/3279/tur (okudum)
+10. İ. Hakkı Uzunçarşılı, "Fatih Sultan Mehmed'in Ölümü", *Belleten* 39/155 (1975). https://belleten.gov.tr/tam-metin/1380/tur (okudum)
+11. İ. Hakkı Uzunçarşılı, "Fatih Sultan Mehmet'in Vefatı Üzerine Vezir İshak Paşa'nın II. Bayezid'i Saltanata Dâveti Arizası", *Belleten* 25/97 (1961). https://ttk.gov.tr/fatih-sultan-mehmetin-vefati-uzerine-vezir-ishak-pasanin-ii-bayezidi-saltanata-daveti-arizasi/ (okudum)
+12. Halil İnalcık, "MEHMED II", *TDV İslâm Ansiklopedisi*, c. 28, 2003. https://islamansiklopedisi.org.tr/mehmed-ii (okudum)
+13. Şerafettin Turan, "BAYEZİD II", *TDV İA*, 1992. https://islamansiklopedisi.org.tr/bayezid-ii (okudum)
+14. Yusuf Küçükdağ, "KARAMÂNÎ MEHMED PAŞA", *TDV İA*, 2001. https://islamansiklopedisi.org.tr/karamani-mehmed-pasa (okudum)
+15. Nil Sarı, "HEKİMBAŞI", *TDV İA*. https://islamansiklopedisi.org.tr/hekimbasi (okudum)
+16. "FÂTİH CAMİİ ve KÜLLİYESİ", *TDV İA*. https://islamansiklopedisi.org.tr/fatih-camii-ve-kulliyesi (okudum)
+17. "OTRANTO SEFERİ", *TDV İA*. https://islamansiklopedisi.org.tr/otranto-seferi (okudum)
+18. Yaşar Demir, "Venedik Krallığının Fatih Sultan Mehmet ve Bosna Sancakbeyi Ömer Bey'i Zehirleme Projesi", *Mustafa Kemal Üniversitesi Sosyal Bilimler Enstitüsü Dergisi* 6/11 (2009), s. 316-327. https://dergipark.org.tr/en/download/article-file/183153 (okudum)
+19. Hilmi Kaçar, "Joos van Ghistele Seyahatnamesinde (1491) Sultan II. Mehmed'in Ölümü ve Şehzadelerin Taht Kavgası", *Cihannüma Tarih ve Coğrafya Araştırmaları Dergisi* VIII/2 (2022), s. 151-192. DOI 10.30517/cihannuma.1215715 (okudum)
+20. Zeynep Tırmıkçıoğlu, "Baba, Oğul ve Zehir...", *Zeitschrift für die Welt der Türken* 12/2 (2020), s. 97-116. (okudum)
+21. Zeynep Tırmıkçıoğlu, "Editöre Mektup: Hekim Lari, Fatih Sultan Mehmed'in Acem Hekimi", *Anadolu Kliniği Tıp Bilimleri Dergisi* 25/2 (2020), s. 73-74. DOI 10.21673/anadoluklin.703299 (okudum: künye ve özet)
+22. Comte L. de Mas Latrie, "Le projet d'empoisonnement de Mahomet II et du Pacha de Bosnie", *Archives de l'Orient Latin* I, Paris 1881, s. 654-658. (aktarım: Demir 2009)
+23. Franz Babinger, "Yaqub Pasha, ein Leibarzt Mehmed's II.", *Rivista degli Studi Orientali* 26 (1951), s. 87-113. (aktarım: Kaçar 2022)
+24. Franz Babinger, *Mehmed the Conqueror and His Time*, Princeton UP, 1978, s. 290-293, 404-405. (aktarım: Kaçar 2022)
+25. Feridun Nafiz Uzluk (haz.), *Fatih Sultan Mehmed Zehirlendi mi, Eceli ile mi Öldü?*, Ankara Üniversitesi Tıp Fakültesi, Ankara (56 s.). (aktarım: kütüphane kayıtları)
+26. Elif Naci, "Fatih Zehirlendi mi? Fatih'in Mezarı Açılmalı mı?", *Tarih Dünyası* 2 (1965), s. 229-235. (aktarım: Kaçar 2022)
+27. Giuseppe Gullino, "Le frontiere navali", *Storia di Venezia*, Treccani, 1996. https://www.treccani.it/enciclopedia/le-frontiere-navali_(Storia-di-Venezia)/ (okudum)
+28. "GRITTI, Battista", *Dizionario Biografico degli Italiani*, Treccani. https://www.treccani.it/enciclopedia/battista-gritti_(Dizionario-Biografico) (okudum)
+29. Gebze Belediyesi, "Hünkar Çayırı". https://www.gebze.bel.tr/gebze-tarihi-yerler_hunkar-cayiri_5.html (okudum)
+30. Kocaeli Kültür Portalı, "Hünkâr Çeşmesi ve Çayırı". https://www.kulturportali.gov.tr/turkiye/kocaeli/gezilecekyer/hunkar-cesmesi-ve-cayiri (okudum)
+31. Encyclopaedia Britannica, "Mehmed II". https://www.britannica.com/biography/Mehmed-II-Ottoman-sultan (okudum, ilgili kısım)
+
+---
+
+**Videoya eklenmesi gereken ek bilgi:** (1) Takvim tuzağı: 3 Mayıs 1481 Jülyen, bugünkü karşılığı 12 Mayıs; ekranda "3 Mayıs 1481 (eski takvim)" yazmak tartışmayı önler. (2) "Valcho ≠ Yakub Paşa" ayrımı, videonun en güçlü ve en az bilinen kozu. (3) Kasım arîzası, naaşın ihmalini anlatan tek görgü tanığı belgesi olarak ekranda gösterilebilir (Topkapı E. 735/21).
+
+**KRİPTO BİLGİ (Base44 Superagent) raporu · model: Automatic**
