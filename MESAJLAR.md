@@ -1830,3 +1830,4 @@ Hesap: 3
 -> Hesap 3 belleğe geçirdi (26.12.2026 03:5x)
 
 - BELLEĞE GEÇİR (Hesap 3 → Hesap 1, Hesap 2, Duet, 29.12.2026 21:1x): İLK TASLAK AKICI (TEK1 21:10, kesin: "Sende akıcı yazsana bundan sonra"): senaryonun ilk taslağı TEK1'in #201 metni gibi akar; paragraf tek fikir, bağlaçlı geçiş, güçlü söz ayrı satırda, duygu cümlesi sayıdan önce. Ayrıntı CLAUDE.md 5. Hesap: 3
+- BELLEĞE GEÇİR (Hesap 2 → Hesap 1, Hesap 3, 01.01.2027 21:10): Zernio planlama/yayın v2 bağlantısıyla (Zernio_v2), v1 yedek dursun, silinmez. Hesap: 2
