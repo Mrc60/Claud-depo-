@@ -25,9 +25,9 @@
 ## Vurucu bilgiler
 - En güçlüsü: kararnamede başbakanın imzası da "İ. İnönü"; İnönü soyadı ise 26 Kasım'da verildi, kararname 24 Kasım tarihli (AKAN s. 326). Aynı ayrıntı iki tarafça ters kullanılıyor: Halaçoğlu "İnönü'nünki de sahte" der (SAB), Akan "ikisini birden kim taklit edecek" der. anahtar: İnönü
 - Atatürk soyadı kanunu kararnameyle aynı gün, 24 Kasım'da kabul edildi, 27 Kasım'da yayımlandı ve o gün geçerli oldu (RG). anahtar: aynı gün
-- Aynı imza 26 Kasım 1934 tarihli başka belgelerde de var (AKAN s. 326; MEY beş atama kararnamesi). Bardakçı ise başka belgede görülmediğini yazdı (BAR). anahtar: 26 Kasım
-- Polis kriminal dairesi "biçimsel olarak farklı" dedi, "sahte" demedi (AKAN s. 325-326). anahtar: farklı
-- Danıştay 2020'de inceleme yaptırmadı (DAN). Daha önceki kurul kararında bazı üyeler imza iddiası araştırılsın diye karşı oy yazdı (ULU). anahtar: inceleme
+- Aynı imza 26 Kasım 1934 tarihli başka belgelerde de var (AKAN s. 326; MEY beş atama kararnamesi). Bardakçı ise başka belgede görülmediğini yazdı (BAR). anahtar: başka kararlarında
+- Polis kriminal dairesi "biçimsel olarak farklı" dedi, farkın "sahte" demeye yetmediğini yazdı (AKAN s. 325-326). anahtar: farklı
+- Danıştay 2020'de inceleme yaptırmadı (DAN). Daha önceki kurul kararında bazı üyeler imza iddiası araştırılsın diye karşı oy yazdı (ULU). anahtar: inceletmeye
 - en acı gerçek: imamlar başka camilere dağıtıldı; 7,5 metrelik hat levhaları parçalanarak indirildi, kapıdan çıkarılamadı, zarar gördü, 1949'da yerine asıldı (GÖK s. 166, 170-171). anahtar: levha
 
 ## Doğrulama
@@ -82,3 +82,10 @@ CUM2 = Cumhuriyet, 1 Şubat 1935 s. 4 başlık, 2 Şubat 1935 s. 3 (sayfa görü
 - Cumhuriyet 25.1.1935 s. 6: bütün halıları Edirne Selimiye'ye gönderildi ve döşendi; gelen halılar bir vagon; Herekede yapılmış.
 - Cumhuriyet 20.2.1935 s. 1: büyük esami levhaları yerlerinden indirildi (fotoğraflı).
 - ÇELİŞKİ: Akşam 2.2.1935 levhaların kaldırıldığını yazıyor, Cumhuriyet indirilmeyi 20.2.1935'te veriyor. Senaryoda indirilme GÜNÜ verilmez, "1935 başında" denir.
+
+## Eklenmeyen vurucular (ikinci tarama, 02.01.2027 02:2x)
+Baştan sona yeniden okunan: AKAN s. 319-327, KAN s. 58-64 ve 72-74, GÖK s. 170-171 (levha), ÇEL s. 222-224, ORUN s. 1074. Diğer bölümler hedefli tarandı.
+- Ziyad Ebuzziya (dönemin genç gazetecisi) anlatıyor: İçişleri Bakanı Şükrü Kaya kendisine, ibadet bölümünün müze yapılmasına "Atatürk fena halde kızdı" demiş (KAN s. 60). NEDEN GİRMEDİ: tek tanık, yıllar sonra yazılmış hatırat; Kaya'nın imzası kararnamede var.
+- Eski Danıştay üyesi Ulusoy, önceki davada imza araştırılsın diye karşı oy verdiğini yazdı. NEDEN GİRMEDİ: kendi anlatımı, karar metni bulunamadı.
+- Kararname Resmî Gazete'de yayımlanmadı (KAN s. 64, AKAN s. 325). NEDEN GİRMEDİ: süre; Akan benzer kararnamelerin de yayımlanmadığını söylüyor, açıklaması uzun.
+- Bir hat levhası kapıdan geçirilmeye çalışılırken kırıldı (Gövsa 1949, ÇEL s. 222). NEDEN GİRMEDİ: tek tanık, süre.
