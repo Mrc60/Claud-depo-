@@ -477,3 +477,9 @@ Not: Hong Kong gazetesi (4.8.1938) ve Ankara suşunun bugünkü aşının atası
 4. ChatGPT 7 — nüsha farkını öne çıkardı; Venedik belgesini 1471 sandı, Kasım'ı geçiştirdi
 5. Perplexity 5,5 — "Yakub Paşa öldürüldü"yü doğrulanmış bilgi saydı (kaynaklar çelişiyor), blog ve Wikipedia kullandı, Floransa vaadini Mas Latrie belgesi sandı (Babinger'in sözü)
 Not: Sakız'dan 1481 tarihli mektup ("eski hastalık") ve Milano elçilerinin "iyi haber" mektubu hiçbir raporda yok; Claude buldu.
+
+## #206 Ali Şükrü Bey (01.01.2027, 4 rapor)
+1. Genspark 9,5 — tutanakları açmış, oylama 89/36/3, takrir sahibi, "Giresunlular aleyhine konuştu" anlatısının zayıflığı; tutanakla karşılaştırdıklarım doğru çıktı
+2. Base44 8,5 — birincil alıntılar doğru, yardım kanununun çıkmadığını buldu; hata: içki yasağı teklifini ve Ziya Hurşid'in Trabzon suikastı sözünü "bulamadım" dedi (ikisi de var)
+3. ChatGPT 6,5 — ihtiyatlı, tezi okumuş; tutanakları açamadı, aile yardımının sonucunu bilemedi; rapora ilgisiz site görselleri gömdü
+4. Perplexity 4,5 — yardım "kanunlaştı, ödendi" dedi (tutanak tersini gösteriyor), ceset "ertesi gün bulundu" dedi (1 Nisan), "eli silahında" cümlesini sorgulamadı
