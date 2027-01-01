@@ -1,3 +1,4 @@
+- #205: ilk Zernio kaydında TikTok "uploading", Facebook "processing"de takıldı (19:50-20:16). ONAY 205 yeniden yayın: TEK1 01.01.2027 20:15 "Yayınla hemen tiktok ve fb" + kart "Sil ve hemen yayınla". Eski kayıt 6b37c3ad silindi; yeni: FB 6b37df576bcf242522ff7b0d, TikTok 6b37dfcee3d8304cadbc784b. YT, IG, Pinterest yayında. Çift çıkarsa fazlası silinecek. Hesap: 3
 - ONAY 206 senaryo v2 KESİN: TEK1 01.01.2027 20:12 "Onaylıyorum" (senaryo v2 kartı). Ses v2 metniyle bekleniyor. Hesap: 3
 - ONAY 206 senaryo kısaltma: TEK1 01.01.2027 20:09 "Senaryoda fazlalık uzatma önemsiz bir şeyler varsa kaldır". v2 yazıldı, onay bekliyor; v1 arastirma/206_senaryo_v1.txt. Hesap: 3
 - #206 görsel tur 1b: Commons araması yoğun, kategoriler üzerinden 32 dosya seçildi, indirme başladı (19:5x). Hesap: 3
