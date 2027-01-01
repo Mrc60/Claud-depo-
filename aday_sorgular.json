@@ -1,20 +1,18 @@
 {
- "bolum": 205,
+ "bolum": 206,
  "min_w": 450,
- "sorgular": [],
+ "sorgular": [
+  "Ali Şükrü Bey",
+  "Topal Osman",
+  "Giresun militia Mustafa Kemal guards",
+  "Mustafa Kemal Çankaya 1923",
+  "Grand National Assembly Ankara 1923",
+  "Hüseyin Avni Ulaş",
+  "Rauf Orbay 1923",
+  "Ankara railway station 1923",
+  "Trabzon 1923",
+  "Giresun 1920s"
+ ],
  "incele": [],
- "indir": [
-  {
-   "file": "File:Sieben weise Meister, Dirmstein 1471 Seite 55r.jpg",
-   "ad": "205_t4_13"
-  },
-  {
-   "file": "File:Vue de Venise (détail), par Erhard Reuwich, 1486.jpg",
-   "ad": "205_t4_31"
-  },
-  {
-   "file": "File:Venedig, Vedute Erhard Reuwichs in Peregrinationes in terram sanctam, Mainz 1486.jpg",
-   "ad": "205_t4_30"
-  }
- ]
+ "indir": []
 }
