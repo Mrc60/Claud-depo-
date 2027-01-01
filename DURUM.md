@@ -1,3 +1,4 @@
+- 02.01.2027 02:0x #207: araştırma kapısı 0 hata, görsel 33 aday / 19 kullanılabilir. Senaryo onayı kartla soruldu, cevap bekleniyor; senaryo BAŞLAMADI. Hesap: 3
 - 02.01.2027 01:4x #207: doğrulama 3. tur bitti (asıl kararname fotokopisi, dönem gazeteleri, savcının sözü). Görsel: 1. taramada 7 sorgu cevapsız kaldı (Commons meşgul), tekrar gönderildi. Gazete kesitleri assets/yedek/207_aday. Hesap: 3
 - ONAY 207 kalan doğrulama + görsel taraması: TEK1 02.01.2027 00:2x kart "Başka rapor gelecek" (kartta: raporlar gelince doğrulama ve tarama başlar); 01:05 Genspark ve Superagent raporları geldi. 2. tur: Emniyet yazısı ve İnönü soyadı haberi asıl kaynaktan okundu. Hesap: 3
 - 02.01.2027 00:2x #207: TEK1 kart "Başka rapor gelecek" → doğrulama ve görsel taraması BAŞLATILMADI, diğer raporlar bekleniyor. Hesap: 3

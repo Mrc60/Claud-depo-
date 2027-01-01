@@ -1,5 +1,12 @@
 # #207 Ayasofya'yı müze yapan kararnamedeki imza sahte mi?
 
+## Görsel özeti (02.01.2027 02:0x)
+- Aday 33 | kullanılabilir 19: 9 yeni dönem fotoğrafı (8 gazete + 1 stereo kart), 4 günümüz renkli (TEK1 onayı gerekir), 6 belge/haber kesiti (videoda en fazla 2) | elenen 5 (sahte sanılabilecek yeniden dizilmiş kararname, 180 px Özmen, 310 px 1937, Fortepan = #110 tekrarı, yemek kitabı sayfası) | büyük boy bakılmamış 9 (Commons günümüz renkli).
+- Depo: Ayasofya tekrar adayları #044, #105, #110, #121, #127; İsmet Paşa portreleri #096, #105, #161 (tekrar onayı gerekir).
+- Gereken: ~90 sn metin için ~18 sahne. Yeni 9 + günümüz 4 + belge 2 = 15; kalan ~3 sahne tekrarla ya da yeni aramayla.
+- Commons'ta 6 sorgu iki turda da cevapsız kaldı (site meşgul): Whittemore, mozaik, İnönü 1934/1935, Danıştay. "Yok" denemez.
+- Dosyalar: assets/yedek/207_aday
+
 ÖZET (02.01.2027, 1. tur): 2 rapor geldi (ChatGPT, Perplexity). Görsel taranmadı; depoda eski bölümlerden 13 Ayasofya dosyası var (#044, #084, #105, #110, #121, #127; hepsi tekrar sayılır). Kaynakların bir kısmı Claude tarafından açıldı; açılamayanlar aşağıda.
 
 ## Kaynaklar
@@ -69,3 +76,9 @@ CUM2 = Cumhuriyet, 1 Şubat 1935 s. 4 başlık, 2 Şubat 1935 s. 3 (sayfa görü
 - COMMONS "The decree of Turkish goverment..." GÖRSELİ ASIL BELGE DEĞİL: modern yazı tipiyle yeniden dizilmiş kopya, videoda kullanılmaz. Asıl daktilo belgenin arşiv mühürlü fotokopisi KAN s. 73-74.
 - ÇİFT İMZA SORUSU: AKAN'a göre İnönü soyadını 26 Kasım'da aldı, öncesinde "İsmet" diye imzalıyordu. Kararname 24 Kasım tarihli ama altında "İnönü" yazıyor. Yani tarih sorunu sadece Atatürk'ün imzasında değil. Sebep kanıtlı değil (sonradan imzalanma ihtimali yorumdur, söylenirse "olabilir" değil "iki taraf farklı açıklıyor" diye).
 - GAZETE ARŞİVİ 1935 adresi: gün tek haneli ve başında sıfır yok (..._1935_subat_2_.pdf); 1934 tesrinisani iki haneli.
+
+## 4. tur: dönem gazetesi (ben okudum, sayfa görüntüsü)
+- Akşam 10.12.1934 s. 3: Ayasofya "dünden itibaren müzeler idaresine geçti"; Evkaf ile devir teslim yapılıyor, "Bizans müzesi" olacak.
+- Cumhuriyet 25.1.1935 s. 6: bütün halıları Edirne Selimiye'ye gönderildi ve döşendi; gelen halılar bir vagon; Herekede yapılmış.
+- Cumhuriyet 20.2.1935 s. 1: büyük esami levhaları yerlerinden indirildi (fotoğraflı).
+- ÇELİŞKİ: Akşam 2.2.1935 levhaların kaldırıldığını yazıyor, Cumhuriyet indirilmeyi 20.2.1935'te veriyor. Senaryoda indirilme GÜNÜ verilmez, "1935 başında" denir.
