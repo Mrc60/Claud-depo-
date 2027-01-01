@@ -33,7 +33,12 @@
 - en acı gerçek: İstanbulu fetheden padişahın naaşı başında üç gün üç gece mum yanmadı, kokudan yanına kimse varmadı (UZY, UZB; ikisi de Kasım'ın dilekçesine dayanır) | anahtar: mum
 
 ## Eklenmeyen vurucular
-- (senaryo yazılınca doldurulacak) Adaylar: Sakız'dan 15 Mayıs 1481 tarihli mektup ölümü "eski bir hastalığa" bağlıyor (LOM); Milano elçileri ölümü "bütün Hristiyanlık için iyi ve hayırlı haber" diye yazdı (LOM); "Büyük kartal öldü" (GUL açılamadı, açılmadan kullanılmaz); II. Abdülhamid kabre heyet indirdi (EYI).
+- Kasım ve ustası naaşın iç organlarını çıkarıp temizledi (UZY): çok ağır ayrıntı.
+- Babinger önce Venedik'i, sonra oğlu Bayezid'i suçladı (TEK, KAC, ERD): hikâyeyi dağıtıyor.
+- İshak Paşa, Bayezid'e 20-30 ulak gönderdi, hiçbiri dönmedi (UZB): süre.
+- Milano elçileri ölümü "bütün Hristiyanlık için iyi haber" diye yazdı (LOM): tek kaynak.
+- II. Abdülhamid kabre heyet indirdi (EYI): tek kaynak, belge künyesi yok.
+- "Büyük kartal öldü" sözü: kaynağı açılamadı.
 
 ## Doğrulama
 | iddia | kaynak 1 | kaynak 2 | durum |
