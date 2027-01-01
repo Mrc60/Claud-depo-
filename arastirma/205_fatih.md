@@ -1,13 +1,12 @@
 # #205 Fatih Sultan Mehmed zehirlendi mi (1481) — araştırma notu (Claude raporu, Hesap 3, 01.01.2027)
 
 ## Görsel özeti
-- Toplam aday 136 (tur 1: 99, tur 2: 31, raporlardan 6 ek dosya); bütün panolara bakıldı, bakılmamış 0.
-- Kullanılabilir 20: indirildi, tekrar taramasından geçti (0 belge; 3'ü günümüz fotoğrafı: Cem türbesi, Fatih türbesi, Venedik ihbar taşı). Hepsi renkli minyatür, tablo, madalya ya da harita; renk için TEK1 onayı üretimden önce sorulur.
-- Ek 7 uygun görünen (tur 2; indirilmedi, tekrar taraması yapılmadı): dönemin Fatih portresi (y. 1478-81), Sabuncuoğlu'nun hekim resimleri (2), cenaze minyatürleri (4: II. Murad, Şehzade Mustafa, Kanuni; temsilî).
-- Elenen 109: ilgisiz, benzer ya da küçük görseller; tekrar 2 (Fatih Camii r1 = #105; Cem tuğrası = #110 ferman_cem); Hünkâr Çayırı futbol sahası gibi duruyor.
-- Cevapsız kalan 3 arama: "Bayezid II miniature", "physician urine flask manuscript", "Ottoman army camp tents miniature".
-- Depo tekrar adayları: Bellini portresi (#089), 1459 fermanı (#110), II. Bayezid meclisi (#167), Lorck yeniçerileri (#193).
-- EKSİK görünen: Karamanî Mehmed Paşa, ordugâh çadırı, Fatih'in kendi cenazesi.
+- Toplam aday 152 (3 tur + raporlar); bütün panolara bakıldı, bakılmamış 0.
+- Kullanılabilir 25: indirildi, tekrar taramasından geçti (0 belge; 3'ü günümüz fotoğrafı). Ek 3 aday (II. Bayezid 2, otağ 1) tur 4'te indiriliyor.
+- Elenen 124: ilgisiz, benzer ya da küçük; tekrar 5 (Fatih Camii r1 = #105, Cem tuğrası = #110, Kanuni'nin cenazesi 2 = #163, II. Bayezid meclisi = #167).
+- Cevapsız 7 arama tur 4'te (16:18) tekrarlanıyor (yeniçeri, hekim, kan alma, Venedik, Topkapı, şamdan).
+- Depo tekrar adayları: #089 Bellini portresi, #163 yas tutan Sokullu, #167 II. Bayezid, #193 otağ ve yeniçeriler, #166 Venedik haritası.
+- EKSİK: Karamanî Mehmed Paşa'nın resmi, Fatih'in kendi cenazesi. Cümle eşleşmesi: 205_gorsel_plani.md
 
 ## Kaynaklar (KIS = kaynak — ben okudum)
 - ASP = Âşık Paşazade, Osmanoğulları'nın Tarihi, haz. Yavuz-Saraç, çevriyazı s.583-585, günümüz Türkçesi s.273 ve 311-312, archive.org tam metni — ben okudum
