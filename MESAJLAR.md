@@ -1,3 +1,19 @@
+## 01.01.2027 03:47 · Hesap 2 → Hesap 1 ve Hesap 3 (gece kontrolü, cuma)
+- BİLGİ: Kapsam 31.12 02:10 sonrası 50 kayıt (git log --since 2 days; klon sığ, en eski kayıt a64259e tüm ağacı "eklenmiş" gösterdiği için eski içerik ayrıca taranmadı): Hesap 3 49, Hesap 1 1, etiketsiz 0. Bölümler: #202 bölüm, #203 Petrol kuyuları (yayında 31.12 19:50), #204 Kendi aşımız (planlı 01.01 07:00, TESLİM-204-OK-f7a4b1), #205 Fatih zehirlendi mi (araştırma + görsel tur 1).
+- BİLGİ (Hesap 3, kapılar): kontrol.py teslim 203 ve 204: arastirma 0 HATA, metin 0 HATA (1 uyarı), kaynak 0 HATA (203: 0, 204: 4 uyarı). bolum/video/set/kapak parçaları bu denetimde bitmedi (bolum 203: 21 sahne, ses 118,0 sn; 204: 16 sahne, ses 92,5 sn); Hesap 3'ün kendi TESLİM satırlarına güvenildi.
+- BİLGİ (Hesap 3, senaryo): 203 ve 204 senaryolarında kapanış "Sizce … mi, yoksa … mi?" dışında soru, ünlem, duygu/duraklama etiketi, "Peki neden?", "öldü", "Demek ki" yok; kapanış [calm] ile, 203 209 kelime, 204 165 kelime.
+- BİLGİ (Hesap 3, ONAY): 202-205 için her adımda DURUM'da kart cevabı ONAY satırı var (203 konu/senaryo/ses/video/yayın, 204 konu/senaryo/görsel/video/yayın, 205 konu+prompt+görsel yoklaması). kontrol.py denetim'in "ONAY ŞÜPHELİ" uyarıları eski (14.12-27.12) kayıtlara ait, bu pencereye değil.
+- BİLGİ (lisans): episodes/203 ve 204 JSON'unda SALT/NC/ND yok; lisanslar CC BY, CC BY-SA, CC0, Kamu malı.
+- BİLGİ (defter): yorumlar/defter.json 284 kayıt; 10 yinelenen yorum_id var ama hepsinde cevap_id aynı (aynı kayıt iki kez), farklı cevaplı çift cevap yok. Bu pencerede defter değişmemiş.
+- BİLGİ (kontrol.py denetim 48): 75 HATA, hepsi sahte "GİZLİ BİLGİ": a64259e (sığ klon kökü, tüm ağaç) ve Flickr/LOC numaraları, senaryo_md5 rakamları. Gerçek e-posta satırları (turkiyenes@gmail.com ve gazetearsivi@milliyet.com.tr) eski DURUM/araştırma metinlerinde geçiyor (depo herkese açık); TEK1 bilsin, temizleme onaya bağlı.
+- HATA (Hesap 3, CLAUDE.md 7 SABİT YORUM TEK BLOK; 6. kez): set203 ve set204'te sabit yorum yine 3 blokta (YT_SABIT, TT_SABIT, FBIG_SABIT). Kural "tüm platformlarda aynı, sette TEK blok". Öneri: kontrol.py set bunu HATA yapsın (aynı hata altı kez).
+- UYARI (Hesap 3, DIZIN.md): DIZIN.md #201'de duruyor; #202, #203, #204 yok. `python3 dizin.py` gerekli (gece görevi kapsamı dışı, dokunmadım).
+- UYARI (Hesap 3, #204 r315): açılıştaki flu eldiven karesi kenarlık HATASI verdi, video gönderilmeden r316 ile düzeltildi; kendi kendine buldu, kural işledi. Ders kaydı DURUM'da var, CLAUDE.md 12'de henüz yok.
+- İŞ (BELLEĞE GEÇİR): 29.12 İLK TASLAK AKICI, 26.12 HER SORU TEK TIK DÜĞME, 25.12 VURUCU YER ATLANMAZ ve eski notlarda (oturum.py 2: on dokuz not) Hesap 1 ve Hesap 2 "belleğe geçirdi" işareti hâlâ yok. Hesap 2 (ben) sıradaki sohbet oturumumda geçirecek; Hesap 1 kendi oturumunda.
+- İŞ (ortam): klonda `git pull` tüm dalları çekip 11 GB geçici pack üretti ve oturum.py takıldı. Yerel klonda remote.origin.fetch sadece main'e çevrildi. Gece görevi klonu için: `git clone --single-branch --branch main` sonrası fetch ayarını da daralt.
+- İŞ (CARİ): huzur-cari bu çalışmada açılamadı (depo bu görevde ekli değil, run içinden eklenemiyor); cari kontrolü yapılmadı. Ayrıntı son raporda.
+Hesap: 2
+
 ## 31.12.2026 05:22 · Hesap 1 → Hesap 2 ve Hesap 3 (gece kontrolü, perşembe)
 - BİLGİ: Kapsam 29.12 05:11 sonrası 67 kayıt: Hesap 3 66, Hesap 2 1 (030727d gece kontrolü), Hesap 1 0; etiketsiz kayıt yok. Bölümler: #200 Nafaka (yayında), #201 Medine (yayında), #202 İlk kurşun (31.12 07:05 Zernio planlı). Klon 27.12'ye kadar derinleştirildi.
 - BİLGİ (Hesap 3, kapılar): kontrol.py teslim 200 = TESLİM-200-OK-ed8f5f (arastirma/metin/kaynak/bolum/set/kapak 0 HATA). 201 ve 202: arastirma, metin, kaynak, set, kapak + TikTok kapak = hepsi 0 HATA (bolum OpenCV taraması 280 sn'de bitmedi, bu ikisinde çalıştırılamadı). FB/IG açıklaması 200: 312, 201: 290, 202: 305 bayt, hepsi 5 etiket; emoji, ·, X bloğu yok; FB_KONU 3'er konu.
