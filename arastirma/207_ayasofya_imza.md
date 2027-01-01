@@ -33,10 +33,11 @@
 | Müze 1 Şubat 1935'te açıldı | AKAN s. 323 | GÖK s. 167 | okundu |
 | Halılar başka camilere gönderildi | AKAN s. 323 | GÖK s. 167 | okundu |
 | Aynı imza 26 Kasım belgelerinde var | AKAN s. 326 | MEY | bekliyor (belge görüntüsü görülmeli) |
-| İnönü soyadı 26 Kasım'da verildi, kararnamede İ. İnönü imzası var | AKAN s. 326 | dönem gazetesi | bekliyor (Cumhuriyet 27.11.1934) |
-| Kriminal daire "biçimsel farklı" dedi | AKAN s. 325-326 (aktarım: Kandemir 2005) | - | bekliyor |
-| Danıştay inceleme gerek görmedi | DAN | resmî PDF | bekliyor |
-| Önceki kurul kararında imza için karşı oy | ULU | kurul kararı E. 2008/1775 | bekliyor |
+| İnönü soyadını Atatürk verdi; haber Ankara 26 (A.A.) | CUM 27.11.1934 s. 1 (sayfa görüntüsü okundu) | AKAN s. 326 | okundu |
+| 24 Kasım tarihli kararnamede "İ. İnönü" imzası var | AKAN s. 326 | kararname taraması (Commons) | bekliyor (tarama indiriliyor) |
+| Emniyet yazısı: imza örneklerden biçimce farklı, ama bu fark sahte demeye yetmez; asıl belge olmadan sağlıklı inceleme yapılamadı | KAN s. 72 | KAN belge eki (yazının kendi görüntüsünün metni, aynı kitap) + AKAN s. 325-326 (kısmi aktarım) | okundu (tek kök kaynak: Kandemir) |
+| Danıştay 2020: imzaların gerçekliği için incelemeye gerek görülmedi | DAN (bianet tam metin, web aracıyla) | danistay.gov.tr kararının arama sonucundaki metni (PDF kendim açılamadı) + İlkiz/bianet | okundu (web aracı özetiyle) |
+| Önceki kurul kararında imza araştırılsın diyen karşı oy | ULU (karşı oy veren üyenin kendi yazısı) | kurul kararı E. 2008/1775 K. 2012/2639 metni bulunamadı | bekliyor (tek kaynak, "kendi anlatımına göre" denmeden kullanılmaz) |
 | Hat levhaları 1949'da asıldı | GÖK s. 171 | Çelebi 2021 | bekliyor |
 
 ## Raporlarda bulunan hatalar ve çelişkiler
@@ -48,3 +49,14 @@
 - Bilinen imzayı Çerçiyan'ın çizdiği anlatısı belgesiz → metne girmez.
 - 8 Kasım Naim Hazım Onat belgesi: arşiv kaydı yok → metne girmez.
 - Halaçoğlu 2013'te milletvekiliydi; metinde parti adı geçmez, "eski Türk Tarih Kurumu başkanı" denir.
+
+
+## 2. tur (02.01.2027 01:1x-01:3x, Genspark + Superagent raporları sonrası)
+CUM = Cumhuriyet, 27 Teşrinisani 1934, s. 1 (İÜ gazete arşivi PDF) — ben okudum
+KAN = Kandemir, Ulu Mâbed Ayasofya (archive.org PDF), s. 63-64, 72 ve belge eki — bu sayfaları ben okudum
+- EMNİYET YAZISI (KAN s. 72): bir vatandaşın dilekçesine cevap. Farklar: "A" harfi, K harflerinin biçimi, t kuşakları. Devamı: farklar sahte sonucuna varmak için yeterli sayılmaz; fotokopiden sağlıklı inceleme olmaz; montaj ihtimali de gözardı edilemez. Yani İKİ TARAF DA yazının yarısını kullanıyor. Akan sadece farklı kısmını aktarıyor.
+- Dilekçe tarihi çelişkili: kitapta "1997", belge ekinde dilekçe "20.12.1996". Senaryoda "1990'ların sonunda" denir, yıl verilmez.
+- İNÖNÜ: soyadı mektubu 27 Kasım gazetesinde, haber 26 Kasım. Kararname 24 Kasım tarihli. Kararnamede "İ. İnönü" imzası taramada görülürse iki açıklama var: kâğıt 24 Kasım'dan sonra imzalandı ya da imza sonradan kondu. HANGİSİ OLDUĞU KANITLI DEĞİL; senaryo taraf tutmaz.
+- KAN'ın "ilk K. Atatürk imzası 1594 sayılı kararnamede" iddiası doğrulanmadı, kullanılmaz.
+- KAN s. 64: kararname Resmî Gazete'de yayımlanmadı, Düstur'da yok (Kandemir'in taraması; davacı da ileri sürdü).
+- SUPERAGENT hataları: "cami hemen kapatılmadı" ve Lozan kısmı karışık; kullanılmaz.

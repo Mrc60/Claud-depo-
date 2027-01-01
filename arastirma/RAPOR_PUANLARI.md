@@ -487,3 +487,6 @@ Not: Sakız'dan 1481 tarihli mektup ("eski hastalık") ve Milano elçilerinin "i
 ## #207 Ayasofya imzası (02.01.2027, Hesap 3)
 1. ChatGPT GPT-6: 7,5/10. Kaynak durumunu dürüst ayırdı, 26 Kasım belgelerini ve 6 Aralık yazısını buldu. Eksik: Akan makalesini açamadı, İnönü imzası ve Danıştay karşı oyu yok, kontrol tablosu boş.
 2. Perplexity: 7/10. Akan makalesini ve İnönü imzasını yakaladı, arşiv numarası çelişkisini yazdı. Eksik: çoğu kaynak arama özetinden, 1930-35 kapalıydı ve şamdan eritildi bilgileri hatalı/zayıf, görsel listesi boş.
+- Genspark: 8,5 (Danıştay PDF'ini okumuş, savcı/daire ayrımı, kanun ayrımı doğru; istenmeyen senaryo ekledi, görsel zayıf)
+- Superagent (Base44): 7,5 (Emniyet yazısının devamını o buldu, 5 Commons görseli; Lozan ve kapanış kısmında hatalı) 
+- Sıra: Genspark 8,5 > ChatGPT 7,5 = Superagent 7,5 > Perplexity 7. Hesap: 3
