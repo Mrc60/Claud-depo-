@@ -2,28 +2,48 @@
  "bolum": 208,
  "min_w": 500,
  "kare_aralik": 4,
- "surum": 1,
+ "surum": 2,
  "sorgular": [
-  "Diyarbakir mosque 1930",
-  "Hüsrev Pasha Mosque Diyarbakir",
-  "Behram Pasha Mosque Diyarbakir",
-  "ruined mosque Turkey old photograph",
-  "Mosques photographed in 1930 Istanbul",
-  "Edirne ruined mosque 1930",
   "Grand National Assembly of Turkey 1935",
   "Sultanahmet mosque interior 1937",
   "Istanbul mosque 1930s street",
-  "mosque ruins Anatolia 1920s"
+  "mosque ruins Anatolia 1920s",
+  "Manisa Muradiye Mosque",
+  "Turkey wheat harvest 1930s",
+  "Turkish soldiers 1940",
+  "Diyarbakır 1930s",
+  "Turkish village mosque 1930s",
+  "Sack wheat granary 1930s"
  ],
  "incele": [],
  "indir": [
   {
-   "file": "File:ETH-BIB-Ortaköy Moschee-Weitere-LBS MH02-27-0022-A.tif",
-   "ad": "ortakoy1934"
+   "file": "File:Diyarbakır Hüsrev Paşa Mosque7956.jpg",
+   "ad": "husrev_avlu"
   },
   {
-   "file": "File:Razgled na Istanbul 1920-50.jpg",
-   "ad": "istanbul_razgled"
+   "file": "File:Diyarbakır Hüsrev Paşa Camii 3049 in 2005.jpg",
+   "ad": "husrev_tamir2005"
+  },
+  {
+   "file": "File:Diyarbakır Hüsrev Paşa Camii 3050 in 2005.jpg",
+   "ad": "husrev_minare"
+  },
+  {
+   "file": "File:Diyarbakır Hüsrev Paşa Camii 7953 in 2010.jpg",
+   "ad": "husrev_avlu2"
+  },
+  {
+   "file": "File:Diyarbakir Behram Pasha Mosque 7772.jpg",
+   "ad": "behram_ic"
+  },
+  {
+   "file": "File:Diyarbakir Behram Pasha Mosque 7791.jpg",
+   "ad": "behram_revak"
+  },
+  {
+   "file": "File:Istanbul- Sultan-Ahmed-Moschee, innen - LABW - Staatsarchiv Freiburg W 134 Nr. 012586.jpg",
+   "ad": "sultanahmet_ic"
   }
  ]
 }
