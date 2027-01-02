@@ -1,3 +1,4 @@
+- ONAY 207 video + kapak: TEK1 02.01.2027 kart "Onaylıyorum (Önerilen)" + "AYASOFYA KARARINI / KİM İMZALADI?"; kapak renk: kandil ışığı kehribarı #E3A94B / imza mürekkebi laciverti #1E2B52; ton koyu mermer yeşili-grisi. Set arastirma/set207.txt. Kapaklar ve yayın saati TEK1'den; Facebook 14 Ocak'tan sonra. (17:21) Hesap: 3
 - 02.01.2027 16:51 #207 video r321 hazır, TEK1'e gönderildi; video onayı ve kapak başlığı kartta. Kapak görselleri assets/kapak/207/. Hesap: 3
 - ONAY 207 video: TEK1 02.01.2027 16:30 kart "Hepsi kalsın, üret (Önerilen)" (22 sahne; 3 belge, 5 tekrar, 5 günümüz renkli, 1 temsilî, 9 kısa). Hesap: 3
 - 02.01.2027 16:16 #207: sahne panosu (22 sahne) TEK1'e gönderildi, üretim onayı kartta; VİDEO BAŞLAMADI. Commons 429 veriyor, Selimiye ve 1888 Ayasofya görselleri Library of Congress'ten alındı. Hesap: 3
