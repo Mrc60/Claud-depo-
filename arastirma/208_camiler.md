@@ -1,9 +1,13 @@
 # #208 Tek parti döneminde camiler satıldı mı, ahır yapıldı mı?
 
-## Görsel özeti (02.01.2027 21:2x)
-- Commons/LOC taranmadı (TEK1 onayı bekleniyor). Raporlarda dosya adıyla 7 aday var: Genspark 2 Meclis fotoğrafı (1929 olanı renklendirilmiş), Superagent 5 Commons fotoğrafı (Ortaköy 1934, Ayasofya 1934, iki İstanbul genel görünümü, merdivenli sokak). Büyük boy bakılmadı.
-- Claude'un bulduğu belgeler: Cumhuriyet 20.04.1936 s. 3 (ahır haberi), Akşam 18.05.1937 s. 5 (Başbakanlık yazısı), Yeni Sabah 11.11.1938 s. 8 (cami kira ilanı), Tan 22.10.1937 s. 2 ve 05.11.1937 s. 2 (İstanbul camileri). Videoda en fazla 2 belge.
-- Dört rapor da "kapatılmış ya da depo yapılmış cami fotoğrafı, açık lisansla bulunamadı" diyor. Bu konunun zayıf yanı görsel.
+## Görsel özeti (02.01.2027, tur 1-2)
+- Aday 37 | kullanılabilir yeni 12 | elenen 25 (tekrar: İstanbul genel görünümü #016; gerisi mutfak, taş ayrıntısı, aynı caminin benzer kareleri, Van, renkli modern) | bakılmamış 0. kontrol.py gorsel: 14 dosya, 1 tekrar.
+- Yeni 12: 6 günümüz renkli (Hüsrev Paşa 4, Behram Paşa 2; Dosseman, CC BY-SA 4.0; TEK1 onayı gerekir), Sultanahmet içi (Willy Pragher, CC BY 4.0; çekim yılı sayfadan bakılacak), Ortaköy 1934 (ETH, kamu malı), 4 gazete fotoğrafı (Tan 7.5.1935, 8.9.1935, 22.5.1938; Cumhuriyet 25.7.1938).
+- Depodan tekrar adayı 5: #126, #105, #085, #147, #192 (onay gerekir).
+- Belge 5: Cumhuriyet 20.04.1936 s. 3, Akşam 18.05.1937 s. 5, Yeni Sabah 11.11.1938 s. 8, Tan 22.10.1937 ve 05.11.1937 s. 2. Videoda en fazla 2.
+- Eksik sahneler: buğday çuvalı/ambar, 1940'larda camide asker, satılan caminin kendisi, 1935 Meclis oturumu. Commons iki turda meşguldü, 8 sorgu cevapsız; "yok" denemez, tur 3 başladı. LOC araması 403.
+- Gereken: ~90 sn için ~18 sahne; 12 yeni + 2 belge + 5 tekrar = 19.
+- Dosyalar: assets/yedek/208_aday
 
 ## Kaynaklar
 - ERS21 = Yasin Ersin, Fahri Sakal, "Tek Parti Devrinde Cami ve Mescitlerin Satılması", Vakıflar Dergisi 56 (2021), s. 163-182 — ben okudum
