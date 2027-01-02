@@ -191,6 +191,11 @@ Yeni konu/görsel seçmeden önce buraya bak: konu tekrarı ve görsel tekrarı.
 | 201 | Medine'yi teslim etmeyen paşa | 72 GÜN / TESLİM ETMEDİ | 24 |
 | 202 | İlk kurşunu kim attı? | İLK KURŞUNU / KİM ATTI? | 17 |
 | 203 | Petrol kuyularına neden beton döktüler? | KUYULARA / BETON DÖKTÜLER | 21 |
+| 204 | Kendi aşımıza ne oldu? | AŞININ ATASI / ANKARA'DAN ÇIKTI | 15 |
+| 205 | Fatih zehirlendi mi? | FATİH SULTAN MEHMED / ZEHİRLENDİ Mİ? | 20 |
+| 206 | Ali Şükrü Bey neden öldürüldü? | ALİ ŞÜKRÜ BEY / NEDEN ÖLDÜRÜLDÜ? | 20 |
+| 207 | Ayasofya kararnamesindeki Atatürk imzası sahte mi? | ATATÜRK'ÜN İMZASI / SAHTE Mİ? | 19 |
+| 208 | Camiler gerçekten satıldı mı? | CAMİLER SATILDI MI? / BELGELER NE DİYOR? | 21 |
 
 ## Birden fazla bölümde kullanılan görseller
 
@@ -527,3 +532,8 @@ Yeni konu/görsel seçmeden önce buraya bak: konu tekrarı ve görsel tekrarı.
 - **201 Medine'yi teslim etmeyen paşa**: 201_pasa_suud.jpg, 201_medine_sur.jpg, 201_pasa_bayram.jpg, 201_serif.jpg, 201_agamemnon.jpg, 201_mahmal.jpg, 201_pasa_grup.jpg, 201_medina1916.jpg, 201_asker.jpg, 201_kubbe.jpg, 201_vahdettin1.jpg, 201_mescid1908.jpg, 201_mescid_dis.jpg, 201_geri.jpg, 201_hilal.jpg, 201_yarali.jpg, 201_subay_kudus.jpg, 201_selam.jpg, 201_mescid_ic.jpg, 201_esir_kudus.jpg, 201_vahdettin2.jpg, 201_esir_cenin.jpg, 201_hicaz_deve.jpg, 201_medine_genel.jpg
 - **202 İlk kurşunu kim attı?**: 202_anit.jpg, 202_portre.jpg, 202_harita.jpg, 202_lamothe.jpg, 202_kilis.jpg, 202_koylu.jpg, 202_milis.jpg, 202_iskele.jpg, 202_kisla.jpg, 202_kalabalik.jpg, 202_koylu3.jpg, 202_meydan.jpg, 202_uz.jpg, 202_ordu.jpg, 202_kitabe.jpg, 202_anma.jpg, 202_konak.jpg
 - **203 Petrol kuyularına neden beton döktüler?**: 203_ipckule.jpg, 203_beton.jpg, 203_kanun.jpg, 203_nehir.jpg, 203_koy.jpg, 203_tapa.jpg, 203_terk.jpg, 203_ist.jpg, 203_ipc.jpg, 203_hermis2.jpg, 203_ekip.jpg, 203_manset.jpg, 203_anit.jpg, 203_81.jpg, 203_hermis.jpg, 203_mikser.jpg, 203_tpao.jpg, 203_pompa.jpg, 203_raman.jpg, 203_usta.jpg, 203_kule.jpg
+- **204 Kendi aşımıza ne oldu?**: 204_sise.jpg, 204_havan.jpg, 204_bina.jpg, 204_cin.jpg, 204_ampul.jpg, 204_munih.jpg, 204_cocuk.jpg, 204_yenisehir.jpg, 204_nijer.jpg, 204_laboda.jpg, 204_suzme.jpg, 204_otobus.jpg, 204_evans.jpg, 204_cin2.jpg, 204_amsterdam.jpg
+- **205 Fatih zehirlendi mi?**: 205_naas.jpg, 205_portre78.jpg, 205_otlukbeli.jpg, 205_madalya.jpg, 205_kan.jpg, 205_ilackabi.jpg, 205_otag.jpg, 205_gul.jpg, 205_costanzo.jpg, 205_venedik.jpg, 205_onlar.jpg, 205_ihbar.jpg, 205_olum.jpg, 205_sokullu.jpg, 205_yeniceri.jpg, 205_vezirler.jpg, 205_murad.jpg, 205_bayezid.jpg, 205_culus.jpg, 205_turbe.jpg
+- **206 Ali Şükrü Bey neden öldürüldü?**: 206_portre.jpg, 206_giris.jpg, 206_bahriye.jpg, 206_oturum.jpg, 206_kalpak.jpg, 206_carsi.jpg, 206_cepni.jpg, 206_mebuslar.jpg, 206_pazar.jpg, 206_vadi.jpg, 206_mahalle.jpg, 206_osman_album.jpg, 206_osman.jpg, 206_mezarlik.jpg, 206_kapi.jpg, 206_ankara.jpg, 206_kabir.jpg, 206_salon.jpg, 206_meclis.jpg, 206_kopru.jpg
+- **207 Ayasofya kararnamesindeki Atatürk imzası sahte mi?**: 207_hali1888.jpg, 207_kararname.jpg, 207_inonu_mil.jpg, 207_tbmm.jpg, 207_ata_mil.jpg, 207_kalabalik.jpg, 207_ata_inonu.jpg, 207_abidin.jpg, 207_ata_aya.jpg, 207_ic1880.jpg, 207_selimiye.jpg, 207_levha1888.jpg, 207_kapi1888.jpg, 207_danistay.jpg, 207_danistay2.jpg, 207_fatih.jpg, 207_dis.jpg, 207_ata_portre.jpg, 207_koridor.jpg
+- **208 Camiler gerçekten satıldı mı?**: 208_kemer.jpg, 208_ilan.jpg, 208_kapi.jpg, 208_meclis.jpg, 208_bahce.jpg, 208_muradiye.jpg, 208_ortakoy.jpg, 208_tamir.jpg, 208_uskudar.jpg, 208_suleymaniye.jpg, 208_sutun.jpg, 208_husrev.jpg, 208_cuval.jpg, 208_ahir.jpg, 208_koy.jpg, 208_asker.jpg, 208_namaz.jpg, 208_konya.jpg, 208_minber.jpg, 208_behram.jpg, 208_sultan.jpg

@@ -1,3 +1,4 @@
+- ONAY 208 video: TEK1 02.01.2027 23:15 kart "Hepsi kalsın, üret (Önerilen)" (22 sahne; 11 temsilî, 11 tekrar, 3 günümüz renkli, 3 belge, 6 kısa). Hesap: 3
 - ONAY 208 yayın saati: TEK1 02.01.2027 22:22 "Video sabah 07 30 yayına planla" → 03.01.2027 07:30, Zernio v2. Şart: sahne onayı, video, kapaklar. Facebook riski kartla sorulacak. Hesap: 3
 - ONAY 208 ses + video: TEK1 02.01.2027 22:15 "Sesi verdim videoya başla birde sesi yüzde 2 artır". #207deki gibi %2 HIZ olarak uygulandı (atempo 1.02), başka işlem yok. Video, sahne panosu onayından sonra. Hesap: 3
 - ONAY 208 senaryo v1 + tek kaynaklılar: TEK1 02.01.2027 22:11 kart "Onaylıyorum (Önerilen)". SES bekleniyor (TEK1 mp3 gönderecek). Görsel tur 3 sürüyor. Hesap: 3
