@@ -1,3 +1,4 @@
+- 207 PLANLANDI: 02.01.2027 19:45 YT, TikTok, IG, Pinterest; Zernio v2 kaydı 6b3909066814aff8c26951bb (video r321, kapaklar assets/kapak/207). TikTok sorusu + yayın kontrolü 19:53 görevinde. Facebook planda YOK, TEK1'e kartla soruldu. Hesap: 3
 - ONAY 207 yayın: TEK1 02.01.2027 17:25 iki kapağı verdi, "19 45" → bugün 19:45, YouTube, TikTok, Instagram, Pinterest (Zernio v2). Facebook ayrı sorulacak (konu kartında 14 Ocak sonrası). Kapaktaki imza belgeyle yan yana bakıldı, aynı. Hesap: 3
 - ONAY 207 video + kapak: TEK1 02.01.2027 kart "Onaylıyorum (Önerilen)" + "AYASOFYA KARARINI / KİM İMZALADI?"; kapak renk: kandil ışığı kehribarı #E3A94B / imza mürekkebi laciverti #1E2B52; ton koyu mermer yeşili-grisi. Set arastirma/set207.txt. Kapaklar ve yayın saati TEK1'den; Facebook 14 Ocak'tan sonra. (17:21) Hesap: 3
 - 02.01.2027 16:51 #207 video r321 hazır, TEK1'e gönderildi; video onayı ve kapak başlığı kartta. Kapak görselleri assets/kapak/207/. Hesap: 3
