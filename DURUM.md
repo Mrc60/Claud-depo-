@@ -1,3 +1,4 @@
+- 02.01.2027 04:16 gece kontrolü (Hesap 3): 250 kayıt denetlendi (Hesap 1: 3, Hesap 2: 3, Hesap 3: 244); 1 HATA (Hesap 3 kendisi, sabit yorum 3 blok, 7. kez), 2 UYARI (Hesap 2: aynı anda çalışma, MESAJLAR notu en altta), 0 SORU; denetim 48 4 sahte GİZLİ BİLGİ. Hesap: 3
 - ONAY 207 senaryo v1 + Emniyet yazısı tek kaynak: TEK1 02.01.2027 02:09 kart "Onaylıyorum (Önerilen)". SES bekleniyor (TEK1 mp3 gönderecek). Hesap: 3
 - 02.01.2027 02:3x #207: senaryo v1 yazıldı (arastirma/207_senaryo.txt), TEK1'e gönderildi; metin ve Emniyet yazısı tek kaynak onayı kartta. Hesap: 3
 - ONAY 207 senaryo: TEK1 02.01.2027 02:05 kart "Senaryoyu yaz (Önerilen)". Hesap: 3
