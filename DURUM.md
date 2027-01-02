@@ -1,3 +1,4 @@
+- 02.01.2027 15:51 #207: ses depoda (assets/ses/207_ayasofya_imza.mp3, %2 hızlı, 108,2 sn), transkript ve 3. görsel turu çalışıyor. Milliyet'ten 5 yeni kesit: Atatürk Ayasofya'da (6.2.1935), Atatürk soyadı haberi, Maarif Vekili Abidin Bey, müze açılışı, İnönü. Hesap: 3
 - ONAY 207 ses + video: TEK1 02.01.2027 15:48 "Sesi verdim başla birde sesi yüzde 2 hızlandır". Seste sadece %2 hız (atempo 1.02), başka işlem yok. Hesap: 3
 - 02.01.2027 07:04 #206 YAYINDA (5 platform, v2 kaydı 6b38010bbab869ba0e00b14c): YT 9AXqFiyp5ew, TT 7726054215436487956, IG DhrdnYLN0vz, FB 1732451591691190, Pinterest. Kapanış sorusu YT/IG/FB ilk yorumda, TT'ye 07:04'te gönderildi. Sabitleme TEK1'de. Hesap: 3
 - 02.01.2027 04:16 gece kontrolü (Hesap 3): 250 kayıt denetlendi (Hesap 1: 3, Hesap 2: 3, Hesap 3: 244); 1 HATA (Hesap 3 kendisi, sabit yorum 3 blok, 7. kez), 2 UYARI (Hesap 2: aynı anda çalışma, MESAJLAR notu en altta), 0 SORU; denetim 48 4 sahte GİZLİ BİLGİ. Hesap: 3
