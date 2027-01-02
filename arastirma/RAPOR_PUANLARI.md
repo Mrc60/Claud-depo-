@@ -490,3 +490,11 @@ Not: Sakız'dan 1481 tarihli mektup ("eski hastalık") ve Milano elçilerinin "i
 - Genspark: 8,5 (Danıştay PDF'ini okumuş, savcı/daire ayrımı, kanun ayrımı doğru; istenmeyen senaryo ekledi, görsel zayıf)
 - Superagent (Base44): 7,5 (Emniyet yazısının devamını o buldu, 5 Commons görseli; Lozan ve kapanış kısmında hatalı) 
 - Sıra: Genspark 8,5 > ChatGPT 7,5 = Superagent 7,5 > Perplexity 7. Hesap: 3
+
+## #208 Camiler satıldı mı (02.01.2027, 5 rapor, Hesap 3)
+1. Genspark 9: gazete sayfasını ve Resmî Gazete'yi açmış, "ahır haberi var, emir yok" ayrımı ve hamam karışıklığı uyarısı; baktıklarım tuttu
+2. Superagent (Base44) 8: sayıların kök kaynağını ve 1938 genelgesini açık yazdı, 5 Commons görseli; 1928 talimatnamesindeki 500 metreyi bulamadı (Bulut'ta var)
+3. Manus 7: Bulut ve Ersin-Sakal'ı okumuş, Konya ve Cizre örnekleri; belgesiz Cizre anlatısını ayırmadı
+4. ChatGPT 6,5: Yeni Sabah 11.11.1938 ilanını yalnız o buldu ama "satış ilanı" dedi; ilan kira ilanı. Görsel listesi dosya adı vermiyor
+5. Perplexity 6: özet doğru ama ikinci el; görsel yok
+Not: Akşam 18.05.1937, Tan 22.10.1937 ve 05.11.1937 haberlerini Claude gazete arşivinde buldu (ilk izi Vakıflar Dergisi 66'dan).

@@ -1,0 +1,289 @@
+Genspark Derin Araştırma Raporu — OpenAI modeli
+
+1924–1950 arasında camiler satıldı mı, depo veya ahır olarak kullanıldı mı?  
+Kısa cevap: Evet, bazı cami ve mescitler satıldı. Bazıları, mülkiyeti el değiştirmeden askerî depo, tahıl ambarı, cezaevi veya müze olarak kullanıldı. Ahır kullanımını bildiren dönem gazetesi de var. Ancak bu üç olgunun belgeleri, kapsamı ve sorumluları aynı değil. Özellikle «kaç cami satıldı?» sorusuna, bina, arsa ve enkazı ayırmadan tek rakam vermek yanıltıcı.
+
+Kaynak anahtarı: Okudum = bağlantıdaki metni, arşiv nüshasını veya belirtilen sayfayı açıp inceledim. Aktarım = atıf yapılan belgenin aslını değil, onu aktaran eseri okudum. Tek kaynak = o ayrıntıyı ikinci bir bağımsız kayıtla doğrulayamadım. İki araştırmacının aynı arşiv dosyasını veya aynı cetveli kullanmasını iki bağımsız belge saymadım.
+
+1) Kısa özet
+
+Açılış için üç doğrulanmış bilgi
+
+1. 500 metre kuralı vardı, ama otomatik kapatma kuralı değildi. 1932 kararnamesinin ekindeki talimatname, yakın iki caminin de açık kalmasına gerek görülürse bunun gerekçesinin ayrıntılı bildirilmesini istiyordu. Okudum: dönemin Resmî Gazete nüshası, md. 4 ve 8. Bağımsız inceleme: Bulut ve Obuz. Resmî Gazete, sayı 2305, s. 2153–2154 · Bulut, 2019, s. 449–450 · Obuz, 2017, s. 1446–1447
+2. 1935’te bir kanun kapatmayı düzenlerken, başka bir kanun tarihî veya mimarî değeri olan eserlerin satışını yasaklıyordu. Bu yasak, bir yapının fiilen depo olarak kullanılmasını önlemeye yetmedi. Okudum: iki kanun ve 2845’in Meclis görüşmesi; depo vakaları için aktarım: Ersin–Sakal ve Obuz üzerinden dönemin yazışmaları. 2762, md. 10 · 2845, md. 1 · Ersin–Sakal, 2022 · Obuz, 2017
+3. 1936’da «cami ahır yapılmış» haberi gerçekten yayımlandı. Cumhuriyet, Seferihisar’ın Hereke köyündeki bir camiden söz ediyordu. Haber, kullanımın kimin emriyle başladığını söylemiyor. Yekta Demiralp’in daha sonraki saha çalışmasında sözünü ettiği ahır olarak kullanılan hamam ise ayrı bir yapı; o hamamın fotoğrafı, 1936’daki cami iddiasını kanıtlamaz. Okudum: gazete sayfası ve mimarlık araştırmasının ilgili bölümü. Ahır kullanımının kendisi için tek bağımsız dönem kaynağı: gazete. Cumhuriyet, 20 Nisan 1936, s. 3 · Demiralp, 2017, s. 117–129
+
+YouTube Shorts metni — yaklaşık 75–85 saniye
+
+Tek parti döneminde camiler satıldı mı? Evet. Ama caminin satılması, arsasının satılması ve caminin depoya çevrilmesi aynı şey değil.
+1932 tarihli talimatname, camiler arasında 500 metreyi ölçüt alıyordu. Ama gerekçe gösterilirse birbirine daha yakın iki cami de açık kalabiliyordu. 1935’te Meclis, tasnif dışında bırakılan camilerin kapatılmasını kanuna yazdı. Aynı yıl çıkan Vakıflar Kanunu ise tarihî veya mimarî değeri olan eserlerin satışını yasaklıyordu.
+İdarenin gerekçesi, ihtiyaç fazlası görülen yapıları ayırmak ve kalan görevlilerin ücretlerini iyileştirmekti. Diyanet’in itirazı şuydu: Bir caminin bakımsız olması, onu kapatmak yerine onarmak için de gerekçe olabilir.
+Peki ahır iddiası? Cumhuriyet, 1936’da Seferihisar’ın Hereke köyünde bir caminin ahır yapıldığını yazdı. Haber var; bunu kimin emrettiğini gösteren karar yok.
+Edirne kayıtlarında ise aynı caminin enkazı ve arsası ayrı ayrı satılmış. O yüzden bir sayı duyduğunuzda önce şunu sorun: Kaç ibadethane, kaç arsa, kaç işlem?
+Sizce bir caminin ihtiyaç fazlası olduğuna karar verirken hangisi daha önemli: mesafe, cemaatin talebi, yoksa yapının tarihî değeri?
+
+Ekran için üç kaynak kartı: Resmî Gazete • 16.01.1933 • md. 4 ve 8 → Resmî Gazete • 1935 • 2762 ve 2845 → Cumhuriyet • 20.04.1936 • s. 3. Seslendirmede 2.815’i kesin toplam olarak kullanmayın.
+
+2) Tasnif nedir
+
+Kadro dâhili, ihtiyaç bulunduğu kabul edilip ibadethane ve hizmet kadrosu sisteminde tutulan; kadro harici, tasnif dışında bırakılan demekti. Bir görevin kadro dışı kalması ile binanın kapatılması aynı işlem değildi. Nitekim 1927 ve 1932 bütçe hükümleri, kadro dışında kalan bazı görevlilerin hizmete devamını öngörürken 2845, tasnif dışında kalan cami ve mescitlerin kapatılmasını açıkça yazdı. Okudum: kanunlar ve Meclis tutanağı; bağımsız inceleme: Bulut ve Esen’in yayımlanmış özeti. 1011, md. 14 · 2845 · Bulut, 2019, s. 440–450 · Esen, 2011, yayımlanmış özet
+
+| Düzenleme | Kabul / yayım / yürürlük | Ne yaptı? |
+|---|---|---|
+| 1911 Harap Mebani-i Vakfiye ile Vakıf Arsaların Nakde Tahvili Hakkında Kanun | 1 Haziran 1911; diğer tarihler bu incelemede doğrulanamadı. | Bulut’a göre müzakere sırasında camiler kapsam dışında tutuldu. Aktarım: Bulut, Düstur, 2. tertip, c. 3, s. 421–422. |
+| 1913 Tevcih-i Cihat Nizamnamesi | Bulut’un dipnotunda 23 Temmuz 1329 / 5 Ağustos 1913, no. 244; Takvim-i Vekayi, no. 1553. | Md. 56–60, camilerin ve görevlilerin tasnifine Osmanlı örneği. Aynı makalenin ana metninde «5 Haziran» da yazılı; özgün nüshadan çözemedim. Aktarım: Bulut, s. 440, 448; okudum: Esen’in özeti, II. Meşrutiyet kökenini ayrıca teyit ediyor. |
+| 429 sayılı Kanun, md. 5 ve 13 | 3 Mart 1924; yayım 6 Mart 1924, Resmî Ceride no. 63; md. 13 uyarınca yayımda yürürlük. | Cami, mescit ve görevlilerinin yönetimini Diyanet’e verdi. Kapatma veya satış hükmü değil. Okudum: TBMM kanun metni ve Diyanet tarihçesi. |
+| 1011 sayılı 1927 Muvazene-i Umumiye Kanunu, md. 14 | 19 Nisan 1927; 26 Mayıs 1927, resmî arşiv no. 595. TBMM taramasının md. 23’ünde «1 haziran 1928» basılı; bunu kesin uygulama tarihi saymadım, çünkü kanunun konusu 1927 bütçesi ve madde 14’ün takvimidir. | «Hakiki ihtiyaç» ve birleştirilebilir vazifeler üzerinden tasnif. Okudum: TBMM taraması ve resmî arşiv fihristi. TBMM derleme üstbilgisindeki sayı ile resmî fihrist uyuşmadığı için yayım numarasında fihristi esas aldım. |
+| 6061 sayılı karar ve ek talimatname | 8 Ocak 1928; 23 Ocak 1928, no. 795, s. 7 (sürekli sayfa 4675). Ayrı yürürlük hükmü doğrulanamadı. | 500 metre ölçütü ve görevde kalma düzeni. Okudum: resmî fihrist ve 1932 kararnamesindeki atıf. Özgün madde için aktarım: Bulut, s. 441–442; burada birebir alıntı vermedim. |
+| 1827 sayılı 1931 Evkaf bütçe kanunu, md. 6–7 | 8 Haziran 1931; 13 Haziran 1931, no. 1821; md. 11’e göre 1 Haziran 1931’den muteber. | İdare ve görevlileri Evkaf’a devretti; tasnifin yenilenmesini istedi. Okudum: TBMM kanun metni; bağımsız inceleme: Bulut ve Diyanet. |
+| 670 sayılı TBMM kararı | 4 Ocak 1932; 9 Ocak 1932, no. 1997. Ayrı yürürlük tarihi doğrulanamadı. | 1827 md. 6 ile 429 md. 5 arasındaki yetki meselesini açıkladı; atama ve azil işlemlerini Evkaf’ın yürüteceğini belirtti. Okudum: resmî kayıt ve Bulut. |
+| 1957 sayılı 1932 Evkaf bütçe kanunu, md. 5 | 12 Mayıs 1932; 18 Mayıs 1932, no. 2101. Ayrı yürürlük tarihini doğrulayamadım. | Tasnifi yeniledi; kadro dışı camilerin görevlileri yeni göreve nakledilinceye kadar hizmet ve tahsisatın sürmesini öngördü. Okudum: kanun ve 2845’in ilk görüşmesi. |
+| 13671 sayılı kararname ve ek talimatname | 25 Aralık 1932; 16 Ocak 1933, no. 2305. Karar meriyete koymayı 25 Aralık’ta kabul ediyor; ayrı bir yürürlük günü göstermiyor. | Ölçütleri, tercihleri ve istisnaları ayrıntılandırdı. Okudum: kararname ve eki. |
+
+Özgün metinden ilgili cümleler: 429 md. 5: «Türkiye Cumhuriyeti memaliki dahilinde bilcümle cevami ve mesacidi şerifenin ve tekaya ve zevayanın idaresine, imam, hatip, vâız, şeyh, müezzin ve kayyımların ve sair müstahdeminin tâyin ve azillerine Diyanet işleri reisi memurdur.» 1011 md. 14’ün ilk fıkrası, «cevamiin hakiki ihtiyaca göre tasnifi» ve «kabili cemi olan vezifeler tevhid edilmek suretile» kadroların tespitini emreder. Aynı maddedeki beş yüz kuruş mesafe değil, ücret hedefidir. 1827 md. 6’nın açılışı: «Türkiye Cumhuriyeti dahilindeki cami ve mescitlerin idaresi ve bunların hademesi evkaf umum müdürlüğüne devredilmiştir.» Okudum: TBMM nüshaları. Eski harfli 6061’in ilgili maddelerinin tam transkripsiyonu ve 1911–1913 düzenlemelerinin birebir metni bu incelemede tamamlanamadı. 429, s. 241 · 1011, s. 138–139 · Resmî Ceride 595 · Resmî Gazete 795 · 1827, s. 45–46 · 670 sayılı karar · 1957 sayılı Kanun · Diyanet tarihçesi
+
+3) Ölçüt
+
+13671 sayılı kararnameye ek talimatname, md. 4:
+
+«Cami ve mescitler üçüncü maddedeki esasat dairesinde tespit edildikten sonra her hangi bir camiin tasnif dahilinde kalabilmesi için:  
+1 - Beş vakte küşade bulunması,  
+2 - Cemaatı olması,  
+3 - Civarındaki camilerle arasında mesafenin beş yüz metreden dun olmaması,  
+4 - Mamur olması,  
+5 - Memleket haritasına nazaran müstakbel vaziyetinin emin olması lâzımdır.»
+
+Md. 7 ve 8:
+
+«Cami ve mescitlerin tasnifinde tarihî veya mimarî bir kıymeti haiz olanlarla mütevelli i mahsusları tarafından veya ancemaatin idare edilenler tercihan ipka olunur.»  
+«Beşyüz metre dahilinde olmakla beraber her hangi bir sebeple birden fazla cami veya mescidin tasnif dahilinde bırakılması zarureti bulunduğu takdirde bu sebebin biletraf bildirilmesi lâzımdır.»
+
+Yani topluca «500 metre içindeki küçük camiler kapanır» denemez. Md. 3, konumu, cemaati, fizikî durumu, mimarî-tarihî kıymeti ve vakıf türünü kayda geçirtiyordu. Md. 5 bazı yapıların gerekçesi yazılarak muhafazasına imkân tanıyor; md. 6, mülhak ve cemaatçe idare edilen yapıların da ihtiyaç hesabında nazara alınacağını söylüyordu. Bulut’un aktardığı Diyanet taslak görüşü ile yayımlanan nihai metin bu noktada aynı şey değildir: son metinde tüm mülhak ve cemaat camileri için mutlak muafiyet yazmıyor. Okudum: özgün talimatname; aktarım: Diyanet’in 15 Ekim 1932 tarihli, 173 sayılı Müşavere Heyeti kararı, Bulut üzerinden. Resmî Gazete, s. 2153–2154 · Bulut, 2019, s. 449–450
+
+4) Kanunlar
+
+2762 sayılı Vakıflar Kanunu
+
+Kabul: 5 Haziran 1935. Yayım: 13 Haziran 1935, Resmî Gazete no. 3027. Yürürlük: 13 Aralık 1935; md. 45, «neşri tarihinden altı ay sonra» der. Okudum: özgün kanun ve Meclis görüşmeleri. Resmî Gazete, s. 5319 ve devamı · TBMM, 3 Haziran 1935, c. 4, 33. birleşim · TBMM, 5 Haziran 1935, 34. birleşim
+
+Md. 10: «Tahsis edildikleri maksada göre kullanılmaları kanuna veya amme intizamına uygun olmıyan veyahud işe yaramaz bir hale gelen hayrat vakıflar, idare meclisinin teklifi ve Bakanlar Heyetinin kararı ile mümkün mertebe gayece ayni olan diğer hayrata tahsis edilebileceği gibi bu kabil hayrat ayın veya para ile değiştirilerek elde edilecek ayın veya para dahi ayni suretle diğer hayrata tahsis olunabilir.  
+Mimarî veya tarihî değeri olan eserler satılamaz.»
+Md. 13: «10 uncu ve 12 nci maddelere göre satılacak mallardan ele geçecek paranın bu maddelerde gösterilen yerlere sarfedilinciye kadar nemalandırılması mecburidir.»
+Md. 45: «Bu kanunun hükümleri neşri tarihinden altı ay sonra yürümeğe başlar.»
+
+Md. 8 genel satış yasağını, kanunda gösterilen istisnalar saklı kalmak üzere kuruyordu. Md. 12 ise akar ve topraklar içindi; bir cami gibi doğrudan hayır hizmetine ayrılmış yapıyla aynı kategori değildi. Md. 10’un tasarı metni ve satış yasağı 3 Haziran tutanağında, s. 18–19’da görülebiliyor. Bu madde o oturumda kabul edilirken maddeye mahsus bir itiraz konuşması tespit etmedim; bu, kanunun diğer maddeleri tartışılmadı demek değil. Okudum: kanun ve ilgili tutanak sayfaları. Resmî Gazete, özellikle s. 5320 · TBMM, 3 Haziran 1935, s. 18–19
+
+2845 sayılı Cami ve Mescitlerin Tasnifi Kanunu
+
+Kabul: 15 Kasım 1935. Yayım ve yürürlük: 22 Kasım 1935, Resmî Gazete no. 3163, s. 5795; md. 3, «Bu kanun neşri tarihinden muteberdir.» Okudum: resmî nüsha, TBMM kanun nüshası ve iki görüşme. Resmî Gazete · TBMM kanun nüshası
+
+Md. 1: «Evkaf Umum Müdürlüğünce, Cami ve mescidler hakikî ihtiyaca göre tadilen tasnif ve zaman ve mekân itibarile birleştirilmesi kabil olan vazifeler birleştirilmek ve hizmetlerin icablarına göre lâzımgelen nakiller yapılmak suretile hademe kadroları tesbit olunur.  
+Tasnif harici kalacak cami ve mescidler usul ve mevzuata göre kendilerinden başkaca istifade edilmek üzere kapatılır.  
+Kapatılan cami ve mescid hademesinin vazife ve tahsisatları yeni bir vazifeye tayinlerine kadar nısıf ve bunlardan yaşı elliyi ve ayni zamanda hizmet müddeti yirmi yılı doldurmuş olanların vazife ve tahsisatları tam olarak verilir.»
+
+Geçici madde, yarıya düşecek tahsisatın Mayıs 1936 sonuna kadar tam verilmesini öngördü. Kanunda «bütün kapatılanlar satılır» yazmıyordu. İlk görüşmede Manisa milletvekili Refik İnce, «Bu usul ve mevzuattan maksad nedir?» diye sordu. Evkaf Umum Müdürü Fahri Bey ise «Tasnif neticesinde lüzum kalmayan cami ve mescidler satılır» dedi; devamında gelir getirecekse akar olarak değerlendirmeden de söz etti. İnce’nin konuşması, özellikle tarihî eserlerin korunması ve gelirin ne olacağı konusunda açıklama ve güvence talebi; metinde olmayan bir ret oyu atfetmek doğru değil. Okudum: 8 Kasım ilk görüşme, s. 19–20; 15 Kasım ikinci görüşme, s. 59 ve açık oylama. Bağımsız inceleme: Obuz, s. 1447–1448. 8 Kasım tutanağı · 15 Kasım tutanağı · Obuz
+
+5) Sayılar
+
+| Rakam | Neyi ifade ediyor? | Kanıt sınırı |
+|---|---|---|
+| 3.900 ve 3.279 | Nazif Öztürk’ün sayımının Ersin–Sakal’daki aktarımı: 1926–1972 arasında tespit edilen 3.900 hayrat satışı; bunun 3.279’u 1926–1949 arasında. Obuz aynı kaynaktan dönem payını yuvarlayarak %84 veriyor. | Tek özgün sayım. Hayrat, camiden daha geniş kategori. Bu, «3.279 cami» demek değildir. |
+| 2.997 ve 2.815 | Aynı çalışmanın aktarımında 2.997 din hizmetleri grubu kaydı; 2.815 «cami ve mescit» olarak aktarılıyor. | Öztürk’ün özgün cetveli okunamadı; 2.815’in kesin dönem paydası, yapı/arsa/enkaz ayrımı ve mükerrer kayıtların ayıklanması doğrulanamadı. «1924–1950 arasında 2.815 faal cami binası satıldı» denemez. |
+| 543 | Tokat milletvekili Ahmet Gürkan’ın 4 Mayıs 1953’te, Evkaf’tan «halen» kiradaki cami ve mescitleri sorduğunu anlatırken verdiği rakam. | Okudum: TBMM, 9. dönem, c. 22, 76. birleşim, s. 7. Tek dayanak: Meclis beyanı; Evkaf’ın yazılı cevabı görülmedi. 1953 anlık beyanı, 1924–1950 birikimli kiralama toplamı değildir. |
+| 488 | Ersin–Sakal’ın Öztürk’e dayanarak verdiği askeriyeye tahsis sayısı. | Aktarım: Öztürk üzerinden; özgün liste, süre ve tekrar sayımı doğrulanamadı. Satış değildir. |
+| 120 | Ersin–Sakal’ın Ziraat Bankası ve TMO’nun tahıl ambarı olarak kullandığı camiler için aktardığı rakam. | Dipnot 2020 tarihli bir gazete haberine gidiyor. Birincil sayı belgesi bulunamadı. Ulusal toplam olarak kullanmayın. |
+| 140 civarı → 119; 56 → 51 | Bulut’un Vakıflar maaş kayıtlarına dayalı yerel örneği: 1933–1943 arasında Beyoğlu’nda yaklaşık 140’tan 119’a, Fatih’te 56’dan 51’e. | Tek araştırma; Vakıflar maaş kayıtlarının kapsadığı camiler. Fark, tek başına satılan veya kapatılan bina sayısı değildir. |
+| 4.503 | Diyanet tarihçesine göre 1950’de dönen hayrat hademesi. | Kişi, cami değil. Bulut’un sözünü ettiği 50 binden fazla din hizmetlisi daha geniş bir gruptur; iki sayı toplanmaz ve birbirinin alternatifi değildir. |
+
+Türkiye geneli için doğrulanamadı: Aynı tanım ve kapsamla başlangıçtaki cami–mescit stoku, toplam kadro harici yapı, tamamlanmış bina satışı, toplam kiralama, bütün kurumlara toplam tahsis ve yeniden açılış. Bunlar için birbiriyle eşleştirilebilen ulusal cetvel bulamadım. Ayrımın somut kanıtı: Meriç’in Edirne kayıtlarında aynı ad altında cami, arsa, minare, avlu duvarı ve su haznesi ayrı işlemler olarak geçiyor; türbe, tekke ve başka yapılar da cetvelde. «3.900 cami satıldı» bu kaynağın yanlış okunmasıdır; «120» ise bu incelemede birincil belgesiz kaldı. Ersin–Sakal, 2021, s. 171, 175 · Obuz, s. 1448, 1450 · TBMM, 4 Mayıs 1953, s. 7 · Ersin–Sakal, 2022, s. 213, 218 · Bulut, s. 447, 456 dn. 77 · Meriç, s. 27–39, 50–52 · Diyanet tarihçesi
+
+6) Satış örnekleri
+
+Aşağıdaki Edirne vakalarında Meriç’in 1963’te yayımladığı karar dökümlerini okudum. Bunlar satış izninden daha ileriye gidip alıcı ve ihale bedeli gösteriyor; asıl ihale defteri ve tapu kaydı görülmedi, dolayısıyla her satır tek bağımsız kayıt zinciri. Tarihler işlem tarihleridir; hepsi aynı kanuna dayandırılamaz.
+
+| Cami / mescit | Tarih, bedel, alıcı | Ne satıldı, sonra ne oldu? |
+|---|---|---|
+| Ali Efendi Camii, Edirne | 4 Mayıs 1932, 151 lira, eski keresteci Mehmed Efendi; karar 313. | Meriç cami başlığı altında müzayede satışını kaydediyor; sonraki kullanım doğrulanamadı. |
+| Çanaklı Camii, Edirne | 13 Eylül 1938, 400 lira, Cafer Çolpan; karar 59. | Arsa ayrıca 3 Ekim 1940’ta Murad Kök’e, 20 kuruş/m² bedelle ihale edildi; karar 84. Bina ve arsa tek işlem değil. |
+| Hafız Ahmed Mescidi / Kavuklu Camii, Edirne | 13 Eylül 1938, 275 lira, İrfan Sağlam; karar 59. | Harap yapı olarak kaydedildi. Cetvelde arsa ayrıca 20 liraya, kunduracı Ferhad’a yazılı. Sonraki kullanım doğrulanamadı. |
+| İbrahim Paşa Camii, Edirne | 30 Mayıs 1938, 450 lira, Nesim oğlu Mişon; karar 37. | Son cemaat yeri enkazı 1936’da 97 liraya ayrı satıldı; daha sonra arsa ve minare için de ayrı kararlar kaydedildi. Yapının sonraki işlevi doğrulanamadı. |
+| Papas-oğlu Mescidi, Edirne | 10 Ekim 1933, 71 lira, belediye memuru Emin Efendi. | Meriç, arsayı 7 Şubat 1942’de 75 liraya alan öğretmen Hüsnü Öge ve eşinin arsaya ev yaptırdığını yazıyor. «Mescit ev olarak kullanıldı» değil. |
+| Rakkas Ali Bey / Tabutlu Camii, Edirne | 15 Eylül 1938, 355 lira, İrfan Sağlam; karar 60. | Meriç, sonradan caminin yerine süvari ahırı inşa edildiğini yazıyor. Mevcut caminin içinde hayvan barındırıldığı anlamına gelmez. |
+| Kazaz Salih Mescidi / Görece Camii, Edirne | 23 Mayıs 1928, 170 lira, Nesim oğlu Mişon; karar 746. | Satılan önceden yıkılmış yapının enkazıydı. Arsa daha sonra ayrı ihaleye çıkarıldı. |
+
+Kaynak karşılaştırması: Meriç, Eskici Hamza için cetvelde 25 kuruş/m², Ersin–Sakal 20 kuruş/m² yazıyor; Ersin–Sakal’ın o satırlardaki dipnotu bir gazete haberine gidiyor. Hadım Demirtaş’ta ise Meriç’in anlatısı ile kendi cetvelinde karar ve satış sıralamasını kesinleştirmeyen tarih sorunu var. Bu iki kayıt, temiz satış tablosuna alınmadı. Aynı alıcının adı birden çok belgede geçse bile buradan herhangi bir dinî topluluk hakkında toplu sonuç çıkarılamaz. Meriç, 1963, s. 28–37, 50–52; okudum · Ersin–Sakal, 2021, s. 176–178; okudum
+
+Bölge dışından: Ersin–Sakal, 6 Mayıs 1936 tarihli 2/5369 sayılı karar ile Edremit Yıldırım Beyazıt Camii, avlusu ve bitişik mezarlığın Halkevi için 300 liraya satıldığını bildiriyor. Bu, tek kaynak ve aktarım; kararın aslı ve tapu zinciri görülmedi. Afyon Umur Bey Camii örneğini ise makale kamulaştırma olarak anlatıyor; sıradan vakıf satışı saymadım. Bir yapının dükkân veya fabrika olduğuna dair bazı anlatılar var; satış + alıcı + sonraki işlev zincirini bağımsız belgeyle tamamlayamadım. Ayakkabı ökçesi imalathanesi örneği, Ersin–Sakal’da Sebilürreşad’dan aktarılmış kiralama iddiasıdır. Ersin–Sakal, 2021, s. 175–178 · Ersin–Sakal, 2022, s. 217–218
+
+7) Depo ve kışla
+
+| Yer ve işlev | Tarih ve belge izi | Boşaltma / kanıt sınırı |
+|---|---|---|
+| Diyarbakır Hüsreviye ve Behramiye — önce askerî kullanım, ardından Ziraat Bankası tarafından buğday ambarı | 1935–1936 yazışmaları; BCA 30-10-0-0/192-316-9. Ersin–Sakal’ın aktardığı 11 Şubat 1936 yazısında buğdayın mihraplara kadar doldurulduğu bildiriliyor. | Askerî tahliye ile ambar tahliyesi ayrı. Son tahliye günü bulunamadı. Aktarım: Ersin–Sakal, s. 219–220. |
+| Antalya Murat Paşa Camii — askerî levazım | Vakıfların Mayıs 1941 tahliye ve tamir talebi; BCA 030.10/192.318.12. | Eylül 1941 tarihli yazıda tahliyenin gerçekleştiği bildirilmiş. Kesin gün yok. Aktarım: Obuz, s. 1456; tek kayıt zinciri. |
+| Elazığ Saray Camii — TMO hesabına tahıl ambarı meselesi | Vakıflar Umum Müdürü Fahri Kiper’in 8 Ağustos 1944 yazısı; BCA 30.10.0.0/192.318.26. | Obuz bunu ulaşan tahsis emri olarak, Ersin–Sakal fiilî kullanım olarak anlatıyor. Özgün dosya tahkik edilmeden açılış ve tahliye tarihi kesinleştirilemez. Aynı dosya iki bağımsız kayıt değil. |
+| İstanbul Hüsam Bey, Piyale Paşa, Atik Valide/Nurbanu ve Zeynep Sultan — un veya buğday; Nusretiye — kösele | 1944 yazışmasında bildirilen örnekler; aynı Kiper dosyası. Hüsam Bey’in döşemesinin yük altında çöktüğü aktarılıyor. | Her cami için ilk kullanım ve boşaltma günü bilinmiyor. Aktarım: Obuz, s. 1456–1457 ve Ersin–Sakal, s. 220; ortak dosya. |
+| Ünye Saray Camii — cezaevi | Diyanet İşleri Başkanı Şerafettin Yaltkaya’nın Başbakanlığa 1946 başvurusu; BCA 030.10/26.151.24. | Ramazan öncesi tahliye istendi; gerçekleşme günü doğrulanamadı. Aktarım: Obuz, s. 1449; Ersin–Sakal, s. 213; ortak dosya. |
+| Gaziantep Nuri Mehmet Paşa Camii — önce şirket deposu, sonra müze | Obuz’a göre 1945’e kadar Yapı ve Yol Limited Şirketine kiralık depo; Ağustos 1945’te müze için Eğitim Bakanlığına verildi. BCA 030.10/192.318.35. | İbadete açma isteğinin reddi Ersin–Sakal’da da var. Depo ve müze aynı işlem değil; tahliye günü belirlenemedi. |
+| İzmir Tire Yahşi Bey Camii — müze | 4 Temmuz 1935 Bakanlar Kurulu işlemi; BCA 30-18-1-2/57-61-4. | Satış değil, Maarif’e tahsis. Aktarım: Ersin–Sakal, s. 215. Bugün yapı ayakta; bk. §20. |
+| Şile — askerî kullanım ve ikinci camiye el koyma endişesi | 18 Kasım 1946, Hafız Sadi’nin telgrafı; BCA 030.01/56.344.8. | Bir cami için gerçekleşmiş kullanım, ikinci için celp ve sevk eratı nedeniyle beklenen kullanım bildiriliyor. Bu belge, ikinci caminin de fiilen askerlik şubesi olduğunu göstermez. Aktarım: Obuz, s. 1457. |
+
+Obuz’a göre 1939 tarihli 3634 sayılı Millî Müdafaa Mükellefiyeti Kanunu, askerî ihtiyaçta kullanılacak taşınmazlar için bir sıra öngörüyordu; 452 sayılı koordinasyon kararı da yerel ihtiyacın üstündeki ibadethanelerin kullanımı ve korunmasıyla ilgiliydi. Fakat 1926 Muğla ve 1928 Mardin yazışmaları, askerî kullanımın II. Dünya Savaşı’ndan önce de görüldüğünü gösteriyor. Özgün 452 metnini okumadığım için hükmünü birebir vermiyorum. Obuz, 2017, s. 1449–1457; okudum · Ersin–Sakal, 2022, s. 211–220; okudum
+
+8) Ahır iddiası
+
+- Hereke, Seferihisar, İzmir — 20 Nisan 1936. Cumhuriyet, s. 3: «Seferihisarda tarihî bir cami ahır yapılmış!» Habere göre yapı Hereke köyünde ve müze müdürü Salâhaddin yerinde inceleme yapmış. Gazete kiracı, satış, tahsis kararı veya emri veren kişi belirtmiyor. Bu nedenle tekil kullanımın çağdaş tanıklığı var; işlemin resmî mi, özel mi veya bakımsızlık sonrasında mı olduğu doğrulanamadı. Demiralp, kitabeden hareketle camiyi 894/1489 tarihine yerleştiriyor; daha sonra ahır olarak gördüğü hamamı camiden ayrı tarif ediyor. Cumhuriyet, s. 3; okudum · Demiralp, 2017, s. 117–129; okudum
+- Sünnî Hatun, Edirne — 23 Mayıs 1948. Ersin–Sakal, Cumhuriyet’in bir kiralama sonrası ahır kullanımını haberleştirdiğini yazıyor. Gazetenin ilgili sayfasının aslını okuyamadım; sayfa, birebir ifade, kiracı ve karar doğrulanamadı. Aynı yazarların iki makalesi iki bağımsız kaynak değil. Ersin–Sakal, 2021, s. 178 · Ersin–Sakal, 2022, s. 218
+- Rakkas Ali Bey, Edirne için kanıt farklı: Meriç’e göre caminin yerine bir süvari ahırı inşa edildi. Cizre M. Nuri Camiinin askerî tavla ve samanlık olduğu anlatısı ise asıl tahsis kaydı görülmeden doğrulanmış resmî karar diye sunulamaz. Meriç, s. 36; okudum · Ersin–Sakal, 2022, s. 213; Cizre için aktarım
+
+Videoda güvenli hüküm: «Ahır kullanımına dair dönem haberi var; bütün ülkeyi kapsayan bir ‘cami ahıra çevirme’ emri bu kaynaklarla gösterilemiyor.»
+
+9) Ünlü camiler
+
+| Yapı | Belgenin desteklediği / desteklemediği |
+|---|---|
+| İstanbul Sultanahmet | Ersin–Sakal, ressam İbrahim Çallı’nın müze önerisini anlatıyor; öneri uygulama kararı değildir. TDV maddesinde depo ve müze işlevi görülen medrese, dârülkurrâ, hünkâr kasrı ve alt mekânlar anlatılıyor; bunlar caminin ana ibadet mekânı ile aynı değil. Cami satıldı, ahıra çevrildi veya öneri gereği müze oldu iddiası doğrulanamadı. Okudum: Tahsin Öz’ün 1938 yazısı ve TDV maddesi; aktarım: öneri, Ersin–Sakal üzerinden. Öz, 1938 · TDV, Sultan Ahmed Camii ve Külliyesi · Ersin–Sakal, 2022, s. 215–216 |
+| İstanbul Süleymaniye | Ana ibadet mekânının satıldığı veya ahır yapıldığına ilişkin doğrulanmış belge bulunamadı. Çorlu Süleymaniye’nin 1938’de kütüphane yapılması tartışması ayrı bir yapıya ait; Obuz, Vakıfların buna karşı onarım ve ibadet işlevini savunduğunu bildiriyor. TDV, İstanbul Süleymaniye Camii ve Külliyesi; okudum · Obuz, s. 1449; aktarım: BCA 030.10/73.480.4 |
+| Edirne Selimiye | Ersin–Sakal, müze tartışması bağlamında İnönü’nün defterine ve BCA 490.01/475.1939.1’e atıf yapıyor; defterin ilgili sayfasını ve dosyayı doğrudan okumadım. Müze önerisi veya değerlendirmesi var diye satış, ahır veya müzeye fiilen dönüşüm sonucuna varılamaz. Meriç’in Edirne dökümünde Selimiye, cami olarak ayrıca kayıtlı. Ersin–Sakal, s. 215–216; aktarım · Meriç, 1963; okudum |
+| İstanbul Ayasofya | 24 Kasım 1934, 2/1589: müzeye çevirme; satış değil. 2 Temmuz 2020: Danıştay iptali; 10 Temmuz 2020, 2729: ibadete açma işlemi. Okudum: yayımlanmış yargı kararı ve resmî yayım; 1934 işlemi yargı metninden doğrulandı. Danıştay karar metni · Resmî Gazete, 10 Temmuz 2020 |
+
+10) Gerekçe
+
+İdarenin savunması: Bütçe kanunları ve 1935 tutanağında öne çıkan gerekçeler gerçek ihtiyacı belirlemek, birleştirilebilen görevleri birleştirmek, kalan görevlilerin ücretlerini iyileştirmek, tarihî yapıları muhafaza etmek ve bütçeye kaynak yaratmaktı. Yerel satış kararlarında bunlara yakındaki başka cami, haraplık, yeniden inşaya gerek görülmemesi gibi nedenler eklendi. Nüfusun azalması bazı yerleri açıklayabilir; incelediğim ulusal talimatnamede bağımsız bir nüfus eşiği yok. Okudum: 1932 talimatnamesi ve 8 Kasım 1935 tutanağı; aktarım: yerel dosyalar, Ersin–Sakal üzerinden. Resmî Gazete 2305, md. 3–4 · TBMM, 8 Kasım 1935, s. 19–20 · Ersin–Sakal, 2021, s. 172–176
+
+İtirazın dayanağı: Bulut’un aktardığı Diyanet görüşüne göre, beş vakit açık olmamak veya bakımsızlık tek başına kapatma nedeni olmamalı; bazı yapılar onarılıp korunmalıydı. Esen, başlangıçta kadroları düzenleyen yöntemin zamanla kapatma aracına dönüştüğünü savunuyor. Ersin–Sakal ve Obuz ise olayları laikleşme ve kamusal mekânın yeniden düzenlenmesi bağlamında da değerlendiriyor. Bu, araştırmacıların yorumu: Her satış dosyasının aynı niyetle hazırlandığını kanıtlamaz. Bulut, s. 449–450 · Esen, 2011, okunan yayıncı özeti · Obuz, s. 1448–1450 · Ersin–Sakal, 2022, s. 220–221
+
+11) Osmanlı dönemi
+
+Devamlılık: Cami görevlilerinin tasnifinin II. Meşrutiyet’e dayandığını Bulut ve Esen ayrı ayrı belirtiyor. Buna karşılık Bulut’un aktardığı 1911 düzenlemesinde camilerin kapsam dışında bırakılması, 1935’teki açık kapatma hükmünü Osmanlı düzeninin aynısı saymamayı gerektiriyor. 1911 ve 1913 özgün metinlerini okuyamadım; aktarım. Bulut, s. 440, 448 · Esen, 2011, özet
+
+Vaka: Semavi Eyice’ye göre Edirne Ayasofya/Halebî Camii 1752 depreminden sonra onarılmadı, 1899’da kubbesi çöktü, ayakta kalan kısımları malzemesinden yararlanılmak üzere yıktırıldı ve 1902’de son harabesi kaldırıldı. Bu, Osmanlı döneminde bir caminin ortadan kalkmasına örnek; faal cami satışı değil. Ayrıca Ersin–Sakal’ın Balkan Harbi sırasında Selimiye için anlattığı örnek, Bulgar askerlerinin savaş sırasındaki fiili; Osmanlı yönetiminin satış veya kapatma kararı değil. Okudum: Eyice’nin maddesi ve Ersin–Sakal; dönem belgelerinin asılları görülmedi. Osmanlı’da tamamlanmış bir cami satışının alıcı–bedel–tapu zinciri bu incelemede kurulamadı. Eyice, 1991, c. 4, s. 218 · Ersin–Sakal, 2022, s. 210, dn. 2
+
+12) Onarılan ve açılan camiler
+
+Ödenek: 1827 sayılı kanunun 5. maddesi, vakıf hasılatından nemalandırılan 67.508 liranın Edirne’deki âbidelerin tamirinde kullanılmasına izin verdi. Bu, izin verilen tutar; sadece camilere harcanmış toplam veya gerçekleşmiş ödeme değildir. Okudum: 1931 kanun metni. Bulut da 1935–1940’ta tarihî eser onarımlarına ödenek ayrıldığını belgelere dayanarak anlatıyor. 1827, md. 5, s. 45 · Bulut, s. 456–457
+
+Örnekler: TDV’ye göre İstanbul Aksaray Murad Paşa Camii 1935’te Vasfi Egeli tarafından onarıldı — tek bağımsız kaynak, harcama makbuzu görülmedi. Antalya Murat Paşa ise başka yapı: 1941’de onarım için tahliye istendi ve tahliye bildirildi; onarımın tamamlanmasını aynı dosyadan doğrulayamadım. Diyarbakır Şeyh Matar Camiinde, Obuz’un aktardığına göre imamın halk adına başvurusu üzerine askerî tahliye sağlandı; kesin yeniden ibadete açılma günü bilinmiyor. Yeni inşa için bu incelemede tarih, ödenek ve açılışı birlikte doğrulanmış bir örneği rapora koymadım. TDV, Murad Paşa Külliyesi, c. 31, s. 191–192 · Obuz, s. 1456; Şeyh Matar için aktarım: BCA 030.10/139.998.6
+
+13) Halkın tepkisi
+
+Üç ayrı başvuru: Şile’de Hafız Sadi’nin 18 Kasım 1946 telgrafı, ilçedeki ikinci caminin de askerî kullanıma alınmasını önlemeyi istiyordu (BCA 030.01/56.344.8). Kilitbahir’de köy muhtarı ile ocak başkanının 5 Eylül 1949 yazısı, savaş boyunca askerî malzeme depolanan camilerin onarılmasını istiyordu (BCA 490.01/468.1919.1). Siirt’te Ulus Mahallesi muhtarı Muhittin Özer ve Yusuf Batur, 10 Temmuz 1950’de Münkedir ve Cumhuriyet camilerinin jandarmadan boşaltılmasını istedi (BCA 030.01/66.414.7). Bunlar birer şikâyet veya talep belgesidir; tahliyenin gerçekleştiğini kendiliğinden kanıtlamaz. Aktarım: Obuz ve Ersin–Sakal; her vaka için tek arşiv zinciri. Obuz, s. 1457–1458 · Ersin–Sakal, s. 213
+
+Geri satın alma: Ersin–Sakal, Cizre’de M. Nuri Camii’ni halkın yeniden satın aldığını yazıyor. Alıcı listesi, satış tarihi, bedel, tapu veya arşiv numarası bulunamadı. Bu raporda doğrulanmış geri alım olarak kullanmadım. Ersin–Sakal, s. 213
+
+14) Satıştan gelen para
+
+Kanunun öngördüğü: 2762 md. 10, hayratın değiştirilmesiyle elde edilen para veya malın mümkün mertebe benzer amaçtaki başka hayrata tahsisini; md. 12, akar ve toprak satışından gelen paranın tercihen yerinde akar almaya, yaptırmaya veya vakfın mevcut akarını onarmaya ayrılmasını; md. 13, harcanıncaya kadar nemalandırılmasını öngörüyordu. Okudum: özgün metin. Resmî Gazete, 13 Haziran 1935, s. 5320
+
+Hedef ile gerçekleşme ayrı: 8 Kasım 1935 tutanağındaki yıllık 70.000 lira, kadro ve maaş tasarrufu beklentisiydi; satış geliri değil. Ersin–Sakal’ın Öztürk’ten aktardığı 1 milyon lira, kadro içindeki camiler için alınan borcun satış bedelleriyle karşılanması öngörüsü; fiilî hesap kapanışı değil. Makalede 1938 tarihli bir yayından aktarılan 411.520 lira da yalnız camileri değil, başka hayratı kapsıyor. Bu üç rakam toplanamaz. Satış bedellerinin ne kadarının fiilen onarıma, ne kadarının başka harcamalara ayrıldığını gösteren ulusal kesin hesap bulunamadı. TBMM, 8 Kasım 1935, s. 19–20; okudum · Ersin–Sakal, 2021, s. 171; diğer iki rakam aktarım
+
+15) Değişim
+
+5634 sayılı Kanun: 23 Mart 1950 kabul, 29 Mart 1950 yayım (Resmî Gazete 7469), 29 Nisan 1950 yürürlük (md. 12). Camiler ve görevlileriyle ilgili yönetim yetkileri Diyanet’e döndü. Bu tarih, bütün kapalı camilerin açıldığı veya bütün sözleşmelerin bittiği tarih değil. Temmuz 1950 Siirt başvurusu ve 1953’teki kira beyanı işlemlerin bir bölümünün sürdüğünü gösteriyor. 1945 sonrasına dair elimde ulusal yıllık satış serisi yok; «şu yıl tamamen durdu» demiyorum. Resmî Gazete 7469; okudum · Diyanet tarihçesi; okudum · Bulut, s. 446–447 · TBMM, 4 Mayıs 1953
+
+1950 sonrasında da: Meriç, PTT’nin depo olarak kullandığı Edirne Hacı Alemüddin Camiinin anahtarının 28 Nisan 1950 tarihli yazıyla iade edildiğini, Haziran’da onarım şartıyla yeniden kiralama kararı verildiğini ve cetvelde Ağustos 1953’te 1.000 liraya belediye istimlâki bulunduğunu gösteriyor. İstanbul’da Karaköy Mescidinin 1958 yol düzenlemesinde sökülmesi bir başka örnek; parçaların gemiyle taşınırken battığı kısmı aynı kaynak dahi iddia olarak veriyor. İstanbul Aksaray Murad Paşa için ise «caminin tamamı yıkıldı» yanlış: TDV, hazîrenin daraltılması, duvar ve çeşmenin içeri çekilmesi ile tekke unsurlarının taşınmasını anlatıyor. Meriç, s. 32, 51; tek kayıt zinciri, okudum · Arkitera, Karaköy Mescidi; tek kaynak, okudum · TDV, Murad Paşa Külliyesi; okudum
+
+16) Araştırmacılar
+
+| Araştırmacı | Sonuç, kullandığı malzeme ve okuma durumu |
+|---|---|
+| Yasin Ersin – Fahri Sakal, 2021 | Satışların 1927’de sıklaştığını ve 1935’te kanunî çerçevenin tamamlandığını savunuyorlar. Cumhuriyet Arşivi kararları, basın ve Öztürk’ün toplamlarını kullanıyorlar. Makale okundu. Bazı sayıların ve Edirne alıcı bilgilerinin dipnotları basın üzerinden; bağımsız tapu teyidi değil. Makale |
+| Ersin – Sakal, 2022 | Satıştan çok satış dışı kullanımlar, hasar ve idareler arası itirazlar üzerinde duruyorlar. Bir caminin kadro içinde olması fiilî tahsisi her zaman önlememiş. Makale okundu. Bazı sayılar ikincil basından; örneğin 120. Makale |
+| A. Kıvanç Esen, 2011; Abdullah Kıvanç Esen, 2010 | Tasnifin maaş düzenlemesinden kapatma aracına dönüşmesini vurguluyor. Özetinde Düstur, TBMM, Evkaf’ın Mecmua’sı ve Cumhuriyet Arşivi’ni belirtiyor. Makalenin yalnız yayıncı özeti, tezin yalnız üniversite künyesi okundu. Tez ve makale iki bağımsız veri seti sayılmadı. Makale özeti · Galatasaray Üniversitesi tez kaydı |
+| Nazif Öztürk, 1995 | Vakıf hayratının tasfiyesini sayısallaştırıyor. Özgün kitap okunmadı; rakamlar Ersin–Sakal ve Obuz üzerinden. İki makalenin aynı kitaba atfı, sayıya ikinci bağımsız teyit sağlamıyor. 2021 aktarımı · Obuz aktarımı |
+| Mehmet Bulut, 2019 | Diyanet Müşavere Heyeti kararları, Evkaf maaş kayıtları ve bütçe belgeleriyle yetki devri, maaş, tayin, Diyanet’in itirazları ve onarımı inceliyor. Osmanlı kökenini kabul ediyor; Cumhuriyet’teki uygulamanın bununla sınırlı olmadığını vurguluyor. Makale okundu. Makale |
+| Ömer Obuz, 2017; Rıfkı Melûl Meriç, 1963 | Obuz tahsis, el koyma, tahliye ve şikâyet yazışmalarına; Meriç Edirne’deki karar, ihale, alıcı, bedel ve yapı parçasına odaklanıyor. Meriç’in yerel dökümü ülke toplamı vermez; ama toplamın nasıl yanlış sayılabileceğini gösterir. İkisi de okundu. Obuz · Meriç |
+
+17) Yanlış bilinenler
+
+| İddia | Belgelerin izin verdiği düzeltme |
+|---|---|
+| «500 metreden yakın olan her cami kapatıldı.» | Yanlış genelleme. Aynı talimatnamenin 8. maddesinde istisna var. Resmî Gazete 2305 |
+| «Cami satışları 1935’te başladı.» | 1935, genel kanunî çerçevenin yılı. Meriç’in karar dökümünde 31 Ağustos 1926’da Edirne Balaban Paşa Camii enkazının 30 liraya satışı var. Dolayısıyla «1927’de sıklaştı» ile «1927 ilk işlemdir» aynı iddia değil. Belge bina değil, enkaz kaydıdır. Meriç, s. 28–29, 50 · Ersin–Sakal, 2021 |
+| «Bir cami adı yazıyorsa ibadethane binası satılmıştır.» | Yanlış. Arsa, enkaz, minare ve su haznesi ayrı satılabiliyordu. Meriç, s. 27–39, 50–52 |
+| «Ahır haberi merkezî bir kararı kanıtlıyor» / «Ahır iddiası hakkında hiç dönem kaynağı yok.» | İkisi de hatalı. 1936 haberi vardır; kararı, sorumluyu veya ulusal ölçeği göstermez. Cumhuriyet, s. 3 |
+| «Hereke’deki ahır fotoğrafı mutlaka haberdeki camidir.» | Hayır. Demiralp, ayrı bir hamamı ahır olarak tarif eder. Dolaşımdaki belirli bir fotoğrafın kökeni bu araştırmada tespit edilmedi. Demiralp, s. 117–129 |
+
+En eski yazılı örnek sınırı: Burada doğrudan okuduğum açık ahır haberi 20 Nisan 1936 tarihli. Bunun Türkiye basınındaki ilk örnek olduğunu veya yaygın bir sözün ilk defa kimin tarafından söylendiğini doğrulamadım.
+
+18) Tartışma noktaları (iki taraflı)
+
+| Tartışma | İhtiyaç, bütçe ve devamlılık yönündeki kanıt | İbadet kaybı ve farklılaşma yönündeki kanıt |
+|---|---|---|
+| a) İhtiyaç fazlası tasfiyesi mi, ibadeti hedef alan siyaset mi? | 1927 ve 1931 bütçe hükümleri, görevlerin birleştirilmesini ve kalan maaşların iyileştirilmesini açıkça yazıyor. 1935 görüşmesinde onarım ve koruma gerekçesi var. 1827, md. 5–7 · 8 Kasım tutanağı | 2845 ibadethanenin kapatılmasını yazıyor. Esen, bunun kadro düzenlemesinden ileri bir müdahale olduğunu savunuyor; şikâyet dosyaları ibadete erişim kaybını gösteriyor. Bu, bütün karar vericilerin din karşıtı niyetini kanıtlamaz. 2845 · Esen, özet · Obuz, s. 1457–1458 |
+| b) Ölçüt adil uygulandı mı? | Cemaat, yapı durumu ve mesafe birlikte değerlendiriliyordu; istisna, yerel inceleme ve tarihî eseri tercih etme hükmü vardı. 13671 eki, md. 2–8 | Meriç’in yayımladığı Edirne raporunda Hüseyin bin Kemal Camii, yakındaki Lari Çelebi nedeniyle kadro dışı sayılıyor; oysa rapora göre Lari Çelebi’de namaz kılınmıyor ve Hüseyin bin Kemal’in cemaati kalabalık. Bir yerel karşı örnektir; ülke geneline oran vermez. Meriç, s. 65–66 · Bulut, s. 450 |
+| c) Osmanlı’dan devam mı, yeni uygulama mı? | Görevli tasnifinin Osmanlı örneği var. Bulut, s. 440, 448 · Esen, özet | 1935’te tasnif dışında kalan ibadethanenin kapatılması açık kanun hükmü oldu. Personel tasnifindeki devamlılık, aynı satış rejiminin sürdüğünü göstermez. 2845, md. 1 |
+| d) Tarihî eser kaybında sorumluluk kimde? | 2762’ye göre Evkaf idare meclisi teklif, Bakanlar Heyeti karar merciiydi ve tarihî/mimarî eserlerin satışı yasaktı. Arşiv yazışmalarında Vakıflar’ın tahsis ve hasara itiraz ettiği de görülüyor. 2762, md. 10 · Obuz, s. 1456–1457 | Yerel kıymet tespiti, kapatma, satış, fiilî tahsis ve sonradan tahribat ayrı işlemler. Her olayda raporu yazan, kararı veren ve yapıyı kullanan ayrı ayrı belirlenmeli; birinin işlemi diğerine yüklenmemeli. Meriç, s. 27–39, 62–66 · Ersin–Sakal, 2022, s. 215–220 |
+
+19) Tanık ve en acı gerçek
+
+Adı bilinen görgü tanığı — Terzi Celal, Muğla, 1926: Obuz’un yayımladığı ifade tutanağına göre Celal, bir cuma günü Şahidi Camii’nin avlusuna askerlerle gelen mülâzımla konuştuğunu; imam ve kayyımın yaylada olduğunu ve haber gönderilirse gelebileceklerini söylediğini anlatıyor. Bu, satış değil, askerî kullanımın başlangıcına dair görgü anlatısı. Dönem belgesi: 1926, BCA 51.0/13.115.75; okuduğum kaynak: Ömer Obuz, 2017, s. 1451. Asıl ifade tutanağını görmediğim için Celal’in ağzından birebir alıntı vermiyorum. Ersin–Sakal askerî kullanımı ayrıca anlatıyor, fakat Celal’in sözlerine ikinci bağımsız doğrulama değil. Obuz, s. 1451 · Ersin–Sakal, s. 212
+
+Cemaat için en çarpıcı belgeli sonuç: 5 Eylül 1949 Kilitbahir başvurusunda, yerel temsilciler savaş yıllarında askerî malzeme deposu olarak kullanılan ibadethanelerin yıkılma tehlikesi yüzünden köylülerin içeri giremediğini bildiriyor ve tamir istiyor. Buradaki güçlü nokta, niyet tahmini değil, yerel halkın doğrudan bildirdiği erişim kaybı. Tek kaynak zinciri: dilekçe metni Ersin–Sakal’da aktarılıyor, dosya aslı görülmedi. Ersin–Sakal, 2022, s. 213; BCA 490.01/468.1919.1
+
+20) Sonuç ve bugün
+
+Kesin söylenebilir: Satış ve kapatma gerçekleşti; bazı yapılar satılmadan başka kurumların kullanımına verildi; özel ve resmî depolama vakaları belgelendi; ahır kullanımını bildiren bir dönem haberi var. Kesin söylenemez: Kaç faal ve ayakta cami binasının satıldığı, tüm tasniflerin ortak niyeti, ahır vakalarının ülke toplamı veya Hereke’de bunu kimin emrettiği.
+
+Bugünkü izler: Tire Yahşi Bey Camii ayakta; 1935’te müze için tahsisi ile bugün yapı olarak mevcudiyeti ayrı kaynaklarla izlenebiliyor. Bu geri satın alma örneği değil. Ayasofya da satış değil, müze statüsünden ibadete dönüş örneği. Satış tablosundaki yapılardan, hem tarihî satışın tapu zincirini hem de bugünkü bina ve işlevi iki bağımsız kaynakla eşleştirebildiğim bir vaka bulamadım. Videoda bu boşluğu tahsis edilmiş yapıları «satılmış ve geri alınmış» diye adlandırarak doldurmayın. Ersin–Sakal, s. 215 · Visit İzmir, Yahşi Bey Camisi; okudum · Ayasofya, Resmî Gazete
+
+21) Görsel listesi
+
+| Görsel / sayfa | Ne gösteriyor? | Lisans ve kullanım |
+|---|---|---|
+| Commons: First female MPs of the Turkish Parliament (1935).jpg.jpg) | 1935 Meclisinin kadın milletvekilleri; kanun görüşmesi anı değil. Kesin çekim günü belgelenmemiş. | Dosya sayfası Türkiye’de kamu malı etiketi taşıyor. Okudum: dosya sayfası. |
+| Commons: AtaturkwithMembersofParliament.jpg | Dosya tarihine göre 29 Ekim 1929, TBMM çıkışında dönem görüntüsü. | Dosyada Türkiye’de kamu malı etiketi var; sürüm renklendirilmiş. 1935 oturumu diye kullanmayın. Okudum: dosya sayfası. |
+| Resmî Gazete 2305, s. 2153–2154 | 16 Ocak 1933, 500 metre ölçütünün ve istisnanın yayımlandığı sayfalar. | Resmî mevzuat metni. Ekranda 4 ve 8. maddeleri yan yana gösterin; metni yeniden dizmek fotoğraf gerektirmez. |
+| Resmî Gazete 3027 ve 3163 | 13 Haziran ve 22 Kasım 1935, satış yasağı ve kapatma hükmü. | Resmî mevzuat metinleri. Tam sayfa yerine ilgili maddeyi ve künyeyi gösterin. |
+
+1926–1947 satış ilanı — doğrudan okunan örnek: Türk Sözü, 28 Temmuz 1938, s. 3, Seyhan Vakıflar Müdürlüğü ilanı. Tabloda Parmaklı Mescit ve Şıh Zülfü / Yortan Mescidi kayıtları var; metin 25 Temmuz artırmalarından sonra satış artırmasının uzatılmasını duyuruyor. Bu bir sonuç ilanı veya tapu devri değil. Gazete taraması için istenen açık lisansı doğrulayamadım; görseli yeniden kullanmak yerine ilan bilgilerini ekranda kendi dizginizle verin. İstanbul Üniversitesi gazete arşivi, Türk Sözü
+
+Ahır haberi, satış ilanı değildir: Cumhuriyet, 20 Nisan 1936, s. 3. Haber doğrudan okundu; gazete görseli için açık lisans doğrulanamadı. Cumhuriyet arşivi
+
+İstenen açık lisans ve kimlik/tarih şartlarıyla bulunamadı: 1920–1950 döneminden belirli bir camiyi kapatılmış, depo, ahır veya yıkım hâlinde gösteren fotoğraf; İstanbul ve Anadolu’da 1930’lar cami içi, cemaat ve avlu dizisi; belirli bir camide onarım çalışması; dönem Evkaf binası; vakayla doğrudan ilişkili imam ve köylü fotoğrafları. Bunların yerine ilgisiz bir arşiv fotoğrafını olayın görüntüsü olarak kullanmayın.
+
+22) Doğrulanamayanlar
+
+1. Ülke genelinde tek tanımla mevcut, kadro harici, satılmış, kiralanmış, tahsis edilmiş ve yeniden açılmış cami–mescit toplamları; Öztürk’ün 2.815 kaydının özgün satırları; 488 ve 120’nin özgün listeleri.
+2. Hereke’de ahıra dönüştürme emri, işlemin faili ve kesin başlangıç tarihi; Sünnî Hatun için 1948 haberinin özgün sayfası ve kira sözleşmesi; Cizre için geri alım tapusu.
+3. 6061’in özgün ilgili maddelerinin tamamı; 1911–1913 düzenlemelerinin birebir metni ve 1913 tarih uyuşmazlığı; 1011 md. 23’teki tarih için çağdaş düzeltme nüshası.
+4. İstanbul Sultanahmet, İstanbul Süleymaniye ve Edirne Selimiye’nin ana ibadet mekânlarının bu dönemde satıldığı veya ahır yapıldığı iddiası.
+5. Afyon kamulaştırmasının özgün bedel belgesi; Edremit satışının tapu ve sonraki kullanım zinciri; satıldığı doğrulanan örnekler için bugünkü işlevin iki kaynakla eşleştirilmesi.
+6. Tüm kira ve satış gelirlerinin fiilî harcama hesabı; ulusal yeniden açılış serisi; dönem içinde yeni inşa ve harcaması bir arada doğrulanmış bir örnek.
+7. Ahır iddiasının ilk yazılı kullanımı ve belirli yanlış fotoğrafların ilk paylaşımı; 1926–1947 için kapsamlı ilan listesi.
+8. Erişim sınırları: Tire Belediyesi’nin turizm sayfasında bağlantı açılmadı; Tire hakkında Başaran’ın taraması açıldı ama okunabilir metin alınamadı. Esen’in makale özeti ve tez künyesi açıldı, tam metinleri bulunamadı. Kurumların arşiv numaralarını vermem, dosya asıllarını okuduğum anlamına gelmez.
+
+23) Kontrol özeti
+
+Raporun kaynak denetiminde aşağıdaki 16 çekirdek iddiayı ayrı birimler olarak yeniden karşılaştırdım. Bu sayım, rapordaki bütün cümlelerin sayısı değildir.
+
+| Son durum | Adet | Denetim birimleri |
+|---|---:|---|
+| Birincil metin + ayrı bir kayıt veya bağımsız incelemeyle desteklenen | 6 | 1931 yetki devri; 500 metre ve istisnası; 2762’nin satış sınırı; 2845’in kapatma hükmü ve görüşmesi; 1950 yetki iadesi; Ayasofya’da satış değil statü değişikliği. |
+| Tek bağımsız kaynak veya ortak belge zinciriyle kalan | 6 | Hereke’de ahır kullanımının çağdaş haberi; Edirne satış cetveli; 1953’teki 543 kira beyanı; Antalya’daki tahliye bildirimi; Kilitbahir başvurusu; Seyhan satış ilanı. |
+| Kesin iddiadan çıkarılan, doğrulanamadı veya kapsamı daraltıldı | 4 | 2.815’in «satılan faal cami binası» diye kullanılması; 120’nin ulusal ambar toplamı sayılması; Cizre geri alımının doğrulanmış sayılması; Hereke kullanımının merkezî emir diye sunulması. |
+
+En önemli düzeltmeler: 1926 kaydı bina değil enkaz, 543 sayısı 1953’e ait, Rakkas Ali Bey vakasında ahır caminin yerine yapılmış, Hereke haberi emir veren kişiyi göstermiyor. Araştırma bağlantılarının açılması ile içlerindeki birincil belgenin okunabilmesini ayrı değerlendirdim.
+
+24) Kaynakça
+
+Dönem kaynakları — ilgili nüshalar okundu: TBMM, 429 sayılı Kanun (1924), s. 241; 1011 sayılı Kanun (1927), md. 14 ve 23, s. 138–139; 1827 sayılı Kanun (1931), s. 45–46; 1957 sayılı Kanun (1932), md. 5; 670 sayılı karar, Resmî Gazete, no. 1997; 13671 sayılı kararname ve eki, Resmî Gazete, 16 Ocak 1933, no. 2305, s. 2153–2154; 2762, Resmî Gazete, 13 Haziran 1935, no. 3027; 2845, Resmî Gazete, 22 Kasım 1935, no. 3163, s. 5795; 5634, Resmî Gazete, 29 Mart 1950, no. 7469. 1924 · 1927 · 1931 · 1932 bütçesi · 670 · 13671 · 2762 · 2845 · 5634
+
+Tutanak ve basın — ilgili sayfalar okundu: TBMM Zabıt Ceridesi, 5. dönem, c. 4, 33–34. birleşimler, 3 ve 5 Haziran 1935; c. 6, 3. ve 6. birleşimler, 8 ve 15 Kasım 1935, özellikle s. 19–20, 59 ve oylama sayfaları. TBMM Tutanak Dergisi, 9. dönem, c. 22, 76. birleşim, 4 Mayıs 1953, s. 7. Cumhuriyet, 20 Nisan 1936, s. 3. Türk Sözü, 28 Temmuz 1938, s. 3. 3 Haziran · 5 Haziran · 8 Kasım · 15 Kasım · 4 Mayıs 1953 · Cumhuriyet · Türk Sözü
+
+Araştırmalar ve kurumsal başvuru kaynakları:
+
+- Ersin, Yasin ve Fahri Sakal. 2021. «Tek Parti Devrinde Cami ve Mescitlerin Satılması». Vakıflar Dergisi, 56, s. 163–182. Okudum. Makale
+- Ersin, Yasin ve Fahri Sakal. 2022. «Tek Parti Döneminde Camilerin Amaçları Dışında Kullanılması». Vakıflar Dergisi, 58, s. 209–223. Okudum. Makale
+- Esen, A. Kıvanç. 2011. «Tek Parti Dönemi Cami Kapatma/Satma Uygulamaları». Tarih ve Toplum – Yeni Yaklaşımlar, 13, s. 91–158. Yalnız yayıncı özeti okundu. Özet
+- Esen, Abdullah Kıvanç. 2010. Fermetures et ventes de mosquées sous le régime de parti unique en Turquie. Galatasaray Üniversitesi, yüksek lisans tezi; danışman Ahmet Kuyaş. Yalnız künye okundu. Tez listesi
+- Öztürk, Nazif. 1995. Türk Yenileşme Tarihi Çerçevesinde Vakıf Müessesesi. Ankara: Türkiye Diyanet Vakfı. Bu rapordaki sayılar için özellikle s. 485, 490–498. Özgün kitap okunmadı; aktarım: Ersin–Sakal ve Obuz. Aktarımın geçtiği makale
+- Bulut, Mehmet. 2019. «Camiler ve Cami Hizmetlilerinin Evkaf Umum Müdürlüğünce İdaresi (1931–1950)». Diyanet İlmî Dergi, 55(2), s. 435–466. Okudum. Makale
+- Obuz, Ömer. 2017. «Yakın Geçmişte Camilerin Farklı Kurumlara Tahsisi ve Askeri Amaçlı Kullanımı Üzerine Bir İnceleme». İnsan ve Toplum Bilimleri Araştırmaları Dergisi, 6(3), s. 1444–1460. Okudum. Makale
+- Meriç, Rıfkı Melûl. 1963. Edirne’nin Tarihî ve Mimarî Eserleri Hakkında. İstanbul: Güzel Sanatlar Akademisi Türk Sanatı Tarihi Enstitüsü Yayınları, 1. Özellikle s. 27–39, 50–52, 63–66. İlgili sayfaları okudum. MSGSÜ açık erişim nüshası
+- Demiralp, Yekta. 2017. «İzmir/Seferihisar Hereke (Düzce) Köyü Medresesi». Sanat Tarihi Dergisi, 26(1), s. 117–129. İlgili bölümü ve yayıncı kaydını okudum. Makale
+- Öz, Tahsin. 1938. «Sultan Ahmed Camii». Vakıflar Dergisi, 1, s. 25–36. Dönem makalesi; açıldı ve ilgili metin incelendi. Dergi nüshası
+- Eyice, Semavi. 1991. «Ayasofya Camii» (Edirne). TDV İslâm Ansiklopedisi, 4, s. 218. Okudum. Madde
+- TDV İslâm Ansiklopedisi, «Murad Paşa Külliyesi», 31, s. 191–192; «Sultan Ahmed Camii ve Külliyesi» ve «Süleymaniye Camii ve Külliyesi» çevrimiçi maddeleri; Diyanet İşleri Başkanlığı, «Tarihçe». İlgili bölümleri okudum. Murad Paşa · Sultan Ahmed · Süleymaniye · Diyanet
+
+Genspark Derin Araştırma Raporu — OpenAI modeli 
