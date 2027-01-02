@@ -1,3 +1,4 @@
+- ONAY 208 ses + video: TEK1 02.01.2027 22:15 "Sesi verdim videoya başla birde sesi yüzde 2 artır". #207deki gibi %2 HIZ olarak uygulandı (atempo 1.02), başka işlem yok. Video, sahne panosu onayından sonra. Hesap: 3
 - ONAY 208 senaryo v1 + tek kaynaklılar: TEK1 02.01.2027 22:11 kart "Onaylıyorum (Önerilen)". SES bekleniyor (TEK1 mp3 gönderecek). Görsel tur 3 sürüyor. Hesap: 3
 - ONAY 208 senaryo: TEK1 02.01.2027 22:09 kart "Senaryoyu yaz (Önerilen)". Tek kaynaklı bilgiler senaryo kartında ayrıca sorulacak. Hesap: 3
 - ONAY 208 görsel taraması: TEK1 02.01.2027 21:14 seçenekli soru kartı "Görselleri tara (Önerilen)". Tur 1: 10 Commons sorgusu + Superagent adayları; depo ve gazete arşivi ayrıca. Hesap: 3
