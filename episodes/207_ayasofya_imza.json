@@ -1,0 +1,1141 @@
+{
+ "series": "Sıradan Değil",
+ "voice": "ana",
+ "takip_cagrisi": false,
+ "surum": 1,
+ "acilis_y": 1180,
+ "episode": 207,
+ "slug": "ayasofya_imza",
+ "title": "Ayasofya kararnamesindeki Atatürk imzası sahte mi?",
+ "youtube_title": "Ayasofya kararnamesindeki Atatürk imzası sahte mi?",
+ "youtube_description": "Ayasofya kararnamesindeki Atatürk imzası sahte mi?",
+ "sources": [
+  "Kararname 24.11.1934, 2/1589, fotokopi; Kandemir, Ulu Mâbed Ayasofya, s.72-74",
+  "Akan, Ayasofya Camisi'nin Müzeye Çevrilmesi, TDA 247, 2020",
+  "Cumhuriyet, 27 Kasım 1934 ve 25 Ocak 1935; Yeni Asır, 7 Şubat 1935",
+  "Resmî Gazete, 27 Kasım 1934, sayı 2865",
+  "Orun ve Yuca, Abidin Özmen, Tarih ve Gelecek 8/4, 2022",
+  "Gök, Camiden Müzeye Ayasofya; Çelebi, İslam Tetkikleri Dergisi 11/1, 2021",
+  "Danıştay 10. Daire, E.2016/16015 K.2020/2595"
+ ],
+ "acilis": "ATATÜRK'ÜN İMZASI\nSAHTE Mİ?",
+ "dis_ses": {
+  "file": "assets/ses/207_ayasofya_imza.mp3",
+  "kesimler": [
+   [
+    [
+     0.0,
+     4.72
+    ]
+   ],
+   [
+    [
+     4.72,
+     10.58
+    ]
+   ],
+   [
+    [
+     10.58,
+     17.82
+    ]
+   ],
+   [
+    [
+     17.82,
+     21.84
+    ]
+   ],
+   [
+    [
+     21.84,
+     27.12
+    ]
+   ],
+   [
+    [
+     27.12,
+     31.76
+    ]
+   ],
+   [
+    [
+     31.76,
+     37.34
+    ]
+   ],
+   [
+    [
+     37.34,
+     41.72
+    ]
+   ],
+   [
+    [
+     41.72,
+     46.12
+    ]
+   ],
+   [
+    [
+     46.12,
+     52.54
+    ]
+   ],
+   [
+    [
+     52.54,
+     57.38
+    ]
+   ],
+   [
+    [
+     57.38,
+     60.95
+    ]
+   ],
+   [
+    [
+     60.95,
+     64.06
+    ]
+   ],
+   [
+    [
+     64.06,
+     67.22
+    ]
+   ],
+   [
+    [
+     67.22,
+     71.78
+    ]
+   ],
+   [
+    [
+     71.78,
+     75.68
+    ]
+   ],
+   [
+    [
+     75.68,
+     80.52
+    ]
+   ],
+   [
+    [
+     80.52,
+     84.38
+    ]
+   ],
+   [
+    [
+     84.38,
+     91.76
+    ]
+   ],
+   [
+    [
+     91.76,
+     95.6
+    ]
+   ],
+   [
+    [
+     95.6,
+     100.4
+    ]
+   ],
+   [
+    [
+     100.4,
+     108.17
+    ]
+   ]
+  ]
+ },
+ "segments": [
+  {
+   "say": "Ayasofyayı müze yapan kararnamenin altında başbakanın imzası var.",
+   "caption": "Ayasofya'yı müze yapan kararnamenin altında başbakanın imzası var.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Ayasofya'nın içi, asılı levhayla, 1888",
+   "bolumler": [
+    {
+     "start": 0.0,
+     "end": 1.46,
+     "n": 3
+    },
+    {
+     "start": 1.46,
+     "end": 2.86,
+     "n": 2
+    },
+    {
+     "start": 2.86,
+     "end": 4.6,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/207_hali1888.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.4068,
+     0.0,
+     0.8332,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Ayasofya'nın içi, Sébah ve Joaillier, 1888 dolayları, Library of Congress, kamu malı",
+    "kaynak": "Ayasofya'nın içi, Sébah ve Joaillier, 1888 dolayları, Library of Congress, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "benzer": "TEK1 02.01.2027 \"Hepsi kalsın, üret (Önerilen)\" (22 sahne, soru kartı), benzer kareler panoda gösterildi"
+    }
+   }
+  },
+  {
+   "say": "Orada İnönü yazıyor. Ama o tarihte İsmet Paşanın böyle bir soyadı yoktu.",
+   "caption": "Orada İnönü yazıyor. Ama o tarihte İsmet Paşa'nın böyle bir soyadı yoktu.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kararnamede İnönü imzası",
+   "bolumler": [
+    {
+     "start": 4.78,
+     "end": 6.64,
+     "n": 3
+    },
+    {
+     "start": 6.66,
+     "end": 7.88,
+     "n": 3
+    },
+    {
+     "start": 7.88,
+     "end": 9.12,
+     "n": 3
+    },
+    {
+     "start": 9.12,
+     "end": 10.32,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/207_kararname.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "genis": true,
+    "kirp": [
+     0.0,
+     0.28,
+     0.581,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Kararname fotokopisi, 24.11.1934, Cumhuriyet Arşivi mühürlü · Kandemir, Ulu Mâbed Ayasofya, kamu malı",
+    "kaynak": "Kararname fotokopisi, 24.11.1934, Cumhuriyet Arşivi mühürlü · Kandemir, Ulu Mâbed Ayasofya, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "benzer": "TEK1 02.01.2027 \"Hepsi kalsın, üret (Önerilen)\" (22 sahne, soru kartı), benzer kareler panoda gösterildi",
+     "belge": "TEK1 02.01.2027 \"Hepsi kalsın, üret (Önerilen)\" (22 sahne, soru kartı), 3 belge sahnesi aynı kâğıt"
+    }
+   }
+  },
+  {
+   "say": "Kararname 24 Kasım 1934 tarihli. İnönü soyadı ise ona iki gün sonra verildi.",
+   "caption": "Kararname 24 Kasım 1934 tarihli. İnönü soyadı ise ona iki gün sonra verildi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "İsmet İnönü Haydarpaşa'da, 1935",
+   "bolumler": [
+    {
+     "start": 10.64,
+     "end": 13.48,
+     "n": 4
+    },
+    {
+     "start": 13.48,
+     "end": 15.8,
+     "n": 4
+    },
+    {
+     "start": 15.8,
+     "end": 17.66,
+     "n": 5
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/207_inonu_mil.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "genis": true,
+    "kirp": [
+     0.2713,
+     0.0,
+     0.9687,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "İsmet İnönü, Milliyet, 2 Şubat 1935, İstanbul Üniversitesi gazete arşivi, dönem gazetesi",
+    "kaynak": "İsmet İnönü, Milliyet, 2 Şubat 1935, İstanbul Üniversitesi gazete arşivi, dönem gazetesi",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Aynı kâğıttaki Atatürk imzası da yıllardır tartışılıyor.",
+   "caption": "Aynı kâğıttaki Atatürk imzası da yıllardır tartışılıyor.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Kararnamede K. Atatürk imzası",
+   "bolumler": [
+    {
+     "start": 17.88,
+     "end": 19.3,
+     "n": 3
+    },
+    {
+     "start": 19.3,
+     "end": 20.66,
+     "n": 3
+    },
+    {
+     "start": 20.66,
+     "end": 21.48,
+     "n": 1
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/207_kararname.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "genis": true,
+    "kirp": [
+     0.3695,
+     0.0,
+     0.9505,
+     0.72
+    ],
+    "odak_y": 0.5,
+    "baslik": "Kararname fotokopisi, 24.11.1934, Cumhuriyet Arşivi mühürlü · Kandemir, Ulu Mâbed Ayasofya, kamu malı",
+    "kaynak": "Kararname fotokopisi, 24.11.1934, Cumhuriyet Arşivi mühürlü · Kandemir, Ulu Mâbed Ayasofya, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 02.01.2027 \"Hepsi kalsın, üret (Önerilen)\" (22 sahne, soru kartı)",
+     "sure": "TEK1 02.01.2027 \"Hepsi kalsın, üret (Önerilen)\" (22 sahne, soru kartı), kısa sahneler kartta yazıyordu",
+     "benzer": "TEK1 02.01.2027 \"Hepsi kalsın, üret (Önerilen)\" (22 sahne, soru kartı), benzer kareler panoda gösterildi",
+     "belge": "TEK1 02.01.2027 \"Hepsi kalsın, üret (Önerilen)\" (22 sahne, soru kartı), 3 belge sahnesi aynı kâğıt"
+    }
+   }
+  },
+  {
+   "say": "Çünkü bu soyadını veren kanun, Mecliste kararnameyle aynı gün kabul edildi.",
+   "caption": "Çünkü bu soyadını veren kanun, Mecliste kararnameyle aynı gün kabul edildi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Atatürk Meclis binasından çıkarken",
+   "bolumler": [
+    {
+     "start": 21.9,
+     "end": 23.02,
+     "n": 3
+    },
+    {
+     "start": 23.02,
+     "end": 24.62,
+     "n": 3
+    },
+    {
+     "start": 24.62,
+     "end": 26.16,
+     "n": 3
+    },
+    {
+     "start": 26.16,
+     "end": 27.12,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/207_tbmm.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.3008,
+     0.0,
+     0.6992,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Atatürk TBMM'den çıkarken, tarihsiz · Commons, kamu malı",
+    "kaynak": "Atatürk TBMM'den çıkarken, tarihsiz · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 02.01.2027 \"Hepsi kalsın, üret (Önerilen)\" (22 sahne, soru kartı)",
+     "benzer": "TEK1 02.01.2027 \"Hepsi kalsın, üret (Önerilen)\" (22 sahne, soru kartı), benzer kareler panoda gösterildi"
+    }
+   }
+  },
+  {
+   "say": "Üstelik imza, bilinen Atatürk imzalarından farklı görünüyor.",
+   "caption": "Üstelik imza, bilinen Atatürk imzalarından farklı görünüyor.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Atatürk, Kasım 1934 gazetesinden",
+   "bolumler": [
+    {
+     "start": 27.18,
+     "end": 29.06,
+     "n": 3
+    },
+    {
+     "start": 29.06,
+     "end": 30.42,
+     "n": 2
+    },
+    {
+     "start": 30.42,
+     "end": 31.64,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/207_ata_mil.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "genis": true,
+    "kirp": [
+     0.2653,
+     0.0,
+     0.6747,
+     1.0
+    ],
+    "odak_y": 0.12,
+    "baslik": "Atatürk, Milliyet, 25 Kasım 1934, İstanbul Üniversitesi gazete arşivi, dönem gazetesi",
+    "kaynak": "Atatürk, Milliyet, 25 Kasım 1934, İstanbul Üniversitesi gazete arşivi, dönem gazetesi",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Bir vatandaş bunu Emniyete sordu. Uzmanlar, fotokopide farkı hemen gördü.",
+   "caption": "Bir vatandaş bunu Emniyete sordu. Uzmanlar, fotokopide farkı hemen gördü.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Ayasofya'yı gezen ziyaretçiler, günümüz",
+   "bolumler": [
+    {
+     "start": 31.82,
+     "end": 32.94,
+     "n": 3
+    },
+    {
+     "start": 32.94,
+     "end": 35.04,
+     "n": 3
+    },
+    {
+     "start": 35.04,
+     "end": 36.2,
+     "n": 2
+    },
+    {
+     "start": 36.2,
+     "end": 37.2,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/207_kalabalik.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.2391,
+     0.0,
+     0.6609,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Ayasofya'nın içi, l0da_ralta (günümüz) · Commons, CC BY 2.0",
+    "kaynak": "Ayasofya'nın içi, l0da_ralta (günümüz) · Commons, CC BY 2.0",
+    "lisans": "CC BY 2.0",
+    "onay": {
+     "temsili": "TEK1 02.01.2027 \"Hepsi kalsın, üret (Önerilen)\" (22 sahne, soru kartı)",
+     "renkli": "TEK1 02.01.2027 \"Hepsi kalsın, üret (Önerilen)\" (22 sahne, soru kartı)",
+     "benzer": "TEK1 02.01.2027 \"Hepsi kalsın, üret (Önerilen)\" (22 sahne, soru kartı), benzer kareler panoda gösterildi"
+    }
+   }
+  },
+  {
+   "say": "Ama bu fark, imzaya sahte demeye yetmez diye yazdılar.",
+   "caption": "Ama bu fark, imzaya sahte demeye yetmez diye yazdılar.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "K. Atatürk imzası, yakından",
+   "bolumler": [
+    {
+     "start": 37.4,
+     "end": 38.84,
+     "n": 4
+    },
+    {
+     "start": 38.84,
+     "end": 40.3,
+     "n": 3
+    },
+    {
+     "start": 40.3,
+     "end": 41.24,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/207_kararname.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "genis": true,
+    "kirp": [
+     0.4277,
+     0.015,
+     0.9523,
+     0.665
+    ],
+    "odak_y": 0.5,
+    "baslik": "Kararname fotokopisi, 24.11.1934, Cumhuriyet Arşivi mühürlü · Kandemir, Ulu Mâbed Ayasofya, kamu malı",
+    "kaynak": "Kararname fotokopisi, 24.11.1934, Cumhuriyet Arşivi mühürlü · Kandemir, Ulu Mâbed Ayasofya, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 02.01.2027 \"Hepsi kalsın, üret (Önerilen)\" (22 sahne, soru kartı)",
+     "sure": "TEK1 02.01.2027 \"Hepsi kalsın, üret (Önerilen)\" (22 sahne, soru kartı), kısa sahneler kartta yazıyordu",
+     "benzer": "TEK1 02.01.2027 \"Hepsi kalsın, üret (Önerilen)\" (22 sahne, soru kartı), benzer kareler panoda gösterildi",
+     "belge": "TEK1 02.01.2027 \"Hepsi kalsın, üret (Önerilen)\" (22 sahne, soru kartı), 3 belge sahnesi aynı kâğıt"
+    }
+   }
+  },
+  {
+   "say": "Sahte diyenler, kararın Atatürkten habersiz alındığını savunuyor.",
+   "caption": "Sahte diyenler, kararın Atatürk'ten habersiz alındığını savunuyor.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Atatürk ve İnönü, 1936",
+   "bolumler": [
+    {
+     "start": 41.78,
+     "end": 43.46,
+     "n": 3
+    },
+    {
+     "start": 43.46,
+     "end": 44.7,
+     "n": 2
+    },
+    {
+     "start": 44.7,
+     "end": 46.02,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/207_ata_inonu.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.4176,
+     0.0,
+     0.8224,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Atatürk ve İsmet İnönü, 16 Haziran 1936 · Commons, kamu malı",
+    "kaynak": "Atatürk ve İsmet İnönü, 16 Haziran 1936 · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 02.01.2027 \"Hepsi kalsın, üret (Önerilen)\" (22 sahne, soru kartı)",
+     "sure": "TEK1 02.01.2027 \"Hepsi kalsın, üret (Önerilen)\" (22 sahne, soru kartı), kısa sahneler kartta yazıyordu",
+     "benzer": "TEK1 02.01.2027 \"Hepsi kalsın, üret (Önerilen)\" (22 sahne, soru kartı), benzer kareler panoda gösterildi"
+    }
+   }
+  },
+  {
+   "say": "Ancak Milli Eğitim Bakanı, kararnameden üç ay önce bu iş için sözlü emir aldığını yazmıştı.",
+   "caption": "Ancak Milli Eğitim Bakanı, kararnameden üç ay önce bu iş için sözlü emir aldığını yazmıştı.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Milli Eğitim Bakanı Abidin Özmen",
+   "bolumler": [
+    {
+     "start": 46.18,
+     "end": 47.8,
+     "n": 4
+    },
+    {
+     "start": 47.8,
+     "end": 49.62,
+     "n": 4
+    },
+    {
+     "start": 49.62,
+     "end": 51.34,
+     "n": 5
+    },
+    {
+     "start": 51.34,
+     "end": 52.54,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/207_abidin.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "genis": true,
+    "kirp": [
+     0.1238,
+     0.0,
+     0.8762,
+     1.0
+    ],
+    "odak_y": 0.12,
+    "baslik": "Maarif Vekili Abidin Bey, Milliyet, 25 Kasım 1934, İstanbul Üniversitesi gazete arşivi, dönem gazetesi",
+    "kaynak": "Maarif Vekili Abidin Bey, Milliyet, 25 Kasım 1934, İstanbul Üniversitesi gazete arşivi, dönem gazetesi",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "Müze açıldıktan beş gün sonra da Atatürk gelip Ayasofyayı gezdi.",
+   "caption": "Müze açıldıktan beş gün sonra da Atatürk gelip Ayasofya'yı gezdi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Atatürk Ayasofya Müzesi'nde, 6 Şubat 1935",
+   "bolumler": [
+    {
+     "start": 52.6,
+     "end": 54.22,
+     "n": 4
+    },
+    {
+     "start": 54.22,
+     "end": 55.86,
+     "n": 4
+    },
+    {
+     "start": 55.86,
+     "end": 57.28,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/207_ata_aya.jpg",
+    "fit": "doldur",
+    "hiz": 0.5,
+    "genis": true,
+    "kirp": [
+     0.5648,
+     0.0,
+     0.9152,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Atatürk Ayasofya Müzesi'nde, Milliyet, 7 Şubat 1935, İstanbul Üniversitesi gazete arşivi, dönem gazetesi",
+    "kaynak": "Atatürk Ayasofya Müzesi'nde, Milliyet, 7 Şubat 1935, İstanbul Üniversitesi gazete arşivi, dönem gazetesi",
+    "lisans": "Kamu malı"
+   }
+  },
+  {
+   "say": "O günlerde caminin içi değişiyordu. Halıları",
+   "caption": "O günlerde caminin içi değişiyordu. Halıları",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Ayasofya'nın içi, 1880 dolayları",
+   "bolumler": [
+    {
+     "start": 57.44,
+     "end": 59.3,
+     "n": 4
+    },
+    {
+     "start": 59.3,
+     "end": 60.95,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/207_ic1880.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.1455,
+     0.0,
+     0.8545,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Ayasofya'nın içi, 1880 dolayları, Library of Congress, kamu malı",
+    "kaynak": "Ayasofya'nın içi, 1880 dolayları, Library of Congress, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "sure": "TEK1 02.01.2027 \"Hepsi kalsın, üret (Önerilen)\" (22 sahne, soru kartı), kısa sahneler kartta yazıyordu",
+     "benzer": "TEK1 02.01.2027 \"Hepsi kalsın, üret (Önerilen)\" (22 sahne, soru kartı), benzer kareler panoda gösterildi"
+    }
+   }
+  },
+  {
+   "say": "Edirnedeki Selimiye Camisine gönderildi.",
+   "caption": "Edirne'deki Selimiye Camisi'ne gönderildi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Edirne Selimiye Camisi, 1900 dolayları kartpostal",
+   "bolumler": [
+    {
+     "start": 60.98,
+     "end": 62.44,
+     "n": 2
+    },
+    {
+     "start": 62.44,
+     "end": 63.94,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/207_selimiye.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.2425,
+     0.0,
+     0.7575,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Edirne Selimiye Camisi, 1900 dolayları kartpostal, Library of Congress, kamu malı",
+    "kaynak": "Edirne Selimiye Camisi, 1900 dolayları kartpostal, Library of Congress, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "sure": "TEK1 02.01.2027 \"Hepsi kalsın, üret (Önerilen)\" (22 sahne, soru kartı), kısa sahneler kartta yazıyordu"
+    }
+   }
+  },
+  {
+   "say": "Duvarlardaki dev yazı levhaları indirildi,",
+   "caption": "Duvarlardaki dev yazı levhaları indirildi,",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Ayasofya'da asılı büyük levha, 1888",
+   "bolumler": [
+    {
+     "start": 64.12,
+     "end": 65.68,
+     "n": 3
+    },
+    {
+     "start": 65.68,
+     "end": 67.02,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/207_levha1888.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.1488,
+     0.0,
+     0.8512,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Ayasofya levhaları, Sébah ve Joaillier, 1888 dolayları, Library of Congress, kamu malı",
+    "kaynak": "Ayasofya levhaları, Sébah ve Joaillier, 1888 dolayları, Library of Congress, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "sure": "TEK1 02.01.2027 \"Hepsi kalsın, üret (Önerilen)\" (22 sahne, soru kartı), kısa sahneler kartta yazıyordu",
+     "benzer": "TEK1 02.01.2027 \"Hepsi kalsın, üret (Önerilen)\" (22 sahne, soru kartı), benzer kareler panoda gösterildi"
+    }
+   }
+  },
+  {
+   "say": "ama kapıdan sığmadı. Yaklaşık on dört yıl yerde bekledi.",
+   "caption": "ama kapıdan sığmadı. Yaklaşık on dört yıl yerde bekledi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Ayasofya'nın kapısı, 1888",
+   "bolumler": [
+    {
+     "start": 67.28,
+     "end": 68.98,
+     "n": 3
+    },
+    {
+     "start": 69.12,
+     "end": 70.42,
+     "n": 4
+    },
+    {
+     "start": 70.42,
+     "end": 71.52,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/207_kapi1888.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.2379,
+     0.0,
+     0.9621,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Ayasofya'nın kapısı, Sébah ve Joaillier, 1888 dolayları, Library of Congress, kamu malı",
+    "kaynak": "Ayasofya'nın kapısı, Sébah ve Joaillier, 1888 dolayları, Library of Congress, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "benzer": "TEK1 02.01.2027 \"Hepsi kalsın, üret (Önerilen)\" (22 sahne, soru kartı), benzer kareler panoda gösterildi"
+    }
+   }
+  },
+  {
+   "say": "2020de imza tartışması Danıştayın önündeydi.",
+   "caption": "2020'de imza tartışması Danıştay'ın önündeydi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Danıştay binası, günümüz",
+   "bolumler": [
+    {
+     "start": 71.84,
+     "end": 73.9,
+     "n": 3
+    },
+    {
+     "start": 73.9,
+     "end": 75.48,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/207_danistay.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.2662,
+     0.0,
+     0.5738,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Danıştay, Metuboy (günümüz) · Commons, CC BY-SA 4.0",
+    "kaynak": "Danıştay, Metuboy (günümüz) · Commons, CC BY-SA 4.0",
+    "lisans": "CC BY-SA 4.0",
+    "onay": {
+     "renkli": "TEK1 02.01.2027 \"Hepsi kalsın, üret (Önerilen)\" (22 sahne, soru kartı)",
+     "sure": "TEK1 02.01.2027 \"Hepsi kalsın, üret (Önerilen)\" (22 sahne, soru kartı), kısa sahneler kartta yazıyordu",
+     "benzer": "TEK1 02.01.2027 \"Hepsi kalsın, üret (Önerilen)\" (22 sahne, soru kartı), benzer kareler panoda gösterildi"
+    }
+   }
+  },
+  {
+   "say": "Savcı, aynı imzanın o dönemin başka kararlarında da bulunduğunu söyledi.",
+   "caption": "Savcı, aynı imzanın o dönemin başka kararlarında da bulunduğunu söyledi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Danıştay binası, günümüz",
+   "bolumler": [
+    {
+     "start": 75.74,
+     "end": 77.48,
+     "n": 3
+    },
+    {
+     "start": 77.48,
+     "end": 78.46,
+     "n": 3
+    },
+    {
+     "start": 78.46,
+     "end": 79.36,
+     "n": 2
+    },
+    {
+     "start": 79.36,
+     "end": 80.52,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/207_danistay2.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.4091,
+     0.0,
+     0.8309,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Danıştay, Vikiçizer (günümüz) · Commons, CC BY-SA 3.0",
+    "kaynak": "Danıştay, Vikiçizer (günümüz) · Commons, CC BY-SA 3.0",
+    "lisans": "CC BY-SA 3.0",
+    "onay": {
+     "tekrar": "TEK1 02.01.2027 \"Hepsi kalsın, üret (Önerilen)\" (22 sahne, soru kartı)",
+     "renkli": "TEK1 02.01.2027 \"Hepsi kalsın, üret (Önerilen)\" (22 sahne, soru kartı)",
+     "benzer": "TEK1 02.01.2027 \"Hepsi kalsın, üret (Önerilen)\" (22 sahne, soru kartı), benzer kareler panoda gösterildi"
+    }
+   }
+  },
+  {
+   "say": "Mahkeme ise imzayı inceletmeye gerek görmedi.",
+   "caption": "Mahkeme ise imzayı inceletmeye gerek görmedi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Danıştay girişi, günümüz",
+   "bolumler": [
+    {
+     "start": 80.58,
+     "end": 82.26,
+     "n": 3
+    },
+    {
+     "start": 82.26,
+     "end": 83.26,
+     "n": 2
+    },
+    {
+     "start": 83.26,
+     "end": 83.88,
+     "n": 1
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/207_danistay.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.177,
+     0.1,
+     0.423,
+     0.9
+    ],
+    "odak_y": 0.5,
+    "baslik": "Danıştay, Metuboy (günümüz) · Commons, CC BY-SA 4.0",
+    "kaynak": "Danıştay, Metuboy (günümüz) · Commons, CC BY-SA 4.0",
+    "lisans": "CC BY-SA 4.0",
+    "onay": {
+     "tekrar": "TEK1 02.01.2027 \"Hepsi kalsın, üret (Önerilen)\" (22 sahne, soru kartı)",
+     "renkli": "TEK1 02.01.2027 \"Hepsi kalsın, üret (Önerilen)\" (22 sahne, soru kartı)",
+     "sure": "TEK1 02.01.2027 \"Hepsi kalsın, üret (Önerilen)\" (22 sahne, soru kartı), kısa sahneler kartta yazıyordu",
+     "benzer": "TEK1 02.01.2027 \"Hepsi kalsın, üret (Önerilen)\" (22 sahne, soru kartı), benzer kareler panoda gösterildi"
+    }
+   }
+  },
+  {
+   "say": "Kararnameyi, Fatih Sultan Mehmedin Ayasofyayı cami olarak bıraktığı vakıf belgesine dayanarak iptal etti.",
+   "caption": "Kararnameyi, Fatih Sultan Mehmet'in Ayasofya'yı cami olarak bıraktığı vakıf belgesine dayanarak iptal etti.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Fatih Sultan Mehmet, Bellini portresi",
+   "bolumler": [
+    {
+     "start": 84.44,
+     "end": 86.1,
+     "n": 3
+    },
+    {
+     "start": 86.1,
+     "end": 87.56,
+     "n": 2
+    },
+    {
+     "start": 87.56,
+     "end": 88.9,
+     "n": 3
+    },
+    {
+     "start": 88.9,
+     "end": 89.9,
+     "n": 2
+    },
+    {
+     "start": 89.9,
+     "end": 91.32,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/207_fatih.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.1199,
+     0.0,
+     0.8801,
+     1.0
+    ],
+    "odak_y": 0.12,
+    "baslik": "Fatih Sultan Mehmed, 1480, Gentile Bellini, National Gallery · Commons, kamu malı",
+    "kaynak": "Fatih Sultan Mehmed, 1480, Gentile Bellini, National Gallery · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 02.01.2027 \"Hepsi kalsın, üret (Önerilen)\" (22 sahne, soru kartı)",
+     "benzer": "TEK1 02.01.2027 \"Hepsi kalsın, üret (Önerilen)\" (22 sahne, soru kartı), benzer kareler panoda gösterildi"
+    }
+   }
+  },
+  {
+   "say": "Karar verildi, ama imza tartışması bitmedi.",
+   "caption": "Karar verildi, ama imza tartışması bitmedi.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Ayasofya, günümüz",
+   "bolumler": [
+    {
+     "start": 91.82,
+     "end": 93.76,
+     "n": 4
+    },
+    {
+     "start": 93.76,
+     "end": 95.06,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/207_dis.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.3072,
+     0.0,
+     0.6928,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Ayasofya, Dennis G. Jarvis (günümüz) · Commons, CC BY-SA 2.0",
+    "kaynak": "Ayasofya, Dennis G. Jarvis (günümüz) · Commons, CC BY-SA 2.0",
+    "lisans": "CC BY-SA 2.0",
+    "onay": {
+     "renkli": "TEK1 02.01.2027 \"Hepsi kalsın, üret (Önerilen)\" (22 sahne, soru kartı)",
+     "sure": "TEK1 02.01.2027 \"Hepsi kalsın, üret (Önerilen)\" (22 sahne, soru kartı), kısa sahneler kartta yazıyordu",
+     "benzer": "TEK1 02.01.2027 \"Hepsi kalsın, üret (Önerilen)\" (22 sahne, soru kartı), benzer kareler panoda gösterildi"
+    }
+   }
+  },
+  {
+   "say": "Sizce bu imza gerçekten Atatürkün mü, yoksa sahte mi?",
+   "caption": "Sizce bu imza gerçekten Atatürk'ün mü, yoksa sahte mi?",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Atatürk, 1930",
+   "bolumler": [
+    {
+     "start": 95.66,
+     "end": 97.56,
+     "n": 4
+    },
+    {
+     "start": 97.56,
+     "end": 98.66,
+     "n": 2
+    },
+    {
+     "start": 98.66,
+     "end": 100.02,
+     "n": 3
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/207_ata_portre.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.1319,
+     0.0,
+     0.8681,
+     1.0
+    ],
+    "odak_y": 0.12,
+    "baslik": "Mustafa Kemal Atatürk, 1930 · Commons, kamu malı",
+    "kaynak": "Mustafa Kemal Atatürk, 1930 · Commons, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "tekrar": "TEK1 02.01.2027 \"Hepsi kalsın, üret (Önerilen)\" (22 sahne, soru kartı)",
+     "benzer": "TEK1 02.01.2027 \"Hepsi kalsın, üret (Önerilen)\" (22 sahne, soru kartı), benzer kareler panoda gösterildi"
+    }
+   }
+  },
+  {
+   "say": "Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "caption": "Düşüncelerinizi yorumlarda paylaşın. Kaynaklar video açıklamasında. Beğenmeyi ve takip etmeyi lütfen unutmayalım.",
+   "key": [],
+   "scene": "photo",
+   "gorunen": "Ayasofya'nın giriş koridoru, 1888",
+   "bolumler": [
+    {
+     "start": 100.48,
+     "end": 101.88,
+     "n": 2
+    },
+    {
+     "start": 101.88,
+     "end": 103.84,
+     "n": 3
+    },
+    {
+     "start": 103.84,
+     "end": 105.76,
+     "n": 2
+    },
+    {
+     "start": 105.76,
+     "end": 106.9,
+     "n": 3
+    },
+    {
+     "start": 106.9,
+     "end": 107.9,
+     "n": 2
+    }
+   ],
+   "image": {
+    "local": "assets/belgeler/207_koridor.jpg",
+    "fit": "doldur",
+    "hiz": 1.0,
+    "genis": true,
+    "kirp": [
+     0.3784,
+     0.0,
+     0.8216,
+     1.0
+    ],
+    "odak_y": 0.5,
+    "baslik": "Ayasofya'nın giriş koridoru, Sébah ve Joaillier, 1888 dolayları, Library of Congress, kamu malı",
+    "kaynak": "Ayasofya'nın giriş koridoru, Sébah ve Joaillier, 1888 dolayları, Library of Congress, kamu malı",
+    "lisans": "Kamu malı",
+    "onay": {
+     "benzer": "TEK1 02.01.2027 \"Hepsi kalsın, üret (Önerilen)\" (22 sahne, soru kartı), benzer kareler panoda gösterildi"
+    }
+   }
+  }
+ ],
+ "notlar": []
+}
