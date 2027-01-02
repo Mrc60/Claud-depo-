@@ -1,34 +1,20 @@
 {
  "bolum": 207,
- "min_w": 300,
+ "min_w": 500,
  "kare_aralik": 4,
- "surum": 2,
+ "surum": 3,
  "sorgular": [
-  "Hagia Sophia mosque prayer",
-  "Ayasofya 1934",
-  "Thomas Whittemore",
-  "Byzantine Institute Hagia Sophia",
-  "Ismet Inonu 1934",
-  "Ismet Inonu 1935",
-  "Danıştay Ankara"
+  "Selimiye Mosque Edirne 1930",
+  "Selimiye Mosque interior",
+  "Edirne Selimiye old photograph",
+  "Ankara police 1930s",
+  "Ankara Grand National Assembly 1930s",
+  "Ataturk signature 1935",
+  "Ataturk 1935 visit Istanbul",
+  "Ataturk Inonu 1934",
+  "Hagia Sophia calligraphic roundel",
+  "Hagia Sophia prayer 2020"
  ],
  "incele": [],
- "indir": [
-  {
-   "file": "File:Interior St. Sophia, Constantinople. (30132063210).jpg",
-   "ad": "ic_stereo"
-  },
-  {
-   "file": "File:Central nave - Hagia Sophia (8291196158).jpg",
-   "ad": "ic_2013"
-  },
-  {
-   "file": "File:Hagia Sophia (Aya Sofya), Istanbul, Turkey (9606814712).jpg",
-   "ad": "ic_kalabalik"
-  },
-  {
-   "file": "File:Turkey-03208 - Hagia Sophia (11312500293).jpg",
-   "ad": "dis_2013"
-  }
- ]
+ "indir": []
 }
