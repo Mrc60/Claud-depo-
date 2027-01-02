@@ -1,3 +1,4 @@
+- ONAY 208 senaryo: TEK1 02.01.2027 22:09 kart "Senaryoyu yaz (Önerilen)". Tek kaynaklı bilgiler senaryo kartında ayrıca sorulacak. Hesap: 3
 - ONAY 208 görsel taraması: TEK1 02.01.2027 21:14 seçenekli soru kartı "Görselleri tara (Önerilen)". Tur 1: 10 Commons sorgusu + Superagent adayları; depo ve gazete arşivi ayrıca. Hesap: 3
 - #208 araştırma: 5 rapor okundu ve puanlandı, kaynaklar açıldı, not arastirma/208_camiler.md (21:2x). Görsel TARANMADI; tarama TEK1 onayını bekliyor, senaryo ondan sonra. Hesap: 3
 - ONAY 208 konu + araştırma promptu (tek parti döneminde camiler satıldı mı): TEK1 02.01.2027 20:5x kart "Camiler satıldı mı?" (kartta FB riski yüksek yazıyordu). Prompt arastirma/208_prompt.txt verildi, raporlar bekleniyor. Görsel taranmadı. Kural: güncel parti/siyasetçi adı yok. FB günü yayın aşamasında kartla sorulacak. Hesap: 3

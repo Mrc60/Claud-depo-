@@ -28,7 +28,7 @@
 - Ölçü bir mesafeydi: iki cami arasında beş yüz metreden az varsa biri liste dışı kalabiliyordu; cemaati olması, sağlam olması ve beş vakit açık olması da şarttı (RG2305 md. 4). anahtar: beş yüz metre
 - 1926-1949 arasında satılan cami ve mescit sayısı 2815 (ERS21, OBU). Bu sayıya yıkık camiler ve arsalar da giriyor olabilir; "kaçı ayaktaydı" bilinmiyor. anahtar: iki bin sekiz yüz on beş
 - Ahır haberi gerçek: Cumhuriyet, 20 Nisan 1936, "Bu ne insafsızlık. Seferihisarda tarihî bir cami ahır yapılmış!" Haberde emri kimin verdiği yazmıyor; camiyi kimin ahır yaptığı belli değil. anahtar: ahır
-- Cami kira ilanı var: 11 Kasım 1938'de İstanbul Vakıflar Direktörlüğü, Cibali'deki Haraççı Kara Mehmet Camii'ni evlerle aynı listede aylık 5 lira tahminî kirayla ilana koydu (YSB). anahtar: aylık beş lira
+- Cami kira ilanı var: 11 Kasım 1938'de İstanbul Vakıflar Direktörlüğü, Cibali'deki Haraççı Kara Mehmet Camii'ni evlerle aynı listede aylık 5 lira tahminî kirayla ilana koydu (YSB). anahtar: beş lira
 - Diyarbakır'da iki tarihî cami önce askerden boşaltıldı, sonra buğday ambarı yapıldı. Kültür Bakanlığı "mihraplara kadar doldurulan buğdaylar" diye uyardı; Başbakanlık derhal boşaltılmasını istedi (ERS22 s. 218-219, OBU). anahtar: mihrap
 - en acı gerçek: Yerinde tek camisi olan insanlar, cami kapatılınca cuma ve bayram namazını nerede kılacaklarını Diyanet'e sordu; Diyanet'in camiler üzerinde yetkisi yoktu, yapabildiği "bir yer bulun" demekti (BUL s. 453). anahtar: bayram namazı
 
@@ -48,7 +48,7 @@
 | Camiler kiraya da verildi; Haraççı Kara Mehmet Camii aylık 5 lira tahminî kirayla ilanda | YSB (birincil) | OBU, ERS22 (camilerin kiralandığı; bu caminin adı yok) | okundu (ilan kiraya çıkarıldığını gösterir, kiralandığını göstermez) |
 | Hüsam Bey Camii'nin döşemesi tahıl yükünden çöktü | ERS22 s. 220 | OBU | okundu |
 | Savaş yıllarında ordu camileri kışla, yemekhane, cephane ve tahıl deposu olarak kullandı | BUL s. 452 | OBU, ERS22 | okundu |
-| Cuma ve bayram namazı şikâyetleri, 1941'den itibaren | BUL s. 453 | - | tek kaynak (kurum kararlarını açan akademik makale) → ancak TEK1 onayıyla girer, yoksa çıkarıldı sayılır |
+| Şile'de camilere asker yerleşti; müftülük cuma ve bayram namazının musallada kılınıp kılınamayacağını sordu (24.01.1941, karar 3) | BUL s. 453 | OBU s. 1457 (Şile'den 18.11.1946 telgrafı: bir cami askerde, öteki de alınacak) | okundu (asker iki belgede; müftülük sorusu BUL'da) |
 | Konya Ahmet Dede mescidini satın alan kişi 12 yıl sonra 7 bin liraya yeniden yaptırdı, imam istedi | BUL s. 452 | - | tek kaynak → ancak TEK1 onayıyla girer, yoksa çıkarıldı sayılır |
 | 17.01.1938 genelgesi: ilanda "cami" denmesin, "harap vakıf bina" yazılsın | ERS21 | - | tek kaynak → ancak TEK1 onayıyla girer, yoksa çıkarıldı sayılır |
 | 488 ve 120 cami (asker, hububat) | ERS22 dipnotu gazete (Sabah 2020) | - | çıkarıldı (zayıf) |
