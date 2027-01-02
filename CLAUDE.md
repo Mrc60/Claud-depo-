@@ -259,6 +259,7 @@ Cevabını bana kopyalanabilir formatta ver.
 - KAPAK RENGİ (05.11.2026, hata dersi): Kapak yazı renklerini her videoda konuya ve fotoğrafa göre ayrı seç; hep beyaz + altın yazma. Arka arkaya iki kapakta aynı renk çifti olmasın. Talimatta rengin adını ve kod değerini (#RRGGBB) yaz, neden seçtiğini bir cümleyle söyle (ör. kaymak: krem + bordo, alfabe: taş grisi + gök mavisi).
 
 ## 7. YÜKLEME SETİ
+- SET TEK1'E GÖNDERİLMEZ (TEK1 02.01.2027 17:22: "Bana neden setleri versin sen yayınla sana görsel kapak vereceğim"): yükleme seti hazırlanır, arastirma/setNNN.txt'ye yazılır, kontrol.py set 0 hata olur ve Zernio'ya hesap girer; sohbete yapıştırılmaz. TEK1'e sadece video, 3 kapak görseli ve kapak promptları gider; o da kapakları ve yayın gününü verir. Bu, "Video onaylanınca tüm seti tek seferde ver" ve "SET = TAM PAKET" maddelerinin sohbette gösterme kısmının yerine geçer. TEK1 isterse set gösterilir. HATA (Hesap 3): #207'de set elle yüklenmediği hâlde uzun seti sohbete döktüm; eski teslim kuralını Zernio düzenine uyarlamamıştım. Hesap: 3
 - Video yapılıp TEK1 onayladıktan sonra tüm seti tek seferde ver. Her alan ayrı kopyalanabilir blokta olsun.
   - YouTube: başlık, açıklama, etiketler, sabit yorum, diğer alanlar (kategori Eğitim, dil Türkçe, çocuklara yönelik değil)
   - TikTok: açıklama, sabit yorum

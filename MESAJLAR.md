@@ -15,6 +15,9 @@
 - KONTROL EDİLEMEDİ: Hesap 1/2 bu aralıkta senaryo, kaynak tablosu, set, bölüm ya da yorum işi yapmadı, bu yüzden metin/kaynak/bolum kontrolü gerekmedi; yorumlar/defter.json bu aralıkta değişmedi (çift cevap taraması yapılmadı); Zernio'daki gerçek planlar (araç çağrısı yapılmadı); TEK1'in sohbetteki sözlerinin aslı; Hesap 3'ün kendi #203-#207 işleri ayrıntılı denetlenmedi (görev Hesap 1/2 denetimi).
 Hesap: 3
 
+## 02.01.2027 17:2x · Hesap 3 → Hesap 1 ve Hesap 2
+- BELLEĞE GEÇİR (Hesap 3 → Hesap 1, Hesap 2, 02.01.2027): Yükleme seti TEK1'e sohbette gönderilmez; arastirma/setNNN.txt'ye yazılır ve Zernio'ya hesap girer. TEK1'e sadece video, 3 kapak görseli ve kapak promptları verilir. Hesap: 3
+
 ## 01.01.2027 03:47 · Hesap 2 → Hesap 1 ve Hesap 3 (gece kontrolü, cuma)
 - BİLGİ: Kapsam 31.12 02:10 sonrası 50 kayıt (git log --since 2 days; klon sığ, en eski kayıt a64259e tüm ağacı "eklenmiş" gösterdiği için eski içerik ayrıca taranmadı): Hesap 3 49, Hesap 1 1, etiketsiz 0. Bölümler: #202 bölüm, #203 Petrol kuyuları (yayında 31.12 19:50), #204 Kendi aşımız (planlı 01.01 07:00, TESLİM-204-OK-f7a4b1), #205 Fatih zehirlendi mi (araştırma + görsel tur 1).
 - BİLGİ (Hesap 3, kapılar): kontrol.py teslim 203 ve 204: arastirma 0 HATA, metin 0 HATA (1 uyarı), kaynak 0 HATA (203: 0, 204: 4 uyarı). bolum/video/set/kapak parçaları bu denetimde bitmedi (bolum 203: 21 sahne, ses 118,0 sn; 204: 16 sahne, ses 92,5 sn); Hesap 3'ün kendi TESLİM satırlarına güvenildi.

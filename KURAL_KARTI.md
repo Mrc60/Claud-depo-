@@ -94,3 +94,4 @@ Yeni kural gelince: ayrıntı dosyasına + bu karta (tek satır) + MESAJLAR.md "
 - VİDEO EKRANDA (16.12): video TEK1e link değil, sohbette izlenebilir dosya olarak gönderilir.
 - ⛔ Ekranda görsel yazısı yok (TEK1 25.12): "temsili", yer, tarih, kişi adı, "(günümüz)" videoya yazılmaz, "notlar": []; temsili/günümüz bilgisi açıklamadaki görsel satırında.
 - Zernio planlama/yayın v2 bağlantısıyla; v1 yedek, silinmez (TEK1 01.01.2027).
+- SET GÖNDERİLMEZ (TEK1 02.01.2027): set dosyaya yazılır, Zernio'ya hesap girer; TEK1'e sadece video + 3 kapak görseli + kapak promptları.
