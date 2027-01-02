@@ -2,7 +2,7 @@
  "series": "Sıradan Değil",
  "voice": "ana",
  "takip_cagrisi": false,
- "surum": 1,
+ "surum": 2,
  "acilis_y": 850,
  "episode": 208,
  "slug": "camiler_satildi",
@@ -191,9 +191,9 @@
     "hiz": 1.0,
     "genis": true,
     "kirp": [
-     0.0,
-     0.0004,
-     1.0,
+     0.02,
+     0.035,
+     0.9853,
      0.9996
     ],
     "odak_y": 0.5,
@@ -564,10 +564,10 @@
     "hiz": 1.0,
     "genis": true,
     "kirp": [
-     0.2965,
-     0.0,
-     0.7035,
-     1.0
+     0.3148,
+     0.04,
+     0.6852,
+     0.95
     ],
     "odak_y": 0.5,
     "baslik": "Üsküdar'da cami ve sokak, 1890'lar, Library of Congress, kamu malı (temsilî)",
@@ -656,10 +656,10 @@
     "hiz": 1.0,
     "genis": true,
     "kirp": [
-     0.0,
-     0.0001,
-     1.0,
-     0.9999
+     0.045,
+     0.06,
+     0.9732,
+     0.988
     ],
     "odak_y": 0.5,
     "baslik": "İstanbul'da cami revağı, 1933-34, Annemarie Schwarzenbach, İsviçre Ulusal Kütüphanesi, kamu malı (temsilî)",
@@ -972,10 +972,10 @@
     "hiz": 1.0,
     "genis": true,
     "kirp": [
-     0.0,
-     0.0,
+     0.05,
+     0.015,
      1.0,
-     1.0
+     0.965
     ],
     "odak_y": 0.5,
     "baslik": "Cami önünde akşam namazı, Saraybosna, 1919, Library of Congress, kamu malı (temsilî)",
@@ -1060,10 +1060,10 @@
     "hiz": 1.0,
     "genis": true,
     "kirp": [
-     0.1895,
-     0.05,
-     0.8105,
-     0.95
+     0.2395,
+     0.085,
+     0.7605,
+     0.84
     ],
     "odak_y": 0.5,
     "baslik": "Bursa Ulu Camii içi, Rijksmuseum, CC0 (temsilî)",

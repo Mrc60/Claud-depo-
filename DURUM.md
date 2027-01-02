@@ -1,3 +1,4 @@
+- 208 r322 TEK1e gönderilmedi: 5 sahnede (1, 9, 11, 18, 20) fotoğrafın kendi kenar şeridi görünüyordu, kırpım daraltıldı, yeniden üretiliyor. Hesap: 3
 - 208 kapaklar: TEK1 02.01.2027 23:33 iki kapağı verdi (assets/kapak/208/kapak_normal.jpg, kapak_tiktok.jpg). Video onayı bekleniyor, sonra 03.01 07:30 plan. Hesap: 3
 - ONAY 208 kapak başlığı + Facebook: TEK1 23:27 kart "KİRALIK / CAMİ" ve "Yarın 07:30, hepsi birlikte" (FB riski ve 14 Ocak incelemesi söylendi). kapak renk: servi yeşili #8FB36B / kurşun kubbe grisi #33373D; ton serin taş grisi ve soluk servi yeşili. Kapaklar TEK1den bekleniyor. Hesap: 3
 - ONAY 208 video: TEK1 02.01.2027 23:15 kart "Hepsi kalsın, üret (Önerilen)" (22 sahne; 11 temsilî, 11 tekrar, 3 günümüz renkli, 3 belge, 6 kısa). Hesap: 3
