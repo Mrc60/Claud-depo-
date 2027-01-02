@@ -49,8 +49,8 @@
 | Hüsam Bey Camii'nin döşemesi tahıl yükünden çöktü | ERS22 s. 220 | OBU | okundu |
 | Savaş yıllarında ordu camileri kışla, yemekhane, cephane ve tahıl deposu olarak kullandı | BUL s. 452 | OBU, ERS22 | okundu |
 | Şile'de camilere asker yerleşti; müftülük cuma ve bayram namazının musallada kılınıp kılınamayacağını sordu (24.01.1941, karar 3) | BUL s. 453 | OBU s. 1457 (Şile'den 18.11.1946 telgrafı: bir cami askerde, öteki de alınacak) | okundu (asker iki belgede; müftülük sorusu BUL'da) |
-| Konya Ahmet Dede mescidini satın alan kişi 12 yıl sonra 7 bin liraya yeniden yaptırdı, imam istedi | BUL s. 452 | - | tek kaynak → ancak TEK1 onayıyla girer, yoksa çıkarıldı sayılır |
-| 17.01.1938 genelgesi: ilanda "cami" denmesin, "harap vakıf bina" yazılsın | ERS21 | - | tek kaynak → ancak TEK1 onayıyla girer, yoksa çıkarıldı sayılır |
+| Konya Ahmet Dede mescidini satın alan kişi 12 yıl sonra 7 bin liraya yeniden yaptırdı, imam istedi | BUL s. 452 | - | okundu, tek kaynak (TEK1 onayı 02.01 22:11) |
+| 17.01.1938 genelgesi: ilanda "cami" denmesin, "harap vakıf bina" yazılsın | ERS21 | - | okundu, tek kaynak (TEK1 onayı 02.01 22:11) |
 | 488 ve 120 cami (asker, hububat) | ERS22 dipnotu gazete (Sabah 2020) | - | çıkarıldı (zayıf) |
 | 411.520 lira toplam gelir | ERS21 (1938 parti kitabı) | - | çıkarıldı (parti yayını, kapsamı belirsiz) |
 | Afyon Umur Bey Camii yıkıldı, yerine anıt yapıldı | ERS21 dipnotu gazete | - | çıkarıldı (zayıf) |

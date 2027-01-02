@@ -5,8 +5,8 @@ senaryo_md5: 571ebfdbefadcec8751dd2dfc0bc45ea
 - İlan, Cumhuriyet haberi, zabıt (s.19-20) ve Resmî Gazete md.4-8 bu oturumda sayfasından okundu; makaleler tam metinden.
 - İlan kiraya ÇIKARILDIĞINI gösterir, kiralandığını göstermez; metin de böyle diyor. Beş lira tahminî aylık, "biçilen" dendi.
 - 2815 tek köke dayanıyor; "araştırmalara göre" dendi, yıl verilmedi (ERSA iki yerde 1926 ve 1929 başlangıcı yazıyor). Kaçının ayakta olduğu bilinmiyor.
-- TEK KAYNAK: 1938 genelgesi (ERSA) ve Konya mescidi (BUL). TEK1 onayı kartla istenecek.
-SONUÇ: TEMİZ (iki tek kaynaklı cümle TEK1 onayına bağlı)
+- TEK KAYNAK: 1938 genelgesi (ERSA) ve Konya mescidi (BUL). TEK1 kartla onayladı (22:11).
+SONUÇ: TEMİZ (tek kaynaklılar: TEK1 kartla onayladı, 22:11)
 
 ## 2. HUKUK
 - Parti, siyasetçi ve yaşayan kişi adı yok. Alıcıların dini ya da kökeni yazılmadı.

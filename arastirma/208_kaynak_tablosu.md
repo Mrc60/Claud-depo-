@@ -13,8 +13,8 @@ KOY = S. Koyuncu ve diğerleri, Vakıflar Dergisi 66, 2026, s.235-256 — ben ok
 | cümle | kaynak | kaynaktaki ifade |
 |---|---|---|
 | Kiralık evler listesinde bir cami vardı. | YSB, ERSB | YSB listede evler ve 'Haraççı Kara Mehmet camii', 'kiraya verilmek üzere'; ERSB camilerin kiralandığı |
-| Biçilen aylık kira, beş liraydı. | YSB, tek kaynak (ilanın kendisi, birincil) | 'Muhammen aylığı' sütunu: 5 lira |
-| Bu ilan, 1938de İstanbulda bir gazetede çıktı. İlanı veren de Vakıflar idaresiydi. | YSB, tek kaynak (ilanın kendisi, birincil) | 11.11.1938, 'İstanbul Vakıflar Direktörlüğü İlânları' |
+| Biçilen aylık kira, beş liraydı. | YSB, tek kaynak (TEK1 onayı 02.01 22:11; ilanın kendisi) | 'Muhammen aylığı' sütunu: 5 lira |
+| Bu ilan, 1938de İstanbulda bir gazetede çıktı. İlanı veren de Vakıflar idaresiydi. | YSB, tek kaynak (TEK1 onayı 02.01 22:11; ilanın kendisi) | 11.11.1938, 'İstanbul Vakıflar Direktörlüğü İlânları' |
 | Ama camiler yalnızca kiraya çıkarılmadı. Satıldı da. | ERSA, OBU | satış ve kira örnekleri |
 | Üç yıl önce bir milletvekili, kapatılan camilerin ne olacağını Mecliste sormuştu. | ZC, BUL | ZC Refik İnce: 'Kapatılır ve başka şekilde istifade edilir, deniyor. Bundan maksad nedir?' |
 | Vakıflar müdürünün cevabı kısaydı. Lüzum kalmayan cami ve mescitler satılır. | ZC, BUL | ZC s.20 'Tasnif neticesinde lüzum kalmayan cami ve mescidler satılır' |
@@ -24,13 +24,13 @@ KOY = S. Koyuncu ve diğerleri, Vakıflar Dergisi 66, 2026, s.235-256 — ben ok
 | Ama şartlar değişmedi. | RG, BUL | 25.12.1932'de kabul edilen metinde 'mamur' ve 'beş vakit' şartları duruyor |
 | Araştırmalara göre o yıllarda iki bin sekiz yüz on beş cami ve mescit satıldı. | ERSA, OBU | 2815; ikisi de Nazif Öztürk 1995'ten (tek kök, bu yüzden 'araştırmalara göre') |
 | Paranın diğer kutsal yapılara harcanacağı söylendi. | ZC, KOY | ZC 'hasıl olacak parayı diğer kudsel abidelere sarfetmek' |
-| Satış ilanlarına ise cami yerine, harap vakıf bina yazılması istendi. | ERSA, tek kaynak (TEK1 onayı bekleniyor) | 17.01.1938 genelgesi, Öztürk 1995 s.488'den |
+| Satış ilanlarına ise cami yerine, harap vakıf bina yazılması istendi. | ERSA, tek kaynak (TEK1 onayı 02.01 22:11) | 17.01.1938 genelgesi, Öztürk 1995 s.488'den |
 | Bazı camiler de depo oldu. | ERSB, OBU | örnekler |
 | Diyarbakırda iki tarihî camiye, mihraplara kadar buğday dolduruldu. | ERSB, OBU | ERSB Kültür Bakanlığı 11.2.1936 'Mihraplara kadar doldurulan buğdayların'; OBU iki caminin buğday ambarı yapıldığı |
 | Başbakanlık, derhal boşaltılsın diye yazdı. | ERSB, OBU | 'bu camilerin derhal boşaltılmasını'; OBU 14.4.1936 tamimi |
 | Ahır haberi de gerçek. 1936da Cumhuriyet gazetesi, Seferihisarda tarihî bir caminin ahır yapıldığını yazdı. | CUM, ERSB | CUM 'Bu ne insafsızlık. Seferihisarda tarihî bir cami ahır yapılmış!' |
-| Ama bunu kimin yaptığı haberde yok. | CUM, tek kaynak (haberin kendisi, birincil) | haberin tamamı okundu, fail yazmıyor |
+| Ama bunu kimin yaptığı haberde yok. | CUM, tek kaynak (TEK1 onayı 02.01 22:11; haberin kendisi) | haberin tamamı okundu, fail yazmıyor |
 | Savaş yıllarında bazı camilere asker yerleşti. | BUL, OBU | BUL s.452-453; OBU s.1457 |
 | Şile Müftülüğü, Diyanete bayram namazının açık havada kılınıp kılınamayacağını sordu. | BUL, OBU | BUL s.453 'musalla denilen mahallerde kılınmasının caiz olup olmadığı' (24.1.1941); OBU Şile'de camilerin askerde olduğu (1946) |
-| Konyada bir kişi ise satın aldığı mescidi, on iki yıl sonra yeniden yaptırdı. İmamın ücretini de kendisi ödeyecekti. | BUL, tek kaynak (TEK1 onayı bekleniyor) | BUL s.452, 17.3.1947, karar 86 |
+| Konyada bir kişi ise satın aldığı mescidi, on iki yıl sonra yeniden yaptırdı. İmamın ücretini de kendisi ödeyecekti. | BUL, tek kaynak (TEK1 onayı 02.01 22:11) | BUL s.452, 17.3.1947, karar 86 |
 | Sizce bu camiler ihtiyaç fazlası olduğu için mi satıldı, yoksa gözden çıkarıldığı için mi? | anlatım | kapanış sorusu |
